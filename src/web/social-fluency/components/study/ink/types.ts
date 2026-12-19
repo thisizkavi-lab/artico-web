@@ -8,7 +8,7 @@ export type Room =
   | 'street_evening' | 'cafe_mixed' | 'market'
   | 'park' | 'lobby' | 'lobby_rain' | 'breakroom' | 'hallway' | 'party'
   | 'apartment' | 'apartment_table' | 'kitchen' | 'diner' | 'gym' | 'venue'
-  | 'store' | 'clinic' | 'transit' | 'salon' | 'salon_mixed_l' | 'salon_mixed_r'
+  | 'store' | 'clinic' | 'clinic_mixed' | 'transit' | 'salon' | 'salon_mixed_l' | 'salon_mixed_r'
   | 'desk_lobby' | 'campus' | 'campus_seat' | 'office_stand'
   | 'bistro_server_l' | 'bistro_server_r'
   | 'phone_split' | 'video_split'
@@ -166,6 +166,88 @@ export interface SplitCallConfig {
   right: SplitPanelConfig;
 }
 
+export type SceneMood = 'evening' | 'storm' | 'cinema';
+
+export type ScenePropTag =
+  // Seating, cafe, living-room, gym, transit & architecture
+  | 'cafe_chairs_outlet'
+  | 'entry_chair_coat'
+  | 'coffee_table_pasta_shelf'
+  | 'weight_bench'
+  | 'gym_bag_paddle'
+  | 'park_bench_tote'
+  | 'theater_seats'
+  | 'drive_thru_speaker'
+  | 'car_interior'
+  | 'living_couch'
+  | 'overhead_bin'
+  // Wall displays, paint patches, counters & desks
+  | 'q2_slides_screen'
+  | 'neon_lime_wall_patch'
+  | 'exam_turnin_desk'
+  | 'pickup_counter_pos'
+  | 'bowl_counter'
+  | 'takeout_counter'
+  | 'kitchen_compost_counter'
+  | 'kitchen_prep_board'
+  | 'kitchen_skillet_stove'
+  | 'kitchen_pancake_plate'
+  | 'kitchen_potluck_counter'
+  | 'grocery_chips_counter'
+  | 'breakroom_carafe'
+  | 'market_craft_booth'
+  | 'retail_checkout_bags'
+  | 'clothes_rack_shoes'
+  | 'retail_return_sweater'
+  | 'ups_return_counter'
+  | 'airport_checkin_counter'
+  | 'airport_border_counter'
+  | 'airport_gate_counter'
+  | 'baggage_claim_counter'
+  | 'pharmacy_counter'
+  | 'clinic_insurance_counter'
+  | 'dmv_docs_counter'
+  | 'movein_keys_counter'
+  // Tabletop hero overrides & shared table props
+  | 'table_hot_tea'
+  | 'table_bistro_steak'
+  | 'table_bistro_check'
+  | 'table_taco_check'
+  | 'table_dinner_ring'
+  | 'table_leftovers_clear'
+  | 'table_playing_cards'
+  | 'table_blue_book_rubric'
+  | 'table_streaming_tablet'
+  | 'table_phone_center'
+  // Grounded bags, luggage, boxes, snacks, umbrellas & held story props
+  | 'moving_boxes_stack'
+  | 'moving_boxes_router'
+  | 'takeout_dinner_bag'
+  | 'luggage_suitcase'
+  | 'uber_suitcase_trunk'
+  | 'weekend_duffel'
+  | 'backpack_left'
+  | 'backpack_right'
+  | 'carry_on_right'
+  | 'party_cooler'
+  | 'party_snack_table'
+  | 'snapped_umbrella'
+  | 'delivery_box_handoff'
+  | 'gift_bag_handoff'
+  | 'paint_can_bag'
+  | 'charger_tote'
+  | 'stapler_right'
+  | 'ankle_brace_clinic'
+  | 'hand_mirror_right'
+  | 'grab_shoes_radar'
+  | 'forwarding_note'
+  | 'phone_left'
+  | 'phone_right'
+  | 'insurance_photo_pair'
+  | 'walk_pastry_coldbrew'
+  | 'walk_iced_pair'
+  | 'walk_hot_coffee_pair';
+
 export interface StagingSpec {
   id: string;
   blockId: string;
@@ -173,6 +255,8 @@ export interface StagingSpec {
   cast: readonly [leftCharacter: string, rightCharacter: string] | readonly [leftCharacter: string, midCharacter: string, rightCharacter: string];
   atlases: readonly string[];
   splitCall?: SplitCallConfig;
+  mood?: SceneMood;
+  props?: readonly ScenePropTag[];
   turns: Record<number, TurnDirection>;
 }
 

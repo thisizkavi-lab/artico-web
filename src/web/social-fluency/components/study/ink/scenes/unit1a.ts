@@ -607,9 +607,9 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
   'l80-conv-2': {
     id: 'l80-conv-2',
     blockId: 'l80-conv-2',
-    room: 'office',
+    room: 'campus_seat',
     cast: ['hannah', 'kenji'],
-    atlases: ['ted-office', 'ted-hannah-seat', 'ted-kenji-seat', 'ted-work-props'],
+    atlases: ['ted-campus', 'ted-hannah-seat', 'ted-kenji-seat', 'ted-work-props'],
     turns: {
       1: {
         shot: 'wide',
@@ -693,6 +693,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     room: 'coffee',
     cast: ['kenji', 'hannah'],
     atlases: ['ted-nook', 'ted-kenji-seat', 'ted-hannah-seat', 'ted-props'],
+    props: ['table_phone_center'],
     turns: {
       1: {
         shot: 'wide',
@@ -817,6 +818,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     room: 'coffee',
     cast: ['sam', 'raju'],
     atlases: ['ted-nook', 'ted-sam-seat', 'ted-raju-seat', 'ted-props'],
+    props: ['table_phone_center'],
     turns: {
       1: {
         shot: 'wide',
@@ -1031,6 +1033,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     room: 'cafe',
     cast: ['hannah', 'asha'],
     atlases: ['ted-cafe', 'ted-hannah-stand', 'ted-asha-stand'],
+    props: ['walk_pastry_coldbrew'],
     turns: {
       1: {
         shot: 'wide',
@@ -1358,6 +1361,7 @@ export const UNIT1A_STAGINGS: Record<string, StagingSpec> = {
     room: 'cafe_mixed',
     cast: ['maya', 'wei'],
     atlases: ['ted-nook', 'ted-asha-seat', 'ted-wei-stand', 'ted-props'],
+    props: ['cafe_chairs_outlet'],
     turns: {
       1: {
         shot: 'wide',

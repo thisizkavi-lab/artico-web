@@ -41,9 +41,10 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
   'l42-conv-2': {
     id: 'l42-conv-2',
     blockId: 'l42-conv-2',
-    room: 'cafe',
+    room: 'street',
     cast: ['jisoo', 'crew member'],
-    atlases: ['ted-cafe', 'ted-jisoo-stand', 'ted-staff-stand'],
+    atlases: ['ted-street', 'ted-jisoo-stand', 'ted-staff-stand'],
+    props: ['drive_thru_speaker'],
     turns: {
       1: {
         shot: 'wide',
@@ -85,6 +86,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['counter staff', 'mei'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-mei-stand'],
+    props: ['bowl_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -121,6 +123,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['cashier', 'mei'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-mei-stand'],
+    props: ['takeout_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -308,6 +311,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'bistro_server_l',
     cast: ['server', 'raju'],
     atlases: ['ted-diner', 'ted-props', 'ted-staff-stand', 'ted-raju-seat'],
+    props: ['table_bistro_steak'],
     turns: {
       1: {
         shot: 'wide',
@@ -343,6 +347,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'bistro_server_l',
     cast: ['server', 'raju'],
     atlases: ['ted-diner', 'ted-props', 'ted-staff-stand', 'ted-raju-seat'],
+    props: ['table_bistro_check'],
     turns: {
       1: {
         shot: 'wide',
@@ -521,6 +526,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['cashier', 'wei'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-wei-stand'],
+    props: ['retail_checkout_bags'],
     turns: {
       1: {
         shot: 'wide',
@@ -556,6 +562,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['attendant', 'minho'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-minho-stand'],
+    props: ['clothes_rack_shoes'],
     turns: {
       1: {
         shot: 'wide',
@@ -593,6 +600,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['associate', 'minho'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-minho-stand'],
+    props: ['clothes_rack_shoes'],
     turns: {
       1: {
         shot: 'wide',
@@ -630,6 +638,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'store',
     cast: ['cashier', 'momo'],
     atlases: ['ted-store', 'ted-staff-stand', 'ted-momo-stand'],
+    props: ['retail_return_sweater'],
     turns: {
       1: {
         shot: 'wide',
@@ -668,6 +677,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['clerk', 'momo'],
     atlases: ['ted-desk-lobby', 'ted-agent-stand', 'ted-momo-stand'],
+    props: ['ups_return_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -705,6 +715,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'salon_mixed_l',
     cast: ['stylist', 'rohan'],
     atlases: ['ted-salon', 'ted-staff-stand', 'ted-rohan-seat'],
+    props: ['phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -740,6 +751,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'salon_mixed_r',
     cast: ['rohan', 'barber'],
     atlases: ['ted-salon', 'ted-rohan-seat', 'ted-staff-stand'],
+    props: ['hand_mirror_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -777,6 +789,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'street',
     cast: ['vendor', 'jisoo'],
     atlases: ['ted-street', 'ted-staff-stand', 'ted-jisoo-stand'],
+    props: ['market_craft_booth', 'phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -814,6 +827,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'diner',
     cast: ['emma', 'jisoo'],
     atlases: ['ted-diner', 'ted-props', 'ted-emma-seat', 'ted-jisoo'],
+    props: ['table_taco_check'],
     turns: {
       1: {
         shot: 'wide',
@@ -932,6 +946,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'cafe',
     cast: ['manager', 'asha'],
     atlases: ['ted-cafe', 'ted-pair', 'ted-asha-stand'],
+    props: ['phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1082,6 +1097,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['manager', 'raju'],
     atlases: ['ted-desk-lobby', 'ted-pair', 'ted-raju-stand'],
+    props: ['movein_keys_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -1119,6 +1135,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['tech', 'raju'],
     atlases: ['ted-apartment', 'ted-agent-stand', 'ted-raju-stand'],
+    props: ['moving_boxes_router', 'phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1270,6 +1287,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['sabina', 'manager'],
     atlases: ['ted-apartment', 'ted-sabina-stand', 'ted-pair'],
+    props: ['forwarding_note'],
     turns: {
       1: {
         shot: 'wide',
@@ -1457,6 +1475,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'street_evening',
     cast: ['driver', 'momo'],
     atlases: ['ted-street', 'ted-agent-stand', 'ted-momo-stand'],
+    props: ['uber_suitcase_trunk', 'phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1492,6 +1511,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'street_evening',
     cast: ['driver', 'momo'],
     atlases: ['ted-street', 'ted-agent-stand', 'ted-momo-stand'],
+    props: ['car_interior'],
     turns: {
       1: {
         shot: 'wide',
@@ -1603,6 +1623,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'transit',
     cast: ['agent', 'jisoo'],
     atlases: ['ted-transit', 'ted-agent-stand', 'ted-jisoo-stand'],
+    props: ['airport_checkin_counter', 'luggage_suitcase', 'backpack_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1640,6 +1661,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'transit',
     cast: ['sam', 'jisoo'],
     atlases: ['ted-transit', 'ted-sam-stand', 'ted-jisoo-stand'],
+    props: ['overhead_bin', 'backpack_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1677,6 +1699,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'transit',
     cast: ['officer', 'mei'],
     atlases: ['ted-transit', 'ted-agent-stand', 'ted-mei-stand'],
+    props: ['airport_border_counter', 'carry_on_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1753,6 +1776,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['front desk', 'asha'],
     atlases: ['ted-desk-lobby', 'ted-agent-stand', 'ted-asha-stand'],
+    props: ['luggage_suitcase', 'movein_keys_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -1791,6 +1815,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'transit',
     cast: ['gate agent', 'sakura'],
     atlases: ['ted-transit', 'ted-agent-stand', 'ted-sakura', 'ted-sakura-extra'],
+    props: ['airport_gate_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -1829,6 +1854,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'transit',
     cast: ['clerk', 'sakura'],
     atlases: ['ted-transit', 'ted-agent-stand', 'ted-sakura', 'ted-sakura-extra'],
+    props: ['baggage_claim_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -1867,6 +1893,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'clinic',
     cast: ['pharmacist', 'raju'],
     atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-raju-stand'],
+    props: ['pharmacy_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -1905,6 +1932,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'clinic',
     cast: ['pharmacy tech', 'raju'],
     atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-raju-stand'],
+    props: ['pharmacy_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -2016,36 +2044,37 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
   'l70-conv-1': {
     id: 'l70-conv-1',
     blockId: 'l70-conv-1',
-    room: 'clinic',
+    room: 'clinic_mixed',
     cast: ['nurse', 'sabina'],
-    atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-sabina-stand'],
+    atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-sabina-seat'],
+    props: ['ankle_brace_clinic'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['clinician_stand_r_ask', 'sabina_stand_listen'],
+        base: ['clinician_stand_r_ask', 'sabina_seat_listen'],
         posesL: [[1.69, INF, 'clinician_stand_r_explain']],
         eyesL: [[0.57, 1.09, 'right'], [1.29, 1.42, 'blink']],
         eyesR: [[2.2, 2.33, 'blink']],
       },
       2: {
         shot: 'two',
-        base: ['clinician_stand_r_listen', 'sabina_stand_clarify'],
-        posesR: [[2.15, INF, 'sabina_stand_ask']],
+        base: ['clinician_stand_r_listen', 'sabina_seat_suggest'],
+        posesR: [[2.15, INF, 'sabina_seat_ask']],
         eyesL: [[1.62, 1.75, 'blink']],
         eyesR: [[0.59, 1.11, 'left'], [2.83, 2.96, 'blink']],
       },
       3: {
         shot: 'closeup',
-        base: ['clinician_stand_r_explain', 'sabina_stand_listen'],
+        base: ['clinician_stand_r_explain', 'sabina_seat_listen'],
         posesL: [[1.71, INF, 'clinician_stand_r_warm']],
         eyesL: [[0.67, 1.19, 'right'], [1.33, 1.46, 'blink']],
         eyesR: [[2.2, 2.33, 'blink']],
       },
       4: {
         shot: 'near',
-        base: ['clinician_stand_r_listen', 'sabina_stand_warm'],
+        base: ['clinician_stand_r_listen', 'sabina_seat_warm'],
         posesL: [[2.03, INF, 'clinician_stand_r_warm']],
-        posesR: [[2.03, INF, 'sabina_stand_clarify']],
+        posesR: [[2.03, INF, 'sabina_seat_suggest']],
         eyesL: [[1.55, 1.68, 'blink']],
         eyesR: [[0.63, 1.15, 'left'], [2.64, 2.77, 'blink']],
       },
@@ -2054,35 +2083,36 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
   'l70-conv-2': {
     id: 'l70-conv-2',
     blockId: 'l70-conv-2',
-    room: 'clinic',
+    room: 'clinic_mixed',
     cast: ['doctor', 'sabina'],
-    atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-sabina-stand'],
+    atlases: ['ted-clinic', 'ted-clinician-stand', 'ted-sabina-seat'],
+    props: ['ankle_brace_clinic'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['clinician_stand_r_listen', 'sabina_stand_clarify'],
+        base: ['clinician_stand_r_listen', 'sabina_seat_suggest'],
         eyesL: [[1.08, 1.21, 'blink']],
         eyesR: [[0.57, 1.09, 'left'], [1.8, 1.93, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['clinician_stand_r_ask', 'sabina_stand_listen'],
+        base: ['clinician_stand_r_ask', 'sabina_seat_listen'],
         posesL: [[2.39, INF, 'clinician_stand_r_explain']],
         eyesL: [[0.65, 1.17, 'right'], [1.81, 1.94, 'blink']],
         eyesR: [[3.14, 3.27, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['clinician_stand_r_listen', 'sabina_stand_ask'],
-        posesR: [[1.8, INF, 'sabina_stand_warm']],
+        base: ['clinician_stand_r_listen', 'sabina_seat_ask'],
+        posesR: [[1.8, INF, 'sabina_seat_warm']],
         eyesL: [[1.34, 1.47, 'blink']],
         eyesR: [[0.49, 1.01, 'left'], [2.38, 2.51, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['clinician_stand_r_warm', 'sabina_stand_listen'],
+        base: ['clinician_stand_r_warm', 'sabina_seat_listen'],
         posesL: [[1.74, INF, 'clinician_stand_r_ask']],
-        posesR: [[1.74, INF, 'sabina_stand_warm']],
+        posesR: [[1.74, INF, 'sabina_seat_warm']],
         eyesL: [[0.53, 1.05, 'right'], [1.31, 1.44, 'blink']],
         eyesR: [[2.29, 2.42, 'blink']],
       },
@@ -2094,6 +2124,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'clinic',
     cast: ['front desk', 'wei'],
     atlases: ['ted-clinic', 'ted-agent-stand', 'ted-wei-stand'],
+    props: ['clinic_insurance_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -2168,6 +2199,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['dmv clerk', 'minho'],
     atlases: ['ted-desk-lobby', 'ted-agent-stand', 'ted-minho-stand'],
+    props: ['dmv_docs_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -2206,6 +2238,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['coordinator', 'minho'],
     atlases: ['ted-desk-lobby', 'ted-agent-stand', 'ted-minho-stand'],
+    props: ['dmv_docs_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -2357,6 +2390,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'street',
     cast: ['emma', 'jisoo'],
     atlases: ['ted-street', 'ted-emma', 'ted-pair', 'ted-jisoo-stand'],
+    props: ['phone_left'],
     turns: {
       1: {
         shot: 'wide',
@@ -2395,6 +2429,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'street_evening',
     cast: ['driver', 'mei'],
     atlases: ['ted-street', 'ted-luke-stand', 'ted-mei-stand'],
+    props: ['insurance_photo_pair'],
     turns: {
       1: {
         shot: 'wide',
@@ -2433,6 +2468,7 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'cafe',
     cast: ['barista', 'mei'],
     atlases: ['ted-cafe', 'ted-staff-stand', 'ted-mei-stand'],
+    props: ['phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -2509,6 +2545,8 @@ export const UNIT2_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['hannah', 'asha'],
     atlases: ['ted-apartment', 'ted-hannah-stand', 'ted-asha-stand'],
+    mood: 'storm',
+    props: ['grab_shoes_radar'],
     turns: {
       1: {
         shot: 'wide',

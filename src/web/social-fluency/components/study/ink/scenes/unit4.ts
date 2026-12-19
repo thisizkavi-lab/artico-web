@@ -302,6 +302,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'kitchen',
     cast: ['emma', 'jisoo'],
     atlases: ['ted-kitchen', 'ted-emma', 'ted-pair', 'ted-jisoo-stand'],
+    props: ['kitchen_compost_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -410,9 +411,10 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
   'l110-conv-1': {
     id: 'l110-conv-1',
     blockId: 'l110-conv-1',
-    room: 'cafe',
+    room: 'street',
     cast: ['hannah', 'asha'],
-    atlases: ['ted-cafe', 'ted-hannah-stand', 'ted-asha-stand'],
+    atlases: ['ted-street', 'ted-hannah-stand', 'ted-asha-stand'],
+    props: ['car_interior', 'phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -450,6 +452,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'bookstore',
     cast: ['hannah', 'asha'],
     atlases: ['ted-bookstore', 'ted-hannah-stand', 'ted-asha-stand'],
+    props: ['walk_iced_pair'],
     turns: {
       1: {
         shot: 'wide',
@@ -522,6 +525,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment_table',
     cast: ['sam', 'raju'],
     atlases: ['ted-apartment', 'ted-props', 'ted-sam-seat', 'ted-raju-seat'],
+    props: ['living_couch', 'table_streaming_tablet'],
     turns: {
       1: {
         shot: 'wide',
@@ -595,6 +599,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'patio_table',
     cast: ['sabina', 'jake'],
     atlases: ['ted-patio', 'ted-props', 'ted-sabina-seat', 'ted-jake-seat'],
+    props: ['table_phone_center'],
     turns: {
       1: {
         shot: 'wide',
@@ -704,34 +709,35 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
   'l115-conv-2': {
     id: 'l115-conv-2',
     blockId: 'l115-conv-2',
-    room: 'apartment',
+    room: 'apartment_table',
     cast: ['wei', 'emma'],
-    atlases: ['ted-apartment', 'ted-wei-stand', 'ted-emma', 'ted-pair'],
+    atlases: ['ted-apartment', 'ted-wei', 'ted-emma-seat'],
+    props: ['living_couch', 'phone_left'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['wei_stand_r_ask', 'emma_stand_l_pocket'],
+        base: ['wei_seat_r_good_news', 'emma_seat_left_listen'],
         eyesL: [[0.61, 1.08, 'right'], [1.16, 1.29, 'blink']],
         eyesR: [[1.9, 2.03, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['wei_stand_r_listen', 'emma_stand_l_ask'],
-        posesR: [[2.88, INF, 'emma_stand_l_lean']],
+        base: ['wei_seat_r_listen', 'emma_seat_left_ask'],
+        posesR: [[2.88, INF, 'emma_seat_left_reassure']],
         eyesL: [[2.22, 2.35, 'blink']],
         eyesR: [[0.87, 1.39, 'left'], [3.72, 3.85, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['wei_stand_r_ask', 'emma_stand_l_pocket'],
-        posesL: [[2.2, INF, 'wei_stand_r_listen']],
+        base: ['wei_seat_r_good_news', 'emma_seat_left_listen'],
+        posesL: [[2.2, INF, 'wei_seat_r_listen']],
         eyesL: [[0.51, 1.03, 'right'], [1.64, 1.77, 'blink']],
         eyesR: [[2.93, 3.06, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['wei_stand_r_listen', 'emma_stand_l_wave'],
-        posesR: [[2.04, INF, 'emma_stand_l_ask']],
+        base: ['wei_seat_r_listen', 'emma_seat_left_reassure'],
+        posesR: [[2.04, INF, 'emma_seat_left_ask']],
         eyesL: [[1.55, 1.68, 'blink']],
         eyesR: [[0.61, 1.13, 'left'], [2.68, 2.81, 'blink']],
       },
@@ -855,6 +861,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'kitchen',
     cast: ['momo', 'ben'],
     atlases: ['ted-kitchen', 'ted-momo-stand', 'ted-jake-stand'],
+    props: ['grocery_chips_counter'],
     turns: {
       1: {
         shot: 'wide',
@@ -962,6 +969,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['emma', 'jisoo'],
     atlases: ['ted-apartment', 'ted-emma', 'ted-pair', 'ted-jisoo-stand'],
+    props: ['coffee_table_pasta_shelf'],
     turns: {
       1: {
         shot: 'wide',
@@ -1076,6 +1084,7 @@ export const UNIT4_STAGINGS: Record<string, StagingSpec> = {
     room: 'park',
     cast: ['mei', 'sam'],
     atlases: ['ted-park', 'ted-mei-stand', 'ted-sam-stand'],
+    mood: 'evening',
     turns: {
       1: {
         shot: 'wide',

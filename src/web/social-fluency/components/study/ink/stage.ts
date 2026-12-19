@@ -1,5 +1,12 @@
 import { actor, type Art, type ArtImage } from './cels';
-import { STAGINGS, type Beat, type CallSurface, type Room, type Shot, type SplitCallConfig, type SplitPanelConfig, type StagingId } from './direction';
+import { STAGINGS, type Beat, type CallSurface, type Room, type SceneMood, type ScenePropTag, type Shot, type SplitCallConfig, type SplitPanelConfig, type StagingId } from './direction';
+import {
+  paintBackgroundSceneProps,
+  paintForegroundSceneProps,
+  paintSceneMoodOverlay,
+  paintTabletopSceneProps,
+  type ScenePropContext,
+} from './sceneProps';
 
 const base = import.meta.env?.BASE_URL ?? '/';
 const ASSET_REV = '2';
@@ -176,6 +183,7 @@ export async function loadArt(room: Room): Promise<Art> {
     venue: 'l38-conv-1',
     store: 'l48-conv-1',
     clinic: 'l68-conv-1',
+    clinic_mixed: 'l70-conv-1',
     transit: 'l64-conv-1',
     salon: 'l52-conv-1',
     salon_mixed_l: 'l52-conv-1',
@@ -599,6 +607,8 @@ function paintSharedTable(
   rh: number,
   beat: Beat,
   step: number,
+  sceneProps?: readonly ScenePropTag[],
+  propCtx?: ScenePropContext,
 ) {
   const sheet = art['ted-props'];
   if (!sheet) return;
@@ -610,6 +620,13 @@ function paintSharedTable(
   drawProp768(g, sheet, 700, 306, 306, 341, dx, dy, tw, tableH);
 
   const surfaceY = dy + 42 * tk;
+  const tabletopCtx = propCtx
+    ? { ...propCtx, tableX, tableTopY: surfaceY + 11 * tk, tableW: tw }
+    : undefined;
+  const replacesDrinks = tabletopCtx
+    ? paintTabletopSceneProps(sceneProps, tabletopCtx)
+    : false;
+  if (replacesDrinks) return;
 
   if (room === 'lunch' || room === 'office' || room === 'coffee') {
     const ck = tk * 0.72;
@@ -911,6 +928,8 @@ export function paint(
   splitCall?: SplitCallConfig,
   turnNum = 1,
   cam?: CameraState,
+  sceneProps?: readonly ScenePropTag[],
+  sceneMood?: SceneMood,
 ): { left: number; mid?: number; right: number; top: number } {
   const lift = room === 'lift';
   const street = room === 'street' || room === 'street_evening';
@@ -926,6 +945,7 @@ export function paint(
   const venue = room === 'venue';
   const store = room === 'store';
   const clinic = room === 'clinic';
+  const clinicMixed = room === 'clinic_mixed';
   const transit = room === 'transit';
   const salon = room === 'salon';
   const deskLobby = room === 'desk_lobby';
@@ -1254,7 +1274,7 @@ export function paint(
                             ? art['ted-venue']!
                             : store
                               ? art['ted-store']!
-                              : clinic
+                              : clinic || clinicMixed
                                 ? art['ted-clinic']!
                                 : transit
                                   ? art['ted-transit']!
@@ -1307,6 +1327,7 @@ export function paint(
     const speakerPan = !narrow ? panSign * panStrength * w * 0.025 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
     drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, true);
+    paintSceneMoodOverlay(g, w, h, sceneMood);
 
     const lh = seatH * (room === 'lunch' ? 0.99 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : 0.98);
     const rh = seatH * (room === 'iced' ? 1.02 : wideWorkTable || room === 'dinner' || room === 'coffee' || room === 'diner' || room === 'apartment_table' || room === 'patio_table' ? 1.0 : room === 'grocery' ? 0.99 : 0.97);
@@ -1323,6 +1344,13 @@ export function paint(
     const ly = baseY;
     const ry = baseY;
     const tableX = center + (room === 'grocery' ? seatH * 0.025 : 0);
+
+    const propCtx: ScenePropContext = {
+      g, w, h, backX, backY, bgDrawW, bgDrawH,
+      lx, ly, lh, rx, ry, rh, center, baseY, size: seatH, tableX,
+      step, turnNum, leftSpeaking, narrow,
+    };
+    paintBackgroundSceneProps(sceneProps, propCtx);
 
     if (ly <= h - 6) {
       groundAnchor(g, lx + lh * 0.02, ly - 2, lh * 0.26);
@@ -1341,9 +1369,18 @@ export function paint(
 
     if (wideWorkTable) {
       paintWorkOrRamenTable(g, art, room, tableX, ly + seatH * 0.012, seatH, step);
-    } else {
-      paintSharedTable(g, art, room, tableX, ly + seatH * 0.012, seatH, lx, ly, lh, rx, ry, rh, beat, step);
+      const workTableH = seatH * (room === 'ramen' ? 0.445 : 0.475);
+      const workTableW = workTableH * (room === 'ramen' ? 396 / 264 : 407 / 281);
+      paintTabletopSceneProps(sceneProps, {
+        ...propCtx,
+        tableX,
+        tableTopY: ly + seatH * 0.012 - workTableH * 0.72,
+        tableW: workTableW,
+      });
+    } else if (!sceneProps?.includes('living_couch') || sceneProps.includes('table_streaming_tablet')) {
+      paintSharedTable(g, art, room, tableX, ly + seatH * 0.012, seatH, lx, ly, lh, rx, ry, rh, beat, step, sceneProps, propCtx);
     }
+    paintForegroundSceneProps(sceneProps, propCtx);
     paintScreenPaperGrain(g, w, h);
 
     void leftSpeaking;
@@ -1490,6 +1527,7 @@ export function paint(
     const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
     drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
+    paintSceneMoodOverlay(g, w, h, sceneMood);
 
     // Authentic asymmetric eye height: seated Maya ~0.82x vs full-height standing Wei ~0.99x!
     const lh = size * 0.82;
@@ -1500,6 +1538,13 @@ export function paint(
     const lx = center - half;
     const rx = center + half;
     const tableX = center - size * 0.04;
+
+    const propCtx: ScenePropContext = {
+      g, w, h, backX, backY, bgDrawW, bgDrawH,
+      lx, ly: baseY, lh, rx, ry: baseY, rh, center, baseY, size, tableX,
+      step, turnNum, leftSpeaking, narrow,
+    };
+    paintBackgroundSceneProps(sceneProps, propCtx);
 
     if (baseY <= h - 6) {
       groundAnchor(g, lx + lh * 0.02, baseY - 2, lh * 0.26);
@@ -1531,14 +1576,15 @@ export function paint(
       steam(g, cx + 3 * ck, cy - 85 * ck, ck * 0.9, step);
     }
     const headR = actor(g, art, beat.right, rx, baseY, rh, beat.eyesR, mouthR, boilR);
+    paintForegroundSceneProps(sceneProps, propCtx);
     paintScreenPaperGrain(g, w, h);
     void leftSpeaking;
     return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
   }
 
-  // Mixed Standing Server + Seated Diner Bistro Table, or Standing Stylist/Barber + Seated Client in Salon!
-  if (bistroServerL || bistroServerR || salonMixedL || salonMixedR) {
-    const standingLeft = bistroServerL || salonMixedL;
+  // Mixed Standing Server + Seated Diner Bistro Table, Standing Stylist + Seated Client, or Standing Clinician + Seated Patient!
+  if (bistroServerL || bistroServerR || salonMixedL || salonMixedR || clinicMixed) {
+    const standingLeft = bistroServerL || salonMixedL || clinicMixed;
     const hasTable = bistroServerL || bistroServerR;
     const narrow = w < 560;
     const wideSize = Math.min(full, w * (narrow ? 0.78 : 0.96));
@@ -1561,6 +1607,7 @@ export function paint(
     const speakerPan = !narrow ? panSign * panStrength * w * 0.024 : 0;
     const backX = (w - bgDrawW) * .5 + speakerPan * 0.35;
     drawCachedRoomPlate(g, plate, backX, backY, bgDrawW, bgDrawH, w, h, room, false);
+    paintSceneMoodOverlay(g, w, h, sceneMood);
 
     const lh = size * (standingLeft ? 0.99 : 0.82);
     const rh = size * (standingLeft ? 0.82 : 0.99);
@@ -1570,6 +1617,13 @@ export function paint(
     const lx = center - half;
     const rx = center + half;
     const tableX = center + (standingLeft ? size * 0.04 : -size * 0.04);
+
+    const propCtx: ScenePropContext = {
+      g, w, h, backX, backY, bgDrawW, bgDrawH,
+      lx, ly: baseY, lh, rx, ry: baseY, rh, center, baseY, size, tableX,
+      step, turnNum, leftSpeaking, narrow,
+    };
+    paintBackgroundSceneProps(sceneProps, propCtx);
 
     if (baseY <= h - 6) {
       groundAnchor(g, lx, baseY - 2, lh * (standingLeft ? 0.17 : 0.26));
@@ -1594,6 +1648,7 @@ export function paint(
         const gk = tk * 0.56;
         const gw = 69 * gk, gh = 106 * gk;
         drawProp768(g, sheet, 1202, 305, 69, 106, tableX + tw * 0.16 - gw * 0.5, dy + 54 * tk - gh, gw, gh);
+        paintTabletopSceneProps(sceneProps, { ...propCtx, tableX, tableTopY: dy + 54 * tk, tableW: tw });
       }
       headL = actor(g, art, beat.left, lx, baseY, lh, beat.eyesL, mouthL, boilL);
     } else {
@@ -1609,9 +1664,11 @@ export function paint(
         const gk = tk * 0.56;
         const gw = 69 * gk, gh = 106 * gk;
         drawProp768(g, sheet, 1202, 305, 69, 106, tableX - tw * 0.16 - gw * 0.5, dy + 54 * tk - gh, gw, gh);
+        paintTabletopSceneProps(sceneProps, { ...propCtx, tableX, tableTopY: dy + 54 * tk, tableW: tw });
       }
       headR = actor(g, art, beat.right, rx, baseY, rh, beat.eyesR, mouthR, boilR);
     }
+    paintForegroundSceneProps(sceneProps, propCtx);
     paintScreenPaperGrain(g, w, h);
     return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
   }
@@ -1653,6 +1710,7 @@ export function paint(
     paintLobbyDoorRain(g, backX, backY, bgDrawW, bgDrawH, step);
     tintPaperMood(g, w, h, room);
   }
+  paintSceneMoodOverlay(g, w, h, sceneMood);
   if (lift && beat.liftArriving) paintLiftArrivalGlow(g, backX, backY, bgDrawW, bgDrawH);
   if (room === 'cafe' || soloSeated) steam(g, backX + (1095 / 1672) * bgDrawW, backY + (412 / 941) * bgDrawH, 1.35 * (bgDrawH / 941), step);
   if (breakroom) steam(g, backX + 0.064 * bgDrawW, backY + 0.56 * bgDrawH, 1.05 * (bgDrawH / 941), step);
@@ -1715,6 +1773,13 @@ export function paint(
   else if (beat.right === 'turn' && lift) { rx = Math.min(w - size * .26, rx + size * .06); ry += size * .008; }
 
   const tableX = wide ? rx - size * .33 : stageCenter - size * .02;
+  const standPropCtx: ScenePropContext = {
+    g, w, h, backX, backY, bgDrawW, bgDrawH,
+    lx, ly, lh, rx, ry, rh, center: stageCenter, baseY, size, tableX,
+    step, turnNum, leftSpeaking, narrow,
+  };
+  paintBackgroundSceneProps(sceneProps, standPropCtx);
+
   if (ly <= h - 6) {
     groundAnchor(g, lx, ly - 2, size * .17);
     groundAnchor(g, rx - (soloSeated ? size * .04 : 0), ry - 2, size * (soloSeated ? .26 : .155));
@@ -1737,6 +1802,7 @@ export function paint(
     soloSideTable(g, art, tableX, ly + size * .012, size, beat.cupRightHeld, step);
     if (beat.cupRightHeld) steam(g, rx - rh * 0.135, ry - rh * 0.72, rh / 640, step);
   }
+  paintForegroundSceneProps(sceneProps, standPropCtx);
   paintScreenPaperGrain(g, w, h);
   return { left: headL / w * 100, right: headR / w * 100, top: safe / h * 100 };
 }

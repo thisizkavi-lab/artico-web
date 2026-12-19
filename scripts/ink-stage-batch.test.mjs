@@ -274,6 +274,13 @@ test('drawn-stage routing, cast uniqueness, cel coordinates, exposure sheets, an
     assert.equal(dir.evaluateStaging('l145-conv-2', 3, 1.2).left, 'sam_seat_realize');
     assert.equal(dir.evaluateStaging('l145-conv-2', 3, 3.8).left, 'sam_seat_reassure');
 
+    // Verify key visual-continuity fixes (chairs+outlet, seated clinic ankle, WFH video call, library review, lime paint wall)
+    assert.ok(dir.STAGINGS['l5-conv-1'].props?.includes('cafe_chairs_outlet'), 'l5-conv-1 must render reserved chair, open end chair, and wall outlet');
+    assert.equal(dir.STAGINGS['l16-conv-1'].room, 'video_split', 'l16-conv-1 WFH call must use video_split');
+    assert.equal(dir.STAGINGS['l70-conv-1'].room, 'clinic_mixed', 'l70-conv-1 twisted ankle patient must be seated in clinic_mixed');
+    assert.equal(dir.STAGINGS['l80-conv-2'].room, 'campus_seat', 'l80-conv-2 library study review must use campus_seat');
+    assert.ok(dir.STAGINGS['l143-conv-2'].props?.includes('neon_lime_wall_patch'), 'l143-conv-2 must render neon lime paint wall patch');
+
     // 5. Exercise 24fps sampling + full canvas paint() across all stagings on desktop & mobile viewports.
     const mockArt = {};
     for (const [name, dims] of Object.entries(atlasSizes)) {
@@ -325,7 +332,7 @@ test('drawn-stage routing, cast uniqueness, cel coordinates, exposure sheets, an
             assert.ok(celsMod.cels[beat.right], `unknown right pose ${beat.right} in ${stagingId}`);
             const m = dir.mouthAt(track, t, true);
             for (const [vw, vh] of [[960, 540], [358, 420]]) {
-              const layout = stageMod.paint(ctx, mockArt, vw, vh, spec.room, beat, idx % 2 === 0, m, beat.listenerViseme ?? 'sil', 1, 110, Math.floor(t * 8) % 3, m, spec.splitCall, turnNum);
+              const layout = stageMod.paint(ctx, mockArt, vw, vh, spec.room, beat, idx % 2 === 0, m, beat.listenerViseme ?? 'sil', 1, 110, Math.floor(t * 8) % 3, m, spec.splitCall, turnNum, undefined, spec.props, spec.mood);
               assert.ok(layout.left > 4 && layout.left < 96, `${stagingId} left head off-screen (${layout.left}%) at ${vw}x${vh}`);
               assert.ok(layout.right > 4 && layout.right < 96, `${stagingId} right head off-screen (${layout.right}%) at ${vw}x${vh}`);
               assert.ok(layout.left < layout.right, `${stagingId} actors crossed sides at ${vw}x${vh}`);

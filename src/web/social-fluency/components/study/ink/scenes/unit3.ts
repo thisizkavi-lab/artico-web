@@ -232,6 +232,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'campus',
     cast: ['proctor', 'wei'],
     atlases: ['ted-campus', 'ted-agent-stand', 'ted-wei-stand'],
+    props: ['exam_turnin_desk'],
     turns: {
       1: {
         shot: 'wide',
@@ -267,6 +268,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'campus_seat',
     cast: ['professor', 'wei'],
     atlases: ['ted-campus', 'ted-work-props', 'ted-senior-seat', 'ted-wei'],
+    props: ['table_blue_book_rubric'],
     turns: {
       1: {
         shot: 'wide',
@@ -861,6 +863,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'cafe',
     cast: ['customer', 'kenji'],
     atlases: ['ted-cafe', 'ted-luke-stand', 'ted-kenji-stand'],
+    props: ['pickup_counter_pos'],
     turns: {
       1: {
         shot: 'wide',
@@ -1154,6 +1157,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'office_stand',
     cast: ['rohan', 'jake'],
     atlases: ['ted-office', 'ted-rohan-stand', 'ted-jake-stand'],
+    props: ['q2_slides_screen'],
     turns: {
       1: {
         shot: 'wide',
@@ -1191,6 +1195,7 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
     room: 'office_stand',
     cast: ['rohan', 'client lead'],
     atlases: ['ted-office', 'ted-rohan-stand', 'ted-pair'],
+    props: ['q2_slides_screen'],
     turns: {
       1: {
         shot: 'wide',

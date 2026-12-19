@@ -8,6 +8,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['hannah', 'kenji'],
     atlases: ['ted-apartment', 'ted-hannah-stand', 'ted-kenji-stand'],
+    props: ['weekend_duffel'],
     turns: {
       1: {
         shot: 'wide',
@@ -116,6 +117,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment_table',
     cast: ['jake', 'sabina'],
     atlases: ['ted-apartment', 'ted-props', 'ted-jake-seat', 'ted-sabina-seat'],
+    props: ['table_hot_tea'],
     turns: {
       1: {
         shot: 'wide',
@@ -154,6 +156,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'party',
     cast: ['alex', 'wei'],
     atlases: ['ted-party', 'ted-luke-stand', 'ted-wei-stand'],
+    props: ['party_snack_table'],
     turns: {
       1: {
         shot: 'wide',
@@ -188,35 +191,36 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
   'l127-conv-1': {
     id: 'l127-conv-1',
     blockId: 'l127-conv-1',
-    room: 'apartment',
+    room: 'apartment_table',
     cast: ['sam', 'minho'],
-    atlases: ['ted-apartment', 'ted-sam-stand', 'ted-minho-stand'],
+    atlases: ['ted-apartment', 'ted-sam-seat', 'ted-minho-seat'],
+    props: ['living_couch'],
     turns: {
       1: {
         shot: 'wide',
-        base: ['sam_stand_r_ask', 'minho_stand_listen'],
-        posesL: [[2.0, INF, 'sam_stand_r_gesture']],
+        base: ['sam_seat_ask', 'minho_seat_listen'],
+        posesL: [[2.0, INF, 'sam_seat_realize']],
         eyesL: [[0.57, 1.09, 'right'], [1.51, 1.64, 'blink']],
         eyesR: [[2.62, 2.75, 'blink']],
       },
       2: {
         shot: 'closeup',
-        base: ['sam_stand_r_listen', 'minho_stand_not_huge'],
-        posesR: [[2.26, INF, 'minho_stand_enthuse']],
+        base: ['sam_seat_listen', 'minho_seat_ask'],
+        posesR: [[2.26, INF, 'minho_seat_enthuse']],
         eyesL: [[1.67, 1.8, 'blink']],
         eyesR: [[0.49, 1.01, 'left'], [3.02, 3.15, 'blink']],
       },
       3: {
         shot: 'near',
-        base: ['sam_stand_r_gesture', 'minho_stand_listen'],
+        base: ['sam_seat_realize', 'minho_seat_listen'],
         eyesL: [[1.1, 1.23, 'blink']],
         eyesR: [[1.75, 1.88, 'blink']],
       },
       4: {
         shot: 'two',
-        base: ['sam_stand_r_listen', 'minho_stand_easy'],
-        posesL: [[3.91, INF, 'sam_stand_r_warm']],
-        posesR: [[3.91, INF, 'minho_stand_not_huge']],
+        base: ['sam_seat_listen', 'minho_seat_warm'],
+        posesL: [[3.91, INF, 'sam_seat_reassure']],
+        posesR: [[3.91, INF, 'minho_seat_ask']],
         eyesL: [[2.85, 2.98, 'blink']],
         eyesR: [[0.53, 1.05, 'left'], [5.28, 5.41, 'blink']],
       },
@@ -303,6 +307,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'park',
     cast: ['leo', 'momo'],
     atlases: ['ted-park', 'ted-luke-stand', 'ted-momo-stand'],
+    props: ['walk_iced_pair'],
     turns: {
       1: {
         shot: 'wide',
@@ -378,6 +383,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'kitchen',
     cast: ['rohan', 'jake'],
     atlases: ['ted-kitchen', 'ted-rohan-stand', 'ted-jake-stand'],
+    props: ['moving_boxes_stack', 'takeout_dinner_bag'],
     turns: {
       1: {
         shot: 'wide',
@@ -488,6 +494,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'breakroom',
     cast: ['mei', 'sam'],
     atlases: ['ted-breakroom', 'ted-mei-stand', 'ted-sam-stand'],
+    props: ['breakroom_carafe'],
     turns: {
       1: {
         shot: 'wide',
@@ -674,6 +681,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'breakroom',
     cast: ['emma', 'sakura'],
     atlases: ['ted-breakroom', 'ted-emma', 'ted-pair', 'ted-sakura', 'ted-sakura-extra'],
+    props: ['stapler_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -712,6 +720,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment_table',
     cast: ['sam', 'raju'],
     atlases: ['ted-apartment', 'ted-props', 'ted-sam-seat', 'ted-raju-seat'],
+    props: ['table_hot_tea'],
     turns: {
       1: {
         shot: 'wide',
@@ -788,6 +797,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'street',
     cast: ['sabina', 'jake'],
     atlases: ['ted-street', 'ted-sabina-stand', 'ted-jake-stand'],
+    props: ['walk_hot_coffee_pair'],
     turns: {
       1: {
         shot: 'wide',
@@ -898,6 +908,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['wei', 'emma'],
     atlases: ['ted-apartment', 'ted-wei-stand', 'ted-emma', 'ted-pair'],
+    props: ['moving_boxes_stack'],
     turns: {
       1: {
         shot: 'wide',
@@ -1194,6 +1205,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'desk_lobby',
     cast: ['david', 'jisoo'],
     atlases: ['ted-desk-lobby', 'ted-pair', 'ted-jisoo-stand'],
+    props: ['phone_right'],
     turns: {
       1: {
         shot: 'wide',
@@ -1307,6 +1319,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'street',
     cast: ['sam', 'asha'],
     atlases: ['ted-street', 'ted-sam-stand', 'ted-asha-stand'],
+    props: ['paint_can_bag'],
     turns: {
       1: {
         shot: 'wide',
@@ -1345,6 +1358,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'apartment',
     cast: ['hannah', 'asha'],
     atlases: ['ted-apartment', 'ted-hannah-stand', 'ted-asha-stand'],
+    props: ['neon_lime_wall_patch'],
     turns: {
       1: {
         shot: 'wide',
@@ -1383,6 +1397,7 @@ export const UNIT5_STAGINGS: Record<string, StagingSpec> = {
     room: 'lobby_rain',
     cast: ['emma', 'sakura'],
     atlases: ['ted-lobby', 'ted-emma', 'ted-pair', 'ted-sakura', 'ted-sakura-extra'],
+    props: ['snapped_umbrella'],
     turns: {
       1: {
         shot: 'wide',

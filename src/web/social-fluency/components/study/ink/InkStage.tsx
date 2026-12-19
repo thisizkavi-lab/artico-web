@@ -216,6 +216,8 @@ export default function InkStage(props: Props) {
         const layout = paint(
           g!, fullArt, w, h, room, beat, left, mouthL, mouthR, steam, caption, boil, mouthM, spec.splitCall, turnNum,
           motion.matches ? undefined : cam,
+          spec.props,
+          spec.mood,
         );
         const key = [w, h, beat.shot, Math.round(layout.top), Math.round(layout.left), Math.round(layout.mid ?? -1), Math.round(layout.right), activeWho].join('/');
         if (anchors !== key) {

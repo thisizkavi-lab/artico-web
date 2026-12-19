@@ -16,6 +16,8 @@ export type {
   CallSurface,
   SplitPanelConfig,
   SplitCallConfig,
+  SceneMood,
+  ScenePropTag,
   StagingSpec,
 } from './types';
 export { INF } from './types';
@@ -135,6 +137,7 @@ export function acting(room: Room, turn: number, t: number, reduced = false): Be
     venue: 'l38-conv-1',
     store: 'l48-conv-1',
     clinic: 'l68-conv-1',
+    clinic_mixed: 'l70-conv-1',
     transit: 'l64-conv-1',
     salon: 'l52-conv-1',
     salon_mixed_l: 'l52-conv-1',

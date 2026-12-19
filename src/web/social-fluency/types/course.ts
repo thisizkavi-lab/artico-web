@@ -225,6 +225,8 @@ export interface ConversationTurn {
   spokenText: string;
   highlights?: string[];
   meaning?: LText;
+  /** Optional warm friend-voice annotation explaining why the speaker phrased this line that way */
+  nuance?: LText;
 }
 
 export interface EmailMessageItem {

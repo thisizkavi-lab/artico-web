@@ -214,12 +214,70 @@
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 .pia-player[data-cinema-caption] .pia-caption-replay:hover,
-.ip-page .ar-page .pia-caption-replay:hover {
+.ip-page .ar-page .pia-caption-replay:hover,
+.pia-player[data-cinema-caption] .pia-caption-nuance-btn.is-active,
+.ip-page .ar-page .pia-caption-nuance-btn.is-active {
   background: var(--pia-cinema-selected) !important;
   border-color: color-mix(in srgb, var(--pia-cinema-accent) 32%, var(--pia-cinema-line)) !important;
   color: var(--pia-cinema-accent) !important;
 }
 .pia-caption-replay svg { flex: none; }
+
+/* Subtle friend-voice nuance whisper below the subtitle controls */
+.pia-nuance-whisper {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+  max-width: 600px;
+  margin-top: 2px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--pia-cinema-hover);
+  border: 1px solid color-mix(in srgb, var(--pia-cinema-accent) 16%, var(--pia-cinema-line));
+  border-left: 3px solid color-mix(in srgb, var(--pia-cinema-accent) 62%, transparent);
+  color: var(--pia-cinema-secondary);
+  box-sizing: border-box;
+  text-align: left;
+  animation: piaNuanceFade 160ms ease-out;
+}
+@keyframes piaNuanceFade {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.pia-nuance-whisper-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  color: var(--pia-cinema-accent);
+  opacity: .88;
+}
+.pia-nuance-whisper-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.58;
+  color: var(--pia-cinema-secondary);
+  text-wrap: pretty;
+}
+.pia-nuance-whisper-text strong {
+  color: var(--pia-cinema-ink);
+  font-weight: 650;
+}
+
+.pia-transcript-nuance {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 430;
+  color: var(--pia-cinema-secondary);
+}
+.pia-transcript-nuance strong {
+  color: var(--pia-cinema-ink);
+  font-weight: 620;
+}
 
 .pia-caption-dock .pia-floating-stepper {
   position: static;

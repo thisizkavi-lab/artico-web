@@ -28,7 +28,7 @@ import './profile-dialog.css'
 const key = 'artico.preferences.v1'
 const themes = { paper: 'Paper', mist: 'Mist', sage: 'Sage', ink: 'Ink', sand: 'Sand', lilac: 'Lilac' }
 const voices = { female: 'Female', male: 'Male' }
-const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, focusMode: false, guideMode: false, voiceGender: 'female', onboardingDone: false }
+const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', learningRole: '', theme: 'paper', reduceMotion: false, focusMode: false, guideMode: false, sceneNuance: true, voiceGender: 'female', onboardingDone: false }
 
 const ACCOUNT_UI_COPY = {
   en: {
@@ -38,6 +38,8 @@ const ACCOUNT_UI_COPY = {
     focusModeHint: 'Study one card at a time with a blurred backdrop',
     guideMode: 'Guide mode',
     guideModeHint: 'Show the Guide button on Chapters 02–145',
+    sceneNuance: 'Scene nuance',
+    sceneNuanceHint: 'Show friendly notes on why native speakers phrase lines that way',
   },
   ja: {
     signIn: 'サインイン',
@@ -46,6 +48,8 @@ const ACCOUNT_UI_COPY = {
     focusModeHint: '周囲をぼかして1枚ずつ集中して学習',
     guideMode: 'ガイドモード',
     guideModeHint: '第2章以降でもガイドボタンを表示',
+    sceneNuance: 'シーンのニュアンス解説',
+    sceneNuanceHint: 'なぜネイティブがその言い回しを選んだかを会話ごとに表示',
   },
   ne: {
     signIn: 'साइन इन',
@@ -54,6 +58,8 @@ const ACCOUNT_UI_COPY = {
     focusModeHint: 'वरिपरि धमिलो पारेर एकपटकमा एउटा कार्ड पढ्नुहोस्',
     guideMode: 'गाइड मोड',
     guideModeHint: 'अध्याय ०२–१४५ मा पनि गाइड बटन देखाउनुहोस्',
+    sceneNuance: 'संवादको भावार्थ',
+    sceneNuanceHint: 'वक्ताले किन त्यो अभिव्यक्ति छाने भन्ने सहज टिपोट देखाउनुहोस्',
   },
   zh: {
     signIn: '登录',
@@ -62,6 +68,8 @@ const ACCOUNT_UI_COPY = {
     focusModeHint: '虚化周围界面，逐张卡片沉浸学习',
     guideMode: '引导模式',
     guideModeHint: '在第 2–145 章中也显示引导按钮',
+    sceneNuance: '对话语气解读',
+    sceneNuanceHint: '在场景对话中显示地道用法与潜台词小贴士',
   },
   ko: {
     signIn: '로그인',
@@ -70,6 +78,8 @@ const ACCOUNT_UI_COPY = {
     focusModeHint: '주변을 흐리게 하고 한 번에 한 카드씩 학습',
     guideMode: '가이드 모드',
     guideModeHint: '2~145장에서도 가이드 버튼 표시',
+    sceneNuance: '대화 뉘앙스 해설',
+    sceneNuanceHint: '원어민이 왜 그렇게 표현했는지 친근한 팁으로 표시',
   },
 }
 
@@ -89,6 +99,33 @@ export function readFocusModePreference() {
   } catch {
     return false
   }
+}
+
+export function readSceneNuancePreference() {
+  try {
+    const saved = JSON.parse(learnerStorage(window.localStorage).getItem(key))
+    return saved?.sceneNuance !== false
+  } catch {
+    return true
+  }
+}
+
+export function writeSceneNuancePreference(enabled) {
+  const nextVal = Boolean(enabled)
+  let next = { ...readPreferences(), sceneNuance: nextVal }
+  let saved = false
+  try {
+    learnerStorage(window.localStorage).setItem(key, JSON.stringify(next))
+    saved = true
+  } catch {
+    // Keep preference in memory for this visit
+  }
+  try {
+    window.dispatchEvent(new CustomEvent('artico:preferences-change', { detail: { ...next, persistent: saved } }))
+  } catch {
+    // Ignore SSR
+  }
+  return nextVal
 }
 
 const PHOTO_UI_COPY = {
@@ -188,6 +225,7 @@ function readPreferences() {
       reduceMotion: saved?.reduceMotion === true,
       focusMode: saved?.focusMode === true,
       guideMode: saved?.guideMode === true,
+      sceneNuance: saved?.sceneNuance !== false,
       voiceGender: getLearnerVoiceGender(),
       onboardingDone: saved?.onboardingDone === true,
     }
@@ -581,7 +619,7 @@ function Profile({ preferences, orientationAnswers, onClose }) {
   )
 }
 
-function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false, voiceGender = 'female', change }) {
+function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false, sceneNuance = true, voiceGender = 'female', change }) {
   const { t, activeLanguage } = useLanguage()
   const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
   return (
@@ -617,6 +655,14 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <div className="ap-switch-copy">
           <strong>{accountCopy.focusMode}</strong>
           <small>{accountCopy.focusModeHint}</small>
+        </div>
+        <span aria-hidden="true" />
+      </button>
+      <button className="ap-motion ap-guide-switch" type="button" role="switch" aria-checked={sceneNuance}
+        onClick={() => change({ sceneNuance: !sceneNuance })}>
+        <div className="ap-switch-copy">
+          <strong>{accountCopy.sceneNuance}</strong>
+          <small>{accountCopy.sceneNuanceHint}</small>
         </div>
         <span aria-hidden="true" />
       </button>

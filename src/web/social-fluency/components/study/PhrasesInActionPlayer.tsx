@@ -41,6 +41,10 @@ import './phrases-in-action-player.css';
 import './conversation-captions.css';
 import { isTextMessageScene } from './stage3d/sceneMedium';
 import { conversationStageActors } from './conversationStageActors';
+import {
+  readSceneNuancePreference,
+  writeSceneNuancePreference,
+} from '../../../ProfileDialog';
 
 // Keep the dialogue and audio controls usable even if the stage chunk fails.
 const MissingStage = ({ onLoadError }: Stage3DWorldProps) => {
@@ -91,6 +95,54 @@ const captionLabels = {
   zh: ['重听这句', '上一句', '下一句', '对话句子', '完整对话', '场景图片未能加载。对话在下方。', '正在加载场景', '对话消息', '暂停', '继续', '音频无法播放。仍可阅读这句话。'],
   ko: ['다시 듣기', '이전 대사', '다음 대사', '대화 대사', '전체 대화', '장면 이미지를 불러오지 못했어요. 대사는 아래에 있습니다.', '장면 불러오는 중', '대화 메시지', '일시 정지', '계속 듣기', '소리를 재생하지 못했어요. 대사는 읽을 수 있습니다.'],
 } satisfies Record<SupportLang, readonly string[]>;
+
+const NUANCE_BUTTON_COPY: Record<
+  SupportLang,
+  { label: string; showTitle: string; hideTitle: string }
+> = {
+  en: {
+    label: 'Nuance',
+    showTitle: 'Show friendly nuance notes',
+    hideTitle: 'Hide nuance notes',
+  },
+  ja: {
+    label: 'ニュアンス',
+    showTitle: 'ニュアンス解説を表示',
+    hideTitle: 'ニュアンス解説を隠す',
+  },
+  ne: {
+    label: 'भावार्थ',
+    showTitle: 'भावार्थ टिपोट देखाउनुहोस्',
+    hideTitle: 'भावार्थ टिपोट लुकाउनुहोस्',
+  },
+  zh: {
+    label: '语气解读',
+    showTitle: '显示地道语气解读',
+    hideTitle: '隐藏语气解读',
+  },
+  ko: {
+    label: '뉘앙스',
+    showTitle: '뉘앙스 해설 보기',
+    hideTitle: '뉘앙스 해설 숨기기',
+  },
+};
+
+const NuanceSparkSvg: React.FC<{ size?: number }> = ({ size = 14 }) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.9"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M12 3.5c.8 4 2.5 5.7 6.5 6.5-4 .8-5.7 2.5-6.5 6.5-.8-4-2.5-5.7-6.5-6.5 4-.8 5.7-2.5 6.5-6.5Z" />
+    <path d="M18.5 15.5c.35 1.5 1 2.15 2.5 2.5-1.5.35-2.15 1-2.5 2.5-.35-1.5-1-2.15-2.5-2.5 1.5-.35 2.15-1 2.5-2.5Z" />
+  </svg>
+);
 
 const ReplayLineSvg: React.FC = () => (
   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -706,6 +758,33 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
     lang !== 'en' && activeTurn?.meaning
       ? resolveText(activeTurn.meaning, lang)
       : '';
+  const hasSceneNuance = useMemo(
+    () => turns.some((t) => Boolean(t.nuance && resolveText(t.nuance, lang).trim())),
+    [turns, lang]
+  );
+  const activeTurnNuance = activeTurn?.nuance
+    ? resolveText(activeTurn.nuance, lang).trim()
+    : '';
+  const [nuanceOpen, setNuanceOpen] = useState<boolean>(() => readSceneNuancePreference());
+
+  useEffect(() => {
+    const syncNuance = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ sceneNuance?: boolean }>).detail;
+      if (detail && typeof detail.sceneNuance === 'boolean') {
+        setNuanceOpen(detail.sceneNuance);
+      } else {
+        setNuanceOpen(readSceneNuancePreference());
+      }
+    };
+    window.addEventListener('artico:preferences-change', syncNuance);
+    window.addEventListener('storage', syncNuance);
+    return () => {
+      window.removeEventListener('artico:preferences-change', syncNuance);
+      window.removeEventListener('storage', syncNuance);
+    };
+  }, []);
+
+  const nuanceCopy = NUANCE_BUTTON_COPY[lang] ?? NUANCE_BUTTON_COPY.en;
 
   const getActorPose = (actor: { who: string }): CharacterPose => {
     const isCurrentSpeaker = activeTurn?.who === actor.who;
@@ -819,6 +898,8 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       aria-label={messages ? messagesLabel : undefined}>
       {turns.map((turn, index) => {
         const current = turn === activeTurn;
+        const turnNuance =
+          nuanceOpen && turn.nuance ? resolveText(turn.nuance, lang).trim() : '';
         return (
           <button key={turn.id} type="button" className="pia-dialogue-turn"
             {...warm(turn.id, turn.spokenText)}
@@ -826,8 +907,13 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
             aria-current={current ? 'true' : undefined}
             onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}>
             <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
-            <span className="pia-bubble-lines" lang="en">
-              <span>{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
+            <span className="pia-bubble-lines">
+              <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
+              {turnNuance && (
+                <span className="pia-transcript-nuance" lang={lang}>
+                  {renderRichInline(turnNuance)}
+                </span>
+              )}
             </span>
             <PlayOrSpeakerSvg />
           </button>
@@ -1045,8 +1131,42 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               <ReplayLineSvg />
               <span className="pia-caption-replay-copy">{replayLabel}</span>
             </button>
+            {hasSceneNuance && (
+              <button
+                type="button"
+                className={`pia-caption-replay pia-caption-nuance-btn${nuanceOpen ? ' is-active' : ''}`}
+                id={`${captionId}-nuance`}
+                lang={lang}
+                aria-pressed={nuanceOpen}
+                aria-label={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
+                title={nuanceOpen ? nuanceCopy.hideTitle : nuanceCopy.showTitle}
+                onClick={() => {
+                  const next = !nuanceOpen;
+                  setNuanceOpen(next);
+                  writeSceneNuancePreference(next);
+                }}
+              >
+                <NuanceSparkSvg size={14} />
+                <span className="pia-caption-nuance-copy">{nuanceCopy.label}</span>
+              </button>
+            )}
             {lineStepper}
           </div>
+          {nuanceOpen && activeTurnNuance && (
+            <aside
+              key={activeTurn.id}
+              className="pia-nuance-whisper"
+              aria-live="polite"
+              lang={lang}
+            >
+              <span className="pia-nuance-whisper-icon" aria-hidden="true">
+                <NuanceSparkSvg size={14} />
+              </span>
+              <p className="pia-nuance-whisper-text">
+                {renderRichInline(activeTurnNuance)}
+              </p>
+            </aside>
+          )}
         </div>
       )}
 

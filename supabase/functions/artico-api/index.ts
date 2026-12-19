@@ -824,8 +824,32 @@ Deno.serve(async (req: Request) => {
         const num = Number(sfLessonMatch[1]);
         if (num < 2 || num > 145) return json(404, { error: "invalid_lesson" });
         if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
-        const lesson = await downloadPrivateJson(`sf/lessons/lesson-${num}.json`);
+        const [lesson, nuanceRes] = await Promise.all([
+          downloadPrivateJson<Record<string, unknown>>(`sf/lessons/lesson-${num}.json`),
+          admin
+            .from("lesson_turn_nuance")
+            .select("turn_id, nuance")
+            .eq("lesson_number", num),
+        ]);
         if (!lesson) return json(404, { error: "lesson_not_found" });
+        if (!nuanceRes.error && Array.isArray(nuanceRes.data) && nuanceRes.data.length > 0) {
+          const nuanceByTurn = new Map<string, unknown>();
+          for (const row of nuanceRes.data as Array<{ turn_id: string; nuance: unknown }>) {
+            nuanceByTurn.set(row.turn_id, row.nuance);
+          }
+          const sections = Array.isArray(lesson.sections) ? lesson.sections : [];
+          for (const sec of sections as Array<{ blocks?: Array<{ kind?: string; turns?: Array<{ id?: string; nuance?: unknown }> }> }>) {
+            for (const blk of sec.blocks ?? []) {
+              if (blk.kind === "conversation" && Array.isArray(blk.turns)) {
+                for (const turn of blk.turns) {
+                  if (turn.id && nuanceByTurn.has(turn.id)) {
+                    turn.nuance = nuanceByTurn.get(turn.id);
+                  }
+                }
+              }
+            }
+          }
+        }
         return json(200, lesson);
       }
 

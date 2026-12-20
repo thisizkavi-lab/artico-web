@@ -1,5 +1,4 @@
 import React from 'react'
-import Feelings19Context from './Feelings19Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -682,10 +681,13 @@ export const LESSON_VECTORS = {
       <path d="M 96 79 Q 103 73 110 79 M 118 79 Q 125 73 132 79" fill="none" stroke={INK} strokeWidth="2.5" strokeLinecap="round" />
       <path d="M 101 93 Q 114 102 127 93" fill="none" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
 
-      {/* Thumbs-up hand */}
+      {/* Connected arm + crisp thumbs-up hand */}
       <g className="vv-box vv-anim-float">
-        <rect x="156" y="114" width="18" height="20" rx="7" fill={SKIN_C} {...ST} />
-        <rect x="159" y="101" width="9" height="16" rx="4.5" fill={SKIN_C} {...ST} />
+        <path d="M 146 154 Q 160 146 165 130" fill="none" stroke="#1d4ed8" strokeWidth="11" strokeLinecap="round" />
+        <rect x="157" y="114" width="18" height="19" rx="6.5" fill={SKIN_C} {...ST} />
+        <path d="M 161 116 L 163 102 C 164 98 171 99 170 104 L 168 116 Z" fill={SKIN_C} {...ST} />
+        <line x1="170" y1="120" x2="175" y2="120" stroke={INK} strokeWidth="1.4" strokeLinecap="round" />
+        <line x1="170" y1="126" x2="175" y2="126" stroke={INK} strokeWidth="1.4" strokeLinecap="round" />
       </g>
 
       {/* Completed result card with green checkmarks & gold seal */}
@@ -1028,39 +1030,40 @@ export const LESSON_VECTORS = {
   ),
 
   mad: () => (
-    <VocabSvgCanvas bg="#faf5ff">
-      <GroundShadow cx={152} cy={174} rx={86} ry={8} />
+    <VocabSvgCanvas bg="#fff1f2">
+      <GroundShadow cx={152} cy={174} rx={88} ry={8} />
 
-      {/* Chaotic lightning & cuckoo-whirl sparks */}
-      <polygon points="68,48 56,70 66,70 58,90 78,64 67,64" fill="#fbbf24" stroke="#b45309" strokeWidth="1.6" strokeLinejoin="round" className="vv-box vv-anim-twinkle" />
-      <polygon points="238,48 226,70 236,70 228,90 248,64 237,64" fill="#fbbf24" stroke="#b45309" strokeWidth="1.6" strokeLinejoin="round" className="vv-box vv-anim-twinkle-2" />
+      {/* Sharp anger sparks */}
+      <polygon points="72,46 61,68 71,68 64,86 82,62 72,62" fill="#fb923c" stroke="#c2410c" strokeWidth="1.6" strokeLinejoin="round" className="vv-box vv-anim-twinkle" />
+      <polygon points="234,46 223,68 233,68 226,86 244,62 234,62" fill="#fb923c" stroke="#c2410c" strokeWidth="1.6" strokeLinejoin="round" className="vv-box vv-anim-twinkle-2" />
 
-      <path d="M 92 174 C 98 138 120 130 152 130 C 184 130 206 138 212 174 Z" fill="#7c3aed" {...ST} />
+      {/* Torso + tense raised fists */}
+      <path d="M 90 174 C 96 138 118 130 152 130 C 186 130 208 138 214 174 Z" fill="#9f1239" {...ST} />
+      <path d="M 102 156 L 86 134 M 202 156 L 218 134" fill="none" stroke="#881337" strokeWidth="11" strokeLinecap="round" />
+      <rect x="76" y="122" width="18" height="17" rx="6" fill={SKIN_A} {...ST} />
+      <rect x="210" y="122" width="18" height="17" rx="6" fill={SKIN_A} {...ST} />
+
       <rect x="141" y="112" width="22" height="22" rx="7" fill={SKIN_A_SHADE} {...ST} />
 
-      {/* Wild frazzled zigzag hair + spiral eyes */}
+      {/* Flushed scowling head shaking with anger */}
       <g className="vv-box vv-anim-shiver">
-        <path
-          d="M 110 74 L 94 56 L 114 52 L 106 30 L 130 42 L 142 18 L 156 40 L 174 20 L 178 44 L 202 34 L 190 56 L 208 68 L 190 82 Z"
-          fill={HAIR_DARK}
-          {...ST}
-        />
+        <ellipse cx="118" cy="84" rx="6" ry="9.5" fill={SKIN_A_SHADE} {...ST} />
+        <ellipse cx="186" cy="84" rx="6" ry="9.5" fill={SKIN_A_SHADE} {...ST} />
         <ellipse cx="152" cy="84" rx="32" ry="35" fill={SKIN_A} {...ST} />
+        <HairCrown cx={152} cy="84" variant={3} fill={HAIR_DARK} />
 
-        {/* Left spiral eye */}
-        <circle cx="137" cy="82" r="9" fill="#ffffff" {...ST_THIN} />
-        <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '137px 82px' }}>
-          <path d="M 137 82 m 0 -1.5 a 2 2 0 1 1 -2 2 a 4 4 0 1 1 4 4 a 6 6 0 1 1 -6 -6" fill="none" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
-        </g>
+        {/* Hot flushed cheeks */}
+        <ellipse cx="131" cy="91" rx="7.5" ry="4.5" fill="#fb7185" opacity="0.55" />
+        <ellipse cx="173" cy="91" rx="7.5" ry="4.5" fill="#fb7185" opacity="0.55" />
 
-        {/* Right spiral eye */}
-        <circle cx="167" cy="82" r="9" fill="#ffffff" {...ST_THIN} />
-        <g className="vv-pivot vv-anim-spin-ccw" style={{ transformOrigin: '167px 82px' }}>
-          <path d="M 167 82 m 0 -1.5 a 2 2 0 1 1 -2 2 a 4 4 0 1 1 4 4 a 6 6 0 1 1 -6 -6" fill="none" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
-        </g>
+        {/* Sharp angry V-brows & glaring eyes */}
+        <path d="M 129 69 L 146 76 M 175 69 L 158 76" fill="none" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
+        <circle cx="138" cy="81" r="4" fill={INK} />
+        <circle cx="166" cy="81" r="4" fill={INK} />
 
-        {/* Unhinged wavy grin */}
-        <path d="M 132 100 Q 142 109 152 100 Q 162 92 172 102" fill="none" stroke={INK} strokeWidth="2.8" strokeLinecap="round" />
+        {/* Tight angry scowl */}
+        <path d="M 136 102 Q 152 91 168 102" fill="none" stroke={INK} strokeWidth="3" strokeLinecap="round" />
+        <AngerVein cx={180} cy={52} r={8} color="#ef4444" className="vv-anim-heartbeat" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1117,10 +1120,12 @@ export const LESSON_VECTORS = {
         <path d="M 104 98 Q 115 90 126 98" fill="none" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
       </g>
 
-      {/* Hand holding empty waffle cone */}
-      <path d="M 152 148 L 188 128" stroke="#3b82f6" strokeWidth="11" strokeLinecap="round" />
-      <polygon points="186,112 208,112 197,144" fill="#eab308" {...ST} />
-      <circle cx="192" cy="126" r="7" fill={SKIN_B} {...ST_THIN} />
+      {/* Connected arm + hand holding empty waffle cone */}
+      <path d="M 152 150 Q 172 144 188 128" fill="none" stroke="#3b82f6" strokeWidth="11" strokeLinecap="round" />
+      <polygon points="184,110 208,110 196,144" fill="#eab308" {...ST} />
+      <line x1="189" y1="118" x2="203" y2="118" stroke="#a16207" strokeWidth="1.4" />
+      <line x1="191" y1="126" x2="201" y2="126" stroke="#a16207" strokeWidth="1.4" />
+      <ellipse cx="192" cy="127" rx="8.5" ry="6.5" fill={SKIN_B} {...ST_THIN} />
 
       {/* Splat! Fallen strawberry ice-cream scoop melting on ground */}
       <ellipse cx="228" cy="166" rx="28" ry="8" fill="#fda4af" stroke="#e11d48" strokeWidth="1.8" />
@@ -1427,9 +1432,10 @@ export const LESSON_VECTORS = {
         <circle cx="132" cy="80" r="2.5" fill={INK} />
         <ellipse cx="120" cy="98" rx="7" ry="9" fill="#7f1d1d" {...ST_THIN} />
 
-        {/* Defensive raised palms */}
-        <rect x="156" y="96" width="14" height="22" rx="7" fill={SKIN_B} {...ST} />
-        <rect x="174" y="102" width="14" height="22" rx="7" fill={SKIN_B} {...ST} />
+        {/* Connected recoiling arms + defensive raised palms */}
+        <path d="M 144 146 L 160 116 M 158 152 L 178 122" fill="none" stroke="#0284c7" strokeWidth="10" strokeLinecap="round" />
+        <rect x="155" y="96" width="14" height="22" rx="7" fill={SKIN_B} {...ST} />
+        <rect x="172" y="102" width="14" height="22" rx="7" fill={SKIN_B} {...ST} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1600,13 +1606,19 @@ export const LESSON_VECTORS = {
       <path d="M 136 164 L 126 114" stroke="#0369a1" strokeWidth="11" strokeLinecap="round" />
       <circle cx="125" cy="110" r="8" fill={SKIN_C} {...ST} />
 
-      {/* Thought cloud containing storm cloud + fragile heart */}
+      {/* Thought bubble containing crisp plump storm cloud + '?' */}
       <circle cx="170" cy="72" r="4" fill="#ffffff" {...ST_THIN} />
       <circle cx="182" cy="62" r="6" fill="#ffffff" {...ST_THIN} />
       <g className="vv-box vv-anim-float">
-        <rect x="192" y="24" width="84" height="58" rx="22" fill="#ffffff" {...ST} />
-        <path d="M 210 56 C 210 46 222 42 230 48 C 238 40 254 42 256 54 L 210 54 Z" fill="#64748b" {...ST_THIN} />
-        <QuestionGlyph cx={234} cy={65} scale={0.72} color="#ef4444" />
+        <rect x="192" y="22" width="88" height="62" rx="22" fill="#ffffff" {...ST} />
+        <path
+          d="M 212 56 C 206 56 204 46 212 44 C 214 34 228 32 234 39 C 242 33 255 37 254 46 C 261 47 261 56 254 56 Z"
+          fill="#64748b"
+          {...ST_THIN}
+        />
+        <line x1="220" y1="61" x2="217" y2="69" stroke="#64748b" strokeWidth="2" strokeLinecap="round" />
+        <line x1="230" y1="61" x2="227" y2="69" stroke="#64748b" strokeWidth="2" strokeLinecap="round" />
+        <QuestionGlyph cx={249} cy={67} scale={0.78} color="#ef4444" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1790,7 +1802,8 @@ export const LESSON_VECTORS = {
       <path d="M 92 174 C 98 140 120 132 152 132 C 184 132 206 140 212 174 Z" fill="#14b8a6" {...ST} />
       <rect x="141" y="114" width="22" height="20" rx="7" fill={SKIN_C_SHADE} {...ST} />
 
-      {/* Open hands raised beside face */}
+      {/* Connected raised arms + open hands beside face */}
+      <path d="M 102 152 Q 88 134 88 112 M 202 152 Q 216 134 216 112" fill="none" stroke="#0d9488" strokeWidth="11" strokeLinecap="round" />
       <circle cx="88" cy="108" r="10" fill={SKIN_C} {...ST} />
       <circle cx="216" cy="108" r="10" fill={SKIN_C} {...ST} />
 
@@ -2120,10 +2133,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const kind of [
- 'moods','feelings','angry','mad','furious','depressed','lonely','sad','disappointed','scared',
- 'frightened','terrified','shocked','surprised','amazed','tired','exhausted',
-]) LESSON_VECTORS[kind]=()=> <Feelings19Context kind={kind}/>
 
 export default LESSON_VECTORS

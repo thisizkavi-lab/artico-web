@@ -229,8 +229,8 @@ export const LESSON_VECTORS = {
       {/* Highlighted triangular attic under pitched roof */}
       <polygon points="34,130 152,18 270,130" fill="#fef3c7" {...ST} />
       {/* Thick roof rafters */}
-      <polyline points="28,132 152,14 276,132" stroke="#85532c" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
-      <polyline points="28,132 152,14 276,132" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <polyline points="28,132 152,14 276,132" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <polyline points="28,132 152,14 276,132" stroke="#85532c" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       <line x1="34" y1="130" x2="270" y2="130" stroke="#85532c" strokeWidth="6" />
       <line x1="34" y1="130" x2="270" y2="130" {...ST} />
 
@@ -1021,8 +1021,8 @@ export const LESSON_VECTORS = {
       })}
       <rect x="66" y="102" width="7" height="40" rx="2" fill="#85532c" {...ST_THIN} />
       <rect x="226" y="14" width="7" height="34" rx="2" fill="#85532c" {...ST_THIN} />
-      <line x1="68" y1="106" x2="230" y2="18" stroke="#85532c" strokeWidth="5.5" strokeLinecap="round" />
-      <line x1="68" y1="106" x2="230" y2="18" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
+      <line x1="68" y1="106" x2="230" y2="18" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="68" y1="106" x2="230" y2="18" stroke="#85532c" strokeWidth="5" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1578,8 +1578,8 @@ export const LESSON_VECTORS = {
       {/* Sculpted outer porcelain basin */}
       <path d="M 74 96 Q 78 152 114 156 L 198 156 Q 234 152 238 96 Q 156 112 74 96 Z" fill="#ffffff" {...ST} />
       {/* Rolled rim highlight */}
-      <path d="M 72 95 Q 156 111 240 95" stroke="#ffffff" strokeWidth="5" strokeLinecap="round" />
-      <path d="M 72 95 Q 156 111 240 95" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+      <path d="M 72 95 Q 156 111 240 95" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" fill="none" />
+      <path d="M 72 95 Q 156 111 240 95" stroke="#ffffff" strokeWidth="5" strokeLinecap="round" fill="none" />
 
       {/* Ornate gold/brass claw feet */}
       <path d="M 108 154 Q 104 166 96 166" stroke="#d97706" strokeWidth="5" strokeLinecap="round" fill="none" />

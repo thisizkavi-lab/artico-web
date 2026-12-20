@@ -1,5 +1,4 @@
 import React from 'react'
-import {Health68Context,health68Terms} from './Health68Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -118,17 +117,19 @@ export const LESSON_VECTORS = {
         <circle cx="108" cy="116" r="19" fill="#fb7185" opacity="0.38" />
       </g>
       <PainPulseRings cx={108} cy={116} r={18} color="#e11d48" soft="#fecdd3" />
-      {/* Opposite arm reaching across chest to hold the aching shoulder */}
+      {/* Opposite arm reaching across chest to hold the aching shoulder (INK outline FIRST) */}
       <path
         d="M 212 146 C 188 150 150 142 122 124"
-        stroke="#93c5fd"
-        strokeWidth="16"
+        fill="none"
+        stroke={INK}
+        strokeWidth="20.4"
         strokeLinecap="round"
       />
       <path
         d="M 212 146 C 188 150 150 142 122 124"
-        stroke={INK}
-        strokeWidth="2.4"
+        fill="none"
+        stroke="#93c5fd"
+        strokeWidth="15.8"
         strokeLinecap="round"
       />
       <ellipse cx="116" cy="120" rx="11" ry="8" transform="rotate(-24 116 120)" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
@@ -146,17 +147,19 @@ export const LESSON_VECTORS = {
         <LightningSpike x={92} y={98} rotate={-88} scale={0.9} />
       </g>
 
-      {/* Legs standing slightly bent */}
+      {/* Legs standing slightly bent (INK outline FIRST) */}
       <path
         d="M 134 116 L 128 164 M 152 116 L 164 164"
-        stroke="#334155"
-        strokeWidth="16"
+        fill="none"
+        stroke={INK}
+        strokeWidth="20.4"
         strokeLinecap="round"
       />
       <path
         d="M 134 116 L 128 164 M 152 116 L 164 164"
-        stroke={INK}
-        strokeWidth="2.4"
+        fill="none"
+        stroke="#334155"
+        strokeWidth="15.8"
         strokeLinecap="round"
       />
       <rect x="118" y="160" width="22" height="9" rx="4.5" fill="#1e293b" stroke={INK} strokeWidth="2" />
@@ -189,9 +192,9 @@ export const LESSON_VECTORS = {
       <path d="M 208 62 L 214 65 L 208 68" stroke={INK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
       <SweatDrop cx={224} cy={50} scale={0.75} />
 
-      {/* Hand pressed firmly on aching lower back */}
-      <path d="M 174 78 L 150 96 L 128 94" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 174 78 L 150 96 L 128 94" stroke={INK} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      {/* Hand pressed firmly on aching lower back (INK outline FIRST) */}
+      <path d="M 174 78 L 150 96 L 128 94" fill="none" stroke={INK} strokeWidth="14.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 174 78 L 150 96 L 128 94" fill="none" stroke="#fbd3b4" strokeWidth="9.8" strokeLinecap="round" strokeLinejoin="round" />
       <circle cx="126" cy="94" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
     </VocabSvgCanvas>
   ),
@@ -219,9 +222,9 @@ export const LESSON_VECTORS = {
       <path d="M 134 58 L 142 62 L 134 66" stroke={INK} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
       <ellipse cx="147" cy="76" rx="6" ry="8" fill="#991b1b" stroke={INK} strokeWidth="2" />
 
-      {/* Raised fist near mouth */}
-      <path d="M 142 136 L 166 96" stroke="#0284c7" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 142 136 L 166 96" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Raised fist near mouth (INK outline FIRST) */}
+      <path d="M 142 136 L 166 96" fill="none" stroke={INK} strokeWidth="17.4" strokeLinecap="round" />
+      <path d="M 142 136 L 166 96" fill="none" stroke="#0284c7" strokeWidth="12.8" strokeLinecap="round" />
       <circle cx="168" cy="92" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
 
       {/* Animated cough sound/air waves & droplets */}
@@ -293,9 +296,9 @@ export const LESSON_VECTORS = {
       <path d="M 134 84 L 143 89 L 134 94 M 170 84 L 161 89 L 170 94" stroke={INK} strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M 142 106 Q 147 102 152 106 T 162 106" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
 
-      {/* Both hands pressing both temples */}
-      <path d="M 94 164 L 106 94 M 210 164 L 198 94" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 94 164 L 106 94 M 210 164 L 198 94" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Both hands pressing both temples (INK outline FIRST) */}
+      <path d="M 94 164 L 106 94 M 210 164 L 198 94" fill="none" stroke={INK} strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 94 164 L 106 94 M 210 164 L 198 94" fill="none" stroke="#fbd3b4" strokeWidth="11.8" strokeLinecap="round" />
       <circle cx="112" cy="88" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       <circle cx="192" cy="88" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
     </VocabSvgCanvas>
@@ -320,18 +323,20 @@ export const LESSON_VECTORS = {
         />
       </g>
 
-      {/* Recoiling bent leg & knee with glowing red hurt bump */}
+      {/* Recoiling bent leg & knee with glowing red hurt bump (INK outline FIRST) */}
       <path
         d="M 232 42 L 160 100 L 214 158"
-        stroke="#fbd3b4"
-        strokeWidth="26"
+        fill="none"
+        stroke={INK}
+        strokeWidth="30.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 232 42 L 160 100 L 214 158"
-        stroke={INK}
-        strokeWidth="2.6"
+        fill="none"
+        stroke="#fbd3b4"
+        strokeWidth="25.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -401,26 +406,32 @@ export const LESSON_VECTORS = {
       {/* Irritated wavy itch squiggles rising */}
       <path d="M 104 94 Q 108 86 102 78 M 202 94 Q 208 86 200 78" stroke="#ef4444" strokeWidth="2.2" strokeLinecap="round" />
 
-      {/* Scratching hand & curved fingernails animated back and forth */}
+      {/* Scratching hand & sleeve entering cleanly from top-right edge */}
       <g className="vv-box vv-anim-shiver">
+        {/* Sleeve reaching from top-right edge */}
+        <path d="M 310 -4 L 224 44" fill="none" stroke={INK} strokeWidth="24" strokeLinecap="round" />
+        <path d="M 310 -4 L 224 44" fill="none" stroke="#3b82f6" strokeWidth="19" strokeLinecap="round" />
+        {/* Wrist & palm */}
+        <path d="M 224 44 L 182 68" fill="none" stroke={INK} strokeWidth="18.5" strokeLinecap="round" />
+        <path d="M 224 44 L 182 68" fill="none" stroke="#fbd3b4" strokeWidth="13.8" strokeLinecap="round" />
+        <ellipse cx="168" cy="74" rx="22" ry="11" transform="rotate(-12 168 74)" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
+        {/* Curved scratching fingers (INK outline FIRST) */}
         <path
-          d="M 226 36 L 178 68 C 160 66 144 74 138 92 L 144 106 M 152 84 L 154 108 M 166 84 L 166 108 M 180 86 L 178 106"
-          fill="none"
-          stroke="#fbd3b4"
-          strokeWidth="10"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M 226 36 L 178 68 C 160 66 144 74 138 92 L 144 106 M 152 84 L 154 108 M 166 84 L 166 108 M 180 86 L 178 106"
+          d="M 146 76 Q 138 88 144 104 M 158 78 Q 152 92 156 108 M 170 79 Q 166 93 168 108 M 181 79 Q 180 92 179 105"
           fill="none"
           stroke={INK}
-          strokeWidth="2.3"
+          strokeWidth="10.4"
           strokeLinecap="round"
-          strokeLinejoin="round"
+        />
+        <path
+          d="M 146 76 Q 138 88 144 104 M 158 78 Q 152 92 156 108 M 170 79 Q 166 93 168 108 M 181 79 Q 180 92 179 105"
+          fill="none"
+          stroke="#fbd3b4"
+          strokeWidth="6.2"
+          strokeLinecap="round"
         />
         {/* Red scratch motion lines */}
-        <path d="M 130 100 Q 156 94 190 100 M 134 106 Q 158 101 186 106" stroke="#ef4444" strokeWidth="2" strokeLinecap="round" strokeDasharray="5 4" />
+        <path d="M 130 102 Q 156 96 190 102 M 134 108 Q 158 103 186 108" stroke="#ef4444" strokeWidth="2" strokeLinecap="round" strokeDasharray="5 4" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -453,8 +464,8 @@ export const LESSON_VECTORS = {
       {/* Wincing eyes + hand shielding eyes from bright light */}
       <path d="M 172 86 L 182 90 L 172 94" stroke={INK} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M 156 106 Q 164 101 172 106" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M 112 156 L 124 90 L 152 84" stroke="#fbd3b4" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 112 156 L 124 90 L 152 84" stroke={INK} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 112 156 L 124 90 L 152 84" fill="none" stroke={INK} strokeWidth="15.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 112 156 L 124 90 L 152 84" fill="none" stroke="#fbd3b4" strokeWidth="10.8" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Classic shimmering zig-zag migraine visual aura on the affected side */}
       <g className="vv-box vv-anim-twinkle">
@@ -481,18 +492,20 @@ export const LESSON_VECTORS = {
   'pain': () => (
     <VocabSvgCanvas bg="#fff5f5">
       <GroundShadow cx={152} cy={172} rx={68} ry={7} />
-      {/* Clean anatomical bent-arm/elbow silhouette with nerve pathway */}
+      {/* Clean anatomical bent-arm/elbow silhouette with nerve pathway (INK outline FIRST) */}
       <path
         d="M 118 24 L 138 98 L 218 134"
-        stroke="#e2ecf9"
-        strokeWidth="36"
+        fill="none"
+        stroke={INK}
+        strokeWidth="40.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 118 24 L 138 98 L 218 134"
-        stroke={INK}
-        strokeWidth="2.4"
+        fill="none"
+        stroke="#e2ecf9"
+        strokeWidth="36"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -552,6 +565,8 @@ export const LESSON_VECTORS = {
   'runny nose': () => (
     <VocabSvgCanvas bg="#f0f9ff">
       <GroundShadow cx={152} cy={170} rx={98} ry={8} />
+      {/* Shoulders/collar supporting the close-up head */}
+      <path d="M 60 172 C 66 138 86 130 112 130 C 138 130 156 138 164 172 Z" fill="#3b82f6" stroke={INK} strokeWidth="2.4" />
       {/* Three-quarter close-up face with red sniffly nose */}
       <circle cx="112" cy="92" r="44" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
       <path d="M 68 82 C 72 40 148 38 154 76 C 136 60 92 60 68 82 Z" fill="#334155" stroke={INK} strokeWidth="2.2" />
@@ -603,12 +618,12 @@ export const LESSON_VECTORS = {
       <path d="M 132 76 Q 138 81 144 76 M 160 76 Q 166 81 172 76" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
       <SweatDrop cx={192} cy={66} scale={0.78} />
 
-      {/* Hand covering mouth + other arm clutching stomach */}
-      <path d="M 116 156 L 146 98" stroke="#4f46e5" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 116 156 L 146 98" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Hand covering mouth + other arm clutching stomach (INK outline FIRST) */}
+      <path d="M 116 156 L 146 98" fill="none" stroke={INK} strokeWidth="17.4" strokeLinecap="round" />
+      <path d="M 116 156 L 146 98" fill="none" stroke="#4f46e5" strokeWidth="12.8" strokeLinecap="round" />
       <ellipse cx="152" cy="96" rx="13" ry="9" fill="#d9f2d0" stroke={INK} strokeWidth="2.2" />
-      <path d="M 204 152 L 154 148" stroke="#4f46e5" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 204 152 L 154 148" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 204 152 L 154 148" fill="none" stroke={INK} strokeWidth="17.4" strokeLinecap="round" />
+      <path d="M 204 152 L 154 148" fill="none" stroke="#4f46e5" strokeWidth="12.8" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -664,21 +679,26 @@ export const LESSON_VECTORS = {
       <ellipse cx="128" cy="116" rx="15" ry="7.5" fill="#ef4444" opacity="0.78" />
       <PainPulseRings cx={128} cy={116} r={20} color="#ef4444" soft="#fecdd3" />
 
-      {/* Approaching fingertip testing tenderness + sharp sensitivity sparks */}
+      {/* Connected sleeve, hand & pointing fingertip testing tenderness */}
       <g className="vv-anim-float">
+        <path d="M 310 -2 L 236 40" fill="none" stroke={INK} strokeWidth="24" strokeLinecap="round" />
+        <path d="M 310 -2 L 236 40" fill="none" stroke="#0d9488" strokeWidth="19" strokeLinecap="round" />
+        <ellipse cx="222" cy="52" rx="18" ry="14" transform="rotate(-30 222 52)" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
         <path
-          d="M 244 32 L 154 88"
-          stroke="#fbd3b4"
-          strokeWidth="15"
-          strokeLinecap="round"
-        />
-        <path
-          d="M 244 32 L 154 88"
+          d="M 218 48 L 154 88"
+          fill="none"
           stroke={INK}
-          strokeWidth="2.4"
+          strokeWidth="16"
           strokeLinecap="round"
         />
-        <circle cx="150" cy="91" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <path
+          d="M 218 48 L 154 88"
+          fill="none"
+          stroke="#fbd3b4"
+          strokeWidth="11.4"
+          strokeLinecap="round"
+        />
+        <path d="M 150 86 Q 146 90 151 94" fill="none" stroke="#dfa378" strokeWidth="1.6" strokeLinecap="round" />
       </g>
       <path d="M 110 92 L 102 80 M 126 88 L 126 74 M 142 94 L 150 82" stroke="#dc2626" strokeWidth="2.6" strokeLinecap="round" />
     </VocabSvgCanvas>
@@ -704,9 +724,9 @@ export const LESSON_VECTORS = {
         <LightningSpike x={182} y={104} rotate={80} scale={0.85} />
       </g>
 
-      {/* Hand gently clutching the sore neck */}
-      <path d="M 104 164 L 134 114" stroke="#60a5fa" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 104 164 L 134 114" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Hand gently clutching the sore neck (INK outline FIRST) */}
+      <path d="M 104 164 L 134 114" fill="none" stroke={INK} strokeWidth="17.4" strokeLinecap="round" />
+      <path d="M 104 164 L 134 114" fill="none" stroke="#60a5fa" strokeWidth="12.8" strokeLinecap="round" />
       <ellipse cx="142" cy="112" rx="11" ry="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
     </VocabSvgCanvas>
   ),
@@ -738,9 +758,9 @@ export const LESSON_VECTORS = {
         <path d="M 148 112 Q 158 106 166 114 T 154 122" stroke="#fef08a" strokeWidth="2" strokeLinecap="round" />
       </g>
 
-      {/* Both arms hugging belly */}
-      <path d="M 92 98 L 136 128 M 212 98 L 168 128" stroke="#93c5fd" strokeWidth="14" strokeLinecap="round" />
-      <path d="M 92 98 L 136 128 M 212 98 L 168 128" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Both arms hugging belly (INK outline FIRST) */}
+      <path d="M 92 98 L 136 128 M 212 98 L 168 128" fill="none" stroke={INK} strokeWidth="18.4" strokeLinecap="round" />
+      <path d="M 92 98 L 136 128 M 212 98 L 168 128" fill="none" stroke="#93c5fd" strokeWidth="13.8" strokeLinecap="round" />
       <circle cx="142" cy="130" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       <circle cx="162" cy="130" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
     </VocabSvgCanvas>
@@ -952,8 +972,8 @@ export const LESSON_VECTORS = {
         <circle cx="168" cy="86" r="36" fill="none" stroke={INK} strokeWidth="4" />
         <circle cx="168" cy="86" r="33" fill="none" stroke="#93c5fd" strokeWidth="2" />
         <path d="M 146 66 A 26 26 0 0 1 178 58" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" opacity="0.85" />
-        <line x1="194" y1="112" x2="232" y2="150" stroke="#475569" strokeWidth="10" strokeLinecap="round" />
-        <line x1="194" y1="112" x2="232" y2="150" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+        <line x1="194" y1="112" x2="232" y2="150" stroke={INK} strokeWidth="14.4" strokeLinecap="round" />
+        <line x1="194" y1="112" x2="232" y2="150" stroke="#475569" strokeWidth="9.8" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -976,16 +996,16 @@ export const LESSON_VECTORS = {
 
       {/* Person slipping backward mid-air */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '126px 112px' }}>
-        {/* Torso & head */}
+        {/* Torso & head (INK outline FIRST on limbs/torso) */}
         <circle cx="82" cy="64" r="18" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
-        <path d="M 94 78 L 130 112" stroke="#3b82f6" strokeWidth="18" strokeLinecap="round" />
-        <path d="M 94 78 L 130 112" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M 94 78 L 130 112" fill="none" stroke={INK} strokeWidth="22.4" strokeLinecap="round" />
+        <path d="M 94 78 L 130 112" fill="none" stroke="#3b82f6" strokeWidth="17.8" strokeLinecap="round" />
         {/* Flailing arms */}
-        <path d="M 102 84 L 68 106 M 108 88 L 128 56" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
-        <path d="M 102 84 L 68 106 M 108 88 L 128 56" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 102 84 L 68 106 M 108 88 L 128 56" fill="none" stroke={INK} strokeWidth="13.4" strokeLinecap="round" />
+        <path d="M 102 84 L 68 106 M 108 88 L 128 56" fill="none" stroke="#fbd3b4" strokeWidth="8.8" strokeLinecap="round" />
         {/* Flying legs */}
-        <path d="M 130 112 L 176 92 M 130 112 L 154 148" stroke="#334155" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 130 112 L 176 92 M 130 112 L 154 148" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 130 112 L 176 92 M 130 112 L 154 148" fill="none" stroke={INK} strokeWidth="15.4" strokeLinecap="round" />
+        <path d="M 130 112 L 176 92 M 130 112 L 154 148" fill="none" stroke="#334155" strokeWidth="10.8" strokeLinecap="round" />
       </g>
 
       {/* Splash droplets & surprise stars */}
@@ -1179,9 +1199,14 @@ export const LESSON_VECTORS = {
   'cut (wound)': () => (
     <VocabSvgCanvas bg="#fff5f5">
       <GroundShadow cx={152} cy={168} rx={96} ry={8} />
-      {/* Retracted silver blade edge in upper-left for clear cut context */}
-      <polygon points="38,26 88,26 108,54 58,54" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
-      <line x1="60" y1="50" x2="104" y2="50" stroke="#ffffff" strokeWidth="2" />
+      {/* Angled kitchen knife (handle + tapered steel blade) in upper-left for unmistakable cut context */}
+      <g>
+        <path d="M 14 14 L 58 34 L 50 48 L 6 28 Z" fill="#1e293b" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <circle cx="28" cy="28" r="2.2" fill="#94a3b8" />
+        <circle cx="44" cy="35" r="2.2" fill="#94a3b8" />
+        <path d="M 58 34 L 114 60 L 96 66 L 50 48 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <line x1="56" y1="48" x2="100" y2="63" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" />
+      </g>
 
       {/* Forearm skin surface */}
       <rect x="52" y="76" width="200" height="68" rx="28" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
@@ -1268,6 +1293,8 @@ export const LESSON_VECTORS = {
         strokeLinejoin="round"
       />
       <circle cx="150" cy="128" r="7" fill="#ef4444" />
+      <path d="M 206 165 L 178 140" fill="none" stroke={INK} strokeWidth="15.5" strokeLinecap="round" />
+      <path d="M 206 165 L 178 140" fill="none" stroke="#60a5fa" strokeWidth="11" strokeLinecap="round" />
       <ellipse cx="174" cy="138" rx="10" ry="7" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
     </VocabSvgCanvas>
   ),
@@ -1325,9 +1352,10 @@ export const LESSON_VECTORS = {
       <rect x="44" y="148" width="96" height="18" rx="3" fill="#94a3b8" stroke={INK} strokeWidth="2.2" />
       <rect x="140" y="158" width="120" height="10" rx="2" fill="#cbd5e1" stroke={INK} strokeWidth="2" />
 
-      {/* Lower leg & ankle rolling sharply sideways */}
-      <path d="M 134 26 L 138 112" stroke="#fbd3b4" strokeWidth="26" strokeLinecap="round" />
-      <path d="M 134 26 L 138 112" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Lower leg & ankle rolling sharply sideways (INK outline FIRST, anchored to shorts cuff at top) */}
+      <path d="M 134 12 L 138 112" fill="none" stroke={INK} strokeWidth="30.8" strokeLinecap="round" />
+      <path d="M 134 12 L 138 112" fill="none" stroke="#fbd3b4" strokeWidth="26" strokeLinecap="round" />
+      <path d="M 110 -4 L 158 -4 L 154 32 L 114 32 Z" fill="#334155" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
 
       {/* Stretched ankle ligaments & pain pulse */}
       <PainPulseRings cx={126} cy={116} r={20} color="#ef4444" soft="#fecaca" />
@@ -1463,20 +1491,20 @@ export const LESSON_VECTORS = {
       />
       <rect x="102" y="42" width="100" height="114" rx="18" fill="#fff1f2" stroke="#fda4af" strokeWidth="1.8" />
 
-      {/* Large intestine (ascending, transverse, descending, sigmoid colon) */}
+      {/* Large intestine (ascending, transverse, descending, sigmoid colon; INK outline FIRST) */}
       <path
         d="M 124 128 L 124 72 C 124 62 180 62 180 72 L 180 128 C 180 138 156 136 152 148"
         fill="none"
-        stroke="#f4a28c"
-        strokeWidth="18"
+        stroke={INK}
+        strokeWidth="22.4"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 124 128 L 124 72 C 124 62 180 62 180 72 L 180 128 C 180 138 156 136 152 148"
         fill="none"
-        stroke={INK}
-        strokeWidth="2.2"
+        stroke="#f4a28c"
+        strokeWidth="17.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -1566,13 +1594,20 @@ export const LESSON_VECTORS = {
         </g>
       ))}
 
-      {/* Raised arms wearing soft blue anti-scratch mittens */}
+      {/* Raised arms wearing recognizable blue anti-scratch mittens with thumb & cuff */}
       <g className="vv-box vv-anim-shiver">
-        <path d="M 98 134 L 74 96 M 206 134 L 230 96" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
-        <path d="M 98 134 L 74 96 M 206 134 L 230 96" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-        {/* Anti-scratch mittens */}
-        <circle cx="70" cy="88" r="14" fill="#38bdf8" stroke={INK} strokeWidth="2.4" />
-        <circle cx="234" cy="88" r="14" fill="#38bdf8" stroke={INK} strokeWidth="2.4" />
+        <path d="M 98 134 L 74 96 M 206 134 L 230 96" fill="none" stroke={INK} strokeWidth="16.4" strokeLinecap="round" />
+        <path d="M 98 134 L 74 96 M 206 134 L 230 96" fill="none" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
+        {/* Left mitten with thumb & white ribbed wrist cuff */}
+        <g transform="translate(70 86) rotate(-24)">
+          <path d="M -11 10 L -12 -6 A 12 13 0 0 1 12 -6 L 12 0 Q 20 -2 19 6 Q 18 11 11 11 Z" fill="#38bdf8" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+          <rect x="-12" y="8" width="24" height="7" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2" />
+        </g>
+        {/* Right mitten with thumb & white ribbed wrist cuff */}
+        <g transform="translate(234 86) rotate(24)">
+          <path d="M 11 10 L 12 -6 A 12 13 0 0 0 -12 -6 L -12 0 Q -20 -2 -19 6 Q -18 11 -11 11 Z" fill="#38bdf8" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+          <rect x="-12" y="8" width="24" height="7" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2" />
+        </g>
         <circle cx="84" cy="114" r="3.2" fill="#e11d48" />
         <circle cx="220" cy="114" r="3.2" fill="#e11d48" />
       </g>
@@ -1657,9 +1692,9 @@ export const LESSON_VECTORS = {
         {/* Speed lines */}
         <line x1="34" y1="88" x2="62" y2="88" stroke="#64748b" strokeWidth="2.4" strokeLinecap="round" />
         <line x1="28" y1="112" x2="58" y2="112" stroke="#64748b" strokeWidth="2.4" strokeLinecap="round" />
-        {/* Running legs */}
-        <path d="M 96 124 L 74 160 M 112 124 L 138 156" stroke="#334155" strokeWidth="12" strokeLinecap="round" />
-        <path d="M 96 124 L 74 160 M 112 124 L 138 156" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        {/* Running legs (INK outline FIRST) */}
+        <path d="M 96 124 L 74 160 M 112 124 L 138 156" fill="none" stroke={INK} strokeWidth="16.4" strokeLinecap="round" />
+        <path d="M 96 124 L 74 160 M 112 124 L 138 156" fill="none" stroke="#334155" strokeWidth="11.8" strokeLinecap="round" />
         {/* Forward-leaning torso with wavy intestinal cramp lines */}
         <path d="M 88 126 L 102 78 C 106 68 128 70 130 84 L 118 126 Z" fill="#38bdf8" stroke={INK} strokeWidth="2.4" />
         <path d="M 98 106 Q 108 100 118 108 T 104 118" stroke="#fef08a" strokeWidth="2.4" strokeLinecap="round" />
@@ -2024,19 +2059,19 @@ export const LESSON_VECTORS = {
       <circle cx="166" cy="86" r="2.8" fill={INK} />
       <path d="M 145 106 Q 152 101 159 106" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
 
-      {/* Classic white cloth jaw-wrap bandage tied in a bow on top of the head */}
+      {/* Classic white cloth jaw-wrap bandage tied in a bow on top of the head (INK outline FIRST) */}
       <path
         d="M 112 68 C 92 94 98 134 152 136 C 206 134 212 94 192 68"
         fill="none"
-        stroke="#ffffff"
-        strokeWidth="11"
+        stroke={INK}
+        strokeWidth="15.4"
         strokeLinecap="round"
       />
       <path
         d="M 112 68 C 92 94 98 134 152 136 C 206 134 212 94 192 68"
         fill="none"
-        stroke={INK}
-        strokeWidth="2.2"
+        stroke="#ffffff"
+        strokeWidth="10.8"
         strokeLinecap="round"
       />
       {/* Top bow knot */}
@@ -2081,9 +2116,11 @@ export const LESSON_VECTORS = {
       <circle cx="141" cy="98" r="2" fill={INK} />
       <circle cx="163" cy="98" r="2" fill={INK} />
       <polyline points="140,114 146,110 152,114 158,110 164,114" fill="none" stroke={INK} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Hands gripping sides of head */}
-      <path d="M 102 162 L 116 98 M 202 162 L 188 98" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-      <path d="M 102 162 L 116 98 M 202 162 L 188 98" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+      {/* Hands gripping sides of head (INK outline FIRST) */}
+      <path d="M 102 162 L 116 98 M 202 162 L 188 98" fill="none" stroke={INK} strokeWidth="14.4" strokeLinecap="round" />
+      <path d="M 102 162 L 116 98 M 202 162 L 188 98" fill="none" stroke="#fbd3b4" strokeWidth="9.8" strokeLinecap="round" />
+      <circle cx="118" cy="96" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.1" />
+      <circle cx="186" cy="96" r="7.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.1" />
       <SweatDrop cx={186} cy={80} scale={0.75} />
     </VocabSvgCanvas>
   ),
@@ -2193,11 +2230,13 @@ export const LESSON_VECTORS = {
       <circle cx="128" cy="144" r="3" fill="#64748b" />
       <MedicalCross cx={184} cy={148} r={8} />
 
-      {/* Medical clipboard held on right */}
+      {/* Medical clipboard held firmly on right with thumb/hand */}
       <rect x="208" y="114" width="36" height="46" rx="5" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
+      <rect x="219" y="110" width="14" height="7" rx="2" fill="#94a3b8" stroke={INK} strokeWidth="1.8" />
       <rect x="214" y="122" width="24" height="32" rx="2" fill="#ffffff" />
       <line x1="218" y1="130" x2="234" y2="130" stroke="#94a3b8" strokeWidth="2" />
       <line x1="218" y1="138" x2="234" y2="138" stroke="#94a3b8" strokeWidth="2" />
+      <ellipse cx="211" cy="144" rx="7.5" ry="5.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
     </VocabSvgCanvas>
   ),
 
@@ -2276,7 +2315,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of health68Terms) LESSON_VECTORS[term]=()=> <Health68Context term={term}/>
 
 export default LESSON_VECTORS

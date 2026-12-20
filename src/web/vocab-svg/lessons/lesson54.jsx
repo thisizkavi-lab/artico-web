@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Animals54Art,animals54Terms} from './Animals54Context'
-import {animals54Motion} from './animals54Motion'
 import {
   DirectionArrow,
   GroundShadow,
@@ -260,8 +257,8 @@ export const LESSON_VECTORS = {
       <path d="M 152 152 Q 168 158 182 148" fill="none" stroke="#ec4899" strokeWidth="3" strokeLinecap="round" />
 
       {/* Tiny short pointed baby tail sticking up */}
-      <path d="M 102 136 Q 84 118 90 102" fill="none" stroke="#cbd5e1" strokeWidth="7" strokeLinecap="round" />
-      <path d="M 102 136 Q 84 118 90 102" fill="none" stroke={INK} strokeWidth="2.3" strokeLinecap="round" />
+      <path d="M 102 136 Q 84 118 90 102" fill="none" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 102 136 Q 84 118 90 102" fill="none" stroke="#cbd5e1" strokeWidth="6.2" strokeLinecap="round" />
 
       {/* Small compact baby body */}
       <ellipse cx="124" cy="136" rx="22" ry="17" fill="#e2e8f0" {...S} />
@@ -542,15 +539,15 @@ export const LESSON_VECTORS = {
       <path
         d="M 118 144 C 166 156 218 150 246 122"
         fill="none"
-        stroke="#d97706"
-        strokeWidth="6.5"
+        stroke={INK}
+        strokeWidth="10"
         strokeLinecap="round"
       />
       <path
         d="M 118 144 C 166 156 218 150 246 122"
         fill="none"
-        stroke={INK}
-        strokeWidth="2.1"
+        stroke="#d97706"
+        strokeWidth="6"
         strokeLinecap="round"
       />
       <path d="M 240 128 C 248 112 262 110 258 124 C 254 132 244 132 240 128 Z" fill="#78350f" {...S} />
@@ -1442,15 +1439,15 @@ export const LESSON_VECTORS = {
       <path
         d="M 80 108 C 66 102 66 88 76 92 C 82 95 76 104 68 100 C 62 96 64 86 72 84"
         fill="none"
-        stroke="#f472b6"
-        strokeWidth="4.2"
+        stroke={INK}
+        strokeWidth="7.8"
         strokeLinecap="round"
       />
       <path
-        d="M 80 108 C 66 102 66 88 76 92 C 82 95 76 104 68 100"
+        d="M 80 108 C 66 102 66 88 76 92 C 82 95 76 104 68 100 C 62 96 64 86 72 84"
         fill="none"
-        stroke={INK}
-        strokeWidth="1.8"
+        stroke="#f472b6"
+        strokeWidth="4.2"
         strokeLinecap="round"
       />
 
@@ -1710,14 +1707,16 @@ export const LESSON_VECTORS = {
       <path
         d="M 64 98 Q 88 94 110 98 C 118 116 186 116 194 98 Q 216 94 240 98"
         fill="none"
-        stroke="#b45309"
-        strokeWidth="7"
+        stroke={INK}
+        strokeWidth="10.8"
         strokeLinecap="round"
       />
       <path
         d="M 64 98 Q 88 94 110 98 C 118 116 186 116 194 98 Q 216 94 240 98"
         fill="none"
-        {...S}
+        stroke="#b45309"
+        strokeWidth="6.5"
+        strokeLinecap="round"
       />
     </VocabSvgCanvas>
   ),
@@ -1924,8 +1923,8 @@ export const LESSON_VECTORS = {
       ))}
 
       {/* Molded seam rim with fastener bolts */}
-      <polyline points="60,102 202,102 242,110" fill="none" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <polyline points="60,102 202,102 242,110" fill="none" {...ST} />
+      <polyline points="60,102 202,102 242,110" fill="none" stroke={INK} strokeWidth="9.5" strokeLinecap="round" strokeLinejoin="round" />
+      <polyline points="60,102 202,102 242,110" fill="none" stroke="#94a3b8" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Front recessed doorway with latched metal wire grid door */}
       <polygon points="198,58 232,66 232,148 198,150" fill="#1e293b" {...S} />
@@ -1947,8 +1946,8 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={152} cy={162} rx={96} ry={8} />
 
       {/* Partial pet collar & D-ring on bottom right where leash clips on */}
-      <path d="M 196 146 C 218 130 256 130 276 146" fill="none" stroke="#ef4444" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 196 146 C 218 130 256 130 276 146" fill="none" {...S} />
+      <path d="M 196 146 C 218 130 256 130 276 146" fill="none" stroke={INK} strokeWidth="16" strokeLinecap="round" />
+      <path d="M 196 146 C 218 130 256 130 276 146" fill="none" stroke="#ef4444" strokeWidth="11.5" strokeLinecap="round" />
       <path d="M 226 134 L 226 120 A 10 8 0 0 1 246 120 L 246 134" fill="none" stroke="#94a3b8" strokeWidth="4" strokeLinecap="round" />
 
       {/* Padded wrist handle loop on top left */}
@@ -2023,8 +2022,8 @@ export const LESSON_VECTORS = {
       {/* Front & right outer walls of litter tray + rolled rim */}
       <polygon points="56,104 208,104 202,148 62,148" fill="#14b8a6" {...S} />
       <polygon points="208,104 246,72 238,116 202,148" fill="#0f766e" {...S} />
-      <polyline points="52,104 208,104 250,70" fill="none" stroke="#5eead4" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      <polyline points="52,104 208,104 250,70" fill="none" {...ST} />
+      <polyline points="52,104 208,104 250,70" fill="none" stroke={INK} strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
+      <polyline points="52,104 208,104 250,70" fill="none" stroke="#5eead4" strokeWidth="4.8" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Slotted plastic litter scoop resting on right side */}
       <g transform="translate(226 128) rotate(-28)">
@@ -2252,35 +2251,81 @@ export const LESSON_VECTORS = {
       <line x1="90" y1="114" x2="146" y2="52" stroke="#285bcc" strokeWidth="2" strokeDasharray="4 4" />
       <line x1="90" y1="130" x2="152" y2="144" stroke="#285bcc" strokeWidth="2" strokeDasharray="4 4" />
 
-      {/* Magnified circular loupe showing dense, plush, layered golden fur tufts! */}
+      {/* Magnified circular loupe showing dense, plush, silky golden fur strands & tufts! */}
       <defs>
         <clipPath id={`${uid}-furzoom`}>
           <circle cx="196" cy="96" r="56" />
         </clipPath>
+        <linearGradient id={`${uid}-furgrad`} x1="144" y1="40" x2="246" y2="152" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#fde68a" />
+          <stop offset="45%" stopColor="#f59e0b" />
+          <stop offset="100%" stopColor="#b45309" />
+        </linearGradient>
       </defs>
       <g clipPath={`url(#${uid}-furzoom)`}>
-        <circle cx="196" cy="96" r="56" fill="#b45309" />
-        {/* Layered rows of lush curved fur locks */}
-        {[58, 84, 110, 136].map((rowY, rIdx) => (
-          <g key={rowY}>
-            {[146, 170, 194, 218, 242].map((fx, cIdx) => {
-              const offset = (rIdx % 2) * 11
-              const x = fx - offset
-              return (
-                <path
-                  key={cIdx}
-                  d={`M ${x - 14} ${rowY - 18} C ${x - 12} ${rowY + 4} ${x - 4} ${rowY + 14} ${x} ${rowY + 18} C ${x + 6} ${rowY + 12} ${x + 12} ${rowY + 2} ${x + 14} ${rowY - 18} Z`}
-                  fill={rIdx % 2 === 0 ? '#f59e0b' : '#fbbf24'}
-                  stroke="#78350f"
-                  strokeWidth="1.7"
-                  strokeLinejoin="round"
-                />
-              )
-            })}
-          </g>
+        <circle cx="196" cy="96" r="56" fill={`url(#${uid}-furgrad)`} />
+        {/* Layered jagged feathered fur coat tufts sweeping diagonally down-right */}
+        <path
+          d="M 134 114 L 258 102 L 258 148 L 246 134 L 240 152 L 228 134 L 218 152 L 206 134 L 194 152 L 182 135 L 170 152 L 158 135 L 146 150 L 134 138 Z"
+          fill="#d97706"
+        />
+        <path
+          d="M 134 86 L 258 74 L 258 122 L 246 106 L 236 126 L 224 106 L 214 126 L 202 106 L 190 126 L 178 106 L 166 126 L 154 108 L 144 124 L 134 112 Z"
+          fill="#f59e0b"
+        />
+        <path
+          d="M 134 58 L 258 48 L 258 96 L 244 80 L 234 100 L 222 80 L 212 102 L 200 82 L 188 102 L 176 82 L 164 100 L 152 82 L 142 98 L 134 86 Z"
+          fill="#fbbf24"
+        />
+        <path
+          d="M 134 34 L 258 34 L 258 70 L 246 54 L 236 74 L 224 56 L 212 76 L 200 56 L 188 76 L 176 56 L 164 74 L 152 58 L 142 72 L 134 62 Z"
+          fill="#fcd34d"
+        />
+        {/* Dense soft sweeping individual hair strands for unmistakable plush fur texture */}
+        {[
+          [148, 44, 156, 68, '#b45309', 1.8],
+          [160, 42, 168, 66, '#fffbeb', 1.9],
+          [172, 44, 182, 70, '#d97706', 1.8],
+          [184, 40, 194, 68, '#fef3c7', 2],
+          [198, 42, 208, 68, '#b45309', 1.7],
+          [212, 44, 222, 70, '#fffbeb', 1.9],
+          [226, 44, 236, 68, '#d97706', 1.8],
+          [238, 48, 248, 72, '#fef3c7', 1.8],
+          [144, 68, 154, 96, '#92400e', 1.8],
+          [156, 66, 166, 94, '#fef3c7', 2],
+          [168, 68, 178, 96, '#b45309', 1.9],
+          [180, 66, 190, 96, '#fffbeb', 2.1],
+          [194, 68, 204, 98, '#92400e', 1.9],
+          [206, 66, 218, 96, '#fef3c7', 2],
+          [220, 68, 230, 96, '#b45309', 1.8],
+          [232, 68, 244, 96, '#fffbeb', 1.9],
+          [148, 94, 158, 124, '#78350f', 1.8],
+          [162, 92, 172, 122, '#fde68a', 2],
+          [174, 94, 184, 124, '#92400e', 1.9],
+          [188, 94, 198, 124, '#fef3c7', 2.1],
+          [200, 92, 212, 122, '#78350f', 1.9],
+          [214, 94, 224, 124, '#fde68a', 2],
+          [226, 94, 238, 122, '#92400e', 1.8],
+          [238, 96, 248, 122, '#fef3c7', 1.8],
+          [156, 120, 166, 148, '#78350f', 1.9],
+          [170, 120, 180, 148, '#fcd34d', 2],
+          [184, 120, 194, 150, '#78350f', 1.9],
+          [198, 120, 208, 150, '#fde68a', 2],
+          [212, 118, 222, 148, '#78350f', 1.9],
+          [226, 120, 236, 146, '#fcd34d', 1.9],
+        ].map(([x1, y1, x2, y2, col, sw], i) => (
+          <path
+            key={i}
+            d={`M ${x1} ${y1} Q ${x1 + 2} ${(y1 + y2) / 2} ${x2} ${y2}`}
+            fill="none"
+            stroke={col}
+            strokeWidth={sw}
+            strokeLinecap="round"
+            opacity="0.88"
+          />
         ))}
-        {/* Silky sheen highlights */}
-        <path d="M 164 78 Q 196 68 228 80" fill="none" stroke="#fef9c3" strokeWidth="3" strokeLinecap="round" opacity="0.65" />
+        {/* Soft glossy fur coat sheen band */}
+        <path d="M 156 76 Q 196 64 236 78" fill="none" stroke="#fffbeb" strokeWidth="3.2" strokeLinecap="round" opacity="0.6" />
       </g>
       <circle cx="196" cy="96" r="56" fill="none" stroke="#285bcc" strokeWidth="4" />
       <StarFourPoint cx={232} cy={62} r={7} fill="#ffffff" className="vv-anim-twinkle" />
@@ -3191,9 +3236,8 @@ export const LESSON_VECTORS = {
         <path d="M 79 77 Q 85 81 90 77" fill="none" {...ST} />
 
         {/* Extended arm gently holding stethoscope chestpiece to the dog's chest */}
-        <path d="M 104 108 L 154 108" stroke={INK} strokeWidth="13" strokeLinecap="round" />
-        <path d="M 104 108 L 154 108" stroke="#ffffff" strokeWidth="8.5" strokeLinecap="round" />
-        <circle cx="160" cy="108" r="6" fill="#fbd3b4" {...ST} />
+        <path d="M 104 108 L 166 106" stroke={INK} strokeWidth="13" strokeLinecap="round" />
+        <path d="M 104 108 L 166 106" stroke="#ffffff" strokeWidth="8.5" strokeLinecap="round" />
 
         {/* Stethoscope tubing & chestpiece on dog's heart */}
         <path
@@ -3204,13 +3248,12 @@ export const LESSON_VECTORS = {
           strokeLinecap="round"
         />
         <circle cx="179" cy="105" r="5.5" fill="#e2e8f0" {...S} />
+        <circle cx="171" cy="106" r="5.8" fill="#fbd3b4" {...ST} />
       </g>
 
       <HeartBadge cx={152} cy={46} scale={0.95} className="vv-anim-heartbeat" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(animals54Terms.map(kind=>[kind,()=> <Animals54Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(animals54Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

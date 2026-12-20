@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Medicine69Context,medicine69Terms} from './Medicine69Context'
-import {medicine69Motion} from './medicine69Motion'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -914,6 +911,7 @@ export const LESSON_VECTORS = {
 
       {/* Animated swinging rehab lower leg + resistance band */}
       <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '134px 122px' }}>
+        <line x1="134" y1="122" x2="158" y2="146" stroke={INK} strokeWidth="11.8" strokeLinecap="round" />
         <line x1="134" y1="122" x2="158" y2="146" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
         <ellipse cx="162" cy="148" rx="8" ry="5" fill="#2563eb" stroke={INK} strokeWidth="1.9" />
         <line x1="64" y1="146" x2="156" y2="146" stroke="#16a34a" strokeWidth="3.2" strokeDasharray="6 3" />
@@ -928,6 +926,7 @@ export const LESSON_VECTORS = {
       <path d="M 204 124 L 208 84 L 236 84 L 240 124 Z" fill="#0d9488" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
       <MedCross cx={228} cy={96} size={4.2} arm={2.5} fill="#ffffff" />
       <path d="M 212 124 L 210 158 M 232 124 L 234 158" stroke="#1e2f47" strokeWidth="6.5" strokeLinecap="round" />
+      <path d="M 208 94 L 182 106" stroke={INK} strokeWidth="10.2" strokeLinecap="round" />
       <path d="M 208 94 L 182 106" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
@@ -1381,20 +1380,20 @@ export const LESSON_VECTORS = {
       {/* Detached teal screw cap */}
       <rect x="68" y="140" width="22" height="16" rx="4" fill="#0d9488" stroke={INK} strokeWidth="2.1" />
 
-      {/* Skin patch with smooth pearlescent cream ribbon */}
+      {/* Skin patch with smooth pearlescent cream ribbon (INK outline FIRST) */}
       <ellipse cx="218" cy="134" rx="44" ry="22" fill="#fbd3b4" stroke={INK} strokeWidth="2.3" />
       <path
         d="M 192 66 C 216 68 222 96 204 112 C 192 122 232 132 238 118 C 242 108 216 106 218 128"
         fill="none"
-        stroke="#ffffff"
-        strokeWidth="12"
+        stroke={INK}
+        strokeWidth="16"
         strokeLinecap="round"
       />
       <path
-        d="M 192 66 C 216 68 222 96 204 112 C 192 122 232 132 238 118"
+        d="M 192 66 C 216 68 222 96 204 112 C 192 122 232 132 238 118 C 242 108 216 106 218 128"
         fill="none"
-        stroke={INK}
-        strokeWidth="2.2"
+        stroke="#ffffff"
+        strokeWidth="11.4"
         strokeLinecap="round"
       />
       <StarFourPoint cx={246} cy={82} r={8.5} fill="#2dd4bf" className="vv-anim-twinkle" />
@@ -1635,7 +1634,11 @@ export const LESSON_VECTORS = {
         <line x1="124" y1="92" x2="108" y2="88" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" />
         <line x1="124" y1="98" x2="106" y2="102" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" />
       </g>
+      {/* Connected sleeve, hand & white tissue */}
+      <path d="M 128 148 L 122 119" fill="none" stroke={INK} strokeWidth="14" strokeLinecap="round" />
+      <path d="M 128 148 L 122 119" fill="none" stroke="#3b82f6" strokeWidth="9.5" strokeLinecap="round" />
       <polygon points="116,102 136,96 132,122 110,116" fill="#ffffff" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+      <circle cx="122" cy="117" r="6" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
 
       {/* Forearm hives/rash inset on right */}
       <rect x="210" y="96" width="68" height="54" rx="22" fill="#fbd3b4" stroke="#ef4444" strokeWidth="2.3" />
@@ -2082,8 +2085,10 @@ export const LESSON_VECTORS = {
       <path d="M 82 74 C 82 50 122 48 128 66 C 116 58 94 60 82 74 Z" fill="#334155" stroke={INK} strokeWidth="2.1" />
       <path d="M 114 73 Q 118 76 122 73" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" />
 
-      {/* Raised arm & tilted glass of water */}
-      <path d="M 118 134 L 154 106" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
+      {/* Raised outlined arm & tilted glass of water */}
+      <path d="M 118 136 L 152 100" fill="none" stroke={INK} strokeWidth="13.8" strokeLinecap="round" />
+      <path d="M 118 136 L 136 117" fill="none" stroke="#3b82f6" strokeWidth="9.4" strokeLinecap="round" />
+      <path d="M 136 117 L 152 100" fill="none" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
       <g transform="rotate(-38 148 84)">
         <polygon points="132,64 164,64 160,104 136,104" fill="#ffffff" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
         <polygon points="134,76 162,76 159,102 137,102" fill="#38bdf8" />
@@ -2170,13 +2175,13 @@ export const LESSON_VECTORS = {
 
       {/* Joyful recovered person stretching arms wide */}
       <path d="M 114 166 C 118 130 132 118 152 118 C 172 118 186 130 190 166 Z" fill="#22c55e" stroke={INK} strokeWidth="2.4" />
-      {/* Raised happy arms */}
-      <path d="M 122 126 Q 94 102 88 76" fill="none" stroke="#22c55e" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 122 126 Q 94 102 88 76" fill="none" stroke={INK} strokeWidth="2.3" strokeLinecap="round" />
+      {/* Raised happy arms (INK outline FIRST) */}
+      <path d="M 122 126 Q 94 102 88 76" fill="none" stroke={INK} strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 122 126 Q 94 102 88 76" fill="none" stroke="#22c55e" strokeWidth="11.8" strokeLinecap="round" />
       <circle cx="87" cy="73" r="7" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
 
-      <path d="M 182 126 Q 210 102 216 76" fill="none" stroke="#22c55e" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 182 126 Q 210 102 216 76" fill="none" stroke={INK} strokeWidth="2.3" strokeLinecap="round" />
+      <path d="M 182 126 Q 210 102 216 76" fill="none" stroke={INK} strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 182 126 Q 210 102 216 76" fill="none" stroke="#22c55e" strokeWidth="11.8" strokeLinecap="round" />
       <circle cx="217" cy="73" r="7" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
 
       {/* Smiling rosy-cheeked face */}
@@ -2425,6 +2430,7 @@ export const LESSON_VECTORS = {
       <circle cx="152" cy="52" r="14" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       <path d="M 138 48 C 140 35 164 35 166 48 Z" fill="#334155" stroke={INK} strokeWidth="1.9" />
       {/* Locked straight CPR arms + compression bounce */}
+      <line x1="150" y1="78" x2="168" y2="128" stroke={INK} strokeWidth="11.8" strokeLinecap="round" />
       <line x1="150" y1="78" x2="168" y2="128" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
       <rect x="160" y="125" width="18" height="8" rx="4" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
       <g className="vv-box vv-anim-bounce">
@@ -2449,8 +2455,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of medicine69Terms) LESSON_VECTORS[term]=()=> <Medicine69Context term={term}/>
-for (const [term,scene] of Object.entries(medicine69Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

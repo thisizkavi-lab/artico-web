@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Idioms41Art,idioms41Terms} from './Idioms41Context'
-import {idioms41Motion} from './idioms41Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -473,9 +470,9 @@ export const LESSON_VECTORS = {
       />
       <line x1="26" y1="102" x2="278" y2="160" stroke="#285bcc" strokeWidth="4.5" strokeLinecap="round" />
 
-      {/* Pushing hand & cuff on the left initiating momentum */}
+      {/* Pushing hand & cuff entering cleanly from left edge */}
       <g>
-        <path d="M 22 64 L 50 64 L 50 88 L 22 88 Z" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M 0 64 L 50 64 L 50 88 L 0 88 Z" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
         <rect x="48" y="62" width="8" height="28" rx="3" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
         <path
           d="M 56 66 L 78 66 A 4.5 4.5 0 0 1 78 75 L 68 75 L 80 75 A 4.5 4.5 0 0 1 80 84 L 56 84 Z"
@@ -1152,14 +1149,14 @@ export const LESSON_VECTORS = {
       <circle cx="186" cy="134" r="11" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2" />
       <circle cx="186" cy="134" r="6" fill="#f59e0b" />
 
-      {/* Foreground decisive executive handshake */}
+      {/* Foreground decisive executive handshake entering cleanly from both edges */}
       <g>
         {/* Left navy suit sleeve & white cuff */}
-        <polygon points="22,94 94,106 86,140 22,130" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
+        <polygon points="0,90 94,106 86,140 0,126" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
         <polygon points="94,106 106,108 98,142 86,140" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
 
         {/* Right teal-charcoal suit sleeve & white cuff */}
-        <polygon points="282,94 210,106 218,140 282,130" fill="#0f766e" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
+        <polygon points="304,90 210,106 218,140 304,126" fill="#0f766e" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
         <polygon points="210,106 198,108 206,142 218,140" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
 
         {/* Firmly clasped hands */}
@@ -1204,21 +1201,21 @@ export const LESSON_VECTORS = {
       </defs>
 
       {/* Isometric room corner (two walls meeting at 90 degrees + market floor) */}
-      <polygon points="152,22 40,74 40,130 152,78" fill="#dbeafe" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-      <polygon points="152,22 264,74 264,130 152,78" fill="#bfdbfe" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-      <polygon points="152,78 264,130 152,176 40,130" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      <polygon points="152,32 40,80 40,134 152,86" fill="#dbeafe" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      <polygon points="152,32 264,80 264,134 152,86" fill="#bfdbfe" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      <polygon points="152,86 264,134 152,178 40,134" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
 
       {/* Monopoly barrier rope cordoning off the corner */}
-      <path d="M 96 104 Q 152 136 208 104" fill="none" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" />
-      <circle cx="96" cy="104" r="5" fill="#285bcc" stroke="#1e2f47" strokeWidth="2" />
-      <circle cx="208" cy="104" r="5" fill="#285bcc" stroke="#1e2f47" strokeWidth="2" />
+      <path d="M 96 110 Q 152 142 208 110" fill="none" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="96" cy="110" r="5" fill="#285bcc" stroke="#1e2f47" strokeWidth="2" />
+      <circle cx="208" cy="110" r="5" fill="#285bcc" stroke="#1e2f47" strokeWidth="2" />
 
-      {/* All market crates & gold commodities piled inside the corner */}
+      {/* All market crates & gold commodities symmetrically piled inside the corner */}
       {[
-        [132, 74],
-        [156, 74],
-        [144, 90],
-        [144, 56],
+        [139, 86],
+        [165, 86],
+        [152, 102],
+        [152, 66],
       ].map(([cx, cy], idx) => (
         <g key={idx}>
           <rect x={cx - 11} y={cy - 10} width="22" height="20" rx="4" fill={`url(#${uid}-crate)`} stroke="#1e2f47" strokeWidth="2.1" />
@@ -1228,15 +1225,15 @@ export const LESSON_VECTORS = {
       ))}
 
       {/* Empty dashed outlines outside the corner + inward sweep arrows */}
-      <rect x="78" y="128" width="22" height="18" rx="4" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 3" />
-      <rect x="204" y="128" width="22" height="18" rx="4" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 3" />
-      <DirectionArrow x1={106} y1={134} x2={132} y2={114} color="#285bcc" width={2.8} head={7} />
-      <DirectionArrow x1={198} y1={134} x2={172} y2={114} color="#285bcc" width={2.8} head={7} />
+      <rect x="78" y="132" width="22" height="18" rx="4" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 3" />
+      <rect x="204" y="132" width="22" height="18" rx="4" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 3" />
+      <DirectionArrow x1={106} y1={138} x2={132} y2={118} color="#285bcc" width={2.8} head={7} />
+      <DirectionArrow x1={198} y1={138} x2={172} y2={118} color="#285bcc" width={2.8} head={7} />
 
-      {/* Crown floating over the cornered supply */}
+      {/* Crown floating cleanly above the cornered supply */}
       <g className="vv-box vv-anim-float">
         <path
-          d="M 138 42 L 141 28 L 152 36 L 163 28 L 166 42 Z"
+          d="M 136 28 L 139 14 L 152 22 L 165 14 L 168 28 Z"
           fill="#fbbf24"
           stroke="#1e2f47"
           strokeWidth="2.2"
@@ -1500,11 +1497,12 @@ export const LESSON_VECTORS = {
         </g>
       </g>
 
-      {/* Careless tossing hand at top-right */}
+      {/* Careless tossing hand & sleeve entering cleanly from top-right edge */}
       <g>
-        <polygon points="282,18 242,30 248,50 282,40" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <polygon points="304,12 248,28 254,48 304,34" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <polygon points="248,28 240,30 246,50 254,48" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
         <path
-          d="M 244 32 L 218 40 A 5 5 0 0 0 220 50 L 248 48 Z"
+          d="M 242 32 L 218 40 A 5 5 0 0 0 220 50 L 246 48 Z"
           fill="#fbd3b4"
           stroke="#1e2f47"
           strokeWidth="2.2"
@@ -1604,8 +1602,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(idioms41Terms.map(kind=>[kind,()=> <Idioms41Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(idioms41Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

@@ -1,6 +1,3 @@
-import {Gadget76Context,gadget76Terms} from './Gadget76Context'
-import {gadget76Motion} from './gadget76Motion.js'
-import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -472,16 +469,26 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'satnav': () => (
+  'satnav': (uid) => (
     <VocabSvgCanvas bg="#dbeafe">
+      <defs>
+        <clipPath id={`${uid}-cab`}>
+          <rect x="0" y="0" width="304" height="192" />
+        </clipPath>
+      </defs>
       {/* Windshield highway view ahead */}
       <polygon points="118,54 186,54 256,126 48,126" fill="#94a3b8" />
       <line x1="152" y1="54" x2="152" y2="126" stroke="#ffffff" strokeWidth="3" strokeDasharray="10 8" />
       <path d="M 0 54 L 304 54" stroke="#93c5fd" strokeWidth="1.5" />
-      {/* Car dashboard and steering wheel rim */}
+      {/* Car dashboard and clipped steering wheel rim */}
       <path d="M 0 124 Q 152 108 304 124 L 304 192 L 0 192 Z" fill="#1e293b" stroke="#1e2f47" strokeWidth="2.5" />
-      <circle cx="72" cy="182" r="52" fill="none" stroke="#334155" strokeWidth="12" />
-      <circle cx="72" cy="182" r="52" fill="none" stroke="#1e2f47" strokeWidth="2.5" />
+      <g clipPath={`url(#${uid}-cab)`}>
+        <line x1="24" y1="176" x2="120" y2="176" stroke="#0f172a" strokeWidth="12" strokeLinecap="round" />
+        <line x1="24" y1="176" x2="120" y2="176" stroke="#334155" strokeWidth="7.5" strokeLinecap="round" />
+        <circle cx="72" cy="182" r="52" fill="none" stroke="#0f172a" strokeWidth="16.4" />
+        <circle cx="72" cy="182" r="52" fill="none" stroke="#334155" strokeWidth="11.6" />
+        <circle cx="72" cy="182" r="15" fill="#475569" stroke="#0f172a" strokeWidth="2.4" />
+      </g>
       {/* Suction mount arm on dashboard */}
       <rect x="158" y="126" width="20" height="22" rx="4" fill="#475569" stroke="#1e2f47" strokeWidth="2.2" />
       <ellipse cx="168" cy="150" rx="22" ry="6" fill="#0f172a" stroke="#475569" strokeWidth="1.8" />
@@ -1251,8 +1258,8 @@ export const LESSON_VECTORS = {
         <line x1="199" y1="76" x2="199" y2="102" stroke="#285bcc" strokeWidth="2.6" strokeLinecap="round" />
       </g>
       {/* Golden security padlock on right */}
-      <path d="M 225 78 L 225 60 A 16 16 0 0 1 257 60 L 257 78" fill="none" stroke="#64748b" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 225 78 L 225 60 A 16 16 0 0 1 257 60 L 257 78" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <path d="M 225 78 L 225 60 A 16 16 0 0 1 257 60 L 257 78" fill="none" stroke="#1e2f47" strokeWidth="10.4" strokeLinecap="round" />
+      <path d="M 225 78 L 225 60 A 16 16 0 0 1 257 60 L 257 78" fill="none" stroke="#cbd5e1" strokeWidth="5.8" strokeLinecap="round" />
       <rect x="214" y="76" width="54" height="48" rx="10" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.5" />
       <circle cx="241" cy="96" r="5.5" fill="#1e2f47" />
       <path d="M 239 99 L 237 111 L 245 111 L 243 99 Z" fill="#1e2f47" />
@@ -1752,8 +1759,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of gadget76Terms) LESSON_VECTORS[term]=()=> <Gadget76Context term={term}/>
-for (const [term,scene] of Object.entries(gadget76Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

@@ -1,5 +1,4 @@
 import React from 'react'
-import Education23Context from './Education23Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -104,10 +103,10 @@ export const LESSON_VECTORS = {
       ))}
       {/* Drafting compass */}
       <g>
-        <line x1="234" y1="32" x2="214" y2="88" stroke="#cbd5e1" strokeWidth="4" strokeLinecap="round" />
-        <line x1="234" y1="32" x2="214" y2="88" {...ST_THIN} />
-        <line x1="234" y1="32" x2="254" y2="88" stroke="#cbd5e1" strokeWidth="4" strokeLinecap="round" />
-        <line x1="234" y1="32" x2="254" y2="88" {...ST_THIN} />
+        <line x1="234" y1="32" x2="214" y2="88" stroke="#1e2f47" strokeWidth="6.8" strokeLinecap="round" />
+        <line x1="234" y1="32" x2="214" y2="88" stroke="#cbd5e1" strokeWidth="3.2" strokeLinecap="round" />
+        <line x1="234" y1="32" x2="254" y2="88" stroke="#1e2f47" strokeWidth="6.8" strokeLinecap="round" />
+        <line x1="234" y1="32" x2="254" y2="88" stroke="#cbd5e1" strokeWidth="3.2" strokeLinecap="round" />
         <circle cx="234" cy="32" r="6" fill="#f59e0b" {...ST} />
         <rect x="231" y="20" width="6" height="8" rx="2" fill="#475569" {...ST_THIN} />
       </g>
@@ -123,11 +122,12 @@ export const LESSON_VECTORS = {
       </defs>
       <GroundShadow cx={152} cy={170} rx={104} ry={8} />
       {/* Wooden easel legs */}
-      <line x1="107" y1="20" x2="122" y2="166" stroke="#85532c" strokeWidth="5.5" strokeLinecap="round" />
-      <line x1="102" y1="22" x2="62" y2="168" stroke="#b47b4c" strokeWidth="6" strokeLinecap="round" />
-      <line x1="112" y1="22" x2="152" y2="168" stroke="#b47b4c" strokeWidth="6" strokeLinecap="round" />
-      <line x1="102" y1="22" x2="62" y2="168" {...ST_THIN} />
-      <line x1="112" y1="22" x2="152" y2="168" {...ST_THIN} />
+      <line x1="107" y1="20" x2="122" y2="166" stroke="#1e2f47" strokeWidth="8.5" strokeLinecap="round" />
+      <line x1="107" y1="20" x2="122" y2="166" stroke="#85532c" strokeWidth="4.8" strokeLinecap="round" />
+      <line x1="102" y1="22" x2="62" y2="168" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="102" y1="22" x2="62" y2="168" stroke="#b47b4c" strokeWidth="5.4" strokeLinecap="round" />
+      <line x1="112" y1="22" x2="152" y2="168" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="112" y1="22" x2="152" y2="168" stroke="#b47b4c" strokeWidth="5.4" strokeLinecap="round" />
       <rect x="98" y="18" width="18" height="10" rx="3" fill="#b47b4c" {...ST} />
       {/* Painted canvas */}
       <g clipPath={`url(#${uid}-canvas)`}>
@@ -1074,10 +1074,11 @@ export const LESSON_VECTORS = {
           <path d={`M ${sx - 14} 62 A 14 14 0 0 1 ${sx + 14} 62 Q ${sx} 54 ${sx - 14} 62 Z`} fill="#1e2f47" />
         </g>
       ))}
-      {/*Raised hand in back row */}
-      <g className="vv-box vv-anim-float">
-        <path d="M 168 84 L 178 46" stroke="#dfa378" strokeWidth="7" strokeLinecap="round" />
-        <path d="M 168 84 L 178 46" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      {/* Raised hand in back row */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '168px 86px' }}>
+        <path d="M 168 86 L 178 48" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+        <path d="M 168 86 L 178 48" stroke="#dfa378" strokeWidth="5.8" strokeLinecap="round" />
+        <circle cx="179" cy="46" r="4.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="1.8" />
       </g>
       {/* Front row of 2 students + shared study desk */}
       {[114, 190].map((sx, idx) => (
@@ -1396,10 +1397,11 @@ export const LESSON_VECTORS = {
       <path d="M 52 172 Q 56 96 84 96 Q 112 96 116 172 Z" fill="#0d9488" {...ST} />
       {/* Open lesson book in left hand */}
       <path d="M 44 128 L 68 134 L 92 128 L 92 146 L 68 152 L 44 146 Z" fill="#ffffff" {...ST} />
-      {/* Swinging wooden pointer stick */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '112px 108px' }}>
-        <line x1="112" y1="108" x2="178" y2="66" stroke="#eab676" strokeWidth="4" strokeLinecap="round" />
-        <line x1="112" y1="108" x2="178" y2="66" {...ST_THIN} />
+      {/* Swinging wooden pointer stick held by teacher's hand */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '108px 110px' }}>
+        <line x1="108" y1="110" x2="178" y2="66" stroke="#1e2f47" strokeWidth="6.4" strokeLinecap="round" />
+        <line x1="108" y1="110" x2="178" y2="66" stroke="#eab676" strokeWidth="3.2" strokeLinecap="round" />
+        <circle cx="110" cy="109" r="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       </g>
       {/* Desk corner + shiny red apple */}
       <rect x="210" y="154" width="76" height="22" rx="3" fill="#b47b4c" {...ST} />
@@ -1547,16 +1549,20 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={84} cy={56} r={6} fill="#fbbf24" className="vv-anim-twinkle-2" />
       {/* Joyful graduate in academic gown & golden stole */}
       <path d="M 102 180 L 114 112 L 190 112 L 202 180 Z" fill="#1e293b" {...ST} />
-      {/* Raised cheering arms */}
+      {/* Raised cheering arms & hands holding scroll */}
       <path d="M 116 122 L 84 82 L 96 74 L 126 112 Z" fill="#1e293b" {...ST} />
       <path d="M 188 122 L 220 82 L 208 74 L 178 112 Z" fill="#1e293b" {...ST} />
-      {/* Rolled scroll in right hand */}
-      <rect x="210" y="56" width="28" height="9" rx="4" transform="rotate(-30 224 60)" fill="#fef3c7" {...ST_THIN} />
+      <circle cx="88" cy="76" r="6.5" fill="#fbd3b4" {...ST_THIN} />
+      {/* Rolled scroll held cleanly in right hand */}
+      <rect x="208" y="60" width="28" height="9" rx="4" transform="rotate(-28 222 64)" fill="#fef3c7" {...ST_THIN} />
+      <circle cx="216" cy="75" r="6.5" fill="#fbd3b4" {...ST_THIN} />
       {/* Golden V-stole */}
       <polygon points="132,112 152,148 172,112 162,112 152,132 142,112" fill="#fbbf24" {...ST_THIN} />
       <circle cx="152" cy="86" r="20" fill="#fbd3b4" {...ST} />
       <path d="M 132 82 A 20 18 0 0 1 172 82 Q 152 68 132 82 Z" fill="#1e2f47" />
-      <path d="M 144 92 Q 152 100 160 92" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+      <circle cx="145" cy="86" r="2.3" fill="#1e2f47" />
+      <circle cx="159" cy="86" r="2.3" fill="#1e2f47" />
+      <path d="M 144 93 Q 152 100 160 93" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" fill="none" />
     </VocabSvgCanvas>
   ),
 
@@ -1833,16 +1839,16 @@ export const LESSON_VECTORS = {
         ))}
       </g>
       {/* Circular Retry / Retake Arrow */}
-      <g className="vv-box vv-anim-slide-right">
-        <path d="M 132 88 A 20 20 0 1 1 136 112" stroke="#2563eb" strokeWidth="3.6" strokeLinecap="round" fill="none" />
-        <polygon points="174,94 164,86 166,100" fill="#2563eb" />
+      <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '151px 98px' }}>
+        <path d="M 164 106 A 15 15 0 1 1 153 83" stroke="#2563eb" strokeWidth="3.6" strokeLinecap="round" fill="none" />
+        <polygon points="161,83 151,77 151,89" fill="#2563eb" />
       </g>
       {/* Attempt 2: Fresh bright second exam sheet + active pencil */}
       <rect x="184" y="34" width="94" height="124" rx="8" fill="#ffffff" stroke="#2563eb" strokeWidth="2.8" />
       <text x="200" y="56" fill="#2563eb" fontSize="14" fontWeight="800">
         2
       </text>
-      <StarFourPoint cx={260} cy="52" r={6.5} fill="#fbbf24" className="vv-anim-twinkle" />
+      <StarFourPoint cx={260} cy={52} r={6.5} fill="#fbbf24" className="vv-anim-twinkle" />
       {[78, 96, 114, 132].map((ly) => (
         <line key={ly} x1="198" y1={ly} x2="262" y2={ly} stroke="#93c5fd" strokeWidth="2.6" strokeLinecap="round" />
       ))}
@@ -2068,11 +2074,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const kind of [
- 'course','major','degree','degree / degree (qualification) (same sense)','diploma','qualification',
- 'fail','pass','pass (succeed)','grade','resit','essay','thesis','exercise book','textbook',
- 'exam','sit an exam','study a subject','studying','review','revise',
-]) LESSON_VECTORS[kind]=()=> <Education23Context kind={kind}/>
 
 export default LESSON_VECTORS

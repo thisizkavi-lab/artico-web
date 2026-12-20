@@ -1,5 +1,4 @@
 import React from 'react'
-import Pantry31Context, {pantry31IllustratedTerms} from './Pantry31Context'
 import {
   GroundShadow,
   StarFourPoint,
@@ -667,7 +666,7 @@ export const LESSON_VECTORS = {
       <rect x="148" y="42" width="8" height="30" rx="2" fill="#38bdf8" {...ST_THIN} />
       <line x1="148" y1="50" x2="156" y2="54" stroke="#ffffff" strokeWidth="2" />
       <line x1="148" y1="60" x2="156" y2="64" stroke="#ffffff" strokeWidth="2" />
-      <g className="vv-anim-flame" style={{ transformOrigin: '152px 40px' }}>
+      <g className="vv-pivot vv-anim-flame" style={{ transformOrigin: '152px 40px' }}>
         <path
           d="M 152 22 C 158 30 159 38 152 40 C 145 38 146 30 152 22 Z"
           fill="#fbbf24"
@@ -793,9 +792,11 @@ export const LESSON_VECTORS = {
       </g>
 
       {/* Snapped-off corner chocolate square floating nearby */}
-      <g transform="translate(214, 52) rotate(18)" className="vv-box vv-anim-float">
-        <rect x="-18" y="-16" width="36" height="32" rx="4" fill="#451a03" {...ST} />
-        <rect x="-12" y="-10" width="24" height="20" rx="2" fill="#92400e" />
+      <g transform="translate(214, 52) rotate(18)">
+        <g className="vv-box vv-anim-float">
+          <rect x="-18" y="-16" width="36" height="32" rx="4" fill="#451a03" {...ST} />
+          <rect x="-12" y="-10" width="24" height="20" rx="2" fill="#92400e" />
+        </g>
       </g>
     </VocabSvgCanvas>
   ),
@@ -1953,12 +1954,14 @@ export const LESSON_VECTORS = {
       />
 
       {/* Cute striped honeybee hovering */}
-      <g className="vv-box vv-anim-float" transform="translate(230, 74)">
-        <ellipse cx="-3" cy="-9" rx="7" ry="4.5" transform="rotate(-25 -3 -9)" fill="#e0f2fe" {...ST_THIN} />
-        <ellipse cx="4" cy="-9" rx="7" ry="4.5" transform="rotate(25 4 -9)" fill="#e0f2fe" {...ST_THIN} />
-        <ellipse cx="0" cy="0" rx="11" ry="7.5" fill="#facc15" {...ST_THIN} />
-        <line x1="-3" y1="-7" x2="-3" y2="7" stroke="#1e2f47" strokeWidth="2.4" />
-        <line x1="3" y1="-7" x2="3" y2="7" stroke="#1e2f47" strokeWidth="2.4" />
+      <g transform="translate(230, 74)">
+        <g className="vv-box vv-anim-float">
+          <ellipse cx="-3" cy="-9" rx="7" ry="4.5" transform="rotate(-25 -3 -9)" fill="#e0f2fe" {...ST_THIN} />
+          <ellipse cx="4" cy="-9" rx="7" ry="4.5" transform="rotate(25 4 -9)" fill="#e0f2fe" {...ST_THIN} />
+          <ellipse cx="0" cy="0" rx="11" ry="7.5" fill="#facc15" {...ST_THIN} />
+          <line x1="-3" y1="-7" x2="-3" y2="7" stroke="#1e2f47" strokeWidth="2.4" />
+          <line x1="3" y1="-7" x2="3" y2="7" stroke="#1e2f47" strokeWidth="2.4" />
+        </g>
       </g>
     </VocabSvgCanvas>
   ),
@@ -2282,7 +2285,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(pantry31IllustratedTerms.map(kind => [kind, () => <Pantry31Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

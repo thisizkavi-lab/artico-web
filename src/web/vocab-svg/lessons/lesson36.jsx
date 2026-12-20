@@ -1,5 +1,4 @@
 import React from 'react'
-import Industries36Context, {industries36Terms} from './Industries36Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1274,10 +1273,20 @@ export const LESSON_VECTORS = {
       <rect x="56" y="122" width="82" height="20" rx="5" fill="#f1f5f9" stroke="#94a3b8" strokeWidth="1.6" />
       <circle cx="72" cy="132" r="4.5" fill="#22c55e" />
       <circle cx="92" cy="132" r="4.5" fill="#fbbf24" />
-      {/* Maintenance toolbox & crossed wrench/screwdriver on right */}
-      <line x1="186" y1="54" x2="242" y2="110" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" />
-      <circle cx="184" cy="52" r="10" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.2" />
-      <line x1="244" y1="54" x2="188" y2="110" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
+      {/* Maintenance toolbox & crossed open-end wrench/screwdriver on right */}
+      <line x1="189" y1="57" x2="242" y2="110" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="189" y1="57" x2="242" y2="110" stroke="#cbd5e1" strokeWidth="5.2" strokeLinecap="round" />
+      <g transform="translate(184 52) rotate(-45)">
+        <path
+          d="M -6 -10 L -10 -2 A 10 10 0 1 0 10 -2 L 6 -10 L 4 -2 L -4 -2 Z"
+          fill="#cbd5e1"
+          stroke="#1e2f47"
+          strokeWidth="2.1"
+          strokeLinejoin="round"
+        />
+      </g>
+      <line x1="234" y1="56" x2="188" y2="102" stroke="#1e2f47" strokeWidth="6.8" strokeLinecap="round" />
+      <line x1="234" y1="56" x2="188" y2="102" stroke="#94a3b8" strokeWidth="3.2" strokeLinecap="round" />
       <rect x="228" y="44" width="22" height="10" rx="4" transform="rotate(-45 239 49)" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2" />
       <path d="M 198 104 L 198 92 L 232 92 L 232 104" stroke="#1e2f47" strokeWidth="3.2" fill="none" />
       <rect x="170" y="104" width="90" height="56" rx="7" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" />
@@ -1580,8 +1589,10 @@ export const LESSON_VECTORS = {
       {/* Two sales professionals shaking hands across deal briefcase */}
       <PersonAvatar cx={72} cy={128} scale={1.15} jacket="#1e3a8a" />
       <PersonAvatar cx={232} cy={128} scale={1.15} jacket="#0d9488" tie="#fbbf24" />
-      <path d="M 94 134 L 140 134" stroke="#1e3a8a" strokeWidth="9" strokeLinecap="round" />
-      <path d="M 210 134 L 164 134" stroke="#0d9488" strokeWidth="9" strokeLinecap="round" />
+      <path d="M 94 134 L 140 134" stroke="#1e2f47" strokeWidth="13.2" strokeLinecap="round" />
+      <path d="M 94 134 L 140 134" stroke="#1e3a8a" strokeWidth="8.8" strokeLinecap="round" />
+      <path d="M 210 134 L 164 134" stroke="#1e2f47" strokeWidth="13.2" strokeLinecap="round" />
+      <path d="M 210 134 L 164 134" stroke="#0d9488" strokeWidth="8.8" strokeLinecap="round" />
       <ellipse cx="152" cy="134" rx="14" ry="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       <StarFourPoint cx={152} cy={106} r={9} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
@@ -1727,7 +1738,6 @@ export const LESSON_VECTORS = {
       <text x="252" y="45" textAnchor="middle" fill="#92400e" fontSize="14" fontWeight="800">$</text>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(industries36Terms.map(kind => [kind, () => <Industries36Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

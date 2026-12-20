@@ -1,8 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {actions59Motion} from './actions59Motion'
-import {Actions59Context,actions59Still} from './Actions59Context'
-import './lesson59-chair-motion.css'
 import {
   DirectionArrow,
   GroundShadow,
@@ -55,7 +51,7 @@ function ChairAction({ rises = false }) {
         <path d="M 186 127 V 159 M 213 72 Q 217 71 217 78 V 159" stroke="#85532c" strokeWidth="5" fill="none" strokeLinecap="round" />
         <path d="M 211 74 Q 221 68 229 74 L 228 94 Q 219 97 213 95 Z" fill="#e7b784" stroke="#6f442c" strokeWidth="2.1" strokeLinejoin="round" />
         <rect x="179" y="120" width="43" height="8" rx="3.5" fill="#cf9a68" stroke="#6f442c" strokeWidth="2.2" />
-        <path d={rises ? 'M 107 119 C 103 106 103 91 108 76 M 99 83 L 108 74 L 114 86' : 'M 108 75 C 103 91 103 108 107 121 M 99 114 L 108 123 L 114 111'} stroke={color} strokeWidth="2.9" strokeOpacity=".75" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <path className={rises ? 'vv-box vv-anim-slide-up' : 'vv-box vv-anim-slide-down'} d={rises ? 'M 107 119 C 103 106 103 91 108 76 M 99 83 L 108 74 L 114 86' : 'M 108 75 C 103 91 103 108 107 121 M 99 114 L 108 123 L 114 111'} stroke={color} strokeWidth="2.9" strokeOpacity=".75" fill="none" strokeLinecap="round" strokeLinejoin="round" />
         <g className="vv59-rear-leg"><Limb d={pose.rear} color="#345284" width={8.5} border={1.8} /></g>
         <Shoe cx={164} cy={156} dir={-1} color="#23477c" />
         <g className="vv59-near-leg"><Limb d={pose.near} color="#496aa3" width={9.4} border={2} /></g>
@@ -565,12 +561,13 @@ const GROUP_0_1_2 = {
       ))}
       <CheckBadge cx={250} cy={52} r={13} className="vv-anim-float" />
 
-      {/* Hands skillfully completing a neat Rubik/Origami cube below */}
+      {/* Solved neat puzzle cube resting below the mastery blueprint */}
       <rect x="190" y="138" width="28" height="28" rx="4" fill="#38bdf8" stroke="#1e2f47" strokeWidth="2.2" />
+      <rect x="190" y="138" width="14" height="14" rx="2" fill="#60a5fa" stroke="#1e2f47" strokeWidth="1.8" />
+      <rect x="204" y="152" width="14" height="14" rx="2" fill="#fbbf24" stroke="#1e2f47" strokeWidth="1.8" />
       <line x1="204" y1="138" x2="204" y2="166" stroke="#1e2f47" strokeWidth="1.8" />
       <line x1="190" y1="152" x2="218" y2="152" stroke="#1e2f47" strokeWidth="1.8" />
-      <HandCircle cx={186} cy={154} r={5.5} />
-      <HandCircle cx={222} cy={154} r={5.5} />
+      <StarFourPoint cx={232} cy={144} r={6} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
 
@@ -1073,77 +1070,9 @@ const GROUP_0_1_2 = {
     </VocabSvgCanvas>
   ),
 
-  'sit down': () => (
-    <>
-    <span className="vv59-study-only"><ChairAction /></span>
-    <span className="vv59-legacy-only"><VocabSvgCanvas bg="#f4f8fd">
-      <GroundShadow cx={162} cy={165} rx={78} ry={8} />
-      <FloorLine x1={38} x2={266} y={162} color="#cbd5e1" />
+  'sit down': () => <ChairAction />,
 
-      {/* Ghosted standing silhouette before sitting */}
-      <g opacity="0.34">
-        <circle cx="132" cy="48" r="12" fill="#93c5fd" stroke="#285bcc" strokeWidth="2" strokeDasharray="4 3" />
-        <rect x="120" y="64" width="24" height="44" rx="7" fill="#93c5fd" stroke="#285bcc" strokeWidth="2" strokeDasharray="4 3" />
-      </g>
-
-      {/* Sturdy wooden chair on right */}
-      <line x1="176" y1="126" x2="176" y2="162" stroke="#85532c" strokeWidth="5" strokeLinecap="round" />
-      <line x1="218" y1="70" x2="218" y2="162" stroke="#85532c" strokeWidth="5.5" strokeLinecap="round" />
-      <rect x="170" y="120" width="52" height="9" rx="4" fill="#b47b4c" stroke="#1e2f47" strokeWidth="2.2" />
-
-      {/* Solid seated person on chair */}
-      <Limb d="M 192 122 L 160 124 L 158 156" color="#1e3a8a" width={9.5} />
-      <Shoe cx={155} cy={159} dir={-1} color="#285bcc" />
-      <path d="M 182 82 L 210 82 L 208 122 L 182 122 Z" fill="#3b82f6" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
-      <Limb d="M 190 90 L 172 110" color="#fbd3b4" width={8.2} />
-      <HandCircle cx={170} cy={112} r={4.4} />
-      <HeadFront cx={194} cy={66} r={13.5} hair="#1e2f47" mood="smile" lookX={-1.5} />
-
-      {/* Prominent downward sitting arrow */}
-      <g className="vv-box vv-anim-slide-down">
-        <path d="M 88 54 Q 88 104 128 118" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" fill="none" />
-        <path d="M 118 122 L 131 119 L 124 108" stroke="#285bcc" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-      </g>
-    </VocabSvgCanvas></span>
-    </>
-  ),
-
-  'stand up': () => (
-    <>
-    <span className="vv59-study-only"><ChairAction rises /></span>
-    <span className="vv59-legacy-only"><VocabSvgCanvas bg="#f0fdf4">
-      <GroundShadow cx={156} cy={165} rx={82} ry={8} />
-      <FloorLine x1={38} x2={266} y={162} color="#bbf7d0" />
-
-      {/* Wooden chair on left with ghosted seated outline */}
-      <line x1="82" y1="72" x2="82" y2="162" stroke="#85532c" strokeWidth="5.5" strokeLinecap="round" />
-      <line x1="124" y1="126" x2="124" y2="162" stroke="#85532c" strokeWidth="5" strokeLinecap="round" />
-      <rect x="78" y="120" width="52" height="9" rx="4" fill="#b47b4c" stroke="#1e2f47" strokeWidth="2.2" />
-      <g opacity="0.34">
-        <circle cx="104" cy="72" r="11.5" fill="#86efac" stroke="#16a34a" strokeWidth="2" strokeDasharray="4 3" />
-        <rect x="92" y="86" width="24" height="34" rx="6" fill="#86efac" stroke="#16a34a" strokeWidth="2" strokeDasharray="4 3" />
-      </g>
-
-      {/* Solid upright person standing tall on right */}
-      <Limb d="M 186 116 L 180 156" color="#1e3a8a" width={9.5} />
-      <Limb d="M 202 116 L 208 156" color="#1d4ed8" width={9.5} />
-      <Shoe cx={178} cy={159} dir={-1} color="#16a34a" />
-      <Shoe cx={210} cy={159} dir={1} color="#16a34a" />
-      <path d="M 178 74 L 210 74 L 206 118 L 182 118 Z" fill="#22c55e" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-      <Limb d="M 180 80 L 168 108" color="#fbd3b4" width={8.2} />
-      <HandCircle cx={167} cy={110} r={4.4} />
-      <Limb d="M 208 80 L 220 108" color="#fbd3b4" width={8.2} />
-      <HandCircle cx={221} cy={110} r={4.4} />
-      <HeadFront cx={194} cy={57} r={13.5} hair="#1e2f47" mood="smile" />
-
-      {/* Prominent upward rising arrow */}
-      <g className="vv-box vv-anim-slide-up">
-        <path d="M 134 114 Q 144 64 166 56" stroke="#16a34a" strokeWidth="4" strokeLinecap="round" fill="none" />
-        <path d="M 156 52 L 169 55 L 162 67" stroke="#16a34a" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-      </g>
-    </VocabSvgCanvas></span>
-    </>
-  ),
+  'stand up': () => <ChairAction rises />,
 
   /* ========================================================================
      Group 2: Using and moving objects (16 terms)
@@ -1226,9 +1155,9 @@ const GROUP_0_1_2 = {
       {/* Incoming flight arc from left */}
       <path d="M 32 58 Q 108 38 176 90" stroke="#93c5fd" strokeWidth="3" strokeDasharray="6 5" strokeLinecap="round" fill="none" />
 
-      {/* Leather catcher's mitt / cupped hands on right */}
-      <path d="M 226 168 L 208 124" stroke="#285bcc" strokeWidth="18" strokeLinecap="round" />
-      <path d="M 226 168 L 208 124" stroke="#1e2f47" strokeWidth="22.5" strokeLinecap="round" opacity="0.15" />
+      {/* Leather catcher's mitt & grounded forearm extending off bottom-right */}
+      <polygon points="228,192 198,126 216,118 252,192" fill="#285bcc" />
+      <path d="M 228 191 L 198 126 L 216 118 L 252 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
       <path
         d="M 172 114 C 164 88 182 62 206 66 C 216 68 220 78 216 88 C 228 84 236 96 230 112 C 224 128 190 136 172 114 Z"
         fill="#b47b4c"
@@ -1322,9 +1251,11 @@ const GROUP_0_1_2 = {
 
       {/* Steady hands gently cradling a glowing glass orb / heart snowglobe */}
       <g className="vv-box vv-anim-float">
-        {/* Sleeves */}
-        <path d="M 48 146 L 96 122 L 106 142 L 62 168 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-        <path d="M 256 146 L 208 122 L 198 142 L 242 168 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+        {/* Grounded sleeves entering cleanly from left & right corners */}
+        <polygon points="0,172 96,122 106,142 14,192 0,192" fill="#285bcc" />
+        <path d="M 1 172 L 96 122 L 106 142 L 14 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <polygon points="304,172 208,122 198,142 290,192 304,192" fill="#285bcc" />
+        <path d="M 303 172 L 208 122 L 198 142 L 290 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
 
         {/* Precious glowing glass sphere */}
         <circle cx="152" cy="92" r="40" fill="#dbeafe" stroke="#1e2f47" strokeWidth="2.5" />
@@ -1406,8 +1337,10 @@ const GROUP_0_1_2 = {
       <path d="M 134 80 L 170 80 L 168 126 L 136 126 Z" fill="#3b82f6" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
       <HeadFront cx={152} cy={58} r={13.5} hair="#1e2f47" mood="smile" blush />
 
-      {/* Rising wooden crate + gripping hands */}
+      {/* Rising wooden crate + connected lifting arms & gripping hands */}
       <g className="vv-box vv-anim-slide-up">
+        <Limb d="M 134 86 L 114 96 L 118 104" color="#fbd3b4" width={8} />
+        <Limb d="M 170 86 L 190 96 L 186 104" color="#fbd3b4" width={8} />
         <rect x="120" y="80" width="64" height="40" rx="5" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
         <line x1="120" y1="93" x2="184" y2="93" stroke="#b45309" strokeWidth="2" />
         <line x1="120" y1="107" x2="184" y2="107" stroke="#b45309" strokeWidth="2" />
@@ -1535,8 +1468,9 @@ const GROUP_0_1_2 = {
 
       {/* Crisp geometric hand pointing index finger straight right */}
       <g className="vv-box vv-anim-slide-right">
-        {/* Cuff */}
-        <rect x="28" y="80" width="34" height="40" rx="6" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.5" />
+        {/* Grounded sleeve & cuff entering from left edge */}
+        <path d="M 0 80 L 56 80 Q 62 80 62 86 L 62 114 Q 62 120 56 120 L 0 120 Z" fill="#285bcc" />
+        <path d="M 1 80 L 56 80 Q 62 80 62 86 L 62 114 Q 62 120 56 120 L 1 120" fill="none" stroke="#1e2f47" strokeWidth="2.5" strokeLinecap="butt" strokeLinejoin="round" />
         <circle cx="52" cy="110" r="3" fill="#fbbf24" />
         {/* Palm + extended index finger + curled fingers */}
         <path
@@ -1640,7 +1574,10 @@ const GROUP_0_1_2 = {
           {/* Cap */}
           <rect x="138" y="38" width="28" height="16" rx="5" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
 
-          {/* Gripping hand */}
+          {/* Connected forearm sleeve & gripping hand */}
+          <polygon points="304,130 176,94 172,116 304,158" fill="#285bcc" />
+          <path d="M 303 130 L 176 94 L 172 116 L 303 158" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+          <path d="M 164 90 L 184 96 L 178 118 L 160 116 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
           <rect x="122" y="84" width="60" height="12" rx="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
           <rect x="124" y="96" width="56" height="12" rx="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
           <rect x="126" y="108" width="52" height="11" rx="5.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.1" />
@@ -1726,7 +1663,9 @@ const GROUP_3_4 = {
       <circle cx="172" cy="98" r="19" fill="#fef3c7" stroke="#1e2f47" strokeWidth="2.3" />
       <circle cx="168" cy="74" r="16" fill="#fda4af" stroke="#1e2f47" strokeWidth="2.3" />
       <circle cx="168" cy="54" r="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.9" />
-      <HandCircle cx={186} cy={142} r={6.5} />
+      <polygon points="214,192 184,146 196,138 232,192" fill="#ec4899" />
+      <path d="M 214 191 L 184 146 L 196 138 L 232 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <HandCircle cx={182} cy={141} r={6.8} />
 
       <StarFourPoint cx={216} cy={68} r={7.5} fill="#fbbf24" className="vv-anim-twinkle" />
       <StarFourPoint cx={228} cy={96} r={6} fill="#fb7185" className="vv-anim-twinkle-2" />
@@ -2041,12 +1980,13 @@ const GROUP_3_4 = {
         strokeLinejoin="round"
       />
 
-      {/* Tasting spoon held up to lips */}
+      {/* Tasting spoon held up to lips by chef's connected forearm */}
       <g className="vv-box vv-anim-wave">
+        <Limb d="M 96 154 L 136 164 L 158 140" color="#0d9488" width={10} />
         <line x1="168" y1="142" x2="124" y2="128" stroke="#94a3b8" strokeWidth="4.2" strokeLinecap="round" />
         <ellipse cx="118" cy="126" rx="11" ry="6" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2" />
         <path d="M 110 124 Q 118 114 126 124 Z" fill="#f97316" stroke="#1e2f47" strokeWidth="1.6" />
-        <HandCircle cx={158} cy={139} r={5.5} />
+        <HandCircle cx={158} cy={139} r={5.8} />
       </g>
 
       {/* Three floating flavor sensation medallions: sweet berry, sour lemon, savory herb */}
@@ -2209,10 +2149,12 @@ const GROUP_3_4 = {
         </g>
       ))}
 
-      {/* Pointing finger sliding beneath counted blocks */}
+      {/* Grounded pointing hand rising from bottom edge beneath counted block */}
       <g className="vv-box vv-anim-wave">
+        <polygon points="227,192 227,172 249,172 249,192" fill="#285bcc" />
+        <path d="M 227 191 L 227 172 L 249 172 L 249 191" fill="none" stroke="#1e2f47" strokeWidth="2.1" strokeLinecap="butt" strokeLinejoin="round" />
         <path
-          d="M 230 152 L 230 166 C 230 172 246 172 246 166 L 246 158 L 240 158 L 240 150 A 5 5 0 0 0 230 150 Z"
+          d="M 230 152 L 230 174 L 246 174 L 246 158 L 240 158 L 240 150 A 5 5 0 0 0 230 150 Z"
           fill="#fbd3b4"
           stroke="#1e2f47"
           strokeWidth="2.1"
@@ -2275,11 +2217,11 @@ const GROUP_3_4 = {
       <path d="M 96 130 L 100 134 L 108 125" stroke="#285bcc" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
       <line x1="120" y1="130" x2="172" y2="130" stroke="#285bcc" strokeWidth="3.2" strokeLinecap="round" />
 
-      {/* Energetic hand checking off the task */}
+      {/* Energetic pencil checking off the active task */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '240px 150px' }}>
         <path d="M 108 126 L 178 96 L 184 106 L 112 132 Z" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.1" strokeLinejoin="round" />
         <polygon points="104,129 110,124 113,132" fill="#1e2f47" />
-        <HandCircle cx={166} cy={106} r={10} />
+        <rect x="176" y="95" width="12" height="11" rx="2.5" transform="rotate(-24 182 100)" fill="#fda4af" stroke="#1e2f47" strokeWidth="2" />
       </g>
       <StarFourPoint cx={224} cy={56} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
@@ -2339,9 +2281,8 @@ const GROUP_3_4 = {
           strokeWidth="2.5"
           strokeLinejoin="round"
         />
-        <HandCircle cx={152} cy={72} r={5.5} />
-        <HandCircle cx={200} cy={72} r={5.5} />
       </g>
+      <DirectionArrow x1={176} y1={24} x2={176} y2={48} color="#16a34a" width={3.2} head={7} className="vv-box vv-anim-slide-down" />
 
       <StarFourPoint cx={238} cy={66} r={8.5} fill="#fbbf24" className="vv-anim-twinkle" />
       <StarFourPoint cx={252} cy={94} r={6.5} fill="#22c55e" className="vv-anim-twinkle-2" />
@@ -2407,10 +2348,20 @@ const GROUP_3_4 = {
         <polygon points="200,88 216,72 228,88" fill="#16a34a" />
       </g>
 
-      {/* Classic red reminder ribbon bow on upright finger */}
-      <rect x="234" y="132" width="14" height="38" rx="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
-      <line x1="233" y1="148" x2="249" y2="148" stroke="#ef4444" strokeWidth="3.5" />
-      <path d="M 241 148 C 231 140 231 156 241 148 C 251 140 251 156 241 148 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.6" />
+      {/* Grounded hand with red reminder ribbon bow tied around upright index finger */}
+      <g>
+        <polygon points="222,192 222,170 260,170 260,192" fill="#7c3aed" />
+        <path d="M 222 191 L 222 170 L 260 170 L 260 191" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="butt" strokeLinejoin="round" />
+        <path
+          d="M 225 170 L 225 152 C 225 144 234 144 234 150 L 234 126 A 6.5 6.5 0 0 1 247 126 L 247 148 C 254 146 260 150 260 158 L 258 170 Z"
+          fill="#fbd3b4"
+          stroke="#1e2f47"
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+        <line x1="234" y1="138" x2="247" y2="138" stroke="#ef4444" strokeWidth="3.2" />
+        <path d="M 240.5 138 C 231 131 231 145 240.5 138 C 250 131 250 145 240.5 138 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.5" />
+      </g>
       <StarFourPoint cx={148} cy={40} r={7.5} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
@@ -2639,8 +2590,5 @@ export const LESSON_VECTORS = {
   ...GROUP_0_1_2,
   ...GROUP_3_4,
 }
-
-for (const term of actions59Still) LESSON_VECTORS[term]=()=> <Actions59Context term={term}/>
-for (const [term,scene] of Object.entries(actions59Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Theater65Context,theater65Terms} from './Theater65Context'
-import {theater65Motion} from './theater65Motion'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1450,8 +1447,12 @@ export const LESSON_VECTORS = {
         <rect x="148" y="118" width="26" height="14" rx="2" transform="rotate(-12 161 125)" fill="#fde047" {...ST_THIN} />
         <rect x="156" y="122" width="26" height="14" rx="2" transform="rotate(6 169 129)" fill="#fbbf24" {...ST_THIN} />
       </g>
-      {/* Buyer hand reaching from right */}
-      <path d="M 254 144 L 196 134" stroke="#dfa378" strokeWidth="10" strokeLinecap="round" />
+      {/* Buyer sleeve & hand reaching cleanly from right edge */}
+      <path d="M 308 158 L 234 141" stroke="#1e2f47" strokeWidth="18.5" strokeLinecap="round" />
+      <path d="M 308 158 L 234 141" stroke="#0d9488" strokeWidth="14" strokeLinecap="round" />
+      <line x1="234" y1="134" x2="231" y2="148" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
+      <path d="M 229 140 L 196 134" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 229 140 L 196 134" stroke="#dfa378" strokeWidth="8.2" strokeLinecap="round" />
       <circle cx="192" cy="133" r="6" fill="#dfa378" {...ST_THIN} />
     </VocabSvgCanvas>
   ),
@@ -1876,33 +1877,29 @@ export const LESSON_VECTORS = {
         <line key={idx} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#ef4444" strokeWidth="3.4" strokeLinecap="round" />
       ))}
 
-      {/* Smaller background clapping hands */}
-      <g transform="translate(60 144) scale(0.55)" opacity="0.75">
-        <ellipse cx="-6" cy="0" rx="14" ry="22" transform="rotate(-18)" fill="#fbd3b4" {...ST} />
-        <ellipse cx="8" cy="2" rx="14" ry="22" transform="rotate(18)" fill="#dfa378" {...ST} />
-      </g>
-      <g transform="translate(244 144) scale(0.55)" opacity="0.75">
-        <ellipse cx="-6" cy="0" rx="14" ry="22" transform="rotate(-18)" fill="#dfa378" {...ST} />
-        <ellipse cx="8" cy="2" rx="14" ry="22" transform="rotate(18)" fill="#fbd3b4" {...ST} />
-      </g>
+      {/* Celebratory applause sparkles flanking the clapping hands */}
+      <StarFourPoint cx={58} cy={132} r={10} fill="#fbbf24" className="vv-anim-twinkle" />
+      <StarFourPoint cx={78} cy={154} r={6} fill="#f97316" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={246} cy={132} r={10} fill="#fbbf24" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={226} cy={154} r={6} fill="#f97316" className="vv-anim-twinkle" />
 
-      {/* Center pair of clapping hands */}
+      {/* Center pair of matching clapping hands */}
       <g className="vv-box vv-anim-heartbeat">
-        {/* Left hand & cuff */}
-        <g transform="translate(138 106) rotate(-18)">
-          <rect x="-15" y="26" width="28" height="22" rx="4" fill="#2563eb" {...ST} />
+        {/* Back / right hand & matching sleeve cuff */}
+        <g transform="translate(166 108) rotate(18)">
+          <rect x="-13" y="26" width="28" height="26" rx="4" fill="#1d4ed8" {...ST} />
           <path
-            d="M -14 26 L -16 -8 C -16 -22 -8 -24 -6 -10 L -5 -28 C -4 -36 3 -36 3 -26 L 4 -30 C 5 -38 12 -36 11 -24 L 13 -22 C 16 -28 21 -24 19 -12 L 16 14 Q 24 4 28 10 Q 30 18 14 28 Z"
-            fill="#fbd3b4"
+            d="M 14 26 L 16 -8 C 16 -22 8 -24 6 -10 L 5 -28 C 4 -36 -3 -36 -3 -26 L -4 -30 C -5 -38 -12 -36 -11 -24 L -13 -22 C -16 -28 -21 -24 -19 -12 L -16 14 Q -24 4 -28 10 Q -30 18 -14 28 Z"
+            fill="#f3c29c"
             {...ST}
           />
         </g>
-        {/* Right hand & cuff */}
-        <g transform="translate(166 108) rotate(18)">
-          <rect x="-13" y="26" width="28" height="22" rx="4" fill="#ef4444" {...ST} />
+        {/* Front / left hand & matching sleeve cuff */}
+        <g transform="translate(138 106) rotate(-18)">
+          <rect x="-15" y="26" width="28" height="26" rx="4" fill="#2563eb" {...ST} />
           <path
-            d="M 14 26 L 16 -8 C 16 -22 8 -24 6 -10 L 5 -28 C 4 -36 -3 -36 -3 -26 L -4 -30 C -5 -38 -12 -36 -11 -24 L -13 -22 C -16 -28 -21 -24 -19 -12 L -16 14 Q -24 4 -28 10 Q -30 18 -14 28 Z"
-            fill="#dfa378"
+            d="M -14 26 L -16 -8 C -16 -22 -8 -24 -6 -10 L -5 -28 C -4 -36 3 -36 3 -26 L 4 -30 C 5 -38 12 -36 11 -24 L 13 -22 C 16 -28 21 -24 19 -12 L 16 14 Q 24 4 28 10 Q 30 18 14 28 Z"
+            fill="#fbd3b4"
             {...ST}
           />
         </g>
@@ -2684,8 +2681,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of theater65Terms) LESSON_VECTORS[term]=()=> <Theater65Context term={term}/>
-for (const [term,scene] of Object.entries(theater65Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

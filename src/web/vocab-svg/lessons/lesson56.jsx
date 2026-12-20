@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Birds56Art,birds56Terms} from './Birds56Context'
-import {birds56Motion} from './birds56Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -2093,13 +2090,15 @@ export const LESSON_VECTORS = {
         <circle cx="116" cy="74.5" r="1.4" fill="#ffffff" />
       </g>
 
-      {/* Resonant night "hoo-hoo" acoustic rings & soundwaves */}
+      {/* Resonant night "hoo-hoo" acoustic soundwaves radiating from beak */}
       <g className="vv-box vv-anim-slide-right">
-        <ellipse cx="176" cy="76" rx="8" ry="12" stroke="#fbbf24" strokeWidth="3" fill="none" />
-        <ellipse cx="204" cy="68" rx="11" ry="16" stroke="#38bdf8" strokeWidth="3" fill="none" />
-        <ellipse cx="238" cy="60" rx="14" ry="21" stroke="#fbbf24" strokeWidth="2.8" fill="none" />
+        <path d="M 162 68 A 20 20 0 0 1 166 96" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+        <path d="M 184 54 A 36 36 0 0 1 190 104" stroke="#38bdf8" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+        <path d="M 208 42 A 54 54 0 0 1 216 112" stroke="#fbbf24" strokeWidth="3" strokeLinecap="round" fill="none" />
+        <path d="M 234 32 A 72 72 0 0 1 242 118" stroke="#93c5fd" strokeWidth="2.6" strokeLinecap="round" fill="none" opacity="0.82" />
       </g>
-      <path d="M 164 62 A 28 28 0 0 1 168 98" stroke="#fef08a" strokeWidth="2.6" strokeLinecap="round" fill="none" className="vv-box vv-anim-pulse-ring" />
+      <circle cx="158" cy="82" r="14" fill="none" stroke="#fef08a" strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
+      <MusicalNote x={246} y={76} color="#fde047" className="vv-anim-float" />
     </VocabSvgCanvas>
   ),
 
@@ -2256,8 +2255,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(birds56Terms.map(kind=>[kind,()=> <Birds56Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(birds56Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

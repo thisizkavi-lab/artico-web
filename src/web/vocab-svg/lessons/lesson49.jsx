@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Camping49Art,camping49Terms} from './Camping49Context'
-import {camping49Motion} from './camping49Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -790,7 +787,7 @@ export const LESSON_VECTORS = {
       <g className="vv-box vv-anim-slide-down">
         <rect x="178" y="54" width="13" height="54" rx="4" transform="rotate(-38 184 81)" fill="#92400e" {...ST} />
       </g>
-      <DirectionArrow x1={218} y1="44" x2="196" y2="68" color="#285bcc" width={3} head={8} />
+      <DirectionArrow x1={218} y1={44} x2={196} y2={68} color="#285bcc" width={3} head={8} />
 
       {/* Lit wooden match igniting kindling on left */}
       <line x1="64" y1="126" x2="112" y2="140" stroke="#fde68a" strokeWidth="4.5" strokeLinecap="round" />
@@ -1195,14 +1192,23 @@ export const LESSON_VECTORS = {
         <rect x="108" y="142" width="16" height="8" rx="3" transform="rotate(-10 116 146)" fill="#78350f" {...ST_THIN} />
         <rect x="160" y="130" width="16" height="8" rx="3" transform="rotate(-10 168 134)" fill="#78350f" {...ST_THIN} />
         {/* Arm & trekking pole */}
-        <path d="M 144 80 L 168 90" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="168" y1="82" x2="184" y2="136" stroke="#475569" strokeWidth="2.6" strokeLinecap="round" />
+        <line x1="169" y1="82" x2="184" y2="136" stroke="#475569" strokeWidth="2.8" strokeLinecap="round" />
+        <path d="M 144 80 L 157 86" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 144 80 L 157 86" stroke="#285bcc" strokeWidth="5.5" strokeLinecap="round" />
+        <path d="M 157 86 L 169 90" stroke="#1e2f47" strokeWidth="8.2" strokeLinecap="round" />
+        <path d="M 157 86 L 169 90" stroke="#fbd3b4" strokeWidth="4.6" strokeLinecap="round" />
+        <circle cx="170" cy="90" r="4.2" fill="#fbd3b4" {...ST_THIN} />
       </g>
     </VocabSvgCanvas>
   ),
 
-  'insect repellent': () => (
+  'insect repellent': (uid) => (
     <VocabSvgCanvas bg="#f4f8fd">
+      <defs>
+        <clipPath id={`${uid}-shield`}>
+          <circle cx="196" cy="112" r="52" />
+        </clipPath>
+      </defs>
       <GroundShadow cx={82} cy={166} rx={36} ry={7} />
 
       {/* Pump repellent lotion/mist bottle on left */}
@@ -1214,11 +1220,19 @@ export const LESSON_VECTORS = {
 
       {/* Protected skin/arm inside glowing repellent barrier dome */}
       <circle cx="196" cy="112" r="54" fill="#ccfbf1" opacity="0.45" />
-      <circle cx="196" cy="112" r="54" fill="none" stroke="#0d9488" strokeWidth="2.6" strokeDasharray="6 4" />
       <circle cx="196" cy="112" r="46" fill="none" stroke="#14b8a6" strokeWidth="2" className="vv-box vv-anim-pulse-ring" />
 
-      {/* Forearm resting safely inside shield */}
-      <path d="M 164 146 L 194 108 C 200 102 212 108 206 118 L 184 152 Z" fill="#fbd3b4" {...ST} />
+      {/* Sleeved forearm & hand cleanly anchored inside shield circle */}
+      <g clipPath={`url(#${uid}-shield)`}>
+        <path
+          d="M 171 131 L 194 106 C 197 103 196 95 201 92 C 205 90 208 94 207 100 L 218 90 C 222 87 227 92 223 96 L 214 105 L 225 97 C 229 94 233 99 229 103 L 218 112 L 226 108 C 230 106 233 111 228 115 L 214 125 L 186 142 Z"
+          fill="#fbd3b4"
+          {...ST}
+        />
+        <path d="M 140 162 L 170 128 L 188 142 L 162 172 Z" fill="#285bcc" {...ST} />
+        <path d="M 165 133 L 171 127 L 189 141 L 183 147 Z" fill="#e2e8f0" {...ST_THIN} />
+      </g>
+      <circle cx="196" cy="112" r="54" fill="none" stroke="#0d9488" strokeWidth="2.6" strokeDasharray="6 4" />
 
       {/* Mosquitoes bouncing / repelled away from barrier */}
       <path d="M 268 48 Q 242 64 268 82" fill="none" stroke="#ef4444" strokeWidth="2.4" strokeLinecap="round" />
@@ -1555,7 +1569,11 @@ export const LESSON_VECTORS = {
         <line x1="138" y1="88" x2="152" y2="118" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
         <line x1="152" y1="118" x2="148" y2="138" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
         <path d="M 134 88 L 166 64 L 174 74 L 144 96 Z" fill="#285bcc" {...ST_THIN} />
-        <line x1="168" y1="68" x2="192" y2="82" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
+        <line x1="168" y1="68" x2="180" y2="75" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+        <line x1="168" y1="68" x2="180" y2="75" stroke="#285bcc" strokeWidth="5.2" strokeLinecap="round" />
+        <line x1="180" y1="75" x2="192" y2="82" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+        <line x1="180" y1="75" x2="192" y2="82" stroke="#fbd3b4" strokeWidth="4.4" strokeLinecap="round" />
+        <circle cx="192" cy="82" r="3.8" fill="#fbd3b4" {...ST_THIN} />
         <circle cx="174" cy="52" r="9.5" fill="#fbd3b4" {...ST_THIN} />
         {/* Aero helmet */}
         <path d="M 160 50 C 162 38 184 38 188 48 Z" fill="#fbbf24" {...ST_THIN} />
@@ -1648,7 +1666,11 @@ export const LESSON_VECTORS = {
         <circle cx="208" cy="64" r="10" fill="#fbd3b4" {...ST_THIN} />
         <path d="M 198 76 L 218 76 L 216 114 L 198 114 Z" fill="#f97316" {...ST_THIN} />
         {/* Hand releasing handlebar + legs stepping onto ground */}
-        <line x1="198" y1="82" x2="168" y2="86" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
+        <line x1="198" y1="82" x2="183" y2="84" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+        <line x1="198" y1="82" x2="183" y2="84" stroke="#f97316" strokeWidth="5.2" strokeLinecap="round" />
+        <line x1="183" y1="84" x2="168" y2="86" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+        <line x1="183" y1="84" x2="168" y2="86" stroke="#fbd3b4" strokeWidth="4.4" strokeLinecap="round" />
+        <circle cx="167" cy="86" r="3.8" fill="#fbd3b4" {...ST_THIN} />
         <line x1="202" y1="114" x2="188" y2="148" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
         <line x1="212" y1="114" x2="226" y2="156" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
         <rect x="222" y="154" width="14" height="6" rx="2.5" fill="#334155" />
@@ -1678,17 +1700,21 @@ export const LESSON_VECTORS = {
 
       {/* Rider swinging leg UP and ONTO the saddle */}
       <g className="vv-box vv-anim-slide-up">
-        <circle cx="118" cy="62" r="10" fill="#fbd3b4" {...ST_THIN} />
-        <path d="M 110 74 L 128 74 L 126 112 L 108 112 Z" fill="#16a34a" {...ST_THIN} />
-        <line x1="126" y1="80" x2="190" y2="80" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
+        <circle cx="128" cy="64" r="10" fill="#fbd3b4" {...ST_THIN} />
+        <path d="M 116 76 L 136 76 L 130 112 L 112 112 Z" fill="#16a34a" {...ST_THIN} />
+        <path d="M 134 81 L 158 84" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+        <path d="M 134 81 L 158 84" stroke="#16a34a" strokeWidth="5.2" strokeLinecap="round" />
+        <path d="M 158 84 L 189 80" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+        <path d="M 158 84 L 189 80" stroke="#fbd3b4" strokeWidth="4.4" strokeLinecap="round" />
+        <circle cx="190" cy="80" r="3.8" fill="#fbd3b4" {...ST_THIN} />
         {/* Standing push-off leg + swinging leg arching over saddle */}
-        <line x1="112" y1="112" x2="98" y2="156" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
-        <line x1="122" y1="108" x2="158" y2="86" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
+        <line x1="116" y1="112" x2="100" y2="156" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
+        <line x1="126" y1="108" x2="158" y2="86" stroke="#1e293b" strokeWidth="6.5" strokeLinecap="round" />
       </g>
 
       {/* Bold curved mounting arrow from ground UP onto saddle */}
-      <path d="M 68 134 Q 94 38 162 78" fill="none" stroke="#16a34a" strokeWidth="3.4" strokeLinecap="round" strokeDasharray="6 4" />
-      <DirectionArrow x1={146} y1={68} x2={164} y2={80} color="#16a34a" width={3.4} head={9} />
+      <path d="M 64 134 Q 112 14 166 72" fill="none" stroke="#16a34a" strokeWidth="3.4" strokeLinecap="round" strokeDasharray="6 4" />
+      <DirectionArrow x1={150} y1={59} x2={168} y2={74} color="#16a34a" width={3.4} head={9} />
     </VocabSvgCanvas>
   ),
 
@@ -2207,10 +2233,16 @@ export const LESSON_VECTORS = {
       <rect x="66" y="150" width="9" height="6" rx="2" fill="#475569" {...ST_THIN} />
       <rect x="210" y="144" width="10" height="7" rx="2" fill="#475569" {...ST_THIN} />
 
-      {/* Approaching bike wheel jolting at hazard + warning triangle */}
+      {/* Approaching bike wheel jolting at pothole rim + impact jolt lines */}
       <g className="vv-box vv-anim-shiver">
-        <SpokedWheel cx={52} cy={98} r={28} />
-        <line x1="38" y1="54" x2="52" y2="98" stroke="#285bcc" strokeWidth="4.5" strokeLinecap="round" />
+        <SpokedWheel cx={64} cy={114} r={28} />
+        {/* Frame & fork anchored continuously from left edge */}
+        <path d="M -10 56 L 44 58 L 64 114 M -10 98 L 46 68" fill="none" stroke="#1e2f47" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M -10 56 L 44 58 L 64 114 M -10 98 L 46 68" fill="none" stroke="#285bcc" strokeWidth="4.6" strokeLinecap="round" strokeLinejoin="round" />
+        <polyline points="44,58 40,44 56,42" fill="none" stroke="#1e2f47" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+        {/* Impact shock ticks at rim contact */}
+        <line x1="90" y1="106" x2="99" y2="96" stroke="#fde047" strokeWidth="3" strokeLinecap="round" />
+        <line x1="98" y1="114" x2="109" y2="108" stroke="#ef4444" strokeWidth="2.8" strokeLinecap="round" />
       </g>
 
       <polygon points="146,42 126,76 166,76" fill="#fbbf24" {...ST} />
@@ -2315,8 +2347,6 @@ export const LESSON_VECTORS = {
       <DirectionArrow x1={242} y1={46} x2={208} y2={66} color="#ef4444" width={3.2} head={8} />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(camping49Terms.map(kind=>[kind,()=> <Camping49Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(camping49Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

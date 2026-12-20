@@ -1,5 +1,4 @@
 import React from 'react'
-import {Beach50Art,beach50Terms} from './Beach50Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -127,25 +126,25 @@ export const LESSON_VECTORS = {
       {/* Sideways scuttling crab */}
       <g className="vv-box vv-anim-wave">
         {/* Left 3 walking legs */}
-        <path d="M 112 108 L 80 104 L 62 126" fill="none" stroke="#dc2626" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 112 108 L 80 104 L 62 126" fill="none" {...ST} />
-        <path d="M 110 118 L 76 122 L 60 144" fill="none" stroke="#dc2626" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 110 118 L 76 122 L 60 144" fill="none" {...ST} />
-        <path d="M 116 128 L 88 138 L 76 156" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 116 128 L 88 138 L 76 156" fill="none" {...ST} />
+        <path d="M 112 108 L 80 104 L 62 126" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 112 108 L 80 104 L 62 126" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 110 118 L 76 122 L 60 144" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 110 118 L 76 122 L 60 144" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 116 128 L 88 138 L 76 156" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 116 128 L 88 138 L 76 156" fill="none" stroke="#dc2626" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Right 3 walking legs */}
-        <path d="M 192 108 L 224 104 L 242 126" fill="none" stroke="#dc2626" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 192 108 L 224 104 L 242 126" fill="none" {...ST} />
-        <path d="M 194 118 L 228 122 L 244 144" fill="none" stroke="#dc2626" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 194 118 L 228 122 L 244 144" fill="none" {...ST} />
-        <path d="M 188 128 L 216 138 L 228 156" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 188 128 L 216 138 L 228 156" fill="none" {...ST} />
+        <path d="M 192 108 L 224 104 L 242 126" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 192 108 L 224 104 L 242 126" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 194 118 L 228 122 L 244 144" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 194 118 L 228 122 L 244 144" fill="none" stroke="#dc2626" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 188 128 L 216 138 L 228 156" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 188 128 L 216 138 L 228 156" fill="none" stroke="#dc2626" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Left raised snapping pincer claw */}
         <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '112px 92px' }}>
-          <path d="M 112 92 Q 92 78 88 58" fill="none" stroke="#ef4444" strokeWidth="8" strokeLinecap="round" />
-          <path d="M 112 92 Q 92 78 88 58" fill="none" {...ST} />
+          <path d="M 112 92 Q 92 78 88 58" fill="none" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" />
+          <path d="M 112 92 Q 92 78 88 58" fill="none" stroke="#ef4444" strokeWidth="7.5" strokeLinecap="round" />
           <path
             d="M 88 60 C 66 58 58 38 74 26 C 80 36 86 42 88 44 C 92 38 98 30 104 28 C 114 40 106 58 88 60 Z"
             fill="#ef4444"
@@ -156,8 +155,8 @@ export const LESSON_VECTORS = {
 
         {/* Right raised snapping pincer claw */}
         <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '192px 92px' }}>
-          <path d="M 192 92 Q 212 78 216 58" fill="none" stroke="#ef4444" strokeWidth="8" strokeLinecap="round" />
-          <path d="M 192 92 Q 212 78 216 58" fill="none" {...ST} />
+          <path d="M 192 92 Q 212 78 216 58" fill="none" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" />
+          <path d="M 192 92 Q 212 78 216 58" fill="none" stroke="#ef4444" strokeWidth="7.5" strokeLinecap="round" />
           <path
             d="M 216 60 C 238 58 246 38 230 26 C 224 36 218 42 216 44 C 212 38 206 30 200 28 C 190 40 198 58 216 60 Z"
             fill="#ef4444"
@@ -167,10 +166,10 @@ export const LESSON_VECTORS = {
         </g>
 
         {/* Stalked eyes */}
-        <line x1="136" y1="80" x2="134" y2="60" stroke="#dc2626" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="136" y1="80" x2="134" y2="60" {...ST} />
-        <line x1="168" y1="80" x2="170" y2="60" stroke="#dc2626" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="168" y1="80" x2="170" y2="60" {...ST} />
+        <line x1="136" y1="80" x2="134" y2="60" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="136" y1="80" x2="134" y2="60" stroke="#dc2626" strokeWidth="5.2" strokeLinecap="round" />
+        <line x1="168" y1="80" x2="170" y2="60" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="168" y1="80" x2="170" y2="60" stroke="#dc2626" strokeWidth="5.2" strokeLinecap="round" />
         <circle cx="134" cy="56" r="7.5" fill="#ffffff" {...ST} />
         <circle cx="135" cy="56" r="3.6" fill="#1e2f47" />
         <circle cx="136.5" cy="54.5" r="1.3" fill="#ffffff" />
@@ -535,11 +534,12 @@ export const LESSON_VECTORS = {
       {/* Prone bodyboarder riding short rectangular boogie board */}
       <g className="vv-box vv-anim-float">
         {/* Kicking legs & swim flippers at left */}
-        <path d="M 118 118 L 82 106 L 64 96" fill="none" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
-        <path d="M 118 118 L 82 106" fill="none" {...ST} />
+        <path d="M 118 118 L 82 106 L 64 96" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 118 118 L 82 106 L 64 96" fill="none" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
         <polygon points="78,104 54,88 48,100 74,110" fill="#2563eb" {...ST_THIN} />
 
-        <path d="M 122 126 L 86 124 L 68 120" fill="none" stroke="#dfa378" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 122 126 L 86 124 L 68 120" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 122 126 L 86 124 L 68 120" fill="none" stroke="#dfa378" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
         <polygon points="82,122 56,114 54,126 80,128" fill="#3b82f6" {...ST_THIN} />
 
         {/* Kick splash */}
@@ -561,8 +561,8 @@ export const LESSON_VECTORS = {
           {...ST}
         />
         {/* Arms holding front nose of bodyboard */}
-        <path d="M 184 112 L 204 120 L 224 116" fill="none" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 184 112 L 204 120 L 224 116" fill="none" {...ST} />
+        <path d="M 184 112 L 204 120 L 224 116" fill="none" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 184 112 L 204 120 L 224 116" fill="none" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Smiling head raised above nose */}
         <circle cx="196" cy="90" r="15" fill="#fbd3b4" {...ST} />
@@ -681,18 +681,18 @@ export const LESSON_VECTORS = {
       {/* Relaxed person sunbathing with sunglasses */}
       <g>
         {/* Stretched legs */}
-        <path d="M 178 142 L 238 143" stroke="#fbd3b4" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 178 142 L 238 143" {...ST} />
-        <path d="M 238 143 L 244 133" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
-        <path d="M 238 143 L 244 133" {...ST} />
+        <path d="M 178 142 L 238 143" stroke="#1e2f47" strokeWidth="15" strokeLinecap="round" />
+        <path d="M 238 143 L 244 133" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" />
+        <path d="M 178 142 L 238 143" stroke="#fbd3b4" strokeWidth="10.5" strokeLinecap="round" />
+        <path d="M 238 143 L 244 133" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
 
         {/* Swim trunks & sun-warmed torso */}
         <rect x="164" y="134" width="24" height="14" rx="5" fill="#2563eb" {...ST} />
         <path d="M 138 122 L 168 136 L 164 146 L 132 132 Z" fill="#fbd3b4" {...ST} />
 
         {/* Relaxed arm behind head */}
-        <path d="M 144 126 L 124 112 L 136 106" fill="none" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 144 126 L 124 112 L 136 106" fill="none" {...ST} />
+        <path d="M 144 126 L 124 112 L 136 106" fill="none" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 144 126 L 124 112 L 136 106" fill="none" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Head with cool dark sunglasses facing sun */}
         <circle cx="136" cy="106" r="13" fill="#fbd3b4" {...ST} />
@@ -754,20 +754,20 @@ export const LESSON_VECTORS = {
         />
 
         {/* Bent legs in athletic surf stance */}
-        <path d="M 156 102 L 140 118 L 144 136" fill="none" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 156 102 L 140 118 L 144 136" fill="none" {...ST} />
-        <path d="M 168 102 L 184 114 L 182 128" fill="none" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 168 102 L 184 114 L 182 128" fill="none" {...ST} />
+        <path d="M 156 102 L 140 118 L 144 136" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 156 102 L 140 118 L 144 136" fill="none" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 168 102 L 184 114 L 182 128" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 168 102 L 184 114 L 182 128" fill="none" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Boardshorts & sporty rashguard */}
         <path d="M 148 94 L 176 94 L 180 110 L 144 110 Z" fill="#1e3a8a" {...ST} />
         <path d="M 150 68 L 174 68 L 176 96 L 148 96 Z" fill="#f97316" {...ST} />
 
         {/* Outstretched balance arms */}
-        <path d="M 150 74 L 122 68" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
-        <path d="M 150 74 L 122 68" {...ST} />
-        <path d="M 174 74 L 204 66" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
-        <path d="M 174 74 L 204 66" {...ST} />
+        <path d="M 150 74 L 122 68" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+        <path d="M 150 74 L 122 68" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
+        <path d="M 174 74 L 204 66" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+        <path d="M 174 74 L 204 66" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
 
         {/* Smiling head */}
         <circle cx="164" cy="52" r="13" fill="#fbd3b4" {...ST} />
@@ -839,8 +839,8 @@ export const LESSON_VECTORS = {
 
       {/* Low-slung portable tubular aluminum beach chair on sand */}
       {/* Rear folding support leg */}
-      <path d="M 116 94 L 92 148 L 138 148" fill="none" stroke="#94a3b8" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 116 94 L 92 148 L 138 148" fill="none" {...ST} />
+      <path d="M 116 94 L 92 148 L 138 148" fill="none" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 116 94 L 92 148 L 138 148" fill="none" stroke="#94a3b8" strokeWidth="5.2" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Tilted striped backrest frame */}
       <path
@@ -861,20 +861,23 @@ export const LESSON_VECTORS = {
       <path
         d="M 146 130 L 146 154 L 208 154 L 208 130"
         fill="none"
-        stroke="#cbd5e1"
-        strokeWidth="6"
+        stroke="#1e2f47"
+        strokeWidth="10"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 146 130 L 146 154 L 208 154 L 208 130"
         fill="none"
-        {...ST}
+        stroke="#cbd5e1"
+        strokeWidth="5.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
 
       {/* Molded armrests & side frame */}
-      <line x1="112" y1="98" x2="146" y2="150" stroke="#cbd5e1" strokeWidth="5" strokeLinecap="round" />
-      <line x1="112" y1="98" x2="146" y2="150" {...ST} />
+      <line x1="112" y1="98" x2="146" y2="150" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+      <line x1="112" y1="98" x2="146" y2="150" stroke="#cbd5e1" strokeWidth="4.8" strokeLinecap="round" />
       <rect x="104" y="92" width="48" height="9" rx="4.5" fill="#1e3a8a" {...ST} />
       <rect x="168" y="90" width="46" height="8.5" rx="4.2" fill="#1e3a8a" {...ST} />
     </VocabSvgCanvas>
@@ -919,14 +922,16 @@ export const LESSON_VECTORS = {
         <path
           d="M 82 76 C 82 126 166 126 166 76"
           fill="none"
-          stroke="#ffffff"
-          strokeWidth="5.5"
+          stroke="#1e2f47"
+          strokeWidth="9"
           strokeLinecap="round"
         />
         <path
           d="M 82 76 C 82 126 166 126 166 76"
           fill="none"
-          {...ST_THIN}
+          stroke="#ffffff"
+          strokeWidth="5.2"
+          strokeLinecap="round"
         />
         <circle cx="84" cy="76" r="3.5" fill="#ffffff" {...ST_THIN} />
         <circle cx="164" cy="76" r="3.5" fill="#ffffff" {...ST_THIN} />
@@ -1026,8 +1031,10 @@ export const LESSON_VECTORS = {
 
       {/* Classic folding wooden X-frame seaside deck chair with striped sling */}
       {/* Far-side wooden frame struts */}
-      <line x1="112" y1="148" x2="202" y2="34" stroke="#85532c" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="104" y1="102" x2="208" y2="148" stroke="#85532c" strokeWidth="6.5" strokeLinecap="round" />
+      <line x1="112" y1="148" x2="202" y2="34" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <line x1="112" y1="148" x2="202" y2="34" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
+      <line x1="104" y1="102" x2="208" y2="148" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <line x1="104" y1="102" x2="208" y2="148" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
 
       {/* Continuous sagging red-and-cream striped canvas sling */}
       <path
@@ -1046,14 +1053,14 @@ export const LESSON_VECTORS = {
       />
 
       {/* Near-side wooden X-frame struts + rear adjustment prop */}
-      <line x1="154" y1="154" x2="168" y2="86" stroke="#9a6234" strokeWidth="6" strokeLinecap="round" />
-      <line x1="154" y1="154" x2="168" y2="86" {...ST} />
+      <line x1="154" y1="154" x2="168" y2="86" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <line x1="154" y1="154" x2="168" y2="86" stroke="#9a6234" strokeWidth="5.8" strokeLinecap="round" />
 
-      <line x1="94" y1="156" x2="178" y2="38" stroke="#b47b4c" strokeWidth="7" strokeLinecap="round" />
-      <line x1="94" y1="156" x2="178" y2="38" {...ST} />
+      <line x1="94" y1="156" x2="178" y2="38" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <line x1="94" y1="156" x2="178" y2="38" stroke="#b47b4c" strokeWidth="6.6" strokeLinecap="round" />
 
-      <line x1="86" y1="110" x2="192" y2="156" stroke="#c88d58" strokeWidth="7" strokeLinecap="round" />
-      <line x1="86" y1="110" x2="192" y2="156" {...ST} />
+      <line x1="86" y1="110" x2="192" y2="156" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <line x1="86" y1="110" x2="192" y2="156" stroke="#c88d58" strokeWidth="6.6" strokeLinecap="round" />
 
       {/* Brass pivot rivet at X-joint */}
       <circle cx="131" cy="104" r="3" fill="#fbbf24" {...ST_THIN} />
@@ -1130,14 +1137,16 @@ export const LESSON_VECTORS = {
       <path
         d="M 134 84 C 134 26 170 26 170 84"
         fill="none"
-        stroke="#b46f2c"
-        strokeWidth="9"
+        stroke="#1e2f47"
+        strokeWidth="13"
         strokeLinecap="round"
       />
       <path
         d="M 134 84 C 134 26 170 26 170 84"
         fill="none"
-        {...ST}
+        stroke="#b46f2c"
+        strokeWidth="8.5"
+        strokeLinecap="round"
       />
 
       {/* Picnic treats peeking from right half */}
@@ -1276,8 +1285,8 @@ export const LESSON_VECTORS = {
       {/* Left twisted cotton fringe tassels */}
       {[88, 100, 112, 124, 136].map((ty, idx) => (
         <g key={ty}>
-          <line x1={62 - idx * 3} y1={ty} x2={46 - idx * 3} y2={ty + 3} stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
-          <line x1={62 - idx * 3} y1={ty} x2={46 - idx * 3} y2={ty + 3} {...ST_THIN} />
+          <line x1={62 - idx * 3} y1={ty} x2={46 - idx * 3} y2={ty + 3} stroke="#1e2f47" strokeWidth="6.8" strokeLinecap="round" />
+          <line x1={62 - idx * 3} y1={ty} x2={46 - idx * 3} y2={ty + 3} stroke="#ffffff" strokeWidth="3.6" strokeLinecap="round" />
         </g>
       ))}
 
@@ -1313,8 +1322,8 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={142} cy={166} rx={68} ry={10} opacity={0.14} />
 
       {/* Tilted beach umbrella pole planted into sand mound */}
-      <line x1="164" y1="54" x2="134" y2="164" stroke="#e2e8f0" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="164" y1="54" x2="134" y2="164" {...ST} />
+      <line x1="164" y1="54" x2="134" y2="164" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+      <line x1="164" y1="54" x2="134" y2="164" stroke="#e2e8f0" strokeWidth="6" strokeLinecap="round" />
       {/* Height latch collar */}
       <rect x="143" y="114" width="10" height="8" rx="2" transform="rotate(15 148 118)" fill="#ef4444" {...ST_THIN} />
 
@@ -1553,13 +1562,16 @@ export const LESSON_VECTORS = {
         <path
           d="M 152 36 C 188 22 222 56 208 92 C 222 128 188 162 152 148 C 116 162 82 128 96 92 C 82 56 116 22 152 36 Z"
           fill="none"
-          stroke="#ffffff"
-          strokeWidth="4.5"
+          stroke="#1e2f47"
+          strokeWidth="8"
+          strokeLinejoin="round"
         />
         <path
           d="M 152 36 C 188 22 222 56 208 92 C 222 128 188 162 152 148 C 116 162 82 128 96 92 C 82 56 116 22 152 36 Z"
           fill="none"
-          {...ST_THIN}
+          stroke="#ffffff"
+          strokeWidth="4.4"
+          strokeLinejoin="round"
         />
 
         {/* White ring torus with center cutout */}
@@ -1601,15 +1613,15 @@ export const LESSON_VECTORS = {
 
       {/* Elevated white wooden lifeguard stand / chair */}
       <g>
-        <line x1="94" y1="98" x2="78" y2="172" stroke="#ffffff" strokeWidth="7" strokeLinecap="round" />
-        <line x1="94" y1="98" x2="78" y2="172" {...ST} />
-        <line x1="154" y1="98" x2="170" y2="172" stroke="#ffffff" strokeWidth="7" strokeLinecap="round" />
-        <line x1="154" y1="98" x2="170" y2="172" {...ST} />
+        <line x1="94" y1="98" x2="78" y2="172" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <line x1="94" y1="98" x2="78" y2="172" stroke="#ffffff" strokeWidth="6.5" strokeLinecap="round" />
+        <line x1="154" y1="98" x2="170" y2="172" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <line x1="154" y1="98" x2="170" y2="172" stroke="#ffffff" strokeWidth="6.5" strokeLinecap="round" />
         {/* Ladder rungs & cross-brace */}
-        <line x1="86" y1="132" x2="162" y2="132" stroke="#ffffff" strokeWidth="6" />
-        <line x1="86" y1="132" x2="162" y2="132" {...ST} />
-        <line x1="82" y1="154" x2="166" y2="154" stroke="#ffffff" strokeWidth="6" />
-        <line x1="82" y1="154" x2="166" y2="154" {...ST} />
+        <line x1="86" y1="132" x2="162" y2="132" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="86" y1="132" x2="162" y2="132" stroke="#ffffff" strokeWidth="5.5" strokeLinecap="round" />
+        <line x1="82" y1="154" x2="166" y2="154" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="82" y1="154" x2="166" y2="154" stroke="#ffffff" strokeWidth="5.5" strokeLinecap="round" />
         {/* Seat & backrest */}
         <rect x="88" y="92" width="72" height="9" rx="3" fill="#ffffff" {...ST} />
         <rect x="92" y="56" width="8" height="40" rx="3" fill="#ffffff" {...ST} />
@@ -1618,8 +1630,8 @@ export const LESSON_VECTORS = {
       {/* Alert lifeguard scanning the water */}
       <g>
         {/* Seated legs */}
-        <path d="M 132 94 L 154 108 L 152 130" fill="none" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 132 94 L 154 108 L 152 130" fill="none" {...ST} />
+        <path d="M 132 94 L 154 108 L 152 130" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 132 94 L 154 108 L 152 130" fill="none" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" strokeLinejoin="round" />
         <rect x="114" y="84" width="26" height="14" rx="4" fill="#dc2626" {...ST} />
 
         {/* Red lifeguard uniform tank with geometric white cross emblem */}
@@ -1637,8 +1649,8 @@ export const LESSON_VECTORS = {
         <line x1="128" y1="35" x2="147" y2="37" stroke="#dc2626" strokeWidth="3.5" strokeLinecap="round" />
         <rect x="128" y="38" width="9" height="4.5" rx="1.5" fill="#0f172a" />
         {/* Arm raised shading eyes / scanning */}
-        <path d="M 136 62 L 154 48 L 142 36" fill="none" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 136 62 L 154 48 L 142 36" fill="none" {...ST} />
+        <path d="M 136 62 L 154 48 L 142 36" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 136 62 L 154 48 L 142 36" fill="none" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" strokeLinejoin="round" />
       </g>
 
       {/* Iconic red torpedo rescue buoy (rescue can) mounted at side */}
@@ -1669,14 +1681,16 @@ export const LESSON_VECTORS = {
       <path
         d="M 64 96 C 48 96 48 114 66 114 M 184 96 C 200 96 200 114 182 114"
         fill="none"
-        stroke="#0284c7"
-        strokeWidth="6.5"
+        stroke="#1e2f47"
+        strokeWidth="10"
         strokeLinecap="round"
       />
       <path
         d="M 64 96 C 48 96 48 114 66 114 M 184 96 C 200 96 200 114 182 114"
         fill="none"
-        {...ST_THIN}
+        stroke="#0284c7"
+        strokeWidth="6"
+        strokeLinecap="round"
       />
 
       {/* Wide diving mask with nose pocket */}
@@ -1712,14 +1726,16 @@ export const LESSON_VECTORS = {
         <path
           d="M 221 124 C 221 154 184 156 178 138"
           fill="none"
-          stroke="#0284c7"
-          strokeWidth="13"
+          stroke="#1e2f47"
+          strokeWidth="17"
           strokeLinecap="round"
         />
         <path
           d="M 221 124 C 221 154 184 156 178 138"
           fill="none"
-          {...ST}
+          stroke="#0284c7"
+          strokeWidth="12.5"
+          strokeLinecap="round"
         />
         <ellipse cx="174" cy="136" rx="11" ry="7" transform="rotate(-20 174 136)" fill="#38bdf8" {...ST} />
       </g>
@@ -1848,15 +1864,18 @@ export const LESSON_VECTORS = {
         <path
           d="M 93 102 Q 98 72 114 54 Q 130 72 135 102"
           fill="none"
-          stroke="#ffffff"
-          strokeWidth="8"
+          stroke="#1e2f47"
+          strokeWidth="12"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M 93 102 Q 98 72 114 54 Q 130 72 135 102"
           fill="none"
-          {...ST}
+          stroke="#ffffff"
+          strokeWidth="7.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <circle cx="114" cy="54" r="4.5" fill="#1e2f47" />
       </g>
@@ -1880,15 +1899,18 @@ export const LESSON_VECTORS = {
         <path
           d="M 169 102 Q 174 72 190 54 Q 206 72 211 102"
           fill="none"
-          stroke="#ffffff"
-          strokeWidth="8"
+          stroke="#1e2f47"
+          strokeWidth="12"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M 169 102 Q 174 72 190 54 Q 206 72 211 102"
           fill="none"
-          {...ST}
+          stroke="#ffffff"
+          strokeWidth="7.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <circle cx="190" cy="54" r="4.5" fill="#1e2f47" />
       </g>
@@ -1982,7 +2004,6 @@ export const LESSON_VECTORS = {
       />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(beach50Terms.map(kind=>[kind,()=> <Beach50Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

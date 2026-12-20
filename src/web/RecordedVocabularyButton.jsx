@@ -19,7 +19,7 @@ export function VocabularyAudioScope({ topic, children }) {
 }
 
 export default function RecordedVocabularyButton({
-  text, topic: explicitTopic, fallbackTopic, japanese = false, rate = 1, className = '',
+  text, clipKey, fallbackKey, topic: explicitTopic, fallbackTopic, japanese = false, rate = 1, className = '',
   labels,
 }) {
   const [voiceGender] = useLearnerVoiceGender()
@@ -27,7 +27,8 @@ export default function RecordedVocabularyButton({
   const topic = explicitTopic ?? scope
   const group = vocabularyRecordingGroup(topic ?? 0)
   const fallbackGroup = fallbackTopic && fallbackTopic !== topic ? vocabularyRecordingGroup(fallbackTopic) : null
-  const id = `${group}:${text}`
+  const primaryKey = clipKey || text
+  const id = `${group}:${primaryKey}`
   const [phase, setPhase] = useState('idle')
   const request = useRef(0)
   const resume = useRef(0)
@@ -39,6 +40,12 @@ export default function RecordedVocabularyButton({
     warm.current = null
   }
   function primaryClip() {
+    if (clipKey && clipKey !== text) {
+      return (
+        recordedClip(group, clipKey, undefined, voiceGender) ||
+        (fallbackKey ? recordedClip(group, fallbackKey, undefined, voiceGender) : null)
+      )
+    }
     return recordedClip(group, text, undefined, voiceGender)
   }
   async function findClip() {
@@ -48,7 +55,10 @@ export default function RecordedVocabularyButton({
     clip = primaryClip()
     if (clip || !fallbackGroup) return clip
     await loadRecordingGroup(fallbackGroup)
-    return recordedClip(fallbackGroup, text, undefined, voiceGender)
+    return (
+      recordedClip(fallbackGroup, primaryKey, undefined, voiceGender) ||
+      (fallbackKey && fallbackKey !== primaryKey ? recordedClip(fallbackGroup, fallbackKey, undefined, voiceGender) : null)
+    )
   }
 
   function prepare() {

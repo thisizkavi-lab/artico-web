@@ -1,6 +1,3 @@
-import {Shopping73Context,shopping73Terms} from './Shopping73Context'
-import {shopping73Motion} from './shopping73Motion.js'
-import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -657,10 +654,10 @@ export const LESSON_VECTORS = {
       {/* Bananas */}
       <rect x="194" y="68" width="72" height="44" rx="4" fill="#d97706" {...ST} />
       {[208, 224, 240].map((bx, i) => (
-        <path key={i} d={`M ${bx} 72 Q ${bx + 12} 84 ${bx + 2} 96`} fill="none" stroke="#facc15" strokeWidth="7" strokeLinecap="round" />
-      ))}
-      {[208, 224, 240].map((bx, i) => (
-        <path key={i} d={`M ${bx} 72 Q ${bx + 12} 84 ${bx + 2} 96`} fill="none" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+        <g key={i}>
+          <path d={`M ${bx} 72 Q ${bx + 12} 84 ${bx + 2} 96`} fill="none" stroke="#1e2f47" strokeWidth="10.2" strokeLinecap="round" />
+          <path d={`M ${bx} 72 Q ${bx + 12} 84 ${bx + 2} 96`} fill="none" stroke="#facc15" strokeWidth="7" strokeLinecap="round" />
+        </g>
       ))}
       <line x1="194" y1="96" x2="266" y2="96" stroke="#78350f" strokeWidth="2.4" />
 
@@ -1264,13 +1261,17 @@ export const LESSON_VECTORS = {
       <circle cx="68" cy="102" r="15" fill="#dfa378" {...ST} />
       <path d="M 52 96 Q 68 82 84 96" fill="#b91c1c" {...ST_THIN} />
       <path d="M 44 120 L 92 120 L 98 158 L 38 158 Z" fill="#d97706" {...ST} />
-      <path d="M 90 128 L 116 118" stroke="#dfa378" strokeWidth="7" strokeLinecap="round" />
+      <path d="M 88 128 L 114 118" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" />
+      <path d="M 88 128 L 114 118" stroke="#d97706" strokeWidth="7" strokeLinecap="round" />
+      <circle cx="116" cy="117" r="5.5" fill="#dfa378" {...ST_THIN} />
 
       {/* Shopper on right */}
       <circle cx="236" cy="102" r="15" fill="#fbd3b4" {...ST} />
       <path d="M 221 98 C 221 82 251 82 251 98" fill="#1e293b" {...ST_THIN} />
       <path d="M 212 120 L 260 120 L 266 158 L 206 158 Z" fill="#2563eb" {...ST} />
-      <path d="M 214 128 L 188 118" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
+      <path d="M 216 128 L 190 118" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" />
+      <path d="M 216 128 L 190 118" stroke="#2563eb" strokeWidth="7" strokeLinecap="round" />
+      <circle cx="188" cy="117" r="5.5" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Market counter & brass pot between them */}
       <rect x="86" y="138" width="132" height="28" rx="4" fill="#92400e" {...ST} />
@@ -1279,15 +1280,25 @@ export const LESSON_VECTORS = {
 
       {/* Back-and-forth price speech bubbles ($50 up vs $30 down) */}
       <g className="vv-box vv-anim-wave">
-        <rect x="34" y="24" width="98" height="44" rx="12" fill="#fee2e2" stroke="#dc2626" strokeWidth="2.4" />
-        <polygon points="68,68 78,68 64,80" fill="#fee2e2" stroke="#dc2626" strokeWidth="2.2" />
+        <path
+          d="M 46 24 H 120 A 12 12 0 0 1 132 36 V 56 A 12 12 0 0 1 120 68 H 78 L 64 80 L 68 68 H 46 A 12 12 0 0 1 34 56 V 36 A 12 12 0 0 1 46 24 Z"
+          fill="#fee2e2"
+          stroke="#dc2626"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
         <text x="74" y="53" textAnchor="middle" fill="#b91c1c" fontSize="20" fontWeight="800">$50</text>
         <DirectionArrow x1={114} y1={56} x2={114} y2={34} color="#dc2626" width={2.8} head={6} />
       </g>
 
       <g className="vv-box vv-anim-wave-delay">
-        <rect x="172" y="34" width="98" height="44" rx="12" fill="#dcfce7" stroke="#16a34a" strokeWidth="2.4" />
-        <polygon points="226,78 236,78 240,90" fill="#dcfce7" stroke="#16a34a" strokeWidth="2.2" />
+        <path
+          d="M 184 34 H 258 A 12 12 0 0 1 270 46 V 66 A 12 12 0 0 1 258 78 H 236 L 240 90 L 226 78 H 184 A 12 12 0 0 1 172 66 V 46 A 12 12 0 0 1 184 34 Z"
+          fill="#dcfce7"
+          stroke="#16a34a"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
         <text x="212" y="63" textAnchor="middle" fill="#15803d" fontSize="20" fontWeight="800">$30</text>
         <DirectionArrow x1={252} y1={44} x2={252} y2={66} color="#16a34a" width={2.8} head={6} />
       </g>
@@ -1368,9 +1379,13 @@ export const LESSON_VECTORS = {
       <circle cx="240" cy="68" r="15" fill="#fbd3b4" {...ST} />
       <path d="M 225 63 C 225 48 255 48 255 63" fill="#78350f" {...ST_THIN} />
       <path d="M 216 88 L 264 88 L 268 164 L 212 164 Z" fill="#0d9488" {...ST} />
+      {/* Connected arm & hand holding smartphone */}
+      <path d="M 222 104 L 208 112" stroke="#1e2f47" strokeWidth="12.4" strokeLinecap="round" />
+      <path d="M 222 104 L 208 112" stroke="#0d9488" strokeWidth="8" strokeLinecap="round" />
       <rect x="192" y="84" width="22" height="36" rx="4" fill="#1e293b" {...ST} />
       <rect x="195" y="89" width="16" height="26" rx="2" fill="#dcfce7" />
       <path d="M 199 102 L 202 106 L 208 98" fill="none" stroke="#16a34a" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="211" cy="112" r="5.5" fill="#fbd3b4" {...ST_THIN} />
     </VocabSvgCanvas>
   ),
 
@@ -1541,8 +1556,8 @@ export const LESSON_VECTORS = {
       <rect x="168" y="34" width="110" height="132" rx="10" fill="#fffbeb" {...ST} />
       <rect x="196" y="122" width="54" height="44" rx="3" fill="#e2e8f0" {...ST_THIN} />
       {/* Desirable gleaming red & gold wireless headphones on velvet stand */}
+      <path d="M 204 106 A 19 20 0 0 1 242 106" fill="none" stroke="#1e2f47" strokeWidth="9.8" strokeLinecap="round" />
       <path d="M 204 106 A 19 20 0 0 1 242 106" fill="none" stroke="#ef4444" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 204 106 A 19 20 0 0 1 242 106" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
       <rect x="198" y="100" width="10" height="18" rx="5" fill="#fbbf24" {...ST} />
       <rect x="238" y="100" width="10" height="18" rx="5" fill="#fbbf24" {...ST} />
       <StarFourPoint cx={223} cy={66} r={7.5} fill="#fbbf24" className="vv-anim-twinkle" />
@@ -1554,7 +1569,9 @@ export const LESSON_VECTORS = {
       <circle cx="85" cy="105" r="3" fill="#fca5a5" opacity="0.7" />
       <path d="M 84 108 Q 90 112 93 107" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
       <path d="M 58 118 L 102 118 L 108 166 L 52 166 Z" fill="#3b82f6" {...ST} />
-      {/* Clasped wishing hands */}
+      {/* Connected sleeve + clasped wishing hands */}
+      <path d="M 94 134 L 108 124" stroke="#1e2f47" strokeWidth="12.4" strokeLinecap="round" />
+      <path d="M 94 134 L 108 124" stroke="#3b82f6" strokeWidth="8" strokeLinecap="round" />
       <circle cx="110" cy="122" r="6.5" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Dreamy cloud thought-bubble with pulsing pink heart */}
@@ -2148,15 +2165,17 @@ export const LESSON_VECTORS = {
       {/* Expanding contactless payment wave ring */}
       <circle cx="146" cy="76" r="22" fill="none" stroke="#10b981" strokeWidth="3" className="vv-box vv-anim-pulse-ring" />
 
-      {/* Hand tapping payment card onto reader */}
+      {/* Hand with crisp cuffed sleeve tapping payment card onto reader */}
       <g className="vv-box vv-anim-wave">
         <rect x="148" y="54" width="76" height="48" rx="8" transform="rotate(-10 186 78)" fill="#2563eb" {...ST} />
         <rect x="158" y="70" width="14" height="11" rx="2" transform="rotate(-10 186 78)" fill="#fbbf24" />
         <path
-          d="M 206 78 Q 228 72 246 84 L 274 96 L 264 126 L 218 110 Q 204 102 206 78 Z"
+          d="M 206 78 Q 228 72 246 84 L 264 92 L 254 122 L 218 110 Q 204 102 206 78 Z"
           fill="#fbd3b4"
           {...ST}
         />
+        <polygon points="256,88 265,91 255,123 246,120" fill="#ffffff" {...ST_THIN} />
+        <polygon points="264,88 314,104 304,140 254,124" fill="#1e3a8a" {...ST} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -2343,8 +2362,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of shopping73Terms) LESSON_VECTORS[term]=()=> <Shopping73Context term={term}/>
-for (const [term,scene] of Object.entries(shopping73Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

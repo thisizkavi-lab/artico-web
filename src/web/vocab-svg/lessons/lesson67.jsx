@@ -1,5 +1,4 @@
 import React from 'react'
-import {Fame67Context,fame67Terms} from './Fame67Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -110,17 +109,19 @@ export const LESSON_VECTORS = {
           strokeLinejoin="round"
         />
         <polygon points="226,116 216,144 236,144" fill="#fef08a" stroke={INK} strokeWidth="1.8" />
-        {/* Raised waving arm */}
+        {/* Raised waving arm (INK outline FIRST, blazer fill SECOND) */}
         <path
-          d="M 248 122 Q 266 104 264 88"
-          stroke="#285bcc"
-          strokeWidth="8"
+          d="M 244 126 Q 264 108 264 88"
+          fill="none"
+          stroke={INK}
+          strokeWidth="12.5"
           strokeLinecap="round"
         />
         <path
-          d="M 248 122 Q 266 104 264 88"
-          stroke={INK}
-          strokeWidth="2.2"
+          d="M 244 126 Q 264 108 264 88"
+          fill="none"
+          stroke="#285bcc"
+          strokeWidth="8"
           strokeLinecap="round"
         />
         <circle cx="264" cy="85" r="5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
@@ -664,9 +665,12 @@ export const LESSON_VECTORS = {
       {/* Journalist with single mic + celebrity guest */}
       <circle cx="154" cy="88" r="14" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       <path d="M 134 148 C 136 112 172 112 174 148 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
-      {/* Extended single microphone */}
-      <line x1="168" y1="120" x2="196" y2="104" stroke={INK} strokeWidth="3" strokeLinecap="round" />
+      {/* Connected arm & hand extending single microphone */}
+      <path d="M 164 130 L 178 117" stroke={INK} strokeWidth="11.5" strokeLinecap="round" />
+      <path d="M 164 130 L 178 117" stroke="#285bcc" strokeWidth="7.2" strokeLinecap="round" />
+      <line x1="179" y1="116" x2="198" y2="103" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
       <circle cx="200" cy="101" r="6" fill="#ef4444" stroke={INK} strokeWidth="2" />
+      <circle cx="179" cy="116" r="4.8" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
 
       {/* Star guest */}
       <circle cx="240" cy="86" r="15" fill="#dfa378" stroke={INK} strokeWidth="2.2" />
@@ -909,10 +913,12 @@ export const LESSON_VECTORS = {
       <path d="M 63 93 C 64 74 96 74 97 93 C 88 84 72 84 63 93 Z" fill="#1e293b" stroke={INK} strokeWidth="2" />
       <circle cx="85" cy="96" r="2" fill={INK} />
       <path d="M 80 104 Q 86 108 90 104" stroke={INK} strokeWidth="1.9" strokeLinecap="round" />
-      {/* Arm extending microphone */}
-      <path d="M 98 134 L 136 116" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
-      <line x1="134" y1="118" x2="148" y2="106" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
+      {/* Arm & hand extending microphone */}
+      <path d="M 96 138 L 136 117" stroke={INK} strokeWidth="12.4" strokeLinecap="round" />
+      <path d="M 96 138 L 136 117" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
+      <line x1="136" y1="117" x2="148" y2="106" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
       <circle cx="151" cy="103" r="6.5" fill="#ef4444" stroke={INK} strokeWidth="2" />
+      <circle cx="137" cy="116" r="5.2" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
 
       {/* Right interviewee answering */}
       <path d="M 196 168 C 198 122 250 122 252 168 Z" fill="#0d9488" stroke={INK} strokeWidth="2.4" />
@@ -1460,8 +1466,10 @@ export const LESSON_VECTORS = {
       <circle cx="93" cy="98" r="2" fill={INK} />
       <path d="M 82 105 Q 88 111 94 105" stroke={INK} strokeWidth="2" strokeLinecap="round" />
 
-      {/* Pointing arm + proud arrow */}
-      <path d="M 108 132 L 150 116" stroke="#3b82f6" strokeWidth="8" strokeLinecap="round" />
+      {/* Connected pointing arm + hand + proud arrow */}
+      <path d="M 98 140 L 146 119" stroke={INK} strokeWidth="12.4" strokeLinecap="round" />
+      <path d="M 98 140 L 146 119" stroke="#3b82f6" strokeWidth="8" strokeLinecap="round" />
+      <circle cx="148" cy="118" r="5.2" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
       <DirectionArrow x1={126} y1={100} x2={170} y2={88} color="#ea580c" width={3.2} head={8} />
 
       {/* Marble display column + gleaming #1 trophy cup */}
@@ -1781,7 +1789,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of fame67Terms) LESSON_VECTORS[term]=()=> <Fame67Context term={term}/>
 
 export default LESSON_VECTORS

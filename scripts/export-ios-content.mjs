@@ -249,21 +249,33 @@ async function exportCourses(orientation) {
     const index = await readJSON(recordingRoot + '/index/' + label + '.json')
     validateAudio(index, label, audioAssets)
     controls += Object.keys(index.clips).length
-    const used = new Set([item.topic])
+    const used = new Set([item.topic, item.topic + '__female', item.topic + '__male'])
     const title = localized(item.topic, item.ja)
     const take = (label, details = {}) => {
       if (used.has(label) || !index.clips[label]) return []
       used.add(label)
+      used.add(label + '__female')
+      used.add(label + '__male')
+      const usageKey = 'usage::' + label
+      const usageClip = index.clips[usageKey]
+      if (usageClip) {
+        used.add(usageKey)
+        used.add(usageKey + '__female')
+        used.add(usageKey + '__male')
+      }
       return [{
         id: 'vocab-' + topic + ':' + label, label,
         ja: details.ja || vocabularyJapanese(label, topic) || undefined,
         note: details.note, cue: details.cue,
         source: 'course/' + index.clips[label][1],
+        usageSource: usageClip ? 'course/' + usageClip[1] : undefined,
       }]
     }
     const group = (id, en, ja, entries, note) => {
       const heading = index.clips[en]
       used.add(en)
+      used.add(en + '__female')
+      used.add(en + '__male')
       return { id, title: localized(en, ja), entries, note, source: heading ? 'course/' + heading[1] : undefined }
     }
     let groups
@@ -282,7 +294,12 @@ async function exportCourses(orientation) {
         group('group-' + order, entry.title, vocabularyGroupJapanese(topic, order),
           entry.items.flatMap(([term, note]) => take(term, { note }))))
     }
-    const remaining = Object.keys(index.clips).flatMap(label => take(label))
+    const remaining = Object.keys(index.clips)
+      .filter(k => !k.startsWith('usage::') && !k.endsWith('__female') && !k.endsWith('__male'))
+      .flatMap(label => take(label))
+    for (const k of Object.keys(index.clips)) {
+      if (k.startsWith('usage::') || k.endsWith('__female') || k.endsWith('__male')) used.add(k)
+    }
     if (remaining.length) groups.push(group('more', 'More expressions', 'そのほかの表現', remaining))
     if (Object.keys(index.clips).some(label => !used.has(label))) throw new Error('Vocabulary recording missing from ' + label)
     const nonempty = groups.filter(group => group.entries.length > 0)

@@ -1,6 +1,4 @@
 import React from 'react'
-import VocabularyMailAction from '../../VocabularyMailAction'
-import SharingAddressScene from './sharingAddressScene'
 import {
   DirectionArrow,
   GroundShadow,
@@ -385,8 +383,8 @@ export const LESSON_VECTORS = {
       <path d="M 94 83 Q 102 90 110 83" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
       {/* Waving raised hand */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '66px 118px' }}>
-        <path d="M 68 118 L 44 84" stroke="#285bcc" strokeWidth="13" strokeLinecap="round" />
-        <path d="M 68 118 L 44 84" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M 68 118 L 44 84" stroke="#1e2f47" strokeWidth="17.5" strokeLinecap="round" />
+        <path d="M 68 118 L 44 84" stroke="#285bcc" strokeWidth="12.5" strokeLinecap="round" />
         <circle cx="41" cy="79" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       </g>
       {/* Floating greeting speech bubble */}
@@ -585,9 +583,53 @@ export const LESSON_VECTORS = {
      Group 1: Addresses
      ======================================================================== */
 
-  'house number': () => <SharingAddressScene numberOnly/>,
+  'house number': () => (
+    <VocabSvgCanvas bg="#eef6ff">
+      <GroundShadow cx={152} cy={170} rx={106} ry={8} />
+      {/* Front facade of house */}
+      <rect x="64" y="68" width="176" height="98" rx="6" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.6" />
+      {/* Pitched roof */}
+      <polygon points="48,72 152,22 256,72" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.6" strokeLinejoin="round" />
+      {/* Front wooden door */}
+      <rect x="86" y="96" width="46" height="70" rx="4" fill="#b47b4c" stroke="#1e2f47" strokeWidth="2.4" />
+      <circle cx="123" cy="132" r="3.2" fill="#fbbf24" stroke="#1e2f47" strokeWidth="1.5" />
+      {/* Highlighted House Number plaque beside the door */}
+      <circle cx="182" cy="112" r="34" fill="#fde68a" opacity="0.45" className="vv-box vv-anim-pulse-ring" />
+      <rect x="150" y="92" width="64" height="40" rx="8" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.8" />
+      <rect x="154" y="96" width="56" height="32" rx="5" fill="none" stroke="#93c5fd" strokeWidth="1.4" />
+      <text x="182" y="120" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800">42</text>
+      <FocusPointerDown cx={182} yTip={88} color="#ef4444" />
+    </VocabSvgCanvas>
+  ),
 
-  'street address': () => <SharingAddressScene />,
+  'street address': () => (
+    <VocabSvgCanvas bg="#eef7f2">
+      {/* Curved neighborhood street */}
+      <path d="M 0 142 Q 140 128 304 150 L 304 192 L 0 192 Z" fill="#64748b" />
+      <path d="M 12 164 Q 146 150 292 170" stroke="#fde047" strokeWidth="2.8" strokeDasharray="12 10" fill="none" strokeLinecap="round" />
+      {/* Cozy house along the street */}
+      <rect x="148" y="76" width="96" height="66" rx="5" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" />
+      <polygon points="138,78 196,42 254,78" fill="#f97316" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      <rect x="186" y="106" width="22" height="36" rx="2" fill="#285bcc" stroke="#1e2f47" strokeWidth="2" />
+      <rect x="158" y="92" width="20" height="18" rx="2" fill="#dbeafe" stroke="#1e2f47" strokeWidth="1.8" />
+      <rect x="216" y="92" width="20" height="18" rx="2" fill="#dbeafe" stroke="#1e2f47" strokeWidth="1.8" />
+      {/* Green street-corner signpost on the left */}
+      <line x1="74" y1="54" x2="74" y2="150" stroke="#475569" strokeWidth="5" strokeLinecap="round" />
+      <rect x="34" y="60" width="84" height="24" rx="5" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.3" />
+      <rect x="44" y="69" width="64" height="6" rx="3" fill="#ffffff" />
+      {/* Bouncing location map pin over the house */}
+      <g className="vv-box vv-anim-bounce">
+        <path
+          d="M 196 42 C 184 26 182 14 196 14 C 210 14 208 26 196 42 Z"
+          fill="#ef4444"
+          stroke="#1e2f47"
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+        <circle cx="196" cy="23" r="4" fill="#ffffff" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'city': (uid) => (
     <VocabSvgCanvas bg="#e0f2fe">
@@ -895,11 +937,76 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'forward (email action)': (_uid, _term, still) => <VocabularyMailAction term='forward (email action)' still={still}/>,
+  'forward (email action)': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={166} rx={112} ry={8} />
+      {/* Origin sender on far left (muted) */}
+      <AvatarBust cx={44} cy={96} r={18} bg="#f1f5f9" shirt="#94a3b8" border="#64748b" />
+      <path d="M 66 96 L 96 96" stroke="#94a3b8" strokeWidth="2.6" strokeDasharray="4 4" strokeLinecap="round" />
+      {/* Central email card being relayed */}
+      <MiniEnvelope x={102} y={70} w={76} h={52} fill="#ffffff" flapFill="#dbeafe" stroke="#285bcc" sw={2.5} />
+      {/* Animated bold double-forward arrow shooting right to new recipient */}
+      <g className="vv-box vv-anim-slide-right">
+        <DirectionArrow x1={184} y1={96} x2={226} y2={96} color="#285bcc" width={3.8} head={9} />
+        <path d="M 202 88 L 210 96 L 202 104" fill="none" stroke="#285bcc" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+      {/* Target recipient on far right (highlighted) */}
+      <AvatarBust cx={258} cy={96} r={22} bg="#dbeafe" shirt="#285bcc" />
+      <circle cx="274" cy="78" r="7" fill="#22c55e" stroke="#ffffff" strokeWidth="2" />
+    </VocabSvgCanvas>
+  ),
 
-  'reply': (_uid, _term, still) => <VocabularyMailAction term='reply' still={still}/>,
+  'reply': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={166} rx={104} ry={8} />
+      {/* Original sender on the left */}
+      <AvatarBust cx={64} cy={98} r={24} bg="#dbeafe" shirt="#285bcc" />
+      {/* Received message card on the right */}
+      <rect x="164" y="54" width="104" height="84" rx="12" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <MiniEnvelope x={182} y={66} w={68} h={42} fill="#f8fafc" flapFill="#e2e8f0" />
+      <rect x="182" y="118" width="68" height="6" rx="3" fill="#cbd5e1" />
+      {/* Iconic curved single left Reply arrow */}
+      <g className="vv-box vv-anim-slide-left">
+        <path
+          d="M 156 112 C 156 76 132 68 102 68"
+          fill="none"
+          stroke="#285bcc"
+          strokeWidth="4.2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M 114 58 L 98 68 L 114 78"
+          fill="none"
+          stroke="#285bcc"
+          strokeWidth="4.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  'reply all': (_uid, _term, still) => <VocabularyMailAction term='reply all' still={still}/>,
+  'reply all': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={168} rx={110} ry={8} />
+      {/* Group of THREE recipients on the left */}
+      <AvatarBust cx={54} cy={46} r={17} bg="#dbeafe" shirt="#285bcc" />
+      <AvatarBust cx={46} cy={96} r={17} bg="#ccfbf1" shirt="#0d9488" />
+      <AvatarBust cx={54} cy={146} r={17} bg="#ede9fe" shirt="#7c3aed" />
+      {/* Received message card on the right */}
+      <rect x="182" y="58" width="94" height="76" rx="12" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <MiniEnvelope x={198} y={70} w={62} h={38} fill="#f8fafc" flapFill="#dbeafe" />
+      <rect x="198" y="116" width="62" height="6" rx="3" fill="#cbd5e1" />
+      {/* Branching double-chevron Reply-All arrows to all 3 people */}
+      <g className="vv-box vv-anim-slide-left">
+        <path d="M 174 96 L 116 96 M 136 96 Q 116 52 82 48 M 136 96 Q 116 140 82 144" fill="none" stroke="#0d9488" strokeWidth="3.4" strokeLinecap="round" />
+        {/* Double left chevrons << */}
+        <path d="M 96 88 L 84 96 L 96 104 M 108 88 L 96 96 L 108 104" fill="none" stroke="#0d9488" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 90 41 L 79 47 L 88 55" fill="none" stroke="#0d9488" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 88 137 L 79 145 L 90 151" fill="none" stroke="#0d9488" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'send': () => (
     <VocabSvgCanvas bg="#eef6ff">
@@ -1149,12 +1256,14 @@ export const LESSON_VECTORS = {
       {/* Interlocking angled chain links */}
       <g transform="translate(152 96) rotate(-35)">
         {/* Left link */}
-        <rect x="-46" y="-16" width="56" height="32" rx="16" fill="none" stroke="#285bcc" strokeWidth="7" />
-        <rect x="-46" y="-16" width="56" height="32" rx="16" fill="none" stroke="#1e2f47" strokeWidth="2" />
+        <rect x="-46" y="-16" width="56" height="32" rx="16" fill="none" stroke="#1e2f47" strokeWidth="11.5" />
+        <rect x="-46" y="-16" width="56" height="32" rx="16" fill="none" stroke="#285bcc" strokeWidth="6.8" />
         {/* Right link */}
-        <rect x="-10" y="-16" width="56" height="32" rx="16" fill="none" stroke="#0d9488" strokeWidth="7" />
+        <rect x="-10" y="-16" width="56" height="32" rx="16" fill="none" stroke="#1e2f47" strokeWidth="11.5" />
+        <rect x="-10" y="-16" width="56" height="32" rx="16" fill="none" stroke="#0d9488" strokeWidth="6.8" />
         {/* Interlock bridge so left link threads cleanly over top of right link */}
-        <path d="M -6 -16 L 10 -16" stroke="#285bcc" strokeWidth="7.4" strokeLinecap="round" />
+        <path d="M -8 -16 L 10 -16" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+        <path d="M -8 -16 L 10 -16" stroke="#285bcc" strokeWidth="6.8" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1319,12 +1428,14 @@ export const LESSON_VECTORS = {
       <rect x="146" y="110" width="40" height="28" rx="4" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
       <rect x="153" y="118" width="26" height="4" rx="2" fill="#64748b" />
       <rect x="153" y="126" width="18" height="4" rx="2" fill="#94a3b8" />
-      {/* Hand sliding a stamped letter into the postbox slot */}
+      {/* Hand with crisp jacket cuff sliding a stamped letter into the postbox slot */}
       <g className="vv-box vv-anim-slide-right">
         <rect x="68" y="68" width="76" height="42" rx="5" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.3" />
         <rect x="126" y="74" width="11" height="13" fill="#285bcc" />
         <rect x="80" y="88" width="38" height="5" rx="2.5" fill="#64748b" />
-        <path d="M 30 80 L 68 80 A 9 9 0 0 1 68 98 L 30 98 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+        <path d="M 38 80 L 68 80 A 9 9 0 0 1 68 98 L 38 98 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+        <rect x="32" y="78" width="8" height="22" rx="2" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
+        <rect x="-16" y="75" width="50" height="28" rx="5" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.3" />
       </g>
     </VocabSvgCanvas>
   ),

@@ -1,5 +1,4 @@
 import React from 'react'
-import {Equipment62Context,equipment62Terms} from './Equipment62Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -410,7 +409,7 @@ export const LESSON_VECTORS = {
         strokeLinecap="round"
         fill="none"
       />
-      <DirectionArrow x1={190} y1={56} x2={204} y2={66} color="#2563eb" width={3} head={8} />
+      <DirectionArrow x1={190} y1={56} x2={204} y2={66} color="#2563eb" width={3} head={8} className="vv-box vv-anim-slide-right" />
     </VocabSvgCanvas>
   ),
 
@@ -566,16 +565,16 @@ export const LESSON_VECTORS = {
         <path
           d="M 132 110 L 142 138 L 150 138 L 160 110"
           fill="none"
-          stroke="#2563eb"
-          strokeWidth="6"
+          stroke={INK}
+          strokeWidth="8.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M 132 110 L 142 138 L 150 138 L 160 110"
           fill="none"
-          stroke={INK}
-          strokeWidth="2.2"
+          stroke="#2563eb"
+          strokeWidth="4.2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
@@ -668,10 +667,55 @@ export const LESSON_VECTORS = {
 
   armband: () => (
     <VocabSvgCanvas bg="#e8f6ff">
-      {/* Pool water bottom */}
+      {/* Left: Cheerful young swimmer in pool wearing inflatable orange armbands on both upper arms */}
+      <g>
+        {/* Left & right arms */}
+        <path d="M 76 96 L 44 134" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+        <path d="M 76 96 L 44 134" stroke="#fbd3b4" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 116 96 L 148 134" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+        <path d="M 116 96 L 148 134" stroke="#fbd3b4" strokeWidth="12.5" strokeLinecap="round" />
+
+        {/* Swimsuit torso */}
+        <path
+          d="M 74 92 C 74 80 118 80 118 92 L 120 148 L 72 148 Z"
+          fill="#2563eb"
+          stroke={INK}
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <path d="M 86 84 Q 96 92 106 84" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
+
+        {/* Inflatable orange armbands wrapped around both upper arms */}
+        <g transform="translate(60 114) rotate(-46)">
+          <rect x="-18" y="-13" width="36" height="26" rx="10" fill="#f97316" stroke={INK} strokeWidth="2.4" />
+          <line x1="-17" y1="0" x2="17" y2="0" stroke="#c2410c" strokeWidth="1.8" />
+          <line x1="-10" y1="-6" x2="10" y2="-6" stroke="#fed7aa" strokeWidth="2.4" strokeLinecap="round" />
+        </g>
+        <g transform="translate(132 114) rotate(46)">
+          <rect x="-18" y="-13" width="36" height="26" rx="10" fill="#f97316" stroke={INK} strokeWidth="2.4" />
+          <line x1="-17" y1="0" x2="17" y2="0" stroke="#c2410c" strokeWidth="1.8" />
+          <line x1="-10" y1="-6" x2="10" y2="-6" stroke="#fed7aa" strokeWidth="2.4" strokeLinecap="round" />
+        </g>
+
+        {/* Smiling head with blue swim cap */}
+        <circle cx="96" cy="58" r="20" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
+        <path
+          d="M 76 55 C 77 35 115 35 116 55 C 107 48 85 48 76 55 Z"
+          fill="#0284c7"
+          stroke={INK}
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+        <circle cx="89" cy="59" r="2" fill={INK} />
+        <circle cx="103" cy="59" r="2" fill={INK} />
+        <path d="M 89 66 Q 96 72 103 66" stroke={INK} strokeWidth="2.1" strokeLinecap="round" fill="none" />
+      </g>
+
+      {/* Pool water surface in foreground so swimmer sits in the pool */}
       <path d="M 0 140 Q 76 132 152 140 T 304 140 L 304 192 L 0 192 Z" fill="#bae6fd" />
+      <path d="M 0 140 Q 76 132 152 140 T 304 140" stroke="#38bdf8" strokeWidth="2.4" fill="none" />
       <path
-        d="M 24 152 Q 88 144 152 152 T 280 152"
+        d="M 24 156 Q 88 148 152 156 T 280 156"
         stroke="#0284c7"
         strokeWidth="2.6"
         strokeLinecap="round"
@@ -679,29 +723,18 @@ export const LESSON_VECTORS = {
         className="vv-anim-wave"
       />
 
-      {/* Left: Swimmer's arm wearing an inflatable armband */}
-      <g>
-        {/* Upper arm & forearm */}
-        <path d="M 96 34 L 116 34 L 114 142 L 92 142 Z" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        {/* Inflatable orange armband wrapped around upper arm */}
-        <rect x="74" y="58" width="62" height="44" rx="14" fill="#f97316" stroke={INK} strokeWidth="2.5" />
-        <line x1="76" y1="80" x2="134" y2="80" stroke="#c2410c" strokeWidth="2" />
-        <path d="M 82 66 L 122 66" stroke="#fed7aa" strokeWidth="3" strokeLinecap="round" />
-        {/* Air valve */}
-        <rect x="136" y="68" width="7" height="5" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
-      </g>
-
-      {/* Right: Second inflatable armband showing inner arm opening */}
+      {/* Right: Close-up floating inflatable armband showing inner arm opening & air valve */}
       <g className="vv-box vv-anim-float">
         <path
-          d="M 176 74 C 176 58 244 58 244 74 L 244 114 C 244 128 176 128 176 114 Z"
+          d="M 186 72 C 186 56 254 56 254 72 L 254 112 C 254 126 186 126 186 112 Z"
           fill="#fb923c"
           stroke={INK}
           strokeWidth="2.4"
         />
-        <ellipse cx="210" cy="74" rx="34" ry="12" fill="#fdba74" stroke={INK} strokeWidth="2.2" />
-        <ellipse cx="210" cy="74" rx="13" ry="5" fill="#7c2d12" stroke={INK} strokeWidth="1.8" />
-        <rect x="244" y="88" width="7" height="5" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
+        <line x1="188" y1="94" x2="252" y2="94" stroke="#c2410c" strokeWidth="1.8" />
+        <ellipse cx="220" cy="72" rx="34" ry="12" fill="#fdba74" stroke={INK} strokeWidth="2.2" />
+        <ellipse cx="220" cy="72" rx="13" ry="5" fill="#7c2d12" stroke={INK} strokeWidth="1.8" />
+        <rect x="254" y="86" width="7" height="5" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1576,13 +1609,13 @@ export const LESSON_VECTORS = {
       {/* Climbing rope from top + metal locking carabiner */}
       <line x1="152" y1="0" x2="152" y2="44" stroke="#f97316" strokeWidth="5.5" />
       <line x1="152" y1="0" x2="152" y2="44" stroke={INK} strokeWidth="1.5" strokeDasharray="4 4" />
-      <rect x="143" y="42" width="18" height="28" rx="9" fill="none" stroke="#64748b" strokeWidth="5" />
-      <rect x="143" y="42" width="18" height="28" rx="9" fill="none" stroke={INK} strokeWidth="1.8" />
+      <rect x="143" y="42" width="18" height="28" rx="9" fill="none" stroke={INK} strokeWidth="8.2" />
+      <rect x="143" y="42" width="18" height="28" rx="9" fill="none" stroke="#64748b" strokeWidth="4.2" />
       <rect x="158" y="50" width="5" height="10" rx="2" fill="#fbbf24" stroke={INK} strokeWidth="1.5" />
 
       {/* Central belay loop */}
-      <ellipse cx="152" cy="82" rx="10" ry="18" fill="none" stroke="#ef4444" strokeWidth="5.5" />
-      <ellipse cx="152" cy="82" rx="10" ry="18" fill="none" stroke={INK} strokeWidth="1.8" />
+      <ellipse cx="152" cy="82" rx="10" ry="18" fill="none" stroke={INK} strokeWidth="8.5" />
+      <ellipse cx="152" cy="82" rx="10" ry="18" fill="none" stroke="#ef4444" strokeWidth="4.4" />
 
       {/* Padded waistbelt */}
       <path
@@ -1944,8 +1977,8 @@ export const LESSON_VECTORS = {
       {/* Smooth manicured putting green + cup + fluttering red pin flag */}
       <ellipse cx="182" cy="118" rx="58" ry="20" fill="#86efac" stroke="#16a34a" strokeWidth="2" />
       <ellipse cx="186" cy="118" rx="6" ry="2.6" fill="#1e293b" />
-      <line x1="186" y1="118" x2="186" y2="54" stroke="#f8fafc" strokeWidth="3.2" strokeLinecap="round" />
-      <line x1="186" y1="118" x2="186" y2="54" stroke={INK} strokeWidth="1.6" strokeLinecap="round" />
+      <line x1="186" y1="118" x2="186" y2="54" stroke={INK} strokeWidth="5.2" strokeLinecap="round" />
+      <line x1="186" y1="118" x2="186" y2="54" stroke="#f8fafc" strokeWidth="2.4" strokeLinecap="round" />
       <g className="vv-box vv-anim-wave">
         <polygon points="186,54 220,64 186,74" fill="#ef4444" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
       </g>
@@ -2068,8 +2101,10 @@ export const LESSON_VECTORS = {
 
       {/* Chairlift cable & chair ascending */}
       <line x1="146" y1="22" x2="294" y2="96" stroke="#475569" strokeWidth="2" />
-      <line x1="212" y1="55" x2="212" y2="70" stroke={INK} strokeWidth="2" />
-      <path d="M 204 70 L 218 70 L 218 76" fill="none" stroke={INK} strokeWidth="2.8" strokeLinecap="round" />
+      <g className="vv-box vv-anim-float">
+        <line x1="212" y1="55" x2="212" y2="70" stroke={INK} strokeWidth="2" />
+        <path d="M 204 70 L 218 70 L 218 76" fill="none" stroke={INK} strokeWidth="2.8" strokeLinecap="round" />
+      </g>
     </VocabSvgCanvas>
   ),
 
@@ -2337,10 +2372,10 @@ export const LESSON_VECTORS = {
       {/* Poised gymnast performing a one-arm balance / split handstand on the beam */}
       <g>
         {/* Supporting arms down to beam */}
-        <line x1="146" y1="90" x2="144" y2="120" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="158" y1="90" x2="160" y2="120" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="146" y1="90" x2="144" y2="120" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
-        <line x1="158" y1="90" x2="160" y2="120" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
+        <line x1="146" y1="90" x2="144" y2="120" stroke={INK} strokeWidth="8.2" strokeLinecap="round" />
+        <line x1="158" y1="90" x2="160" y2="120" stroke={INK} strokeWidth="8.2" strokeLinecap="round" />
+        <line x1="146" y1="90" x2="144" y2="120" stroke="#fbd3b4" strokeWidth="4.6" strokeLinecap="round" />
+        <line x1="158" y1="90" x2="160" y2="120" stroke="#fbd3b4" strokeWidth="4.6" strokeLinecap="round" />
         {/* Leotard torso */}
         <path
           d="M 142 92 L 162 92 L 159 62 L 145 62 Z"
@@ -2466,15 +2501,15 @@ export const LESSON_VECTORS = {
       </g>
       <g transform="rotate(32 152 96)">
         <line x1="90" y1="96" x2="176" y2="96" stroke={INK} strokeWidth="4" strokeLinecap="round" />
-        <ellipse cx="200" cy="96" rx="22" ry="18" fill="#ffffff" stroke="#2563eb" strokeWidth="4" />
-        <ellipse cx="200" cy="96" rx="22" ry="18" fill="none" stroke={INK} strokeWidth="2" />
+        <ellipse cx="200" cy="96" rx="22" ry="18" fill="#ffffff" stroke={INK} strokeWidth="7.4" />
+        <ellipse cx="200" cy="96" rx="22" ry="18" fill="none" stroke="#2563eb" strokeWidth="3.6" />
       </g>
 
       {/* Golden championship trophy cup in center */}
-      <path d="M 122 52 C 104 52 104 82 126 84" fill="none" stroke="#f59e0b" strokeWidth="5" />
-      <path d="M 182 52 C 200 52 200 82 178 84" fill="none" stroke="#f59e0b" strokeWidth="5" />
-      <path d="M 122 52 C 104 52 104 82 126 84" fill="none" stroke={INK} strokeWidth="2" />
-      <path d="M 182 52 C 200 52 200 82 178 84" fill="none" stroke={INK} strokeWidth="2" />
+      <path d="M 122 52 C 104 52 104 82 126 84" fill="none" stroke={INK} strokeWidth="8.4" />
+      <path d="M 182 52 C 200 52 200 82 178 84" fill="none" stroke={INK} strokeWidth="8.4" />
+      <path d="M 122 52 C 104 52 104 82 126 84" fill="none" stroke="#f59e0b" strokeWidth="4.4" />
+      <path d="M 182 52 C 200 52 200 82 178 84" fill="none" stroke="#f59e0b" strokeWidth="4.4" />
       <path
         d="M 122 44 L 182 44 L 178 84 C 176 102 128 102 126 84 Z"
         fill="#fbbf24"
@@ -2551,7 +2586,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of equipment62Terms) LESSON_VECTORS[term]=()=> <Equipment62Context term={term}/>
 
 export default LESSON_VECTORS

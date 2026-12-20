@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Meeting40Art,meeting40Terms} from './Meeting40Context'
-import {meeting40Motion} from './meeting40Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -454,7 +451,7 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={152} cy={177} rx={84} ry={7} />
 
       {/* Mini companion clock on the left */}
-      <AnalogClockDial cx={42} cy={134} r={22} hourAngle={-90} minuteAngle={0} rimColor="#285bcc" />
+      <AnalogClockDial cx={42} cy={134} r={22} hourAngle={-90} minuteAngle={0} animateSecond={true} rimColor="#285bcc" />
 
       {/* Formal clipboard backing */}
       <rect x="78" y="18" width="148" height="154" rx="14" fill="#c28552" stroke="#1e2f47" strokeWidth="2.4" />
@@ -539,11 +536,11 @@ export const LESSON_VECTORS = {
       </g>
 
       <PersonBust cx={242} cy={136} scale={1.02} skin="#fbd3b4" hair="#1e2f47" coat="#285bcc" hairStyle={0} mood="talk" />
-      {/* Raised index finger */}
-      <path d="M 214 146 L 208 118" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
-      <circle cx="207" cy="113" r="4.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
-      <line x1="207" y1="110" x2="207" y2="101" stroke="#fbd3b4" strokeWidth="4.2" strokeLinecap="round" />
-      <line x1="207" y1="110" x2="207" y2="101" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+      {/* Raised arm & index finger cleanly outlined and connected to shoulder */}
+      <path d="M 218 148 L 208 118" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <path d="M 218 148 L 208 118" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
+      <rect x="204.2" y="99" width="5.6" height="14" rx="2.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
+      <circle cx="207" cy="114" r="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.9" />
     </VocabSvgCanvas>
   ),
 
@@ -1336,7 +1333,8 @@ export const LESSON_VECTORS = {
 
       {/* Right interrupter cutting in with raised stop/interject palm */}
       <PersonBust cx={252} cy={136} scale={1.04} skin="#dfa378" hair="#451a03" coat="#ef4444" accent="#fbbf24" hairStyle={1} mood="talk" />
-      <path d="M 224 146 L 210 116" stroke="#ef4444" strokeWidth="8" strokeLinecap="round" />
+      <path d="M 226 148 L 210 116" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" />
+      <path d="M 226 148 L 210 116" stroke="#ef4444" strokeWidth="8" strokeLinecap="round" />
       <rect x="201" y="98" width="14" height="18" rx="6" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
     </VocabSvgCanvas>
   ),
@@ -1490,43 +1488,44 @@ export const LESSON_VECTORS = {
         <g key={idx}>
           {p.up && (
             <g className={`vv-box ${p.anim}`}>
-              {/* Raised sleeve */}
+              {/* Raised sleeve extending seamlessly into torso/shoulder */}
               <rect
                 x={p.x + 8}
                 y={p.topY + 20}
                 width="13"
-                height={146 - (p.topY + 20)}
+                height={186 - (p.topY + 20)}
                 rx="6.5"
                 fill={p.sleeve}
                 stroke="#1e2f47"
                 strokeWidth="2.1"
               />
-              {/* Open palm + 5 distinct fingers */}
-              <rect x={p.x + 6} y={p.topY + 6} width="17" height="16" rx="6" fill={p.skin} stroke="#1e2f47" strokeWidth="2" />
-              {[-5, -1.8, 1.8, 5.2].map((dx, fi) => (
-                <line
+              {/* Cleanly outlined fingers + thumb + open palm */}
+              {[-6.2, -2.1, 2.0, 6.1].map((dx, fi) => (
+                <rect
                   key={fi}
-                  x1={p.x + 14.5 + dx}
-                  y1={p.topY + 7}
-                  x2={p.x + 14.5 + dx}
-                  y2={p.topY - 3}
-                  stroke={p.skin}
-                  strokeWidth="3.2"
-                  strokeLinecap="round"
-                />
-              ))}
-              {[-5, -1.8, 1.8, 5.2].map((dx, fi) => (
-                <line
-                  key={`s-${fi}`}
-                  x1={p.x + 14.5 + dx}
-                  y1={p.topY + 6}
-                  x2={p.x + 14.5 + dx}
-                  y2={p.topY - 3}
+                  x={p.x + 12.6 + dx}
+                  y={p.topY - 5 + (fi === 0 || fi === 3 ? 2 : 0)}
+                  width="3.8"
+                  height={fi === 0 || fi === 3 ? 13 : 15}
+                  rx="1.9"
+                  fill={p.skin}
                   stroke="#1e2f47"
-                  strokeWidth="1.2"
-                  strokeLinecap="round"
+                  strokeWidth="1.5"
                 />
               ))}
+              {/* Thumb on inner side */}
+              <rect
+                x={p.x + 2}
+                y={p.topY + 10}
+                width="7"
+                height="4.4"
+                rx="2.2"
+                transform={`rotate(-28 ${p.x + 5.5} ${p.topY + 12.2})`}
+                fill={p.skin}
+                stroke="#1e2f47"
+                strokeWidth="1.5"
+              />
+              <rect x={p.x + 6} y={p.topY + 6} width="17" height="16" rx="6" fill={p.skin} stroke="#1e2f47" strokeWidth="2" />
             </g>
           )}
           {/* Head & shoulders along bottom */}
@@ -1667,8 +1666,6 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={264} cy={32} r={7} fill="#fbbf24" className="vv-anim-twinkle-2" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(meeting40Terms.map(kind=>[kind,()=> <Meeting40Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(meeting40Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

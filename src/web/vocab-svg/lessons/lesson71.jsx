@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Fitness71Context,fitness71Terms} from './Fitness71Context'
-import {fitness71Motion} from './fitness71Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -475,19 +472,22 @@ export const LESSON_VECTORS = {
         <rect x="167" y="152" width="16" height="6" rx="3" fill="#ffffff" {...ST_THIN} />
 
         {/* Back arm bent 90 deg */}
-        <path d="M 148 80 L 136 96 L 150 100" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 148 80 L 136 96 L 150 100" fill="none" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 148 80 L 136 96 L 150 100" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="6.2" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Teal zip jogging top */}
         <path d="M 140 72 L 166 74 L 162 114 L 138 112 Z" fill="#0d9488" {...ST} />
 
         {/* Front arm bent cleanly at 90 deg */}
-        <path d="M 156 80 L 146 98 L 168 96" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 156 80 L 146 98 L 168 96" fill="none" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 156 80 L 146 98 L 168 96" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.2" strokeLinecap="round" strokeLinejoin="round" />
 
-        {/* Head with over-ear headphones */}
+        {/* Head with hair & sleek over-ear headphones positioned cleanly at ear */}
         <circle cx="156" cy="54" r="13.5" fill={VV_PALETTE.skin} {...ST} />
-        <path d="M 145 52 A 11 12 0 0 1 167 52" fill="none" stroke="#1e2f47" strokeWidth="3" />
-        <rect x="151" y="49" width="7" height="10" rx="3.5" fill="#3b82f6" {...ST_THIN} />
-        <circle cx="163" cy="53" r="1.6" fill="#1e2f47" />
+        <path d="M 143 50 C 144 37 167 37 168 48 C 160 44 149 45 143 50 Z" fill="#334155" stroke="#1e2f47" strokeWidth="1.8" />
+        <path d="M 149 50 C 149 35 162 35 162 42" fill="none" stroke="#1e2f47" strokeWidth="2.8" strokeLinecap="round" />
+        <rect x="146" y="49" width="6.5" height="10" rx="3.2" fill="#3b82f6" {...ST_THIN} />
+        <circle cx="163" cy="53" r="1.7" fill="#1e2f47" />
         <path d="M 160 59 Q 164 62 167 59" fill="none" stroke="#1e2f47" strokeWidth="1.7" strokeLinecap="round" />
       </g>
 
@@ -1245,8 +1245,9 @@ export const LESSON_VECTORS = {
       <circle cx="249" cy="98" r="11" fill="#0f766e" {...ST} />
       <path d="M 249 91 A 7 7 0 1 1 243 101 A 4 4 0 1 0 249 95" fill="none" stroke="#99f6e4" strokeWidth="2" strokeLinecap="round" />
 
-      {/* Carry strap lying neatly beside */}
-      <path d="M 52 84 Q 72 72 94 82" fill="none" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+      {/* Black elastic carry-strap bands wrapped neatly around rolled mat */}
+      <path d="M 204 62 A 12 12 0 0 0 194 82" fill="none" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 226 74 A 12 12 0 0 0 216 94" fill="none" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1708,6 +1709,18 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#faf7f2">
       <GroundShadow cx={154} cy={170} rx={108} ry={8} />
 
+      {/* Massage therapist standing behind the table in serene teal spa tunic */}
+      <g>
+        <path d="M 104 114 L 111 58 Q 132 52 153 58 L 160 114 Z" fill="#0d9488" {...ST} />
+        <polygon points="124,56 132,70 140,56" fill="#ccfbf1" stroke="#1e2f47" strokeWidth="1.6" strokeLinejoin="round" />
+        {/* Therapist head & tied bun */}
+        <circle cx="144" cy="26" r="6" fill="#334155" stroke="#1e2f47" strokeWidth="1.8" />
+        <circle cx="132" cy="36" r="14" fill={VV_PALETTE.skinDeep} {...ST} />
+        <path d="M 118 33 C 120 19 144 19 146 33 C 138 27 126 27 118 33 Z" fill="#334155" stroke="#1e2f47" strokeWidth="1.8" />
+        <path d="M 125 36 Q 128 38 130 36 M 134 36 Q 137 38 139 36" fill="none" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+        <path d="M 128 43 Q 132 46 136 43" fill="none" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+      </g>
+
       {/* Wooden massage table */}
       <line x1="72" y1="136" x2="72" y2="168" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
       <line x1="242" y1="136" x2="242" y2="168" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
@@ -1725,10 +1738,14 @@ export const LESSON_VECTORS = {
       {/* Soothing warm pressure ripples */}
       <ellipse cx="132" cy="108" rx="22" ry="7" fill="none" stroke="#f59e0b" strokeWidth="2.2" className="vv-box vv-anim-pulse-ring" />
 
-      {/* Skilled therapist hands kneading upper back */}
+      {/* Connected therapist arms & hands kneading upper back */}
       <g className="vv-box vv-anim-float">
-        <path d="M 106 54 L 120 96 C 122 104 112 108 106 104" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="9" strokeLinecap="round" />
-        <path d="M 158 54 L 144 96 C 142 104 152 108 158 104" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="9" strokeLinecap="round" />
+        <path d="M 111 66 L 106 88 L 120 104" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 111 66 L 106 88 L 120 104" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="8.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 153 66 L 158 88 L 144 104" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 153 66 L 158 88 L 144 104" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="8.2" strokeLinecap="round" strokeLinejoin="round" />
+        <ellipse cx="121" cy="106" rx="7.5" ry="4.5" fill={VV_PALETTE.skinDeep} stroke="#1e2f47" strokeWidth="2" />
+        <ellipse cx="143" cy="106" rx="7.5" ry="4.5" fill={VV_PALETTE.skinDeep} stroke="#1e2f47" strokeWidth="2" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1809,10 +1826,14 @@ export const LESSON_VECTORS = {
         <circle cx="-5" cy="44" r="10" fill="#fb923c" opacity="0.75" />
       </g>
 
-      {/* Glowing acupressure pulse + therapist thumb pressing foot arch */}
+      {/* Glowing acupressure pulse + connected therapist sleeve & thumb pressing foot arch */}
       <circle cx="198" cy="98" r="13" fill="none" stroke="#ef4444" strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
       <circle cx="198" cy="98" r="4" fill="#ef4444" />
-      <path d="M 258 142 L 204 102" stroke={VV_PALETTE.skinDeep} strokeWidth="11" strokeLinecap="round" />
+      <path d="M 310 176 L 250 135" fill="none" stroke="#1e2f47" strokeWidth="21" strokeLinecap="round" />
+      <path d="M 310 176 L 250 135" fill="none" stroke="#0d9488" strokeWidth="16.5" strokeLinecap="round" />
+      <ellipse cx="242" cy="134" rx="14" ry="11" transform="rotate(34 242 134)" fill={VV_PALETTE.skinDeep} stroke="#1e2f47" strokeWidth="2.2" />
+      <path d="M 240 128 L 204 102" fill="none" stroke="#1e2f47" strokeWidth="14.2" strokeLinecap="round" />
+      <path d="M 240 128 L 204 102" fill="none" stroke={VV_PALETTE.skinDeep} strokeWidth="9.8" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -2076,9 +2097,13 @@ export const LESSON_VECTORS = {
       <g className="vv-box vv-anim-shiver">
         <path d="M 110 168 L 118 128 L 186 128 L 194 168 Z" fill="#475569" {...ST} />
 
-        {/* Hunched arms pressing hands to temples */}
+        {/* Hunched arms pressing hands to temples (crisp dark outline FIRST) */}
+        <path d="M 118 134 L 94 110 L 122 98" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M 118 134 L 94 110 L 122 98" fill="none" stroke={VV_PALETTE.skin} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 186 134 L 210 110 L 182 98" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M 186 134 L 210 110 L 182 98" fill="none" stroke={VV_PALETTE.skin} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="124" cy="98" r="6" fill={VV_PALETTE.skin} stroke="#1e2f47" strokeWidth="2" />
+        <circle cx="180" cy="98" r="6" fill={VV_PALETTE.skin} stroke="#1e2f47" strokeWidth="2" />
 
         {/* Tense head & worried expression */}
         <circle cx="152" cy="102" r="22" fill={VV_PALETTE.skin} {...ST} />
@@ -2194,29 +2219,37 @@ export const LESSON_VECTORS = {
         <circle cx="93" cy="99" r="3.5" fill="#e2e8f0" {...ST_THIN} />
 
         {/* Left hand holding clipboard, right arm coaching client */}
-        <line x1="74" y1="86" x2="58" y2="104" stroke={VV_PALETTE.skin} strokeWidth="6.8" strokeLinecap="round" />
+        <line x1="74" y1="86" x2="58" y2="104" stroke="#1e2f47" strokeWidth="10.4" strokeLinecap="round" />
+        <line x1="74" y1="86" x2="58" y2="104" stroke={VV_PALETTE.skin} strokeWidth="6.4" strokeLinecap="round" />
         <rect x="46" y="94" width="20" height="26" rx="3" fill="#b47b4c" {...ST_THIN} />
         <rect x="49" y="98" width="14" height="19" rx="1" fill="#ffffff" />
         <line x1="52" y1="104" x2="60" y2="104" stroke="#2563eb" strokeWidth="1.8" />
         <line x1="52" y1="110" x2="60" y2="110" stroke="#2563eb" strokeWidth="1.8" />
 
-        <path d="M 112 86 L 136 74" stroke={VV_PALETTE.skin} strokeWidth="6.8" strokeLinecap="round" />
+        <path d="M 112 86 L 136 74" stroke="#1e2f47" strokeWidth="10.4" strokeLinecap="round" />
+        <path d="M 112 86 L 136 74" stroke={VV_PALETTE.skin} strokeWidth="6.4" strokeLinecap="round" />
 
         <circle cx="93" cy="58" r="14" fill={VV_PALETTE.skin} {...ST} />
         <path d="M 80 54 A 13 12 0 0 1 106 54 L 112 56 L 80 56 Z" fill="#1d4ed8" {...ST_THIN} />
       </g>
 
-      {/* Right: Trainee curling dumbbells on mat */}
+      {/* Right: Trainee curling recognizable weighted dumbbells on mat */}
       <rect x="168" y="158" width="82" height="6" rx="3" fill="#14b8a6" {...ST_THIN} />
       <g className="vv-box vv-anim-bounce">
         <line x1="200" y1="124" x2="196" y2="158" stroke="#334155" strokeWidth="8" strokeLinecap="round" />
         <line x1="218" y1="124" x2="222" y2="158" stroke="#334155" strokeWidth="8" strokeLinecap="round" />
         <rect x="192" y="84" width="34" height="42" rx="8" fill="#f97316" {...ST} />
-        <path d="M 192 92 L 174 104 L 178 82" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 226 92 L 244 104 L 240 82" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-        {/* Dumbbells */}
-        <line x1="170" y1="80" x2="186" y2="80" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="232" y1="80" x2="248" y2="80" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
+        <path d="M 192 92 L 174 104 L 178 82" fill="none" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 192 92 L 174 104 L 178 82" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 226 92 L 244 104 L 240 82" fill="none" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 226 92 L 244 104 L 240 82" fill="none" stroke={VV_PALETTE.skin} strokeWidth="6.2" strokeLinecap="round" strokeLinejoin="round" />
+        {/* Dumbbells with visible end weight plates */}
+        <line x1="168" y1="80" x2="188" y2="80" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+        <rect x="165" y="73" width="5" height="14" rx="2" fill="#334155" stroke="#1e2f47" strokeWidth="1.6" />
+        <rect x="186" y="73" width="5" height="14" rx="2" fill="#334155" stroke="#1e2f47" strokeWidth="1.6" />
+        <line x1="230" y1="80" x2="250" y2="80" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+        <rect x="227" y="73" width="5" height="14" rx="2" fill="#334155" stroke="#1e2f47" strokeWidth="1.6" />
+        <rect x="248" y="73" width="5" height="14" rx="2" fill="#334155" stroke="#1e2f47" strokeWidth="1.6" />
         <circle cx="209" cy="64" r="13" fill={VV_PALETTE.skin} {...ST} />
         <path d="M 204 69 Q 209 73 214 69" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
       </g>
@@ -2269,8 +2302,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of fitness71Terms) LESSON_VECTORS[term]=()=> <Fitness71Context term={term}/>
-for (const [term,scene] of Object.entries(fitness71Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

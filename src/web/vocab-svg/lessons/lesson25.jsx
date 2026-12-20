@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {language25Repeat} from './language25Motion'
-import Language25Context from './Language25Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -634,8 +631,6 @@ export const LESSON_VECTORS = {
       {/* Focal highlight spotlighting the person's ear */}
       <circle cx="99" cy="114" r="17" fill="#fbbf24" opacity="0.28" className="vv-box vv-anim-pulse-ring" />
       <circle cx="99" cy="114" r="12" fill="none" stroke="#f59e0b" strokeWidth="2.8" />
-      {/* Cupped listening hand */}
-      <path d="M 91 104 C 84 108 84 122 92 126" fill="none" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
 
       {/* Instant recognition thought bubble sorting scripts */}
       <circle cx="158" cy="88" r="4.5" fill="#ffffff" stroke="#285bcc" strokeWidth="2" />
@@ -1285,9 +1280,10 @@ export const LESSON_VECTORS = {
 
       {/* Speaker actively gesturing to get point across */}
       <SpeakerProfile cx={58} cy={126} skin="#fbd3b4" hair="#1e2f47" shirt="#285bcc" speaking scale={0.92} />
-      {/* Expressive gesturing hand */}
-      <g className="vv-box vv-anim-wave">
-        <path d="M 80 136 Q 98 128 104 114" fill="none" stroke="#285bcc" strokeWidth="6" strokeLinecap="round" />
+      {/* Expressive gesturing arm anchored cleanly at shoulder */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '75px 142px' }}>
+        <path d="M 75 142 Q 96 130 105 112" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+        <path d="M 75 142 Q 96 130 105 112" fill="none" stroke="#285bcc" strokeWidth="6" strokeLinecap="round" />
         <circle cx="106" cy="110" r="6.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       </g>
 
@@ -1458,13 +1454,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-LESSON_VECTORS.repeat=(_uid,_term,still)=> <RoutineCanvas scene={language25Repeat} still={still}/>
-
-for(const kind of [
- 'accent','bilingual','fluent','fluent in (languages)','good ear for languages','have a good ear for languages',
- 'lingua franca','native speaker','rusty','pick something up quickly','language barrier',
- 'make yourself understood','mean','speak accurately','understand',
-]) LESSON_VECTORS[kind]=()=> <Language25Context kind={kind}/>
 
 export default LESSON_VECTORS

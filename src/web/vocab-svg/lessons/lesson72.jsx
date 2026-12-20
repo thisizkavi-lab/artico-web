@@ -1,5 +1,4 @@
 import React from 'react'
-import {Places72Context,places72Terms} from './Places72Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -650,20 +649,18 @@ export const LESSON_VECTORS = {
       <rect x="80" y="128" width="20" height="24" rx="2" fill="#cbd5e1" {...ST} />
       <rect x="204" y="128" width="20" height="24" rx="2" fill="#cbd5e1" {...ST} />
 
-      {/* Vertical suspender cables */}
+      {/* Vertical suspender cables connected precisely to the quadratic Bezier catenary */}
       {[56, 70, 114, 132, 152, 172, 190, 234, 248].map((cx) => {
         let topY = 92
         if (cx > 90 && cx < 214) {
-          const t = (cx - 152) / 62
-          topY = 92 - (1 - t * t) * 44 + 4
-        } else if (cx < 90) {
-          const t = cx / 90
-          topY = 108 - t * t * 60
+          const u = (cx - 90) / 124
+          topY = 42 + 124 * u * (1 - u)
         } else {
-          const t = (304 - cx) / 90
-          topY = 108 - t * t * 60
+          const lx = cx < 90 ? cx : 304 - cx
+          const u = (96 - Math.sqrt(9216 - 56 * (lx - 8))) / 28
+          topY = (1 - u) * (1 - u) * 108 + 2 * u * (1 - u) * 96 + u * u * 42
         }
-        return <line key={cx} x1={cx} y1={topY.toFixed(1)} x2={cx} y2="108" stroke="#64748b" strokeWidth="1.5" />
+        return <line key={cx} x1={cx} y1={topY.toFixed(1)} x2={cx} y2="108" stroke="#64748b" strokeWidth="1.6" />
       })}
 
       {/* Main catenary suspension cables */}
@@ -1988,17 +1985,25 @@ export const LESSON_VECTORS = {
       {/* Exterior spiral aqua water-flume tube on left side */}
       <path
         d="M 76 76 C 28 76 28 112 68 112 C 36 112 36 138 76 138"
+        stroke="#1e2f47"
+        strokeWidth="18.4"
+        strokeLinecap="round"
+        fill="none"
+      />
+      <path
+        d="M 76 76 C 28 76 28 112 68 112 C 36 112 36 138 76 138"
         stroke="#06b6d4"
         strokeWidth="14"
         strokeLinecap="round"
         fill="none"
       />
       <path
-        d="M 76 76 C 28 76 28 112 68 112 C 36 112 36 138 76 138"
-        stroke="#1e2f47"
-        strokeWidth="2.2"
+        d="M 74 73 C 33 73 33 109 64 109 C 40 109 40 135 74 135"
+        stroke="#a5f3fc"
+        strokeWidth="2.4"
         strokeLinecap="round"
         fill="none"
+        opacity="0.7"
       />
 
       {/* Main glass & colorful leisure complex */}
@@ -2490,7 +2495,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of places72Terms) LESSON_VECTORS[term]=()=> <Places72Context term={term}/>
 
 export default LESSON_VECTORS

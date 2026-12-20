@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {studying24Motion} from './studying24Motion'
-import Studying24Context from './Studying24Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -162,9 +159,10 @@ export const LESSON_VECTORS = {
         <g key={sx}>
           {/* Student raising hand on middle seat */}
           {idx === 1 && (
-            <g className="vv-box vv-anim-float">
-              <path d={`M ${sx + 13} 132 L ${sx + 21} 102`} stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
-              <path d={`M ${sx + 13} 132 L ${sx + 21} 102`} stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+            <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: `${sx + 13}px 136px` }}>
+              <path d={`M ${sx + 13} 136 L ${sx + 21} 102`} stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+              <path d={`M ${sx + 13} 136 L ${sx + 21} 102`} stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
+              <circle cx={sx + 22} cy={100} r="4.2" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
             </g>
           )}
           <circle cx={sx} cy={124} r="11" fill={idx === 2 ? '#dfa378' : '#fbd3b4'} stroke="#1e2f47" strokeWidth="2.2" />
@@ -445,8 +443,8 @@ export const LESSON_VECTORS = {
 
       {/* Floating magnifying glass inspecting central node */}
       <g className="vv-box vv-anim-float">
-        <line x1="180" y1="118" x2="212" y2="150" stroke="#85532c" strokeWidth="7" strokeLinecap="round" />
-        <line x1="180" y1="118" x2="212" y2="150" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="180" y1="118" x2="212" y2="150" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+        <line x1="180" y1="118" x2="212" y2="150" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
         <circle cx="160" cy="98" r="27" fill="#dbeafe" fillOpacity="0.38" stroke="#1e2f47" strokeWidth="3.2" />
         <path d="M 143 85 A 20 20 0 0 1 164 78" fill="none" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" />
       </g>
@@ -590,11 +588,9 @@ export const LESSON_VECTORS = {
       <path d="M 48 38 A 14 14 0 0 1 48 58" fill="none" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
       <path d="M 56 31 A 24 24 0 0 1 56 65" fill="none" stroke="#60a5fa" strokeWidth="2.4" strokeLinecap="round" className="vv-box vv-anim-pulse-ring" />
 
-      {/* Hand + pen actively writing on bottom line */}
+      {/* Sleek blue pen actively writing on bottom line */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '170px 134px' }}>
-        <polygon points="170,134 180,127 183,136" fill="#1e2f47" />
-        <rect x="180" y="125" width="54" height="10" rx="4" transform="rotate(-24 180 130)" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
-        <circle cx="216" cy="122" r="14" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+        <PencilIcon x={170} y={134} angle={-28} len={46} bodyColor="#285bcc" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1079,9 +1075,13 @@ export const LESSON_VECTORS = {
       {/* Receiving student on right wearing mortarboard reaching out */}
       <Mortarboard cx={244} cy={52} scale={0.84} />
       <circle cx="244" cy="82" r="15" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.3" />
+      <circle cx="239" cy="81" r="2" fill="#1e2f47" />
+      <circle cx="249" cy="81" r="2" fill="#1e2f47" />
+      <path d="M 239 87 Q 244 92 249 87" fill="none" stroke="#1e2f47" strokeWidth="1.9" strokeLinecap="round" />
       <path d="M 212 162 C 212 114 276 114 276 162 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" />
       {/* Outstretched arm receiving the scroll */}
-      <path d="M 224 122 L 186 104" stroke="#285bcc" strokeWidth="14" strokeLinecap="round" />
+      <path d="M 224 122 L 186 104" stroke="#1e2f47" strokeWidth="18" strokeLinecap="round" />
+      <path d="M 224 122 L 186 104" stroke="#285bcc" strokeWidth="13" strokeLinecap="round" />
       <circle cx="182" cy="102" r="9" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
 
       <StarFourPoint cx={152} cy={46} r={9} fill="#fbbf24" className="vv-anim-twinkle" />
@@ -1099,7 +1099,9 @@ export const LESSON_VECTORS = {
       <circle cx="70" cy="83" r="4.5" fill="none" stroke="#1e2f47" strokeWidth="1.8" />
       <circle cx="81" cy="83" r="4.5" fill="none" stroke="#1e2f47" strokeWidth="1.8" />
       <path d="M 46 138 C 46 106 102 106 102 138 Z" fill="#0d9488" stroke="#1e2f47" strokeWidth="2.3" />
-      <path d="M 94 118 L 132 124" stroke="#0d9488" strokeWidth="10" strokeLinecap="round" />
+      <path d="M 94 118 L 130 124" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 94 118 L 130 124" stroke="#0d9488" strokeWidth="9" strokeLinecap="round" />
+      <circle cx="133" cy="124" r="5.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
 
       {/* Document on table ("something") being discussed */}
       <rect x="122" y="106" width="60" height="32" rx="4" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
@@ -1146,7 +1148,9 @@ export const LESSON_VECTORS = {
       <circle cx="218" cy="76" r="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
 
       <circle cx="152" cy="96" r="18" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
-      <path d="M 145 99 Q 152 106 159 99" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <circle cx="146" cy="93" r="2.2" fill="#1e2f47" />
+      <circle cx="158" cy="93" r="2.2" fill="#1e2f47" />
+      <path d="M 145 100 Q 152 106 159 100" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
       {/* Flowing graduation gown + gold V-stole */}
       <path d="M 110 170 L 122 116 L 182 116 L 194 170 Z" fill="#1e2f47" stroke="#0f172a" strokeWidth="2.4" strokeLinejoin="round" />
       <polygon points="138,116 152,146 166,116 158,116 152,132 146,116" fill="#fbbf24" />
@@ -1475,11 +1479,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const [term,scene] of Object.entries(studying24Motion))
- LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still||term==='deadline'}/>
-
-for(const kind of ['fresher','freshman','semester','term','take a year off','take a year out','practice','pass with flying colors'])
- LESSON_VECTORS[kind]=()=> <Studying24Context kind={kind}/>
 
 export default LESSON_VECTORS

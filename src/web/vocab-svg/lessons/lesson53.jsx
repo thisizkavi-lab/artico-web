@@ -1,5 +1,4 @@
 import React from 'react'
-import {Environment53Art,environment53Terms} from './Environment53Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -238,8 +237,8 @@ export const LESSON_VECTORS = {
       {/* Heavy yellow bulldozer + swinging wrecking arm */}
       <GroundShadow cx={88} cy={154} rx={58} ry={7} />
       <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '116px 104px' }}>
-        <path d="M 114 104 L 154 74 L 178 98" fill="none" stroke="#f59e0b" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 114 104 L 154 74 L 178 98" fill="none" stroke={INK} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 114 104 L 154 74 L 178 98" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 114 104 L 154 74 L 178 98" fill="none" stroke="#f59e0b" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="154" cy="74" r="4.5" fill="#334155" stroke={INK} strokeWidth="1.8" />
         {/* Wrecking claw/blade */}
         <path d="M 170 92 L 190 96 L 184 116 L 166 108 Z" fill="#475569" stroke={INK} strokeWidth="2.3" strokeLinejoin="round" />
@@ -750,8 +749,8 @@ export const LESSON_VECTORS = {
         <g transform="rotate(16 238 98)">
           <polygon points="218,78 258,78 250,124 226,124" fill="#f8fafc" fillOpacity="0.9" stroke={INK} strokeWidth="2.3" strokeLinejoin="round" />
           <path d="M 216 78 A 22 14 0 0 1 260 78 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
-          <path d="M 238 82 L 238 52 L 254 46" fill="none" stroke="#fb7185" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-          <path d="M 238 82 L 238 52 L 254 46" fill="none" stroke={INK} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M 238 82 L 238 52 L 254 46" fill="none" stroke={INK} strokeWidth="7.2" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M 238 82 L 238 52 L 254 46" fill="none" stroke="#fb7185" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
         </g>
       </g>
 
@@ -978,8 +977,8 @@ export const LESSON_VECTORS = {
       {/* Nodding oil pumpjack on left */}
       <path d="M 42 106 L 58 64 L 74 106 M 48 90 L 68 90" fill="none" stroke={INK} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '58px 64px' }}>
-        <line x1="34" y1="68" x2="84" y2="58" stroke="#f59e0b" strokeWidth="5.5" strokeLinecap="round" />
-        <line x1="34" y1="68" x2="84" y2="58" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="34" y1="68" x2="84" y2="58" stroke={INK} strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="34" y1="68" x2="84" y2="58" stroke="#f59e0b" strokeWidth="5.2" strokeLinecap="round" />
         <path d="M 82 50 C 92 54 92 68 82 72 Z" fill="#334155" stroke={INK} strokeWidth="2.2" />
       </g>
       <line x1="86" y1="68" x2="86" y2="156" stroke={INK} strokeWidth="2.4" strokeDasharray="4 3" />
@@ -1463,8 +1462,17 @@ export const LESSON_VECTORS = {
 
       {/* Swinging skimmer net / scrubber actively sweeping waste */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '141px 96px' }}>
-        <line x1="141" y1="96" x2="88" y2="124" stroke="#f59e0b" strokeWidth="4.5" strokeLinecap="round" />
-        <ellipse cx="80" cy="128" rx="16" ry="11" fill="#fde68a" fillOpacity="0.65" stroke={INK} strokeWidth="2.3" />
+        <line x1="141" y1="96" x2="94" y2="121" stroke={INK} strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="141" y1="96" x2="94" y2="121" stroke="#f59e0b" strokeWidth="4" strokeLinecap="round" />
+        <ellipse cx="80" cy="128" rx="17" ry="11.5" fill="#fef3c7" fillOpacity="0.82" stroke={INK} strokeWidth="2.3" />
+        {/* Woven skimmer mesh lattice */}
+        <path
+          d="M 68 122 L 92 134 M 74 118 L 94 128 M 66 128 L 86 138 M 68 134 L 92 122 M 74 138 L 94 128 M 66 128 L 86 118"
+          stroke="#92400e"
+          strokeWidth="1.2"
+          opacity="0.65"
+        />
+        <ellipse cx="80" cy="128" rx="17" ry="11.5" fill="none" stroke={INK} strokeWidth="2.3" />
       </g>
 
       {/* Clean sparkling air & water on right */}
@@ -1595,7 +1603,6 @@ export const LESSON_VECTORS = {
       <text x="241" y="137" textAnchor="middle" fill="#991b1b" fontSize="15" fontWeight="800">0</text>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(environment53Terms.map(kind=>[kind,()=> <Environment53Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

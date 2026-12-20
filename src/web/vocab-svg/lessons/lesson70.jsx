@@ -1,5 +1,4 @@
 import React from 'react'
-import {Nutrition70Context,nutrition70Terms} from './Nutrition70Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -633,9 +632,9 @@ export const LESSON_VECTORS = {
         </g>
       ))}
 
-      {/* Silver spoon heaped with sparkling white sugar granules on right */}
+      {/* Silver spoon heaped with sparkling white sugar granules on right (dark outline FIRST) */}
+      <path d="M 228 128 L 284 96" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" />
       <path d="M 228 128 L 284 96" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-      <path d="M 228 128 L 284 96" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
       <ellipse cx="204" cy="136" rx="34" ry="13" fill="#cbd5e1" {...ST} />
       <path d="M 174 134 Q 204 102 234 134 Z" fill="#ffffff" {...ST} />
       <StarFourPoint cx={196} cy={104} r={6.5} fill="#f472b6" className="vv-anim-twinkle" />
@@ -1193,8 +1192,14 @@ export const LESSON_VECTORS = {
         <circle cx="236" cy="90" r="3.5" fill="#ef4444" />
         <circle cx="231" cy="96" r="2.4" fill="#ef4444" />
 
-        {/* Defensive stop palm */}
-        <rect x="164" y="96" width="18" height="24" rx="7" fill="#fbd3b4" {...ST} />
+        {/* Connected arm & defensive stop palm with thumb */}
+        <path d="M 188 134 L 173 118" fill="none" stroke="#1e2f47" strokeWidth="14.4" strokeLinecap="round" />
+        <path d="M 188 134 L 173 118" fill="none" stroke="#3b82f6" strokeWidth="10" strokeLinecap="round" />
+        <path
+          d="M 164 115 L 164 100 A 3 3 0 0 1 170 100 L 170 96 A 3 3 0 0 1 176 96 L 176 98 A 3 3 0 0 1 182 98 L 182 108 Q 189 105 188 112 Q 186 121 174 121 C 167 121 164 118 164 115 Z"
+          fill="#fbd3b4"
+          {...ST}
+        />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1587,13 +1592,17 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#fff1f2">
       <GroundShadow cx={152} cy={164} rx={104} ry={8} />
 
-      {/* Resolute hand firmly pushing away junk food / soda completely (0 left) */}
-      <rect x="38" y="82" width="48" height="22" rx="8" fill="#285bcc" {...ST} />
+      {/* Resolute arm entering cleanly from left edge pushing away junk food completely */}
+      <rect x="-8" y="82" width="90" height="24" rx="6" fill="#285bcc" {...ST} />
+      <rect x="76" y="80" width="9" height="28" rx="3" fill="#ffffff" {...ST_THIN} />
       <path
-        d="M 86 68 C 96 68 102 74 102 84 L 102 114 C 102 122 94 126 86 122 Z"
+        d="M 85 83 L 94 74 C 98 70 104 72 104 78 L 104 114 C 104 122 96 126 88 122 L 85 108 Z"
         fill="#fbd3b4"
         {...ST}
       />
+      <line x1="96" y1="84" x2="103" y2="84" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+      <line x1="96" y1="95" x2="103" y2="95" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
+      <line x1="96" y1="106" x2="103" y2="106" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
 
       {/* Bold vertical stop barrier */}
       <line x1="128" y1="36" x2="128" y2="156" stroke="#ef4444" strokeWidth="4" strokeDasharray="7 5" />
@@ -1652,11 +1661,11 @@ export const LESSON_VECTORS = {
         fill="#22c55e"
         {...ST}
       />
-      {/* Raised upbeat arms */}
-      <path d="M 110 128 Q 84 106 90 80" fill="none" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 110 128 Q 84 106 90 80" fill="none" {...ST} />
-      <path d="M 194 128 Q 220 106 214 80" fill="none" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 194 128 Q 220 106 214 80" fill="none" {...ST} />
+      {/* Raised upbeat arms (dark outline FIRST) */}
+      <path d="M 110 128 Q 84 106 90 80" fill="none" stroke="#1e2f47" strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 110 128 Q 84 106 90 80" fill="none" stroke="#fbd3b4" strokeWidth="11.8" strokeLinecap="round" />
+      <path d="M 194 128 Q 220 106 214 80" fill="none" stroke="#1e2f47" strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 194 128 Q 220 106 214 80" fill="none" stroke="#fbd3b4" strokeWidth="11.8" strokeLinecap="round" />
 
       {/* Smiling head with rosy cheeks */}
       <circle cx="152" cy="70" r="28" fill="#fbd3b4" {...ST} />
@@ -1697,8 +1706,11 @@ export const LESSON_VECTORS = {
       <circle cx="160" cy="64" r="2.4" fill="#1e2f47" />
       <path d="M 145 73 Q 152 80 159 73" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
 
-      {/* Hand lifting fork with crisp broccoli floret */}
-      <line x1="96" y1="98" x2="128" y2="82" stroke="#64748b" strokeWidth="2.6" strokeLinecap="round" />
+      {/* Connected arm & hand lifting fork with crisp broccoli floret */}
+      <path d="M 118 118 Q 98 116 98 98" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 118 118 Q 98 116 98 98" fill="none" stroke="#3b82f6" strokeWidth="9" strokeLinecap="round" />
+      <line x1="98" y1="98" x2="128" y2="82" stroke="#64748b" strokeWidth="2.8" strokeLinecap="round" />
+      <circle cx="98" cy="98" r="6" fill="#fbd3b4" {...ST_THIN} />
       <circle cx="132" cy="78" r="7" fill="#16a34a" {...ST_THIN} />
 
       {/* Colorful wholesome bowl on table */}
@@ -1775,31 +1787,36 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={96} cy={156} rx={62} ry={9} />
       <GroundShadow cx={224} cy={156} rx={44} ry={8} />
 
-      {/* Whole savory pie / dish on left with ONE wedge cut out */}
+      {/* Whole savory pie / dish on left with ONE clean wedge cut out (exact 298-deg clockwise arc) */}
       <path
-        d="M 96 108 L 150 92 A 56 44 0 1 1 134 140 Z"
+        d="M 96 108 L 138.9 136.3 A 56 44 0 1 1 147.9 91.5 Z"
         fill="#f59e0b"
         {...ST}
       />
       <path
-        d="M 96 108 L 142 95 A 48 36 0 1 1 128 134 Z"
+        d="M 96 108 L 132.0 131.1 A 47 36 0 1 1 139.6 94.5 Z"
         fill="#fde047"
       />
+      {/* Subtle savory pie lattice marks */}
+      <line x1="64" y1="92" x2="108" y2="78" stroke="#f59e0b" strokeWidth="2" strokeLinecap="round" opacity="0.55" />
+      <line x1="60" y1="112" x2="94" y2="100" stroke="#f59e0b" strokeWidth="2" strokeLinecap="round" opacity="0.55" />
+      <line x1="74" y1="128" x2="112" y2="116" stroke="#f59e0b" strokeWidth="2" strokeLinecap="round" opacity="0.55" />
 
       {/* Individual serving plate on right */}
       <ellipse cx="224" cy="134" rx="44" ry="22" fill="#ffffff" {...ST} />
       <ellipse cx="224" cy="134" rx="32" ry="15" fill="#f1f5f9" stroke="#cbd5e1" strokeWidth="1.5" />
 
-      {/* Single measured portion wedge lifted onto individual plate */}
+      {/* Single measured portion wedge lifted onto individual plate (exact matching 62-deg wedge) */}
       <g className="vv-box vv-anim-float">
-        <line x1="164" y1="82" x2="202" y2="104" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
+        <line x1="164" y1="88" x2="196" y2="112" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="164" y1="88" x2="196" y2="112" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
         <path
-          d="M 190 118 L 244 102 A 54 42 0 0 1 228 144 Z"
+          d="M 190 120 L 240.1 104.3 A 54 42 0 0 1 231.4 147.0 Z"
           fill="#f59e0b"
           {...ST}
         />
         <path
-          d="M 196 118 L 238 106 A 46 34 0 0 1 224 138 Z"
+          d="M 190 120 L 231.7 107.3 A 45 34 0 0 1 224.5 141.9 Z"
           fill="#fde047"
         />
       </g>
@@ -1809,7 +1826,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of nutrition70Terms) LESSON_VECTORS[term]=()=> <Nutrition70Context term={term}/>
 
 export default LESSON_VECTORS

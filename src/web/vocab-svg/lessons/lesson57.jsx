@@ -1,5 +1,4 @@
 import React from 'react'
-import {Sea57Context,sea57Terms} from './Sea57Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -2872,21 +2871,45 @@ export const LESSON_VECTORS = {
 
       {/* Shallow submerged rocky barrier REEF ridge rising almost to the water surface + steep drop-off wall */}
       <path
-        d="M 0 88 L 36 74 L 84 64 L 144 62 L 194 68 L 222 98 L 236 146 L 248 192 L 0 192 Z"
+        d="M 0 92 L 38 78 L 86 70 L 146 68 L 194 74 L 222 104 L 236 148 L 248 192 L 0 192 Z"
         fill="#475569"
         {...ST}
       />
       {/* Terraced limestone reef shelves */}
-      <path d="M 0 118 L 62 104 L 134 98 L 198 112 L 222 146 L 0 152 Z" fill="#64748b" {...ST_THIN} />
-      <path d="M 0 154 L 88 142 L 172 148 L 214 192 L 0 192 Z" fill="#334155" {...ST_THIN} />
+      <path d="M 0 122 L 62 110 L 134 104 L 198 118 L 222 150 L 0 156 Z" fill="#64748b" {...ST_THIN} />
+      <path d="M 0 156 L 88 146 L 172 152 L 214 192 L 0 192 Z" fill="#334155" {...ST_THIN} />
 
-      {/* Encrusting reef corals, sea fans & sponges atop the rocky reef crest */}
-      <circle cx="56" cy="72" r="10" fill="#fbbf24" {...ST_THIN} />
-      <path d="M 96 64 L 96 48 M 96 56 L 88 50 M 96 54 L 104 48" stroke="#f43f5e" strokeWidth="4.5" strokeLinecap="round" />
-      <ellipse cx="136" cy="60" rx="14" ry="8" fill="#a855f7" {...ST_THIN} />
-      <path d="M 174 68 L 178 52 M 176 60 L 168 54 M 176 58 L 186 54" stroke="#fb923c" strokeWidth="4.2" strokeLinecap="round" />
-      <circle cx="112" cy="100" r="9" fill="#2dd4bf" {...ST_THIN} />
-      <path d="M 164 108 L 168 90 M 166 98 L 158 92 M 166 96 L 176 92" stroke="#ec4899" strokeWidth="4" strokeLinecap="round" />
+      {/* Rich reef ecosystem: brain coral domes, staghorn branches, plate corals & purple sponges */}
+      {/* Golden grooved brain coral dome (left crest) */}
+      <g>
+        <path d="M 32 82 C 32 64 66 64 66 82 Z" fill="#fbbf24" {...ST_THIN} />
+        <path d="M 39 76 Q 45 70 50 76 T 60 76" stroke="#b45309" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+      </g>
+      {/* Crimson branching staghorn coral (center-left crest) */}
+      <g>
+        <path d="M 88 76 L 88 58 M 88 68 L 78 60 M 88 66 L 98 59 M 94 63 L 96 54" stroke="#1e2f47" strokeWidth="7" strokeLinecap="round" fill="none" />
+        <path d="M 88 76 L 88 58 M 88 68 L 78 60 M 88 66 L 98 59 M 94 63 L 96 54" stroke="#f43f5e" strokeWidth="4.2" strokeLinecap="round" fill="none" />
+      </g>
+      {/* Layered violet table coral + tube sponges (center crest) */}
+      <g>
+        <rect x="128" y="64" width="12" height="12" rx="3" fill="#7e22ce" {...ST_THIN} />
+        <ellipse cx="134" cy="64" rx="22" ry="6.5" fill="#a855f7" {...ST_THIN} />
+        <ellipse cx="134" cy="63" rx="14" ry="3.2" fill="#d8b4fe" opacity="0.7" />
+      </g>
+      {/* Warm orange branching reef coral (right crest) */}
+      <g>
+        <path d="M 176 76 L 179 58 M 177 68 L 167 61 M 178 66 L 189 60" stroke="#1e2f47" strokeWidth="6.6" strokeLinecap="round" fill="none" />
+        <path d="M 176 76 L 179 58 M 177 68 L 167 61 M 178 66 L 189 60" stroke="#fb923c" strokeWidth="4" strokeLinecap="round" fill="none" />
+      </g>
+      {/* Lower terrace turquoise anemone tuft + rose sea fan */}
+      <g>
+        <path d="M 96 112 C 94 94 126 94 124 112 Z" fill="#14b8a6" {...ST_THIN} />
+        <path d="M 102 106 Q 110 99 118 106" stroke="#99f6e4" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+        <path d="M 164 118 L 166 96 M 165 108 L 155 100 M 166 105 L 176 98 M 165 100 L 160 92" stroke="#1e2f47" strokeWidth="6.2" strokeLinecap="round" fill="none" />
+        <path d="M 164 118 L 166 96 M 165 108 L 155 100 M 166 105 L 176 98 M 165 100 L 160 92" stroke="#ec4899" strokeWidth="3.6" strokeLinecap="round" fill="none" />
+        {/* Swaying green kelp blades on lower left shelf */}
+        <path d="M 46 148 Q 38 134 46 122 M 54 148 Q 62 136 56 124" stroke="#10b981" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+      </g>
 
       {/* Tiny reef fish darting off the steep reef wall into the blue */}
       <g className="vv-box vv-anim-float">
@@ -2917,7 +2940,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of sea57Terms) LESSON_VECTORS[term]=(uid)=><Sea57Context term={term} uid={uid}/>
 
 export default LESSON_VECTORS

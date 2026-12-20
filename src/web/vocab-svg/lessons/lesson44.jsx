@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Travel44Art,travel44StaticTerms} from './Travel44Context'
-import {travel44Motion} from './travel44Motion.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1317,7 +1314,7 @@ export const LESSON_VECTORS = {
       {/* Morning station concourse floor & 8:00 rush-hour clock */}
       <rect x="0" y="150" width="304" height="42" fill="#dce6f2" />
       <line x1="0" y1="150" x2="304" y2="150" stroke={INK} strokeWidth="2.2" />
-      <AnalogClockDial cx={48} cy={44} r={20} hourAngle={-120} minuteAngle={0} />
+      <AnalogClockDial cx={48} cy={44} r={20} hourAngle={-120} minuteAngle={0} animateSecond={true} />
 
       {/* Metro train door waiting on far right */}
       <rect x="234" y="42" width="70" height="108" rx="6" fill="#e2e8f0" stroke={INK} strokeWidth="2.4" />
@@ -1480,6 +1477,7 @@ export const LESSON_VECTORS = {
       {/* Glowing green walk-signal post */}
       <line x1="48" y1="36" x2="48" y2="92" stroke={INK} strokeWidth="3.5" />
       <rect x="34" y="20" width="28" height="32" rx="6" fill="#0f172a" stroke={INK} strokeWidth="2.2" />
+      <circle cx="48" cy="36" r="13" fill="#22c55e" opacity="0.32" className="vv-box vv-anim-pulse-ring" />
       <circle cx="48" cy="36" r="9" fill="#22c55e" />
 
       {/* Three pedestrians striding across the zebra crosswalk */}
@@ -1755,20 +1753,20 @@ export const LESSON_VECTORS = {
       <circle cx="108" cy="144" r="18" fill="#0f172a" stroke="#60a5fa" strokeWidth="2.2" />
       <line x1="108" y1="144" x2="118" y2="134" stroke="#ef4444" strokeWidth="2.4" strokeLinecap="round" />
 
-      {/* Steering wheel + both hands gripping the wheel with gentle steering motion */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '108px 154px' }}>
-        <circle cx="108" cy="154" r="40" fill="none" stroke="#334155" strokeWidth="9" />
-        <circle cx="108" cy="154" r="40" fill="none" stroke={INK} strokeWidth="2.5" />
-        <line x1="68" y1="154" x2="148" y2="154" stroke="#334155" strokeWidth="7" />
-        <line x1="108" y1="154" x2="108" y2="192" stroke="#334155" strokeWidth="8" />
-        <circle cx="108" cy="154" r="11" fill="#475569" stroke={INK} strokeWidth="2.2" />
+      {/* Steering wheel neatly inside bounds + firmly connected sleeves & hands */}
+      <g>
+        <circle cx="108" cy="148" r="36" fill="none" stroke={INK} strokeWidth="12" />
+        <circle cx="108" cy="148" r="36" fill="none" stroke="#475569" strokeWidth="7.5" />
+        <line x1="74" y1="148" x2="142" y2="148" stroke="#475569" strokeWidth="6.5" />
+        <line x1="108" y1="148" x2="108" y2="182" stroke="#475569" strokeWidth="7" />
+        <circle cx="108" cy="148" r="10.5" fill="#64748b" stroke={INK} strokeWidth="2.2" />
+        {/* Connected arms flush with bottom canvas edge */}
+        <polygon points="36,192 67,134 81,140 54,192" fill="#2563eb" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <polygon points="180,192 149,134 135,140 162,192" fill="#2563eb" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
         {/* Driver's hands at 10 & 2 o'clock */}
-        <circle cx="72" cy="138" r="8.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <circle cx="144" cy="138" r="8.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="75" cy="134" r="8.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="141" cy="134" r="8.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       </g>
-      {/* Arms extending from bottom */}
-      <line x1="48" y1="192" x2="72" y2="144" stroke="#2563eb" strokeWidth="11" strokeLinecap="round" />
-      <line x1="168" y1="192" x2="144" y2="144" stroke="#2563eb" strokeWidth="11" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1949,12 +1947,13 @@ export const LESSON_VECTORS = {
       <circle cx="72" cy="70" r="12" fill="#fbd3b4" stroke={INK} strokeWidth="2.3" />
       <path d="M 60 68 A 12 12 0 0 1 84 68 Z" fill="#85532c" />
 
-      {/* Outstretched arm + enlarged clear thumbs-up hand */}
-      <line x1="82" y1="96" x2="118" y2="92" stroke="#2563eb" strokeWidth="6.5" strokeLinecap="round" />
-      <g className="vv-box vv-anim-bounce">
-        <circle cx="128" cy="91" r="16" fill="#fbbf24" opacity="0.28" />
-        <rect x="120" y="85" width="14" height="13" rx="4" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 124 85 L 124 72 Q 124 68 129 68 Q 132 68 132 74 L 131 85" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+      {/* Outstretched outlined arm + seamlessly attached thumbs-up hand */}
+      <circle cx="128" cy="86" r="18" fill="#fbbf24" opacity="0.32" className="vv-box vv-anim-pulse-ring" />
+      <line x1="82" y1="96" x2="120" y2="92" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+      <line x1="82" y1="96" x2="120" y2="92" stroke="#2563eb" strokeWidth="6.5" strokeLinecap="round" />
+      <g>
+        <rect x="118" y="85" width="15" height="13" rx="4" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <path d="M 123 85 L 123 72 Q 123 68 128 68 Q 131 68 131 74 L 130 85" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -2260,8 +2259,6 @@ export const LESSON_VECTORS = {
       <path d="M 169 63 Q 173 66 176 63" fill="none" stroke={INK} strokeWidth="1.7" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(travel44StaticTerms.map(kind=>[kind,()=> <Travel44Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(travel44Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {beliefs26Motion} from './beliefs26Motion'
-import Beliefs26Context from './Beliefs26Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -781,8 +778,10 @@ export const LESSON_VECTORS = {
       <PersonBust cx={226} cy={122} shirt="#0d9488" hair="#78350f" dir={-1} mood="happy" />
 
       {/* Warm handshake at center */}
-      <path d="M 102 142 L 138 142" stroke="#285bcc" strokeWidth="11" strokeLinecap="round" />
-      <path d="M 202 142 L 166 142" stroke="#0d9488" strokeWidth="11" strokeLinecap="round" />
+      <path d="M 102 142 L 138 142" stroke={INK} strokeWidth="15" strokeLinecap="round" />
+      <path d="M 102 142 L 138 142" stroke="#285bcc" strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 202 142 L 166 142" stroke={INK} strokeWidth="15" strokeLinecap="round" />
+      <path d="M 202 142 L 166 142" stroke="#0d9488" strokeWidth="10.5" strokeLinecap="round" />
       <ellipse cx="152" cy="142" rx="16" ry="10" fill="#fbd3b4" stroke={INK} strokeWidth="2.3" />
       <path d="M 145 139 L 158 139 M 145 144 L 158 144" stroke={INK} strokeWidth="1.7" strokeLinecap="round" />
 
@@ -912,8 +911,10 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#f4f5fb">
       <GroundShadow cx={92} cy={168} rx={48} ry={8} />
 
-      {/* Person casting sidelong detective glance with hand on chin */}
+      {/* Person casting sidelong detective glance with connected arm & hand on chin */}
       <PersonBust cx={90} cy={124} shirt="#4f46e5" hair="#1e2f47" dir={1} mood="sneaky" scale={1.08} />
+      <path d="M 90 152 Q 102 146 104 130" fill="none" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 90 152 Q 102 146 104 130" fill="none" stroke="#4f46e5" strokeWidth="6" strokeLinecap="round" />
       <circle cx="104" cy="128" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
 
       {/* Thought trail bubbles */}
@@ -1266,7 +1267,9 @@ export const LESSON_VECTORS = {
 
       {/* Presenter pointing wand at the explanation board */}
       <PersonBust cx={68} cy={124} shirt="#285bcc" hair="#1e2f47" dir={1} mood="happy" />
-      <line x1="94" y1="132" x2="184" y2="78" stroke="#b47b4c" strokeWidth="3.5" strokeLinecap="round" />
+      <line x1="94" y1="132" x2="184" y2="78" stroke={INK} strokeWidth="6" strokeLinecap="round" />
+      <line x1="94" y1="132" x2="184" y2="78" stroke="#b47b4c" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="94" cy="133" r="6" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
       <circle cx="184" cy="78" r="3.5" fill="#ef4444" />
 
       <StarFourPoint cx={148} cy={104} r={8} fill="#fbbf24" className="vv-anim-rays" />
@@ -1532,9 +1535,12 @@ export const LESSON_VECTORS = {
 
       {/* Tattletale in center leaning left to blabber while pointing accusingly right! */}
       <PersonBust cx={146} cy={128} shirt="#f97316" hair="#1e2f47" dir={-1} mood="shout" scale={0.95} />
-      {/* Pointing arm aimed straight at culprit on right */}
-      <line x1="168" y1="142" x2="210" y2="132" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
-      <line x1="168" y1="142" x2="210" y2="132" stroke={INK} strokeWidth="2" strokeLinecap="round" />
+      {/* Connected pointing arm aimed straight at culprit on right */}
+      <line x1="162" y1="146" x2="196" y2="136" stroke={INK} strokeWidth="11.5" strokeLinecap="round" />
+      <line x1="162" y1="146" x2="196" y2="136" stroke="#f97316" strokeWidth="7" strokeLinecap="round" />
+      <line x1="196" y1="136" x2="210" y2="132" stroke={INK} strokeWidth="7.5" strokeLinecap="round" />
+      <line x1="196" y1="136" x2="210" y2="132" stroke="#fbd3b4" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="196" cy="136" r="5.5" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
 
       {/* Loud snitching speech lines toward authority */}
       <g className="vv-box vv-anim-wave">
@@ -1771,14 +1777,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const [term,scene] of Object.entries(beliefs26Motion))
- LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
-
-for(const kind of [
- 'belief / beliefs (plural)','believe in something','set of beliefs','unshakable belief','good omen','bad omen',
- 'beginner’s luck',"beginner's luck",'pure luck','stroke of luck','fact','opinion','evidence','reason','drop a hint',
- 'gossip','rumor','lie','start a rumor','tattletale','tell a white lie','telltale',
-]) LESSON_VECTORS[kind]=()=> <Beliefs26Context kind={kind}/>
 
 export default LESSON_VECTORS

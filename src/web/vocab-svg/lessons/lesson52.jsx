@@ -1,5 +1,4 @@
 import React from 'react'
-import {Geography52Art,geography52Terms} from './Geography52Context'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -667,8 +666,8 @@ export const LESSON_VECTORS = {
         fill="#15803d"
         {...ST_THIN}
       />
-      <path d="M 236 116 L 246 116 L 246 102" stroke="#15803d" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 236 116 L 246 116 L 246 102" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 236 116 L 246 116 L 246 102" fill="none" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 236 116 L 246 116 L 246 102" fill="none" stroke="#15803d" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1056,8 +1055,8 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={116} cy={144} r={6} fill="#ffffff" className="vv-anim-twinkle" />
       {/* Curving oasis date palm trees */}
       {/* Left palm */}
-      <path d="M 88 138 Q 72 96 92 56" stroke="#85532c" strokeWidth="7" strokeLinecap="round" />
-      <path d="M 88 138 Q 72 96 92 56" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <path d="M 88 138 Q 72 96 92 56" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 88 138 Q 72 96 92 56" fill="none" stroke="#85532c" strokeWidth="6.5" strokeLinecap="round" />
       <path
         d="M 92 56 Q 62 48 54 66 M 92 56 Q 68 34 58 44 M 92 56 Q 94 28 112 34 M 92 56 Q 118 44 124 62 M 92 56 Q 108 64 114 78"
         stroke="#16a34a"
@@ -1065,8 +1064,8 @@ export const LESSON_VECTORS = {
         strokeLinecap="round"
       />
       {/* Right palm */}
-      <path d="M 214 136 Q 228 98 208 62" stroke="#85532c" strokeWidth="6.5" strokeLinecap="round" />
-      <path d="M 214 136 Q 228 98 208 62" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <path d="M 214 136 Q 228 98 208 62" fill="none" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <path d="M 214 136 Q 228 98 208 62" fill="none" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
       <path
         d="M 208 62 Q 182 54 176 70 M 208 62 Q 192 36 178 44 M 208 62 Q 214 34 232 42 M 208 62 Q 236 52 242 68"
         stroke="#15803d"
@@ -1861,7 +1860,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(geography52Terms.map(kind=>[kind,()=> <Geography52Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

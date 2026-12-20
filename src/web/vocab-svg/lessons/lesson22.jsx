@@ -1,5 +1,4 @@
 import React from 'react'
-import BabyToys22Context from './BabyToys22Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -58,10 +57,10 @@ export const LESSON_VECTORS = {
 
       {/* Right: Baby rattle */}
       <g transform="rotate(18 236 92)">
-        <line x1="236" y1="80" x2="236" y2="122" stroke="#b47b4c" strokeWidth="7" strokeLinecap="round" />
-        <line x1="236" y1="80" x2="236" y2="122" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
-        <circle cx="236" cy="126" r="8" fill="none" stroke="#f59e0b" strokeWidth="4" />
-        <circle cx="236" cy="126" r="8" fill="none" {...ST_THIN} />
+        <line x1="236" y1="80" x2="236" y2="122" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+        <line x1="236" y1="80" x2="236" y2="122" stroke="#b47b4c" strokeWidth="5.8" strokeLinecap="round" />
+        <circle cx="236" cy="126" r="8" fill="none" stroke="#1e2f47" strokeWidth="6.5" />
+        <circle cx="236" cy="126" r="8" fill="none" stroke="#f59e0b" strokeWidth="3.6" />
         <circle cx="236" cy="68" r="17" fill="#2dd4bf" {...ST} />
         <path d="M 219 68 L 253 68" stroke="#fef08a" strokeWidth="5" />
         <circle cx="236" cy="68" r="17" fill="none" {...ST} />
@@ -313,26 +312,30 @@ export const LESSON_VECTORS = {
         <path
           d="M 104 72 C 74 76 74 124 104 128"
           fill="none"
-          stroke="#60a5fa"
-          strokeWidth="9"
+          stroke="#1e2f47"
+          strokeWidth="12.5"
           strokeLinecap="round"
         />
         <path
           d="M 104 72 C 74 76 74 124 104 128"
           fill="none"
-          {...ST}
-        />
-        <path
-          d="M 164 72 C 194 76 194 124 164 128"
-          fill="none"
           stroke="#60a5fa"
-          strokeWidth="9"
+          strokeWidth="7.8"
           strokeLinecap="round"
         />
         <path
           d="M 164 72 C 194 76 194 124 164 128"
           fill="none"
-          {...ST}
+          stroke="#1e2f47"
+          strokeWidth="12.5"
+          strokeLinecap="round"
+        />
+        <path
+          d="M 164 72 C 194 76 194 124 164 128"
+          fill="none"
+          stroke="#60a5fa"
+          strokeWidth="7.8"
+          strokeLinecap="round"
         />
 
         {/* Wide-neck bottle body + warm milk */}
@@ -491,13 +494,15 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#fdf8f3">
       <GroundShadow cx={152} cy={174} rx={68} ry={8} />
       {/* Tall splayed wooden A-frame legs */}
-      <line x1="126" y1="88" x2="96" y2="170" stroke="#b47b4c" strokeWidth="8" strokeLinecap="round" />
-      <line x1="126" y1="88" x2="96" y2="170" {...ST} />
-      <line x1="178" y1="88" x2="208" y2="170" stroke="#b47b4c" strokeWidth="8" strokeLinecap="round" />
-      <line x1="178" y1="88" x2="208" y2="170" {...ST} />
+      <line x1="126" y1="88" x2="96" y2="170" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <line x1="126" y1="88" x2="96" y2="170" stroke="#b47b4c" strokeWidth="7" strokeLinecap="round" />
+      <line x1="178" y1="88" x2="208" y2="170" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <line x1="178" y1="88" x2="208" y2="170" stroke="#b47b4c" strokeWidth="7" strokeLinecap="round" />
       {/* Back support legs */}
-      <line x1="136" y1="92" x2="116" y2="164" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
-      <line x1="168" y1="92" x2="188" y2="164" stroke="#85532c" strokeWidth="6" strokeLinecap="round" />
+      <line x1="136" y1="92" x2="116" y2="164" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+      <line x1="136" y1="92" x2="116" y2="164" stroke="#85532c" strokeWidth="5.2" strokeLinecap="round" />
+      <line x1="168" y1="92" x2="188" y2="164" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+      <line x1="168" y1="92" x2="188" y2="164" stroke="#85532c" strokeWidth="5.2" strokeLinecap="round" />
 
       {/* Cross braces & footrest */}
       <line x1="106" y1="142" x2="198" y2="142" stroke="#1e2f47" strokeWidth="3.2" strokeLinecap="round" />
@@ -624,8 +629,8 @@ export const LESSON_VECTORS = {
            C 122 126 128 152 152 152
            C 176 152 182 126 170 102"
         fill="none"
-        stroke="#ffffff"
-        strokeWidth="8"
+        stroke="#1e2f47"
+        strokeWidth="11.5"
         strokeLinecap="round"
       />
       <path
@@ -633,7 +638,9 @@ export const LESSON_VECTORS = {
            C 122 126 128 152 152 152
            C 176 152 182 126 170 102"
         fill="none"
-        {...ST}
+        stroke="#ffffff"
+        strokeWidth="6.8"
+        strokeLinecap="round"
       />
       <circle cx="152" cy="96" r="8" fill="#0284c7" {...ST_THIN} />
     </VocabSvgCanvas>
@@ -784,22 +791,24 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={152} cy={169} rx={96} ry={9} />
 
       {/* High curved push handle on left */}
-      <path d="M 90 92 L 62 56 Q 54 46 44 50" fill="none" stroke="#475569" strokeWidth="4.5" strokeLinecap="round" />
-      <path d="M 90 92 L 62 56 Q 54 46 44 50" fill="none" {...ST_THIN} />
+      <path d="M 90 92 L 62 56 Q 54 46 44 50" fill="none" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+      <path d="M 90 92 L 62 56 Q 54 46 44 50" fill="none" stroke="#94a3b8" strokeWidth="3.6" strokeLinecap="round" />
       <circle cx="44" cy="50" r="5" fill="#ffffff" {...ST_THIN} />
 
       {/* Graceful chrome C-spring suspension frame */}
       <path
         d="M 88 118 C 76 134 86 146 106 144 L 198 144 C 218 146 228 134 216 118"
         fill="none"
-        stroke="#94a3b8"
-        strokeWidth="4"
+        stroke="#1e2f47"
+        strokeWidth="7"
         strokeLinecap="round"
       />
       <path
         d="M 88 118 C 76 134 86 146 106 144 L 198 144 C 218 146 228 134 216 118"
         fill="none"
-        {...ST_THIN}
+        stroke="#cbd5e1"
+        strokeWidth="3.4"
+        strokeLinecap="round"
       />
 
       {/* Deep horizontal boat-shaped pram body (carries baby lying flat!) */}
@@ -1005,14 +1014,16 @@ export const LESSON_VECTORS = {
       <path
         d="M 48 176 L 48 54 C 48 22 92 18 152 20"
         fill="none"
-        stroke="#b47b4c"
-        strokeWidth="7"
+        stroke="#1e2f47"
+        strokeWidth="10.5"
         strokeLinecap="round"
       />
       <path
         d="M 48 176 L 48 54 C 48 22 92 18 152 20"
         fill="none"
-        {...ST}
+        stroke="#b47b4c"
+        strokeWidth="6.2"
+        strokeLinecap="round"
       />
       <circle cx="152" cy="20" r="5" fill="#fde68a" {...ST_THIN} />
 
@@ -1021,8 +1032,8 @@ export const LESSON_VECTORS = {
         <line x1="152" y1="25" x2="152" y2="52" {...ST_THIN} />
 
         {/* Crossed wooden mobile hanger ring/bars */}
-        <ellipse cx="152" cy="56" rx="68" ry="12" fill="none" stroke="#d99b66" strokeWidth="5.5" />
-        <ellipse cx="152" cy="56" rx="68" ry="12" fill="none" {...ST} />
+        <ellipse cx="152" cy="56" rx="68" ry="12" fill="none" stroke="#1e2f47" strokeWidth="8.5" />
+        <ellipse cx="152" cy="56" rx="68" ry="12" fill="none" stroke="#d99b66" strokeWidth="4.6" />
         <circle cx="152" cy="48" r="6" fill="#38bdf8" {...ST_THIN} />
 
         {/* Left cord: Fluffy white cloud */}
@@ -1071,11 +1082,11 @@ export const LESSON_VECTORS = {
       <path
         d="M 122 82 C 122 36 182 36 182 82"
         fill="none"
-        stroke="#c68b59"
-        strokeWidth="7"
+        stroke="#1e2f47"
+        strokeWidth="10.5"
         strokeLinecap="round"
       />
-      <path d="M 122 82 C 122 36 182 36 182 82" fill="none" {...ST} />
+      <path d="M 122 82 C 122 36 182 36 182 82" fill="none" stroke="#c68b59" strokeWidth="6" strokeLinecap="round" />
 
       {/* Woven hood at one end of Moses basket */}
       <path
@@ -1126,11 +1137,11 @@ export const LESSON_VECTORS = {
       <path
         d="M 128 106 C 128 54 190 54 190 106"
         fill="none"
-        stroke="#d99b66"
-        strokeWidth="7"
+        stroke="#1e2f47"
+        strokeWidth="10.5"
         strokeLinecap="round"
       />
-      <path d="M 128 106 C 128 54 190 54 190 106" fill="none" {...ST} />
+      <path d="M 128 106 C 128 54 190 54 190 106" fill="none" stroke="#d99b66" strokeWidth="6" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1244,8 +1255,8 @@ export const LESSON_VECTORS = {
 
       {/* Left wall pillar & right wooden stair newel post + banister */}
       <rect x="36" y="20" width="28" height="150" rx="3" fill="#e2e8f0" {...ST} />
-      <line x1="226" y1="86" x2="274" y2="30" stroke="#b47b4c" strokeWidth="8" strokeLinecap="round" />
-      <line x1="226" y1="86" x2="274" y2="30" {...ST} />
+      <line x1="226" y1="86" x2="274" y2="30" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <line x1="226" y1="86" x2="274" y2="30" stroke="#b47b4c" strokeWidth="6.8" strokeLinecap="round" />
       <rect x="220" y="68" width="22" height="102" rx="4" fill="#b47b4c" {...ST} />
       <circle cx="231" cy="61" r="7" fill="#d99b66" {...ST} />
 
@@ -1260,15 +1271,16 @@ export const LESSON_VECTORS = {
         <line x1="208" y1="88" x2="220" y2="88" stroke="#475569" strokeWidth="4" />
         <line x1="208" y1="154" x2="220" y2="154" stroke="#475569" strokeWidth="4" />
 
-        {/* Outer gate frame & swinging inner door */}
-        <rect x="74" y="78" width="136" height="86" rx="4" fill="none" stroke="#ffffff" strokeWidth="7" />
-        <rect x="74" y="78" width="136" height="86" rx="4" fill="none" {...ST} />
+        {/* Vertical gate spindles */}
         {[92, 110, 128, 146, 164, 182, 196].map((x) => (
           <g key={x}>
-            <line x1={x} y1="80" x2={x} y2="162" stroke="#ffffff" strokeWidth="5" />
-            <line x1={x} y1="80" x2={x} y2="162" {...ST_THIN} />
+            <line x1={x} y1="80" x2={x} y2="162" stroke="#1e2f47" strokeWidth="7.5" />
+            <line x1={x} y1="80" x2={x} y2="162" stroke="#ffffff" strokeWidth="3.8" />
           </g>
         ))}
+        {/* Outer gate frame */}
+        <rect x="74" y="78" width="136" height="86" rx="4" fill="none" stroke="#1e2f47" strokeWidth="10.5" />
+        <rect x="74" y="78" width="136" height="86" rx="4" fill="none" stroke="#ffffff" strokeWidth="6" />
 
         {/* Highlighted childproof top safety latch */}
         <rect x="184" y="71" width="28" height="14" rx="5" fill="#ef4444" {...ST} />
@@ -1340,33 +1352,37 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#fdf8f3">
       <GroundShadow cx={148} cy={168} rx={106} ry={10} />
 
+      {/* Open hinged wooden toy-box lid tilted back BEHIND the toys */}
+      <polygon points="68,88 214,88 206,40 76,40" fill="#fef3c7" {...ST} />
+      <polygon points="78,86 204,86 199,48 83,48" fill="#fde68a" />
+
       {/* Toys peeking out of open wooden toy chest */}
       {/* Rainbow stacking rings on left inside box */}
-      <ellipse cx="102" cy="86" rx="18" ry="7" fill="#3b82f6" {...ST_THIN} />
-      <ellipse cx="102" cy="78" rx="14" ry="6" fill="#22c55e" {...ST_THIN} />
-      <ellipse cx="102" cy="70" rx="10" ry="5" fill="#fbbf24" {...ST_THIN} />
-      <circle cx="102" cy="62" r="5.5" fill="#ef4444" {...ST_THIN} />
+      <ellipse cx="102" cy="84" rx="18" ry="7" fill="#3b82f6" {...ST_THIN} />
+      <ellipse cx="102" cy="76" rx="14" ry="6" fill="#22c55e" {...ST_THIN} />
+      <ellipse cx="102" cy="68" rx="10" ry="5" fill="#fbbf24" {...ST_THIN} />
+      <circle cx="102" cy="60" r="5.5" fill="#ef4444" {...ST_THIN} />
 
-      {/* Cute bear ears peeking over center */}
-      <circle cx="134" cy="64" r="7" fill="#b47b4c" {...ST_THIN} />
-      <circle cx="162" cy="64" r="7" fill="#b47b4c" {...ST_THIN} />
-      <circle cx="148" cy="76" r="18" fill="#c68b59" {...ST} />
-      <circle cx="142" cy="73" r="2.2" fill="#1e2f47" />
-      <circle cx="154" cy="73" r="2.2" fill="#1e2f47" />
-      <ellipse cx="148" cy="79" rx="6" ry="4" fill="#fde68a" />
+      {/* Cute teddy bear peeking over center */}
+      <circle cx="134" cy="58" r="7" fill="#b47b4c" {...ST_THIN} />
+      <circle cx="162" cy="58" r="7" fill="#b47b4c" {...ST_THIN} />
+      <circle cx="148" cy="72" r="18" fill="#c68b59" {...ST} />
+      <circle cx="142" cy="69" r="2.2" fill="#1e2f47" />
+      <circle cx="154" cy="69" r="2.2" fill="#1e2f47" />
+      <ellipse cx="148" cy="75" rx="6" ry="4" fill="#fde68a" />
+      <circle cx="148" cy="74" r="2" fill="#1e2f47" />
 
       {/* Spinning colorful pinwheel sticking out on right */}
-      <line x1="184" y1="94" x2="196" y2="52" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
-      <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '196px 52px' }}>
-        <path d="M 196 52 L 196 30 Q 212 34 196 52 Z" fill="#ef4444" {...ST_THIN} />
-        <path d="M 196 52 L 218 52 Q 214 68 196 52 Z" fill="#fbbf24" {...ST_THIN} />
-        <path d="M 196 52 L 196 74 Q 180 70 196 52 Z" fill="#3b82f6" {...ST_THIN} />
-        <path d="M 196 52 L 174 52 Q 178 36 196 52 Z" fill="#22c55e" {...ST_THIN} />
-        <circle cx="196" cy="52" r="3.5" fill="#ffffff" {...ST_THIN} />
+      <line x1="184" y1="92" x2="196" y2="50" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
+      <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '196px 50px' }}>
+        <path d="M 196 50 L 196 28 Q 212 32 196 50 Z" fill="#ef4444" {...ST_THIN} />
+        <path d="M 196 50 L 218 50 Q 214 66 196 50 Z" fill="#fbbf24" {...ST_THIN} />
+        <path d="M 196 50 L 196 72 Q 180 68 196 50 Z" fill="#3b82f6" {...ST_THIN} />
+        <path d="M 196 50 L 174 50 Q 178 34 196 50 Z" fill="#22c55e" {...ST_THIN} />
+        <circle cx="196" cy="50" r="3.5" fill="#ffffff" {...ST_THIN} />
       </g>
 
-      {/* Open wooden toy box */}
-      <polygon points="68,88 214,88 206,56 76,56" fill="#fef3c7" {...ST} />
+      {/* Front wooden toy box wall */}
       <rect x="68" y="88" width="146" height="72" rx="8" fill="#f59e0b" {...ST} />
       <rect x="78" y="98" width="126" height="52" rx="5" fill="#fbbf24" {...ST_THIN} />
       <StarFourPoint cx={141} cy={124} r={12} fill="#ffffff" />
@@ -1988,8 +2004,8 @@ export const LESSON_VECTORS = {
         <path d="M 220 46 A 38 38 0 0 1 224 90" fill="none" stroke="#93c5fd" strokeWidth="2.4" strokeLinecap="round" />
 
         {/* Bottom teething ring */}
-        <circle cx="152" cy="148" r="15" fill="none" stroke="#fbbf24" strokeWidth="7" />
-        <circle cx="152" cy="148" r="15" fill="none" {...ST} />
+        <circle cx="152" cy="148" r="15" fill="none" stroke="#1e2f47" strokeWidth="10.5" />
+        <circle cx="152" cy="148" r="15" fill="none" stroke="#fbbf24" strokeWidth="6" />
 
         {/* Turned handle */}
         <rect x="145" y="96" width="14" height="40" rx="7" fill="#ffffff" {...ST} />
@@ -2302,17 +2318,17 @@ export const LESSON_VECTORS = {
 
       {/* Main steel climbing frame grid & monkey bars */}
       {/* Vertical main posts */}
-      <line x1="58" y1="56" x2="58" y2="158" stroke="#ef4444" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="58" y1="56" x2="58" y2="158" {...ST_THIN} />
+      <line x1="58" y1="56" x2="58" y2="158" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="58" y1="56" x2="58" y2="158" stroke="#ef4444" strokeWidth="5.4" strokeLinecap="round" />
 
-      <line x1="118" y1="40" x2="118" y2="158" stroke="#2563eb" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="118" y1="40" x2="118" y2="158" {...ST_THIN} />
+      <line x1="118" y1="40" x2="118" y2="158" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="118" y1="40" x2="118" y2="158" stroke="#2563eb" strokeWidth="5.4" strokeLinecap="round" />
 
-      <line x1="184" y1="40" x2="184" y2="158" stroke="#2563eb" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="184" y1="40" x2="184" y2="158" {...ST_THIN} />
+      <line x1="184" y1="40" x2="184" y2="158" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="184" y1="40" x2="184" y2="158" stroke="#2563eb" strokeWidth="5.4" strokeLinecap="round" />
 
-      <line x1="238" y1="56" x2="250" y2="158" stroke="#16a34a" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="238" y1="56" x2="250" y2="158" {...ST_THIN} />
+      <line x1="238" y1="56" x2="250" y2="158" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="238" y1="56" x2="250" y2="158" stroke="#16a34a" strokeWidth="5.4" strokeLinecap="round" />
 
       {/* Left ladder rungs */}
       {[74, 94, 114, 134].map((y) => (
@@ -2320,8 +2336,8 @@ export const LESSON_VECTORS = {
       ))}
 
       {/* Overhead arched monkey-bar dome */}
-      <path d="M 58 56 L 118 40 L 184 40 L 238 56" fill="none" stroke="#fbbf24" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 58 56 L 118 40 L 184 40 L 238 56" fill="none" {...ST_THIN} />
+      <path d="M 58 56 L 118 40 L 184 40 L 238 56" fill="none" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 58 56 L 118 40 L 184 40 L 238 56" fill="none" stroke="#fbbf24" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
       {[134, 150, 168].map((x) => (
         <line key={x} x1={x} y1="36" x2={x} y2="48" stroke="#ef4444" strokeWidth="3.5" strokeLinecap="round" />
       ))}
@@ -2338,19 +2354,23 @@ export const LESSON_VECTORS = {
       <path
         d="M 68 120 C 78 14 226 14 236 120"
         fill="none"
-        stroke="#2563eb"
-        strokeWidth="5.5"
+        stroke="#1e2f47"
+        strokeWidth="8.5"
         strokeLinecap="round"
       />
       <path
         d="M 68 120 C 78 14 226 14 236 120"
         fill="none"
-        {...ST_THIN}
+        stroke="#2563eb"
+        strokeWidth="4.6"
+        strokeLinecap="round"
       />
 
       {/* Dynamic circular swing arrows around top & bottom */}
-      <path d="M 134 22 Q 152 14 170 22" fill="none" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
-      <polygon points="172,23 164,17 165,26" fill="#ef4444" />
+      <g className="vv-box vv-anim-wave">
+        <path d="M 134 22 Q 152 14 170 22" fill="none" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+        <polygon points="172,23 164,17 165,26" fill="#ef4444" />
+      </g>
       <path d="M 170 154 Q 152 162 134 154" fill="none" stroke="#93c5fd" strokeWidth="2.4" strokeDasharray="4 4" strokeLinecap="round" />
 
       {/* Left ergonomic striped handle */}
@@ -2510,13 +2530,13 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={158} cy={168} rx={98} ry={8} />
 
       {/* Tall rear safety ladder & yellow handrails */}
-      <path d="M 74 52 C 74 30 98 30 98 52" fill="none" stroke="#f59e0b" strokeWidth="5" strokeLinecap="round" />
-      <path d="M 74 52 C 74 30 98 30 98 52" fill="none" {...ST_THIN} />
+      <path d="M 74 52 C 74 30 98 30 98 52" fill="none" stroke="#1e2f47" strokeWidth="8.2" strokeLinecap="round" />
+      <path d="M 74 52 C 74 30 98 30 98 52" fill="none" stroke="#f59e0b" strokeWidth="4.4" strokeLinecap="round" />
 
-      <line x1="50" y1="164" x2="76" y2="52" stroke="#2563eb" strokeWidth="6" strokeLinecap="round" />
-      <line x1="50" y1="164" x2="76" y2="52" {...ST_THIN} />
-      <line x1="98" y1="164" x2="98" y2="52" stroke="#2563eb" strokeWidth="6" strokeLinecap="round" />
-      <line x1="98" y1="164" x2="98" y2="52" {...ST_THIN} />
+      <line x1="50" y1="164" x2="76" y2="52" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+      <line x1="50" y1="164" x2="76" y2="52" stroke="#2563eb" strokeWidth="5" strokeLinecap="round" />
+      <line x1="98" y1="164" x2="98" y2="52" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+      <line x1="98" y1="164" x2="98" y2="52" stroke="#2563eb" strokeWidth="5" strokeLinecap="round" />
 
       {/* Ladder steps */}
       {[74, 94, 114, 134, 150].map((y, idx) => (
@@ -2592,12 +2612,12 @@ export const LESSON_VECTORS = {
       </g>
 
       {/* Front A-frame legs & heavy top steel crossbar */}
-      <line x1="78" y1="36" x2="50" y2="160" stroke="#3b82f6" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="78" y1="36" x2="50" y2="160" {...ST_THIN} />
+      <line x1="78" y1="36" x2="50" y2="160" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="78" y1="36" x2="50" y2="160" stroke="#3b82f6" strokeWidth="5.4" strokeLinecap="round" />
       <line x1="62" y1="108" x2="92" y2="108" stroke="#fbbf24" strokeWidth="4.5" strokeLinecap="round" />
 
-      <line x1="226" y1="36" x2="254" y2="160" stroke="#3b82f6" strokeWidth="6.5" strokeLinecap="round" />
-      <line x1="226" y1="36" x2="254" y2="160" {...ST_THIN} />
+      <line x1="226" y1="36" x2="254" y2="160" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="226" y1="36" x2="254" y2="160" stroke="#3b82f6" strokeWidth="5.4" strokeLinecap="round" />
       <line x1="212" y1="108" x2="242" y2="108" stroke="#fbbf24" strokeWidth="4.5" strokeLinecap="round" />
 
       <rect x="68" y="30" width="168" height="10" rx="5" fill="#2563eb" {...ST} />
@@ -2607,10 +2627,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const kind of [
- 'bodysuit','onesie','babygro','romper suit','bottle','baby bottle','changing mat','changing table',
- 'mobile','soft toy','stuffed animal',
-]) LESSON_VECTORS[kind]=()=> <BabyToys22Context kind={kind}/>
 
 export default LESSON_VECTORS

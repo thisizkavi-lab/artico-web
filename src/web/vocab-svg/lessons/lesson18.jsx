@@ -1,5 +1,4 @@
 import React from 'react'
-import Personality18Context from './Personality18Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -100,7 +99,7 @@ function CharacterHead({
       {/* Back hair for long/bun styles */}
       {hairStyle === 'long' && (
         <path
-          d={`M ${cx - r * 1.05} ${cy - 2} C ${cx - r * 1.2} ${cy + r * 1.25} ${cx - r * 0.6} ${cy + r * 1.45} ${cx} ${cy + r * 1.3} C ${cx + r * 0.6} ${cy + r * 1.45} ${cx + r * 1.2} ${cy + r * 1.25} ${cx + r * 1.05} ${cy - 2} Z`}
+          d={`M ${cx - r * 1.04} ${cy - 4} C ${cx - r * 1.32} ${cy + r * 0.45} ${cx - r * 1.38} ${cy + r * 1.18} ${cx - r * 1.14} ${cy + r * 1.48} Q ${cx - r * 0.65} ${cy + r * 1.54} ${cx - r * 0.32} ${cy + r * 1.12} L ${cx + r * 0.32} ${cy + r * 1.12} Q ${cx + r * 0.65} ${cy + r * 1.54} ${cx + r * 1.14} ${cy + r * 1.48} C ${cx + r * 1.38} ${cy + r * 1.18} ${cx + r * 1.32} ${cy + r * 0.45} ${cx + r * 1.04} ${cy - 4} Z`}
           fill={hair}
           {...ST}
         />
@@ -337,11 +336,11 @@ export const LESSON_VECTORS = {
       <rect x="186" y="88" width="12" height="14" rx="4" fill="#fbd3b4" {...ST} />
       <path d="M 156 158 C 156 120 170 102 192 102 C 214 102 228 120 228 158 Z" fill="#16a34a" {...ST} />
       {/* Open welcoming arms */}
-      <path d="M 162 114 Q 138 106 130 92" stroke="#16a34a" strokeWidth="11" strokeLinecap="round" />
-      <path d="M 162 114 Q 138 106 130 92" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+      <path d="M 162 114 Q 138 106 130 92" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" fill="none" />
+      <path d="M 162 114 Q 138 106 130 92" stroke="#16a34a" strokeWidth="10.5" strokeLinecap="round" fill="none" />
       <circle cx="128" cy="90" r="6.5" fill="#fbd3b4" {...ST} />
-      <path d="M 222 114 Q 246 106 254 92" stroke="#16a34a" strokeWidth="11" strokeLinecap="round" />
-      <path d="M 222 114 Q 246 106 254 92" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+      <path d="M 222 114 Q 246 106 254 92" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" fill="none" />
+      <path d="M 222 114 Q 246 106 254 92" stroke="#16a34a" strokeWidth="10.5" strokeLinecap="round" fill="none" />
       <circle cx="256" cy="90" r="6.5" fill="#fbd3b4" {...ST} />
 
       <CharacterHead cx={192} cy={68} r={22} hair="#78350f" hairStyle="curly" eyes="happy" mouth="grin" blush />
@@ -394,12 +393,12 @@ export const LESSON_VECTORS = {
       {/* White crisp collar */}
       <polygon points="82,104 92,118 102,104" fill="#ffffff" {...ST_THIN} />
       {/* Steady forward gesture arm */}
-      <path d="M 118 122 L 154 112" stroke="#285bcc" strokeWidth="11" strokeLinecap="round" />
-      <path d="M 118 122 L 154 112" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 118 122 L 154 112" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" />
+      <path d="M 118 122 L 154 112" stroke="#285bcc" strokeWidth="10.5" strokeLinecap="round" />
       <circle cx="158" cy="110" r="6.5" fill="#fbd3b4" {...ST} />
       {/* Raised index finger */}
-      <line x1="161" y1="110" x2="161" y2="98" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
-      <line x1="161" y1="110" x2="161" y2="98" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <line x1="161" y1="108" x2="161" y2="96" stroke="#1e2f47" strokeWidth="8.2" strokeLinecap="round" />
+      <line x1="161" y1="108" x2="161" y2="96" stroke="#fbd3b4" strokeWidth="4.2" strokeLinecap="round" />
 
       <CharacterHead cx={92} cy={70} r={22} hair="#1e2f47" hairStyle="bun" eyes="open" brows="stern" mouth="smile" facing={1} />
 
@@ -463,22 +462,24 @@ export const LESSON_VECTORS = {
       {/* Dashed cold wall divider */}
       <line x1="142" y1="36" x2="142" y2="156" stroke="#94a3b8" strokeWidth="2.6" strokeDasharray="6 5" />
 
-      {/* Focal unfriendly person turning cold shoulder away */}
+      {/* Focal unfriendly person turning cold shoulder away with closed crossed arms */}
       <rect x="206" y="92" width="12" height="14" rx="4" fill="#fbd3b4" {...ST} />
       <path d="M 176 160 C 176 122 190 104 212 104 C 234 104 248 122 248 160 Z" fill="#475569" {...ST} />
-      {/* Cold shoulder highlight arc */}
-      <path d="M 174 128 Q 176 106 196 104" stroke="#ef4444" strokeWidth="3.5" strokeLinecap="round" fill="none" />
-      <CharacterHead cx={212} cy={70} r={22} hair="#1e293b" hairStyle="long" eyes="open" brows="angry" mouth="frown" facing={1} />
+      <path d="M 184 134 L 240 128" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+      <path d="M 184 134 L 240 128" stroke="#334155" strokeWidth="9.5" strokeLinecap="round" />
+      <CharacterHead cx={212} cy={70} r={22} hair="#1e293b" hairStyle="parted" eyes="open" brows="angry" mouth="frown" facing={1} />
 
-      {/* Dark spiky rebuff bubble */}
-      <polygon
-        points="156,46 166,34 176,42 188,30 194,44 206,40 198,54 208,64 192,64 186,76 176,64 160,68 166,54"
-        fill="#334155"
-        stroke="#1e2f47"
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <line x1="175" y1="52" x2="189" y2="52" stroke="#f87171" strokeWidth="3" strokeLinecap="round" />
+      {/* Dark spiky rebuff bubble cleanly clear of face */}
+      <g className="vv-box vv-anim-shiver" transform="translate(-14, -10)">
+        <polygon
+          points="156,46 166,34 176,42 188,30 194,44 206,40 198,54 208,64 192,64 186,76 176,64 160,68 166,54"
+          fill="#334155"
+          stroke="#1e2f47"
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+        <line x1="175" y1="52" x2="189" y2="52" stroke="#f87171" strokeWidth="3" strokeLinecap="round" />
+      </g>
     </VocabSvgCanvas>
   ),
 
@@ -572,9 +573,9 @@ export const LESSON_VECTORS = {
         {/* Extra rosy shy blush */}
         <ellipse cx="155" cy="81" rx="6" ry="3.5" fill="#f43f5e" opacity="0.65" />
         <ellipse cx="181" cy="81" rx="6" ry="3.5" fill="#f43f5e" opacity="0.65" />
-        {/* Clasped timid hands near chin */}
-        <circle cx="158" cy="108" r="6.5" fill="#fbd3b4" {...ST} />
-        <circle cx="168" cy="108" r="6.5" fill="#fbd3b4" {...ST} />
+        {/* Connected arm reaching forward to hold curtain edge */}
+        <path d="M 178 130 Q 168 124 152 120" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" fill="none" />
+        <path d="M 178 130 Q 168 124 152 120" stroke="#8b5cf6" strokeWidth="9.5" strokeLinecap="round" fill="none" />
       </g>
 
       {/* Foreground wall / soft curtain hiding left half of character */}
@@ -583,8 +584,8 @@ export const LESSON_VECTORS = {
       <line x1="102" y1="18" x2="102" y2="174" stroke="#f472b6" strokeWidth="2" />
       <line x1="132" y1="18" x2="132" y2="174" stroke="#f472b6" strokeWidth="2" />
       {/* Fingers gripping edge of curtain */}
-      <ellipse cx="152" cy="116" rx="5" ry="3.5" fill="#fbd3b4" {...ST_THIN} />
-      <ellipse cx="152" cy="124" rx="5" ry="3.5" fill="#fbd3b4" {...ST_THIN} />
+      <ellipse cx="152" cy="116" rx="5.5" ry="3.6" fill="#fbd3b4" {...ST_THIN} />
+      <ellipse cx="152" cy="124" rx="5.5" ry="3.6" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Tiny bashful ellipses bubble */}
       <circle cx="218" cy="54" r="14" fill="#ffffff" {...ST_THIN} />
@@ -610,16 +611,24 @@ export const LESSON_VECTORS = {
       <circle cx="166" cy="132" r="5" fill="#3b82f6" />
       <circle cx="150" cy="150" r="5" fill="#10b981" />
 
-      {/* Waggling hands by ears */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '104px 82px' }}>
+      {/* Connected curved yellow sleeves lifting waggling hands by ears */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '116px 128px' }}>
+        <path d="M 118 128 Q 98 112 102 86" fill="none" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+        <path d="M 118 128 Q 98 112 102 86" fill="none" stroke="#fbbf24" strokeWidth="10" strokeLinecap="round" />
+        <line x1="96" y1="74" x2="90" y2="63" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="96" y1="74" x2="90" y2="63" stroke="#fbd3b4" strokeWidth="3.8" strokeLinecap="round" />
+        <line x1="102" y1="72" x2="100" y2="60" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="102" y1="72" x2="100" y2="60" stroke="#fbd3b4" strokeWidth="3.8" strokeLinecap="round" />
         <circle cx="102" cy="82" r="8" fill="#fbd3b4" {...ST} />
-        <line x1="96" y1="74" x2="90" y2="64" stroke="#fbd3b4" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="102" y1="72" x2="100" y2="61" stroke="#fbd3b4" strokeWidth="4.5" strokeLinecap="round" />
       </g>
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '200px 82px' }}>
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '188px 128px' }}>
+        <path d="M 186 128 Q 206 112 202 86" fill="none" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+        <path d="M 186 128 Q 206 112 202 86" fill="none" stroke="#fbbf24" strokeWidth="10" strokeLinecap="round" />
+        <line x1="208" y1="74" x2="214" y2="63" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="208" y1="74" x2="214" y2="63" stroke="#fbd3b4" strokeWidth="3.8" strokeLinecap="round" />
+        <line x1="202" y1="72" x2="204" y2="60" stroke="#1e2f47" strokeWidth="7.5" strokeLinecap="round" />
+        <line x1="202" y1="72" x2="204" y2="60" stroke="#fbd3b4" strokeWidth="3.8" strokeLinecap="round" />
         <circle cx="202" cy="82" r="8" fill="#fbd3b4" {...ST} />
-        <line x1="208" y1="74" x2="214" y2="64" stroke="#fbd3b4" strokeWidth="4.5" strokeLinecap="round" />
-        <line x1="202" y1="72" x2="204" y2="61" stroke="#fbd3b4" strokeWidth="4.5" strokeLinecap="round" />
       </g>
 
       {/* Goofy face with tongue out & star glasses */}
@@ -817,9 +826,11 @@ export const LESSON_VECTORS = {
           <circle cx={cx + 4} cy={cy + 1} r="1.6" fill="#451a03" />
         </g>
       ))}
-      {/* Wrapping possessive arm pulling pile left */}
-      <path d="M 142 122 C 154 122 146 136 112 134" stroke="#ea580c" strokeWidth="10" strokeLinecap="round" fill="none" />
-      <DirectionArrow x1={158} y1={96} x2={122} y2={96} color="#ef4444" width={3.4} head={8} className="vv-anim-slide-left" />
+      {/* Connected possessive arm sweeping from shoulder around cookie pile */}
+      <path d="M 116 106 C 148 106 154 128 136 131" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" fill="none" />
+      <path d="M 116 106 C 148 106 154 128 136 131" stroke="#ea580c" strokeWidth="10" strokeLinecap="round" fill="none" />
+      <circle cx="132" cy="131" r="6" fill="#fbd3b4" {...ST} />
+      <DirectionArrow x1={164} y1={92} x2={128} y2={92} color="#ef4444" width={3.4} head={8} className="vv-anim-slide-left" />
 
       {/* Sad friend on right staring at completely empty plate */}
       <path d="M 196 138 C 196 112 208 98 226 98 C 244 98 256 112 256 138 Z" fill="#94a3b8" {...ST} />
@@ -850,8 +861,7 @@ export const LESSON_VECTORS = {
       <path d="M 192 162 C 192 126 206 108 226 108 C 246 108 260 126 260 162 Z" fill="#94a3b8" {...ST} />
       <CharacterHead cx={226} cy={76} r={21} hair="#78350f" hairStyle="long" eyes="closed" brows="worried" mouth="frown" facing={-1} />
       {/* Falling blue teardrop */}
-      <path d="M 214 84 C 210 92 218 92 214 84 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.6" className="vv-anim-drip" />
-      <circle cx="214" cy="91" r="3.2" fill="#38bdf8" className="vv-anim-drip" />
+      <path d="M 214 83 C 209 90 209 95 214 95 C 219 95 219 90 214 83 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.6" className="vv-anim-drip" />
       {/* Cracked heart */}
       <g transform="translate(188, 42)">
         <HeartShape cx={0} cy={0} size={11} fill="#fda4af" />
@@ -875,12 +885,16 @@ export const LESSON_VECTORS = {
       <circle cx="134" cy="73" r="1.8" fill="#bae6fd" />
       <circle cx="150" cy="73" r="1.8" fill="#bae6fd" />
 
-      {/* Glowing sensitive heart held on chest */}
+      {/* Glowing sensitive heart held on chest with connected gentle forearms */}
+      <path d="M 114 126 Q 116 140 134 134" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 114 126 Q 116 140 134 134" fill="none" stroke="#9333ea" strokeWidth="8.5" strokeLinecap="round" />
+      <path d="M 174 126 Q 172 140 154 134" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 174 126 Q 172 140 154 134" fill="none" stroke="#9333ea" strokeWidth="8.5" strokeLinecap="round" />
       <g className="vv-box vv-anim-heartbeat">
         <HeartShape cx={144} cy={130} size={12} fill="#fb7185" />
       </g>
-      <circle cx="134" cy="134" r="6" fill="#fbd3b4" {...ST} />
-      <circle cx="154" cy="134" r="6" fill="#fbd3b4" {...ST} />
+      <circle cx="134" cy="134" r="5.5" fill="#fbd3b4" {...ST} />
+      <circle cx="154" cy="134" r="5.5" fill="#fbd3b4" {...ST} />
 
       {/* Delicate fluttering butterfly + musical note evoking deep feeling */}
       <g className="vv-box vv-anim-float">
@@ -925,7 +939,11 @@ export const LESSON_VECTORS = {
       <path d="M 58 160 C 58 122 74 104 96 104 C 118 104 132 122 132 160 Z" fill="#475569" {...ST} />
       <CharacterHead cx={96} cy={70} r={22} hair="#0f172a" hairStyle="parted" eyes="open" brows="angry" mouth="smirk" facing={1} />
       {/* Hand dismissively waving away */}
-      <path d="M 118 118 L 138 106" stroke="#475569" strokeWidth="10" strokeLinecap="round" />
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '118px 118px' }}>
+        <path d="M 118 118 L 138 106" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 118 118 L 138 106" stroke="#475569" strokeWidth="9.5" strokeLinecap="round" />
+        <circle cx="141" cy="104" r="6" fill="#fbd3b4" {...ST} />
+      </g>
       <CrossBadge cx={148} cy={62} r={13} fill="#ef4444" />
 
       {/* Fallen person with spilled books on right */}
@@ -1010,6 +1028,7 @@ export const LESSON_VECTORS = {
         {/* Elbow shoving outward */}
         <path d="M 122 120 L 98 128 L 120 136" fill="none" stroke="#ea580c" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M 178 120 L 200 126" stroke="#ea580c" strokeWidth="10" strokeLinecap="round" />
+        <circle cx="202" cy="126" r="5.5" fill="#fbd3b4" {...ST} />
         <CharacterHead cx={150} cy={70} r={22} hair="#1e2f47" hairStyle="spiky" eyes="open" brows="angry" mouth="open" facing={1} />
       </g>
       {/* Bump impact lines */}
@@ -1273,9 +1292,9 @@ export const LESSON_VECTORS = {
       {/* Running-late red clock on left */}
       <AnalogClockDial cx={80} cy={88} r={44} hourAngle={60} minuteAngle={140} animateMinute rimColor="#ef4444" />
 
-      {/* Broken chain link in center */}
-      <path d="M 136 78 A 8 8 0 1 1 136 94 L 146 94" fill="none" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
-      <path d="M 168 94 A 8 8 0 1 0 168 78 L 158 78" fill="none" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
+      {/* Symmetrical broken chain link in center */}
+      <path d="M 144 78 L 136 78 A 8 8 0 0 0 136 94 L 144 94" fill="none" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
+      <path d="M 160 78 L 168 78 A 8 8 0 0 1 168 94 L 160 94" fill="none" stroke="#64748b" strokeWidth="4" strokeLinecap="round" />
       <line x1="152" y1="70" x2="152" y2="62" stroke="#ef4444" strokeWidth="2.4" strokeLinecap="round" />
       <line x1="152" y1="102" x2="152" y2="110" stroke="#ef4444" strokeWidth="2.4" strokeLinecap="round" />
 
@@ -1305,8 +1324,11 @@ export const LESSON_VECTORS = {
         <polygon points="116,38 122,22 134,32 146,22 152,38" fill="#fbbf24" {...ST_THIN} />
       </g>
 
-      {/* Hand mirror admiring self */}
+      {/* Connected arm & hand holding hand mirror admiring self */}
+      <path d="M 156 102 Q 170 100 176 86" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 156 102 Q 170 100 176 86" fill="none" stroke="#7c3aed" strokeWidth="9" strokeLinecap="round" />
       <line x1="176" y1="88" x2="184" y2="70" stroke="#b45309" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="177" cy="85" r="5.5" fill="#fbd3b4" {...ST} />
       <ellipse cx="188" cy="58" rx="11" ry="15" transform="rotate(15 188 58)" fill="#bae6fd" stroke="#f59e0b" strokeWidth="3" />
       <StarFourPoint cx={188} cy={58} r={5} fill="#ffffff" className="vv-anim-twinkle" />
 
@@ -1371,7 +1393,11 @@ export const LESSON_VECTORS = {
         <ellipse cx="176" cy="148" rx="28" ry="10" fill="#0d9488" {...ST} />
         {/* Torso */}
         <path d="M 118 146 C 118 114 132 98 152 98 C 172 98 186 114 186 146 Z" fill="#14b8a6" {...ST} />
-        {/* Peaceful mudra hands on knees */}
+        {/* Connected relaxed arms & peaceful mudra hands on knees */}
+        <path d="M 122 118 Q 108 128 110 140" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 122 118 Q 108 128 110 140" fill="none" stroke="#14b8a6" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 182 118 Q 196 128 194 140" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 182 118 Q 196 128 194 140" fill="none" stroke="#14b8a6" strokeWidth="8.5" strokeLinecap="round" />
         <circle cx="110" cy="140" r="6.5" fill="#fbd3b4" {...ST} />
         <circle cx="194" cy="140" r="6.5" fill="#fbd3b4" {...ST} />
 
@@ -1400,9 +1426,12 @@ export const LESSON_VECTORS = {
         {/* Yellow safety helmet */}
         <path d="M 80 52 A 22 19 0 0 1 124 52 Z" fill="#fbbf24" {...ST} />
         <line x1="76" y1="52" x2="128" y2="52" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
-        {/* Inspecting magnifying glass */}
-        <line x1="124" y1="96" x2="144" y2="86" stroke="#1e2f47" strokeWidth="3.2" strokeLinecap="round" />
-        <circle cx="154" cy="80" r="12" fill="#e0f2fe" stroke="#2563eb" strokeWidth="2.6" />
+        {/* Connected arm & hand holding inspecting magnifying glass */}
+        <path d="M 118 100 L 132 93" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 118 100 L 132 93" fill="none" stroke="#3b82f6" strokeWidth="8" strokeLinecap="round" />
+        <line x1="133" y1="92" x2="146" y2="85" stroke="#1e2f47" strokeWidth="3.2" strokeLinecap="round" />
+        <circle cx="133" cy="92" r="5" fill="#fbd3b4" {...ST} />
+        <circle cx="156" cy="79" r="12" fill="#e0f2fe" stroke="#2563eb" strokeWidth="2.6" />
       </g>
 
       {/* Caution warning triangle */}
@@ -1420,9 +1449,8 @@ export const LESSON_VECTORS = {
       {/* Power-stance character: squared shoulders, hands on hips, warm level smile */}
       <rect x="146" y="96" width="12" height="14" rx="4" fill="#dfa378" {...ST} />
       {/* Hands-on-hips arms */}
-      <path d="M 118 114 L 94 134 L 116 148" fill="none" stroke="#2563eb" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 186 114 L 210 134 L 188 148" fill="none" stroke="#2563eb" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 118 114 L 94 134 L 116 148 M 186 114 L 210 134 L 188 148" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 118 114 L 94 134 L 116 148 M 186 114 L 210 134 L 188 148" fill="none" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 118 114 L 94 134 L 116 148 M 186 114 L 210 134 L 188 148" fill="none" stroke="#2563eb" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
 
       <path d="M 114 166 C 114 124 130 106 152 106 C 174 106 190 124 190 166 Z" fill="#2563eb" {...ST} />
       {/* Star emblem on chest */}
@@ -1534,22 +1562,27 @@ export const LESSON_VECTORS = {
       {/* Fast-ticking wall clock on right */}
       <AnalogClockDial cx={224} cy={86} r={46} hourAngle={90} minuteAngle={180} secondAngle={0} animateSecond rimColor="#ef4444" />
 
-      {/* Agitated person checking wristwatch + tapping foot impatiently */}
-      <g className="vv-box vv-anim-shiver">
-        <path d="M 60 148 C 60 116 74 100 96 100 C 118 100 132 116 132 148 Z" fill="#ea580c" {...ST} />
-        {/* Arm held up staring at wristwatch */}
-        <path d="M 116 118 L 144 106" stroke="#ea580c" strokeWidth="10" strokeLinecap="round" />
-        <rect x="134" y="102" width="8" height="10" rx="2" fill="#1e2f47" />
-        <circle cx="148" cy="104" r="6" fill="#fbd3b4" {...ST} />
-        <CharacterHead cx={96} cy={68} r={22} hair="#1e2f47" hairStyle="parted" eyes="open" brows="angry" mouth="frown" facing={1} />
-      </g>
-
-      {/* Tapping foot at bottom */}
-      <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '108px 158px' }}>
-        <ellipse cx="122" cy="158" rx="14" ry="7" fill="#1e2f47" />
+      {/* Agitated person checking wristwatch + tapping foot connected cleanly by legs */}
+      {/* Planted left leg & shoe */}
+      <line x1="82" y1="134" x2="80" y2="158" stroke="#1e3a8a" strokeWidth="10" strokeLinecap="round" />
+      <ellipse cx="82" cy="161" rx="12" ry="6" fill="#1e2f47" />
+      {/* Connected right leg + impatiently tapping shoe */}
+      <line x1="108" y1="134" x2="112" y2="156" stroke="#1e3a8a" strokeWidth="10" strokeLinecap="round" />
+      <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '110px 158px' }}>
+        <ellipse cx="122" cy="158" rx="14" ry="6.5" fill="#1e2f47" />
       </g>
       <path d="M 138 148 L 146 142 M 140 156 L 150 156" stroke="#ef4444" strokeWidth="2.4" strokeLinecap="round" />
-      <ExclaimMark cx={148} cy={52} color="#ef4444" scale={1.2} />
+
+      <g className="vv-box vv-anim-shiver">
+        <path d="M 60 138 C 60 108 74 92 96 92 C 118 92 132 108 132 138 Z" fill="#ea580c" {...ST} />
+        {/* Arm held up staring at wristwatch */}
+        <path d="M 116 112 L 144 100" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 116 112 L 144 100" stroke="#ea580c" strokeWidth="9.5" strokeLinecap="round" />
+        <rect x="134" y="96" width="8" height="10" rx="2" fill="#1e2f47" />
+        <circle cx="148" cy="98" r="6" fill="#fbd3b4" {...ST} />
+        <CharacterHead cx={96} cy={62} r={22} hair="#1e2f47" hairStyle="parted" eyes="open" brows="angry" mouth="frown" facing={1} />
+      </g>
+      <ExclaimMark cx={148} cy={48} color="#ef4444" scale={1.2} />
     </VocabSvgCanvas>
   ),
 
@@ -1563,23 +1596,25 @@ export const LESSON_VECTORS = {
         <line x1="42" y1="88" x2="64" y2="88" stroke="#cbd5e1" strokeWidth="2.4" />
       </g>
 
-      {/* Character lunging forward on sudden lightning-bolt impulse */}
+      {/* Character lunging forward on sudden lightning-bolt impulse slamming TOP of red button */}
       <g className="vv-box vv-anim-slide-right">
         <g transform="rotate(14 134 118)">
           <path d="M 98 160 C 98 122 114 104 134 104 C 154 104 170 122 170 160 Z" fill="#8b5cf6" {...ST} />
-          <path d="M 158 114 L 200 108" stroke="#8b5cf6" strokeWidth="10" strokeLinecap="round" />
-          <circle cx="204" cy="107" r="7" fill="#fbd3b4" {...ST} />
           <CharacterHead cx={134} cy={70} r={21} hair="#ea580c" hairStyle="spiky" eyes="wide" brows="raised" mouth="open" facing={1} />
         </g>
+        {/* Arm arching up & pressing directly onto red button dome */}
+        <path d="M 160 116 Q 198 92 228 106" fill="none" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+        <path d="M 160 116 Q 198 92 228 106" fill="none" stroke="#8b5cf6" strokeWidth="10" strokeLinecap="round" />
+        <circle cx="232" cy="108" r="7" fill="#fbd3b4" {...ST} />
       </g>
 
-      {/* Lightning spark above head */}
-      <polygon points="146,16 130,40 144,40 134,60 160,34 146,34" fill="#fbbf24" stroke="#d97706" strokeWidth="2" />
+      {/* Lightning spark clearly above spiky hair */}
+      <polygon points="154,6 138,26 150,26 142,42 166,20 154,20" fill="#fbbf24" stroke="#d97706" strokeWidth="2" strokeLinejoin="round" />
 
       {/* Giant shiny red impulse button on pedestal */}
       <rect x="210" y="122" width="58" height="44" rx="6" fill="#cbd5e1" {...ST} />
       <ellipse cx="239" cy="116" rx="24" ry="12" fill="#ef4444" {...ST} />
-      <StarFourPoint cx={256} cy={92} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
+      <StarFourPoint cx={264} cy={88} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
 
@@ -1644,16 +1679,23 @@ export const LESSON_VECTORS = {
   nervous: () => (
     <VocabSvgCanvas bg="#eef2ff">
       <GroundShadow cx={152} cy={168} rx={84} ry={8} />
-      {/* Tangled anxious scribble cloud overhead */}
+      {/* Crisp anxious zigzag scribble overhead */}
       <path
-        d="M 116 32 C 128 16 148 42 158 22 C 168 42 188 18 192 34 C 176 46 130 46 116 32"
+        d="M 122 30 Q 130 18 138 30 T 154 30 T 170 30 T 184 26"
         fill="none"
         stroke="#475569"
-        strokeWidth="2.6"
+        strokeWidth="2.8"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 130 38 Q 140 28 150 38 T 174 36"
+        fill="none"
+        stroke="#64748b"
+        strokeWidth="2.2"
         strokeLinecap="round"
       />
 
-      {/* Shivering jittery character biting nails */}
+      {/* Shivering jittery character with connected raised arms biting nails */}
       <g className="vv-box vv-anim-shiver">
         {/* Trembling side lines */}
         <path d="M 86 84 Q 80 96 86 108 M 218 84 Q 224 96 218 108" fill="none" stroke="#6366f1" strokeWidth="2.4" strokeLinecap="round" />
@@ -1662,15 +1704,18 @@ export const LESSON_VECTORS = {
         <path d="M 112 164 C 112 124 128 108 152 108 C 176 108 192 124 192 164 Z" fill="#6366f1" {...ST} />
         <CharacterHead cx={152} cy={78} r={24} hair="#1e2f47" hairStyle="parted" eyes="wide" brows="worried" mouth="wavy" />
 
-        {/* Hands raised nervously to mouth */}
-        <circle cx="144" cy="96" r="6.5" fill="#fbd3b4" {...ST} />
-        <circle cx="160" cy="96" r="6.5" fill="#fbd3b4" {...ST} />
+        {/* Connected blue sleeves raising hands nervously to mouth */}
+        <path d="M 122 132 Q 124 110 142 98" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 122 132 Q 124 110 142 98" fill="none" stroke="#4f46e5" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 182 132 Q 180 110 162 98" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 182 132 Q 180 110 162 98" fill="none" stroke="#4f46e5" strokeWidth="8.5" strokeLinecap="round" />
+        <circle cx="144" cy="96" r="6" fill="#fbd3b4" {...ST} />
+        <circle cx="160" cy="96" r="6" fill="#fbd3b4" {...ST} />
       </g>
 
-      {/* Dripping blue sweat drops */}
-      <path d="M 114 60 C 108 72 120 72 114 60 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.8" className="vv-anim-drip" />
-      <circle cx="114" cy="68" r="3.5" fill="#38bdf8" className="vv-anim-drip" />
-      <circle cx="192" cy="64" r="3.5" fill="#38bdf8" className="vv-anim-drip" />
+      {/* Clean symmetrical dripping blue sweat drops */}
+      <path d="M 114 58 C 109 65 109 71 114 71 C 119 71 119 65 114 58 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.6" className="vv-anim-drip" />
+      <path d="M 192 56 C 187 63 187 69 192 69 C 197 69 197 63 192 56 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.6" className="vv-anim-drip" />
     </VocabSvgCanvas>
   ),
 
@@ -1741,9 +1786,13 @@ export const LESSON_VECTORS = {
       {/* Calm, serene gardener waiting happily beside hourglass + growing sprout */}
       <path d="M 46 164 C 46 126 62 108 84 108 C 106 108 122 126 122 164 Z" fill="#0d9488" {...ST} />
       <CharacterHead cx={84} cy={74} r={21} hair="#78350f" hairStyle="bun" eyes="happy" mouth="smile" blush />
-      {/* Calmly folded hands */}
-      <circle cx="80" cy="138" r="6" fill="#fbd3b4" {...ST} />
-      <circle cx="90" cy="138" r="6" fill="#fbd3b4" {...ST} />
+      {/* Calmly folded arms & hands */}
+      <path d="M 56 130 Q 60 144 78 138" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 56 130 Q 60 144 78 138" fill="none" stroke="#0f766e" strokeWidth="8" strokeLinecap="round" />
+      <path d="M 112 130 Q 108 144 90 138" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 112 130 Q 108 144 90 138" fill="none" stroke="#0f766e" strokeWidth="8" strokeLinecap="round" />
+      <circle cx="80" cy="138" r="5.5" fill="#fbd3b4" {...ST} />
+      <circle cx="90" cy="138" r="5.5" fill="#fbd3b4" {...ST} />
 
       {/* Sand hourglass steadily trickling in middle */}
       <rect x="142" y="54" width="38" height="7" rx="3" fill="#92400e" {...ST} />
@@ -1861,9 +1910,12 @@ export const LESSON_VECTORS = {
       <path d="M 46 164 C 46 126 60 108 82 108 C 104 108 118 126 118 164 Z" fill="#334155" {...ST} />
       <CharacterHead cx={82} cy={74} r={22} hair="#1e2f47" hairStyle="parted" eyes="open" brows="raised" mouth="flat" facing={1} />
 
-      {/* Magnifying glass scanning work */}
+      {/* Connected arm & hand holding magnifying glass scanning work */}
       <g className="vv-box vv-anim-scan">
-        <line x1="122" y1="112" x2="148" y2="92" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
+        <path d="M 104 128 L 128 110" fill="none" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 104 128 L 128 110" fill="none" stroke="#334155" strokeWidth="9.5" strokeLinecap="round" />
+        <line x1="130" y1="108" x2="148" y2="92" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
+        <circle cx="130" cy="108" r="6" fill="#fbd3b4" {...ST} />
         <circle cx="166" cy="78" r="22" fill="#bae6fd" fillOpacity="0.42" stroke="#285bcc" strokeWidth="3.6" />
       </g>
     </VocabSvgCanvas>
@@ -1918,17 +1970,26 @@ export const LESSON_VECTORS = {
       <polygon points="108,0 196,0 246,184 58,184" fill={`url(#${uid}-beam)`} />
       <GroundShadow cx={152} cy={170} rx={96} ry={8} opacity={0.35} />
 
-      {/* Virtuoso performer playing golden violin + painter palette / laurel star */}
+      {/* Virtuoso performer playing golden violin with connected arms & hands */}
       <path d="M 106 166 C 106 126 122 108 144 108 C 166 108 182 126 182 166 Z" fill="#7c3aed" {...ST} />
+      {/* Left arm reaching out to support violin neck */}
+      <path d="M 172 126 Q 194 120 206 96" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 172 126 Q 194 120 206 96" fill="none" stroke="#7c3aed" strokeWidth="9" strokeLinecap="round" />
       <CharacterHead cx={144} cy={74} r={22} hair="#92400e" hairStyle="long" eyes="closed" mouth="smile" blush />
 
-      {/* Violin & bow in graceful motion */}
+      {/* Violin & connected bowing arm in graceful motion */}
       <g transform="rotate(-22 182 98)">
         <ellipse cx="176" cy="104" rx="14" ry="10" fill="#d97706" {...ST} />
         <ellipse cx="192" cy="104" rx="11" ry="8" fill="#d97706" {...ST} />
         <rect x="202" y="101" width="22" height="6" rx="2" fill="#78350f" {...ST_THIN} />
       </g>
-      <line x1="168" y1="128" x2="212" y2="74" stroke="#fef08a" strokeWidth="2.6" strokeLinecap="round" className="vv-box vv-anim-wave" />
+      <circle cx="206" cy="94" r="5.5" fill="#fbd3b4" {...ST} />
+      <g className="vv-box vv-anim-wave">
+        <path d="M 122 134 Q 146 140 172 122" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+        <path d="M 122 134 Q 146 140 172 122" fill="none" stroke="#6d28d9" strokeWidth="9" strokeLinecap="round" />
+        <line x1="168" y1="128" x2="212" y2="74" stroke="#fef08a" strokeWidth="2.8" strokeLinecap="round" />
+        <circle cx="172" cy="122" r="5.5" fill="#fbd3b4" {...ST} />
+      </g>
 
       {/* Swirling golden musical notes & 5-star talent emblems */}
       <MusicNote x={74} y={84} color="#fbbf24" className="vv-anim-float" />
@@ -1939,12 +2000,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const kind of [
- 'approachable','unapproachable','secretive','outgoing','talkative',
- 'honest','dishonest','confident','arrogant','polite','rude','mature','immature','sensitive','insensitive',
- 'reasonable','unreasonable','patient','patient / patient (personality trait) (adjective)',
- 'impatient','brave','nervous',
-]) LESSON_VECTORS[kind]=()=> <Personality18Context kind={kind}/>
 
 export default LESSON_VECTORS

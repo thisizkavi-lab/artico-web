@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Lodging47Art,lodging47Terms} from './Lodging47Context'
-import {lodging47Motion} from './lodging47Motion.js'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -419,18 +416,20 @@ export const LESSON_VECTORS = {
 
   'hostel': () => (
     <VocabSvgCanvas bg="#f5f3ff">
-      <GroundShadow cx={152} cy={168} rx={116} ry={9} />
-      {/* Backpacker hostel lounge / world map pinboard & two hiking backpacks */}
-      <rect x="26" y="24" width="252" height="136" rx="14" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
+      <GroundShadow cx={152} cy={170} rx={122} ry={8} />
+      {/* Backpacker hostel interior wall & warm floor */}
+      <rect x="20" y="20" width="264" height="146" rx="14" fill="#ffffff" stroke={INK} strokeWidth="2.4" />
+      <rect x="22" y="146" width="260" height="18" rx="4" fill="#ede9fe" />
+      <line x1="20" y1="146" x2="284" y2="146" stroke={INK} strokeWidth="1.8" />
 
-      {/* Festive string lights across hostel common wall */}
-      <path d="M 34 36 Q 152 58 270 36" fill="none" stroke={INK} strokeWidth="1.8" />
-      {[64, 108, 152, 196, 240].map((lx, i) => (
+      {/* Festive twinkling string lights across top wall */}
+      <path d="M 28 30 Q 152 48 276 30" fill="none" stroke={INK} strokeWidth="1.8" />
+      {[62, 106, 152, 198, 242].map((lx, i) => (
         <circle
           key={lx}
           cx={lx}
-          cy={i === 2 ? 47 : i === 1 || i === 3 ? 44 : 39}
-          r="4.5"
+          cy={i === 2 ? 39 : i === 1 || i === 3 ? 37 : 33}
+          r="4.2"
           fill={i % 2 === 0 ? '#fbbf24' : '#fb7185'}
           stroke={INK}
           strokeWidth="1.5"
@@ -438,30 +437,55 @@ export const LESSON_VECTORS = {
         />
       ))}
 
-      {/* World map pinboard on left wall */}
-      <rect x="44" y="56" width="108" height="66" rx="6" fill="#dbeafe" stroke={INK} strokeWidth="2.1" />
-      <path d="M 56 76 Q 72 68 82 78 T 74 98 Q 58 96 56 76 Z" fill="#4ade80" stroke="#15803d" strokeWidth="1.4" />
-      <path d="M 98 70 Q 124 64 138 78 Q 134 102 114 104 Q 98 92 98 70 Z" fill="#4ade80" stroke="#15803d" strokeWidth="1.4" />
-      <circle cx="72" cy="80" r="3.5" fill="#ef4444" stroke="#ffffff" strokeWidth="1.2" />
-      <circle cx="118" cy="82" r="3.5" fill="#ef4444" stroke="#ffffff" strokeWidth="1.2" />
-      <path d="M 72 80 Q 95 66 118 82" fill="none" stroke="#ef4444" strokeWidth="1.6" strokeDasharray="3 3" />
-
-      {/* Hostel bunk sign plaque on upper right */}
-      <rect x="172" y="56" width="84" height="40" rx="8" fill="#ede9fe" stroke="#7c3aed" strokeWidth="2" />
-      <path d="M 188 88 V 64 M 240 88 V 64 M 188 73 H 240 M 188 85 H 240" stroke="#5b21b6" strokeWidth="2.4" strokeLinecap="round" />
-      <rect x="193" y="68" width="12" height="4" rx="2" fill="#7c3aed" />
-      <rect x="193" y="80" width="12" height="4" rx="2" fill="#7c3aed" />
-
-      {/* Two tall trekking backpacks with rolled sleeping mats resting together */}
+      {/* Left: Cozy backpacker metal bunk bed with 2 colorful shared bunks & ladder */}
       <g>
-        {/* Teal backpack */}
-        <rect x="148" y="98" width="44" height="62" rx="14" fill="#0d9488" stroke={INK} strokeWidth="2.3" />
-        <rect x="150" y="90" width="40" height="12" rx="6" fill="#f59e0b" stroke={INK} strokeWidth="2" />
-        <rect x="156" y="118" width="28" height="24" rx="5" fill="#ccfbf1" stroke={INK} strokeWidth="1.8" />
-        {/* Coral backpack */}
-        <rect x="206" y="106" width="42" height="54" rx="13" fill="#ef4444" stroke={INK} strokeWidth="2.3" />
-        <rect x="208" y="98" width="38" height="11" rx="5.5" fill="#3b82f6" stroke={INK} strokeWidth="2" />
-        <rect x="214" y="124" width="26" height="22" rx="5" fill="#fecaca" stroke={INK} strokeWidth="1.8" />
+        {/* Bunk frame posts */}
+        <line x1="38" y1="56" x2="38" y2="156" stroke={INK} strokeWidth="4" strokeLinecap="round" />
+        <line x1="140" y1="56" x2="140" y2="156" stroke={INK} strokeWidth="4" strokeLinecap="round" />
+        {/* Upper bunk mattress, pillow & teal duvet */}
+        <rect x="40" y="76" width="98" height="14" rx="4" fill="#ffffff" stroke={INK} strokeWidth="2" />
+        <rect x="44" y="69" width="24" height="9" rx="4" fill="#f8fafc" stroke={INK} strokeWidth="1.7" />
+        <rect x="66" y="74" width="72" height="16" rx="4" fill="#0d9488" stroke={INK} strokeWidth="2" />
+        <line x1="38" y1="92" x2="140" y2="92" stroke={INK} strokeWidth="3.2" />
+        {/* Lower bunk mattress, pillow & coral duvet */}
+        <rect x="40" y="122" width="98" height="14" rx="4" fill="#ffffff" stroke={INK} strokeWidth="2" />
+        <rect x="44" y="115" width="24" height="9" rx="4" fill="#f8fafc" stroke={INK} strokeWidth="1.7" />
+        <rect x="66" y="120" width="72" height="16" rx="4" fill="#f97316" stroke={INK} strokeWidth="2" />
+        <line x1="38" y1="138" x2="140" y2="138" stroke={INK} strokeWidth="3.2" />
+        {/* Bunk ladder on right side */}
+        <line x1="116" y1="74" x2="116" y2="156" stroke={INK} strokeWidth="2.4" />
+        <line x1="132" y1="74" x2="132" y2="156" stroke={INK} strokeWidth="2.4" />
+        {[88, 104, 120, 136].map((ry) => (
+          <line key={ry} x1="116" y1={ry} x2="132" y2={ry} stroke={INK} strokeWidth="2.2" />
+        ))}
+      </g>
+
+      {/* Top-right wall: Shared traveler world map pinboard */}
+      <rect x="164" y="48" width="102" height="48" rx="6" fill="#dbeafe" stroke={INK} strokeWidth="2" />
+      <path d="M 176 62 Q 190 56 198 66 T 190 84 Q 176 82 176 62 Z" fill="#4ade80" stroke="#15803d" strokeWidth="1.3" />
+      <path d="M 216 58 Q 240 54 252 66 Q 248 84 230 86 Q 216 76 216 58 Z" fill="#4ade80" stroke="#15803d" strokeWidth="1.3" />
+      <circle cx="188" cy="68" r="3" fill="#ef4444" stroke="#ffffff" strokeWidth="1.1" />
+      <circle cx="236" cy="70" r="3" fill="#ef4444" stroke="#ffffff" strokeWidth="1.1" />
+      <path d="M 188 68 Q 212 56 236 70" fill="none" stroke="#ef4444" strokeWidth="1.5" strokeDasharray="3 3" />
+
+      {/* Bottom-right floor: Two distinct trekking backpacks with straps, flaps & sleeping rolls */}
+      <g>
+        {/* Teal trekking backpack */}
+        <path d="M 164 114 Q 158 130 162 150" fill="none" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
+        <rect x="166" y="108" width="38" height="46" rx="10" fill="#0d9488" stroke={INK} strokeWidth="2.2" />
+        <path d="M 166 120 Q 185 128 204 120 V 114 Q 204 108 196 108 H 174 Q 166 108 166 114 Z" fill="#14b8a6" stroke={INK} strokeWidth="2" />
+        <rect x="174" y="132" width="22" height="14" rx="4" fill="#ccfbf1" stroke={INK} strokeWidth="1.7" />
+        <line x1="176" y1="116" x2="176" y2="128" stroke="#fef08a" strokeWidth="2.4" strokeLinecap="round" />
+        <line x1="194" y1="116" x2="194" y2="128" stroke="#fef08a" strokeWidth="2.4" strokeLinecap="round" />
+        {/* Rolled amber sleeping mat strapped on top */}
+        <rect x="168" y="100" width="34" height="9" rx="4.5" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
+
+        {/* Coral daypack leaning beside it */}
+        <path d="M 258 118 Q 264 134 260 150" fill="none" stroke={INK} strokeWidth="3.2" strokeLinecap="round" />
+        <rect x="218" y="114" width="38" height="40" rx="10" fill="#ef4444" stroke={INK} strokeWidth="2.2" />
+        <path d="M 218 126 Q 237 134 256 126 V 120 Q 256 114 248 114 H 226 Q 218 114 218 120 Z" fill="#f87171" stroke={INK} strokeWidth="2" />
+        <rect x="226" y="135" width="22" height="12" rx="3.5" fill="#fecaca" stroke={INK} strokeWidth="1.7" />
+        <rect x="232" y="107" width="10" height="7" rx="3" fill="none" stroke={INK} strokeWidth="2.2" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1963,24 +1987,57 @@ export const LESSON_VECTORS = {
   ),
 
   'direct flight': () => (
-    <VocabSvgCanvas bg="#f2f5f3">
-      {/* Direct can stop along the way; only nonstop guarantees zero intermediate stops. */}
-      <g fill={INK} fontFamily="system-ui,sans-serif">
-        <text x="29" y="37" fontSize="19" fontWeight="700">Direct flight</text>
-        <text x="29" y="103" fontSize="19" fontWeight="700">Nonstop flight</text>
+    <VocabSvgCanvas bg="#eef6ff">
+      <GroundShadow cx={152} cy={176} rx={116} ry={7} />
+      {/* Clean stylized flight-route map card */}
+      <rect x="20" y="18" width="264" height="152" rx="16" fill="#e0f2fe" stroke={INK} strokeWidth="2.4" />
+      {/* Origin landmass on left & destination landmass on right */}
+      <path d="M 22 46 Q 68 42 74 78 Q 78 124 44 152 L 22 152 Z" fill="#bbf7d0" />
+      <path d="M 282 40 Q 238 48 232 82 Q 226 128 260 156 L 282 156 Z" fill="#bbf7d0" />
+
+      {/* Rejected indirect layover detour below (faded gray dashed path with stopover X) */}
+      <path
+        d="M 52 94 Q 100 144 152 140 Q 204 144 252 94"
+        fill="none"
+        stroke="#94a3b8"
+        strokeWidth="3"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+      />
+      <circle cx="152" cy="140" r="10" fill="#e2e8f0" stroke="#64748b" strokeWidth="2" />
+      <CrossBadge cx={152} cy={140} r={11} />
+
+      {/* Direct unbroken point-to-point flight corridor (straight across, no plane change) */}
+      <line x1="56" y1="84" x2="248" y2="84" stroke="#285bcc" strokeWidth="4.5" strokeLinecap="round" />
+      <DirectionArrow x1={212} y1={84} x2={244} y2={84} color="#285bcc" width={4} head={9} />
+
+      {/* Departure airport pin (left) & arrival airport pin (right) */}
+      <circle cx="52" cy="84" r="11" fill="#285bcc" stroke="#ffffff" strokeWidth="2.6" />
+      <circle cx="52" cy="84" r="11" fill="none" stroke={INK} strokeWidth="2.2" />
+      <circle cx="52" cy="84" r="4" fill="#ffffff" />
+
+      <circle cx="252" cy="84" r="17" fill="#16a34a" opacity="0.28" className="vv-box vv-anim-pulse-ring" />
+      <circle cx="252" cy="84" r="11" fill="#16a34a" stroke="#ffffff" strokeWidth="2.6" />
+      <circle cx="252" cy="84" r="11" fill="none" stroke={INK} strokeWidth="2.2" />
+      <circle cx="252" cy="84" r="4" fill="#ffffff" />
+
+      {/* Sleek commercial airplane flying directly across the unbroken line */}
+      <g className="vv-box vv-anim-slide-right">
+        <polygon points="146,80 132,54 144,54 166,80" fill="#93c5fd" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+        <polygon points="116,80 108,64 119,64 130,80" fill="#285bcc" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+        <path
+          d="M 112 78 H 184 Q 198 78 202 84 Q 198 90 184 90 H 116 Q 109 90 112 78 Z"
+          fill="#ffffff"
+          stroke={INK}
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+        />
+        <line x1="118" y1="84" x2="194" y2="84" stroke="#3b82f6" strokeWidth="2.4" />
+        <polygon points="144,86 128,112 140,112 166,87" fill="#dbeafe" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
       </g>
-      <path d="M37 62H267" stroke="#24746b" strokeWidth="3.1" strokeLinecap="round"/>
-      <path d="M37 127Q151 94 267 127" fill="none" stroke="#6c7978" strokeWidth="2.5"/>
-      {[37,267].map(x=><g key={x}>
-        <circle cx={x} cy="62" r="7" fill="#24746b" stroke="#e5efe9" strokeWidth="2"/>
-        <circle cx={x} cy="127" r="6" fill="#6c7978" stroke="#fff" strokeWidth="2"/>
-      </g>)}
-      <circle cx="151" cy="62" r="6" fill="#f5e1af" stroke="#24746b" strokeWidth="2" strokeDasharray="2 1"/>
-      <path d="M151 71v6" stroke="#69877e" strokeWidth="1.2"/>
-      <g fill="#435653" fontFamily="system-ui,sans-serif" textAnchor="middle" fontSize="16" fontWeight="680">
-        <text x="151" y="88">may stop</text>
-        <text x="151" y="147">no stops</text>
-      </g>
+
+      {/* Approved green check badge above the direct flight line */}
+      <CheckBadge cx={152} cy={38} r={12} />
     </VocabSvgCanvas>
   ),
 
@@ -2141,10 +2198,10 @@ export const LESSON_VECTORS = {
 
   'excursion': () => (
     <VocabSvgCanvas bg="#f0fdf4">
-      <SunWithRays cx={48} cy={36} r={14} rayLen={5} />
-
+      <GroundShadow cx={152} cy={170} rx={116} ry={7} />
       {/* Scenic day-trip map card showing Hotel Base -> Scenic Waterfall/Castle Landmark & back */}
-      <rect x="26" y="28" width="252" height="136" rx="16" fill="#dcfce7" stroke={INK} strokeWidth="2.4" />
+      <rect x="26" y="24" width="252" height="140" rx="16" fill="#dcfce7" stroke={INK} strokeWidth="2.4" />
+      <SunWithRays cx={62} cy={54} r={12} rayLen={5} />
 
       {/* Winding day-trip excursion loop path */}
       <path
@@ -2783,8 +2840,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(lodging47Terms.map(kind=>[kind,()=> <Lodging47Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(lodging47Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

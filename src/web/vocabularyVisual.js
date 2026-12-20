@@ -41,7 +41,6 @@ const colorSwatches = {
 // or reviewed PNG illustrations.
 // Dedicated course illustrations take precedence over all legacy art.
 function artworkFor(term, chapter) {
-  if(chapter===11 && ['sweep','sweep the floor','mop the floor'].includes(term)) return {type:'chore-action',term:term==='sweep'?'sweep the floor':term}
   const bodyMotion = vocabularyBodyMotion(term, chapter)
   if (bodyMotion) return bodyMotion
   if (vocabularyIsTextFirstArt(term,chapter)) return null

@@ -1,4 +1,3 @@
-import {Store74Context,store74Terms} from './Store74Context'
 import React from 'react'
 import {
   CrescentMoon,
@@ -372,8 +371,8 @@ export const LESSON_VECTORS = {
       <line x1="48" y1="28" x2="256" y2="28" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
       {/* Satin hanger 1: Lace camisole / bralette */}
       <path d="M 110 28 A 6 6 0 0 1 116 34 L 110 40" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      <path d="M 74 52 Q 110 36 146 52" stroke="#1e2f47" strokeWidth="8.6" fill="none" strokeLinecap="round" />
       <path d="M 74 52 Q 110 36 146 52" stroke="#f472b6" strokeWidth="5" fill="none" strokeLinecap="round" />
-      <path d="M 74 52 Q 110 36 146 52" stroke="#1e2f47" strokeWidth="2" fill="none" strokeLinecap="round" />
       {/* Straps & delicate scalloped lace bralette/camisole */}
       <line x1="88" y1="48" x2="88" y2="70" stroke="#1e2f47" strokeWidth="2.2" />
       <line x1="132" y1="48" x2="132" y2="70" stroke="#1e2f47" strokeWidth="2.2" />
@@ -1247,8 +1246,9 @@ export const LESSON_VECTORS = {
       <path d="M 114 86 L 158 86 L 162 134 L 110 134 Z" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
       <rect x="142" y="96" width="12" height="7" rx="2" fill="#fbbf24" stroke="#1e2f47" strokeWidth="1.5" />
       {/* Cashier arm holding handheld barcode scanner */}
-      <path d="M 164 98 L 192 108" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
-      <path d="M 164 98 L 192 108" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 164 98 L 190 108" stroke="#1e2f47" strokeWidth="13.4" strokeLinecap="round" />
+      <path d="M 164 98 L 190 108" stroke="#ffffff" strokeWidth="9" strokeLinecap="round" />
+      <circle cx="191" cy="108" r="5.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       <path d="M 188 102 L 206 102 L 202 112 L 192 112 L 190 122 L 184 122 Z" fill="#334155" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
       {/* Red scan laser onto product box */}
       <polygon points="206,106 224,100 224,118" fill="#ef4444" opacity="0.45" className="vv-box vv-anim-twinkle" />
@@ -1317,12 +1317,17 @@ export const LESSON_VECTORS = {
       <path d="M 92 74 Q 112 68 132 74 L 136 122 L 88 122 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
       <line x1="102" y1="122" x2="98" y2="164" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
       <line x1="122" y1="122" x2="126" y2="164" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
-      {/* Left hand holding shopping bag */}
+      {/* Left arm & hand holding shopping bag */}
+      <path d="M 94 84 L 82 103" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" />
+      <path d="M 94 84 L 82 103" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
       <path d="M 72 114 C 72 98 90 98 90 114" fill="none" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="81" cy="103" r="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       <polygon points="66,114 96,114 99,148 63,148" fill="#f43f5e" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
-      {/* Right arm examining yellow product box */}
-      <path d="M 128 86 L 160 88" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
+      {/* Right arm & hand examining yellow product box */}
+      <path d="M 128 86 L 156 88" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" />
+      <path d="M 128 86 L 156 88" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
       <rect x="158" y="72" width="22" height="26" rx="3" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="158" cy="88" r="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       <StarFourPoint cx={169} cy={56} r={8} fill="#f59e0b" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
@@ -1507,8 +1512,10 @@ export const LESSON_VECTORS = {
       {/* Flatbed scanner counter & animated laser line */}
       <rect x="92" y="108" width="108" height="12" rx="4" fill="#64748b" stroke="#1e2f47" strokeWidth="2.2" />
       <line x1="112" y1="106" x2="166" y2="106" stroke="#ef4444" strokeWidth="3" strokeLinecap="round" className="vv-anim-twinkle" />
-      {/* Shopper's own hand scanning milk carton (no cashier) */}
-      <path d="M 42 88 L 94 88 A 8 8 0 0 1 94 102 L 42 102 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Shopper's sleeved arm & hand scanning milk carton (no cashier) */}
+      <rect x="-4" y="85" width="66" height="20" rx="3" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="58" y="86" width="8" height="18" rx="2" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
+      <path d="M 66 88 L 94 88 A 8 8 0 0 1 94 102 L 66 102 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       <rect x="92" y="74" width="24" height="32" rx="3" fill="#38bdf8" stroke="#1e2f47" strokeWidth="2.2" />
       <polygon points="92,74 104,64 116,74" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
       {/* Contactless card reader arm + bagging platform with grocery bag */}
@@ -1849,7 +1856,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of store74Terms) LESSON_VECTORS[term]=()=> <Store74Context term={term}/>
 
 export default LESSON_VECTORS

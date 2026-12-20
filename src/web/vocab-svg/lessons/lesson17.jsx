@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import { appearance17Motion } from './appearance17Motion'
-import Appearance17Context from './Appearance17Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1180,8 +1177,8 @@ export const LESSON_VECTORS = {
 
       {/* Stylist extended arm & scissors working on client's hair */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '104px 118px' }}>
+        <path d="M 102 118 L 136 86" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" />
         <path d="M 102 118 L 136 86" stroke="#0d9488" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 102 118 L 136 86" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
         <circle cx="140" cy="83" r="6" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
         <line x1="144" y1="78" x2="164" y2="70" stroke="#64748b" strokeWidth="3" strokeLinecap="round" />
         <line x1="144" y1="72" x2="164" y2="80" stroke="#94a3b8" strokeWidth="3" strokeLinecap="round" />
@@ -1232,8 +1229,8 @@ export const LESSON_VECTORS = {
       <g className="vv-box vv-anim-slide-down">
         <rect x="144" y="106" width="38" height="12" rx="4" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.2" />
         <line x1="149" y1="111" x2="177" y2="111" stroke="#64748b" strokeWidth="1.6" />
-        <path d="M 163 118 L 178 162" stroke="#285bcc" strokeWidth="8.5" strokeLinecap="round" />
-        <path d="M 163 118 L 178 162" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 163 118 L 178 162" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 163 118 L 178 162" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -2426,7 +2423,14 @@ export const LESSON_VECTORS = {
       <path d="M 56 124 Q 82 142 106 126" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" fill="none" />
       <path d="M 198 126 Q 222 142 248 124" stroke="#ef4444" strokeWidth="4" strokeLinecap="round" fill="none" />
 
-      {/* Starlet bust with Hollywood waves, cat-eye sunglasses, diamond earrings & gold sequined gown */}
+      {/* Starlet bust with flowing Hollywood waves behind neck, cat-eye sunglasses, pearl choker & gold sequined gown */}
+      {/* Back Hollywood blonde waves behind shoulders & neck */}
+      <path
+        d="M 114 78 C 108 32 196 32 190 78 C 198 104 202 126 190 138 L 114 138 C 102 126 106 104 114 78 Z"
+        fill="#fbbf24"
+        stroke="#b45309"
+        strokeWidth="2.2"
+      />
       <path d="M 106 176 C 110 142 128 132 152 132 C 176 132 194 142 198 176 Z" fill="#f59e0b" stroke="#fef08a" strokeWidth="2.2" />
       {/* Fur/feather boa around shoulders */}
       <path
@@ -2435,14 +2439,19 @@ export const LESSON_VECTORS = {
         stroke="#fbcfe8"
         strokeWidth="2"
       />
-      <rect x="142" y="108" width="20" height="22" rx="8" fill="#fbd3b4" />
+      {/* Slender neck & sparkling pearl necklace clearly visible */}
+      <rect x="142" y="102" width="20" height="28" rx="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
+      {[143, 149, 155, 161].map((px) => (
+        <circle key={px} cx={px} cy="120" r="2.6" fill="#ffffff" stroke="#cbd5e1" strokeWidth="0.9" />
+      ))}
+      <circle cx="152" cy="80" r="26" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Swept glamorous blonde side wave across top of forehead */}
       <path
-        d="M 112 78 C 108 30 196 30 192 78 C 198 106 188 124 176 128 L 128 128 C 116 124 106 106 112 78 Z"
+        d="M 125 74 C 126 48 178 48 179 74 C 168 60 144 58 125 74 Z"
         fill="#fbbf24"
         stroke="#b45309"
-        strokeWidth="2.2"
+        strokeWidth="2"
       />
-      <circle cx="152" cy="80" r="26" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       {/* Chic cat-eye sunglasses + red lipstick + diamond drop earrings */}
       <path d="M 124 72 L 148 76 L 144 86 L 128 84 Z M 180 72 L 156 76 L 160 86 L 176 84 Z" fill="#0f172a" stroke="#fef08a" strokeWidth="1.8" />
       <path d="M 144 97 Q 152 103 160 97 Q 152 94 144 97 Z" fill="#e11d48" />
@@ -2602,11 +2611,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const [term,scene] of Object.entries(appearance17Motion))
-  LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
-
-for(const kind of ['pale skin','average height','medium height','slim','middle-aged','old'])
-  LESSON_VECTORS[kind]=()=> <Appearance17Context kind={kind}/>
 
 export default LESSON_VECTORS

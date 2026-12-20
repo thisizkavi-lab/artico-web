@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Soccer61Context,soccer61Terms} from './Soccer61Context'
-import {soccer61Motion} from './soccer61Motion'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -286,8 +283,8 @@ export const LESSON_VECTORS = {
       {/* Wide goal frame + diamond/square mesh */}
       <rect x="38" y="30" width="228" height="122" fill="#ffffff" opacity="0.4" />
       <GoalNetGrid x={42} y={34} w={220} h={116} step={13} stroke="#94a3b8" opacity={0.65} />
-      <path d="M 38 152 L 38 30 L 266 30 L 266 152" stroke="#ffffff" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 38 152 L 38 30 L 266 30 L 266 152" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d="M 38 152 L 38 30 L 266 30 L 266 152" stroke="#1e2f47" strokeWidth="11.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d="M 38 152 L 38 30 L 266 30 L 266 152" stroke="#ffffff" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" fill="none" />
 
       <GroundShadow cx={154} cy={164} rx={68} ry={8} opacity={0.16} />
 
@@ -440,8 +437,8 @@ export const LESSON_VECTORS = {
         <ellipse cx="174" cy="162" rx="15" ry="7.5" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
 
         {/* Left fuzzy arm resting near hip */}
-        <path d="M 118 96 C 98 104 98 122 112 126" stroke="#fbbf24" strokeWidth="14" strokeLinecap="round" fill="none" />
-        <path d="M 118 96 C 98 104 98 122 112 126" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" fill="none" />
+        <path d="M 118 96 C 98 104 98 122 112 126" stroke="#1e2f47" strokeWidth="17" strokeLinecap="round" fill="none" />
+        <path d="M 118 96 C 98 104 98 122 112 126" stroke="#fbbf24" strokeWidth="12.5" strokeLinecap="round" fill="none" />
 
         {/* Right fuzzy mascot paw waving high */}
         <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '188px 96px' }}>
@@ -701,8 +698,8 @@ export const LESSON_VECTORS = {
       {/* Goal top-right corner with pulsing bullseye reticle */}
       <g>
         <GoalNetGrid x={200} y={28} w={84} h={114} step={12} stroke="#cbd5e1" opacity={0.85} />
-        <path d="M 200 142 L 200 28 L 284 28" stroke="#ffffff" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        <path d="M 200 142 L 200 28 L 284 28" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 200 142 L 200 28 L 284 28" stroke="#1e2f47" strokeWidth="10.8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 200 142 L 200 28 L 284 28" stroke="#ffffff" strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         {/* Lethal top-corner target reticle */}
         <circle cx="228" cy="56" r="16" fill="none" stroke="#ef4444" strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
         <circle cx="228" cy="56" r="11" fill="#fecaca" opacity="0.55" stroke="#ef4444" strokeWidth="2" />
@@ -1022,8 +1019,8 @@ export const LESSON_VECTORS = {
         </g>
       </g>
       {/* Top & left partial goal post edge framing the mesh */}
-      <path d="M 28 172 L 28 24 L 276 24" stroke="#ffffff" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-      <path d="M 28 172 L 28 24 L 276 24" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d="M 28 172 L 28 24 L 276 24" stroke="#1e2f47" strokeWidth="12.4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d="M 28 172 L 28 24 L 276 24" stroke="#ffffff" strokeWidth="7.8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
     </VocabSvgCanvas>
   ),
 
@@ -1314,8 +1311,8 @@ export const LESSON_VECTORS = {
       {/* Goal on right */}
       <g>
         <GoalNetGrid x={226} y={56} w={58} h={74} step={10} stroke="#dbeafe" />
-        <path d="M 226 130 L 226 56 L 284 56 L 284 130" stroke="#ffffff" strokeWidth="5" strokeLinejoin="round" fill="none" />
-        <path d="M 226 130 L 226 56 L 284 56 L 284 130" stroke="#1e2f47" strokeWidth="1.8" strokeLinejoin="round" fill="none" />
+        <path d="M 226 130 L 226 56 L 284 56 L 284 130" stroke="#1e2f47" strokeWidth="8.8" strokeLinejoin="round" fill="none" />
+        <path d="M 226 130 L 226 56 L 284 56 L 284 130" stroke="#ffffff" strokeWidth="4.8" strokeLinejoin="round" fill="none" />
       </g>
 
       {/* Kicker on left */}
@@ -1371,8 +1368,8 @@ export const LESSON_VECTORS = {
         <GoalNetGrid x={58} y={50} w={188} h={100} step={12} stroke="#cbd5e1" opacity={0.85} />
 
         {/* Bold white front goalposts & crossbar */}
-        <path d="M 56 154 L 56 48 L 248 48 L 248 154" stroke="#ffffff" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        <path d="M 56 154 L 56 48 L 248 48 L 248 154" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 56 154 L 56 48 L 248 48 L 248 154" stroke="#1e2f47" strokeWidth="13.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 56 154 L 56 48 L 248 48 L 248 154" stroke="#ffffff" strokeWidth="8.8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1380,40 +1377,66 @@ export const LESSON_VECTORS = {
   'kick': () => (
     <VocabSvgCanvas bg="#f4f8fd">
       <PitchTurf y={146} />
-      <GroundShadow cx={128} cy={160} rx={52} ry={8} opacity={0.14} />
+      <GroundShadow cx={102} cy={162} rx={52} ry={8} opacity={0.18} />
 
       {/* Curved swing motion swoosh */}
-      <path d="M 48 124 Q 88 158 144 132" fill="none" stroke="#93c5fd" strokeWidth="5" strokeLinecap="round" opacity="0.7" />
+      <path d="M 76 142 Q 120 162 166 128" fill="none" stroke="#93c5fd" strokeWidth="5" strokeLinecap="round" opacity="0.75" />
 
-      {/* Swinging athletic leg + cleated boot striking the ball */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '86px 32px' }}>
-        <path d="M 76 28 L 106 86" stroke="#fbd3b4" strokeWidth="22" strokeLinecap="round" />
-        <path d="M 66 24 L 96 58 L 118 46 L 90 16 Z" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
-        {/* Striped blue soccer sock */}
-        <path d="M 106 84 L 128 128" stroke="#1e2f47" strokeWidth="23" strokeLinecap="round" />
-        <path d="M 106 84 L 128 128" stroke="#285bcc" strokeWidth="18.5" strokeLinecap="round" />
-        <line x1="100" y1="94" x2="118" y2="86" stroke="#fbbf24" strokeWidth="3.5" />
-        <line x1="105" y1="103" x2="123" y2="95" stroke="#ffffff" strokeWidth="3.5" />
-        {/* Cleated soccer boot */}
-        <path
-          d="M 118 124 L 166 116 C 174 116 176 128 164 132 L 122 138 Z"
-          fill="#ef4444"
-          stroke="#1e2f47"
-          strokeWidth="2.4"
-          strokeLinejoin="round"
-        />
-        <line x1="126" y1="139" x2="126" y2="144" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
-        <line x1="154" y1="135" x2="154" y2="140" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
+      {/* Complete dynamic soccer player kicking the ball */}
+      <g>
+        {/* Planted left supporting leg */}
+        <path d="M 88 110 L 72 156" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+        <path d="M 88 110 L 72 156" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 79 134 L 72 156" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 79 134 L 72 156" stroke="#285bcc" strokeWidth="10" strokeLinecap="round" />
+        <line x1="74" y1="138" x2="83" y2="141" stroke="#fbbf24" strokeWidth="2.6" />
+        <rect x="64" y="152" width="18" height="8" rx="3.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
+
+        {/* Swinging right kicking leg + cleated boot striking the ball */}
+        <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '104px 108px' }}>
+          <path d="M 104 108 L 126 126" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+          <path d="M 104 108 L 126 126" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M 126 126 L 156 118" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+          <path d="M 126 126 L 156 118" stroke="#285bcc" strokeWidth="10" strokeLinecap="round" />
+          <line x1="133" y1="119" x2="136" y2="128" stroke="#fbbf24" strokeWidth="2.6" />
+          <line x1="139" y1="117" x2="142" y2="126" stroke="#ffffff" strokeWidth="2.4" />
+          {/* Cleated soccer boot */}
+          <path
+            d="M 150 112 L 176 106 C 182 106 184 116 176 120 L 152 124 Z"
+            fill="#ef4444"
+            stroke="#1e2f47"
+            strokeWidth="2.2"
+            strokeLinejoin="round"
+          />
+          <line x1="156" y1="124" x2="156" y2="128" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+          <line x1="170" y1="121" x2="170" y2="125" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+        </g>
+
+        {/* Shorts & leaning blue jersey torso */}
+        <polygon points="78,96 112,92 116,114 80,116" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M 68 62 L 102 58 L 112 96 L 80 99 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+        <path d="M 78 61 L 87 68 L 95 59" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
+
+        {/* Outstretched balance arms */}
+        <path d="M 70 68 L 46 86" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+        <path d="M 70 68 L 46 86" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
+        <path d="M 102 64 L 128 54" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+        <path d="M 102 64 L 128 54" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
+
+        {/* Head looking forward at the ball */}
+        <circle cx="82" cy="42" r="13.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+        <path d="M 69 40 C 70 26 95 26 96 40 C 89 35 76 35 69 40 Z" fill="#1e2f47" />
+        <circle cx="88" cy="42" r="1.8" fill="#1e2f47" />
       </g>
 
       {/* Contact flash + launching soccer ball */}
       <g>
-        <line x1="176" y1="104" x2="188" y2="92" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
-        <line x1="180" y1="118" x2="194" y2="116" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
-        <line x1="174" y1="130" x2="186" y2="138" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
+        <line x1="184" y1="100" x2="194" y2="90" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
+        <line x1="188" y1="112" x2="200" y2="110" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
+        <line x1="182" y1="122" x2="194" y2="130" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" />
       </g>
-      <DirectionArrow x1={184} y1={108} x2={266} y2={66} color="#285bcc" width={3.4} head={8} />
-      <SoccerBall cx={224} cy={86} r={18} className="vv-box vv-anim-slide-right" />
+      <DirectionArrow x1={194} y1={104} x2={268} y2={62} color="#285bcc" width={3.4} head={8} />
+      <SoccerBall cx={228} cy={84} r={17} className="vv-box vv-anim-slide-right" />
     </VocabSvgCanvas>
   ),
 
@@ -1495,8 +1518,8 @@ export const LESSON_VECTORS = {
 
       {/* Front-on goal + tense crouched goalkeeper */}
       <GoalNetGrid x={76} y={30} w={152} h={66} step={11} stroke="#cbd5e1" opacity={0.8} />
-      <path d="M 74 96 L 74 28 L 230 28 L 230 96" stroke="#ffffff" strokeWidth="6.5" strokeLinejoin="round" fill="none" />
-      <path d="M 74 96 L 74 28 L 230 28 L 230 96" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" fill="none" />
+      <path d="M 74 96 L 74 28 L 230 28 L 230 96" stroke="#1e2f47" strokeWidth="10.8" strokeLinejoin="round" fill="none" />
+      <path d="M 74 96 L 74 28 L 230 28 L 230 96" stroke="#ffffff" strokeWidth="6.4" strokeLinejoin="round" fill="none" />
 
       {/* Goalkeeper ready on the line */}
       <g className="vv-box vv-anim-wave">
@@ -1512,11 +1535,10 @@ export const LESSON_VECTORS = {
       <path d="M 152 150 L 92 46" stroke="#fbbf24" strokeWidth="3" strokeDasharray="6 4" />
       <DirectionArrow x1={112} y1={80} x2={92} y2={46} color="#fbbf24" width={3} head={7} />
 
-      {/* Penalty spot + ball + kicker's boot ready to strike */}
-      <ellipse cx="152" cy="158" rx="16" ry="5.5" fill="#ffffff" />
-      <SoccerBall cx={152} cy={148} r={13} />
-      <path d="M 118 192 L 126 164" stroke="#285bcc" strokeWidth="12" strokeLinecap="round" />
-      <rect x="118" y="158" width="18" height="8" rx="3.5" fill="#1e2f47" />
+      {/* Highlighted penalty spot + soccer ball aimed at top corner */}
+      <ellipse cx="152" cy="158" rx="28" ry="10" fill="none" stroke="#fde047" strokeWidth="2.8" className="vv-box vv-anim-pulse-ring" />
+      <ellipse cx="152" cy="158" rx="17" ry="6" fill="#ffffff" stroke="#1e2f47" strokeWidth="1.8" />
+      <SoccerBall cx={152} cy={146} r={14} />
     </VocabSvgCanvas>
   ),
 
@@ -1534,8 +1556,8 @@ export const LESSON_VECTORS = {
 
       {/* Goal frame on right with bulging back net */}
       <GoalNetGrid x={136} y={64} w={132} h={86} step={12} stroke="#cbd5e1" opacity={0.8} />
+      <path d="M 134 152 L 134 62 L 268 62 L 268 152" stroke="#1e2f47" strokeWidth="11.4" strokeLinejoin="round" fill="none" />
       <path d="M 134 152 L 134 62 L 268 62 L 268 152" stroke="#ffffff" strokeWidth="7" strokeLinejoin="round" fill="none" />
-      <path d="M 134 152 L 134 62 L 268 62 L 268 152" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" fill="none" />
 
       {/* Ball blasting across the goal line deep into the net! */}
       <g className="vv-box vv-anim-slide-right">
@@ -1552,15 +1574,27 @@ export const LESSON_VECTORS = {
       <PitchTurf y={132} />
       <GroundShadow cx={154} cy={160} rx={86} ry={8} opacity={0.18} />
 
-      {/* Dribbling red opponent's legs on the right */}
+      {/* Complete dribbling red opponent on the right */}
       <g>
-        <path d="M 218 82 L 206 144" stroke="#dfa378" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 212 114 L 206 144" stroke="#ef4444" strokeWidth="12" strokeLinecap="round" />
-        <rect x="194" y="141" width="18" height="8" rx="3.5" fill="#1e2f47" />
-        <path d="M 242 82 L 254 146" stroke="#dfa378" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 248 114 L 254 146" stroke="#ef4444" strokeWidth="12" strokeLinecap="round" />
-        <rect x="246" y="143" width="18" height="8" rx="3.5" fill="#1e2f47" />
-        <polygon points="206,62 252,62 256,88 204,88" fill="#1e2f47" />
+        <path d="M 218 112 L 204 146" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 218 112 L 204 146" stroke="#dfa378" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 210 130 L 204 146" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 210 130 L 204 146" stroke="#ef4444" strokeWidth="9" strokeLinecap="round" />
+        <rect x="194" y="143" width="16" height="7" rx="3" fill="#1e2f47" />
+        <path d="M 238 112 L 252 146" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 238 112 L 252 146" stroke="#dfa378" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 245 130 L 252 146" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 245 130 L 252 146" stroke="#ef4444" strokeWidth="9" strokeLinecap="round" />
+        <rect x="246" y="143" width="16" height="7" rx="3" fill="#1e2f47" />
+        <polygon points="212,94 244,94 248,114 210,114" fill="#1e2f47" />
+        <path d="M 210 60 L 244 62 L 244 96 L 212 96 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M 212 66 L 196 84" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <path d="M 212 66 L 196 84" stroke="#dfa378" strokeWidth="7" strokeLinecap="round" />
+        <path d="M 242 68 L 260 82" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <path d="M 242 68 L 260 82" stroke="#dfa378" strokeWidth="7" strokeLinecap="round" />
+        <circle cx="226" cy="44" r="12" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
+        <path d="M 214 42 C 215 29 237 29 238 42 Z" fill="#1e2f47" />
+        <circle cx="221" cy="45" r="1.7" fill="#1e2f47" />
       </g>
 
       {/* Blue defender executing clean low sliding tackle across the turf */}
@@ -1568,14 +1602,18 @@ export const LESSON_VECTORS = {
         {/* Turf spray & grass blades */}
         <path d="M 48 150 Q 34 138 26 144 M 62 154 Q 46 140 38 146" stroke="#4ade80" strokeWidth="3" strokeLinecap="round" fill="none" />
         {/* Trailing bent leg */}
+        <path d="M 96 136 L 128 150 L 112 156" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         <path d="M 96 136 L 128 150 L 112 156" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         {/* Extended tackling leg + cleat hooking ball */}
+        <path d="M 104 132 L 164 142" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
         <path d="M 104 132 L 164 142" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
+        <path d="M 134 137 L 164 142" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
         <path d="M 134 137 L 164 142" stroke="#285bcc" strokeWidth="10.5" strokeLinecap="round" />
         <rect x="160" y="132" width="16" height="9" rx="3.5" transform="rotate(-18 168 136)" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2" />
         {/* Sliding torso & head */}
         <polygon points="88,118 112,124 106,144 82,138" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
         <path d="M 52 104 L 92 116 L 84 140 L 46 126 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <path d="M 58 124 L 44 146" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
         <path d="M 58 124 L 44 146" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
         <circle cx="48" cy="92" r="12" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
         <path d="M 36 90 C 37 77 59 77 60 90 Z" fill="#1e2f47" />
@@ -1849,13 +1887,16 @@ export const LESSON_VECTORS = {
       {/* Dejected blue player slumped on one knee with head bowed */}
       <g>
         {/* Kneeling legs */}
+        <path d="M 118 140 L 96 158 L 122 158" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         <path d="M 118 140 L 96 158 L 122 158" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 138 138 L 160 158" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
         <path d="M 138 138 L 160 158" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
         <rect x="154" y="155" width="16" height="7" rx="3" fill="#1e2f47" />
         {/* Slumped blue jersey & bowed head */}
         <rect x="112" y="126" width="32" height="18" rx="4" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
         <path d="M 112 94 C 122 86 146 90 152 104 L 142 130 L 112 128 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
         {/* Hand covering face */}
+        <path d="M 142 104 L 154 96" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
         <path d="M 142 104 L 154 96" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
         <circle cx="154" cy="86" r="13" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
         <path d="M 142 82 C 145 69 166 71 167 84 Z" fill="#1e2f47" />
@@ -1892,8 +1933,8 @@ export const LESSON_VECTORS = {
       {/* Right/Center: Fourth official holding up the black LED board displaying glowing '+5' */}
       <g>
         {/* Two hands gripping side handles to hold board aloft */}
-        <path d="M 122 184 L 116 126" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
-        <path d="M 246 184 L 252 126" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <polygon points="114,192 109,122 123,122 129,192" fill="#1e2f47" />
+        <polygon points="254,192 259,122 245,122 239,192" fill="#1e2f47" />
         <circle cx="114" cy="116" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
         <circle cx="254" cy="116" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
 
@@ -2137,8 +2178,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of soccer61Terms) LESSON_VECTORS[term]=()=> <Soccer61Context term={term}/>
-for (const [term,scene] of Object.entries(soccer61Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

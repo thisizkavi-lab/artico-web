@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import { relationships21Motion } from './relationships21Motion'
-import Relationship21Still from './Relationship21Still'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -336,24 +333,23 @@ export const LESSON_VECTORS = {
       <path
         d="M 98 118 Q 124 126 144 114"
         fill="none"
-        stroke="#285bcc"
-        strokeWidth="9"
+        stroke="#1e2f47"
+        strokeWidth="12"
         strokeLinecap="round"
       />
       <path
         d="M 98 118 Q 124 126 144 114"
         fill="none"
-        stroke="#1e2f47"
-        strokeWidth="2.2"
+        stroke="#285bcc"
+        strokeWidth="7.5"
         strokeLinecap="round"
       />
-      <circle cx="146" cy="113" r="5" fill="#f3c19d" stroke="#1e2f47" strokeWidth="2" />
 
-      {/* Growing child stepping confidently upward */}
-      <g className="vv-box vv-anim-float">
-        <PersonBust cx={186} cy={88} scale={0.68} skin="#fbd3b4" hair="#78350f" hairStyle="short" shirt="#16a34a" mood="grin" facing={1} />
-        <line x1="168" y1="108" x2="148" y2="113" stroke="#16a34a" strokeWidth="6.5" strokeLinecap="round" />
-      </g>
+      {/* Growing child stepping confidently upward on blocks, holding parent's hand */}
+      <PersonBust cx={186} cy={92} scale={0.68} skin="#fbd3b4" hair="#78350f" hairStyle="short" shirt="#16a34a" mood="grin" facing={1} />
+      <line x1="170" y1="112" x2="148" y2="114" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <line x1="170" y1="112" x2="148" y2="114" stroke="#16a34a" strokeWidth="5.8" strokeLinecap="round" />
+      <circle cx="146" cy="113.5" r="5.2" fill="#f3c19d" stroke="#1e2f47" strokeWidth="2" />
 
       {/* Guiding upward arrow & heart */}
       <HeartEmblem cx={130} cy={58} s={9.5} fill="#fb7185" stroke="#be123c" className="vv-anim-heartbeat" />
@@ -409,15 +405,15 @@ export const LESSON_VECTORS = {
       <path
         d="M 96 128 Q 134 150 176 136"
         fill="none"
-        stroke="#fbd3b4"
-        strokeWidth="9"
+        stroke="#1e2f47"
+        strokeWidth="12"
         strokeLinecap="round"
       />
       <path
         d="M 96 128 Q 134 150 176 136"
         fill="none"
-        stroke="#1e2f47"
-        strokeWidth="2.2"
+        stroke="#fbd3b4"
+        strokeWidth="7.4"
         strokeLinecap="round"
       />
 
@@ -1071,8 +1067,10 @@ export const LESSON_VECTORS = {
       <PersonBust cx={224} cy={108} scale={0.98} skin="#f3c19d" hair="#92400e" hairStyle="ponytail" shirt="#f97316" mood="grin" facing={-1} />
 
       {/* Clasped handshake bridge at x=152, y=128 */}
-      <path d="M 102 132 Q 128 134 146 128" fill="none" stroke="#285bcc" strokeWidth="8.5" strokeLinecap="round" />
-      <path d="M 202 132 Q 176 134 158 128" fill="none" stroke="#f97316" strokeWidth="8.5" strokeLinecap="round" />
+      <path d="M 102 132 Q 128 134 146 128" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 102 132 Q 128 134 146 128" fill="none" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
+      <path d="M 202 132 Q 176 134 158 128" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 202 132 Q 176 134 158 128" fill="none" stroke="#f97316" strokeWidth="8" strokeLinecap="round" />
       <ellipse cx="152" cy="128" rx="11" ry="7.5" fill="#f3c19d" stroke="#1e2f47" strokeWidth="2.2" />
       <line x1="147" y1="126" x2="157" y2="130" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
     </VocabSvgCanvas>
@@ -1289,10 +1287,12 @@ export const LESSON_VECTORS = {
       <circle cx="224" cy="112" r="44" fill="#fee2e2" opacity="0.6" />
       <line x1="158" y1="26" x2="158" y2="168" stroke="#cbd5e1" strokeWidth="2.2" strokeDasharray="5 5" />
 
-      {/* Left initiator ending the relationship with a firm stop hand & speech bubble */}
+      {/* Left initiator ending the relationship with a firm stop arm & speech bubble */}
       <PersonBust cx={76} cy={112} scale={0.98} skin="#fbd3b4" hair="#1e2f47" hairStyle="parted" shirt="#285bcc" mood="sad" facing={1} />
-      {/* Raised open stop palm */}
-      <rect x="108" y="102" width="14" height="18" rx="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Connected sleeve reaching up into raised open stop palm */}
+      <path d="M 94 138 Q 112 132 115 116" fill="none" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <path d="M 94 138 Q 112 132 115 116" fill="none" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
+      <rect x="109" y="102" width="13" height="17" rx="5.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
 
       {/* Breakup speech bubble directed from left person toward right person */}
       <rect x="106" y="34" width="66" height="44" rx="14" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.3" />
@@ -1431,14 +1431,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const [term,scene] of Object.entries(relationships21Motion))
- LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
-
-for(const kind of [
- 'bring someone up / bring up someone (alternate word order)','bring someone up','bring up someone',
- 'click with someone','look up to someone','see eye to eye with someone','stick up for someone',
- 'think the world of someone','break up','break up with someone','fall out with someone','put your foot down',
-]) LESSON_VECTORS[kind]=()=> <Relationship21Still kind={kind}/>
 
 export default LESSON_VECTORS

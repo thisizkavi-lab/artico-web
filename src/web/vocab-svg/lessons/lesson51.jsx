@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Weather51Art,weather51Terms} from './Weather51Context'
-import {thunder51Scene} from './weather51Thunder'
 import {
   DirectionArrow,
   GroundShadow,
@@ -851,11 +848,18 @@ export const LESSON_VECTORS = {
         strokeWidth="1.4"
         className="vv-box vv-anim-drip"
       />
+      {/* Raised arm & hand holding oscillating hand fan */}
+      <path d="M 176 132 L 191 142 L 204 136" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 176 132 L 191 142 L 204 136" fill="none" stroke="#f97316" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 192 141 L 204 136" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 192 141 L 204 136" fill="none" stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
       {/* Hand fan oscillating frantically */}
       <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '204px 136px' }}>
-        <line x1="204" y1="136" x2="204" y2="116" stroke="#78350f" strokeWidth="4" strokeLinecap="round" />
+        <line x1="204" y1="136" x2="204" y2="116" stroke="#1e2f47" strokeWidth="6.5" strokeLinecap="round" />
+        <line x1="204" y1="136" x2="204" y2="116" stroke="#78350f" strokeWidth="3.5" strokeLinecap="round" />
         <path d="M 182 104 A 24 24 0 0 1 226 104 L 204 120 Z" fill="#fef08a" stroke="#1e2f47" strokeWidth="2.2" />
       </g>
+      <circle cx="204" cy="136" r="5.2" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
     </VocabSvgCanvas>
   ),
 
@@ -935,9 +939,18 @@ export const LESSON_VECTORS = {
           stroke="#1e2f47"
           strokeWidth="2.4"
         />
-        {/* Open relaxed arms welcoming warmth */}
-        <path d="M 139 118 L 116 104" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
-        <path d="M 177 118 L 200 104" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
+        {/* Open relaxed arms with outlined sleeves & forearms welcoming warmth */}
+        <path d="M 139 118 L 128 111" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 139 118 L 128 111" stroke="#fb923c" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 128 111 L 116 104" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <path d="M 128 111 L 116 104" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" />
+        <circle cx="115" cy="103" r="4.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+
+        <path d="M 177 118 L 188 111" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+        <path d="M 177 118 L 188 111" stroke="#fb923c" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 188 111 L 200 104" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <path d="M 188 111 L 200 104" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" />
+        <circle cx="201" cy="103" r="4.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
         <circle cx="158" cy="88" r="18" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
         <path d="M 140 84 C 142 66 174 66 176 84 C 166 78 150 78 140 84 Z" fill="#78350f" />
         <path d="M 149 87 Q 152 84 155 87 M 161 87 Q 164 84 167 87" stroke="#1e2f47" strokeWidth="2" fill="none" strokeLinecap="round" />
@@ -2367,8 +2380,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(weather51Terms.map(kind=>[kind,()=> <Weather51Art kind={kind}/>])),
-  thunder: (_uid,_term,still)=> <RoutineCanvas scene={thunder51Scene} still={still}/>,
 }
 
 export default LESSON_VECTORS

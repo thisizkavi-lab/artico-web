@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Driving45Art,driving45Terms} from './Driving45Context'
-import {driving45Motion} from './driving45Motion.js'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1219,11 +1216,12 @@ export const LESSON_VECTORS = {
       <path d="M 126 58 L 186 58 Q 188 52 174 52 L 128 54 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
       {/* Raised right arm holding chrome open-end wrench */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '196px 112px' }}>
-        <path d="M 192 114 L 222 86" stroke="#285bcc" strokeWidth="16" strokeLinecap="round" />
-        <circle cx="226" cy="82" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
-        <line x1="226" y1="82" x2="244" y2="44" stroke="#cbd5e1" strokeWidth="8" strokeLinecap="round" />
-        <line x1="226" y1="82" x2="244" y2="44" stroke={INK} strokeWidth="2" strokeLinecap="round" />
+        <path d="M 192 114 L 222 86" stroke={INK} strokeWidth="20" strokeLinecap="round" />
+        <path d="M 192 114 L 222 86" stroke="#285bcc" strokeWidth="15.5" strokeLinecap="round" />
+        <line x1="226" y1="82" x2="244" y2="44" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+        <line x1="226" y1="82" x2="244" y2="44" stroke="#cbd5e1" strokeWidth="5.8" strokeLinecap="round" />
         <path d="M 238 36 A 10 10 0 1 1 252 46 L 245 42 L 242 45 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
+        <circle cx="226" cy="82" r="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       </g>
       {/* Red tool chest beside mechanic */}
       <rect x="44" y="128" width="46" height="36" rx="4" fill="#ef4444" stroke={INK} strokeWidth="2.2" />
@@ -1359,15 +1357,19 @@ export const LESSON_VECTORS = {
       <path d="M 0 132 Q 152 118 304 132 L 304 192 L 0 192 Z" fill="#1e293b" stroke={INK} strokeWidth="2.6" />
       <rect x="196" y="138" width="66" height="34" rx="6" fill="#0f172a" stroke="#38bdf8" strokeWidth="1.8" />
       <polyline points="206,162 224,148 242,152 252,144" fill="none" stroke="#22c55e" strokeWidth="2.4" strokeLinecap="round" />
-      {/* Steering wheel + driver's hands at 10-and-2 */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '112px 164px' }}>
-        <circle cx="112" cy="164" r="46" fill="none" stroke="#334155" strokeWidth="11" />
-        <circle cx="112" cy="164" r="46" fill="none" stroke={INK} strokeWidth="2.2" />
-        <line x1="72" y1="156" x2="152" y2="156" stroke="#64748b" strokeWidth="7" />
-        <circle cx="112" cy="164" r="14" fill="#475569" stroke={INK} strokeWidth="2" />
+      {/* Steering wheel neatly inside 0..192 + connected driver sleeves & hands at 10-and-2 */}
+      <g>
+        <circle cx="112" cy="148" r="36" fill="none" stroke={INK} strokeWidth="12" />
+        <circle cx="112" cy="148" r="36" fill="none" stroke="#475569" strokeWidth="7.5" />
+        <line x1="78" y1="146" x2="146" y2="146" stroke="#64748b" strokeWidth="6.5" />
+        <line x1="112" y1="148" x2="112" y2="182" stroke="#64748b" strokeWidth="7" />
+        <circle cx="112" cy="148" r="11" fill="#475569" stroke={INK} strokeWidth="2.2" />
+        {/* Connected sleeves flush at bottom edge */}
+        <polygon points="40,192 71,134 85,140 58,192" fill="#285bcc" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <polygon points="184,192 153,134 139,140 166,192" fill="#285bcc" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
         {/* Hands gripping wheel */}
-        <circle cx="74" cy="136" r="10" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <circle cx="150" cy="136" r="10" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="79" cy="134" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <circle cx="145" cy="134" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -2214,8 +2216,6 @@ export const LESSON_VECTORS = {
       ))}
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(driving45Terms.map(kind=>[kind,()=> <Driving45Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(driving45Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

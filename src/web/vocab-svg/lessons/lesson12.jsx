@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import { tools12Motions } from './tools12Motions'
-import { MonkeyWrench, ToolsSetting } from './tools12Details'
 import {
   DirectionArrow,
   GroundShadow,
@@ -683,7 +680,45 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'monkey wrench': (_uid,_term,still) => <MonkeyWrench />,
+  'monkey wrench': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={168} rx={94} ry={8} />
+
+      {/* Heavy-duty adjustable pipe / monkey wrench with 90-degree parallel jaws & knurled adjustment wheel */}
+      <g transform="rotate(-28 152 98)">
+        {/* Steel handle + red cast-iron housing */}
+        <rect x="142" y="66" width="22" height="96" rx="8" fill="#dc2626" {...ST} />
+        <circle cx="153" cy="150" r="4.5" fill="#f4f8fd" {...ST_THIN} />
+
+        {/* Fixed top L-jaw */}
+        <path
+          d="M 104 26 L 166 26 L 166 72 L 146 72 L 146 44 L 104 44 Z"
+          fill="#cbd5e1"
+          {...ST}
+        />
+        {/* Serrated grip teeth on top jaw */}
+        <path d="M 108 44 L 112 48 L 116 44 L 120 48 L 124 44 L 128 48 L 132 44" stroke="#1e2f47" strokeWidth="1.6" fill="none" />
+
+        {/* Movable lower parallel jaw */}
+        <path
+          d="M 104 64 L 146 64 L 146 102 L 134 102 L 134 78 L 104 78 Z"
+          fill="#94a3b8"
+          {...ST}
+        />
+        <path d="M 108 64 L 112 60 L 116 64 L 120 60 L 124 64 L 128 60 L 132 64" stroke="#1e2f47" strokeWidth="1.6" fill="none" />
+
+        {/* Knurled worm-screw thumbwheel */}
+        <rect x="128" y="82" width="16" height="22" rx="3" fill="#fbbf24" {...ST} />
+        {[86, 91, 96, 100].map((wy) => (
+          <line key={wy} x1="129" y1={wy} x2="143" y2={wy} stroke="#92400e" strokeWidth="1.6" />
+        ))}
+      </g>
+
+      {/* Jaw adjustment double-arrow indicator */}
+      <DirectionArrow x1={82} y1={52} x2={82} y2={36} color="#285bcc" width={2.4} head={6} />
+      <DirectionArrow x1={82} y1={56} x2={82} y2={72} color="#285bcc" width={2.4} head={6} />
+    </VocabSvgCanvas>
+  ),
 
   'nail / nails (plural)': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1228,7 +1263,58 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'do the weeding': (_uid,_term,still) => <ToolsSetting kind="do the weeding" />,
+  'do the weeding': (uid) => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      <defs>
+        <clipPath id={`${uid}-frame`}>
+          <rect x="0" y="0" width="304" height="192" />
+        </clipPath>
+      </defs>
+      {/* Soil bed cutaway */}
+      <rect x="0" y="132" width="304" height="60" fill="#78350f" />
+      <line x1="0" y1="132" x2="304" y2="132" stroke="#451a03" strokeWidth="2.4" />
+
+      {/* Neat healthy tulip flowers remaining on left & right */}
+      {[56, 248].map((fx) => (
+        <g key={fx}>
+          <line x1={fx} y1="132" x2={fx} y2="96" stroke="#16a34a" strokeWidth="3.5" strokeLinecap="round" />
+          <path d={`M ${fx - 10} 84 C ${fx - 12} 100 ${fx + 12} 100 ${fx + 10} 84 L ${fx + 4} 90 L ${fx} 82 L ${fx - 4} 90 Z`} fill="#ec4899" {...ST_THIN} />
+        </g>
+      ))}
+
+      {/* Jagged weed + long taproot being pulled UP out of the soil by a gloved hand */}
+      <g clipPath={`url(#${uid}-frame)`}>
+        <g className="vv-box vv-anim-slide-up">
+          {/* Exposed taproot & flying soil crumbs */}
+          <path d="M 148 112 Q 152 134 146 154" stroke="#fde68a" strokeWidth="4" strokeLinecap="round" fill="none" />
+          <path d="M 150 124 L 138 134 M 150 134 L 162 142" stroke="#fde68a" strokeWidth="2" strokeLinecap="round" />
+          <circle cx="134" cy="124" r="3" fill="#92400e" />
+          <circle cx="166" cy="120" r="3.5" fill="#92400e" />
+
+          {/* Jagged spiky weed rosette */}
+          <polygon points="148,112 114,96 128,94 118,80 138,88 148,112" fill="#65a30d" {...ST_THIN} />
+          <polygon points="148,112 182,96 168,94 178,80 158,88 148,112" fill="#84cc16" {...ST_THIN} />
+          <line x1="148" y1="112" x2="148" y2="70" stroke="#4d7c0f" strokeWidth="4.5" strokeLinecap="round" />
+
+          {/* Connected gardening sleeve & yellow rubber glove gripping weed stem */}
+          <path d="M 190 38 L 296 -14 L 316 8 L 204 60 Z" fill="#16a34a" {...ST} />
+          <path d="M 164 48 L 194 34 L 208 58 L 176 70 Z" fill="#f59e0b" {...ST} />
+          <path d="M 186 38 L 198 62" stroke="#b45309" strokeWidth="2.2" strokeLinecap="round" />
+          <path
+            d="M 142 50 C 150 44 166 44 176 50 L 178 68 C 166 74 146 74 140 68 C 134 64 134 54 142 50 Z"
+            fill="#fbbf24"
+            {...ST}
+          />
+          <line x1="140" y1="57" x2="156" y2="57" stroke="#b45309" strokeWidth="1.9" strokeLinecap="round" />
+          <line x1="140" y1="64" x2="156" y2="64" stroke="#b45309" strokeWidth="1.9" strokeLinecap="round" />
+          <path d="M 150 48 C 142 42 132 48 136 56 L 146 58" fill="#fde047" {...ST_THIN} />
+        </g>
+      </g>
+
+      {/* Bold upward pull arrow */}
+      <DirectionArrow x1={102} y1={84} x2={102} y2={42} color="#ef4444" width={3.4} head={8} />
+    </VocabSvgCanvas>
+  ),
 
   'fork (gardening)': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1408,7 +1494,44 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'mow the lawn': (_uid,_term,still) => <ToolsSetting kind="mow the lawn" />,
+  'mow the lawn': () => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      <SunWithRays cx={260} cy={34} r={13} rayLen={5} />
+
+      {/* Base lawn ground */}
+      <rect x="0" y="148" width="304" height="44" fill="#22c55e" />
+      {/* Left side: freshly cut short neat turf */}
+      <line x1="0" y1="148" x2="178" y2="148" stroke="#15803d" strokeWidth="3" />
+
+      {/* Right side: tall shaggy uncut grass blades */}
+      {[184, 194, 204, 214, 224, 234, 244, 254, 264, 274, 284, 294].map((gx, i) => (
+        <path
+          key={gx}
+          d={`M ${gx} 150 Q ${gx + (i % 2 === 0 ? -4 : 5)} 128 ${gx + (i % 2 === 0 ? 3 : -3)} 116`}
+          stroke="#16a34a"
+          strokeWidth="3.2"
+          strokeLinecap="round"
+          fill="none"
+        />
+      ))}
+
+      {/* Moving mower rolling right + flying green clippings */}
+      <g className="vv-box vv-anim-slide-right">
+        <line x1="96" y1="118" x2="52" y2="62" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
+        <rect x="64" y="98" width="36" height="30" rx="5" fill="#334155" {...ST_THIN} />
+        <path d="M 94 126 L 178 126 Q 186 126 186 138 L 90 138 Z" fill="#16a34a" {...ST} />
+        <rect x="116" y="104" width="42" height="22" rx="5" fill="#fbbf24" {...ST} />
+        <circle cx="102" cy="138" r="13" fill="#1e2f47" {...ST_THIN} />
+        <circle cx="102" cy="138" r="6" fill="#ffffff" />
+        <circle cx="170" cy="140" r="11" fill="#1e2f47" {...ST_THIN} />
+        <circle cx="170" cy="140" r="5" fill="#ffffff" />
+
+        {/* Flying grass blades */}
+        <line x1="186" y1="116" x2="196" y2="108" stroke="#15803d" strokeWidth="2.6" strokeLinecap="round" />
+        <line x1="192" y1="126" x2="204" y2="122" stroke="#22c55e" strokeWidth="2.6" strokeLinecap="round" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'plant bulbs': () => (
     <VocabSvgCanvas bg="#eaf3ff">
@@ -1690,9 +1813,79 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'change a lightbulb': (_uid,_term,still) => <RoutineCanvas still={still} scene={tools12Motions['change a lightbulb']} />,
+  'change a lightbulb': (uid) => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <defs>
+        <clipPath id={`${uid}-frame`}>
+          <rect x="0" y="0" width="304" height="192" />
+        </clipPath>
+      </defs>
+      {/* Ceiling bar + pendant socket */}
+      <rect x="0" y="0" width="304" height="18" fill="#cbd5e1" />
+      <line x1="0" y1="18" x2="304" y2="18" stroke="#64748b" strokeWidth="2.2" />
+      <line x1="168" y1="18" x2="168" y2="40" stroke="#1e2f47" strokeWidth="4" />
+      <rect x="154" y="40" width="28" height="22" rx="4" fill="#334155" {...ST} />
 
-  'fit a carpet': (_uid,_term,still) => <ToolsSetting kind="fit a carpet" />,
+      {/* Left: Old dim grayed-out bulb removed with outward arrow */}
+      <g opacity="0.72">
+        <rect x="66" y="72" width="16" height="12" rx="2" fill="#94a3b8" {...ST_THIN} />
+        <circle cx="74" cy="100" r="18" fill="#cbd5e1" {...ST_THIN} />
+        <polyline points="68,104 72,94 76,102 80,96" fill="none" stroke="#64748b" strokeWidth="1.6" strokeDasharray="2 2" />
+        <DirectionArrow x1={116} y1={94} x2={98} y2={94} color="#64748b" width={2.6} head={6} />
+      </g>
+
+      {/* Right/Center: New glowing warm bulb screwing UP into ceiling socket */}
+      <g clipPath={`url(#${uid}-frame)`}>
+        <g className="vv-box vv-anim-float">
+          <circle cx="168" cy="106" r="34" fill="#fef08a" opacity="0.45" />
+          <rect x="159" y="70" width="18" height="14" rx="2" fill="#cbd5e1" {...ST} />
+          <path d="M 159 84 C 142 92 142 126 168 126 C 194 126 194 92 177 84 Z" fill="#fde047" {...ST} />
+          <path d="M 162 94 L 165 106 L 171 106 L 174 94" fill="none" stroke="#d97706" strokeWidth="2" />
+
+          {/* Connected hand, wrist & sleeve reaching cleanly from bottom edge to twist bulb */}
+          <rect x="150" y="166" width="36" height="40" rx="4" fill="#3b82f6" {...ST} />
+          <rect x="156" y="148" width="24" height="22" rx="4" fill="#fbd3b4" {...ST} />
+          <path
+            d="M 148 112 C 143 114 143 128 148 138 C 152 148 158 154 168 154 C 178 154 184 148 188 138 C 193 128 193 114 188 112 C 184 110 181 118 180 124 C 174 128 162 128 156 124 C 155 118 152 110 148 112 Z"
+            fill="#fbd3b4"
+            {...ST}
+          />
+          <line x1="158" y1="130" x2="158" y2="144" stroke="#d99c72" strokeWidth="1.7" strokeLinecap="round" />
+          <line x1="178" y1="130" x2="178" y2="144" stroke="#d99c72" strokeWidth="1.7" strokeLinecap="round" />
+        </g>
+      </g>
+
+      <DirectionArrow x1={216} y1={108} x2={216} y2={72} color="#285bcc" width={3} head={7} />
+    </VocabSvgCanvas>
+  ),
+
+  'fit a carpet': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Room walls & wooden baseboard corner in perspective */}
+      <polygon points="0,0 152,48 152,86 0,124" fill="#e2ecf8" />
+      <polygon points="304,0 152,48 152,86 304,124" fill="#dbe6f4" />
+      <polyline points="0,116 152,78 304,116" fill="none" stroke="#ffffff" strokeWidth="6" />
+      <polyline points="0,124 152,86 304,124" fill="none" stroke="#94a3b8" strokeWidth="2.2" />
+      <line x1="152" y1="0" x2="152" y2="86" stroke="#cbd5e1" strokeWidth="2" />
+
+      {/* Exposed bare wood floorboards on right */}
+      <polygon points="152,86 304,124 304,192 0,192 0,124" fill="#e6be94" />
+      <line x1="152" y1="86" x2="260" y2="192" stroke="#c89666" strokeWidth="1.6" />
+      <line x1="196" y1="97" x2="304" y2="180" stroke="#c89666" strokeWidth="1.6" />
+
+      {/* Plush teal wall-to-wall carpet being unrolled snugly across the floor */}
+      <polygon points="18,120 152,86 218,103 108,184 18,162" fill="#0d9488" {...ST} />
+      {/* Cylindrical carpet roll at front edge */}
+      <polygon points="104,174 214,96 226,108 116,188" fill="#14b8a6" {...ST} />
+      <ellipse cx="110" cy="181" rx="8" ry="11" transform="rotate(-35 110 181)" fill="#99f6e4" {...ST} />
+      <circle cx="110" cy="181" r="3" fill="#0f766e" />
+
+      {/* Unrolling direction arrow toward bare floor */}
+      <g className="vv-box vv-anim-slide-right">
+        <DirectionArrow x1={188} y1={142} x2={236} y2={156} color="#ef4444" width={3.4} head={8} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'light bulb': (uid) => (
     <VocabSvgCanvas bg="#eef4fb">
@@ -1819,9 +2012,67 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'paint a room': (_uid,_term,still) => <ToolsSetting kind="paint a room" />,
+  'paint a room': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Interior room wall, baseboard, and drop cloth on floor */}
+      <rect x="24" y="18" width="256" height="128" fill="#fef8ec" {...ST} />
+      {/* Already-painted fresh teal-blue interior wall section */}
+      <rect x="26" y="20" width="138" height="124" fill="#38bdf8" />
+      {/* Wet vertical roller stripe being painted */}
+      <rect x="158" y="34" width="38" height="110" fill="#38bdf8" />
 
-  'paint the house': (_uid,_term,still) => <ToolsSetting kind="paint the house" />,
+      {/* Interior framed window on left wall confirming indoor room context */}
+      <rect x="46" y="42" width="54" height="62" rx="3" fill="#f0f9ff" {...ST} />
+      <line x1="73" y1="42" x2="73" y2="104" {...ST_THIN} />
+      <line x1="46" y1="73" x2="100" y2="73" {...ST_THIN} />
+
+      {/* White baseboard & floor canvas drop cloth */}
+      <rect x="24" y="138" width="256" height="8" fill="#ffffff" {...ST_THIN} />
+      <polygon points="24,146 280,146 292,176 12,176" fill="#e2e8f0" {...ST_THIN} />
+
+      {/* Paint roller on extension pole gliding UP the interior wall */}
+      <g className="vv-box vv-anim-slide-up">
+        <rect x="158" y="34" width="38" height="14" rx="6" fill="#0284c7" {...ST} />
+        <path d="M 196 41 L 204 41 L 204 56 L 177 62 L 177 72" fill="none" stroke="#64748b" strokeWidth="2.8" strokeLinejoin="round" />
+        <rect x="173" y="72" width="8" height="22" rx="3" fill="#ef4444" {...ST_THIN} />
+        <line x1="177" y1="94" x2="177" y2="168" stroke="#b47b4c" strokeWidth="5" strokeLinecap="round" />
+      </g>
+    </VocabSvgCanvas>
+  ),
+
+  'paint the house': () => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      <SunWithRays cx={46} cy={36} r={13} rayLen={5} />
+      <rect x="0" y="154" width="304" height="38" fill="#86efac" />
+      <line x1="0" y1="154" x2="304" y2="154" stroke="#16a34a" strokeWidth="2.2" />
+
+      {/* Exterior pitched-roof house: left half freshly painted warm coral, right half weathered cream */}
+      <rect x="78" y="76" width="148" height="78" fill="#fef8ec" {...ST} />
+      <rect x="79" y="77" width="84" height="76" fill="#fb7185" />
+      {/* Exterior clapboard siding lines */}
+      {[92, 108, 124, 140].map((sy) => (
+        <line key={sy} x1="78" y1={sy} x2="226" y2={sy} stroke="#1e2f47" strokeWidth="1.2" opacity="0.3" />
+      ))}
+
+      {/* Pitched roof & front door */}
+      <polygon points="66,80 152,28 238,80" fill="#334155" {...ST} />
+      <rect x="104" y="112" width="26" height="42" rx="2" fill="#ffffff" {...ST} />
+      <rect x="180" y="94" width="28" height="26" rx="2" fill="#bae6fd" {...ST_THIN} />
+
+      {/* Tall exterior ladder leaning against house wall + hanging paint bucket */}
+      <line x1="172" y1="68" x2="198" y2="164" stroke="#cbd5e1" strokeWidth="5" strokeLinecap="round" />
+      <line x1="172" y1="68" x2="198" y2="164" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" opacity="0.25" />
+      {[86, 104, 122, 140].map((ry, i) => (
+        <line key={ry} x1={174 + i * 5} y1={ry} x2={184 + i * 5} y2={ry} stroke="#1e2f47" strokeWidth="2.5" />
+      ))}
+
+      {/* Swinging exterior paintbrush painting clapboards */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '166px 96px' }}>
+        <rect x="152" y="88" width="16" height="12" rx="2" fill="#f43f5e" {...ST_THIN} />
+        <rect x="168" y="91" width="18" height="6" rx="2" fill="#b47b4c" {...ST_THIN} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   paintbrush: () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -2024,9 +2275,80 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'unblock the sink': (_uid,_term,still) => <RoutineCanvas still={still} scene={tools12Motions['unblock the sink']} />,
+  'unblock the sink': () => (
+    <VocabSvgCanvas bg="#eef4fb">
+      <GroundShadow cx={152} cy={174} rx={88} ry={7} />
 
-  'unclog the sink': (_uid,_term,still) => <RoutineCanvas still={still} scene={tools12Motions['unclog the sink']} />,
+      {/* White porcelain sink basin + chrome faucet */}
+      <path d="M 88 98 L 88 76 A 14 14 0 0 1 116 76 L 116 88" fill="none" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" />
+      <path d="M 56 102 L 248 102 L 232 146 Q 226 158 206 158 L 98 158 Q 78 158 72 146 Z" fill="#ffffff" {...ST} />
+      {/* Standing water inside sink basin */}
+      <path d="M 72 118 Q 112 112 152 118 T 232 118 L 226 146 L 78 146 Z" fill="#bae6fd" />
+      <rect x="142" y="158" width="20" height="26" fill="#cbd5e1" {...ST} />
+
+      {/* Classic red rubber cup plunger pumping up and down over the sink drain */}
+      <g className="vv-box vv-anim-bounce">
+        <rect x="148" y="24" width="8" height="74" rx="4" fill="#b47b4c" {...ST} />
+        <path d="M 122 126 A 30 28 0 0 1 182 126 Z" fill="#ef4444" {...ST} />
+        <rect x="118" y="124" width="68" height="7" rx="3.5" fill="#dc2626" {...ST} />
+      </g>
+
+      {/* Rising air bubbles as blockage breaks loose */}
+      <circle cx="112" cy="132" r="3.5" fill="#ffffff" stroke="#0284c7" strokeWidth="1.5" className="vv-anim-steam" />
+      <circle cx="194" cy="130" r="4" fill="#ffffff" stroke="#0284c7" strokeWidth="1.5" className="vv-anim-steam-2" />
+    </VocabSvgCanvas>
+  ),
+
+  'unclog the sink': () => (
+    <VocabSvgCanvas bg="#eef4fb">
+      {/* Upper stainless sink bowl + faucet */}
+      <path d="M 68 52 L 236 52 L 224 84 L 80 84 Z" fill="#e2e8f0" {...ST} />
+      <rect x="58" y="46" width="188" height="7" rx="3" fill="#cbd5e1" {...ST} />
+      <path d="M 188 46 L 188 26 A 12 12 0 0 0 164 26 L 164 36" fill="none" stroke="#64748b" strokeWidth="5" strokeLinecap="round" />
+
+      {/* Cutaway under-sink P-trap / U-bend pipe showing debris cleared & clean blue water rushing through */}
+      <path
+        d="M 152 84 L 152 134 A 24 24 0 0 0 200 134 L 200 116 A 16 16 0 0 1 232 116 L 268 116"
+        fill="none"
+        stroke="#1e2f47"
+        strokeWidth="24"
+        strokeLinecap="butt"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M 152 84 L 152 134 A 24 24 0 0 0 200 134 L 200 116 A 16 16 0 0 1 232 116 L 268 116"
+        fill="none"
+        stroke="#f8fafc"
+        strokeWidth="18"
+        strokeLinecap="butt"
+        strokeLinejoin="round"
+      />
+      {/* Clean blue water stream flowing freely through U-bend */}
+      <path
+        d="M 152 86 L 152 134 A 24 24 0 0 0 200 134 L 200 116 A 16 16 0 0 1 232 116 L 264 116"
+        fill="none"
+        stroke="#38bdf8"
+        strokeWidth="9"
+        strokeDasharray="10 6"
+        strokeLinecap="round"
+      />
+
+      {/* Flexible plumber's drain snake coil pushing past the U-bend */}
+      <path
+        d="M 118 32 Q 152 52 152 134 A 24 24 0 0 0 198 138"
+        fill="none"
+        stroke="#ef4444"
+        strokeWidth="2.8"
+        strokeLinecap="round"
+      />
+      <circle cx="114" cy="30" r="10" fill="#ef4444" {...ST} />
+
+      {/* Flow indicator arrow */}
+      <g className="vv-box vv-anim-slide-right">
+        <DirectionArrow x1={232} y1={144} x2={272} y2={144} color="#285bcc" width={3} head={7} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 }
 
 export default LESSON_VECTORS

@@ -1,7 +1,4 @@
 import React from 'react'
-import {Free58Context,free58Terms} from './Free58Context'
-import {free58Motion} from './free58Motion'
-import RoutineCanvas from '../routine04/RoutineCanvas'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -219,10 +216,12 @@ export const LESSON_VECTORS = {
           fill="#f43f5e"
           {...ST}
         />
-        {/* Hand gripping stem */}
-        <rect x="152" y="62" width="24" height="12" rx="6" fill="#fbd3b4" {...ST} />
-        <path d="M 174 64 L 204 56" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 174 64 L 204 56" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        {/* Hand & sleeved forearm entering from right gripping stem */}
+        <path d="M 174 66 L 236 56" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+        <path d="M 174 66 L 236 56" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
+        <polygon points="304,32 226,44 230,70 304,65" fill="#a855f7" />
+        <path d="M 303 32 L 226 44 L 230 70 L 303 65" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <rect x="150" y="61" width="26" height="13" rx="6.5" fill="#fbd3b4" {...ST} />
       </g>
       <DirectionArrow x1={128} y1={34} x2={128} y2={58} color="#db2777" width={2.8} head={7} />
       {/* Ceramic Ikebana Vase */}
@@ -278,7 +277,9 @@ export const LESSON_VECTORS = {
             <path d={`M ${mx - 10} 98 A 10 9 0 0 1 ${mx + 10} 98 Z`} fill="#f59e0b" {...ST_THIN} />
           </g>
         ))}
-        {/* Red quilted oven mitt gripping tray */}
+        {/* Sleeved forearm & red quilted oven mitt gripping tray */}
+        <polygon points="0,101 36,101 36,121 0,121" fill="#3b82f6" />
+        <path d="M 1 101 L 36 101 L 36 121 L 1 121" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
         <path
           d="M 30 98 L 58 98 A 9 9 0 0 1 67 107 L 67 116 A 8 8 0 0 1 59 124 L 30 124 Z"
           fill="#ef4444"
@@ -399,8 +400,9 @@ export const LESSON_VECTORS = {
         <path d="M 96 146 L 102 88 Q 123 82 144 88 L 150 146 Z" fill="#ffffff" {...ST} />
         <path d="M 106 94 L 140 94 L 144 146 L 102 146 Z" fill="#ef4444" {...ST} />
         {/* Arm holding skillet handle */}
-        <path d="M 140 98 L 168 114" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 140 98 L 168 114" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 140 98 L 168 114" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 140 98 L 168 114" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 136 96 L 152 105" stroke="#ffffff" strokeWidth="10" strokeLinecap="round" />
       </g>
       {/* Stovetop burner + blue/orange flame */}
       <rect x="164" y="142" width="96" height="16" rx="4" fill="#334155" {...ST} />
@@ -474,10 +476,14 @@ export const LESSON_VECTORS = {
       <ellipse cx="152" cy="74" rx="22" ry="5.5" fill="#9a3412" {...ST} />
       <path d="M 134 102 Q 152 108 170 102" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" opacity="0.75" />
       <path d="M 131 118 Q 152 125 173 118" stroke="#fdba74" strokeWidth="2" strokeLinecap="round" opacity="0.75" />
-      {/* Left and right clay-coated hands pressing inward */}
+      {/* Left and right sleeved potter hands shaping clay vessel */}
       <g className="vv-box vv-anim-float">
-        <path d="M 68 94 L 116 98 Q 126 98 126 108 Q 126 118 114 118 L 68 112 Z" fill="#fbd3b4" {...ST} />
-        <path d="M 236 94 L 188 98 Q 178 98 178 108 Q 178 118 190 118 L 236 112 Z" fill="#fbd3b4" {...ST} />
+        <polygon points="0,89 62,94 60,118 0,118" fill="#0d9488" />
+        <path d="M 1 89 L 62 94 L 60 118 L 1 118" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <path d="M 60 95 L 116 98 Q 126 98 126 108 Q 126 118 114 118 L 60 115 Z" fill="#fbd3b4" {...ST} />
+        <polygon points="304,89 242,94 244,118 304,118" fill="#0d9488" />
+        <path d="M 303 89 L 242 94 L 244 118 L 303 118" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <path d="M 244 95 L 188 98 Q 178 98 178 108 Q 178 118 190 118 L 244 115 Z" fill="#fbd3b4" {...ST} />
       </g>
       <DirectionArrow x1={76} y1={76} x2={108} y2={76} color="#285bcc" width={2.8} head={7} />
       <DirectionArrow x1={228} y1={76} x2={196} y2={76} color="#285bcc" width={2.8} head={7} />
@@ -509,8 +515,10 @@ export const LESSON_VECTORS = {
           {/* Fluffy white cloud on piece */}
           <ellipse cx="28" cy="22" rx="14" ry="7" fill="#ffffff" />
         </g>
-        {/* Hand gripping top of piece */}
-        <path d="M 194 26 L 244 12 L 250 28 L 202 40 Z" fill="#fbd3b4" {...ST} />
+        {/* Sleeved hand entering from right gripping top of piece */}
+        <polygon points="304,2 244,14 250,32 304,24" fill="#3b82f6" />
+        <path d="M 303 2 L 244 14 L 250 32 L 303 24" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <path d="M 194 26 L 246 13 L 252 30 L 200 41 Q 190 36 194 26 Z" fill="#fbd3b4" {...ST} />
       </g>
       <DirectionArrow x1={230} y1={52} x2={212} y2={70} color="#285bcc" width={2.8} head={7} />
     </VocabSvgCanvas>
@@ -541,7 +549,6 @@ export const LESSON_VECTORS = {
         <polygon points="172,86 176,82 178,84" fill="#1e293b" />
         <polygon points="184,74 236,22 245,31 191,81" fill="#f59e0b" {...ST} />
         <polygon points="236,22 244,14 253,23 245,31" fill="#fda4af" {...ST} />
-        <ellipse cx="218" cy="54" rx="18" ry="9" transform="rotate(-25 218 54)" fill="#fbd3b4" {...ST} />
       </g>
       {/* Pink bevel eraser beside sketchbook */}
       <polygon points="244,138 274,132 278,148 248,154" fill="#f472b6" {...ST} />
@@ -617,7 +624,9 @@ export const LESSON_VECTORS = {
         <rect x="136" y="60" width="44" height="14" rx="6" fill="#fbbf24" {...ST} />
         <circle cx="146" cy="67" r="3.5" fill="#ef4444" />
         <circle cx="170" cy="67" r="3.5" fill="#ef4444" />
-        <path d="M 176 58 L 222 44 L 226 58 L 180 70 Z" fill="#fbd3b4" {...ST} />
+        <polygon points="304,22 226,42 230,62 304,48" fill="#2563eb" />
+        <path d="M 303 22 L 226 42 L 230 62 L 303 48" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <path d="M 176 58 L 228 42 L 232 58 L 180 71 Q 172 66 176 58 Z" fill="#fbd3b4" {...ST} />
       </g>
       {/* Tube of model cement glue at bottom right */}
       <polygon points="218,136 254,132 254,146 218,142" fill="#ffffff" {...ST_THIN} />
@@ -832,9 +841,13 @@ export const LESSON_VECTORS = {
       <circle cx="150" cy="103" r="5" fill="#0284c7" />
       {/* Corner autofocus brackets */}
       <path d="M 114 92 L 114 86 L 120 86 M 174 86 L 168 86 M 174 86 L 174 92 M 114 124 L 114 130 L 120 130 M 174 124 L 174 130 L 168 130" stroke="#fbbf24" strokeWidth="2.2" strokeLinecap="round" />
-      {/* Left & right hands gripping camera */}
-      <path d="M 52 168 L 78 96 Q 92 94 94 108 L 90 168 Z" fill="#fbd3b4" {...ST} />
-      <path d="M 252 168 L 226 96 Q 212 94 210 108 L 214 168 Z" fill="#fbd3b4" {...ST} />
+      {/* Left & right hands & sleeves gripping camera from bottom POV */}
+      <path d="M 54 152 L 78 96 Q 92 94 94 108 L 90 156 Z" fill="#fbd3b4" {...ST} />
+      <polygon points="39,192 54,150 91,154 88,192" fill="#2563eb" />
+      <path d="M 39 191 L 54 150 L 91 154 L 88 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <path d="M 250 152 L 226 96 Q 212 94 210 108 L 214 156 Z" fill="#fbd3b4" {...ST} />
+      <polygon points="265,192 250,150 213,154 216,192" fill="#2563eb" />
+      <path d="M 265 191 L 250 150 L 213 154 L 216 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1009,8 +1022,9 @@ export const LESSON_VECTORS = {
         {/* Jacket torso */}
         <path d="M 56 172 L 66 102 Q 88 94 110 102 L 120 172 Z" fill="#ec4899" {...ST} />
         {/* Raised arm holding microphone */}
-        <path d="M 102 114 L 124 94" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 102 114 L 124 94" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 102 114 L 124 94" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 102 114 L 124 94" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 100 116 L 112 105" stroke="#ec4899" strokeWidth="10" strokeLinecap="round" />
         <g transform="translate(122, 86) rotate(-32)">
           <rect x="-4" y="0" width="8" height="22" rx="3" fill="#475569" {...ST_THIN} />
           <circle cx="0" cy="-5" r="7.5" fill="#cbd5e1" {...ST} />
@@ -1107,14 +1121,18 @@ export const LESSON_VECTORS = {
       {/* Hop trajectory arrow */}
       <path d="M 104 114 Q 120 88 136 116" fill="none" stroke="#2563eb" strokeWidth="2.5" strokeDasharray="4 3" />
       <path d="M 136 116 Q 152 86 168 112" fill="none" stroke="#2563eb" strokeWidth="2.5" strokeDasharray="4 3" />
-      {/* Right hand actively hopping blue pawn forward */}
+      {/* Right sleeved hand actively hopping blue pawn forward */}
       <g className="vv-box vv-anim-bounce">
         <path d="M 160 112 L 176 112 L 172 94 L 164 94 Z" fill="#2563eb" {...ST} />
         <circle cx="168" cy="89" r="5.5" fill="#2563eb" {...ST} />
-        <path d="M 174 86 L 234 64 L 240 80 L 180 98 Z" fill="#fbd3b4" {...ST} />
+        <polygon points="304,40 238,62 244,82 304,66" fill="#2563eb" />
+        <path d="M 303 40 L 238 62 L 244 82 L 303 66" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+        <path d="M 174 86 L 240 62 L 246 80 L 180 98 Q 170 94 174 86 Z" fill="#fbd3b4" {...ST} />
       </g>
-      {/* Left hand tossing tumbling dice */}
-      <path d="M 30 56 L 78 68 L 72 84 L 26 72 Z" fill="#dfa378" {...ST} />
+      {/* Left sleeved hand tossing tumbling dice */}
+      <polygon points="0,45 34,55 28,76 0,70" fill="#ef4444" />
+      <path d="M 1 45 L 34 55 L 28 76 L 1 70" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <path d="M 30 55 L 78 68 Q 84 74 74 84 L 26 73 Z" fill="#dfa378" {...ST} />
       <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '108px 54px' }}>
         <rect x="96" y="42" width="24" height="24" rx="5" fill="#ffffff" {...ST} />
         <circle cx="102" cy="48" r="2.2" fill="#1e2f47" />
@@ -1145,7 +1163,9 @@ export const LESSON_VECTORS = {
           d="M 161 124 C 151 116 152 108 157 108 C 159 108 161 111 161 112 C 161 111 163 108 165 108 C 170 108 171 116 161 124 Z"
           fill="#ef4444"
         />
-        <path d="M 168 134 L 194 172 L 176 178 L 154 140 Z" fill="#fbd3b4" {...ST} />
+        <path d="M 168 134 L 190 166 L 172 175 L 154 140 Z" fill="#fbd3b4" {...ST} />
+        <polygon points="208,192 188,164 170,172 180,192" fill="#2563eb" />
+        <path d="M 208 191 L 188 164 L 170 172 L 180 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
       </g>
       <DirectionArrow x1={120} y1={146} x2={132} y2={122} color="#fde047" width={2.8} head={7} />
     </VocabSvgCanvas>
@@ -1173,8 +1193,10 @@ export const LESSON_VECTORS = {
       {/* Left player's hand moving White Knight along an arc */}
       <path d="M 126 116 Q 148 76 170 116" fill="none" stroke="#2563eb" strokeWidth="2.4" strokeDasharray="4 3" />
       <g className="vv-box vv-anim-bounce">
-        <path d="M 60 106 L 136 92" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" />
-        <path d="M 60 106 L 136 92" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 60 106 L 136 92" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 60 106 L 136 92" stroke="#fbd3b4" strokeWidth="8.2" strokeLinecap="round" />
+        <path d="M 58 106 L 80 102" stroke="#3b82f6" strokeWidth="8.5" strokeLinecap="round" />
+        <circle cx="138" cy="92" r="5.2" fill="#fbd3b4" {...ST_THIN} />
         <path
           d="M 138 112 L 140 96 C 138 86 144 80 152 80 L 156 86 L 148 92 L 152 112 Z"
           fill="#ffffff"
@@ -1195,9 +1217,13 @@ export const LESSON_VECTORS = {
       <g className="vv-box vv-anim-bounce">
         <rect x="112" y="54" width="14" height="18" rx="4" fill="#ef4444" {...ST_THIN} />
       </g>
-      {/* Foreground two hands gripping wireless gamepad & pressing buttons */}
-      <path d="M 68 186 L 88 128 L 116 136 L 104 186 Z" fill="#fbd3b4" {...ST} />
-      <path d="M 236 186 L 216 128 L 188 136 L 200 186 Z" fill="#fbd3b4" {...ST} />
+      {/* Foreground two sleeved hands gripping wireless gamepad from bottom edge */}
+      <path d="M 72 164 L 88 128 L 116 136 L 108 172 Z" fill="#fbd3b4" {...ST} />
+      <polygon points="60,192 72,162 109,170 102,192" fill="#4f46e5" />
+      <path d="M 60 191 L 72 162 L 109 170 L 102 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <path d="M 232 164 L 216 128 L 188 136 L 196 172 Z" fill="#fbd3b4" {...ST} />
+      <polygon points="244,192 232,162 195,170 202,192" fill="#4f46e5" />
+      <path d="M 244 191 L 232 162 L 195 170 L 202 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
       <path
         d="M 104 114 L 200 114 Q 218 114 222 138 Q 224 162 204 162 Q 192 162 184 144 L 120 144 Q 112 162 100 162 Q 80 162 82 138 Q 86 114 104 114 Z"
         fill="#ffffff"
@@ -1652,12 +1678,14 @@ export const LESSON_VECTORS = {
         <circle cx="-8" cy="3" r="10" fill="#451a03" stroke="#fef3c7" strokeWidth="2" />
         <rect x="-32" y="-9" width="6" height="24" rx="2" fill="#451a03" />
       </g>
-      {/* Fret hand on neck */}
-      <circle cx="204" cy="100" r="7" fill="#fbd3b4" {...ST} />
+      {/* Connected fretting arm & hand reaching guitar neck */}
+      <path d="M 162 86 Q 180 112 204 100" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 162 86 Q 180 112 204 100" fill="none" stroke="#fbd3b4" strokeWidth="8.8" strokeLinecap="round" />
+      <circle cx="204" cy="100" r="6.8" fill="#fbd3b4" {...ST} />
       {/* Animated strumming arm & hand sweeping strings */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '118px 90px' }}>
-        <path d="M 118 88 L 136 116" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 118 88 L 136 116" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 118 88 L 136 116" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+        <path d="M 118 88 L 136 116" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" />
         <polygon points="136,116 144,120 138,126" fill="#ef4444" {...ST_THIN} />
       </g>
       {/* Radiating musical notes & sound arcs */}
@@ -1710,7 +1738,10 @@ export const LESSON_VECTORS = {
   'read': () => (
     <VocabSvgCanvas bg="#f0f9ff">
       <GroundShadow cx={152} cy={168} rx={102} ry={8} />
-      {/* Reader's head peering down attentively at open book */}
+      {/* Reader's head, shoulders & sleeves peeking behind open book */}
+      <path d="M 102 104 C 106 72 126 64 152 64 C 178 64 198 72 202 104 Z" fill="#0d9488" {...ST} />
+      <path d="M 106 86 Q 62 92 54 114 M 198 86 Q 242 92 250 114" fill="none" stroke="#1e2f47" strokeWidth="15" strokeLinecap="round" />
+      <path d="M 106 86 Q 62 92 54 114 M 198 86 Q 242 92 250 114" fill="none" stroke="#0d9488" strokeWidth="10.5" strokeLinecap="round" />
       <PersonHead cx={152} cy={46} r={16} hair="#78350f" />
       {/* Scanning gaze dotted indicator */}
       <g className="vv-box vv-anim-wave">
@@ -1777,18 +1808,18 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#2e1065">
       {/* Wooden theater stage */}
       <rect x="24" y="132" width="256" height="18" rx="3" fill="#b47b4c" {...ST} />
-      {/* Stage backdrop & spotlight */}
+      {/* Stage backdrop & animated spotlight */}
       <rect x="54" y="30" width="196" height="102" fill="#1e1b4b" />
-      <polygon points="152,22 96,132 208,132" fill="#fef08a" opacity="0.22" />
+      <polygon points="152,22 96,132 208,132" fill="#fef08a" opacity="0.24" className="vv-box vv-anim-rays" />
       {/* Two costumed actors performing on stage */}
-      <g>
+      <g className="vv-box vv-anim-float">
         <PersonHead cx={124} cy={78} r={10} hair="#78350f" happy />
         {/* Royal gold crown on actor */}
         <polygon points="116,66 118,58 124,63 130,58 132,66" fill="#fbbf24" {...ST_THIN} />
         <path d="M 110 132 L 116 90 L 132 90 L 138 132 Z" fill="#ef4444" {...ST} />
         <path d="M 130 96 L 148 84" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
       </g>
-      <g>
+      <g className="vv-box vv-anim-float-delay">
         <PersonHead cx={180} cy={80} r={10} hair="#1e2f47" happy />
         <path d="M 164 132 L 172 92 L 188 92 L 196 132 Z" fill="#38bdf8" {...ST} />
         <path d="M 174 98 L 156 86" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
@@ -2162,8 +2193,8 @@ export const LESSON_VECTORS = {
         <path d="M -24 -28 C -42 -28 -42 8 -24 8" fill="none" stroke="#0d9488" strokeWidth="5.5" />
         <path d="M -24 -28 C -42 -28 -42 8 -24 8" fill="none" {...ST} />
         <rect x="-24" y="-26" width="46" height="58" rx="6" fill="#14b8a6" {...ST} />
-        <line x1="22" y1="8" x2="54" y2="-22" stroke="#14b8a6" strokeWidth="8" strokeLinecap="round" />
-        <line x1="22" y1="8" x2="54" y2="-22" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="22" y1="8" x2="54" y2="-22" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" />
+        <line x1="22" y1="8" x2="54" y2="-22" stroke="#14b8a6" strokeWidth="7.5" strokeLinecap="round" />
         <ellipse cx="56" cy="-24" rx="5" ry="10" transform="rotate(-38 56 -24)" fill="#fde047" {...ST} />
       </g>
       {/* Metal hand trowel leaning in front */}
@@ -3189,6 +3220,4 @@ export const LESSON_VECTORS = {
   ),
 }
 
-for (const term of free58Terms) LESSON_VECTORS[term]=()=> <Free58Context term={term}/>
-for (const [term,scene] of Object.entries(free58Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 export default LESSON_VECTORS

@@ -1,5 +1,4 @@
 import React from 'react'
-import {JobSearch42Art,jobSearch42Terms} from './JobSearch42Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -330,9 +329,9 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={78} cy={164} rx={44} ry={7} />
       <GroundShadow cx={232} cy={164} rx={52} ry={8} />
 
-      {/* Applicant hand & sleeve sending packet on left */}
+      {/* Applicant hand & sleeve entering cleanly from left edge */}
       <g>
-        <rect x="16" y="92" width="38" height="36" rx="6" fill="#285bcc" {...ST} />
+        <rect x="0" y="92" width="54" height="36" rx="4" fill="#285bcc" {...ST} />
         <rect x="50" y="95" width="8" height="30" rx="2" fill="#ffffff" {...ST_THIN} />
         {/* Envelope + CV card */}
         <g transform="rotate(-6 88 96)">
@@ -1383,10 +1382,12 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={76} cy={168} rx={44} ry={7} />
       <GroundShadow cx={210} cy={168} rx={62} ry={8} />
 
-      {/* Left: Former Employer / Senior Manager vouching with thumbs-up */}
+      {/* Left: Former Employer / Senior Manager vouching with connected thumbs-up arm */}
       <PersonBust cx={70} cy={118} scale={1.02} suit="#1e2f47" tie="#285bcc" hair="#64748b" hairStyle="parted" glasses />
-      {/* Thumbs-up hand */}
-      <g transform="translate(106, 118)">
+      {/* Connected blazer sleeve + crisp cuff leading cleanly into thumbs-up hand */}
+      <path d="M 88 148 Q 98 146 108 136" fill="none" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+      <rect x="100" y="128" width="10" height="16" rx="3" transform="rotate(-12 105 136)" fill="#ffffff" {...ST_THIN} />
+      <g transform="translate(107, 118)">
         <path d="M 0 12 V 0 Q 0 -6 5 -6 Q 9 -6 9 2 V 6 H 18 Q 22 6 22 11 V 22 Q 22 26 17 26 H 2 Z" fill="#fbd3b4" {...ST} />
       </g>
 
@@ -2114,7 +2115,6 @@ export const LESSON_VECTORS = {
       <CheckBadge cx={242} cy={82} r={9} fill="#16a34a" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(jobSearch42Terms.map(kind=>[kind,()=> <JobSearch42Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

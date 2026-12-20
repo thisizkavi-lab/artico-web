@@ -1,5 +1,4 @@
 import React from 'react'
-import {Office37Art,office37Terms} from './Office37Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -1523,7 +1522,7 @@ export const LESSON_VECTORS = {
       />
       {/* Handheld blue wedge sharpener */}
       <rect x="108" y="60" width="90" height="66" rx="10" fill="#3b82f6" {...ST} />
-      <circle cx="153" cy="60" r="14" fill="#2563eb" opacity="0.45" />
+      <path d="M 134 61.5 Q 153 71 172 61.5 Z" fill="#1d4ed8" opacity="0.45" />
       {/* Angled steel blade & slotted screw */}
       <polygon points="122,74 186,70 186,106 122,100" fill="#e2e8f0" {...ST} />
       <line x1="124" y1="97" x2="184" y2="103" stroke="#94a3b8" strokeWidth="3" />
@@ -1735,7 +1734,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(office37Terms.map(kind=>[kind,()=> <Office37Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

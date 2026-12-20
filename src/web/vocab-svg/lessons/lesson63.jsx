@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Books63Context,books63Terms} from './Books63Context'
-import {books63Motion} from './books63Motion'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -606,9 +603,13 @@ export const LESSON_VECTORS = {
   'e-reader': () => (
     <VocabSvgCanvas bg="#eef4fb">
       <GroundShadow cx={152} cy={174} rx={76} ry={7} />
-      {/* Left & right hands gripping the thin matte e-ink hardware device */}
-      <path d="M 52 146 C 56 116 72 104 92 106 L 92 144 C 78 146 66 154 58 164 Z" fill={VV_PALETTE.skin} {...ST} />
-      <path d="M 252 146 C 248 116 232 104 212 106 L 212 144 C 226 146 238 154 246 164 Z" fill={VV_PALETTE.skin} {...ST} />
+      {/* Left & right sleeved hands gripping the thin matte e-ink hardware device */}
+      <polygon points="12,192 50,148 66,164 42,192" fill="#285bcc" />
+      <path d="M 12 191 L 50 148 L 66 164 L 42 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <polygon points="292,192 254,148 238,164 262,192" fill="#285bcc" />
+      <path d="M 292 191 L 254 148 L 238 164 L 262 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <path d="M 48 150 C 54 116 72 104 92 106 L 92 144 C 78 146 68 156 62 166 Z" fill={VV_PALETTE.skin} {...ST} />
+      <path d="M 256 150 C 250 116 232 104 212 106 L 212 144 C 226 146 236 156 242 166 Z" fill={VV_PALETTE.skin} {...ST} />
 
       {/* Matte charcoal bezel e-reader body */}
       <rect x={88} y={18} width={128} height={154} rx="13" fill="#334155" {...ST} />
@@ -877,7 +878,9 @@ export const LESSON_VECTORS = {
         <path d="M 84 82 C 112 52 150 112 208 68" stroke="#5eead4" strokeWidth="4" fill="none" strokeLinecap="round" />
         <path d="M 88 94 C 116 64 154 124 212 80" stroke="#fde047" strokeWidth="2.5" fill="none" strokeLinecap="round" />
 
-        {/* Hand easily bending the flexible paperback */}
+        {/* Sleeved hand easily bending the flexible paperback */}
+        <polygon points="0,164 44,126 60,142 12,192 0,192" fill="#285bcc" />
+        <path d="M 1 164 L 44 126 L 60 142 L 12 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
         <path d="M 42 130 C 48 106 60 96 76 100 C 84 102 84 116 74 122 L 58 144 Z" fill={VV_PALETTE.skin} {...ST} />
       </g>
 
@@ -2179,7 +2182,13 @@ export const LESSON_VECTORS = {
         <rect x={58} y={92} width={84} height={11} rx="4" fill="#fde047" opacity="0.58" stroke="#f59e0b" strokeWidth="1.4" />
       </g>
 
-      {/* Left & right thumbs/hands holding the book open */}
+      {/* Left & right sleeved hands holding the book open */}
+      <polygon points="0,180 28,140 56,152 28,192 0,192" fill="#0d9488" />
+      <path d="M 1 180 L 28 140 L 56 152 L 28 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <polygon points="304,180 276,140 248,152 276,192 304,192" fill="#0d9488" />
+      <path d="M 303 180 L 276 140 L 248 152 L 276 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <path d="M 28 144 C 30 120 40 112 52 114 L 54 154 Z" fill={VV_PALETTE.skin} {...ST} />
+      <path d="M 276 144 C 274 120 264 112 252 114 L 250 154 Z" fill={VV_PALETTE.skin} {...ST} />
       <ellipse cx={48} cy={126} rx="12" ry="18" transform="rotate(-14 48 126)" fill={VV_PALETTE.skin} {...ST} />
       <ellipse cx={256} cy={126} rx="12" ry="18" transform="rotate(14 256 126)" fill={VV_PALETTE.skin} {...ST} />
 
@@ -2195,6 +2204,8 @@ export const LESSON_VECTORS = {
       {/* Back cover & curved spine held by left hand */}
       <path d="M 62 56 L 178 46 L 178 148 L 62 152 Z" fill="#0d9488" {...ST} />
       <path d="M 54 56 C 46 84 46 124 54 152 L 64 152 L 64 56 Z" fill="#0f766e" {...ST} />
+      <polygon points="0,136 30,114 44,134 0,166" fill="#285bcc" />
+      <path d="M 1 136 L 30 114 L 44 134 L 1 166" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
       <path d="M 28 118 C 34 94 46 86 60 92 C 68 96 66 112 56 118 L 40 136 Z" fill={VV_PALETTE.skin} {...ST} />
 
       {/* Rapidly fanning/spraying stack of page edges whirring past */}
@@ -2218,8 +2229,10 @@ export const LESSON_VECTORS = {
         />
       </g>
 
-      {/* Right thumb flicking rapidly down across the edge + speed streaks */}
-      <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '248px 108px' }}>
+      {/* Right sleeved thumb flicking rapidly down across the edge + speed streaks */}
+      <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '288px 132px' }}>
+        <polygon points="304,127 268,110 254,130 304,159" fill="#285bcc" />
+        <path d="M 303 127 L 268 110 L 254 130 L 303 159" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
         <path d="M 272 114 C 254 96 232 88 214 94 C 206 98 208 110 220 112 L 258 132 Z" fill={VV_PALETTE.skin} {...ST} />
       </g>
       {/* Rapid flick motion lines */}
@@ -2402,7 +2415,11 @@ export const LESSON_VECTORS = {
         <path d="M 152 94 Q 178 60 220 72 L 216 140 Q 180 136 152 162 Z" fill="#fef3c7" opacity="0.82" stroke="#1e2f47" strokeWidth="1.8" />
       </g>
 
-      {/* Fast suspense sparks & hands gripping tight */}
+      {/* Fast suspense sparks & sleeved hands gripping tight */}
+      <polygon points="0,186 44,134 62,146 32,192 0,192" fill="#4f46e5" />
+      <path d="M 1 186 L 44 134 L 62 146 L 32 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
+      <polygon points="304,186 260,134 242,146 272,192 304,192" fill="#4f46e5" />
+      <path d="M 303 186 L 260 134 L 242 146 L 272 191" fill="none" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="butt" strokeLinejoin="round" />
       <ellipse cx={58} cy={132} rx="10" ry="15" fill={VV_PALETTE.skin} {...ST} />
       <ellipse cx={246} cy={132} rx="10" ry="15" fill={VV_PALETTE.skin} {...ST} />
       <g className="vv-box vv-anim-heartbeat">
@@ -2412,8 +2429,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of books63Terms) LESSON_VECTORS[term]=()=> <Books63Context term={term}/>
-for (const [term,scene] of Object.entries(books63Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

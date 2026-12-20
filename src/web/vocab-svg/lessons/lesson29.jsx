@@ -1,5 +1,4 @@
 import React from 'react'
-import Fruit29Context, {fruit29IllustratedTerms} from './Fruit29Context'
 import {
   GroundShadow,
   StarFourPoint,
@@ -1769,8 +1768,8 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={86} cy={54} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
       <StarFourPoint cx={218} cy={50} r={6.5} fill="#f59e0b" className="vv-anim-twinkle-2" />
       {/* Rustic wooden scoop cradling plump amber-yellow golden raisins */}
-      <path d="M 244 74 L 186 100" stroke="#b47b4c" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 244 74 L 186 100" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 244 74 L 186 100" stroke={INK} strokeWidth="15.5" strokeLinecap="round" />
+      <path d="M 244 74 L 186 100" stroke="#b47b4c" strokeWidth="11" strokeLinecap="round" />
       <path
         d="M 88 106 C 88 82 194 82 194 106 C 194 134 88 134 88 106 Z"
         fill="#d6a87c"
@@ -2154,15 +2153,14 @@ export const LESSON_VECTORS = {
       {/* Classic hinged nutcracker beside the nut bowl on right */}
       <g transform="translate(234 98) rotate(18)">
         <circle cx="0" cy="-38" r="7" fill="#64748b" stroke={INK} strokeWidth="2.2" />
-        <path d="M -4 -34 L -16 42" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-        <path d="M -4 -34 L -16 42" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
-        <path d="M 4 -34 L 16 42" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-        <path d="M 4 -34 L 16 42" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M -4 -34 L -16 42" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+        <path d="M -4 -34 L -16 42" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" />
+        <path d="M 4 -34 L 16 42" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+        <path d="M 4 -34 L 16 42" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" />
         <circle cx="0" cy="-14" r="9" fill="#b45309" stroke={INK} strokeWidth="2" />
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(fruit29IllustratedTerms.map(kind => [kind, () => <Fruit29Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

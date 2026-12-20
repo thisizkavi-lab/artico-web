@@ -1,8 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import { clothes15Motion } from './clothes15Motion'
-import Clothes15Pattern from './Clothes15Pattern'
-import VocabularyActionArtwork from '../../VocabularyActionArtwork'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1747,16 +1743,21 @@ export const LESSON_VECTORS = {
   fit: () => (
     <VocabSvgCanvas bg="#f0fdf4">
       <GroundShadow cx={152} cy={170} rx={68} ry={8} />
-      {/* Person head & neck */}
+      {/* Person head & neck cleanly seated inside collar */}
+      <rect x="145" y="48" width="14" height="18" rx="4" fill="#fbd3b4" {...ST_THIN} />
       <circle cx="152" cy="36" r="15" fill="#fbd3b4" {...ST} />
-      <rect x="145" y="48" width="14" height="12" rx="4" fill="#fbd3b4" {...ST_THIN} />
+      <path d="M 137 33 C 138 19 166 19 167 33 Q 152 26 137 33 Z" fill="#475569" {...ST_THIN} />
+      <circle cx="147" cy="36" r="1.8" fill="#1e2f47" />
+      <circle cx="157" cy="36" r="1.8" fill="#1e2f47" />
+      <path d="M 148 42 Q 152 46 156 42" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
 
       {/* Perfectly tailored teal top matching shoulder & waist contour */}
       <path
-        d="M 110 58 L 80 78 L 88 102 L 108 90 L 112 152 L 192 152 L 196 90 L 216 102 L 224 78 L 194 58 Q 152 68 110 58 Z"
+        d="M 110 58 L 80 78 L 88 102 L 108 90 L 112 152 L 192 152 L 196 90 L 216 102 L 224 78 L 194 58 L 166 58 Q 152 70 138 58 Z"
         fill="#0d9488"
         {...ST}
       />
+      <path d="M 138 58 Q 152 71 166 58" fill="none" stroke="#99f6e4" strokeWidth="2.4" strokeLinecap="round" />
       {/* Snug yellow tailor's measuring tape wrapping the waist */}
       <path
         d="M 108 118 Q 152 128 196 118 L 196 130 Q 152 140 108 130 Z"
@@ -1815,25 +1816,30 @@ export const LESSON_VECTORS = {
   'put on (clothes)': () => (
     <VocabSvgCanvas bg="#fff7ed">
       <GroundShadow cx={152} cy={172} rx={68} ry={8} />
-      {/* Person's lower torso in undershirt & raised arms slipping INTO sweater */}
-      <path d="M 118 118 L 186 118 L 188 166 L 116 166 Z" fill="#e2e8f0" {...ST} />
-      <circle cx="152" cy="54" r="16" fill="#fbd3b4" {...ST} />
+      {/* Person's lower torso in rounded undershirt + friendly head emerging through sweater collar */}
+      <path d="M 116 112 C 116 100 188 100 188 112 L 190 166 L 114 166 Z" fill="#e2e8f0" {...ST} />
+      <rect x="145" y="54" width="14" height="14" rx="4" fill="#fbd3b4" {...ST_THIN} />
+      <circle cx="152" cy="40" r="16" fill="#fbd3b4" {...ST} />
+      <path d="M 136 36 C 138 20 166 20 168 36 Q 152 28 136 36 Z" fill="#78350f" {...ST_THIN} />
+      <circle cx="146" cy="40" r="1.9" fill="#1e2f47" />
+      <circle cx="158" cy="40" r="1.9" fill="#1e2f47" />
+      <path d="M 148 46 Q 152 50 156 46" fill="none" stroke="#1e2f47" strokeWidth="1.9" strokeLinecap="round" />
 
       {/* Bright coral-orange sweater sliding DOWN onto body */}
       <g className="vv-box vv-anim-slide-down">
         <path
-          d="M 108 66 L 74 44 L 84 30 L 118 54 L 186 54 L 220 30 L 230 44 L 196 66 L 194 130 L 110 130 Z"
+          d="M 108 72 L 74 50 L 84 36 L 118 60 L 186 60 L 220 36 L 230 50 L 196 72 L 194 134 L 110 134 Z"
           fill="#f97316"
           {...ST}
         />
-        <ellipse cx="152" cy="56" rx="20" ry="7" fill="#ea580c" {...ST_THIN} />
+        <ellipse cx="152" cy="61" rx="20" ry="6.5" fill="#ea580c" {...ST_THIN} />
         {/* Hands emerging through sleeves */}
-        <circle cx="77" cy="35" r="6.5" fill="#fbd3b4" {...ST_THIN} />
-        <circle cx="227" cy="35" r="6.5" fill="#fbd3b4" {...ST_THIN} />
+        <circle cx="77" cy="41" r="6.5" fill="#fbd3b4" {...ST_THIN} />
+        <circle cx="227" cy="41" r="6.5" fill="#fbd3b4" {...ST_THIN} />
 
         {/* Downward "putting on" action arrows */}
-        <DirectionArrow x1={54} y1={68} x2={54} y2={122} color="#285bcc" width={3.6} head={9} />
-        <DirectionArrow x1={250} y1={68} x2={250} y2={122} color="#285bcc" width={3.6} head={9} />
+        <DirectionArrow x1={54} y1={72} x2={54} y2={126} color="#285bcc" width={3.6} head={9} />
+        <DirectionArrow x1={250} y1={72} x2={250} y2={126} color="#285bcc" width={3.6} head={9} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1849,18 +1855,29 @@ export const LESSON_VECTORS = {
       <line x1="198" y1="58" x2="222" y2="38" stroke="#ffffff" strokeWidth="3.5" strokeLinecap="round" opacity="0.85" />
       <line x1="202" y1="72" x2="232" y2="48" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" opacity="0.75" />
       {/* Reflected flattering silhouette inside mirror */}
-      <circle cx="218" cy="74" r="11" fill="#fbd3b4" opacity="0.75" />
-      <path d="M 198 90 L 238 90 L 242 142 L 194 142 Z" fill="#ec4899" opacity="0.72" />
+      <path d="M 206 72 C 206 58 230 58 230 72 Z" fill="#78350f" opacity="0.6" />
+      <circle cx="218" cy="74" r="11" fill="#fbd3b4" opacity="0.82" />
+      <path d="M 198 90 L 238 90 L 242 142 L 194 142 Z" fill="#ec4899" opacity="0.78" />
+      <polygon points="210,90 226,90 218,108" fill="#fef08a" opacity="0.85" />
 
-      {/* Smiling person wearing stylish rose blazer + gold scarf */}
-      <circle cx="102" cy="58" r="16" fill="#fbd3b4" {...ST} />
-      <path d="M 96 61 Q 102 67 108 61" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      {/* Smiling person wearing stylish rose blazer + V-neck gold blouse & connected hands */}
+      <rect x="96" y="70" width="12" height="14" rx="4" fill="#fbd3b4" {...ST_THIN} />
+      <circle cx="102" cy="56" r="16" fill="#fbd3b4" {...ST} />
+      <path d="M 86 52 C 86 35 118 35 118 52 Q 102 44 86 52 Z" fill="#78350f" {...ST_THIN} />
+      <circle cx="96" cy="56" r="1.9" fill="#1e2f47" />
+      <circle cx="108" cy="56" r="1.9" fill="#1e2f47" />
+      <path d="M 97 63 Q 102 68 107 63" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      {/* Hands emerging cleanly at ends of blazer sleeves */}
+      <circle cx="62" cy="116" r="6" fill="#fbd3b4" {...ST_THIN} />
+      <circle cx="144" cy="111" r="6" fill="#fbd3b4" {...ST_THIN} />
       <path
         d="M 74 80 L 58 112 L 70 116 L 78 96 L 78 158 L 126 158 L 126 96 L 138 112 L 148 106 L 130 80 Z"
         fill="#ec4899"
         {...ST}
       />
-      <path d="M 88 76 Q 102 88 116 76 L 112 104 L 92 104 Z" fill="#fde047" {...ST_THIN} />
+      {/* Chic tailored V-neck lapel & gold blouse */}
+      <polygon points="90,80 114,80 102,110" fill="#fde047" {...ST_THIN} />
+      <path d="M 88 80 L 95 104 L 102 110 M 116 80 L 109 104 L 102 110" fill="none" stroke="#be185d" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Appreciative heart & flattering sparkles */}
       <g className="vv-box vv-anim-heartbeat">
@@ -1879,14 +1896,20 @@ export const LESSON_VECTORS = {
   'take off': () => (
     <VocabSvgCanvas bg="#eff6ff">
       <GroundShadow cx={152} cy={172} rx={68} ry={8} />
-      {/* Person staying stationary below in clean white undershirt */}
+      {/* Person staying stationary below in clean white undershirt, raising arms to pull sweater off */}
+      <path d="M 122 118 L 104 86 M 182 118 L 200 86" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+      <path d="M 122 118 L 104 86 M 182 118 L 200 86" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
+      <path d="M 116 116 C 116 106 188 106 188 116 L 190 166 L 114 166 Z" fill="#ffffff" {...ST} />
+      <rect x="145" y="102" width="14" height="12" rx="4" fill="#fbd3b4" {...ST_THIN} />
       <circle cx="152" cy="92" r="15" fill="#fbd3b4" {...ST} />
-      <path d="M 118 110 L 186 110 L 188 166 L 116 166 Z" fill="#ffffff" {...ST} />
+      <circle cx="147" cy="93" r="1.8" fill="#1e2f47" />
+      <circle cx="157" cy="93" r="1.8" fill="#1e2f47" />
+      <path d="M 148 99 Q 152 103 156 99" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
 
       {/* Blue pullover sweater lifting UP and OFF over head */}
       <g className="vv-box vv-anim-slide-up">
         <path
-          d="M 110 48 L 80 32 L 88 20 L 118 38 L 186 38 L 216 20 L 224 32 L 194 48 L 192 88 Q 152 80 112 88 Z"
+          d="M 110 48 L 80 32 L 88 20 L 118 38 L 186 38 L 216 20 L 224 32 L 194 48 L 192 86 Q 152 78 112 86 Z"
           fill="#3b82f6"
           {...ST}
         />
@@ -1949,15 +1972,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const [term, scene] of Object.entries(clothes15Motion))
-  LESSON_VECTORS[term] = (_uid,_term,still) => <RoutineCanvas scene={scene} still={still} />
-
-for(const [name,type] of Object.entries({
-  'checked':'checked','checkered':'checked','checked / checkered':'checked',
-  'plain (adjective)':'plain','polka dot':'polka','spotted':'spotted','striped':'striped',
-})) LESSON_VECTORS[name]=()=> <Clothes15Pattern type={type} />
-for(const name of ['fit','suit (someone)'])
-  LESSON_VECTORS[name]=()=> <VocabularyActionArtwork term={name} progress={1} />
 
 export default LESSON_VECTORS

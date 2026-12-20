@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Sports60Context,sports60Terms} from './Sports60Context'
-import {sports60Motion} from './sports60Motion'
 import {
   DirectionArrow,
   GroundShadow,
@@ -798,20 +795,10 @@ export const LESSON_VECTORS = {
       <line x1="28" y1="112" x2="28" y2="184" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
       <line x1="276" y1="112" x2="276" y2="184" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
 
-      {/* Upward setting hands */}
-      <path
-        d="M 118 106 Q 122 90 132 86 M 186 106 Q 182 90 172 86"
-        stroke="#dfa378"
-        strokeWidth="6.5"
-        strokeLinecap="round"
-      />
-      <path
-        d="M 118 106 Q 122 90 132 86 M 186 106 Q 182 90 172 86"
-        stroke="#1e2f47"
-        strokeWidth="2"
-        fill="none"
-        strokeLinecap="round"
-      />
+      {/* Dynamic upward volley trajectory arcs over the high net */}
+      <path d="M 74 110 Q 108 58 134 58" fill="none" stroke="#3b82f6" strokeWidth="2.4" strokeDasharray="5 4" strokeLinecap="round" />
+      <path d="M 170 58 Q 198 58 232 108" fill="none" stroke="#f59e0b" strokeWidth="2.4" strokeDasharray="5 4" strokeLinecap="round" />
+      <DirectionArrow x1={216} y1={84} x2={232} y2={106} color="#f59e0b" width={2.6} head={7} />
 
       {/* Classic 18-panel tri-color swirl volleyball */}
       <g className="vv-box vv-anim-bounce">
@@ -1015,8 +1002,8 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={194} cy={52} r={6} fill="#c084fc" className="vv-anim-twinkle-2" />
       <g className="vv-box vv-anim-float">
         {/* Supporting vertical arms */}
-        <path d="M 146 130 L 146 96 M 156 130 L 156 96" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
-        <path d="M 146 130 L 146 96 M 156 130 L 156 96" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 146 130 L 146 96 M 156 130 L 156 96" stroke="#1e2f47" strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M 146 130 L 146 96 M 156 130 L 156 96" stroke="#fbd3b4" strokeWidth="4.8" strokeLinecap="round" />
         {/* Head */}
         <circle cx="133" cy="100" r="9.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
         <circle cx="126" cy="96" r="4.5" fill="#1e293b" />
@@ -1029,10 +1016,10 @@ export const LESSON_VECTORS = {
           strokeLinejoin="round"
         />
         {/* 180-degree split legs with pointed toes */}
-        <path d="M 156 70 L 102 64" stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
-        <path d="M 156 70 L 102 64" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
-        <path d="M 160 70 L 212 60" stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
-        <path d="M 160 70 L 212 60" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M 156 70 L 102 64" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 156 70 L 102 64" stroke="#fbd3b4" strokeWidth="5.6" strokeLinecap="round" />
+        <path d="M 160 70 L 212 60" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 160 70 L 212 60" stroke="#fbd3b4" strokeWidth="5.6" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1057,8 +1044,8 @@ export const LESSON_VECTORS = {
       {/* Athlete arching backward (Fosbury flop) cleanly OVER the bar */}
       <g className="vv-box vv-anim-float">
         {/* Arched legs, red singlet torso, head */}
-        <path d="M 134 74 Q 146 52 162 54" fill="none" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
-        <path d="M 134 74 Q 146 52 162 54" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 134 74 Q 146 52 162 54" fill="none" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" />
+        <path d="M 134 74 Q 146 52 162 54" fill="none" stroke="#fbd3b4" strokeWidth="5.2" strokeLinecap="round" />
         <path
           d="M 160 52 Q 178 48 192 58 L 186 67 Q 174 59 158 62 Z"
           fill="#ef4444"
@@ -1158,38 +1145,41 @@ export const LESSON_VECTORS = {
       <path d="M 218 128 A 68 68 0 0 0 98 54" fill="none" stroke="#2563eb" strokeWidth="2.8" strokeDasharray="5 5" />
       <DirectionArrow x1={116} y1={48} x2={94} y2={58} color="#2563eb" width={3} head={8} />
 
-      {/* Judoka executing hip throw in crisp white judogi & black belts */}
+      {/* Judoka executing clean hip throw: White judogi (Tori) vs Blue judogi (Uke) */}
       <g>
         {/* Standing/pivoting Tori in white judogi + black belt */}
-        <path d="M 134 114 L 122 146 M 150 114 L 164 146" stroke="#ffffff" strokeWidth="11" strokeLinecap="round" />
-        <path d="M 134 114 L 122 146 M 150 114 L 164 146" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M 122 118 L 108 146 M 138 118 L 154 146" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+        <path d="M 122 118 L 108 146 M 138 118 L 154 146" stroke="#ffffff" strokeWidth="10" strokeLinecap="round" />
         <path
-          d="M 124 78 L 160 78 L 164 118 L 120 118 Z"
+          d="M 112 84 L 148 84 L 152 122 L 108 122 Z"
           fill="#ffffff"
           stroke="#1e2f47"
           strokeWidth="2.4"
           strokeLinejoin="round"
         />
         {/* V-lapel & black belt */}
-        <path d="M 132 78 L 142 98 L 152 78" fill="none" stroke="#cbd5e1" strokeWidth="2.5" />
-        <rect x="119" y="102" width="46" height="6.5" rx="2" fill="#111827" stroke="#1e2f47" strokeWidth="1.8" />
-        <path d="M 140 108 L 134 124 M 145 108 L 151 124" stroke="#111827" strokeWidth="4" strokeLinecap="round" />
-        <circle cx="142" cy="64" r="10.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
+        <path d="M 120 84 L 130 102 L 140 84" fill="none" stroke="#cbd5e1" strokeWidth="2.5" />
+        <rect x="107" y="106" width="46" height="6.5" rx="2" fill="#111827" stroke="#1e2f47" strokeWidth="1.8" />
+        <path d="M 128 112 L 122 128 M 133 112 L 139 128" stroke="#111827" strokeWidth="4" strokeLinecap="round" />
+        {/* Tori's pulling arm gripping Uke's sleeve */}
+        <path d="M 116 90 L 98 76 L 116 66" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 116 90 L 98 76 L 116 66" fill="none" stroke="#ffffff" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="130" cy="70" r="10.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
       </g>
 
-      {/* Airborne Uke being thrown across hip */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '154px 86px' }}>
-        <path d="M 176 74 L 214 52 M 182 86 L 222 72" stroke="#ffffff" strokeWidth="10" strokeLinecap="round" />
-        <path d="M 176 74 L 214 52 M 182 86 L 222 72" stroke="#1e2f47" strokeWidth="2.3" strokeLinecap="round" />
+      {/* Airborne Uke (in official blue judogi) flipped cleanly across hip */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '146px 78px' }}>
+        <path d="M 186 58 L 222 40 M 192 70 L 230 62" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+        <path d="M 186 58 L 222 40 M 192 70 L 230 62" stroke="#2563eb" strokeWidth="9.2" strokeLinecap="round" />
         <path
-          d="M 148 66 L 184 62 L 188 92 L 152 94 Z"
-          fill="#f8fafc"
+          d="M 156 50 L 192 48 L 196 76 L 158 78 Z"
+          fill="#2563eb"
           stroke="#1e2f47"
           strokeWidth="2.3"
           strokeLinejoin="round"
         />
-        <line x1="176" y1="62" x2="180" y2="92" stroke="#111827" strokeWidth="5.5" />
-        <circle cx="138" cy="82" r="9.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
+        <line x1="182" y1="48" x2="186" y2="76" stroke="#111827" strokeWidth="5.5" />
+        <circle cx="147" cy="54" r="9.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1232,10 +1222,10 @@ export const LESSON_VECTORS = {
           strokeLinejoin="round"
         />
         {/* Both legs & arms reaching forward toward toes */}
-        <path d="M 174 96 L 214 96" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
-        <path d="M 174 96 L 214 96" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
-        <path d="M 188 80 L 216 86" stroke="#fbd3b4" strokeWidth="4.8" strokeLinecap="round" />
-        <path d="M 188 80 L 216 86" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M 174 96 L 214 96" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" />
+        <path d="M 174 96 L 214 96" stroke="#fbd3b4" strokeWidth="5.4" strokeLinecap="round" />
+        <path d="M 188 80 L 216 86" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+        <path d="M 188 80 L 216 86" stroke="#fbd3b4" strokeWidth="4.4" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1333,12 +1323,12 @@ export const LESSON_VECTORS = {
           strokeLinejoin="round"
         />
         {/* Sprinting legs & spiked track shoes */}
-        <path d="M 158 102 L 184 112 L 178 134" fill="none" stroke="#dfa378" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 158 102 L 184 112 L 178 134" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 150 102 L 128 118 L 114 132" fill="none" stroke="#dfa378" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 150 102 L 128 118 L 114 132" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 138 82 L 158 78 L 182 88" fill="none" stroke="#dfa378" strokeWidth="5" strokeLinecap="round" />
-        <path d="M 138 82 L 158 78 L 182 88" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M 158 102 L 184 112 L 178 134" fill="none" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 158 102 L 184 112 L 178 134" fill="none" stroke="#dfa378" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 150 102 L 128 118 L 114 132" fill="none" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 150 102 L 128 118 L 114 132" fill="none" stroke="#dfa378" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 138 82 L 158 78 L 182 88" fill="none" stroke="#1e2f47" strokeWidth="8" strokeLinecap="round" />
+        <path d="M 138 82 L 158 78 L 182 88" fill="none" stroke="#dfa378" strokeWidth="4.5" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1382,8 +1372,8 @@ export const LESSON_VECTORS = {
         {/* Headband */}
         <line x1="183" y1="67" x2="201" y2="67" stroke="#ef4444" strokeWidth="3" />
         {/* Celebratory raised V-arms */}
-        <path d="M 166 58 L 182 84 M 218 58 L 202 84" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
-        <path d="M 166 58 L 182 84 M 218 58 L 202 84" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 166 58 L 182 84 M 218 58 L 202 84" stroke="#1e2f47" strokeWidth="8.8" strokeLinecap="round" />
+        <path d="M 166 58 L 182 84 M 218 58 L 202 84" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
         {/* Singlet + white race bib 204 */}
         <rect x="180" y="82" width="24" height="30" rx="4" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.2" />
         <rect x="183" y="90" width="18" height="13" rx="2" fill="#ffffff" stroke="#1e2f47" strokeWidth="1.4" />
@@ -1391,8 +1381,8 @@ export const LESSON_VECTORS = {
           204
         </text>
         {/* Running legs */}
-        <path d="M 186 112 L 176 148 M 198 112 L 208 144" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
-        <path d="M 186 112 L 176 148 M 198 112 L 208 144" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 186 112 L 176 148 M 198 112 L 208 144" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" />
+        <path d="M 186 112 L 176 148 M 198 112 L 208 144" stroke="#fbd3b4" strokeWidth="5.4" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1460,12 +1450,12 @@ export const LESSON_VECTORS = {
       {/* Diver plunging gracefully head-first */}
       <g className="vv-box vv-anim-slide-down">
         <g transform="translate(186 84) rotate(62)">
-          <path d="M -34 0 L -6 0" stroke="#fbd3b4" strokeWidth="6.5" strokeLinecap="round" />
-          <path d="M -34 0 L -6 0" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+          <path d="M -34 0 L -6 0" stroke="#1e2f47" strokeWidth="9.8" strokeLinecap="round" />
+          <path d="M -34 0 L -6 0" stroke="#fbd3b4" strokeWidth="5.8" strokeLinecap="round" />
           <rect x="-8" y="-6" width="24" height="12" rx="5" fill="#2563eb" stroke="#1e2f47" strokeWidth="2" />
           <circle cx="24" cy="0" r="7.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
-          <path d="M 16 -3 L 40 0 L 16 3" fill="none" stroke="#fbd3b4" strokeWidth="4.8" strokeLinecap="round" />
-          <path d="M 16 -3 L 40 0 L 16 3" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
+          <path d="M 16 -3 L 40 0 L 16 3" fill="none" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+          <path d="M 16 -3 L 40 0 L 16 3" fill="none" stroke="#fbd3b4" strokeWidth="4.4" strokeLinecap="round" />
         </g>
       </g>
     </VocabSvgCanvas>
@@ -1711,8 +1701,8 @@ export const LESSON_VECTORS = {
         {/* Swim fins at surface */}
         <polygon points="62,74 34,66 36,80 62,80" fill="#2563eb" stroke="#1e2f47" strokeWidth="2" />
         {/* Legs, swim trunks & bare back at water surface */}
-        <path d="M 62 76 L 122 74 L 182 74" fill="none" stroke="#fbd3b4" strokeWidth="12" strokeLinecap="round" />
-        <path d="M 62 76 L 122 74 L 182 74" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 62 76 L 122 74 L 182 74" fill="none" stroke="#1e2f47" strokeWidth="15.5" strokeLinecap="round" />
+        <path d="M 62 76 L 122 74 L 182 74" fill="none" stroke="#fbd3b4" strokeWidth="11" strokeLinecap="round" />
         <rect x="114" y="67" width="26" height="14" rx="4" fill="#0d9488" stroke="#1e2f47" strokeWidth="2" />
         {/* Face-down head looking down through mask */}
         <circle cx="196" cy="76" r="11.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
@@ -1771,8 +1761,8 @@ export const LESSON_VECTORS = {
         </g>
         {/* Crouched surfer in balance stance */}
         <circle cx="176" cy="72" r="9" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
-        <path d="M 146 86 L 174 84 L 204 78" fill="none" stroke="#dfa378" strokeWidth="5.2" strokeLinecap="round" />
-        <path d="M 146 86 L 174 84 L 204 78" fill="none" stroke="#1e2f47" strokeWidth="1.9" strokeLinecap="round" />
+        <path d="M 146 86 L 174 84 L 204 78" fill="none" stroke="#1e2f47" strokeWidth="8.4" strokeLinecap="round" />
+        <path d="M 146 86 L 174 84 L 204 78" fill="none" stroke="#dfa378" strokeWidth="4.8" strokeLinecap="round" />
         <path d="M 166 84 L 182 84 L 184 106 L 164 106 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
         <path d="M 168 106 L 154 126 M 180 106 L 196 130" stroke="#1e293b" strokeWidth="6" strokeLinecap="round" />
       </g>
@@ -1897,8 +1887,8 @@ export const LESSON_VECTORS = {
         <path d="M 148 102 L 146 122 M 156 102 L 158 122" stroke="#1e293b" strokeWidth="5.5" strokeLinecap="round" />
         <rect x="142" y="120" width="20" height="22" rx="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
         {/* Spread-eagle arms */}
-        <path d="M 118 130 L 142 134 M 186 130 L 162 134" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" />
-        <path d="M 118 130 L 142 134 M 186 130 L 162 134" stroke="#1e2f47" strokeWidth="1.9" strokeLinecap="round" />
+        <path d="M 118 130 L 142 134 M 186 130 L 162 134" stroke="#1e2f47" strokeWidth="8.2" strokeLinecap="round" />
+        <path d="M 118 130 L 142 134 M 186 130 L 162 134" stroke="#fbd3b4" strokeWidth="4.6" strokeLinecap="round" />
         <circle cx="152" cy="152" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       </g>
     </VocabSvgCanvas>
@@ -1942,8 +1932,8 @@ export const LESSON_VECTORS = {
       <line x1="126" y1="88" x2="138" y2="88" stroke="#1e2f47" strokeWidth="3.5" strokeLinecap="round" />
 
       {/* Crouched cyclist in aero helmet & yellow jersey */}
-      <path d="M 134 86 L 154 114 L 148 134" fill="none" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 134 86 L 154 114 L 148 134" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 134 86 L 154 114 L 148 134" fill="none" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 134 86 L 154 114 L 148 134" fill="none" stroke="#fbd3b4" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
       <path
         d="M 126 84 C 132 66 158 62 174 72 L 166 84 L 136 88 Z"
         fill="#fbbf24"
@@ -2121,18 +2111,28 @@ export const LESSON_VECTORS = {
       <path d="M 0 92 Q 36 160 144 164 L 304 164 L 304 192 L 0 192 Z" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.3" />
       <circle cx="4" cy="92" r="5" fill="#64748b" stroke="#1e2f47" strokeWidth="2" />
 
-      {/* Popping mid-air ollie skateboard + rider sneakers */}
-      <GroundShadow cx={166} cy={166} rx={54} ry={6.5} opacity={0.16} />
+      {/* Complete skateboarder popping mid-air ollie above quarter-pipe ramp */}
+      <GroundShadow cx={166} cy={168} rx={54} ry={6.5} opacity={0.16} />
       <g className="vv-box vv-anim-bounce">
-        <g transform="rotate(-18 164 108)">
-          {/* Skater legs & canvas sneakers on grip tape */}
-          <path d="M 128 54 L 132 94 M 192 48 L 194 94" stroke="#334155" strokeWidth="14" strokeLinecap="round" />
-          <rect x="118" y="88" width="28" height="11" rx="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
-          <rect x="180" y="88" width="28" height="11" rx="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
+        <g transform="rotate(-14 166 116)">
+          {/* Full skater body: head with skate helmet, hoodie, outstretched balance arms & bent knees */}
+          <path d="M 118 66 L 152 62 L 198 54" fill="none" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M 118 66 L 152 62 L 198 54" fill="none" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" />
+          {/* Bent skate jeans legs */}
+          <path d="M 148 84 L 132 98 L 136 116 M 166 84 L 182 96 L 186 114" fill="none" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M 148 84 L 132 98 L 136 116 M 166 84 L 182 96 L 186 114" fill="none" stroke="#334155" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
+          {/* Hoodie torso */}
+          <path d="M 144 54 L 172 54 L 170 86 L 144 86 Z" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+          {/* Head + helmet */}
+          <circle cx="158" cy="39" r="10.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+          <path d="M 147 38 A 11.5 11.5 0 0 1 169 38 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="2" />
+          {/* Canvas skate sneakers on grip tape */}
+          <rect x="124" y="111" width="24" height="9.5" rx="4.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.1" />
+          <rect x="174" y="111" width="24" height="9.5" rx="4.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.1" />
 
           {/* Double-kicktail skateboard deck */}
           <path
-            d="M 88 94 L 106 102 L 222 102 L 240 94"
+            d="M 96 116 L 114 124 L 214 124 L 232 116"
             fill="none"
             stroke="#1e2f47"
             strokeWidth="7.5"
@@ -2140,17 +2140,17 @@ export const LESSON_VECTORS = {
             strokeLinejoin="round"
           />
           <path
-            d="M 90 95 L 106 102 L 222 102 L 238 95"
+            d="M 98 117 L 114 124 L 214 124 L 230 117"
             fill="none"
             stroke="#f59e0b"
             strokeWidth="3.5"
             strokeLinecap="round"
           />
-          {/* Metal trucks & 4 street wheels */}
-          <rect x="118" y="104" width="12" height="6" fill="#64748b" stroke="#1e2f47" strokeWidth="1.6" />
-          <rect x="198" y="104" width="12" height="6" fill="#64748b" stroke="#1e2f47" strokeWidth="1.6" />
-          <circle cx="124" cy="114" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
-          <circle cx="204" cy="114" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+          {/* Metal trucks & street wheels */}
+          <rect x="124" y="126" width="12" height="6" fill="#64748b" stroke="#1e2f47" strokeWidth="1.6" />
+          <rect x="192" y="126" width="12" height="6" fill="#64748b" stroke="#1e2f47" strokeWidth="1.6" />
+          <circle cx="130" cy="136" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+          <circle cx="198" cy="136" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
         </g>
       </g>
     </VocabSvgCanvas>
@@ -2271,10 +2271,10 @@ export const LESSON_VECTORS = {
         {/* Jumpsuit torso */}
         <rect x="132" y="76" width="40" height="22" rx="8" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.3" />
         {/* Arched arms & bent knees in X-pose */}
-        <path d="M 132 82 L 108 66 L 98 52 M 172 82 L 196 66 L 206 52" fill="none" stroke="#f97316" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 132 82 L 108 66 L 98 52 M 172 82 L 196 66 L 206 52" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 136 96 L 114 108 L 104 92 M 168 96 L 190 108 L 200 92" fill="none" stroke="#2563eb" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 136 96 L 114 108 L 104 92 M 168 96 L 190 108 L 200 92" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 132 82 L 108 66 L 98 52 M 172 82 L 196 66 L 206 52" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 132 82 L 108 66 L 98 52 M 172 82 L 196 66 L 206 52" fill="none" stroke="#f97316" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 136 96 L 114 108 L 104 92 M 168 96 L 190 108 L 200 92" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 136 96 L 114 108 L 104 92 M 168 96 L 190 108 L 200 92" fill="none" stroke="#2563eb" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
         {/* Head + goggles */}
         <circle cx="152" cy="88" r="10.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
         <rect x="143" y="85" width="18" height="7" rx="3" fill="#fde047" stroke="#1e2f47" strokeWidth="1.8" />
@@ -2315,8 +2315,8 @@ export const LESSON_VECTORS = {
             strokeWidth="2.3"
             strokeLinejoin="round"
           />
-          <path d="M 112 80 L 138 78 M 198 68 L 172 78" stroke="#7c3aed" strokeWidth="6.5" strokeLinecap="round" />
-          <path d="M 112 80 L 138 78 M 198 68 L 172 78" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+          <path d="M 112 80 L 138 78 M 198 68 L 172 78" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+          <path d="M 112 80 L 138 78 M 198 68 L 172 78" stroke="#7c3aed" strokeWidth="6" strokeLinecap="round" />
           {/* Beanie & ski goggles */}
           <circle cx="155" cy="57" r="10" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
           <path d="M 145 55 A 10 10 0 0 1 165 55 Z" fill="#f97316" stroke="#1e2f47" strokeWidth="2" />
@@ -2644,11 +2644,11 @@ export const LESSON_VECTORS = {
       {/* Confident team athlete in #10 jersey with foot resting on ball */}
       <g>
         {/* Legs & striped socks */}
-        <line x1="142" y1="120" x2="138" y2="160" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
-        <line x1="142" y1="120" x2="138" y2="160" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
-        <line x1="140" y1="142" x2="138" y2="160" stroke="#2563eb" strokeWidth="7.5" strokeLinecap="round" />
-        <path d="M 162 120 L 176 132 L 172 144" fill="none" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 162 120 L 176 132 L 172 144" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+        <line x1="142" y1="120" x2="138" y2="160" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <line x1="142" y1="120" x2="138" y2="160" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
+        <line x1="140" y1="142" x2="138" y2="160" stroke="#2563eb" strokeWidth="7" strokeLinecap="round" />
+        <path d="M 162 120 L 176 132 L 172 144" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 162 120 L 176 132 L 172 144" fill="none" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Ball under right cleat */}
         <circle cx="176" cy="154" r="12" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.3" />
@@ -2669,8 +2669,8 @@ export const LESSON_VECTORS = {
         </text>
 
         {/* Hands on hips & smiling head */}
-        <path d="M 128 72 L 116 88 L 132 98 M 176 72 L 188 88 L 172 98" fill="none" stroke="#fbd3b4" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 128 72 L 116 88 L 132 98 M 176 72 L 188 88 L 172 98" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 128 72 L 116 88 L 132 98 M 176 72 L 188 88 L 172 98" fill="none" stroke="#1e2f47" strokeWidth="8.8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 128 72 L 116 88 L 132 98 M 176 72 L 188 88 L 172 98" fill="none" stroke="#fbd3b4" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="152" cy="46" r="15" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
         <path d="M 138 42 C 140 28 164 28 166 42 Z" fill="#1e293b" />
         <path d="M 147 51 Q 152 55 157 51" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
@@ -2749,8 +2749,8 @@ export const LESSON_VECTORS = {
           strokeWidth="2.4"
           strokeLinejoin="round"
         />
-        <path d="M 142 74 L 122 86 L 134 98 M 156 74 L 178 88 L 190 74" fill="none" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 142 74 L 122 86 L 134 98 M 156 74 L 178 88 L 190 74" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 142 74 L 122 86 L 134 98 M 156 74 L 178 88 L 190 74" fill="none" stroke="#1e2f47" strokeWidth="9.2" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 142 74 L 122 86 L 134 98 M 156 74 L 178 88 L 190 74" fill="none" stroke="#fbd3b4" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="158" cy="48" r="12.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
         <path d="M 146 44 C 148 32 168 32 170 44 Z" fill="#1e293b" />
       </g>
@@ -2871,8 +2871,8 @@ export const LESSON_VECTORS = {
         <path d="M 64 102 L 178 96" stroke="#fbd3b4" strokeWidth="14" strokeLinecap="round" />
         <rect x="108" y="89" width="32" height="16" rx="5" fill="#2563eb" stroke="#1e2f47" strokeWidth="2" />
         {/* Extended lead arm */}
-        <path d="M 182 98 L 238 100" stroke="#fbd3b4" strokeWidth="7.5" strokeLinecap="round" />
-        <path d="M 182 98 L 238 100" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 182 98 L 238 100" stroke="#1e2f47" strokeWidth="10.8" strokeLinecap="round" />
+        <path d="M 182 98 L 238 100" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" />
         {/* Head in yellow swim cap + goggles */}
         <circle cx="192" cy="88" r="13" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
         <path d="M 179 86 A 13.5 13.5 0 0 1 205 86 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
@@ -2883,16 +2883,16 @@ export const LESSON_VECTORS = {
           <path
             d="M 164 92 L 152 62 L 184 54"
             fill="none"
-            stroke="#fbd3b4"
-            strokeWidth="7.5"
+            stroke="#1e2f47"
+            strokeWidth="11"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
             d="M 164 92 L 152 62 L 184 54"
             fill="none"
-            stroke="#1e2f47"
-            strokeWidth="2.2"
+            stroke="#fbd3b4"
+            strokeWidth="7"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
@@ -2926,8 +2926,8 @@ export const LESSON_VECTORS = {
       </g>
 
       {/* Linking arms across shoulders */}
-      <line x1="62" y1="104" x2="242" y2="104" stroke="#2563eb" strokeWidth="10" strokeLinecap="round" />
-      <line x1="62" y1="104" x2="242" y2="104" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="62" y1="104" x2="242" y2="104" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <line x1="62" y1="104" x2="242" y2="104" stroke="#2563eb" strokeWidth="9.5" strokeLinecap="round" />
 
       {/* Five teammates side-by-side in matching blue-and-gold team uniforms */}
       {[
@@ -2979,8 +2979,8 @@ export const LESSON_VECTORS = {
       <rect x="180" y="116" width="28" height="44" rx="6" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.3" />
       <circle cx="194" cy="98" r="12" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
       {/* Equal handshake in exact center */}
-      <path d="M 124 128 L 152 132 L 180 128" fill="none" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 124 128 L 152 132 L 180 128" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <path d="M 124 128 L 152 132 L 180 128" fill="none" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <path d="M 124 128 L 152 132 L 180 128" fill="none" stroke="#fbd3b4" strokeWidth="5.6" strokeLinecap="round" />
       <circle cx="152" cy="132" r="5" fill="#fbbf24" stroke="#1e2f47" strokeWidth="1.8" />
     </VocabSvgCanvas>
   ),
@@ -3081,8 +3081,8 @@ export const LESSON_VECTORS = {
         <circle cx="152" cy="68" r="12" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
         <path d="M 147 72 Q 152 76 157 72" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
         {/* Raised victory arms + bouncing golden cup */}
-        <path d="M 138 88 L 126 56 M 166 88 L 178 56" stroke="#fbd3b4" strokeWidth="6" strokeLinecap="round" />
-        <path d="M 138 88 L 126 56 M 166 88 L 178 56" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <path d="M 138 88 L 126 56 M 166 88 L 178 56" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+        <path d="M 138 88 L 126 56 M 166 88 L 178 56" stroke="#fbd3b4" strokeWidth="5.6" strokeLinecap="round" />
 
         <g className="vv-box vv-anim-bounce">
           <path
@@ -3138,16 +3138,16 @@ export const LESSON_VECTORS = {
           <path
             d="M 134 92 L 108 88 L 108 66 M 170 92 L 196 88 L 196 66"
             fill="none"
-            stroke="#fbd3b4"
-            strokeWidth="6.5"
+            stroke="#1e2f47"
+            strokeWidth="10"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
             d="M 134 92 L 108 88 L 108 66 M 170 92 L 196 88 L 196 66"
             fill="none"
-            stroke="#1e2f47"
-            strokeWidth="2.1"
+            stroke="#fbd3b4"
+            strokeWidth="6"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
@@ -3164,8 +3164,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of sports60Terms) LESSON_VECTORS[term]=()=> <Sports60Context term={term}/>
-for (const [term,scene] of Object.entries(sports60Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

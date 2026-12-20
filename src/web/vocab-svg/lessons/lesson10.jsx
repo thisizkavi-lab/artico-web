@@ -7,7 +7,6 @@ import {
   StarFourPoint,
   VocabSvgCanvas,
 } from '../VocabVectorPrimitives'
-import { KitchenStrainer, KitchenTurner, KitchenBlade, KitchenFloss, KitchenBrush, KitchenHair } from './lesson10Geometry'
 
 /* ==========================================================================
    Lesson 10: Kitchen implements and toiletries (53 terms)
@@ -85,15 +84,18 @@ export const LESSON_VECTORS = {
       <path
         d="M 193 52 L 214 52 C 222 52 224 60 222 72 L 216 104 C 214 112 206 114 188 114"
         fill="none"
-        stroke="#94a3b8"
-        strokeWidth="7"
+        stroke="#1e2f47"
+        strokeWidth="11.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 193 52 L 214 52 C 222 52 224 60 222 72 L 216 104 C 214 112 206 114 188 114"
         fill="none"
-        {...ST}
+        stroke="#94a3b8"
+        strokeWidth="6.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
 
       {/* Glass pitcher */}
@@ -292,7 +294,57 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'colander': () => <KitchenStrainer kind="colander" />,
+  'colander': () => (
+    <VocabSvgCanvas bg="#f0f9ff">
+      <GroundShadow cx={152} cy={168} rx={58} ry={7} />
+
+      {/* Rinsing water droplets draining from perforations */}
+      <path d="M 132 136 C 132 136 128 143 132 146 C 136 143 132 136 132 136 Z" fill="#38bdf8" className="vv-anim-drip" />
+      <path d="M 152 140 C 152 140 148 147 152 150 C 156 147 152 140 152 140 Z" fill="#0ea5e9" className="vv-anim-drip" />
+      <path d="M 172 136 C 172 136 168 143 172 146 C 176 143 172 136 172 136 Z" fill="#38bdf8" className="vv-anim-drip" />
+
+      {/* Side loop handles */}
+      <path d="M 84 74 C 58 72 58 98 88 98" fill="none" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <path d="M 84 74 C 58 72 58 98 88 98" fill="none" stroke="#0d9488" strokeWidth="6.5" strokeLinecap="round" />
+      <path d="M 220 74 C 246 72 246 98 216 98" fill="none" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" />
+      <path d="M 220 74 C 246 72 246 98 216 98" fill="none" stroke="#0d9488" strokeWidth="6.5" strokeLinecap="round" />
+
+      {/* Footed ring base */}
+      <path d="M 122 128 L 116 142 L 188 142 L 182 128 Z" fill="#0f766e" {...ST} />
+
+      {/* Hemispherical enameled colander body */}
+      <path d="M 82 68 A 70 64 0 0 0 222 68 Z" fill="#2dd4bf" {...ST} />
+      <path d="M 94 78 A 58 50 0 0 0 132 122" stroke="#99f6e4" strokeWidth="3.2" strokeLinecap="round" opacity="0.7" />
+
+      {/* Fresh red berries inside rim */}
+      <ellipse cx="152" cy="68" rx="70" ry="15" fill="#115e59" {...ST} />
+      {[
+        [124, 65, 11],
+        [144, 61, 12],
+        [164, 63, 11],
+        [180, 67, 10],
+        [136, 69, 10],
+        [156, 69, 10],
+      ].map(([bx, by, br], idx) => (
+        <circle key={idx} cx={bx} cy={by} r={br} fill="#ef4444" {...ST_THIN} />
+      ))}
+
+      {/* Rim front lip */}
+      <path d="M 80 68 A 72 15 0 0 0 224 68" fill="none" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" />
+      <path d="M 80 68 A 72 15 0 0 0 224 68" fill="none" stroke="#ccfbf1" strokeWidth="4.8" strokeLinecap="round" />
+
+      {/* Characteristic curved rows of drainage holes */}
+      {[114, 132, 152, 172, 190].map((hx) => (
+        <circle key={`r1-${hx}`} cx={hx} cy={92 + Math.abs(hx - 152) * -0.06} r="3.2" fill="#1e2f47" />
+      ))}
+      {[122, 137, 152, 167, 182].map((hx) => (
+        <circle key={`r2-${hx}`} cx={hx} cy={106 + Math.abs(hx - 152) * -0.05} r="3.2" fill="#1e2f47" />
+      ))}
+      {[134, 152, 170].map((hx) => (
+        <circle key={`r3-${hx}`} cx={hx} cy={119} r="3" fill="#1e2f47" />
+      ))}
+    </VocabSvgCanvas>
+  ),
 
   'corkscrew': () => (
     <VocabSvgCanvas bg="#fbf7f0">
@@ -338,7 +390,62 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'fish slice': () => <KitchenTurner kind="fish slice" />,
+  'fish slice': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={136} cy={156} rx={78} ry={9} />
+
+      {/* Subtle pan base line */}
+      <ellipse cx="122" cy="144" rx="76" ry="14" fill="#cbd5e1" opacity="0.45" />
+
+      {/* Lifted slotted metal turner + crispy golden fish fillet */}
+      <g className="vv-box vv-anim-float">
+        {/* Wide flat slotted metal head */}
+        <path
+          d="M 52 122 L 154 98 L 178 128 L 74 150 Z"
+          fill="#e2e8f0"
+          {...ST}
+        />
+        {/* 4 classic fish-slice drainage slots */}
+        {[
+          [74, 122, 92, 141],
+          [94, 117, 112, 136],
+          [114, 113, 132, 132],
+          [134, 108, 152, 127],
+        ].map(([x1, y1, x2, y2], idx) => (
+          <line
+            key={idx}
+            x1={x1}
+            y1={y1}
+            x2={x2}
+            y2={y2}
+            stroke="#1e2f47"
+            strokeWidth="3.6"
+            strokeLinecap="round"
+          />
+        ))}
+
+        {/* Golden pan-seared fish fillet resting partially on the turner */}
+        <path
+          d="M 62 114 C 82 92 132 88 152 104 C 138 118 96 126 62 114 Z"
+          fill="#f59e0b"
+          {...ST}
+        />
+        <path d="M 88 104 L 96 112 M 108 100 L 116 109 M 128 99 L 134 106" stroke="#b45309" strokeWidth="2" strokeLinecap="round" />
+
+        {/* Cranked offset stainless neck + riveted handle */}
+        <path d="M 166 113 L 190 92 L 204 74" fill="none" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 166 113 L 190 92 L 204 74" fill="none" stroke="#94a3b8" strokeWidth="5.8" strokeLinecap="round" strokeLinejoin="round" />
+        <path
+          d="M 198 70 L 254 34 C 262 29 270 40 262 46 L 206 82 Z"
+          fill="#1e293b"
+          {...ST}
+        />
+        <circle cx="216" cy="67" r="2.2" fill="#e2e8f0" />
+        <circle cx="234" cy="55" r="2.2" fill="#e2e8f0" />
+        <circle cx="254" cy="42" r="3" fill="#f4f8fd" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'frying pan': () => (
     <VocabSvgCanvas bg="#fbf7f0">
@@ -468,7 +575,53 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'kitchen knife': () => <KitchenBlade kind="kitchen knife" />,
+  'kitchen knife': (uid) => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <defs>
+        <linearGradient id={`${uid}-chef`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#f8fafc" />
+          <stop offset="55%" stopColor="#cbd5e1" />
+          <stop offset="100%" stopColor="#94a3b8" />
+        </linearGradient>
+      </defs>
+      <GroundShadow cx={148} cy={158} rx={92} ry={8} />
+
+      {/* Chef's knife: broad curved blade + steel bolster + 3-rivet walnut handle */}
+      <g transform="rotate(-18 152 96)">
+        {/* Broad triangular chef blade */}
+        <path
+          d="M 38 104 C 76 128 142 130 186 120 L 186 84 L 38 104 Z"
+          fill={`url(#${uid}-chef)`}
+          {...ST}
+        />
+        {/* Keen bevel edge line */}
+        <path
+          d="M 46 105 C 82 123 140 125 182 116"
+          fill="none"
+          stroke="#ffffff"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+        {/* Forged steel bolster */}
+        <rect x="184" y="83" width="10" height="37" rx="2" fill="#94a3b8" {...ST} />
+        {/* Full-tang contoured dark wood handle with 3 rivets */}
+        <path
+          d="M 194 84 L 260 82 C 268 82 270 98 262 106 C 254 102 214 102 194 106 Z"
+          fill="#5c3a21"
+          {...ST}
+        />
+        <circle cx="208" cy="94" r="2.6" fill="#e2e8f0" {...ST_THIN} />
+        <circle cx="228" cy="93" r="2.6" fill="#e2e8f0" {...ST_THIN} />
+        <circle cx="248" cy="92" r="2.6" fill="#e2e8f0" {...ST_THIN} />
+      </g>
+
+      {/* Sharp edge glint + freshly diced green scallion rings */}
+      <StarFourPoint cx={86} cy={126} r={7} fill="#38bdf8" className="vv-anim-twinkle" />
+      <ellipse cx="196" cy="144" rx="9" ry="5" fill="#22c55e" {...ST_THIN} />
+      <ellipse cx="212" cy="148" rx="8" ry="4.5" fill="#4ade80" {...ST_THIN} />
+      <ellipse cx="182" cy="149" rx="7.5" ry="4" fill="#16a34a" {...ST_THIN} />
+    </VocabSvgCanvas>
+  ),
 
   'ladle': () => (
     <VocabSvgCanvas bg="#fbf7f0">
@@ -483,15 +636,18 @@ export const LESSON_VECTORS = {
       <path
         d="M 150 104 L 222 30 C 228 24 238 30 232 40 L 225 48"
         fill="none"
-        stroke="#94a3b8"
-        strokeWidth="6.5"
+        stroke="#1e2f47"
+        strokeWidth="11"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 150 104 L 222 30 C 228 24 238 30 232 40 L 225 48"
         fill="none"
-        {...ST}
+        stroke="#94a3b8"
+        strokeWidth="6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
 
       {/* Deep hemispherical ladle bowl */}
@@ -614,15 +770,18 @@ export const LESSON_VECTORS = {
         <path
           d="M 130 96 L 146 66 L 154 34 C 156 26 170 28 168 38 L 160 68 L 166 104"
           fill="none"
-          stroke="#0d9488"
-          strokeWidth="9"
+          stroke="#1e2f47"
+          strokeWidth="13.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M 130 96 L 146 66 L 154 34 C 156 26 170 28 168 38 L 160 68 L 166 104"
           fill="none"
-          {...ST}
+          stroke="#0d9488"
+          strokeWidth="8.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         />
       </g>
     </VocabSvgCanvas>
@@ -811,9 +970,85 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'sieve': () => <KitchenStrainer kind="sieve" />,
+  'sieve': (uid) => (
+    <VocabSvgCanvas bg="#fbf7f0">
+      <defs>
+        <clipPath id={`${uid}-mesh`}>
+          <path d="M 76 72 A 54 46 0 0 0 184 72 Z" />
+        </clipPath>
+      </defs>
+      <GroundShadow cx={130} cy={166} rx={56} ry={7} />
 
-  'spatula': () => <KitchenTurner kind="spatula" />,
+      {/* Sifted fine white flour drifting down onto a soft mound */}
+      <circle cx="112" cy="128" r="2.4" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1" className="vv-anim-snow" />
+      <circle cx="130" cy="132" r="2.6" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1" className="vv-anim-snow-2" />
+      <circle cx="148" cy="126" r="2.4" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1" className="vv-anim-snow-3" />
+      <circle cx="122" cy="138" r="2.2" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1" className="vv-anim-snow-3" />
+      <circle cx="140" cy="136" r="2.2" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1" className="vv-anim-snow" />
+
+      {/* Soft white flour heap below */}
+      <path d="M 86 164 Q 130 132 174 164 Z" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
+
+      {/* Front resting ear hooks on left rim */}
+      <path d="M 76 68 C 62 66 62 76 76 76" fill="none" {...ST} />
+
+      {/* Long single handle extending right */}
+      <path d="M 182 68 L 258 58 C 266 57 268 68 258 70 L 182 76 Z" fill="#b47b4c" {...ST} />
+      <circle cx="254" cy="64" r="2.8" fill="#fbf7f0" />
+
+      {/* Hemispherical fine wire-mesh strainer bowl */}
+      <path d="M 76 72 A 54 46 0 0 0 184 72 Z" fill="#e2e8f0" fillOpacity="0.65" {...ST} />
+      <g clipPath={`url(#${uid}-mesh)`} opacity="0.65">
+        {Array.from({ length: 11 }, (_, i) => {
+          const x = 74 + i * 11
+          return (
+            <g key={i}>
+              <line x1={x} y1="70" x2={x + 28} y2="122" stroke="#475569" strokeWidth="1.2" />
+              <line x1={x + 28} y1="70" x2={x} y2="122" stroke="#475569" strokeWidth="1.2" />
+            </g>
+          )
+        })}
+      </g>
+      <path d="M 76 72 A 54 46 0 0 0 184 72" fill="none" {...ST} />
+
+      {/* Stainless rim collar with white flour inside */}
+      <ellipse cx="130" cy="72" rx="55" ry="13" fill="#cbd5e1" {...ST} />
+      <ellipse cx="130" cy="73" rx="46" ry="9" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.4" />
+    </VocabSvgCanvas>
+  ),
+
+  'spatula': () => (
+    <VocabSvgCanvas bg="#fbf7f0">
+      <GroundShadow cx={128} cy={162} rx={68} ry={8} />
+
+      {/* Glossy pink frosting / batter swirl being smoothed */}
+      <path
+        d="M 54 142 C 58 124 94 118 124 128 C 148 136 144 156 112 156 C 82 156 50 154 54 142 Z"
+        fill="#fbcfe8"
+        stroke="#ec4899"
+        strokeWidth="2.2"
+      />
+      <path d="M 74 140 Q 98 132 118 142" fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" />
+
+      {/* Warm beechwood handle */}
+      <path
+        d="M 158 84 L 240 28 C 248 22 258 34 248 42 L 168 96 Z"
+        fill="#d69e66"
+        {...ST}
+      />
+      <circle cx="238" cy="37" r="3.2" fill="#fbf7f0" {...ST_THIN} />
+
+      {/* Flexible teal silicone scraper head (one straight edge, one curved bowl-contour edge) */}
+      <path
+        d="M 152 80 L 172 100 L 128 138 C 110 152 90 140 88 122 L 152 80 Z"
+        fill="#14b8a6"
+        {...ST}
+      />
+      {/* Subtle silicone center ridge & gloss highlight */}
+      <line x1="154" y1="92" x2="118" y2="118" stroke="#0f766e" strokeWidth="2.2" strokeLinecap="round" opacity="0.6" />
+      <path d="M 144 90 L 100 120" stroke="#99f6e4" strokeWidth="2.8" strokeLinecap="round" opacity="0.8" />
+    </VocabSvgCanvas>
+  ),
 
   'toaster': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -927,8 +1162,8 @@ export const LESSON_VECTORS = {
       <ellipse cx="166" cy="98" rx="28" ry="6.5" fill="#ccfbf1" {...ST} />
 
       {/* Right: Glazed ceramic pitcher / creamer jug */}
-      <path d="M 244 88 C 262 88 262 124 244 126" fill="none" stroke="#fffbeb" strokeWidth="6.5" strokeLinecap="round" />
-      <path d="M 244 88 C 262 88 262 124 244 126" fill="none" {...ST} />
+      <path d="M 244 88 C 262 88 262 124 244 126" fill="none" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <path d="M 244 88 C 262 88 262 124 244 126" fill="none" stroke="#fffbeb" strokeWidth="6" strokeLinecap="round" />
       <path
         d="M 206 76 L 214 82 C 206 102 204 128 212 146 L 242 146 C 250 128 248 102 242 80 L 244 74 Z"
         fill="#fffbeb"
@@ -955,11 +1190,17 @@ export const LESSON_VECTORS = {
       <path
         d="M 192 84 C 218 78 222 114 186 118"
         fill="none"
-        stroke="#ffffff"
-        strokeWidth="6.5"
+        stroke="#1e2f47"
+        strokeWidth="11"
         strokeLinecap="round"
       />
-      <path d="M 192 84 C 218 78 222 114 186 118" fill="none" {...ST} />
+      <path
+        d="M 192 84 C 218 78 222 114 186 118"
+        fill="none"
+        stroke="#ffffff"
+        strokeWidth="6"
+        strokeLinecap="round"
+      />
 
       {/* Curved porcelain teacup body */}
       <path d="M 100 76 C 100 122 120 138 148 138 C 176 138 196 122 196 76 Z" fill="#ffffff" {...ST} />
@@ -1051,7 +1292,41 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'knife': () => <KitchenBlade kind="knife" />,
+  'knife': (uid) => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <defs>
+        <linearGradient id={`${uid}-dknife`} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="60%" stopColor="#e2e8f0" />
+          <stop offset="100%" stopColor="#94a3b8" />
+        </linearGradient>
+      </defs>
+      <GroundShadow cx={152} cy={160} rx={84} ry={7} />
+
+      {/* Sleek round-tipped silver table/dinner knife centered cleanly to match fork & spoon */}
+      <g transform="rotate(52 152 96)">
+        {/* Rounded-tip dinner blade */}
+        <path
+          d="M 144 96 L 144 30 C 144 16 160 20 161 38 L 159 96 Z"
+          fill={`url(#${uid}-dknife)`}
+          {...ST}
+        />
+        {/* Micro-serration ticks along upper edge */}
+        {[36, 43, 50, 57, 64].map((ky) => (
+          <line key={ky} x1="158" y1={ky} x2="161" y2={ky + 2} stroke="#64748b" strokeWidth="1.4" />
+        ))}
+        {/* Bolster ring + monobloc silver handle */}
+        <rect x="142" y="94" width="19" height="6" rx="3" fill="#94a3b8" {...ST_THIN} />
+        <path
+          d="M 145 100 L 141 160 C 141 170 162 170 162 160 L 158 100 Z"
+          fill="#cbd5e1"
+          {...ST}
+        />
+        <line x1="150" y1="108" x2="149" y2="156" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" opacity="0.8" />
+      </g>
+      <StarFourPoint cx={188} cy={52} r={7.5} fill="#60a5fa" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 
   'mug': () => (
     <VocabSvgCanvas bg="#fbf7f0">
@@ -1215,8 +1490,8 @@ export const LESSON_VECTORS = {
       {/* Top right: Chrome wall shower head */}
       <path d="M 274 28 L 244 28 L 234 38" fill="none" stroke="#94a3b8" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
       <polygon points="222,36 244,48 238,54 216,42" fill="#cbd5e1" {...ST_THIN} />
-      <line x1="222" y1="50" x2="216" y2="62" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="3 3" />
-      <line x1="230" y1="54" x2="224" y2="66" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="3 3" />
+      <line x1="222" y1="50" x2="216" y2="62" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="3 3" className="vv-anim-rain" />
+      <line x1="230" y1="54" x2="224" y2="66" stroke="#38bdf8" strokeWidth="1.8" strokeDasharray="3 3" className="vv-anim-rain-2" />
 
       {/* Lower right: Wall-mounted chrome towel bar + striped cotton towel */}
       <line x1="172" y1="88" x2="266" y2="88" stroke="#64748b" strokeWidth="4.5" strokeLinecap="round" />
@@ -1228,9 +1503,82 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'conditioner': () => <KitchenHair foam={false} />,
+  'conditioner': () => (
+    <VocabSvgCanvas bg="#f6f4fc">
+      <GroundShadow cx={104} cy={164} rx={36} ry={7} />
 
-  'dental floss': () => <KitchenFloss />,
+      {/* Left: Inverted lavender squeeze bottle standing on flat flip-top cap */}
+      <rect x="84" y="144" width="40" height="14" rx="4" fill="#7c3aed" {...ST} />
+      <path
+        d="M 74 44 L 134 44 C 136 82 128 122 124 144 L 84 144 C 80 122 72 82 74 44 Z"
+        fill="#ddd6fe"
+        {...ST}
+      />
+      <line x1="74" y1="52" x2="134" y2="52" stroke="#a78bfa" strokeWidth="2" />
+      {/* Silky S-wave icon on bottle (zero text!) */}
+      <path d="M 96 76 C 112 84 94 98 110 108" fill="none" stroke="#7c3aed" strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M 102 76 C 118 84 100 98 116 108" fill="none" stroke="#a78bfa" strokeWidth="2.4" strokeLinecap="round" />
+
+      {/* Right: Flowing silky hair locks + wide-tooth comb gliding smoothly down */}
+      <path
+        d="M 178 34 C 162 64 196 96 178 130 C 172 142 180 152 188 156 C 206 144 218 118 206 90 C 196 66 214 48 204 34 Z"
+        fill="#92400e"
+        {...ST}
+      />
+      <path d="M 188 42 C 176 68 204 96 188 128" fill="none" stroke="#d97706" strokeWidth="3" strokeLinecap="round" />
+
+      <g className="vv-box vv-anim-slide-down">
+        <rect x="196" y="72" width="52" height="12" rx="5" fill="#14b8a6" {...ST_THIN} />
+        {[202, 210, 218, 226, 234].map((tx) => (
+          <line key={tx} x1={tx} y1="84" x2={tx} y2="96" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+        ))}
+      </g>
+      <StarFourPoint cx={234} cy={50} r={7.5} fill="#fbbf24" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
+
+  'dental floss': () => (
+    <VocabSvgCanvas bg="#eef8fb">
+      <GroundShadow cx={106} cy={162} rx={42} ry={7} />
+
+      {/* Compact mint-teal dental floss dispenser case */}
+      {/* Open hinged flip lid */}
+      <path d="M 74 70 L 66 40 C 64 32 118 26 124 38 L 130 70 Z" fill="#99f6e4" {...ST} />
+      {/* Dispenser body */}
+      <rect x="72" y="68" width="68" height="86" rx="18" fill="#14b8a6" {...ST} />
+      {/* Clear circular spool window */}
+      <circle cx="106" cy="112" r="22" fill="#f0fdfa" {...ST} />
+      <circle cx="106" cy="112" r="15" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
+      <circle cx="106" cy="112" r="6" fill="#0d9488" />
+      {/* Metal cutter tab */}
+      <rect x="118" y="62" width="10" height="8" rx="2" fill="#cbd5e1" {...ST_THIN} />
+
+      {/* Clean white molar tooth silhouette on right */}
+      <path
+        d="M 184 94 C 184 76 204 76 212 84 C 220 76 240 76 240 94 C 240 112 234 138 226 138 C 220 138 218 120 212 120 C 206 120 204 138 198 138 C 190 138 184 112 184 94 Z"
+        fill="#ffffff"
+        {...ST}
+      />
+
+      {/* Taut white floss strand pulled from cutter to tooth */}
+      <path
+        d="M 123 62 C 148 38 176 52 212 84 C 224 94 246 92 256 82"
+        fill="none"
+        stroke="#ffffff"
+        strokeWidth="3.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 123 62 C 148 38 176 52 212 84 C 224 94 246 92 256 82"
+        fill="none"
+        stroke="#0284c7"
+        strokeWidth="1.6"
+        strokeDasharray="6 3"
+        strokeLinecap="round"
+      />
+      <StarFourPoint cx={242} cy={66} r={7.5} fill="#38bdf8" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 
   'deodorant': () => (
     <VocabSvgCanvas bg="#eef8fb">
@@ -1402,7 +1750,42 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'shampoo': () => <KitchenHair foam />,
+  'shampoo': () => (
+    <VocabSvgCanvas bg="#f0f9ff">
+      <GroundShadow cx={102} cy={164} rx={36} ry={7} />
+
+      {/* Left: Upright sky-blue pump shampoo bottle */}
+      <path d="M 102 56 L 102 36 L 124 36 L 128 42" fill="none" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 102 56 L 102 36 L 124 36 L 128 42" fill="none" stroke="#ffffff" strokeWidth="4.8" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="92" y="52" width="20" height="10" rx="3" fill="#e2e8f0" {...ST} />
+      <path
+        d="M 74 78 C 74 64 86 62 102 62 C 118 62 130 64 130 78 L 130 152 C 130 158 74 158 74 152 Z"
+        fill="#38bdf8"
+        {...ST}
+      />
+      {/* Bubble motif on front label */}
+      <rect x="84" y="88" width="36" height="44" rx="8" fill="#ffffff" {...ST_THIN} />
+      <circle cx="99" cy="108" r="7" fill="#bae6fd" stroke="#0284c7" strokeWidth="1.5" />
+      <circle cx="109" cy="116" r="4.5" fill="#bae6fd" stroke="#0284c7" strokeWidth="1.5" />
+
+      {/* Right: Stylized head crown topped with rich frothy shampoo lather bubbles */}
+      <path d="M 164 156 C 164 122 180 106 204 106 C 228 106 244 122 244 156 Z" fill="#fbd3b4" {...ST} />
+      <path d="M 166 132 C 166 106 184 96 204 96 C 224 96 242 106 242 132" fill="#78350f" {...ST} />
+
+      <g className="vv-box vv-anim-float">
+        <circle cx="182" cy="96" r="14" fill="#ffffff" {...ST} />
+        <circle cx="204" cy="86" r="18" fill="#ffffff" {...ST} />
+        <circle cx="226" cy="96" r="14" fill="#ffffff" {...ST} />
+        <circle cx="194" cy="102" r="12" fill="#ffffff" />
+        <circle cx="214" cy="102" r="12" fill="#ffffff" />
+      </g>
+      <g className="vv-box vv-anim-float-delay">
+        <circle cx="176" cy="64" r="6.5" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.6" />
+        <circle cx="234" cy="66" r="8" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.6" />
+        <circle cx="212" cy="54" r="5" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.6" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'shaving foam': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1455,8 +1838,8 @@ export const LESSON_VECTORS = {
       <path d="M 98 96 C 98 96 90 108 98 116 C 106 108 98 96 98 96 Z" fill="#14b8a6" />
 
       {/* Ruffled coral-pink mesh shower loofah pouf + cord loop */}
-      <path d="M 224 94 C 244 76 254 96 234 108" fill="none" stroke="#ffffff" strokeWidth="3" />
-      <path d="M 224 94 C 244 76 254 96 234 108" fill="none" {...ST_THIN} />
+      <path d="M 224 94 C 244 76 254 96 234 108" fill="none" stroke="#1e2f47" strokeWidth="6" strokeLinecap="round" />
+      <path d="M 224 94 C 244 76 254 96 234 108" fill="none" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" />
       <g className="vv-box vv-anim-float">
         {[0, 45, 90, 135].map((deg) => (
           <ellipse
@@ -1630,9 +2013,84 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'toothbrush': () => <KitchenBrush />,
+  'toothbrush': () => (
+    <VocabSvgCanvas bg="#f0f9ff">
+      <GroundShadow cx={152} cy={158} rx={94} ry={7} />
 
-  'toothpaste': () => <KitchenBrush paste />,
+      {/* Solo close-up of ergonomic toothbrush & dense multi-height bristles */}
+      <g transform="rotate(-16 152 102)">
+        {/* Multi-level blue & white nylon bristle rows */}
+        <path
+          d="M 48 92 L 54 72 L 60 92 L 66 70 L 72 92 L 78 72 L 84 92 L 90 70 L 96 92 L 102 72 L 108 92 Z"
+          fill="#38bdf8"
+          {...ST_THIN}
+        />
+        <rect x="52" y="76" width="52" height="16" rx="2" fill="#ffffff" opacity="0.6" />
+        <path
+          d="M 48 92 L 54 72 L 60 92 L 66 70 L 72 92 L 78 72 L 84 92 L 90 70 L 96 92 L 102 72 L 108 92"
+          fill="none"
+          {...ST_THIN}
+        />
+
+        {/* Contoured white & cobalt-blue non-slip handle */}
+        <path
+          d="M 44 92 L 112 92 L 136 98 L 254 94 C 266 94 266 110 254 110 L 134 108 L 110 102 L 44 102 C 38 102 38 92 44 92 Z"
+          fill="#ffffff"
+          {...ST}
+        />
+        <path
+          d="M 144 98 L 250 96 C 258 96 258 108 250 108 L 144 106 Z"
+          fill="#2563eb"
+        />
+        <ellipse cx="132" cy="103" rx="7" ry="3" fill="#38bdf8" />
+      </g>
+
+      <StarFourPoint cx={82} cy={68} r={8} fill="#38bdf8" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
+
+  'toothpaste': () => (
+    <VocabSvgCanvas bg="#eef8fb">
+      <GroundShadow cx={148} cy={156} rx={92} ry={8} />
+
+      {/* Crimped-end squeeze tube angled slightly */}
+      <g transform="rotate(8 124 96)">
+        {/* Crimped tail seam */}
+        <rect x="42" y="64" width="10" height="56" rx="2" fill="#cbd5e1" {...ST} />
+        {[72, 82, 92, 102, 112].map((ty) => (
+          <line key={ty} x1="44" y1={ty} x2="50" y2={ty} stroke="#64748b" strokeWidth="1.6" />
+        ))}
+        {/* Tapered white tube body with aqua-mint wave graphics */}
+        <polygon points="52,66 178,78 178,106 52,118" fill="#ffffff" {...ST} />
+        <path d="M 66 86 Q 116 74 166 88 L 166 100 Q 116 88 66 100 Z" fill="#14b8a6" />
+        <path d="M 66 98 Q 116 86 166 98 L 166 104 L 66 108 Z" fill="#38bdf8" />
+        <polygon points="52,66 178,78 178,106 52,118" fill="none" {...ST} />
+
+        {/* Threaded nozzle neck */}
+        <polygon points="178,80 192,85 192,99 178,104" fill="#e2e8f0" {...ST} />
+        <rect x="192" y="86" width="10" height="12" rx="2" fill="#f8fafc" {...ST_THIN} />
+      </g>
+
+      {/* Glossy S-curved striped mint toothpaste dollop emerging */}
+      <g className="vv-box vv-anim-float">
+        <path
+          d="M 200 104 C 216 104 220 86 238 88 C 254 90 258 108 242 114 C 228 118 214 114 200 112 Z"
+          fill="#ffffff"
+          {...ST}
+        />
+        <path d="M 204 108 C 218 108 224 94 242 98" fill="none" stroke="#14b8a6" strokeWidth="4" strokeLinecap="round" />
+        <path d="M 208 111 C 222 111 228 101 244 104" fill="none" stroke="#38bdf8" strokeWidth="3" strokeLinecap="round" />
+      </g>
+
+      {/* Unscrewed ribbed white cap resting below */}
+      <rect x="208" y="130" width="26" height="18" rx="4" fill="#ffffff" {...ST} />
+      <line x1="215" y1="132" x2="215" y2="146" stroke="#94a3b8" strokeWidth="1.5" />
+      <line x1="221" y1="132" x2="221" y2="146" stroke="#94a3b8" strokeWidth="1.5" />
+      <line x1="227" y1="132" x2="227" y2="146" stroke="#94a3b8" strokeWidth="1.5" />
+
+      <StarFourPoint cx={254} cy={76} r={7.5} fill="#2dd4bf" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 }
 
 export default LESSON_VECTORS

@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Television66Context,television66Terms} from './Television66Context'
-import {television66Motion} from './television66Motion'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -2256,7 +2253,7 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#fdf4ff">
       {/* Studio stage curtains, overhead spotlight & charismatic welcoming host */}
       <rect x="20" y="16" width="264" height="160" rx="16" fill="#1e1b4b" stroke="#1e2f47" strokeWidth="2.4" />
-      <polygon points="152,18 92,174 212,174" fill="#fef08a" opacity="0.22" className="vv-pivot vv-anim-rays" style={{ transformOrigin: '152px 18px' }} />
+      <polygon points="114,18 190,18 226,174 78,174" fill="#fef08a" opacity="0.22" className="vv-pivot vv-anim-rays" style={{ transformOrigin: '152px 18px' }} />
 
       {/* Velvet stage curtains */}
       <path d="M 22 18 L 76 18 Q 62 96 48 174 L 22 174 Z" fill="#be123c" stroke="#1e2f47" strokeWidth="2" />
@@ -2280,12 +2277,15 @@ export const LESSON_VECTORS = {
       <path d="M 145 74 Q 152 80 159 74" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
 
       {/* Left arm holding handheld mic */}
+      <path d="M 130 94 L 118 104 L 132 100" fill="none" stroke="#0f172a" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M 130 94 L 118 104 L 132 100" fill="none" stroke="#2563eb" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
       <line x1="135" y1="98" x2="139" y2="86" stroke="#334155" strokeWidth="3.5" strokeLinecap="round" />
       <circle cx="140" cy="83" r="4.5" fill="#94a3b8" stroke="#1e2f47" strokeWidth="1.6" />
+      <circle cx="134" cy="99" r="4.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.7" />
 
       {/* Right arm extended wide in welcoming stage gesture */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '174px 92px' }}>
+        <line x1="174" y1="92" x2="206" y2="76" stroke="#0f172a" strokeWidth="11" strokeLinecap="round" />
         <line x1="174" y1="92" x2="206" y2="76" stroke="#2563eb" strokeWidth="7" strokeLinecap="round" />
         <circle cx="209" cy="74" r="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
       </g>
@@ -2307,10 +2307,12 @@ export const LESSON_VECTORS = {
       <path d="M 80 80 Q 96 62 112 80" fill="#1e293b" />
       <circle cx="102" cy="83" r="2" fill="#1e2f47" />
       <path d="M 72 162 Q 76 106 96 106 Q 116 106 120 162 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
-      <line x1="114" y1="120" x2="144" y2="108" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
+      <line x1="112" y1="121" x2="144" y2="108" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <line x1="112" y1="121" x2="144" y2="108" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" />
       {/* Microphone extended toward interviewee */}
       <line x1="146" y1="108" x2="158" y2="94" stroke="#334155" strokeWidth="4" strokeLinecap="round" />
       <circle cx="161" cy="90" r="6" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.8" />
+      <circle cx="145" cy="108" r="5.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
 
       {/* Interviewee on right responding */}
       <circle cx="208" cy="84" r="16" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.2" />
@@ -2554,8 +2556,12 @@ export const LESSON_VECTORS = {
       <rect x="255" y="96" width="20" height="38" rx="9" fill="#2563eb" stroke="#fde047" strokeWidth="2.2" />
       <polyline points="260,108 265,102 270,108" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
       <polyline points="260,122 265,128 270,122" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Pressing thumb */}
-      <ellipse cx="278" cy="108" rx="11" ry="7" transform="rotate(-25 278 108)" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Connected sleeve & thumb pressing Channel Up button */}
+      <circle cx="265" cy="106" r="11" fill="none" stroke="#fde047" strokeWidth="2" className="vv-box vv-anim-pulse-ring" />
+      <path d="M 310 132 L 282 114" stroke="#1e2f47" strokeWidth="19" strokeLinecap="round" />
+      <path d="M 310 132 L 282 114" stroke="#2563eb" strokeWidth="14.5" strokeLinecap="round" />
+      <path d="M 284 114 Q 274 108 268 106" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 284 114 Q 274 108 268 106" fill="none" stroke="#fbd3b4" strokeWidth="8.5" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -2607,7 +2613,12 @@ export const LESSON_VECTORS = {
       <circle cx="264" cy="92" r="9" fill="#ef4444" stroke="#fecaca" strokeWidth="2.2" />
       <path d="M 260 89 A 5 5 0 1 0 268 89" fill="none" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
       <line x1="264" y1="86" x2="264" y2="92" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="278" cy="98" rx="10" ry="6.5" transform="rotate(-22 278 98)" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Connected sleeve & thumb pressing red OFF button */}
+      <circle cx="264" cy="92" r="12" fill="none" stroke="#ef4444" strokeWidth="2" className="vv-box vv-anim-pulse-ring" />
+      <path d="M 310 124 L 282 103" stroke="#1e2f47" strokeWidth="19" strokeLinecap="round" />
+      <path d="M 310 124 L 282 103" stroke="#3b82f6" strokeWidth="14.5" strokeLinecap="round" />
+      <path d="M 284 103 Q 275 97 268 94" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 284 103 Q 275 97 268 94" fill="none" stroke="#fbd3b4" strokeWidth="8.2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -2646,7 +2657,12 @@ export const LESSON_VECTORS = {
       <circle cx="264" cy="92" r="9" fill="#22c55e" stroke="#bbf7d0" strokeWidth="2.2" />
       <path d="M 260 89 A 5 5 0 1 0 268 89" fill="none" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
       <line x1="264" y1="86" x2="264" y2="92" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="278" cy="98" rx="10" ry="6.5" transform="rotate(-22 278 98)" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Connected sleeve & thumb pressing green ON button */}
+      <circle cx="264" cy="92" r="12" fill="none" stroke="#22c55e" strokeWidth="2" className="vv-box vv-anim-pulse-ring" />
+      <path d="M 310 124 L 282 103" stroke="#1e2f47" strokeWidth="19" strokeLinecap="round" />
+      <path d="M 310 124 L 282 103" stroke="#3b82f6" strokeWidth="14.5" strokeLinecap="round" />
+      <path d="M 284 103 Q 275 97 268 94" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 284 103 Q 275 97 268 94" fill="none" stroke="#fbd3b4" strokeWidth="8.2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -2689,12 +2705,14 @@ export const LESSON_VECTORS = {
       <rect x="254" y="88" width="20" height="42" rx="10" fill="#22c55e" stroke="#fde047" strokeWidth="2.2" />
       <text x="264" y="104" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="900">+</text>
       <text x="264" y="123" textAnchor="middle" fill="#dcfce7" fontSize="14" fontWeight="900">-</text>
-      <ellipse cx="278" cy="98" rx="10" ry="6.5" transform="rotate(-22 278 98)" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Connected sleeve & thumb pressing Volume + button */}
+      <circle cx="264" cy="98" r="11" fill="none" stroke="#22c55e" strokeWidth="2" className="vv-box vv-anim-pulse-ring" />
+      <path d="M 310 128 L 282 107" stroke="#1e2f47" strokeWidth="19" strokeLinecap="round" />
+      <path d="M 310 128 L 282 107" stroke="#2563eb" strokeWidth="14.5" strokeLinecap="round" />
+      <path d="M 284 107 Q 275 101 268 99" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 284 107 Q 275 101 268 99" fill="none" stroke="#fbd3b4" strokeWidth="8.2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of television66Terms) LESSON_VECTORS[term]=()=> <Television66Context term={term}/>
-for (const [term,scene] of Object.entries(television66Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

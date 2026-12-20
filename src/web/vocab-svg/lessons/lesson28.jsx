@@ -1,5 +1,4 @@
 import React from 'react'
-import Food28Context, {food28IllustratedTerms} from './Food28Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -771,46 +770,48 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#eef7fc">
       <GroundShadow cx={152} cy={164} rx={94} ry={9} />
 
-      <g transform="rotate(-28 152 98)" stroke={INK} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        {/* Long sweeping antennae */}
-        <path d="M 160 44 C 184 18 228 24 252 54" fill="none" stroke="#dc2626" strokeWidth="2" />
-        <path d="M 144 44 C 120 18 76 24 52 54" fill="none" stroke="#dc2626" strokeWidth="2" />
+      <g className="vv-box vv-anim-float">
+        <g transform="rotate(-28 152 98)" stroke={INK} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          {/* Long sweeping antennae */}
+          <path d="M 160 44 C 184 18 228 24 252 54" fill="none" stroke="#dc2626" strokeWidth="2" />
+          <path d="M 144 44 C 120 18 76 24 52 54" fill="none" stroke="#dc2626" strokeWidth="2" />
 
-        {/* Walking legs */}
-        {[1, -1].map((d) => (
-          <g key={d} transform={d === -1 ? 'translate(304 0) scale(-1 1)' : undefined}>
-            <path d="M 136 78 L 112 72 L 104 82 M 136 90 L 110 88 L 102 98 M 138 102 L 114 104 L 108 114 M 140 114 L 120 118 L 114 128" fill="none" />
-          </g>
-        ))}
+          {/* Walking legs */}
+          {[1, -1].map((d) => (
+            <g key={d} transform={d === -1 ? 'translate(304 0) scale(-1 1)' : undefined}>
+              <path d="M 136 78 L 112 72 L 104 82 M 136 90 L 110 88 L 102 98 M 138 102 L 114 104 L 108 114 M 140 114 L 120 118 L 114 128" fill="none" />
+            </g>
+          ))}
 
-        {/* Huge heavy front claws */}
-        <path d="M 138 66 C 116 58 108 42 114 28 M 166 66 C 188 58 196 42 190 28" fill="none" stroke={INK} strokeWidth="11.2" />
-        <path d="M 138 66 C 116 58 108 42 114 28" fill="none" stroke="#dc2626" strokeWidth="6.8" />
-        <path
-          d="M 114 34 C 96 28 98 4 118 6 L 120 22 L 128 10 C 136 18 130 36 114 34 Z"
-          fill="#dc2626"
-        />
-        <path d="M 166 66 C 188 58 196 42 190 28" fill="none" stroke="#dc2626" strokeWidth="6.8" />
-        <path
-          d="M 190 34 C 208 28 206 4 186 6 L 184 22 L 176 10 C 168 18 174 36 190 34 Z"
-          fill="#dc2626"
-        />
+          {/* Huge heavy front claws */}
+          <path d="M 138 66 C 116 58 108 42 114 28 M 166 66 C 188 58 196 42 190 28" fill="none" stroke={INK} strokeWidth="11.2" />
+          <path d="M 138 66 C 116 58 108 42 114 28" fill="none" stroke="#dc2626" strokeWidth="6.8" />
+          <path
+            d="M 114 34 C 96 28 98 4 118 6 L 120 22 L 128 10 C 136 18 130 36 114 34 Z"
+            fill="#dc2626"
+          />
+          <path d="M 166 66 C 188 58 196 42 190 28" fill="none" stroke="#dc2626" strokeWidth="6.8" />
+          <path
+            d="M 190 34 C 208 28 206 4 186 6 L 184 22 L 176 10 C 168 18 174 36 190 34 Z"
+            fill="#dc2626"
+          />
 
-        {/* Fan tail (5 lobes) */}
-        <ellipse cx="136" cy="158" rx="8" ry="13" transform="rotate(24 136 158)" fill="#b91c1c" />
-        <ellipse cx="168" cy="158" rx="8" ry="13" transform="rotate(-24 168 158)" fill="#b91c1c" />
-        <ellipse cx="144" cy="162" rx="8" ry="14" transform="rotate(10 144 162)" fill="#dc2626" />
-        <ellipse cx="160" cy="162" rx="8" ry="14" transform="rotate(-10 160 162)" fill="#dc2626" />
-        <ellipse cx="152" cy="164" rx="8" ry="14" fill="#ef4444" />
+          {/* Fan tail (5 lobes) */}
+          <ellipse cx="136" cy="158" rx="8" ry="13" transform="rotate(24 136 158)" fill="#b91c1c" />
+          <ellipse cx="168" cy="158" rx="8" ry="13" transform="rotate(-24 168 158)" fill="#b91c1c" />
+          <ellipse cx="144" cy="162" rx="8" ry="14" transform="rotate(10 144 162)" fill="#dc2626" />
+          <ellipse cx="160" cy="162" rx="8" ry="14" transform="rotate(-10 160 162)" fill="#dc2626" />
+          <ellipse cx="152" cy="164" rx="8" ry="14" fill="#ef4444" />
 
-        {/* Segmented abdomen & carapace */}
-        <rect x="140" y="134" width="24" height="14" rx="6" fill="#dc2626" />
-        <rect x="138" y="121" width="28" height="15" rx="7" fill="#ef4444" />
-        <rect x="136" y="107" width="32" height="16" rx="8" fill="#dc2626" />
-        <rect x="135" y="93" width="34" height="16" rx="8" fill="#ef4444" />
-        <path d="M 134 94 C 132 66 142 46 152 38 C 162 46 172 66 170 94 Z" fill="#dc2626" />
-        <circle cx="145" cy="48" r="2.6" fill={INK} />
-        <circle cx="159" cy="48" r="2.6" fill={INK} />
+          {/* Segmented abdomen & carapace */}
+          <rect x="140" y="134" width="24" height="14" rx="6" fill="#dc2626" />
+          <rect x="138" y="121" width="28" height="15" rx="7" fill="#ef4444" />
+          <rect x="136" y="107" width="32" height="16" rx="8" fill="#dc2626" />
+          <rect x="135" y="93" width="34" height="16" rx="8" fill="#ef4444" />
+          <path d="M 134 94 C 132 66 142 46 152 38 C 162 46 172 66 170 94 Z" fill="#dc2626" />
+          <circle cx="145" cy="48" r="2.6" fill={INK} />
+          <circle cx="159" cy="48" r="2.6" fill={INK} />
+        </g>
       </g>
     </VocabSvgCanvas>
   ),
@@ -2276,7 +2277,6 @@ export const LESSON_VECTORS = {
       <line x1="186" y1="64" x2="268" y2="46" stroke="#b45309" strokeWidth="3.5" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(food28IllustratedTerms.map(kind => [kind, () => <Food28Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

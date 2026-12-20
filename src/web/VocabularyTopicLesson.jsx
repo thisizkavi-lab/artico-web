@@ -1,5 +1,6 @@
-import { lazy, useMemo, useState } from 'react'
+import { lazy, useEffect, useMemo, useState } from 'react'
 import Glyph from './Glyph'
+import { stopSpeech } from './social-fluency/lib/speech'
 import organized from './vocabularyOrganized.json'
 import { useLanguage } from './Language'
 import { UI_STRINGS } from './social-fluency/lib/i18n'
@@ -16,8 +17,14 @@ import { vocabularyStudyPlan } from './vocabularyStudyInventory'
 import { vocabularyEditorialNote, vocabularyStudyGloss, vocabularyStudyGroupTitle } from './vocabularyStudyLocale'
 import { timeStudyDuration, timeStudyNote, timeStudySceneNote } from './vocabularyTimeSupport'
 import { vocabularyOpinionNote } from './vocabularyOpinionSupport'
-import { vocabularyStudyAction, vocabularyStudyActionGloss, vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
-import { vocabularySpokenUsage } from './vocabularySpokenUsage'
+import { vocabularyStudyNote, vocabularyStudyObject, vocabularyStudyObjectCovers } from './vocabularyStudyGrouping'
+import {
+  getCachedLessonSpokenUsage,
+  hasLessonSpokenUsage,
+  loadLessonSpokenUsage,
+  resolveSpokenUsageEntry,
+  usageAudioKey,
+} from './vocabularySpokenUsage'
 import './vocabulary-topic.css'
 import './vocabulary-study-cards.css'
 
@@ -25,8 +32,6 @@ const lessons = new Map(organized.lessons.map(lesson => [lesson.sourceLesson, le
 const VocabularySharingStudy = lazy(() => import('./VocabularySharingStudy'))
 const VocabularyHouseStudy = lazy(() => import('./VocabularyHouseStudy'))
 const VocabularyNeighborhoodStudy = lazy(() => import('./VocabularyNeighborhoodStudy'))
-const VocabularyChoreArtwork = lazy(() => import('./VocabularyChoreScene').then(module=>({default:module.VocabularyChoreArtwork})))
-const VocabularyActionCardArt = lazy(() => import('./VocabularyActionExample').then(module=>({default:module.VocabularyActionCardArt})))
 const VocabularyFamilyStudy = lazy(() => import('./VocabularyFamilyStudy'))
 const VocabularyBodyStudy = lazy(() => import('./VocabularyBodyStudy'))
 
@@ -67,6 +72,19 @@ function StudyAudio({term,topic,lang,...props}) {
   const fallback=(original?.topic!==topic && original?.topic) || vocabularyReviewAudioTopic(topic,term) || (prior<topic ? prior : undefined)
   return <RecordedVocabularyButton text={original?.key||term} topic={topic} fallbackTopic={fallback} japanese={lang==='ja'}
     labels={{play:ui.hearWordLabel,pause:ui.stopAudio,pending:ui.audioUnavailable,failed:ui.audioUnavailable}}
+    {...props}/>
+}
+
+function SentenceAudio({term,spokenText,topic,lang,...props}) {
+  const ui=UI_STRINGS[lang] || UI_STRINGS.en
+  const original=vocabularyReviewedAudio(term,topic)
+  return <RecordedVocabularyButton
+    text={spokenText}
+    clipKey={usageAudioKey(term)}
+    fallbackKey={original?.key||term}
+    topic={topic}
+    japanese={lang==='ja'}
+    labels={{play:ui.hearSentenceLabel||ui.hearWordLabel,pause:ui.stopAudio,pending:ui.audioUnavailable,failed:ui.audioUnavailable}}
     {...props}/>
 }
 
@@ -161,7 +179,6 @@ function TimeSpansTable({ items, lang }) {
 }
 
 function Visual({visual, practice, japanese, still}) {
-  if (visual?.type === 'chore-action') return <VocabularyChoreArtwork term={visual.term} />
   if (visual?.type === 'color-swatch') return <VocabularyColorSwatch color={visual.color} variant={visual.variant} />
   if (visual?.type === 'body-motion') return <VocabularyBodyMotion term={visual.term} practice={practice} japanese={japanese} still={still} />
   if (visual?.type === 'vector-svg') return <VocabVectorArt lesson={visual.lesson} term={visual.term} still={still} />
@@ -214,26 +231,24 @@ function SpokenHighlight({ sentence, highlight }) {
   )
 }
 
-function VocabCard({ entry, topic, lang, override }) {
+function VocabCard({ entry, topic, lang, override, usageTable }) {
   const [term,sourceNote]=entry
   const [flipped,setFlipped]=useState(false)
   const localizedNote=(topic===3 ? timeStudySceneNote(term,lang) || timeStudyNote(term,lang) : topic===6 ? vocabularyOpinionNote(term,lang) : null) || vocabularyEditorialNote(term,topic,lang)
   const note=localizedNote || (lang==='en' ? vocabularyStudyNote(sourceNote) : null)
-  const action=vocabularyStudyAction(topic,term)
-  const visual=action?null:vocabularyVisual(term,topic)
-  const hasArt=action||visual
+  const visual=vocabularyVisual(term,topic)
+  const hasArt=visual
   const ja=lang==='ja'
-  const actionGloss=action?vocabularyStudyActionGloss(term,lang):null
-  const usage=vocabularySpokenUsage(topic,term)
+  const resolvedUsage=resolveSpokenUsageEntry(usageTable,term)
+  const usage=resolvedUsage?.entry??null
+  const usageKey=resolvedUsage?.key??term
 
   if (!usage) {
     return <article className={'vlt-card vsc-card '+(hasArt?'vlt-image-card':'vlt-text-card')} data-study-term={term}>
-      {action ? <VocabularyActionCardArt term={term} topic={topic}/>
-        : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
+      {visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
       <div className="vlt-card-copy">
         <strong className="vlt-term" lang="en">{term}</strong>
-        {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
-          : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
+        <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>
         {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
       </div>
       <StudyAudio term={term} topic={topic} lang={lang}/>
@@ -244,12 +259,14 @@ function VocabCard({ entry, topic, lang, override }) {
   const translation = lang !== 'en' ? usage[lang] : null
   const handleToggle = (event) => {
     if (event.target instanceof Element && event.target.closest('button, a')) return
+    stopSpeech()
     setFlipped((value) => !value)
   }
   const handleKeyDown = (event) => {
     if (event.target !== event.currentTarget) return
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault()
+      stopSpeech()
       setFlipped((value) => !value)
     }
   }
@@ -266,12 +283,10 @@ function VocabCard({ entry, topic, lang, override }) {
   >
     <div className="vsc-flip-inner">
       <div className="vsc-face vsc-face-front" aria-hidden={flipped || undefined}>
-        {action ? <VocabularyActionCardArt term={term} topic={topic}/>
-          : visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
+        {visual && <span className="vlt-visual"><Visual visual={visual} japanese={ja}/></span>}
         <div className="vlt-card-copy">
           <strong className="vlt-term" lang="en">{term}</strong>
-          {actionGloss?<span className="vlt-meaning" lang={lang}>{actionGloss}</span>
-            : <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>}
+          <Gloss term={term} topic={topic} lang={lang} override={override} element="span"/>
           {note && <span className="vlt-source-note" lang={localizedNote?lang:'en'}>{note}</span>}
         </div>
         <span className="vsc-flip-hint" aria-hidden="true"><FlipGlyph /></span>
@@ -291,7 +306,7 @@ function VocabCard({ entry, topic, lang, override }) {
         <div className="vsc-back-foot">
           {usage.cue && <span className="vsc-spoken-cue" lang="en">{usage.cue}</span>}
         </div>
-        <StudyAudio term={term} topic={topic} lang={lang}/>
+        <SentenceAudio term={usageKey} spokenText={usage.spoken} topic={topic} lang={lang}/>
       </div>
     </div>
   </article>
@@ -301,6 +316,23 @@ export default function VocabularyTopicLesson({ topic, japanese }) {
   const {activeLanguage:lang}=useLanguage()
   const number=topic.sourceLesson
   const lesson=lessons.get(number)
+  const [usageTable,setUsageTable]=useState(()=>getCachedLessonSpokenUsage(number))
+  useEffect(()=>{
+    let cancelled=false
+    if (!hasLessonSpokenUsage(number)) {
+      setUsageTable(null)
+      return undefined
+    }
+    const cached=getCachedLessonSpokenUsage(number)
+    if (cached) {
+      setUsageTable(cached)
+      return undefined
+    }
+    loadLessonSpokenUsage(number).then((table)=>{
+      if (!cancelled) setUsageTable(table)
+    })
+    return ()=>{cancelled=true}
+  },[number])
   const groups=useMemo(()=>(lesson?.groups || []).map((group,index)=>
     number===5 && index===0
       ? {...group,items:group.items.filter(([term])=>term!=='colors')}
@@ -334,7 +366,7 @@ export default function VocabularyTopicLesson({ topic, japanese }) {
               ? <div data-study-object={object}><VocabularyNeighborhoodStudy japanese={japanese}/></div>
               : null}
         {!!cards.length&&<div className="vlt-grid vsc-grid">
-          {cards.map((entry,at)=><VocabCard key={entry[0]+':'+at} entry={entry} topic={number} lang={lang} override={override}/>)}
+          {cards.map((entry,at)=><VocabCard key={entry[0]+':'+at} entry={entry} topic={number} lang={lang} override={override} usageTable={usageTable}/>)}
         </div>}
       </section>
     })}

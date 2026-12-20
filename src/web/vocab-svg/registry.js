@@ -43,6 +43,12 @@ export function resolveRendererFromModule(mod, term) {
   for (const [k, fn] of Object.entries(map)) {
     if (normalizeVocabTerm(k) === norm) return fn
   }
+  const termParts = norm.split(/\s*\/\s*/).filter(Boolean)
+  for (const [k, fn] of Object.entries(map)) {
+    const keyParts = normalizeVocabTerm(k).split(/\s*\/\s*/).filter(Boolean)
+    if (keyParts.length > 1 && keyParts.includes(norm)) return fn
+    if (termParts.length > 1 && termParts.some((part) => keyParts.includes(part))) return fn
+  }
   return null
 }
 

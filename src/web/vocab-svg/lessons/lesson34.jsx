@@ -1,5 +1,4 @@
 import React from 'react'
-import Jobs34Context, {jobs34IllustratedTerms} from './Jobs34Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -183,8 +182,8 @@ export const LESSON_VECTORS = {
       />
       <path d="M 84 94 H 124 V 156 H 84 Z" fill="#fef3c7" {...ST} />
       <AvatarHead cx={104} cy={68} r={18} skin="#f3be96" hair="#5b3a29" hairStyle="bun" />
-      <path d="M 126 112 Q 144 122 152 120" stroke="#f3be96" strokeWidth="9" strokeLinecap="round" />
-      <path d="M 126 112 Q 144 122 152 120" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 126 112 Q 144 122 152 120" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" fill="none" />
+      <path d="M 126 112 Q 144 122 152 120" stroke="#f3be96" strokeWidth="8.8" strokeLinecap="round" fill="none" />
 
       {/* Stacking toy blocks in center */}
       <rect x="144" y="136" width="22" height="20" rx="4" fill="#3b82f6" {...ST} />
@@ -197,8 +196,11 @@ export const LESSON_VECTORS = {
       {/* Happy toddler on right */}
       <path d="M 196 156 L 200 124 Q 202 114 214 114 H 228 Q 240 114 242 124 L 246 156 Z" fill="#60a5fa" {...ST} />
       <AvatarHead cx={221} cy={95} r={14.5} skin="#fbd3b4" hair="#92400e" hairStyle="curly" neck={false} />
-      {/* Baby rattle */}
-      <line x1="194" y1="128" x2="184" y2="116" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
+      {/* Connected toddler arm & baby rattle */}
+      <path d="M 203 125 L 193 126" stroke="#1e2f47" strokeWidth="9.5" strokeLinecap="round" fill="none" />
+      <path d="M 203 125 L 193 126" stroke="#60a5fa" strokeWidth="5.2" strokeLinecap="round" fill="none" />
+      <line x1="193" y1="126" x2="184" y2="115" stroke="#1e2f47" strokeWidth="3" strokeLinecap="round" />
+      <circle cx="193" cy="126" r="4" fill="#fbd3b4" {...ST_THIN} />
       <circle cx="182" cy="113" r="6" fill="#f472b6" {...ST_THIN} />
 
       {/* Warm care heart */}
@@ -227,9 +229,10 @@ export const LESSON_VECTORS = {
       <polygon points="78,92 89,112 100,92" fill="#e0f2fe" {...ST_THIN} />
       <AvatarHead cx={89} cy={64} r={18} skin="#fbd3b4" hair="#1e293b" hairStyle="short" mask="#e0f2fe" />
       {/* Gloved hand holding angled dental mirror */}
-      <path d="M 122 118 L 146 104" stroke="#99f6e4" strokeWidth="9" strokeLinecap="round" />
-      <path d="M 122 118 L 146 104" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 122 118 L 146 104" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" fill="none" />
+      <path d="M 122 118 L 146 104" stroke="#38bdf8" strokeWidth="8.8" strokeLinecap="round" fill="none" />
       <line x1="146" y1="104" x2="176" y2="82" stroke="#64748b" strokeWidth="3.2" strokeLinecap="round" />
+      <circle cx="147" cy="103" r="5.5" fill="#99f6e4" {...ST_THIN} />
       <circle cx="182" cy="77" r="9" fill="#bae6fd" {...ST} />
       <line x1="178" y1="74" x2="185" y2="80" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" />
 
@@ -303,7 +306,7 @@ export const LESSON_VECTORS = {
       <MedCross cx={206} cy={44} r={4.5} fill="#ef4444" />
       <rect x="202" y="76" width="8" height="16" rx="3" fill="#ffffff" {...ST_THIN} />
       <circle cx="206" cy="81" r="2.3" fill="#0284c7" className="vv-anim-drip" />
-      <path d="M 206 92 C 206 122 184 128 168 118" fill="none" stroke="#38bdf8" strokeWidth="2.4" />
+      <path d="M 206 92 C 206 116 218 124 226 118" fill="none" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" />
 
       {/* Nurse in teal scrubs + classic white nurse cap with red cross */}
       <path d="M 60 164 L 68 102 Q 71 88 88 88 H 132 Q 149 88 152 102 L 160 164 Z" fill="#14b8a6" {...ST} />
@@ -313,8 +316,10 @@ export const LESSON_VECTORS = {
       <polygon points="90,46 130,46 125,31 95,31" fill="#ffffff" {...ST} />
       <MedCross cx={110} cy={38.5} r={5} fill="#ef4444" />
 
-      {/* Medicine tray with pill cup & syringe */}
+      {/* Medicine tray held cleanly by hands */}
       <rect x="114" y="122" width="64" height="8" rx="4" fill="#cbd5e1" {...ST} />
+      <circle cx="118" cy="126" r="5" fill="#fbd3b4" {...ST_THIN} />
+      <circle cx="174" cy="126" r="5" fill="#fbd3b4" {...ST_THIN} />
       <path d="M 126 122 L 129 108 H 143 L 146 122 Z" fill="#fde68a" {...ST_THIN} />
       <rect x="154" y="106" width="8" height="16" rx="2" fill="#e0f2fe" {...ST_THIN} />
       <line x1="158" y1="99" x2="158" y2="106" stroke="#1e2f47" strokeWidth="2" />
@@ -433,8 +438,8 @@ export const LESSON_VECTORS = {
       <path d="M 118 62 C 116 44 160 44 158 62 Z" fill="#14b8a6" {...ST} />
 
       {/* Raised sterile gloved hand holding precision scalpel */}
-      <path d="M 174 128 L 194 102" stroke="#ccfbf1" strokeWidth="10" strokeLinecap="round" />
-      <path d="M 174 128 L 194 102" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 174 128 L 194 102" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" fill="none" />
+      <path d="M 174 128 L 194 102" stroke="#0d9488" strokeWidth="9.8" strokeLinecap="round" fill="none" />
       <circle cx="196" cy="99" r="6" fill="#99f6e4" {...ST_THIN} />
       <line x1="196" y1="95" x2="208" y2="76" stroke="#64748b" strokeWidth="3.2" strokeLinecap="round" />
       <polygon points="208,76 215,65 212,79" fill="#e2e8f0" stroke="#1e2f47" strokeWidth="1.5" />
@@ -473,9 +478,10 @@ export const LESSON_VECTORS = {
       <rect x="186" y="120" width="8" height="14" rx="4" fill="#fbbf24" {...ST_THIN} />
       <rect x="212" y="120" width="8" height="14" rx="4" fill="#fbbf24" {...ST_THIN} />
       <circle cx="188" cy="94" r="15" fill="#fbbf24" {...ST} />
-      <ellipse cx="176" cy="96" rx="5" ry="11" transform="rotate(14 176 96)" fill="#b45309" {...ST_THIN} />
-      <circle cx="184" cy="91" r="2.2" fill="#1e2f47" />
-      <ellipse cx="177" cy="97" rx="3.2" ry="2.4" fill="#1e2f47" />
+      <ellipse cx="199" cy="97" rx="5.2" ry="11" transform="rotate(-14 199 97)" fill="#b45309" {...ST_THIN} />
+      <circle cx="183" cy="91" r="2.2" fill="#1e2f47" />
+      <ellipse cx="175" cy="96" rx="3.4" ry="2.5" fill="#1e2f47" />
+      <path d="M 177 101 Q 181 104 185 101" fill="none" stroke="#1e2f47" strokeWidth="1.6" strokeLinecap="round" />
       <g className="vv-box vv-anim-heartbeat">
         <MedCross cx={154} cy={78} r={7} fill="#ef4444" />
       </g>
@@ -514,8 +520,8 @@ export const LESSON_VECTORS = {
       <polygon points="84,44 94,44 92,56 89,59 86,56" fill="#fbbf24" stroke="#1e2f47" strokeWidth="1.4" />
 
       {/* Heavy fire hose & brass nozzle spraying water arc */}
-      <path d="M 32 158 Q 62 146 92 126 L 136 118" fill="none" stroke="#cbd5e1" strokeWidth="9" strokeLinecap="round" />
-      <path d="M 32 158 Q 62 146 92 126 L 136 118" fill="none" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 32 158 Q 62 146 92 126 L 136 118" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 32 158 Q 62 146 92 126 L 136 118" fill="none" stroke="#cbd5e1" strokeWidth="8.8" strokeLinecap="round" />
       <polygon points="136,113 152,115 152,121 136,123" fill="#eab308" {...ST_THIN} />
 
       {/* Animated water spray streams */}
@@ -546,7 +552,8 @@ export const LESSON_VECTORS = {
       <polygon points="155,78 160,78 163,98 157,98" fill="#ffffff" {...ST_THIN} />
       <AvatarHead cx={154} cy={52} r={18} skin="#f3be96" hair="#94a3b8" hairStyle="curly" glasses />
 
-      {/* Swinging wooden gavel & sound block */}
+      {/* Connected arm & swinging wooden gavel & sound block */}
+      <path d="M 178 96 L 190 112" stroke="#1e2f47" strokeWidth="12" strokeLinecap="round" fill="none" />
       <ellipse cx="228" cy="124" rx="16" ry="5" fill="#78350f" {...ST} />
       <g className="vv-pivot vv-anim-chop" style={{ transformOrigin: '190px 112px' }}>
         <line x1="188" y1="112" x2="224" y2="96" stroke="#92400e" strokeWidth="4.2" strokeLinecap="round" />
@@ -560,6 +567,7 @@ export const LESSON_VECTORS = {
           fill="#b45309"
           {...ST}
         />
+        <circle cx="191" cy="111" r="5.2" fill="#f3be96" {...ST_THIN} />
       </g>
       <path d="M 244 114 L 252 108 M 246 122 L 256 122" stroke="#f59e0b" strokeWidth="2.4" strokeLinecap="round" />
 
@@ -574,17 +582,16 @@ export const LESSON_VECTORS = {
   'lawyer': () => (
     <VocabSvgCanvas bg="#f4f8fd">
       <GroundShadow cx={152} cy={168} rx={104} ry={9} />
-      {/* Stack of thick bound law volumes & leather briefcase on right */}
-      <rect x="184" y="132" width="76" height="32" rx="6" fill="#78350f" {...ST} />
-      <path d="M 210 132 V 124 H 234 V 132" fill="none" {...ST} />
-      <rect x="217" y="143" width="10" height="8" rx="2" fill="#fbbf24" {...ST_THIN} />
+      {/* Thick burgundy law book resting solidly on leather briefcase */}
+      <rect x="184" y="128" width="76" height="36" rx="6" fill="#78350f" {...ST} />
+      <path d="M 210 128 V 121 H 234 V 128" fill="none" {...ST} />
+      <rect x="217" y="141" width="10" height="8" rx="2" fill="#fbbf24" {...ST_THIN} />
 
-      {/* Thick burgundy law book with gold band & legal contract scroll */}
-      <rect x="186" y="72" width="54" height="46" rx="5" fill="#991b1b" {...ST} />
-      <rect x="192" y="72" width="6" height="46" fill="#fbbf24" />
-      <circle cx="218" cy="95" r="10" fill="none" stroke="#fbbf24" strokeWidth="2" />
-      <line x1="218" y1="88" x2="218" y2="102" stroke="#fbbf24" strokeWidth="2" />
-      <line x1="211" y1="92" x2="225" y2="92" stroke="#fbbf24" strokeWidth="2" />
+      <rect x="195" y="76" width="54" height="45" rx="5" fill="#991b1b" {...ST} />
+      <rect x="201" y="76" width="6" height="45" fill="#fbbf24" />
+      <circle cx="227" cy="98" r="10" fill="none" stroke="#fbbf24" strokeWidth="2" />
+      <line x1="227" y1="91" x2="227" y2="105" stroke="#fbbf24" strokeWidth="2" />
+      <line x1="220" y1="95" x2="234" y2="95" stroke="#fbbf24" strokeWidth="2" />
 
       {/* Lawyer in sharp navy suit holding legal document */}
       <path d="M 52 164 L 60 98 Q 63 84 80 84 H 124 Q 141 84 144 98 L 152 164 Z" fill="#1e3a8a" {...ST} />
@@ -593,10 +600,11 @@ export const LESSON_VECTORS = {
       <circle cx="122" cy="102" r="3" fill="#fbbf24" />
       <AvatarHead cx={102} cy={56} r={18} skin="#fbd3b4" hair="#1e293b" hairStyle="short" />
 
-      {/* Rolled contract scroll with red wax seal */}
+      {/* Rolled contract scroll held cleanly */}
       <g className="vv-box vv-anim-float">
         <rect x="132" y="96" width="42" height="14" rx="7" transform="rotate(-18 153 103)" fill="#fef3c7" {...ST} />
         <circle cx="154" cy="104" r="5.5" fill="#ef4444" stroke="#991b1b" strokeWidth="1.5" />
+        <circle cx="139" cy="109" r="5" fill="#fbd3b4" {...ST_THIN} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -852,10 +860,16 @@ export const LESSON_VECTORS = {
       <path d="M 70 58 A 19 17 0 0 1 108 58 Z" fill="#fbbf24" {...ST} />
       <polygon points="89,44 85,52 90,52 87,58 94,50 89,50" fill="#ef4444" />
 
-      {/* Insulated pliers & electric lightning spark */}
-      <line x1="126" y1="124" x2="148" y2="116" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" />
-      <line x1="128" y1="132" x2="148" y2="120" stroke="#ef4444" strokeWidth="5" strokeLinecap="round" />
-      <polygon points="154,94 146,110 154,110 148,124 164,106 155,106" fill="#facc15" stroke="#ca8a04" strokeWidth="1.6" className="vv-box vv-anim-twinkle" />
+      {/* Insulated pliers with steel jaws & electric lightning spark */}
+      <polygon points="145,115 159,108 158,116 147,120" fill="#94a3b8" {...ST_THIN} />
+      <polygon points="147,120 160,122 157,128 145,123" fill="#cbd5e1" {...ST_THIN} />
+      <line x1="125" y1="124" x2="146" y2="117" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+      <line x1="125" y1="124" x2="146" y2="117" stroke="#ef4444" strokeWidth="4.4" strokeLinecap="round" />
+      <line x1="127" y1="132" x2="146" y2="122" stroke="#1e2f47" strokeWidth="7.8" strokeLinecap="round" />
+      <line x1="127" y1="132" x2="146" y2="122" stroke="#ef4444" strokeWidth="4.4" strokeLinecap="round" />
+      <circle cx="146" cy="119" r="3.2" fill="#475569" stroke="#1e2f47" strokeWidth="1.4" />
+      <circle cx="129" cy="127" r="5.5" fill="#fbd3b4" {...ST_THIN} />
+      <polygon points="156,92 148,108 156,108 150,122 166,104 157,104" fill="#facc15" stroke="#ca8a04" strokeWidth="1.6" className="vv-box vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
 
@@ -973,8 +987,8 @@ export const LESSON_VECTORS = {
       {/* Car front with propped-open hood on right */}
       <path d="M 158 114 H 268 V 150 H 152 L 158 114 Z" fill="#ef4444" {...ST} />
       {/* Open hood angled up */}
+      <line x1="256" y1="114" x2="168" y2="66" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
       <line x1="256" y1="114" x2="168" y2="66" stroke="#dc2626" strokeWidth="6" strokeLinecap="round" />
-      <line x1="256" y1="114" x2="168" y2="66" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
       <line x1="196" y1="114" x2="188" y2="78" stroke="#64748b" strokeWidth="2.4" />
       {/* Engine block + rising steam */}
       <rect x="176" y="98" width="44" height="16" rx="3" fill="#475569" {...ST_THIN} />
@@ -990,10 +1004,11 @@ export const LESSON_VECTORS = {
       <path d="M 85 56 H 110" stroke="#1e2f47" strokeWidth="3.2" strokeLinecap="round" />
 
       {/* Animated chrome wrench */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '132px 118px' }}>
-        <line x1="126" y1="122" x2="164" y2="96" stroke="#94a3b8" strokeWidth="6" strokeLinecap="round" />
-        <line x1="126" y1="122" x2="164" y2="96" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '128px 120px' }}>
+        <line x1="126" y1="122" x2="164" y2="96" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+        <line x1="126" y1="122" x2="164" y2="96" stroke="#94a3b8" strokeWidth="5.8" strokeLinecap="round" />
         <path d="M 162 88 A 9 9 0 1 1 170 102 L 164 96 Z" fill="#cbd5e1" {...ST_THIN} />
+        <circle cx="128" cy="121" r="5.5" fill="#dfa378" {...ST_THIN} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1005,16 +1020,16 @@ export const LESSON_VECTORS = {
       <path
         d="M 256 44 H 214 V 114 A 20 20 0 0 1 174 114 V 78 H 146"
         fill="none"
-        stroke="#0d9488"
-        strokeWidth="16"
+        stroke="#1e2f47"
+        strokeWidth="20.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
         d="M 256 44 H 214 V 114 A 20 20 0 0 1 174 114 V 78 H 146"
         fill="none"
-        stroke="#1e2f47"
-        strokeWidth="2.4"
+        stroke="#0d9488"
+        strokeWidth="15.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -1032,8 +1047,10 @@ export const LESSON_VECTORS = {
 
       {/* Heavy red pipe wrench on joint */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '174px 97px' }}>
-        <line x1="122" y1="120" x2="170" y2="98" stroke="#ef4444" strokeWidth="6.5" strokeLinecap="round" />
+        <line x1="122" y1="120" x2="170" y2="98" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+        <line x1="122" y1="120" x2="170" y2="98" stroke="#ef4444" strokeWidth="6.2" strokeLinecap="round" />
         <rect x="164" y="88" width="16" height="16" rx="3" fill="#dc2626" {...ST_THIN} />
+        <circle cx="124" cy="119" r="5.5" fill="#fbd3b4" {...ST_THIN} />
       </g>
 
       {/* Plunger standing at right */}
@@ -1060,15 +1077,20 @@ export const LESSON_VECTORS = {
       {/* Twin theatrical masks floating in upper right */}
       <g className="vv-box vv-anim-float">
         <path d="M 204 42 H 230 V 62 Q 217 76 204 62 Z" fill="#ffffff" {...ST_THIN} />
+        <circle cx="212" cy="52" r="1.8" fill="#1e2f47" />
+        <circle cx="222" cy="52" r="1.8" fill="#1e2f47" />
         <path d="M 211 58 Q 217 65 223 58" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
         <path d="M 224 52 H 250 V 72 Q 237 86 224 72 Z" fill="#fde68a" {...ST_THIN} />
+        <circle cx="232" cy="62" r="1.8" fill="#1e2f47" />
+        <circle cx="242" cy="62" r="1.8" fill="#1e2f47" />
         <path d="M 231 72 Q 237 65 243 72" fill="none" stroke="#1e2f47" strokeWidth="1.8" strokeLinecap="round" />
       </g>
 
       {/* Actor performing expressively in center spotlight + clapperboard on left */}
       <path d="M 122 158 L 130 100 Q 132 88 144 88 H 160 Q 172 88 174 100 L 182 158 Z" fill="#7c3aed" {...ST} />
       <path d="M 140 88 L 152 108 L 164 88" fill="#fef3c7" {...ST_THIN} />
-      <path d="M 172 98 L 202 74" stroke="#7c3aed" strokeWidth="9" strokeLinecap="round" />
+      <path d="M 172 98 L 202 74" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" fill="none" />
+      <path d="M 172 98 L 202 74" stroke="#7c3aed" strokeWidth="9" strokeLinecap="round" fill="none" />
       <circle cx="204" cy="72" r="5" fill="#fbd3b4" {...ST_THIN} />
       <AvatarHead cx={152} cy={62} r={17} skin="#fbd3b4" hair="#451a03" hairStyle="curly" />
       <StarFourPoint cx={98} cy={66} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
@@ -1388,6 +1410,7 @@ export const LESSON_VECTORS = {
 
       {/* Wiping arm with squeegee/cloth on glass */}
       <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '126px 106px' }}>
+        <line x1="126" y1="106" x2="174" y2="82" stroke="#1e2f47" strokeWidth="12.2" strokeLinecap="round" />
         <line x1="126" y1="106" x2="174" y2="82" stroke="#fde047" strokeWidth="8" strokeLinecap="round" />
         <rect x="166" y="70" width="18" height="22" rx="4" fill="#facc15" {...ST_THIN} />
       </g>
@@ -1441,15 +1464,25 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'flight attendant': () => (
+  'flight attendant': (uid) => (
     <VocabSvgCanvas bg="#eef4fb">
+      <defs>
+        <clipPath id={`${uid}-win1`}>
+          <rect x="171" y="36" width="26" height="38" rx="13" />
+        </clipPath>
+        <clipPath id={`${uid}-win2`}>
+          <rect x="227" y="36" width="26" height="38" rx="13" />
+        </clipPath>
+      </defs>
       <GroundShadow cx={152} cy={170} rx={114} ry={8} />
       {/* Airplane oval cabin windows showing sky & clouds */}
-      {[184, 240].map((wx) => (
+      {[184, 240].map((wx, idx) => (
         <g key={wx}>
           <rect x={wx - 18} y="30" width="36" height="50" rx="18" fill="#cbd5e1" {...ST} />
           <rect x={wx - 13} y="36" width="26" height="38" rx="13" fill="#38bdf8" />
-          <ellipse cx={wx} cy="58" rx="10" ry="5" fill="#ffffff" opacity="0.9" className="vv-anim-wave" />
+          <g clipPath={`url(#${uid}-win${idx + 1})`}>
+            <ellipse cx={wx} cy="58" rx="9" ry="4.8" fill="#ffffff" opacity="0.92" className="vv-anim-wave" />
+          </g>
         </g>
       ))}
 
@@ -1665,8 +1698,9 @@ export const LESSON_VECTORS = {
       <AvatarHead cx={93} cy={60} r={18} skin="#fbd3b4" hair="#334155" hairStyle="parted" />
 
       {/* Raised arm & floating silver platter with cloche dome + steam */}
-      <path d="M 128 112 L 164 98" stroke="#ffffff" strokeWidth="10" strokeLinecap="round" />
-      <path d="M 128 112 L 164 98" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 128 112 L 164 98" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" fill="none" />
+      <path d="M 128 112 L 164 98" stroke="#ffffff" strokeWidth="9.8" strokeLinecap="round" fill="none" />
+      <circle cx="166" cy="97" r="5.5" fill="#fbd3b4" {...ST_THIN} />
       <g className="vv-box vv-anim-float">
         <ellipse cx="168" cy="92" rx="32" ry="5" fill="#94a3b8" {...ST} />
         <path d="M 142 90 A 26 24 0 0 1 194 90 Z" fill="#e2e8f0" {...ST} />
@@ -1820,7 +1854,7 @@ export const LESSON_VECTORS = {
       <path d="M 226 46 Q 212 42 210 50 M 226 46 Q 238 40 242 48" fill="none" stroke="#16a34a" strokeWidth="3" strokeLinecap="round" />
 
       {/* Travel agent seated behind agency desk */}
-      <path d="M 52 142 L 60 94 Q 63 82 78 82 H 112 Q 127 82 130 94 L 138 142 Z" fill="#0284c7" {...ST} />
+      <path d="M 52 150 L 60 94 Q 63 82 78 82 H 112 Q 127 82 130 94 L 138 150 Z" fill="#0284c7" {...ST} />
       <polygon points="82,82 95,104 108,82" fill="#fef3c7" {...ST_THIN} />
       <AvatarHead cx={95} cy={54} r={17.5} skin="#f3be96" hair="#451a03" hairStyle="bob" />
 
@@ -2129,6 +2163,7 @@ export const LESSON_VECTORS = {
         r={44}
         hourAngle={150}
         minuteAngle={0}
+        animateMinute
         rimColor="#2563eb"
         sectorStart={0}
         sectorEnd={240}
@@ -2284,6 +2319,7 @@ export const LESSON_VECTORS = {
         r={44}
         hourAngle={90}
         minuteAngle={0}
+        animateMinute
         rimColor="#d97706"
         sectorStart={0}
         sectorEnd={90}
@@ -2357,8 +2393,10 @@ export const LESSON_VECTORS = {
       {[108, 126, 144].map((sx) => (
         <StarFourPoint key={sx} cx={sx} cy={152} r={7} fill="#fbbf24" />
       ))}
-      <circle cx="192" cy="152" r="11" fill="#22c55e" {...ST_THIN} className="vv-box vv-anim-float" />
-      <polyline points="187,152 191,156 198,148" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <g className="vv-box vv-anim-float">
+        <circle cx="192" cy="152" r="11" fill="#22c55e" {...ST_THIN} />
+        <polyline points="187,152 191,156 198,148" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
     </VocabSvgCanvas>
   ),
 
@@ -2391,7 +2429,7 @@ export const LESSON_VECTORS = {
       })}
 
       {/* Monthly direct-deposit arrow -> payslip envelope & bundled banknotes */}
-      <DirectionArrow x1={136} y1="92" x2={168} y2="92" color="#16a34a" width={3.8} head={8} className="vv-anim-slide-right" />
+      <DirectionArrow x1={136} y1={92} x2={168} y2={92} color="#16a34a" width={3.8} head={8} className="vv-anim-slide-right" />
 
       {/* Payslip envelope + thick green banknote stack */}
       <rect x="180" y="46" width="88" height="54" rx="8" fill="#ffffff" {...ST} />
@@ -2463,7 +2501,6 @@ export const LESSON_VECTORS = {
       <rect x="28" y="146" width="248" height="20" rx="5" fill="#b45309" {...ST} />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(jobs34IllustratedTerms.map(kind => [kind, () => <Jobs34Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

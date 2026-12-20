@@ -1,8 +1,4 @@
 import React from 'react'
-import VocabularyKitchenAction from '../VocabularyKitchenAction'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {kitchen33Motion} from './kitchen33Motion'
-import Restaurant33Context, {restaurant33Terms} from './Restaurant33Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -203,14 +199,16 @@ const previousLessonVectors = {
         </g>
       ))}
 
-      {/* Raised hand presenting domed silver dish + aroma */}
+      {/* Connected white chef sleeve & raised hand presenting domed silver dish */}
+      <path d="M 196 132 Q 222 152 236 134" fill="none" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+      <path d="M 196 132 Q 222 152 236 134" fill="none" stroke="#ffffff" strokeWidth="12.2" strokeLinecap="round" />
+      <circle cx="236" cy="133" r="7" fill="#fbd3b4" stroke={INK} strokeWidth="2.1" />
+      <ellipse cx="236" cy="125" rx="31" ry="5" fill="#94a3b8" stroke={INK} strokeWidth="2.2" />
+      <SteamPlume x={236} y={96} h={16} />
+      <StarFourPoint cx={256} cy={88} r={6} fill="#fbbf24" className="vv-anim-twinkle" />
       <g className="vv-box vv-anim-float">
-        <SteamPlume x={236} y={96} h={16} />
-        <StarFourPoint cx={256} cy={88} r={6} fill="#fbbf24" className="vv-anim-twinkle" />
-        <path d="M 210 124 A 26 22 0 0 1 262 124 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
-        <circle cx="236" cy="100" r="4" fill="#cbd5e1" stroke={INK} strokeWidth="2" />
-        <ellipse cx="236" cy="125" rx="31" ry="5" fill="#94a3b8" stroke={INK} strokeWidth="2.2" />
-        <circle cx="236" cy="134" r="7" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
+        <path d="M 210 123 A 26 22 0 0 1 262 123 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
+        <circle cx="236" cy="99" r="4" fill="#cbd5e1" stroke={INK} strokeWidth="2" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -341,21 +339,21 @@ const previousLessonVectors = {
       <rect x="132" y="145" width="16" height="17" rx="2" fill="#dbeafe" stroke={INK} strokeWidth="1.8" />
 
       {/* Raised serving arm holding silver tray with domed dish & goblet */}
-      <path d="M 152 104 Q 186 116 206 94" fill="none" stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 152 104 Q 186 116 206 94" fill="none" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 152 104 Q 186 116 206 94" fill="none" stroke={INK} strokeWidth="16" strokeLinecap="round" />
+      <path d="M 152 104 Q 186 116 206 94" fill="none" stroke="#ffffff" strokeWidth="11.5" strokeLinecap="round" />
       <circle cx="209" cy="91" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
 
+      <ellipse cx="214" cy="84" rx="46" ry="6.5" fill="#cbd5e1" stroke={INK} strokeWidth="2.3" />
+      {/* Cloche dome gently lifting aroma */}
       <g className="vv-box vv-anim-float">
-        <ellipse cx="214" cy="84" rx="46" ry="6.5" fill="#cbd5e1" stroke={INK} strokeWidth="2.3" />
-        {/* Cloche dome */}
         <path d="M 176 82 A 24 21 0 0 1 224 82 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" />
         <circle cx="200" cy="59" r="3.8" fill="#94a3b8" stroke={INK} strokeWidth="2" />
         <path d="M 186 74 A 15 13 0 0 1 202 66" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
-        {/* Stemmed drink glass */}
-        <path d="M 234 58 L 248 58 L 245 71 L 237 71 Z" fill="#bae6fd" stroke={INK} strokeWidth="1.9" strokeLinejoin="round" />
-        <line x1="241" y1="71" x2="241" y2="81" stroke={INK} strokeWidth="2" />
-        <line x1="236" y1="81" x2="246" y2="81" stroke={INK} strokeWidth="2" strokeLinecap="round" />
       </g>
+      {/* Stemmed drink glass */}
+      <path d="M 234 58 L 248 58 L 245 71 L 237 71 Z" fill="#bae6fd" stroke={INK} strokeWidth="1.9" strokeLinejoin="round" />
+      <line x1="241" y1="71" x2="241" y2="81" stroke={INK} strokeWidth="2" />
+      <line x1="236" y1="81" x2="246" y2="81" stroke={INK} strokeWidth="2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
 
@@ -1404,7 +1402,16 @@ const previousLessonVectors = {
       {/* Serrated bread knife gliding smoothly */}
       <g className="vv-box vv-anim-wave">
         <rect x="66" y="48" width="38" height="11" rx="5" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
-        <path d="M 104 50 L 218 68 L 214 80 L 104 62 Z" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <circle cx="76" cy="53.5" r="1.8" fill="#cbd5e1" />
+        <circle cx="92" cy="53.5" r="1.8" fill="#cbd5e1" />
+        <path
+          d="M 104 50 L 218 68 L 214 80 L 205 76 L 198 78 L 190 73 L 183 75 L 175 71 L 168 73 L 160 69 L 153 71 L 145 66 L 138 68 L 130 64 L 123 66 L 115 62 L 104 62 Z"
+          fill="#e2e8f0"
+          stroke={INK}
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+        <line x1="112" y1="54" x2="206" y2="69" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1428,8 +1435,8 @@ const previousLessonVectors = {
 
       {/* Wooden spoon stirring horizontally through the soup */}
       <g className="vv-box vv-anim-wave">
-        <line x1="154" y1="102" x2="188" y2="32" stroke="#b47b4c" strokeWidth="7" strokeLinecap="round" />
-        <line x1="154" y1="102" x2="188" y2="32" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="154" y1="102" x2="188" y2="32" stroke={INK} strokeWidth="10.2" strokeLinecap="round" />
+        <line x1="154" y1="102" x2="188" y2="32" stroke="#b47b4c" strokeWidth="5.8" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1815,13 +1822,17 @@ const previousLessonVectors = {
       <circle cx="82" cy="74" r="2.5" fill={INK} />
       <path d="M 78 83 Q 84 87 88 83" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" />
       <path d="M 50 164 L 56 106 Q 76 98 96 106 L 102 164 Z" fill="#285bcc" stroke={INK} strokeWidth="2.4" />
-      {/* Small open menu held in hands */}
+      {/* Small open menu held in diner's sleeve & hand */}
       <polygon points="88,116 126,108 126,144 88,150" fill="#7f1d1d" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+      <path d="M 68 124 Q 76 138 94 134" fill="none" stroke={INK} strokeWidth="11.5" strokeLinecap="round" />
+      <path d="M 68 124 Q 76 138 94 134" fill="none" stroke="#3b82f6" strokeWidth="7" strokeLinecap="round" />
+      <circle cx="96" cy="133" r="5" fill="#fbd3b4" stroke={INK} strokeWidth="1.9" />
 
       {/* Speech bubble with steaming dish selection floating toward server */}
       <g className="vv-box vv-anim-float">
         <rect x="116" y="32" width="72" height="48" rx="14" fill="#ffffff" stroke={INK} strokeWidth="2.3" />
         <polygon points="126,80 112,90 138,80" fill="#ffffff" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+        <line x1="127" y1="80" x2="137" y2="80" stroke="#ffffff" strokeWidth="3" />
         <ellipse cx="152" cy="64" rx="20" ry="7" fill="#fb923c" stroke={INK} strokeWidth="1.8" />
         <path d="M 136 62 A 16 12 0 0 1 168 62 Z" fill="#fde047" stroke={INK} strokeWidth="1.8" />
       </g>
@@ -1830,11 +1841,20 @@ const previousLessonVectors = {
       <circle cx="228" cy="74" r="18" fill="#dfa378" stroke={INK} strokeWidth="2.4" />
       <circle cx="222" cy="72" r="2.5" fill={INK} />
       <path d="M 204 164 L 210 104 Q 228 96 246 104 L 252 164 Z" fill="#1e293b" stroke={INK} strokeWidth="2.4" />
+      {/* Server's supporting sleeve & hand holding order pad */}
+      <path d="M 210 130 Q 196 142 186 134" fill="none" stroke={INK} strokeWidth="11" strokeLinecap="round" />
+      <path d="M 210 130 Q 196 142 186 134" fill="none" stroke="#334155" strokeWidth="6.5" strokeLinecap="round" />
       <rect x="180" y="108" width="28" height="36" rx="4" fill="#ffffff" stroke={INK} strokeWidth="2.2" />
       <line x1="186" y1="118" x2="202" y2="118" stroke="#64748b" strokeWidth="2" />
       <line x1="186" y1="126" x2="200" y2="126" stroke="#64748b" strokeWidth="2" />
-      {/* Animated pencil jotting */}
-      <line x1="194" y1="126" x2="212" y2="106" stroke="#eab308" strokeWidth="4" strokeLinecap="round" className="vv-box vv-anim-wave" />
+      <circle cx="184" cy="133" r="4.8" fill="#dfa378" stroke={INK} strokeWidth="1.8" />
+      {/* Animated writing arm, hand & yellow pencil jotting */}
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '218px 118px' }}>
+        <path d="M 220 118 L 207 112" fill="none" stroke={INK} strokeWidth="10.5" strokeLinecap="round" />
+        <path d="M 220 118 L 207 112" fill="none" stroke="#334155" strokeWidth="6.2" strokeLinecap="round" />
+        <line x1="194" y1="126" x2="212" y2="106" stroke="#eab308" strokeWidth="4" strokeLinecap="round" />
+        <circle cx="206" cy="112" r="4.8" fill="#dfa378" stroke={INK} strokeWidth="1.8" />
+      </g>
     </VocabSvgCanvas>
   ),
 
@@ -2077,12 +2097,5 @@ const previousLessonVectors = {
   ),
 }
 
-// Preserve the original slice and the rest of the chapter. The eight required
-// cooking movements share one separately authored, contact-checked scene.
-export const LESSON_VECTORS = {
-  ...previousLessonVectors,
-  slice: () => <VocabularyKitchenAction action="slice" />,
-  ...Object.fromEntries(Object.entries(kitchen33Motion).map(([term,scene]) => [term, (_uid, _term, still) => <RoutineCanvas scene={scene} still={still} />])),
-  ...Object.fromEntries(restaurant33Terms.map(kind => [kind, () => <Restaurant33Context kind={kind} />])),
-}
+export const LESSON_VECTORS = previousLessonVectors
 export default LESSON_VECTORS

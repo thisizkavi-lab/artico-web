@@ -1,5 +1,4 @@
 import React from 'react'
-import Work35Context, {work35Terms} from './Work35Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -292,7 +291,14 @@ export const LESSON_VECTORS = {
         d="M 108 104 Q 126 100 140 108"
         fill="none"
         stroke={INK}
-        strokeWidth="5"
+        strokeWidth="10.5"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 108 104 Q 126 100 140 108"
+        fill="none"
+        stroke="#e2e8f0"
+        strokeWidth="6.2"
         strokeLinecap="round"
       />
       <circle cx="143" cy="109" r="4.5" fill="#dfa378" stroke={INK} strokeWidth="2" />
@@ -335,6 +341,7 @@ export const LESSON_VECTORS = {
           stroke={INK}
           strokeWidth="2"
         />
+        <circle cx="198" cy="116" r="4.8" fill="#fbd3b4" stroke={INK} strokeWidth="1.9" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1692,7 +1699,7 @@ export const LESSON_VECTORS = {
         )
       })}
 
-      <DirectionArrow x1={146} y1={94} x2={172} y2={94} color="#285bcc" width={3} head={7} />
+      <DirectionArrow x1={146} y1={94} x2={172} y2={94} color="#285bcc" width={3} head={7} className="vv-anim-slide-right" />
 
       {/* Sealed Official Salary Envelope + Direct Deposit Bank Icon */}
       <g transform="translate(178, 46)">
@@ -1835,15 +1842,19 @@ export const LESSON_VECTORS = {
         expr="sick"
       />
       {/* Ice pack on head + thermometer in mouth */}
+      <path d="M 80 65 L 86 60 L 92 65 Z" fill="#0284c7" stroke={INK} strokeWidth="1.6" strokeLinejoin="round" />
       <ellipse cx="86" cy="70" rx="14" ry="5.5" fill="#38bdf8" stroke={INK} strokeWidth="1.8" />
-      <line x1="90" y1="96" x2="108" y2="103" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
-      <line x1="90" y1="96" x2="108" y2="103" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
-      <circle cx="108" cy="103" r="3" fill="#ef4444" />
+      <line x1="89" y1="96" x2="104" y2="104" stroke="#ffffff" strokeWidth="4" strokeLinecap="round" />
+      <line x1="89" y1="96" x2="104" y2="104" stroke={INK} strokeWidth="1.8" strokeLinecap="round" />
+      <circle cx="104" cy="104" r="3" fill="#ef4444" />
       {/* Blanket pulled up */}
       <rect x="34" y="118" width="132" height="42" rx="8" fill="#60a5fa" stroke={INK} strokeWidth="2.3" />
 
-      {/* Smartphone held to ear + outgoing call signal rings */}
-      <rect x="108" y="78" width="12" height="22" rx="3" transform="rotate(15 114 89)" fill="#1e2f47" stroke="#ffffff" strokeWidth="1.4" />
+      {/* Hand holding smartphone to ear + outgoing call signal rings */}
+      <path d="M 106 118 Q 116 106 116 94" fill="none" stroke={INK} strokeWidth="9.5" strokeLinecap="round" />
+      <path d="M 106 118 Q 116 106 116 94" fill="none" stroke="#93c5fd" strokeWidth="5.5" strokeLinecap="round" />
+      <rect x="108" y="76" width="12" height="22" rx="3" transform="rotate(15 114 87)" fill="#1e2f47" stroke="#ffffff" strokeWidth="1.4" />
+      <circle cx="115" cy="92" r="5" fill="#fbd3b4" stroke={INK} strokeWidth="1.9" />
       <circle cx="144" cy="74" r="16" fill="#3b82f6" opacity="0.32" className="vv-box vv-anim-pulse-ring" />
       <path d="M 136 66 A 14 14 0 0 1 150 80" fill="none" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
       <path d="M 142 60 A 22 22 0 0 1 158 78" fill="none" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
@@ -1898,7 +1909,7 @@ export const LESSON_VECTORS = {
       </g>
 
       {/* Center: Expectant mother walking happily from desk toward nursery */}
-      <g transform="translate(142, 92)">
+      <g transform="translate(142, 98)">
         {/* Legs stepping forward */}
         <line x1="-6" y1="38" x2="-14" y2="66" stroke={INK} strokeWidth="4.5" strokeLinecap="round" />
         <line x1="8" y1="38" x2="18" y2="66" stroke={INK} strokeWidth="4.5" strokeLinecap="round" />
@@ -1910,7 +1921,9 @@ export const LESSON_VECTORS = {
           strokeWidth="2.3"
           strokeLinejoin="round"
         />
-        {/* Gentle hand resting on belly */}
+        {/* Connected arm & gentle hand resting on belly */}
+        <path d="M -3 10 Q -2 24 12 24" fill="none" stroke={INK} strokeWidth="8.5" strokeLinecap="round" />
+        <path d="M -3 10 Q -2 24 12 24" fill="none" stroke="#f472b6" strokeWidth="4.5" strokeLinecap="round" />
         <circle cx="14" cy="24" r="4.5" fill="#fbd3b4" stroke={INK} strokeWidth="1.8" />
         {/* Head & bun */}
         <circle cx="0" cy="-24" r="6.5" fill="#78350f" stroke={INK} strokeWidth="2" />
@@ -1921,10 +1934,10 @@ export const LESSON_VECTORS = {
       </g>
 
       <DirectionArrow
-        x1={92}
-        y1={72}
-        x2={192}
-        y2={72}
+        x1={84}
+        y1={42}
+        x2={198}
+        y2={42}
         color="#ec4899"
         width={3.2}
         head={8}
@@ -2444,7 +2457,6 @@ export const LESSON_VECTORS = {
       <line x1="234" y1="106" x2="242" y2="106" stroke="#92400e" strokeWidth="2.2" strokeLinecap="round" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(work35Terms.map(kind => [kind, () => <Work35Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Directions46Art,directions46Terms} from './Directions46Context'
-import {directions46Motion} from './directions46Motion.js'
 import {
   DirectionArrow,
   GroundShadow,
@@ -170,12 +167,31 @@ function SideCar({ x, y, dir = 1, body = '#ef4444', className = '' }) {
 function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', edgeDecor = null }) {
   const cx = 152
   const cy = 96
-  const rOuter = 58
+  const rOuter = 49
   const rad = ((deg - 90) * Math.PI) / 180
-  const tx = cx + Math.cos(rad) * (rOuter + 8)
-  const ty = cy + Math.sin(rad) * (rOuter + 8)
+  const tx = cx + Math.cos(rad) * (rOuter + 2)
+  const ty = cy + Math.sin(rad) * (rOuter + 2)
   const tipX = cx + Math.cos(rad) * (rOuter - 2)
   const tipY = cy + Math.sin(rad) * (rOuter - 2)
+
+  // Highlight active cardinal letters (for diagonals, highlight both adjacent cardinals)
+  const activeCardinals = new Set(
+    deg === 0
+      ? ['N']
+      : deg === 90
+        ? ['E']
+        : deg === 180
+          ? ['S']
+          : deg === 270
+            ? ['W']
+            : deg === 45
+              ? ['N', 'E']
+              : deg === 135
+                ? ['S', 'E']
+                : deg === 225
+                  ? ['S', 'W']
+                  : ['N', 'W'],
+  )
 
   // Quadrant arc for intercardinal directions
   let sectorPath = null
@@ -184,7 +200,7 @@ function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', 
     const endDeg = deg + 45
     const a1 = ((startDeg - 90) * Math.PI) / 180
     const a2 = ((endDeg - 90) * Math.PI) / 180
-    const rSec = 44
+    const rSec = 38
     const x1 = cx + Math.cos(a1) * rSec
     const y1 = cy + Math.sin(a1) * rSec
     const x2 = cx + Math.cos(a2) * rSec
@@ -194,7 +210,7 @@ function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', 
 
   const leftPerp = rad - Math.PI / 2
   const rightPerp = rad + Math.PI / 2
-  const w = 10.5
+  const w = 9.5
   const lx = cx + Math.cos(leftPerp) * w
   const ly = cy + Math.sin(leftPerp) * w
   const rx = cx + Math.cos(rightPerp) * w
@@ -225,20 +241,43 @@ function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', 
       <rect x="26" y="14" width="252" height="164" rx="16" fill="none" stroke="#1e2f47" strokeWidth="2.4" />
 
       {/* Compass ring */}
-      <circle cx={cx} cy={cy} r="58" fill="#ffffff" fillOpacity="0.92" stroke="#1e2f47" strokeWidth="2.4" />
-      <circle cx={cx} cy={cy} r="51" fill="none" stroke="#cbd5e1" strokeWidth="1.4" />
+      <circle cx={cx} cy={cy} r={rOuter} fill="#ffffff" fillOpacity="0.94" stroke="#1e2f47" strokeWidth="2.4" />
+      <circle cx={cx} cy={cy} r={rOuter - 6} fill="none" stroke="#cbd5e1" strokeWidth="1.4" />
+
+      {/* Authentic N / E / S / W cardinal compass symbols */}
+      {[
+        { lbl: 'N', x: cx, y: 34 },
+        { lbl: 'E', x: cx + 65, y: cy + 5 },
+        { lbl: 'S', x: cx, y: 168 },
+        { lbl: 'W', x: cx - 65, y: cy + 5 },
+      ].map((c) => {
+        const isAct = activeCardinals.has(c.lbl)
+        return (
+          <text
+            key={c.lbl}
+            x={c.x}
+            y={c.y}
+            textAnchor="middle"
+            fill={isAct ? accent : '#64748b'}
+            fontSize={isAct ? '15.5' : '12.5'}
+            fontWeight="900"
+          >
+            {c.lbl}
+          </text>
+        )
+      })}
 
       {sectorPath && <path d={sectorPath} fill={accent} opacity="0.18" />}
 
       {/* Muted 8-point base compass star */}
       {[45, 135, 225, 315].map((d) => {
         const a = ((d - 90) * Math.PI) / 180
-        const px = cx + Math.cos(a) * 34
-        const py = cy + Math.sin(a) * 34
-        const p1x = cx + Math.cos(a - Math.PI / 2) * 5
-        const p1y = cy + Math.sin(a - Math.PI / 2) * 5
-        const p2x = cx + Math.cos(a + Math.PI / 2) * 5
-        const p2y = cy + Math.sin(a + Math.PI / 2) * 5
+        const px = cx + Math.cos(a) * 29
+        const py = cy + Math.sin(a) * 29
+        const p1x = cx + Math.cos(a - Math.PI / 2) * 4.5
+        const p1y = cy + Math.sin(a - Math.PI / 2) * 4.5
+        const p2x = cx + Math.cos(a + Math.PI / 2) * 4.5
+        const p2y = cy + Math.sin(a + Math.PI / 2) * 4.5
         return (
           <polygon
             key={d}
@@ -252,12 +291,12 @@ function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', 
       })}
       {[0, 90, 180, 270].map((d) => {
         const a = ((d - 90) * Math.PI) / 180
-        const px = cx + Math.cos(a) * 46
-        const py = cy + Math.sin(a) * 46
-        const p1x = cx + Math.cos(a - Math.PI / 2) * 7
-        const p1y = cy + Math.sin(a - Math.PI / 2) * 7
-        const p2x = cx + Math.cos(a + Math.PI / 2) * 7
-        const p2y = cy + Math.sin(a + Math.PI / 2) * 7
+        const px = cx + Math.cos(a) * 39
+        const py = cy + Math.sin(a) * 39
+        const p1x = cx + Math.cos(a - Math.PI / 2) * 6.5
+        const p1y = cy + Math.sin(a - Math.PI / 2) * 6.5
+        const p2x = cx + Math.cos(a + Math.PI / 2) * 6.5
+        const p2y = cy + Math.sin(a + Math.PI / 2) * 6.5
         return (
           <polygon
             key={d}
@@ -293,12 +332,12 @@ function CompassRoseDiagram({ uid, deg, isDiagonal = false, accent = '#ef4444', 
       />
 
       {/* Center cap */}
-      <circle cx={cx} cy={cy} r="6.5" fill="#1e2f47" />
-      <circle cx={cx} cy={cy} r="2.8" fill="#ffffff" />
+      <circle cx={cx} cy={cy} r="6" fill="#1e2f47" />
+      <circle cx={cx} cy={cy} r="2.5" fill="#ffffff" />
 
       {/* Glowing beacon at target rim direction */}
-      <circle cx={tx.toFixed(1)} cy={ty.toFixed(1)} r="11" fill={accent} opacity="0.32" className="vv-box vv-anim-pulse-ring" />
-      <circle cx={tx.toFixed(1)} cy={ty.toFixed(1)} r="6" fill={accent} stroke="#ffffff" strokeWidth="2" />
+      <circle cx={tx.toFixed(1)} cy={ty.toFixed(1)} r="10" fill={accent} opacity="0.32" className="vv-box vv-anim-pulse-ring" />
+      <circle cx={tx.toFixed(1)} cy={ty.toFixed(1)} r="5.2" fill={accent} stroke="#ffffff" strokeWidth="2" />
     </VocabSvgCanvas>
   )
 }
@@ -333,7 +372,7 @@ export const LESSON_VECTORS = {
       edgeDecor={
         <g>
           {/* Rising golden glow on eastern right horizon */}
-          <circle cx="276" cy="96" r="34" fill="#fde68a" opacity="0.55" />
+          <circle cx="276" cy="96" r="34" fill="#fde68a" opacity="0.55" className="vv-box vv-anim-dawn-glow" />
           <circle cx="276" cy="96" r="18" fill="#fbbf24" stroke="#f59e0b" strokeWidth="1.8" />
         </g>
       }
@@ -346,7 +385,7 @@ export const LESSON_VECTORS = {
       deg={180}
       accent="#f97316"
       edgeDecor={
-        <g>
+        <g className="vv-anim-wave">
           {/* Warm southern coast waves along bottom edge */}
           <path d="M 38 166 Q 58 158 78 166 T 118 166" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" fill="none" />
           <path d="M 186 166 Q 206 158 226 166 T 266 166" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" fill="none" />
@@ -363,7 +402,7 @@ export const LESSON_VECTORS = {
       edgeDecor={
         <g>
           {/* Western dusk horizon glow on left edge */}
-          <circle cx="28" cy="96" r="32" fill="#fecdd3" opacity="0.55" />
+          <circle cx="28" cy="96" r="32" fill="#fecdd3" opacity="0.55" className="vv-box vv-anim-dusk-fade" />
           <circle cx="28" cy="96" r="16" fill="#fb7185" stroke="#e11d48" strokeWidth="1.8" />
         </g>
       }
@@ -828,10 +867,13 @@ export const LESSON_VECTORS = {
       <circle cx="242" cy="48" r="20" fill="#fbbf24" opacity="0.4" className="vv-box vv-anim-pulse-ring" />
       <MapPin x={242} y={68} scale={0.95} fill="#ef4444" className="vv-box vv-anim-bounce" />
 
-      {/* Foreground person on bottom-left pointing arm toward distant pin */}
-      <circle cx="58" cy="124" r="11" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Foreground person on bottom-left with sleeved pointing arm toward distant pin */}
+      <circle cx="58" cy="124" r="11" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      <path d="M 47 122 A 11 11 0 0 1 69 122 Z" fill="#1e2f47" />
       <path d="M 42 168 C 42 142 74 142 74 168 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
-      <line x1="68" y1="146" x2="104" y2="128" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
+      <line x1="68" y1="146" x2="100" y2="130" stroke="#1e2f47" strokeWidth="10.5" strokeLinecap="round" />
+      <line x1="68" y1="146" x2="100" y2="130" stroke="#285bcc" strokeWidth="6.5" strokeLinecap="round" />
+      <circle cx="104" cy="128" r="4.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.9" />
 
       {/* Long dashed pointer arc to THERE */}
       <DirectionArrow x1={112} y1={122} x2={220} y2={62} color="#285bcc" width={3.2} head={9} />
@@ -845,16 +887,23 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#f4f8fd">
       <GroundShadow cx={152} cy={170} rx={104} ry={8} />
 
-      {/* Traveler on left holding folded map */}
+      {/* Traveler on left holding folded map with connected sleeve & hand */}
       <circle cx="88" cy="102" r="14" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.3" />
+      <path d="M 74 99 A 14 14 0 0 1 102 99 Z" fill="#1e2f47" />
       <path d="M 66 166 C 66 130 110 130 110 166 Z" fill="#3b82f6" stroke="#1e2f47" strokeWidth="2.3" />
-      <polygon points="98,136 122,128 126,152 102,158" fill="#fef3c7" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
-      <line x1="110" y1="132" x2="114" y2="155" stroke="#d97706" strokeWidth="1.5" />
+      <line x1="94" y1="148" x2="104" y2="146" stroke="#1e2f47" strokeWidth="10" strokeLinecap="round" />
+      <line x1="94" y1="148" x2="104" y2="146" stroke="#3b82f6" strokeWidth="6" strokeLinecap="round" />
+      <polygon points="100,134 124,126 128,150 104,156" fill="#fef3c7" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
+      <line x1="112" y1="130" x2="116" y2="153" stroke="#d97706" strokeWidth="1.5" />
+      <circle cx="104" cy="146" r="4.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.9" />
 
-      {/* Local helper on right pointing the way */}
+      {/* Local helper on right pointing the way with proper sleeved arm & hand */}
       <circle cx="212" cy="102" r="14" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.3" />
+      <path d="M 198 99 A 14 14 0 0 1 226 99 Z" fill="#451a03" />
       <path d="M 190 166 C 190 130 234 130 234 166 Z" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.3" />
-      <line x1="224" y1="136" x2="262" y2="120" stroke="#1e2f47" strokeWidth="5.5" strokeLinecap="round" />
+      <line x1="224" y1="140" x2="256" y2="124" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <line x1="224" y1="140" x2="256" y2="124" stroke="#16a34a" strokeWidth="6.8" strokeLinecap="round" />
+      <circle cx="261" cy="121" r="5.2" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
 
       {/* Question speech bubble from traveler */}
       <g className="vv-box vv-anim-float">
@@ -943,9 +992,11 @@ export const LESSON_VECTORS = {
       <circle cx="92" cy="128" r="14" fill="#86efac" opacity="0.8" />
       <MapPin x={152} y={96} scale={0.75} fill="#ef4444" />
 
-      {/* Left & right thumbs holding map edges */}
-      <ellipse cx="50" cy="116" rx="11" ry="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
-      <ellipse cx="254" cy="110" rx="11" ry="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Connected sleeves & hands holding both sides of the open map */}
+      <polygon points="0,136 46,112 52,128 0,158" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <polygon points="304,132 258,106 252,122 304,154" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <ellipse cx="52" cy="118" rx="11" ry="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      <ellipse cx="252" cy="112" rx="11" ry="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
 
       {/* Hovering magnifying glass inspecting route */}
       <g className="vv-box vv-anim-float">
@@ -963,16 +1014,16 @@ export const LESSON_VECTORS = {
       <rect x="20" y="114" width="264" height="46" rx="6" fill="#475569" stroke="#1e2f47" strokeWidth="2.3" />
       <line x1="30" y1="137" x2="180" y2="137" stroke="#38bdf8" strokeWidth="3.5" strokeDasharray="8 6" />
 
-      {/* Crisp white stop bar + pulsing halt ring right AT the building */}
-      <line x1="192" y1="118" x2="192" y2="156" stroke="#ffffff" strokeWidth="5" strokeLinecap="round" />
-      <circle cx="216" cy="137" r="18" fill="#ef4444" opacity="0.32" className="vv-box vv-anim-pulse-ring" />
+      {/* Crisp white stop bar + pulsing STOP octagon right AT the building */}
+      <line x1="190" y1="118" x2="190" y2="156" stroke="#ffffff" strokeWidth="5" strokeLinecap="round" />
+      <circle cx="218" cy="137" r="20" fill="#ef4444" opacity="0.32" className="vv-box vv-anim-pulse-ring" />
       <polygon
-        points="209,125 223,125 230,132 230,142 223,149 209,149 202,142 202,132"
+        points="210,122 226,122 234,130 234,144 226,152 210,152 202,144 202,130"
         fill="#ef4444"
         stroke="#ffffff"
         strokeWidth="2.2"
       />
-      <rect x="210" y="135" width="12" height="4" rx="1" fill="#ffffff" />
+      <text x="218" y="140.5" textAnchor="middle" fill="#ffffff" fontSize="9.5" fontWeight="900">STOP</text>
 
       {/* Car halted cleanly at the stop line */}
       <SideCar x={146} y={136} dir={1} body="#3b82f6" />
@@ -1752,13 +1803,13 @@ export const LESSON_VECTORS = {
       <rect x="24" y="106" width="256" height="26" rx="5" fill="#475569" stroke="#1e2f47" strokeWidth="2.2" />
       <line x1="34" y1="119" x2="270" y2="119" stroke="#f8fafc" strokeWidth="2" strokeDasharray="10 8" />
 
-      {/* Green metric roadside post showing "1000" (1000m = 1km) */}
+      {/* Green metric roadside post showing "1 km" (1000 m = 1 km) */}
       <rect x="228" y="64" width="6" height="44" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="1.8" />
       <rect x="198" y="34" width="66" height="34" rx="7" fill="#16a34a" stroke="#ffffff" strokeWidth="2.4" />
       <rect x="197" y="33" width="68" height="36" rx="8" fill="none" stroke="#1e2f47" strokeWidth="2" />
-      <text x="231" y="56" textAnchor="middle" fill="#ffffff" fontSize="16" fontWeight="800">1000</text>
+      <text x="231" y="56" textAnchor="middle" fill="#ffffff" fontSize="16" fontWeight="800">1 km</text>
 
-      {/* 10-segment metric scale bar (0 .. 500 .. 1000) */}
+      {/* 10-segment metric scale bar (0 .. 500 .. 1000 m) */}
       <rect x="32" y="146" width="240" height="12" rx="3" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
       {Array.from({ length: 10 }, (_, i) => (
         <rect key={i} x={32 + i * 24} y="146" width="12" height="12" fill={i % 2 === 0 ? '#285bcc' : '#dbeafe'} />
@@ -1766,7 +1817,7 @@ export const LESSON_VECTORS = {
       <rect x="32" y="146" width="240" height="12" rx="3" fill="none" stroke="#1e2f47" strokeWidth="2" />
       <text x="34" y="174" textAnchor="middle" fill="#1e2f47" fontSize="11" fontWeight="800">0</text>
       <text x="152" y="174" textAnchor="middle" fill="#1e2f47" fontSize="11" fontWeight="800">500</text>
-      <text x="268" y="174" textAnchor="middle" fill="#285bcc" fontSize="11" fontWeight="800">1000</text>
+      <text x="262" y="174" textAnchor="middle" fill="#285bcc" fontSize="11" fontWeight="800">1000 m</text>
     </VocabSvgCanvas>
   ),
 
@@ -1791,14 +1842,14 @@ export const LESSON_VECTORS = {
   'meter / metre': () => (
     <VocabSvgCanvas bg="#f4f8fd">
       <GroundShadow cx={152} cy={156} rx={118} ry={8} />
-      {/* Retractable yellow carpenter's tape measure extended to 100 cm (= 1 meter) */}
+      {/* Retractable yellow carpenter's tape measure extended to 100 cm (= 1 m) */}
       <rect x="20" y="64" width="64" height="62" rx="16" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.6" />
-      <circle cx="52" cy="95" r="16" fill="#1e2f47" />
-      <circle cx="52" cy="95" r="6" fill="#fbbf24" />
+      <circle cx="52" cy="95" r="18" fill="#1e2f47" />
+      <text x="52" y="100" textAnchor="middle" fill="#fde047" fontSize="13.5" fontWeight="900">1 m</text>
 
       {/* Extended stiff yellow measuring blade */}
       <rect x="82" y="96" width="194" height="28" rx="2" fill="#fde047" stroke="#1e2f47" strokeWidth="2.4" />
-      {/* Metal end hook at 100 mark */}
+      {/* Metal end hook at 100 cm mark */}
       <path d="M 276 92 L 282 92 L 282 130 L 274 130" stroke="#475569" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" fill="none" />
 
       {Array.from({ length: 21 }, (_, i) => {
@@ -1818,7 +1869,7 @@ export const LESSON_VECTORS = {
       })}
       <text x="92" y="121" textAnchor="middle" fill="#1e2f47" fontSize="10" fontWeight="800">0</text>
       <text x="178" y="121" textAnchor="middle" fill="#1e2f47" fontSize="10" fontWeight="800">50</text>
-      <text x="262" y="121" textAnchor="middle" fill="#ef4444" fontSize="10.5" fontWeight="800">100</text>
+      <text x="256" y="121" textAnchor="middle" fill="#ef4444" fontSize="10" fontWeight="800">100 cm</text>
     </VocabSvgCanvas>
   ),
 
@@ -1830,17 +1881,18 @@ export const LESSON_VECTORS = {
       <rect x="22" y="106" width="260" height="26" rx="5" fill="#475569" stroke="#1e2f47" strokeWidth="2.2" />
       <line x1="32" y1="119" x2="272" y2="119" stroke="#fbbf24" strokeWidth="2.2" strokeDasharray="10 8" />
 
-      {/* Tall US green roadside milepost "1" + US shield */}
-      <rect x="242" y="42" width="28" height="64" rx="5" fill="#15803d" stroke="#ffffff" strokeWidth="2.2" />
-      <rect x="241" y="41" width="30" height="66" rx="6" fill="none" stroke="#1e2f47" strokeWidth="2" />
-      <text x="256" y="79" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800">1</text>
+      {/* Tall US green roadside milepost "1 MI" */}
+      <rect x="240" y="38" width="32" height="68" rx="5" fill="#15803d" stroke="#ffffff" strokeWidth="2.2" />
+      <rect x="239" y="37" width="34" height="70" rx="6" fill="none" stroke="#1e2f47" strokeWidth="2" />
+      <text x="256" y="72" textAnchor="middle" fill="#ffffff" fontSize="22" fontWeight="800">1</text>
+      <text x="256" y="91" textAnchor="middle" fill="#bbf7d0" fontSize="11" fontWeight="900">MI</text>
 
-      {/* Measurement bar showing 1,609m full length vs 1,000m tick */}
+      {/* Measurement bar showing 1,609 m full length vs 1,000 m tick */}
       <rect x="30" y="146" width="242" height="12" rx="3" fill="#ef4444" stroke="#1e2f47" strokeWidth="2" />
       <line x1="180" y1="142" x2="180" y2="162" stroke="#ffffff" strokeWidth="2.6" strokeDasharray="3 2" />
       <text x="32" y="174" textAnchor="middle" fill="#1e2f47" fontSize="11" fontWeight="800">0</text>
       <text x="180" y="174" textAnchor="middle" fill="#64748b" fontSize="10.5" fontWeight="700">1000</text>
-      <text x="266" y="174" textAnchor="middle" fill="#b91c1c" fontSize="11.5" fontWeight="800">1609</text>
+      <text x="260" y="174" textAnchor="middle" fill="#b91c1c" fontSize="11" fontWeight="800">1609 m</text>
     </VocabSvgCanvas>
   ),
 
@@ -1935,8 +1987,6 @@ export const LESSON_VECTORS = {
       <rect x="26" y="18" width="252" height="156" rx="14" fill="none" stroke="#1e2f47" strokeWidth="2.4" />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(directions46Terms.map(kind=>[kind,()=> <Directions46Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(directions46Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

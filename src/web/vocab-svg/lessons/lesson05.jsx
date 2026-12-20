@@ -1,5 +1,4 @@
 import React from 'react'
-import { factsDimensionArt, factsPropertyArt } from '../lesson05Comparisons'
 import {
   DirectionArrow,
   GroundShadow,
@@ -505,37 +504,523 @@ export const LESSON_VECTORS = {
      GROUP 1: Size, dimensions, weight, and distance (20 terms)
      ======================================================================== */
 
-  big: factsDimensionArt.big,
+  big: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <line x1="22" y1="162" x2="282" y2="162" stroke="#cbd5e1" strokeWidth="2.4" strokeLinecap="round" />
+      <GroundShadow cx={200} cy={164} rx={64} ry={8} />
+      {/* Small muted reference cube on left */}
+      <rect x="44" y="132" width="30" height="30" rx="5" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" />
+      {/* Giant vibrant 3D block towering on right */}
+      <g>
+        <polygon
+          points="142,56 172,38 258,38 228,56"
+          fill="#60a5fa"
+          stroke="#1e2f47"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <polygon
+          points="228,56 258,38 258,144 228,162"
+          fill="#1d4ed8"
+          stroke="#1e2f47"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <rect x="142" y="56" width="86" height="106" rx="4" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.5" />
+        <line x1="154" y1="68" x2="154" y2="146" stroke="#93c5fd" strokeWidth="3.5" strokeLinecap="round" opacity="0.65" />
+      </g>
+      {/* Outward radial expansion arrows emphasizing BIG */}
+      <DirectionArrow x1={134} y1={50} x2={114} y2={32} color="#ef4444" width={2.8} head={7} />
+      <DirectionArrow x1={264} y1={34} x2={282} y2={18} color="#ef4444" width={2.8} head={7} />
+      <DirectionArrow x1={134} y1={110} x2={110} y2={110} color="#ef4444" width={2.8} head={7} />
+      <g className="vv-box vv-anim-bounce">
+        <DirectionArrow x1={198} y1={16} x2={198} y2={33} color="#f59e0b" width={3.4} head={7.5} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  little: factsDimensionArt.little,
+  little: () => (
+    <VocabSvgCanvas bg="#f7fee7">
+      <path d="M 0 154 Q 152 144 304 154 L 304 192 L 0 192 Z" fill="#dcfce7" />
+      <line x1="22" y1="154" x2="282" y2="154" stroke="#86efac" strokeWidth="2.4" strokeLinecap="round" />
+      <GroundShadow cx={102} cy={156} rx={42} ry={6} />
+      <GroundShadow cx={210} cy={156} rx={20} ry={4} />
+      {/* Muted gentle mother bird on left */}
+      <g opacity="0.72">
+        <line x1="94" y1="140" x2="94" y2="154" stroke="#64748b" strokeWidth="2.6" strokeLinecap="round" />
+        <line x1="110" y1="140" x2="110" y2="154" stroke="#64748b" strokeWidth="2.6" strokeLinecap="round" />
+        <ellipse cx="98" cy="112" rx="36" ry="28" fill="#cbd5e1" stroke="#475569" strokeWidth="2.2" />
+        <circle cx="126" cy="78" r="20" fill="#cbd5e1" stroke="#475569" strokeWidth="2.2" />
+        <polygon points="145,78 158,83 145,87" fill="#94a3b8" stroke="#475569" strokeWidth="1.8" strokeLinejoin="round" />
+        <circle cx="132" cy="75" r="2.5" fill="#334155" />
+      </g>
+      {/* Tiny, adorable golden-yellow LITTLE chick on right */}
+      <g className="vv-box vv-anim-bounce">
+        <line x1="205" y1="145" x2="205" y2="154" stroke="#ea580c" strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="215" y1="145" x2="215" y2="154" stroke="#ea580c" strokeWidth="2.2" strokeLinecap="round" />
+        <ellipse cx="212" cy="135" rx="14" ry="12" fill="#facc15" stroke="#1e2f47" strokeWidth="2.3" />
+        <circle cx="204" cy="120" r="10.5" fill="#fde047" stroke="#1e2f47" strokeWidth="2.3" />
+        <polygon points="194,120 186,123 194,126" fill="#f97316" stroke="#1e2f47" strokeWidth="1.8" strokeLinejoin="round" />
+        <circle cx="201" cy="118" r="2" fill="#1e2f47" />
+        <path d="M 209 134 Q 217 131 218 138" stroke="#ca8a04" strokeWidth="2" strokeLinecap="round" />
+      </g>
+      {/* Cute small heart & focal pointer */}
+      <path
+        d="M 176 98 C 170 92 171 84 176 86 C 181 84 182 92 176 98 Z"
+        fill="#fb7185"
+      />
+      <DirectionArrow x1="210" y1="74" x2="208" y2="102" color="#ef4444" width={3.2} head={7.5} />
+    </VocabSvgCanvas>
+  ),
 
-  small: factsDimensionArt.small,
+  small: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <line x1="22" y1="162" x2="282" y2="162" stroke="#cbd5e1" strokeWidth="2.4" strokeLinecap="round" />
+      {/* Large dashed reference cube on left */}
+      <rect
+        x="42"
+        y="64"
+        width="98"
+        height="98"
+        rx="10"
+        fill="#e2e8f0"
+        opacity="0.55"
+        stroke="#94a3b8"
+        strokeWidth="2.2"
+        strokeDasharray="6 5"
+      />
+      <GroundShadow cx={216} cy={163} rx={22} ry={4} />
+      {/* Compact, crisp SMALL coral-red cube on right */}
+      <rect x="203" y="136" width="26" height="26" rx="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.5" />
+      <line x1="208" y1="142" x2="218" y2="142" stroke="#fecaca" strokeWidth="2.4" strokeLinecap="round" />
+      {/* 4 inward-pointing pinch/compression arrows converging on SMALL */}
+      <DirectionArrow x1={174} y1={114} x2={197} y2={132} color="#285bcc" width={2.8} head={6.5} />
+      <DirectionArrow x1={258} y1={114} x2={235} y2={132} color="#285bcc" width={2.8} head={6.5} />
+      <DirectionArrow x1={168} y1={149} x2={196} y2={149} color="#285bcc" width={2.8} head={6.5} />
+      <DirectionArrow x1={264} y1={149} x2={236} y2={149} color="#285bcc" width={2.8} head={6.5} />
+      <g className="vv-box vv-anim-bounce">
+        <DirectionArrow x1={216} y1={86} x2={216} y2={126} color="#f59e0b" width={3.2} head={7.5} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  deep: factsDimensionArt.deep,
+  deep: (uid = 'deep') => {
+    const id = uid || 'deep'
+    return (
+      <VocabSvgCanvas bg="#eaf4ff">
+        <defs>
+          <linearGradient id={`${id}-abyss`} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#38bdf8" />
+            <stop offset="45%" stopColor="#2563eb" />
+            <stop offset="100%" stopColor="#0f172a" />
+          </linearGradient>
+        </defs>
+        {/* Deep water column plunging down to y=176 */}
+        <path d="M 78 50 L 226 50 L 212 176 L 92 176 Z" fill={`url(#${id}-abyss)`} />
+        <path
+          d="M 76 50 Q 114 44 152 50 T 228 50"
+          fill="none"
+          stroke="#0284c7"
+          strokeWidth="3.2"
+          strokeLinecap="round"
+        />
+        {/* Surrounding earth/rock canyon cross-section */}
+        <path
+          d="M 0 38 L 78 38 L 94 176 L 210 176 L 226 38 L 304 38 L 304 192 L 0 192 Z"
+          fill="#c29b6c"
+          stroke="#1e2f47"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <rect x="0" y="34" width="80" height="10" rx="3" fill="#22c55e" stroke="#1e2f47" strokeWidth="2" />
+        <rect x="224" y="34" width="80" height="10" rx="3" fill="#22c55e" stroke="#1e2f47" strokeWidth="2" />
+        {/* Vertical depth measurement guide + sinking arrow */}
+        <line x1="138" y1="54" x2="166" y2="54" stroke="#fde047" strokeWidth="2.6" strokeLinecap="round" />
+        <line x1="152" y1="54" x2="152" y2="168" stroke="#fde047" strokeWidth="2.4" strokeDasharray="5 4" />
+        <line x1="138" y1="170" x2="166" y2="170" stroke="#fde047" strokeWidth="2.6" strokeLinecap="round" />
+        <g className="vv-box vv-anim-slide-down">
+          <DirectionArrow x1={152} y1={76} x2={152} y2={156} color="#facc15" width={3.6} head={9} />
+        </g>
+      </VocabSvgCanvas>
+    )
+  },
 
-  shallow: factsDimensionArt.shallow,
+  shallow: () => (
+    <VocabSvgCanvas bg="#eaf4ff">
+      {/* Shallow clear aqua water layer only from y=68 to y=94 */}
+      <path d="M 48 68 L 256 68 L 244 96 L 60 96 Z" fill="#67e8f9" opacity="0.85" />
+      <path
+        d="M 48 68 Q 100 63 152 68 T 256 68"
+        fill="none"
+        stroke="#0891b2"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+      {/* High sandy bed right beneath the water surface */}
+      <path
+        d="M 0 56 L 48 56 L 62 94 L 242 94 L 256 56 L 304 56 L 304 192 L 0 192 Z"
+        fill="#e7c697"
+        stroke="#1e2f47"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      {/* Visible pebbles right on the shallow bed */}
+      <ellipse cx="106" cy="91" rx="9" ry="4" fill="#94a3b8" stroke="#1e2f47" strokeWidth="1.6" />
+      <ellipse cx="188" cy="91" rx="11" ry="4.5" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="1.6" />
+      <ellipse cx="206" cy="92" rx="6" ry="3" fill="#64748b" />
+      {/* Crisp pinch brackets highlighting the tiny water depth */}
+      <line x1="138" y1="68" x2="166" y2="68" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+      <line x1="138" y1="94" x2="166" y2="94" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+      <DirectionArrow x1={152} y1={38} x2={152} y2={63} color="#ef4444" width={3} head={7} />
+      <DirectionArrow x1={152} y1={124} x2={152} y2={99} color="#ef4444" width={3} head={7} />
+    </VocabSvgCanvas>
+  ),
 
-  high: factsDimensionArt.high,
+  high: () => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      <line x1="18" y1="166" x2="286" y2="166" stroke="#94a3b8" strokeWidth="2.4" strokeLinecap="round" />
+      {/* Steep alpine peak reaching near top of frame */}
+      <polygon
+        points="62,166 168,36 266,166"
+        fill="#64748b"
+        stroke="#1e2f47"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      <polygon
+        points="168,36 138,73 154,68 168,78 182,67 196,72"
+        fill="#ffffff"
+        stroke="#1e2f47"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      {/* Glowing summit highlight + bright red flag at the HIGH peak */}
+      <circle cx="168" cy="28" r="18" fill="#fde047" opacity="0.45" />
+      <line x1="168" y1="36" x2="168" y2="12" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+      <path
+        d="M 168 13 L 194 20 L 168 27 Z"
+        fill="#ef4444"
+        stroke="#1e2f47"
+        strokeWidth="2"
+        strokeLinejoin="round"
+        className="vv-box vv-anim-wave"
+      />
+      {/* Tall upward elevation arrow */}
+      <line x1="38" y1="166" x2="54" y2="166" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
+      <DirectionArrow x1={46} y1={162} x2={46} y2={28} color="#285bcc" width={3.4} head={8.5} />
+    </VocabSvgCanvas>
+  ),
 
-  low: factsDimensionArt.low,
+  low: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <line x1="18" y1="164" x2="286" y2="164" stroke="#64748b" strokeWidth="2.6" strokeLinecap="round" />
+      {/* Tall muted post showing empty upper space */}
+      <rect x="86" y="24" width="12" height="140" rx="4" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" />
+      <line x1="98" y1="42" x2="146" y2="42" stroke="#cbd5e1" strokeWidth="2.4" strokeDasharray="5 4" strokeLinecap="round" />
+      {/* Bright focal shelf/platform positioned VERY LOW right near the floor */}
+      <GroundShadow cx={166} cy={166} rx={58} ry={5} />
+      <rect x="98" y="138" width="126" height="14" rx="5" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
+      <circle cx="162" cy="126" r="12" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.3" />
+      {/* Downward elevation arrow pointing to the LOW position */}
+      <DirectionArrow x1={250} y1={36} x2={250} y2={138} color="#ef4444" width={3.4} head={8.5} />
+      <line x1="238" y1="145" x2="262" y2="145" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+    </VocabSvgCanvas>
+  ),
 
-  long: factsDimensionArt.long,
+  long: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Left alignment datum */}
+      <line x1="24" y1="34" x2="24" y2="158" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+      {/* Short muted comparison bar above */}
+      <rect x="24" y="48" width="64" height="14" rx="4" fill="#cbd5e1" stroke="#64748b" strokeWidth="1.8" />
+      {/* Extra-LONG golden pencil spanning almost the entire 304px width */}
+      <GroundShadow cx={154} cy={128} rx={124} ry={6} />
+      <g>
+        <rect x="24" y="92" width="18" height="22" rx="4" fill="#fb7185" stroke="#1e2f47" strokeWidth="2.3" />
+        <rect x="40" y="92" width="12" height="22" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.2" />
+        <rect x="52" y="92" width="204" height="22" fill="#facc15" stroke="#1e2f47" strokeWidth="2.3" />
+        <line x1="52" y1="99" x2="256" y2="99" stroke="#eab308" strokeWidth="1.8" />
+        <line x1="52" y1="107" x2="256" y2="107" stroke="#ca8a04" strokeWidth="1.8" />
+        <polygon points="256,92 284,103 256,114" fill="#fde68a" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+        <polygon points="274,99 284,103 274,107" fill="#1e2f47" />
+      </g>
+      {/* Full-span horizontal dimension arrow */}
+      <DirectionArrow x1={154} y1={146} x2={26} y2={146} color="#285bcc" width={3} head={7.5} />
+      <DirectionArrow x1={154} y1={146} x2={282} y2={146} color="#285bcc" width={3} head={7.5} />
+    </VocabSvgCanvas>
+  ),
 
-  short: factsDimensionArt.short,
+  short: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Faint dashed ghost of a long pencil for instant contrast */}
+      <path
+        d="M 34 92 L 254 92 L 278 103 L 254 114 L 34 114 Z"
+        fill="#e2e8f0"
+        opacity="0.45"
+        stroke="#94a3b8"
+        strokeWidth="2"
+        strokeDasharray="6 5"
+      />
+      <GroundShadow cx={74} cy={126} rx={42} ry={5} />
+      {/* Stubby, super-SHORT coral pencil */}
+      <g>
+        <rect x="34" y="92" width="16" height="22" rx="4" fill="#fb7185" stroke="#1e2f47" strokeWidth="2.3" />
+        <rect x="48" y="92" width="10" height="22" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.2" />
+        <rect x="58" y="92" width="34" height="22" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.3" />
+        <line x1="58" y1="100" x2="92" y2="100" stroke="#fca5a5" strokeWidth="2" />
+        <polygon points="92,92 114,103 92,114" fill="#fde68a" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+        <polygon points="106,100 114,103 106,106" fill="#1e2f47" />
+      </g>
+      {/* Crisp stop-bars & inward pinch arrows highlighting SHORT span */}
+      <line x1="34" y1="62" x2="34" y2="144" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
+      <line x1="114" y1="62" x2="114" y2="144" stroke="#285bcc" strokeWidth="2.4" strokeLinecap="round" />
+      <DirectionArrow x1={12} y1={136} x2={31} y2={136} color="#285bcc" width={3} head={7} />
+      <DirectionArrow x1={138} y1={136} x2={117} y2={136} color="#285bcc" width={3} head={7} />
+      <g className="vv-box vv-anim-bounce">
+        <DirectionArrow x1={74} y1={46} x2={74} y2={82} color="#f59e0b" width={3.2} head={7.5} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  narrow: factsDimensionArt.narrow,
+  narrow: () => (
+    <VocabSvgCanvas bg="#f8fafc">
+      {/* Narrow golden path squeezing vertically between two massive canyon/alley walls */}
+      <rect x="134" y="16" width="36" height="160" fill="#fef3c7" />
+      <line x1="152" y1="22" x2="152" y2="170" stroke="#f59e0b" strokeWidth="2.6" strokeDasharray="7 6" strokeLinecap="round" />
+      {/* Left heavy stone block wall */}
+      <path
+        d="M 18 16 L 134 16 L 134 176 L 18 176 Z"
+        fill="#64748b"
+        stroke="#1e2f47"
+        strokeWidth="2.5"
+        strokeLinejoin="round"
+      />
+      <line x1="18" y1="68" x2="134" y2="68" stroke="#475569" strokeWidth="2" />
+      <line x1="18" y1="122" x2="134" y2="122" stroke="#475569" strokeWidth="2" />
+      {/* Right heavy stone block wall */}
+      <path
+        d="M 170 16 L 286 16 L 286 176 L 170 176 Z"
+        fill="#64748b"
+        stroke="#1e2f47"
+        strokeWidth="2.5"
+        strokeLinejoin="round"
+      />
+      <line x1="170" y1="68" x2="286" y2="68" stroke="#475569" strokeWidth="2" />
+      <line x1="170" y1="122" x2="286" y2="122" stroke="#475569" strokeWidth="2" />
+      {/* Bold inward horizontal arrows pressing toward the NARROW gap */}
+      <DirectionArrow x1={74} y1={96} x2={128} y2={96} color="#fbbf24" width={3.6} head={8.5} />
+      <DirectionArrow x1={230} y1={96} x2={176} y2={96} color="#fbbf24" width={3.6} head={8.5} />
+    </VocabSvgCanvas>
+  ),
 
-  thick: factsDimensionArt.thick,
+  thick: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={166} cy={162} rx={86} ry={9} />
+      {/* Muted thin booklet on left for contrast */}
+      <path d="M 32 138 L 72 126 L 88 134 L 48 146 Z" fill="#cbd5e1" stroke="#64748b" strokeWidth="1.8" />
+      {/* Chunky, ultra-THICK hardcover tome in 3D isometric view */}
+      {/* Bottom cover */}
+      <path d="M 102 146 L 194 162 L 254 128 L 162 112 Z" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      {/* Thick stack of pages (56px tall!) */}
+      <path
+        d="M 104 90 L 194 106 L 194 158 L 104 142 Z"
+        fill="#2563eb"
+        stroke="#1e2f47"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M 194 106 L 252 72 L 252 124 L 194 158 Z"
+        fill="#fef3c7"
+        stroke="#1e2f47"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      {[84, 94, 104, 114].map((ry, idx) => (
+        <line
+          key={idx}
+          x1="197"
+          y1={ry + 30}
+          x2="249"
+          y2={ry}
+          stroke="#d97706"
+          strokeWidth="1.5"
+          opacity="0.65"
+        />
+      ))}
+      {/* Top cover */}
+      <path
+        d="M 102 88 L 194 104 L 254 70 L 162 54 Z"
+        fill="#3b82f6"
+        stroke="#1e2f47"
+        strokeWidth="2.5"
+        strokeLinejoin="round"
+      />
+      {/* Caliper dimension bracket highlighting massive spine thickness */}
+      <line x1="258" y1="72" x2="278" y2="72" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+      <line x1="258" y1="126" x2="278" y2="126" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+      <DirectionArrow x1={270} y1={99} x2={270} y2={74} color="#ef4444" width={3} head={6.5} />
+      <DirectionArrow x1={270} y1={99} x2={270} y2={124} color="#ef4444" width={3} head={6.5} />
+    </VocabSvgCanvas>
+  ),
 
-  thin: factsDimensionArt.thin,
+  thin: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Ghosted thick block on left for reference */}
+      <rect
+        x="34"
+        y="68"
+        width="58"
+        height="64"
+        rx="6"
+        fill="#e2e8f0"
+        opacity="0.5"
+        stroke="#94a3b8"
+        strokeWidth="1.8"
+        strokeDasharray="5 4"
+      />
+      <GroundShadow cx={188} cy={154} rx={72} ry={7} />
+      {/* Razor-THIN single sheet/wafer seen in crisp isometric edge profile */}
+      <path
+        d="M 112 99 L 204 113 L 264 85 L 172 71 Z"
+        fill="#60a5fa"
+        stroke="#1e2f47"
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M 112 99 L 204 113 L 264 85 L 264 89 L 204 117 L 112 103 Z"
+        fill="#eff6ff"
+        stroke="#1e2f47"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      {/* Precision pinch arrows pointing above and below the paper-thin edge */}
+      <DirectionArrow x1={204} y1={68} x2={204} y2={106} color="#ef4444" width={3.2} head={7.5} />
+      <DirectionArrow x1={204} y1={156} x2={204} y2={123} color="#ef4444" width={3.2} head={7.5} />
+    </VocabSvgCanvas>
+  ),
 
-  heavy: factsDimensionArt.heavy,
+  heavy: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <line x1="20" y1="164" x2="284" y2="164" stroke="#94a3b8" strokeWidth="2.6" strokeLinecap="round" />
+      <GroundShadow cx={224} cy={165} rx={48} ry={6} opacity={0.18} />
+      {/* Central fulcrum triangle */}
+      <polygon points="142,164 126,126 158,126" fill="#64748b" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      {/* Balance beam tilted sharply DOWN under the heavy right weight */}
+      <line x1="52" y1="92" x2="232" y2="156" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <line x1="52" y1="92" x2="232" y2="156" stroke="#b47b4c" strokeWidth="6.5" strokeLinecap="round" />
+      {/* Small block tossed high on left */}
+      <rect x="44" y="68" width="22" height="22" rx="4" fill="#93c5fd" stroke="#1e2f47" strokeWidth="2" transform="rotate(19 55 79)" />
+      {/* Massive dark cast-iron kettlebell weight slamming down on right */}
+      <g>
+        <path
+          d="M 206 96 A 18 16 0 1 1 242 96"
+          fill="none"
+          stroke="#1e2f47"
+          strokeWidth="7"
+          strokeLinecap="round"
+        />
+        <path
+          d="M 196 102 L 252 102 L 262 156 L 186 156 Z"
+          fill="#1e293b"
+          stroke="#0f172a"
+          strokeWidth="2.6"
+          strokeLinejoin="round"
+        />
+        <line x1="202" y1="112" x2="196" y2="146" stroke="#64748b" strokeWidth="3.5" strokeLinecap="round" />
+      </g>
+      {/* Impact shock lines + downward gravity arrow */}
+      <path d="M 174 156 L 164 150 M 272 156 L 282 150" stroke="#ef4444" strokeWidth="2.6" strokeLinecap="round" />
+      <g className="vv-box vv-anim-slide-down">
+        <DirectionArrow x1={224} y1={34} x2={224} y2={70} color="#ef4444" width={3.6} head={8.5} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  light: factsDimensionArt.light,
+  light: (uid = 'light') => {
+    const id = uid || 'light'
+    return (
+      <VocabSvgCanvas bg="#f4f9ff">
+        <defs>
+          <radialGradient id={`${id}-glow`} cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#fef08a" stopOpacity="0.85" />
+            <stop offset="100%" stopColor="#fef08a" stopOpacity="0" />
+          </radialGradient>
+        </defs>
+        <line x1="20" y1="164" x2="284" y2="164" stroke="#cbd5e1" strokeWidth="2.4" strokeLinecap="round" />
+        {/* Soft golden light halo behind the lifted feather */}
+        <circle cx="218" cy="68" r="54" fill={`url(#${id}-glow)`} />
+        {/* Central fulcrum */}
+        <polygon points="142,164 126,126 158,126" fill="#94a3b8" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+        {/* Balance beam lifted effortlessly HIGH on right */}
+        <line x1="56" y1="146" x2="234" y2="96" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+        <line x1="56" y1="146" x2="234" y2="96" stroke="#b47b4c" strokeWidth="6.5" strokeLinecap="round" />
+        <rect x="52" y="120" width="24" height="24" rx="4" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" transform="rotate(-15 64 132)" />
+        {/* Delicate floating white-and-sky feather drifting gently upward */}
+        <g className="vv-box vv-anim-float">
+          <path
+            d="M 192 84 C 198 54 226 36 252 38 C 244 64 222 82 192 84 Z"
+            fill="#ffffff"
+            stroke="#1e2f47"
+            strokeWidth="2.2"
+            strokeLinejoin="round"
+          />
+          <path d="M 184 90 Q 214 68 248 40" fill="none" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" />
+          <line x1="214" y1="68" x2="208" y2="54" stroke="#bae6fd" strokeWidth="1.8" strokeLinecap="round" />
+          <line x1="226" y1="58" x2="222" y2="46" stroke="#bae6fd" strokeWidth="1.8" strokeLinecap="round" />
+        </g>
+        <DirectionArrow x1={218} y1={134} x2={218} y2={106} color="#0284c7" width={2.8} head={7} />
+      </VocabSvgCanvas>
+    )
+  },
 
-  far: factsDimensionArt.far,
+  far: () => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      {/* Distant horizon hills */}
+      <path d="M 0 84 Q 88 64 176 80 T 304 72 L 304 192 L 0 192 Z" fill="#bbf7d0" />
+      <path d="M 0 98 Q 112 86 210 96 T 304 90 L 304 192 L 0 192 Z" fill="#86efac" />
+      {/* Perspective road tapering into the FAR distance */}
+      <polygon points="56,192 142,192 232,76 222,76" fill="#94a3b8" stroke="#475569" strokeWidth="1.8" />
+      <line x1="99" y1="188" x2="227" y2="78" stroke="#f8fafc" strokeWidth="2.2" strokeDasharray="8 7" />
+      {/* Muted foreground viewer peg */}
+      <circle cx="52" cy="162" r="9" fill="#cbd5e1" stroke="#475569" strokeWidth="2" />
+      {/* Tiny bright red house WAY OUT on the far horizon + pulsing target ring */}
+      <circle cx="228" cy="58" r="18" fill="none" stroke="#ef4444" strokeWidth="2.2" className="vv-box vv-anim-pulse-ring" />
+      <rect x="220" y="54" width="16" height="13" rx="1.5" fill="#ffffff" stroke="#1e2f47" strokeWidth="1.8" />
+      <polygon points="218,55 228,45 238,55" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.8" strokeLinejoin="round" />
+      {/* Long sweeping distance arc arrow from foreground to horizon */}
+      <path
+        d="M 62 148 Q 118 68 206 58"
+        fill="none"
+        stroke="#285bcc"
+        strokeWidth="3"
+        strokeDasharray="6 5"
+        strokeLinecap="round"
+      />
+      <DirectionArrow x1={194} y1={60} x2={210} y2={58} color="#285bcc" width={3.2} head={7.5} />
+    </VocabSvgCanvas>
+  ),
 
-  near: factsDimensionArt.near,
+  near: () => (
+    <VocabSvgCanvas bg="#eaf3ff">
+      <path d="M 0 88 Q 108 72 214 86 T 304 80 L 304 192 L 0 192 Z" fill="#dcfce7" />
+      <polygon points="184,192 238,192 268,84 260,84" fill="#cbd5e1" opacity="0.65" />
+      <GroundShadow cx={142} cy={166} rx={68} ry={8} />
+      {/* Viewer marker right beside the large foreground house */}
+      <circle cx="62" cy="144" r="12" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 46 168 A 16 14 0 0 1 78 168 Z" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Large, crisp house right up CLOSE in the foreground */}
+      <rect x="118" y="96" width="84" height="68" rx="4" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <polygon points="108,98 160,54 212,98" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
+      <rect x="148" y="128" width="24" height="36" rx="3" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.2" />
+      <rect x="128" y="110" width="16" height="16" rx="2" fill="#bae6fd" stroke="#1e2f47" strokeWidth="2" />
+      <rect x="176" y="110" width="16" height="16" rx="2" fill="#bae6fd" stroke="#1e2f47" strokeWidth="2" />
+      {/* Short proximity double arrow right between viewer and house */}
+      <DirectionArrow x1={96} y1={144} x2={79} y2={144} color="#ef4444" width={3} head={6.5} />
+      <DirectionArrow x1={96} y1={144} x2={113} y2={144} color="#ef4444" width={3} head={6.5} />
+    </VocabSvgCanvas>
+  ),
 
   height: () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -981,21 +1466,217 @@ export const LESSON_VECTORS = {
      GROUP 3: Other physical properties (9 terms)
      ======================================================================== */
 
-  'clean': factsPropertyArt['clean'],
+  clean: () => (
+    <VocabSvgCanvas bg="#eff8ff">
+      <GroundShadow cx={152} cy={166} rx={72} ry={8} />
+      {/* Spotless gleaming white porcelain plate */}
+      <circle cx="152" cy="98" r="60" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <circle cx="152" cy="98" r="42" fill="#f8fafc" stroke="#bae6fd" strokeWidth="2" />
+      <line x1="118" y1="68" x2="162" y2="112" stroke="#e0f2fe" strokeWidth="6" strokeLinecap="round" />
+      <line x1="138" y1="64" x2="172" y2="98" stroke="#e0f2fe" strokeWidth="3" strokeLinecap="round" />
+      {/* Floating clean soap bubbles */}
+      <g className="vv-box vv-anim-float">
+        <circle cx="72" cy="64" r="13" fill="#dbeafe" opacity="0.75" stroke="#3b82f6" strokeWidth="1.8" />
+        <circle cx="68" cy="59" r="3" fill="#ffffff" />
+      </g>
+      <g className="vv-box vv-anim-float-delay">
+        <circle cx="236" cy="126" r="10" fill="#dbeafe" opacity="0.75" stroke="#3b82f6" strokeWidth="1.8" />
+        <circle cx="233" cy="122" r="2.4" fill="#ffffff" />
+      </g>
+      {/* Radiant cleanliness sparkles */}
+      <StarFourPoint cx={196} cy={46} r={11} fill="#fbbf24" className="vv-anim-twinkle" />
+      <StarFourPoint cx={102} cy={138} r={9} fill="#38bdf8" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={228} cy={72} r={8} fill="#fbbf24" className="vv-anim-twinkle-3" />
+    </VocabSvgCanvas>
+  ),
 
-  'dirty': factsPropertyArt['dirty'],
+  dirty: () => (
+    <VocabSvgCanvas bg="#f5f3ef">
+      <GroundShadow cx={152} cy={166} rx={72} ry={8} />
+      {/* Same plate covered in messy brown mud splatters & grime */}
+      <circle cx="152" cy="98" r="60" fill="#f1ece1" stroke="#1e2f47" strokeWidth="2.5" />
+      <circle cx="152" cy="98" r="42" fill="#e7dfd0" stroke="#a8a29e" strokeWidth="2" />
+      {/* Mud blotches */}
+      <path
+        d="M 118 78 Q 134 62 152 76 Q 174 68 176 90 Q 190 106 168 118 Q 152 134 134 116 Q 112 114 118 94 Z"
+        fill="#78350f"
+      />
+      <circle cx="184" cy="70" r="9" fill="#92400e" />
+      <circle cx="112" cy="124" r="11" fill="#854d0e" />
+      <circle cx="192" cy="122" r="6" fill="#78350f" />
+      <circle cx="102" cy="84" r="5" fill="#92400e" />
+      {/* Dripping mud drop + rising grime fumes */}
+      <path d="M 152 154 Q 158 164 152 170 Q 146 164 152 154 Z" fill="#78350f" className="vv-box vv-anim-drip" />
+      <path d="M 134 34 Q 128 24 136 16" stroke="#65a30d" strokeWidth="2.6" strokeLinecap="round" className="vv-anim-steam" />
+      <path d="M 170 34 Q 176 24 168 16" stroke="#65a30d" strokeWidth="2.6" strokeLinecap="round" className="vv-anim-steam-2" />
+    </VocabSvgCanvas>
+  ),
 
-  'cold (temperature)': factsPropertyArt['cold (temperature)'],
+  'cold (temperature)': () => (
+    <VocabSvgCanvas bg="#ecfeff">
+      <GroundShadow cx={152} cy={168} rx={92} ry={8} />
+      {/* Thermometer with icy-blue low reading */}
+      <rect x="68" y="28" width="26" height="106" rx="13" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <circle cx="81" cy="140" r="22" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <rect x="76" y="102" width="10" height="34" rx="5" fill="#0284c7" />
+      <circle cx="81" cy="140" r="15" fill="#0284c7" />
+      {[44, 58, 72, 86, 100].map((ty) => (
+        <line key={ty} x1="98" y1={ty} x2="106" y2={ty} stroke="#64748b" strokeWidth="2" strokeLinecap="round" />
+      ))}
+      {/* Shivering translucent ice cube + 6-axis crystal snowflake */}
+      <g className="vv-box vv-anim-shiver">
+        <rect x="136" y="102" width="52" height="52" rx="10" fill="#bae6fd" stroke="#0284c7" strokeWidth="2.4" />
+        <line x1="146" y1="114" x2="168" y2="114" stroke="#ffffff" strokeWidth="3.5" strokeLinecap="round" />
+      </g>
+      <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '222px 66px' }}>
+        {[0, 60, 120].map((deg) => (
+          <g key={deg} transform={`rotate(${deg} 222 66)`}>
+            <line x1="222" y1="36" x2="222" y2="96" stroke="#0284c7" strokeWidth="3" strokeLinecap="round" />
+            <path d="M 215 46 L 222 53 L 229 46" fill="none" stroke="#0284c7" strokeWidth="2.2" strokeLinecap="round" />
+            <path d="M 215 86 L 222 79 L 229 86" fill="none" stroke="#0284c7" strokeWidth="2.2" strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+      <circle cx="154" cy="52" r="4" fill="#38bdf8" className="vv-anim-snow" />
+      <circle cx="258" cy="116" r="4" fill="#38bdf8" className="vv-anim-snow-2" />
+    </VocabSvgCanvas>
+  ),
 
-  'hot': factsPropertyArt['hot'],
+  hot: () => (
+    <VocabSvgCanvas bg="#fff7ed">
+      <GroundShadow cx={152} cy={168} rx={92} ry={8} />
+      {/* Thermometer surging all the way to the top in blazing red */}
+      <circle cx="81" cy="40" r="20" fill="none" stroke="#ef4444" strokeWidth="2.2" className="vv-box vv-anim-pulse-ring" />
+      <rect x="68" y="28" width="26" height="106" rx="13" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <circle cx="81" cy="140" r="22" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" />
+      <rect x="75" y="38" width="12" height="98" rx="6" fill="#ef4444" />
+      <circle cx="81" cy="140" r="15" fill="#ef4444" />
+      {[44, 58, 72, 86, 100].map((ty) => (
+        <line key={ty} x1="98" y1={ty} x2="106" y2={ty} stroke="#b91c1c" strokeWidth="2" strokeLinecap="round" />
+      ))}
+      {/* Blazing layered flame + rising heat waves */}
+      <g className="vv-box vv-anim-flame">
+        <path
+          d="M 198 158 C 156 158 148 112 176 82 C 174 100 186 102 194 84 C 202 64 196 48 196 48 C 228 68 244 108 228 138 C 222 150 212 158 198 158 Z"
+          fill="#f97316"
+          stroke="#1e2f47"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M 198 156 C 176 156 172 128 188 108 C 194 118 202 114 204 100 C 218 114 222 138 210 150 C 206 154 202 156 198 156 Z"
+          fill="#facc15"
+        />
+      </g>
+      <path d="M 154 64 Q 148 48 156 34" stroke="#ef4444" strokeWidth="2.8" strokeLinecap="round" className="vv-anim-steam" />
+      <path d="M 244 74 Q 250 58 242 44" stroke="#f97316" strokeWidth="2.8" strokeLinecap="round" className="vv-anim-steam-2" />
+    </VocabSvgCanvas>
+  ),
 
-  'loose': factsPropertyArt['loose'],
+  loose: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={166} rx={96} ry={7} />
+      {/* Cylindrical post with a WIDE, SLACK, UNTIED rope loop hanging loosely around it */}
+      <rect x="132" y="34" width="40" height="124" rx="10" fill="#93c5fd" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Slack open rope loop drooping far away from the post */}
+      <path
+        d="M 24 88 Q 76 118 112 108 C 82 146 222 146 192 108 Q 228 118 280 88"
+        fill="none"
+        stroke="#1e2f47"
+        strokeWidth="12"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 24 88 Q 76 118 112 108 C 82 146 222 146 192 108 Q 228 118 280 88"
+        fill="none"
+        stroke="#eab308"
+        strokeWidth="7.5"
+        strokeLinecap="round"
+      />
+      {/* Outward slack arrows showing roomy loose gap */}
+      <DirectionArrow x1={126} y1={92} x2={92} y2={92} color="#285bcc" width={2.8} head={6.5} />
+      <DirectionArrow x1={178} y1={92} x2={212} y2={92} color="#285bcc" width={2.8} head={6.5} />
+    </VocabSvgCanvas>
+  ),
 
-  'tight': factsPropertyArt['tight'],
+  tight: () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={166} rx={96} ry={7} />
+      {/* Soft blue bolster pinched sharply INWARD at the waist by a taut knotted rope */}
+      <path
+        d="M 122 36 Q 152 30 182 36 Q 186 72 166 96 Q 186 120 182 156 Q 152 162 122 156 Q 118 120 138 96 Q 118 72 122 36 Z"
+        fill="#60a5fa"
+        stroke="#1e2f47"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      {/* Dead-straight taut rope pulled hard from both sides */}
+      <line x1="22" y1="96" x2="282" y2="96" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <line x1="22" y1="96" x2="282" y2="96" stroke="#eab308" strokeWidth="6.8" strokeLinecap="round" />
+      {/* Clinched central knot */}
+      <rect x="140" y="86" width="24" height="20" rx="6" fill="#ca8a04" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Tension pull arrows + strain ticks */}
+      <DirectionArrow x1={68} y1={74} x2={28} y2={74} color="#ef4444" width={3} head={7} />
+      <DirectionArrow x1={236} y1={74} x2={276} y2={74} color="#ef4444" width={3} head={7} />
+      <path d="M 142 74 L 136 66 M 162 74 L 168 66" stroke="#ef4444" strokeWidth="2.5" strokeLinecap="round" />
+    </VocabSvgCanvas>
+  ),
 
-  'loud': factsPropertyArt['loud'],
+  loud: () => (
+    <VocabSvgCanvas bg="#fff1f2">
+      <GroundShadow cx={112} cy={166} rx={68} ry={7} />
+      {/* Vibrating megaphone blasting huge sound waves + maxed-out 5-bar decibel meter */}
+      <g className="vv-box vv-anim-shiver">
+        <rect x="34" y="86" width="22" height="26" rx="5" fill="#1e293b" stroke="#1e2f47" strokeWidth="2.3" />
+        <path d="M 46 112 L 54 142 L 68 140 L 60 112 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+        <polygon points="56,84 128,50 128,148 56,114" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.5" strokeLinejoin="round" />
+        <polygon points="114,57 128,50 128,148 114,141" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+      </g>
+      {/* Expanding acoustic shockwaves */}
+      <path d="M 144 76 A 28 28 0 0 1 144 122" fill="none" stroke="#f97316" strokeWidth="4" strokeLinecap="round" />
+      <path d="M 162 60 A 48 48 0 0 1 162 138" fill="none" stroke="#ef4444" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 180 44 A 68 68 0 0 1 180 154" fill="none" stroke="#dc2626" strokeWidth="4.5" strokeLinecap="round" className="vv-box vv-anim-pulse-ring" />
+      {/* Maxed 5/5 decibel level bars on right */}
+      {[0, 1, 2, 3, 4].map((i) => {
+        const bh = 28 + i * 22
+        const bx = 216 + i * 13
+        const fill = i >= 3 ? '#ef4444' : i === 2 ? '#f97316' : '#facc15'
+        return <rect key={i} x={bx} y={154 - bh} width="9" height={bh} rx="3" fill={fill} stroke="#1e2f47" strokeWidth="1.8" />
+      })}
+    </VocabSvgCanvas>
+  ),
 
-  'quiet': factsPropertyArt['quiet'],
+  quiet: () => (
+    <VocabSvgCanvas bg="#f0fdfa">
+      <GroundShadow cx={108} cy={166} rx={62} ry={7} />
+      {/* Calm cushioned hush circle around speaker emitting only a tiny whisper dot */}
+      <circle cx="96" cy="98" r="52" fill="#ccfbf1" stroke="#5eead4" strokeWidth="2.2" strokeDasharray="6 5" />
+      <rect x="64" y="84" width="20" height="28" rx="4" fill="#94a3b8" stroke="#1e2f47" strokeWidth="2.3" />
+      <polygon points="84,84 114,64 114,132 84,112" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.3" strokeLinejoin="round" />
+      {/* Tiny single soft whisper arc */}
+      <path d="M 126 91 A 10 10 0 0 1 126 105" fill="none" stroke="#0d9488" strokeWidth="2.8" strokeLinecap="round" />
+      {/* 5-bar decibel meter dropped all the way down to bar 1 (quietest level) */}
+      {[0, 1, 2, 3, 4].map((i) => {
+        const bh = 28 + i * 22
+        const bx = 196 + i * 14
+        const active = i === 0
+        return (
+          <rect
+            key={i}
+            x={bx}
+            y={154 - bh}
+            width="10"
+            height={bh}
+            rx="3"
+            fill={active ? '#14b8a6' : '#e2e8f0'}
+            stroke={active ? '#1e2f47' : '#cbd5e1'}
+            strokeWidth={active ? 2.2 : 1.6}
+          />
+        )
+      })}
+      <DirectionArrow x1={201} y1={86} x2={201} y2={118} color="#0d9488" width={3.2} head={7.5} />
+    </VocabSvgCanvas>
+  ),
 
   sharp: (uid = 'sharp') => {
     const id = uid || 'sharp'

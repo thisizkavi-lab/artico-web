@@ -1,5 +1,4 @@
 import React from 'react'
-import Family20Context from './Family20Context'
 import {
   DirectionArrow,
   GroundShadow,
@@ -238,6 +237,19 @@ function HeroBackdrop({ cx = 233, cy = 98, r = 54, fill = '#ffffff', ring = '#db
   )
 }
 
+function WavingArm({ sx, sy, hx, hy, sleeve = BLUE, skin = SKIN, handR = 6.5, delay = false }) {
+  return (
+    <g
+      className={`vv-pivot ${delay ? 'vv-anim-pendulum' : 'vv-anim-swing'}`}
+      style={{ transformOrigin: `${sx}px ${sy}px` }}
+    >
+      <line x1={sx} y1={sy} x2={hx} y2={hy} stroke={INK} strokeWidth="11.5" strokeLinecap="round" />
+      <line x1={sx} y1={sy} x2={hx} y2={hy} stroke={sleeve} strokeWidth="7" strokeLinecap="round" />
+      <circle cx={hx} cy={hy} r={handR} fill={skin} stroke={INK} strokeWidth="2" />
+    </g>
+  )
+}
+
 /* Expressive bust helper for Hero portraits (customizable features & attire) */
 function PortraitFace({
   cx,
@@ -449,18 +461,16 @@ export const LESSON_VECTORS = {
         <CurvedArrow d="M 82 118 Q 62 104 58 82" tipX={58} tipY={82} angleDeg={-90} color={BLUE} />
       </PedigreeCard>
 
-      {/* Hero: Smiling Dad with shirt, tie & beard, small muted child hand at side */}
+      {/* Hero: Smiling Dad with shirt, tie & beard, waving arm + small muted child */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#eff6ff" ring="#bfdbfe" />
+      <WavingArm sx={203} sy={134} hx={186} hy={108} sleeve="#2563eb" skin={SKIN_WARM} />
       <path d="M 192 150 C 195 112 267 112 270 150 Z" fill="#2563eb" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
       {/* White collar & red tie */}
       <polygon points="220,116 231,126 242,116 236,112 226,112" fill="#ffffff" stroke={INK} strokeWidth="1.7" />
       <polygon points="228,123 234,123 236,148 231,152 226,148" fill={CORAL} stroke={INK} strokeWidth="1.7" />
       <PortraitFace cx={231} cy={82} r={22} skin={SKIN_WARM} mustache beard />
       <path d="M 210 74 C 211 50 251 50 252 74 C 242 65 220 65 210 74 Z" fill={HAIR_DARK} stroke={INK} strokeWidth="2" />
-      {/* Waving dad hand + muted small kid silhouette on lower right */}
-      <g className="vv-box vv-anim-wave">
-        <circle cx={191} cy={112} r="7.5" fill={SKIN_WARM} stroke={INK} strokeWidth="2" />
-      </g>
+      {/* Muted small kid silhouette on lower right */}
       <circle cx={274} cy={132} r="9.5" fill={MUTED_FILL} stroke={MUTED_INK} strokeWidth="1.8" />
       <path d="M 263 154 C 264 141 284 141 285 154 Z" fill={MUTED_DARK} stroke={MUTED_INK} strokeWidth="1.8" />
       <DirectionArrow x1={276} y1={42} x2={255} y2={58} color={BLUE} width={3} head={7} />
@@ -797,15 +807,13 @@ export const LESSON_VECTORS = {
 
       {/* Highlighted Grandson */}
       <CalloutHalo cx={246} cy={114} rx={34} ry={38} color={BLUE} />
+      <WavingArm sx={263} sy={138} hx={277} hy={116} sleeve={TEAL} skin={SKIN_WARM} handR={6} />
       <path d="M 218 152 C 221 122 271 122 274 152 Z" fill={TEAL} stroke={INK} strokeWidth="2.3" />
       <line x1="224" y1="138" x2="268" y2="138" stroke="#fde047" strokeWidth="3" />
       <PortraitFace cx={246} cy={105} r={17.5} skin={SKIN_WARM} freckles />
       {/* Red baseball cap */}
       <path d="M 228 97 C 229 79 263 79 264 97 Z" fill={CORAL} stroke={INK} strokeWidth="1.9" />
       <path d="M 244 95 L 271 97 Q 268 91 252 91 Z" fill="#b91c1c" stroke={INK} strokeWidth="1.6" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={275} cy={126} r="6.5" fill={SKIN_WARM} stroke={INK} strokeWidth="1.8" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -863,6 +871,16 @@ export const LESSON_VECTORS = {
       {[96, 208].map((cx, idx) => (
         <g key={cx}>
           <CalloutHalo cx={cx} cy={120} rx={42} ry={48} color={TEAL} />
+          <WavingArm
+            sx={idx === 0 ? cx - 20 : cx + 20}
+            sy={144}
+            hx={idx === 0 ? cx - 36 : cx + 36}
+            hy={120}
+            sleeve={TEAL}
+            skin={SKIN}
+            handR={6.5}
+            delay={idx === 1}
+          />
           <path d={`M ${cx - 30} 166 C ${cx - 27} 126 ${cx + 27} 126 ${cx + 30} 166 Z`} fill={TEAL} stroke={INK} strokeWidth="2.4" />
           <line x1={cx - 24} y1="146" x2={cx + 24} y2="146" stroke="#fde047" strokeWidth="4" />
           <line x1={cx - 27} y1="156" x2={cx + 27} y2="156" stroke="#ffffff" strokeWidth="3.5" />
@@ -874,9 +892,6 @@ export const LESSON_VECTORS = {
             strokeWidth="2"
           />
           <path d={`M ${cx - 2} 79 Q ${cx + 5} 70 ${cx + 9} 78`} fill="none" stroke={HAIR_AUBURN} strokeWidth="3" strokeLinecap="round" />
-          <g className={`vv-box ${idx === 0 ? 'vv-anim-wave' : 'vv-anim-wave-delay'}`}>
-            <circle cx={idx === 0 ? cx - 34 : cx + 34} cy={128} r="7" fill={SKIN} stroke={INK} strokeWidth="2" />
-          </g>
         </g>
       ))}
       {/* Equals sign between identical twins */}
@@ -947,9 +962,13 @@ export const LESSON_VECTORS = {
       <path d="M 238 150 C 240 118 280 118 282 150 Z" fill={ROSE} stroke={INK} strokeWidth="2.2" />
       <PortraitFace cx={259} cy={99} r={16.5} skin={SKIN} />
       <path d="M 243 93 C 246 78 272 78 275 93 Q 259 86 243 93 Z" fill={HAIR_BROWN} />
-      {/* High-five arms & sparkle */}
-      <path d="M 218 126 L 232 106 L 246 126" fill="none" stroke={SKIN} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 218 126 L 232 106 L 246 126" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      {/* Connected high-five arms & hands */}
+      <line x1="218" y1="132" x2="230" y2="108" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <line x1="218" y1="132" x2="230" y2="108" stroke={BLUE} strokeWidth="6" strokeLinecap="round" />
+      <line x1="246" y1="132" x2="234" y2="108" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <line x1="246" y1="132" x2="234" y2="108" stroke={ROSE} strokeWidth="6" strokeLinecap="round" />
+      <circle cx="229" cy="105" r="5" fill={SKIN_WARM} stroke={INK} strokeWidth="1.8" />
+      <circle cx="235" cy="105" r="5" fill={SKIN} stroke={INK} strokeWidth="1.8" />
       <StarFourPoint cx={232} cy={66} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
@@ -969,15 +988,13 @@ export const LESSON_VECTORS = {
 
       {/* Hero: Friendly Brother in royal-blue varsity hoodie waving */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#eff6ff" ring="#bfdbfe" />
+      <WavingArm sx={258} sy={134} hx={275} hy={108} sleeve="#2563eb" skin={SKIN_WARM} />
       <path d="M 196 150 C 199 112 267 112 270 150 Z" fill="#2563eb" stroke={INK} strokeWidth="2.4" />
       {/* Varsity white collar & shoulder stripes */}
       <path d="M 218 116 Q 233 128 248 116" fill="none" stroke="#ffffff" strokeWidth="3.2" strokeLinecap="round" />
       <line x1="233" y1="124" x2="233" y2="150" stroke="#ffffff" strokeWidth="2.2" />
       <PortraitFace cx={233} cy={84} r={21} skin={SKIN_WARM} />
       <path d="M 212 78 C 213 54 253 54 254 78 L 245 71 L 234 76 L 222 70 Z" fill={HAIR_DARK} stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={274} cy={112} r="7.5" fill={SKIN_WARM} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -996,6 +1013,7 @@ export const LESSON_VECTORS = {
 
       {/* Hero: Friendly Sister with side ponytail, headband & berry sweater waving */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#fdf2f8" ring="#fbcfe8" />
+      <WavingArm sx={258} sy={135} hx={275} hy={110} sleeve={ROSE} skin={SKIN} />
       {/* Side ponytail */}
       <path d="M 252 74 C 272 72 278 96 266 112 C 258 104 256 88 252 74 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="2" />
       <path d="M 198 150 C 201 114 265 114 268 150 Z" fill={ROSE} stroke={INK} strokeWidth="2.4" />
@@ -1004,9 +1022,6 @@ export const LESSON_VECTORS = {
       <path d="M 212 80 C 215 56 251 56 254 80 Q 233 69 212 80 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="1.9" />
       {/* Yellow headband */}
       <path d="M 214 75 A 20 18 0 0 1 252 75" fill="none" stroke="#fbbf24" strokeWidth="3.6" strokeLinecap="round" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={273} cy={114} r="7" fill={SKIN} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1027,19 +1042,18 @@ export const LESSON_VECTORS = {
         <DirectionArrow x1={70} y1={136} x2={104} y2={136} color={TEAL} width={2.6} head={6} />
       </PedigreeCard>
 
-      {/* Hero: Stepbrother in olive-teal hoodie giving friendly fist-bump under wedding rings badge */}
+      {/* Hero: Stepbrother in olive-teal hoodie waving beside muted Ego under wedding rings badge */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#f0fdfa" ring="#99f6e4" />
       <WeddingRings cx={270} cy={50} scale={0.82} sparkle />
+      <WavingArm sx={260} sy={135} hx={276} hy={110} sleeve={TEAL} skin={SKIN} handR={6.5} />
       <path d="M 200 150 C 203 114 267 114 270 150 Z" fill={TEAL} stroke={INK} strokeWidth="2.4" />
       <path d="M 222 116 L 235 132 L 248 116" fill="#fef3c7" stroke={INK} strokeWidth="1.7" />
       <PortraitFace cx={235} cy={86} r={20} skin={SKIN} freckles />
       <path d="M 215 80 C 217 57 253 57 255 80 L 244 74 L 233 79 L 223 73 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="1.9" />
-      {/* Friendly fist-bump with Ego's muted blue sleeve on left */}
-      <rect x="176" y="122" width="18" height="11" rx="5" fill="#93c5fd" stroke={BLUE} strokeWidth="1.8" />
-      <circle cx="197" cy="127.5" r="6" fill="#dbeafe" stroke={BLUE} strokeWidth="1.8" />
-      <g className="vv-box vv-anim-slide-left">
-        <circle cx={211} cy={127.5} r="6.5" fill={SKIN} stroke={INK} strokeWidth="2" />
-      </g>
+      {/* Muted blue Ego silhouette on lower-left + warm blended-family star */}
+      <circle cx={190} cy={128} r="10" fill="#dbeafe" stroke={BLUE} strokeWidth="1.9" />
+      <path d="M 178 152 C 179 139 201 139 202 152 Z" fill="#93c5fd" stroke={BLUE} strokeWidth="1.9" />
+      <StarFourPoint cx={202} cy={104} r={6.5} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
 
@@ -1058,17 +1072,19 @@ export const LESSON_VECTORS = {
         <DirectionArrow x1={70} y1={136} x2={104} y2={136} color={PURPLE} width={2.6} head={6} />
       </PedigreeCard>
 
-      {/* Hero: Stepsister in violet cardigan with braided crown & wedding rings badge */}
+      {/* Hero: Stepsister in violet cardigan waving beside muted Ego & wedding rings badge */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#f5f3ff" ring="#ddd6fe" />
       <WeddingRings cx={270} cy={50} scale={0.82} sparkle />
+      <WavingArm sx={258} sy={135} hx={275} hy={110} sleeve={PURPLE} skin={SKIN_WARM} handR={6.5} />
       <path d="M 206 86 C 204 56 266 56 264 86 L 268 120 L 202 120 Z" fill={HAIR_AUBURN} stroke={INK} strokeWidth="2" />
       <path d="M 202 150 C 205 114 265 114 268 150 Z" fill={PURPLE} stroke={INK} strokeWidth="2.4" />
       <path d="M 224 116 Q 235 130 246 116 Z" fill="#fef3c7" stroke={INK} strokeWidth="1.6" />
       <PortraitFace cx={235} cy={86} r={19.5} skin={SKIN_WARM} />
       <path d="M 215 80 C 218 58 252 58 255 80 Q 235 70 215 80 Z" fill={HAIR_AUBURN} />
-      {/* Ego's muted sleeve on left + warm heart */}
-      <rect x="176" y="124" width="18" height="11" rx="5" fill="#93c5fd" stroke={BLUE} strokeWidth="1.8" />
-      <HeartGlyph cx={202} cy={114} s={6} fill="#c084fc" stroke={PURPLE} className="vv-anim-heartbeat" />
+      {/* Muted blue Ego silhouette on lower-left + warm heart */}
+      <circle cx={190} cy={128} r="10" fill="#dbeafe" stroke={BLUE} strokeWidth="1.9" />
+      <path d="M 178 152 C 179 139 201 139 202 152 Z" fill="#93c5fd" stroke={BLUE} strokeWidth="1.9" />
+      <HeartGlyph cx={203} cy={106} s={6} fill="#c084fc" stroke={PURPLE} className="vv-anim-heartbeat" />
     </VocabSvgCanvas>
   ),
 
@@ -1090,6 +1106,7 @@ export const LESSON_VECTORS = {
 
       {/* Hero: Stylish Aunt with chic bob hair, glasses, drop earrings & emerald scarf */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#fdf2f8" ring="#fbcfe8" />
+      <WavingArm sx={258} sy={135} hx={274} hy={112} sleeve={ROSE} skin={SKIN} />
       <path d="M 203 86 C 201 52 265 52 263 86 C 264 102 256 108 250 108 L 216 108 C 210 108 202 102 203 86 Z" fill={HAIR_DARK} stroke={INK} strokeWidth="2.1" />
       <path d="M 198 150 C 201 114 265 114 268 150 Z" fill={ROSE} stroke={INK} strokeWidth="2.4" />
       {/* Chic amber neck scarf */}
@@ -1098,9 +1115,6 @@ export const LESSON_VECTORS = {
       <path d="M 213 78 C 216 56 250 56 253 78 Q 234 68 213 78 Z" fill={HAIR_DARK} />
       <circle cx={211} cy={93} r="3.2" fill={TEAL} stroke={INK} strokeWidth="1.3" />
       <circle cx={255} cy={93} r="3.2" fill={TEAL} stroke={INK} strokeWidth="1.3" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={273} cy={116} r="7" fill={SKIN} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1121,14 +1135,12 @@ export const LESSON_VECTORS = {
 
       {/* Hero: Jovial Uncle with friendly mustache, glasses, amber vest & teal shirt */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#f0fdfa" ring="#99f6e4" />
+      <WavingArm sx={258} sy={134} hx={275} hy={110} sleeve={TEAL} skin={SKIN_WARM} />
       <path d="M 196 150 C 199 112 267 112 270 150 Z" fill={TEAL} stroke={INK} strokeWidth="2.4" />
       {/* Warm amber sweater-vest center */}
       <path d="M 212 116 L 233 136 L 254 116 L 258 150 L 208 150 Z" fill="#f59e0b" stroke={INK} strokeWidth="1.9" strokeLinejoin="round" />
       <PortraitFace cx={233} cy={84} r={21} skin={SKIN_WARM} glasses mustache />
       <path d="M 212 76 C 214 53 252 53 254 76 Q 233 68 212 76 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="2" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={274} cy={114} r="7.5" fill={SKIN_WARM} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1151,6 +1163,7 @@ export const LESSON_VECTORS = {
 
       {/* Hero: Cheerful peer Cousin in sunny orange-and-navy hoodie */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#fffbeb" ring="#fde68a" />
+      <WavingArm sx={258} sy={135} hx={275} hy={110} sleeve="#f97316" skin={SKIN_DEEP} />
       <path d="M 198 150 C 201 114 265 114 268 150 Z" fill="#f97316" stroke={INK} strokeWidth="2.4" />
       <path d="M 216 116 Q 233 130 250 116" fill="#1e3a8a" stroke={INK} strokeWidth="1.8" />
       <line x1="224" y1="124" x2="222" y2="140" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" />
@@ -1160,9 +1173,6 @@ export const LESSON_VECTORS = {
       {[-14, -7, 0, 7, 14].map((dx) => (
         <circle key={dx} cx={233 + dx} cy={67 + Math.abs(dx) * 0.25} r="7" fill={HAIR_DARK} stroke={INK} strokeWidth="1.5" />
       ))}
-      <g className="vv-box vv-anim-wave">
-        <circle cx={273} cy={114} r="7" fill={SKIN_DEEP} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1250,14 +1260,12 @@ export const LESSON_VECTORS = {
       {/* Hero: Sharp Brother-in-law in navy blazer & teal tie + wedding rings badge */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#eff6ff" ring="#bfdbfe" />
       <WeddingRings cx={192} cy={52} scale={0.85} sparkle />
+      <WavingArm sx={258} sy={134} hx={275} hy={110} sleeve="#1e3a8a" skin={SKIN} />
       <path d="M 196 150 C 199 112 267 112 270 150 Z" fill="#1e3a8a" stroke={INK} strokeWidth="2.4" />
       <polygon points="221,115 233,136 245,115" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
       <polygon points="230,122 236,122 237,148 233,151 229,148" fill={TEAL} stroke={INK} strokeWidth="1.5" />
       <PortraitFace cx={233} cy={85} r={20.5} skin={SKIN} />
       <path d="M 212 78 C 214 55 252 55 254 78 Q 236 67 212 78 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="2" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={274} cy={114} r="7" fill={SKIN} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1279,6 +1287,7 @@ export const LESSON_VECTORS = {
       {/* Hero: Warm Sister-in-law in plum blazer & pearl studs + wedding rings badge */}
       <HeroBackdrop cx={233} cy={98} r={55} fill="#fdf2f8" ring="#fbcfe8" />
       <WeddingRings cx={192} cy={52} scale={0.85} sparkle />
+      <WavingArm sx={258} sy={135} hx={275} hy={110} sleeve="#9333ea" skin={SKIN_WARM} />
       <path d="M 203 86 C 200 54 266 54 263 86 L 268 122 L 198 122 Z" fill={HAIR_DARK} stroke={INK} strokeWidth="2.1" />
       <path d="M 198 150 C 201 114 265 114 268 150 Z" fill="#9333ea" stroke={INK} strokeWidth="2.4" />
       <polygon points="222,116 233,134 244,116" fill="#fdf2f8" stroke={INK} strokeWidth="1.6" />
@@ -1286,9 +1295,6 @@ export const LESSON_VECTORS = {
       <path d="M 213 79 C 216 57 250 57 253 79 Q 233 69 213 79 Z" fill={HAIR_DARK} />
       <circle cx={212} cy={91} r="2.8" fill="#ffffff" stroke={INK} strokeWidth="1.2" />
       <circle cx={254} cy={91} r="2.8" fill="#ffffff" stroke={INK} strokeWidth="1.2" />
-      <g className="vv-box vv-anim-wave">
-        <circle cx={274} cy={114} r="7" fill={SKIN_WARM} stroke={INK} strokeWidth="2" />
-      </g>
     </VocabSvgCanvas>
   ),
 
@@ -1516,14 +1522,18 @@ export const LESSON_VECTORS = {
       <polygon points="203,116 207,116 208,142 202,142" fill={CORAL} />
       <PortraitFace cx={205} cy={76} r={18} skin={SKIN_WARM} mustache />
       <path d="M 187 70 C 189 50 221 50 223 70 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="1.9" />
-      <rect x="216" y="140" width="22" height="17" rx="3" fill="#92400e" stroke={INK} strokeWidth="1.8" />
+      <path d="M 218 142 L 218 137 L 228 137 L 228 142" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="211" y="142" width="24" height="17" rx="3" fill="#92400e" stroke={INK} strokeWidth="1.8" />
+      <rect x="221" y="148" width="4" height="4" rx="1" fill="#fbbf24" />
 
       {/* Adult 3: Woman in amber trenchcoat holding coffee cup */}
       <path d="M 234 164 C 236 112 282 112 284 164 Z" fill="#d97706" stroke={INK} strokeWidth="2.2" />
       <PortraitFace cx={259} cy={85} r={17} skin={SKIN_DEEP} />
       <circle cx={259} cy={60} r="7.5" fill={HAIR_DARK} stroke={INK} strokeWidth="1.7" />
       <path d="M 242 79 C 244 61 274 61 276 79 Z" fill={HAIR_DARK} />
-      <rect x="242" y="132" width="11" height="15" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
+      <rect x="255" y="138" width="12" height="16" rx="2" fill="#ffffff" stroke={INK} strokeWidth="1.6" />
+      <rect x="253" y="134" width="16" height="4.5" rx="1.8" fill="#1e293b" stroke={INK} strokeWidth="1.2" />
+      <rect x="255" y="144" width="12" height="5" fill="#fbbf24" stroke={INK} strokeWidth="1.1" />
     </VocabSvgCanvas>
   ),
 
@@ -1580,6 +1590,13 @@ export const LESSON_VECTORS = {
       <rect x="139" y="132" width="11" height="22" rx="5" transform="rotate(-24 144 142)" fill={SKIN_WARM} stroke={INK} strokeWidth="2" />
       <rect x="112" y="156" width="18" height="9" rx="4" fill={CORAL} stroke={INK} strokeWidth="2" />
       <rect x="143" y="147" width="18" height="9" rx="4" transform="rotate(-24 152 151)" fill={CORAL} stroke={INK} strokeWidth="2" />
+      {/* Balance arms for kicking */}
+      <line x1="114" y1="106" x2="92" y2="118" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <line x1="114" y1="106" x2="92" y2="118" stroke={SKIN_WARM} strokeWidth="6" strokeLinecap="round" />
+      <line x1="114" y1="106" x2="104" y2="111" stroke="#3b82f6" strokeWidth="6.5" strokeLinecap="round" />
+      <line x1="148" y1="106" x2="168" y2="116" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <line x1="148" y1="106" x2="168" y2="116" stroke={SKIN_WARM} strokeWidth="6" strokeLinecap="round" />
+      <line x1="148" y1="106" x2="158" y2="111" stroke="#3b82f6" strokeWidth="6.5" strokeLinecap="round" />
       {/* Denim shorts & striped sporty tee */}
       <rect x="112" y="122" width="38" height="20" rx="5" fill="#1e40af" stroke={INK} strokeWidth="2.2" />
       <path d="M 106 126 C 109 92 153 92 156 126 Z" fill="#3b82f6" stroke={INK} strokeWidth="2.3" />
@@ -1650,14 +1667,20 @@ export const LESSON_VECTORS = {
       <circle cx={110} cy={65} r="4.2" fill={ROSE} stroke={INK} strokeWidth="1.4" />
       <circle cx={160} cy={65} r="4.2" fill={ROSE} stroke={INK} strokeWidth="1.4" />
 
+      {/* Connected arms -- right hand holding pinwheel handle */}
+      <line x1="119" y1="106" x2="100" y2="124" stroke={INK} strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="119" y1="106" x2="100" y2="124" stroke={SKIN} strokeWidth="5.5" strokeLinecap="round" />
+      <line x1="151" y1="106" x2="168" y2="118" stroke={INK} strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="151" y1="106" x2="168" y2="118" stroke={SKIN} strokeWidth="5.5" strokeLinecap="round" />
       {/* Sunny A-line dress */}
       <polygon points="118,96 152,96 166,144 104,144" fill="#fbbf24" stroke={INK} strokeWidth="2.3" strokeLinejoin="round" />
       <path d="M 122 96 Q 135 106 148 96" fill="#ffffff" stroke={INK} strokeWidth="1.7" />
       <PortraitFace cx={135} cy={72} r={20.5} skin={SKIN} />
       <path d="M 115 66 C 118 44 152 44 155 66 Q 135 56 115 66 Z" fill={HAIR_BROWN} stroke={INK} strokeWidth="1.9" />
 
-      {/* Spinning colorful pinwheel held in right hand */}
-      <line x1="162" y1="118" x2="206" y2="76" stroke="#92400e" strokeWidth="3" strokeLinecap="round" />
+      {/* Spinning colorful pinwheel held cleanly in right hand */}
+      <line x1="164" y1="120" x2="206" y2="76" stroke="#92400e" strokeWidth="3.2" strokeLinecap="round" />
+      <circle cx="169" cy="117" r="5" fill={SKIN} stroke={INK} strokeWidth="1.8" />
       <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '206px 76px' }}>
         <path d="M 206 76 L 206 50 Q 222 54 216 76 Z" fill={ROSE} stroke={INK} strokeWidth="1.6" />
         <path d="M 206 76 L 232 76 Q 228 92 206 86 Z" fill="#38bdf8" stroke={INK} strokeWidth="1.6" />
@@ -1709,10 +1732,16 @@ export const LESSON_VECTORS = {
       <text x="50" y="38.5" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">13-19</text>
 
       {/* Teenager 1: Teen boy in hoodie, over-ear headphones & skateboard */}
+      {/* Skateboard with wheels & deck stripe tucked under arm */}
+      <g transform="rotate(-12 72 139)">
+        <circle cx="63" cy="126" r="4" fill="#1e293b" stroke={INK} strokeWidth="1.5" />
+        <circle cx="63" cy="152" r="4" fill="#1e293b" stroke={INK} strokeWidth="1.5" />
+        <rect x="64" y="112" width="16" height="54" rx="8" fill="#f97316" stroke={INK} strokeWidth="2" />
+        <rect x="69" y="118" width="6" height="42" rx="3" fill="#fde047" />
+      </g>
       <path d="M 78 164 C 82 114 146 114 150 164 Z" fill={PURPLE} stroke={INK} strokeWidth="2.4" />
       <path d="M 98 118 Q 114 132 130 118" fill="#ede9fe" stroke={INK} strokeWidth="1.7" />
-      {/* Skateboard tucked at side */}
-      <rect x="64" y="114" width="16" height="50" rx="8" transform="rotate(-12 72 139)" fill="#f97316" stroke={INK} strokeWidth="2" />
+      <circle cx="77" cy="138" r="6" fill={SKIN_WARM} stroke={INK} strokeWidth="1.8" />
       <PortraitFace cx={114} cy={88} r={20} skin={SKIN_WARM} />
       <path d="M 94 82 C 96 58 132 58 134 82 L 122 74 L 112 80 L 102 74 Z" fill={HAIR_DARK} stroke={INK} strokeWidth="1.9" />
       {/* Headphones */}
@@ -1720,16 +1749,19 @@ export const LESSON_VECTORS = {
       <rect x="86" y="80" width="8" height="16" rx="4" fill="#0284c7" stroke={INK} strokeWidth="1.6" />
       <rect x="134" y="80" width="8" height="16" rx="4" fill="#0284c7" stroke={INK} strokeWidth="1.6" />
 
-      {/* Teenager 2: Teen girl with backpack straps & smartphone */}
+      {/* Teenager 2: Teen girl with backpack straps & smartphone held in hand */}
+      <line x1="234" y1="142" x2="253" y2="124" stroke={INK} strokeWidth="11" strokeLinecap="round" />
+      <line x1="234" y1="142" x2="253" y2="124" stroke={TEAL} strokeWidth="6.5" strokeLinecap="round" />
       <path d="M 182 92 C 180 58 242 58 240 92 L 246 128 L 176 128 Z" fill={HAIR_AUBURN} stroke={INK} strokeWidth="2.1" />
       <path d="M 178 164 C 182 116 242 116 246 164 Z" fill={TEAL} stroke={INK} strokeWidth="2.4" />
       {/* Backpack straps */}
       <path d="M 192 120 L 188 162 M 232 120 L 236 162" stroke="#fbbf24" strokeWidth="5" strokeLinecap="round" />
       <PortraitFace cx={211} cy={89} r={19.5} skin={SKIN} />
       <path d="M 192 82 C 195 60 227 60 230 82 Q 211 72 192 82 Z" fill={HAIR_AUBURN} />
-      {/* Smartphone held up */}
-      <rect x="248" y="106" width="16" height="26" rx="3.5" transform="rotate(10 256 119)" fill="#1e293b" stroke={INK} strokeWidth="1.8" />
-      <rect x="250.5" y="109.5" width="11" height="18" rx="1.5" transform="rotate(10 256 119)" fill="#38bdf8" />
+      {/* Smartphone held cleanly in hand */}
+      <rect x="248" y="104" width="16" height="26" rx="3.5" transform="rotate(10 256 117)" fill="#1e293b" stroke={INK} strokeWidth="1.8" />
+      <rect x="250.5" y="107.5" width="11" height="18" rx="1.5" transform="rotate(10 256 117)" fill="#38bdf8" />
+      <circle cx="253" cy="124" r="5.5" fill={SKIN} stroke={INK} strokeWidth="1.8" />
 
       {/* Floating music notes */}
       <g className="vv-box vv-anim-float">
@@ -1786,8 +1818,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for(const kind of ['twins','triplets','brother-in-law','sister-in-law','partner','spouse','male','female'])
- LESSON_VECTORS[kind]=()=> <Family20Context kind={kind}/>
 
 export default LESSON_VECTORS

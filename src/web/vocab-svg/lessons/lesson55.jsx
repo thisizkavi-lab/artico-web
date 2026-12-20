@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Wild55Art,wild55Terms} from './Wild55Context'
-import {wild55Motion} from './wild55Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -1368,8 +1365,8 @@ export const LESSON_VECTORS = {
       <path d="M 102 122 L 98 148 M 176 122 L 178 148" stroke="#c88a1e" strokeWidth="9" strokeLinecap="round" />
 
       {/* Tufted lion tail */}
-      <path d="M 78 104 C 54 106 46 86 58 76" stroke="#eab308" strokeWidth="5" strokeLinecap="round" fill="none" />
-      <path d="M 78 104 C 54 106 46 86 58 76" stroke={INK} strokeWidth="2" strokeLinecap="round" fill="none" />
+      <path d="M 78 104 C 54 106 46 86 58 76" stroke={INK} strokeWidth="8.5" strokeLinecap="round" fill="none" />
+      <path d="M 78 104 C 54 106 46 86 58 76" stroke="#eab308" strokeWidth="4.6" strokeLinecap="round" fill="none" />
       <path d="M 58 76 C 52 68 62 62 68 70 C 66 78 60 80 58 76 Z" fill="#7c2d12" stroke={INK} strokeWidth="2" />
 
       {/* Golden tawny lion body & strong legs */}
@@ -2335,8 +2332,8 @@ export const LESSON_VECTORS = {
       {/* Folded Z-shaped springy hind legs */}
       <ellipse cx="112" cy="128" rx="18" ry="13" transform="rotate(-24 112 128)" fill="#15803d" stroke={INK} strokeWidth="2.3" />
       <ellipse cx="192" cy="128" rx="18" ry="13" transform="rotate(24 192 128)" fill="#15803d" stroke={INK} strokeWidth="2.3" />
-      <path d="M 96 142 L 116 142 M 188 142 L 208 142" stroke="#16a34a" strokeWidth="6" strokeLinecap="round" />
-      <path d="M 94 143 L 116 143 M 188 143 L 210 143" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 94 143 L 116 143 M 188 143 L 210 143" stroke={INK} strokeWidth="9.5" strokeLinecap="round" />
+      <path d="M 95 143 L 116 143 M 188 143 L 209 143" stroke="#16a34a" strokeWidth="5.5" strokeLinecap="round" />
 
       {/* Plump bright-emerald frog body, cream throat & front legs */}
       <ellipse cx="152" cy="116" rx="36" ry="28" fill="#16a34a" stroke={INK} strokeWidth="2.5" />
@@ -2685,24 +2682,33 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'prowl': () => (
-    <VocabSvgCanvas bg="#162440">
+  'prowl': (uid) => (
+    <VocabSvgCanvas bg="#162847">
+      <defs>
+        <radialGradient id={`${uid}-moon`} cx="82%" cy="22%" r="72%">
+          <stop offset="0%" stopColor="#335384" />
+          <stop offset="55%" stopColor="#1b3054" />
+          <stop offset="100%" stopColor="#0f1d36" />
+        </radialGradient>
+      </defs>
+      <rect width="304" height="192" fill={`url(#${uid}-moon)`} />
+      <circle cx="256" cy="38" r="34" fill="#fef08a" opacity="0.14" />
       <CrescentMoon cx={256} cy={38} r={14} />
       {/* Dark twilight ground */}
-      <path d="M 0 144 Q 152 136 304 146 L 304 192 L 0 192 Z" fill="#0f172a" />
+      <path d="M 0 144 Q 152 136 304 146 L 304 192 L 0 192 Z" fill="#0b1324" />
 
       {/* Quiet stealth pawprints trailing behind */}
       {[28, 48, 68].map((px, idx) => (
-        <g key={px} transform={`translate(${px} ${156 + (idx % 2) * 5})`} opacity="0.6">
-          <circle cx="0" cy="0" r="3" fill="#64748b" />
-          <circle cx="4" cy="-3" r="1.4" fill="#64748b" />
-          <circle cx="5" cy="0" r="1.4" fill="#64748b" />
-          <circle cx="4" cy="3" r="1.4" fill="#64748b" />
+        <g key={px} transform={`translate(${px} ${156 + (idx % 2) * 5})`} opacity="0.82">
+          <circle cx="0" cy="0" r="3.2" fill="#94a3b8" />
+          <circle cx="4.2" cy="-3.2" r="1.5" fill="#94a3b8" />
+          <circle cx="5.4" cy="0" r="1.5" fill="#94a3b8" />
+          <circle cx="4.2" cy="3.2" r="1.5" fill="#94a3b8" />
         </g>
       ))}
 
       {/* Back swaying night reeds */}
-      <g className="vv-anim-wave-delay" stroke="#1e463a" strokeWidth="3.2" strokeLinecap="round" fill="none">
+      <g className="vv-anim-wave-delay" stroke="#1e5645" strokeWidth="3.2" strokeLinecap="round" fill="none">
         <path d="M 88 144 Q 94 106 104 82" />
         <path d="M 196 144 Q 204 104 214 78" />
         <path d="M 264 146 Q 272 110 282 86" />
@@ -2711,28 +2717,37 @@ export const LESSON_VECTORS = {
       {/* Low-slung stealthy panther creeping silently through the night */}
       <g className="vv-box vv-anim-wave">
         {/* Long low S-curved tail */}
-        <path d="M 92 126 C 64 134 46 124 38 114" stroke="#94a3b8" strokeWidth="6.5" strokeLinecap="round" fill="none" />
-        <path d="M 92 126 C 64 134 46 124 38 114" stroke="#1e293b" strokeWidth="4.5" strokeLinecap="round" fill="none" />
+        <path d="M 92 126 C 64 134 46 124 38 114" stroke="#cbd5e1" strokeWidth="7.5" strokeLinecap="round" fill="none" />
+        <path d="M 92 126 C 64 134 46 124 38 114" stroke="#172033" strokeWidth="4.2" strokeLinecap="round" fill="none" />
 
         {/* Creeping torso with high shoulder blade & raised silent front paw */}
         <path
           d="M 86 124 C 92 104 128 108 158 102 C 174 98 188 94 198 108 L 222 108 C 236 108 242 118 234 126 C 224 130 210 128 202 124 L 220 136 C 224 140 220 146 212 144 L 188 134 C 166 136 126 136 102 132 L 90 146 L 80 146 Z"
-          fill="#1e293b"
-          stroke="#94a3b8"
-          strokeWidth="2"
+          fill="#172033"
+          stroke="#cbd5e1"
+          strokeWidth="2.5"
           strokeLinejoin="round"
         />
-        <path d="M 176 128 L 174 146 L 184 146" stroke="#94a3b8" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        <path d="M 176 128 L 174 146 L 184 146" stroke="#1e293b" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        {/* Moonlit back rim highlight */}
+        <path
+          d="M 98 114 C 122 112 152 108 178 102 C 186 100 192 104 196 110"
+          fill="none"
+          stroke="#93c5fd"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+          opacity="0.7"
+        />
+        <path d="M 176 128 L 174 146 L 184 146" stroke="#cbd5e1" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M 176 128 L 174 146 L 184 146" stroke="#172033" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
 
         {/* Pinned-low ears & piercing glowing yellow panther eyes */}
-        <polygon points="212,108 204,98 220,104" fill="#1e293b" stroke="#94a3b8" strokeWidth="1.8" />
-        <ellipse cx="225" cy="115" rx="4" ry="2.5" transform="rotate(12 225 115)" fill="#fde047" />
+        <polygon points="212,108 204,98 220,104" fill="#172033" stroke="#cbd5e1" strokeWidth="2.1" strokeLinejoin="round" />
+        <ellipse cx="225" cy="115" rx="4.4" ry="2.8" transform="rotate(12 225 115)" fill="#fde047" />
         <circle cx="226" cy="115" r="1.2" fill={INK} />
       </g>
 
       {/* Foreground tall grass blades */}
-      <g className="vv-anim-wave" stroke="#2d6a4f" strokeWidth="2.8" strokeLinecap="round" fill="none">
+      <g className="vv-anim-wave" stroke="#347d5e" strokeWidth="2.8" strokeLinecap="round" fill="none">
         <path d="M 124 152 Q 130 124 138 108" />
         <path d="M 244 152 Q 250 122 258 104" />
       </g>
@@ -2966,8 +2981,12 @@ export const LESSON_VECTORS = {
         {/* Safari pith helmet */}
         <path d="M 102 72 C 102 60 126 60 126 72 Z" fill="#e7d6ad" stroke={INK} strokeWidth="2" />
         <line x1="98" y1="72" x2="130" y2="72" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
+        {/* Raised arm & hand holding binoculars */}
+        <path d="M 118 92 L 128 88 L 126 77" fill="none" stroke={INK} strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 118 92 L 128 88 L 126 77" fill="none" stroke="#d97706" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
         {/* Binoculars & sighting dashed line */}
         <rect x="120" y="70" width="14" height="7" rx="2.5" fill="#1e293b" stroke={INK} strokeWidth="1.6" />
+        <circle cx="126" cy="76.5" r="3.4" fill="#fbd3b4" stroke={INK} strokeWidth="1.5" />
         <line x1="138" y1="73" x2="218" y2="96" stroke="#f59e0b" strokeWidth="1.8" strokeDasharray="4 4" />
 
         {/* Windshield & roll bar */}
@@ -3106,8 +3125,6 @@ export const LESSON_VECTORS = {
       <circle cx="157" cy="31.5" r="1.8" fill={INK} />
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(wild55Terms.map(kind=>[kind,()=> <Wild55Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(wild55Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

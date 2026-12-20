@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Finance38Art,finance38StaticTerms} from './Finance38Context'
-import {finance38Transfer} from './finance38Transfer.js'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -189,15 +186,17 @@ export const LESSON_VECTORS = {
       <text x="176" y="33" textAnchor="middle" fill="#4ade80" fontSize="13.5" fontWeight="800">$24.50</text>
 
       {/* Receipt tape peeking on left */}
-      <path
-        d="M 92 56 L 92 32 L 122 32 L 122 56 Z"
-        fill="#ffffff"
-        stroke={INK}
-        strokeWidth="2.1"
-        strokeLinejoin="round"
-      />
-      <line x1="98" y1="40" x2="116" y2="40" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round" />
-      <line x1="98" y1="47" x2="112" y2="47" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round" />
+      <g className="vv-box vv-anim-float">
+        <path
+          d="M 92 56 L 92 32 L 122 32 L 122 56 Z"
+          fill="#ffffff"
+          stroke={INK}
+          strokeWidth="2.1"
+          strokeLinejoin="round"
+        />
+        <line x1="98" y1="40" x2="116" y2="40" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round" />
+        <line x1="98" y1="47" x2="112" y2="47" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round" />
+      </g>
 
       {/* Main register upper body */}
       <path
@@ -234,8 +233,8 @@ export const LESSON_VECTORS = {
       )}
       <rect x="192" y="70" width="28" height="38" rx="4" fill="#3b82f6" stroke={INK} strokeWidth="1.9" />
 
-      {/* Sliding open cash till drawer */}
-      <g className="vv-box vv-anim-wave">
+      {/* Open cash till drawer (solidly aligned with register body) */}
+      <g>
         <rect x="54" y="122" width="196" height="42" rx="7" fill="#94a3b8" stroke={INK} strokeWidth="2.5" />
         {/* Till interior tray with green bills & gold coins */}
         <rect x="64" y="126" width="176" height="14" rx="3" fill="#334155" />
@@ -368,7 +367,7 @@ export const LESSON_VECTORS = {
       <path d="M 250 56 A 22 22 0 1 1 231 67" stroke="#6366f1" strokeWidth="2.6" strokeLinecap="round" />
       <polygon points="229,60 237,65 228,70" fill="#6366f1" />
       <text x="250" y="84" textAnchor="middle" fill="#312e81" fontSize="14" fontWeight="800">+30</text>
-      <StarFourPoint cx={194} cy="60" r={6.5} fill="#fde68a" className="vv-anim-twinkle" />
+      <StarFourPoint cx={194} cy={60} r={6.5} fill="#fde68a" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
 
@@ -568,17 +567,23 @@ export const LESSON_VECTORS = {
         )
       })}
 
-      {/* Pulse ring + stylized finger pressing center button '5' */}
+      {/* Pulse ring + connected pointing hand & sleeve pressing center button '5' */}
       <circle cx="145" cy="102" r="14" fill="none" stroke="#2563eb" strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
-      <g transform="translate(145, 104) rotate(-24)">
+      <g>
         <path
-          d="M -8 0 A 8 8 0 0 1 8 0 L 10 48 L -10 48 Z"
+          d="M 141 103 A 7 7 0 0 1 153 98 L 174 128 C 182 126 190 130 196 140 L 204 152 L 176 172 L 154 146 C 148 139 149 131 154 127 Z"
           fill="#fbd3b4"
           stroke={INK}
           strokeWidth="2.2"
           strokeLinejoin="round"
         />
-        <path d="M -5 -2 A 5 4 0 0 1 5 -2" fill="#fde8d7" />
+        <polygon
+          points="174,166 208,144 234,182 192,192"
+          fill="#285bcc"
+          stroke={INK}
+          strokeWidth="2.3"
+          strokeLinejoin="round"
+        />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1403,8 +1408,8 @@ export const LESSON_VECTORS = {
       <circle cx="148" cy="96" r="4" fill="#fbbf24" stroke={INK} strokeWidth="1.6" />
 
       {/* Banknotes and coins actively flying OUTWARD to the right */}
-      <DirectionArrow x1={164} y1="68" x2={266} y2="54" color="#ef4444" width={3.2} head={8} />
-      <DirectionArrow x1={168} y1="128" x2={266} y2="140" color="#f97316" width={3.2} head={8} />
+      <DirectionArrow x1={164} y1={68} x2={266} y2={54} color="#ef4444" width={3.2} head={8} />
+      <DirectionArrow x1={168} y1={128} x2={266} y2={140} color="#f97316" width={3.2} head={8} />
 
       <g className="vv-box vv-anim-slide-right">
         <BanknoteRect x={172} y={76} w={84} h={42} rotate={4} fill="#bbf7d0" accent="#15803d" symbol="$" />
@@ -1522,7 +1527,7 @@ export const LESSON_VECTORS = {
       />
       <circle cx="152" cy="72" r="16" fill="#fee2e2" stroke={INK} strokeWidth="2.1" />
       <text x="152" y="78" textAnchor="middle" fill="#dc2626" fontSize="16" fontWeight="800">%</text>
-      <DirectionArrow x1={134} y1={104} x2={176} y2={104} color="#dc2626" width={3.4} head={8} />
+      <DirectionArrow x1={134} y1={104} x2={176} y2={104} color="#dc2626" width={3.4} head={8} className="vv-box vv-anim-slide-right" />
 
       {/* Right: Domed government capitol building */}
       <line x1="224" y1="28" x2="224" y2="44" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
@@ -1553,7 +1558,7 @@ export const LESSON_VECTORS = {
       <text x="74" y="86" textAnchor="middle" fill="#78350f" fontSize="10" fontWeight="800">$</text>
 
       {/* Top lending arrow + contract scroll */}
-      <DirectionArrow x1={124} y1={72} x2={186} y2={72} color="#285bcc" width={3.4} head={8} />
+      <DirectionArrow x1={124} y1={72} x2={186} y2={72} color="#285bcc" width={3.4} head={8} className="vv-box vv-anim-slide-right" />
       <rect x="138" y="34" width="34" height="28" rx="4" fill="#ffffff" stroke={INK} strokeWidth="2" />
       <line x1="144" y1="43" x2="166" y2="43" stroke="#94a3b8" strokeWidth="2" />
       <line x1="144" y1="51" x2="160" y2="51" stroke="#94a3b8" strokeWidth="2" />
@@ -1661,26 +1666,26 @@ export const LESSON_VECTORS = {
       <GroundShadow cx={152} cy={168} rx={98} ry={8} />
 
       {/* Semicircular dial backdrop */}
-      <path d="M 56 142 A 96 96 0 0 1 248 142 Z" fill="#ffffff" stroke={INK} strokeWidth="2.6" />
-      {/* Colored rate bands: green (low), blue/amber (mid), coral (high) */}
-      <path d="M 72 142 A 80 80 0 0 1 112 73" fill="none" stroke="#22c55e" strokeWidth="14" strokeLinecap="butt" />
-      <path d="M 112 73 A 80 80 0 0 1 192 73" fill="none" stroke="#fbbf24" strokeWidth="14" strokeLinecap="butt" />
-      <path d="M 192 73 A 80 80 0 0 1 232 142" fill="none" stroke="#ef4444" strokeWidth="14" strokeLinecap="butt" />
+      <path d="M 54 144 A 98 98 0 0 1 250 144 Z" fill="#ffffff" stroke={INK} strokeWidth="2.6" />
+      {/* Colored rate bands (r=64, spanning r=58..70) leaving clean outer ring for % labels */}
+      <path d="M 88 144 A 64 64 0 0 1 120 88.6" fill="none" stroke="#22c55e" strokeWidth="12" strokeLinecap="butt" />
+      <path d="M 120 88.6 A 64 64 0 0 1 184 88.6" fill="none" stroke="#fbbf24" strokeWidth="12" strokeLinecap="butt" />
+      <path d="M 184 88.6 A 64 64 0 0 1 216 144" fill="none" stroke="#ef4444" strokeWidth="12" strokeLinecap="butt" />
 
-      {/* Rate percentage labels */}
-      <text x="86" y="128" textAnchor="middle" fill="#15803d" fontSize="11.5" fontWeight="800">2%</text>
-      <text x="152" y="56" textAnchor="middle" fill={INK} fontSize="13" fontWeight="800">5%</text>
-      <text x="218" y="128" textAnchor="middle" fill="#dc2626" fontSize="11.5" fontWeight="800">8%</text>
+      {/* Rate percentage labels cleanly spaced in outer white dial ring */}
+      <text x="70" y="128" textAnchor="middle" fill="#15803d" fontSize="11.5" fontWeight="800">2%</text>
+      <text x="152" y="64" textAnchor="middle" fill={INK} fontSize="12.5" fontWeight="800">5%</text>
+      <text x="234" y="128" textAnchor="middle" fill="#dc2626" fontSize="11.5" fontWeight="800">8%</text>
 
       {/* Pivoting gauge needle */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '152px 142px' }}>
-        <line x1="152" y1="142" x2="168" y2="74" stroke={INK} strokeWidth="4.2" strokeLinecap="round" />
-        <circle cx="168" cy="74" r="4" fill="#ef4444" />
+      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '152px 144px' }}>
+        <line x1="152" y1="144" x2="165" y2="88" stroke={INK} strokeWidth="4.2" strokeLinecap="round" />
+        <circle cx="165" cy="88" r="4" fill="#ef4444" />
       </g>
 
       {/* Center hub with bold % symbol */}
-      <circle cx="152" cy="142" r="22" fill="#285bcc" stroke={INK} strokeWidth="2.4" />
-      <text x="152" y="149" textAnchor="middle" fill="#ffffff" fontSize="19" fontWeight="800">%</text>
+      <circle cx="152" cy="144" r="22" fill="#285bcc" stroke={INK} strokeWidth="2.4" />
+      <text x="152" y="151" textAnchor="middle" fill="#ffffff" fontSize="19" fontWeight="800">%</text>
     </VocabSvgCanvas>
   ),
 
@@ -2054,8 +2059,6 @@ export const LESSON_VECTORS = {
       })}
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(finance38StaticTerms.map(kind=>[kind,()=> <Finance38Art kind={kind}/>])),
-  'transfer money':(_uid,_term,still)=> <RoutineCanvas scene={finance38Transfer} still={still}/>,
 }
 
 export default LESSON_VECTORS

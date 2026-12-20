@@ -1,6 +1,3 @@
-import {Science78Context,science78Terms} from './Science78Context'
-import {science78Motion} from './science78Motion.js'
-import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
 import React from 'react'
 import {
   DirectionArrow,
@@ -141,9 +138,8 @@ export const LESSON_VECTORS = {
       <path d="M 112 126 C 112 118 122 116 124 124 C 122 130 114 130 112 126 Z" fill="#22c55e" {...ST_THIN} />
 
       {/* Extended arm holding magnifying glass */}
-      <path d="M 128 124 L 156 112" stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 128 124 L 156 112" fill="none" {...ST} />
-      <circle cx="160" cy="110" r="6" fill="#fbd3b4" {...ST_THIN} />
+      <path d="M 128 124 L 156 112" fill="none" stroke="#1e2f47" strokeWidth="17.8" strokeLinecap="round" />
+      <path d="M 128 124 L 156 112" fill="none" stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
 
       {/* Potted specimen plant on right */}
       <polygon points="196,126 244,126 236,156 204,156" fill="#d97706" {...ST} />
@@ -160,12 +156,11 @@ export const LESSON_VECTORS = {
       <circle cx="161" cy="150" r="2.2" fill="#15803d" />
       <circle cx="168" cy="152" r="1.8" fill="#15803d" />
 
-      {/* Magnifying glass examining leaf */}
-      <g className="vv-box vv-anim-float">
-        <line x1="160" y1="108" x2="174" y2="95" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
-        <circle cx="188" cy="82" r="19" fill="#e0f2fe" fillOpacity="0.68" stroke="#285bcc" strokeWidth="3.2" />
-        <path d="M 178 74 A 12 12 0 0 1 194 70" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
-      </g>
+      {/* Magnifying glass held firmly examining leaf */}
+      <line x1="158" y1="110" x2="174" y2="95" stroke="#1e2f47" strokeWidth="5" strokeLinecap="round" />
+      <circle cx="188" cy="82" r="19" fill="#e0f2fe" fillOpacity="0.68" stroke="#285bcc" strokeWidth="3.2" />
+      <path d="M 178 74 A 12 12 0 0 1 194 70" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" />
+      <circle cx="160" cy="110" r="6" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Focal indicator pointing to the biologist */}
       <DirectionArrow x1={38} y1={66} x2={64} y2={66} color="#16a34a" className="vv-box vv-anim-slide-right" />
@@ -219,14 +214,14 @@ export const LESSON_VECTORS = {
       <ResearcherHeadAndCoat cx={98} cy={70} hairFill="#1e293b" shirtFill="#7c3aed" hasGoggles />
 
       {/* Arm holding dropper pipette */}
-      <path d="M 128 120 L 164 88" stroke="#ffffff" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 128 120 L 164 88" fill="none" {...ST} />
-      <circle cx="168" cy="84" r="6" fill="#93c5fd" {...ST_THIN} />
+      <path d="M 128 120 L 164 88" fill="none" stroke="#1e2f47" strokeWidth="16.8" strokeLinecap="round" />
+      <path d="M 128 120 L 164 88" fill="none" stroke="#ffffff" strokeWidth="12" strokeLinecap="round" />
 
-      {/* Pipette dripping reagent */}
-      <line x1="168" y1="74" x2="196" y2="86" stroke="#1e2f47" strokeWidth="4.2" strokeLinecap="round" />
-      <ellipse cx="164" cy="72" rx="7" ry="4.5" transform="rotate(24 164 72)" fill="#ef4444" {...ST_THIN} />
-      <circle cx="202" cy="94" r="3.2" fill="#ec4899" className="vv-box vv-anim-drip" />
+      {/* Pipette held cleanly in gloved hand, dripping reagent */}
+      <line x1="166" y1="81" x2="195" y2="91" stroke="#1e2f47" strokeWidth="4.2" strokeLinecap="round" />
+      <ellipse cx="161" cy="79" rx="7" ry="4.5" transform="rotate(20 161 79)" fill="#ef4444" {...ST_THIN} />
+      <circle cx="168" cy="84" r="6" fill="#93c5fd" {...ST_THIN} />
+      <circle cx="201" cy="96" r="3.2" fill="#ec4899" className="vv-box vv-anim-drip" />
 
       {/* Erlenmeyer flask with glowing magenta solution on bench */}
       <path
@@ -271,14 +266,24 @@ export const LESSON_VECTORS = {
       <path
         d="M 106 76 L 106 54 C 106 38 198 38 198 58 L 198 76"
         fill="none"
-        stroke="#93c5fd"
-        strokeWidth="7"
+        stroke="#1e2f47"
+        strokeWidth="11.2"
         strokeLinecap="round"
       />
       <path
         d="M 106 76 L 106 54 C 106 38 198 38 198 58 L 198 76"
         fill="none"
-        {...ST_THIN}
+        stroke="#bae6fd"
+        strokeWidth="7"
+        strokeLinecap="round"
+      />
+      <path
+        d="M 110 53 C 118 42 186 42 194 56"
+        fill="none"
+        stroke="#ffffff"
+        strokeWidth="2"
+        strokeLinecap="round"
+        opacity="0.75"
       />
 
       {/* Left round-bottom boiling flask (emerald liquid) */}
@@ -321,9 +326,10 @@ export const LESSON_VECTORS = {
 
       {/* Physicist on left with eyeglasses & pointer rod */}
       <ResearcherHeadAndCoat cx={88} cy={72} hairFill="#475569" shirtFill="#285bcc" hasGlasses />
-      <path d="M 118 122 L 146 102" stroke="#ffffff" strokeWidth="12" strokeLinecap="round" />
-      <path d="M 118 122 L 146 102" fill="none" {...ST} />
+      <path d="M 118 122 L 146 102" fill="none" stroke="#1e2f47" strokeWidth="16.8" strokeLinecap="round" />
+      <path d="M 118 122 L 146 102" fill="none" stroke="#ffffff" strokeWidth="12" strokeLinecap="round" />
       <line x1="146" y1="102" x2="184" y2="74" stroke="#b47b4c" strokeWidth="3.2" strokeLinecap="round" />
+      <circle cx="147" cy="101" r="6" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Swinging brass pendulum stand on right */}
       <line x1="216" y1="166" x2="262" y2="166" stroke="#1e2f47" strokeWidth="3.2" strokeLinecap="round" />
@@ -466,13 +472,11 @@ export const LESSON_VECTORS = {
       <circle cx="110" cy="138" r="6" fill="#fbd3b4" {...ST_THIN} />
 
       {/* Right arm holding glowing blue test tube up for inspection */}
-      <path d="M 178 122 L 208 100" stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
-      <path d="M 178 122 L 208 100" fill="none" {...ST} />
-      <g className="vv-box vv-anim-float">
-        <rect x="206" y="64" width="14" height="48" rx="7" fill="#ffffff" {...ST} />
-        <path d="M 208 86 L 208 105 A 5 5 0 0 0 218 105 L 218 86 Z" fill="#3b82f6" />
-        <rect x="203" y="62" width="20" height="4" rx="2" fill="#e2e8f0" {...ST_THIN} />
-      </g>
+      <path d="M 178 122 L 208 100" fill="none" stroke="#1e2f47" strokeWidth="17.8" strokeLinecap="round" />
+      <path d="M 178 122 L 208 100" fill="none" stroke="#ffffff" strokeWidth="13" strokeLinecap="round" />
+      <rect x="206" y="64" width="14" height="48" rx="7" fill="#ffffff" {...ST} />
+      <path d="M 208 86 L 208 105 A 5 5 0 0 0 218 105 L 218 86 Z" fill="#3b82f6" />
+      <rect x="203" y="62" width="20" height="4" rx="2" fill="#e2e8f0" {...ST_THIN} />
       <circle cx="212" cy="96" r="6" fill="#93c5fd" {...ST_THIN} />
       <StarFourPoint cx={232} cy={62} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
@@ -577,15 +581,15 @@ export const LESSON_VECTORS = {
       <path
         d="M 38 160 C 76 160 88 140 140 140"
         fill="none"
-        stroke="#ea580c"
-        strokeWidth="8"
+        stroke="#1e2f47"
+        strokeWidth="12.4"
         strokeLinecap="round"
       />
       <path
         d="M 38 160 C 76 160 88 140 140 140"
         fill="none"
-        stroke="#1e2f47"
-        strokeWidth="2"
+        stroke="#ea580c"
+        strokeWidth="8"
         strokeLinecap="round"
       />
 
@@ -1419,11 +1423,14 @@ export const LESSON_VECTORS = {
       {/* Main 3D ball-and-stick molecule */}
       <g className="vv-box vv-anim-float">
         {/* Covalent bond rods */}
-        <line x1="138" y1="98" x2="80" y2="56" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-        <line x1="138" y1="98" x2="80" y2="56" stroke="#1e2f47" strokeWidth="1.8" />
-        <line x1="138" y1="98" x2="196" y2="58" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-        <line x1="138" y1="98" x2="82" y2="142" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
-        <line x1="138" y1="98" x2="184" y2="146" stroke="#94a3b8" strokeWidth="7" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="80" y2="56" stroke="#1e2f47" strokeWidth="10.6" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="196" y2="58" stroke="#1e2f47" strokeWidth="10.6" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="82" y2="142" stroke="#1e2f47" strokeWidth="10.6" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="184" y2="146" stroke="#1e2f47" strokeWidth="10.6" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="80" y2="56" stroke="#cbd5e1" strokeWidth="6.4" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="196" y2="58" stroke="#cbd5e1" strokeWidth="6.4" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="82" y2="142" stroke="#cbd5e1" strokeWidth="6.4" strokeLinecap="round" />
+        <line x1="138" y1="98" x2="184" y2="146" stroke="#cbd5e1" strokeWidth="6.4" strokeLinecap="round" />
 
         {/* Surrounding atom spheres */}
         <circle cx="80" cy="56" r="16" fill="#ef4444" {...ST} />
@@ -1445,8 +1452,10 @@ export const LESSON_VECTORS = {
 
       {/* Secondary smaller companion molecule */}
       <g className="vv-box vv-anim-float-delay">
-        <line x1="248" y1="108" x2="228" y2="128" stroke="#94a3b8" strokeWidth="4.5" />
-        <line x1="248" y1="108" x2="270" y2="126" stroke="#94a3b8" strokeWidth="4.5" />
+        <line x1="248" y1="108" x2="228" y2="128" stroke="#1e2f47" strokeWidth="7.4" strokeLinecap="round" />
+        <line x1="248" y1="108" x2="270" y2="126" stroke="#1e2f47" strokeWidth="7.4" strokeLinecap="round" />
+        <line x1="248" y1="108" x2="228" y2="128" stroke="#cbd5e1" strokeWidth="4.2" strokeLinecap="round" />
+        <line x1="248" y1="108" x2="270" y2="126" stroke="#cbd5e1" strokeWidth="4.2" strokeLinecap="round" />
         <circle cx="248" cy="108" r="12" fill="#8b5cf6" {...ST_THIN} />
         <circle cx="228" cy="128" r="7.5" fill="#ffffff" {...ST_THIN} />
         <circle cx="270" cy="126" r="7.5" fill="#ffffff" {...ST_THIN} />
@@ -2253,8 +2262,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of science78Terms) LESSON_VECTORS[term]=()=> <Science78Context term={term}/>
-for (const [term,scene] of Object.entries(science78Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

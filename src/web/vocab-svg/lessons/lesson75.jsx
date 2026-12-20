@@ -1,4 +1,3 @@
-import {Urban75Context,urban75Terms} from './Urban75Context'
 import React from 'react'
 import {
   AnalogClockDial,
@@ -720,9 +719,12 @@ export const LESSON_VECTORS = {
 
       {/* Tourist on right taking a photo with camera + flash */}
       <BustPerson x={246} y={142} skin="#fbd3b4" hair="#78350f" shirt="#3b82f6" scale={1.05} />
+      <path d="M 237 154 L 227 134" fill="none" stroke="#1e2f47" strokeWidth="10.4" strokeLinecap="round" />
+      <path d="M 237 154 L 227 134" fill="none" stroke="#3b82f6" strokeWidth="6.2" strokeLinecap="round" />
       <rect x="206" y="120" width="24" height="17" rx="4" fill="#334155" stroke="#1e2f47" strokeWidth="2" />
       <circle cx="218" cy="128.5" r="5" fill="#38bdf8" stroke="#ffffff" strokeWidth="1.5" />
       <rect x="222" y="116" width="6" height="4" rx="1" fill="#fbbf24" />
+      <circle cx="227" cy="133" r="4.4" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
 
       {/* Bright camera flash burst */}
       <StarFourPoint cx={194} cy={110} r={11} fill="#fde047" className="vv-anim-twinkle" />
@@ -762,15 +764,19 @@ export const LESSON_VECTORS = {
         <rect x="136" y="72" width="5" height="9" rx="2.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.4" />
         <rect x="163" y="72" width="5" height="9" rx="2.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.4" />
         {/* Takeaway coffee cup + steam */}
+        <line x1="164" y1="100" x2="180" y2="104" stroke="#1e2f47" strokeWidth="8.6" strokeLinecap="round" />
+        <line x1="164" y1="100" x2="180" y2="104" stroke="#285bcc" strokeWidth="4.6" strokeLinecap="round" />
         <polygon points="180,96 192,96 190,112 182,112" fill="#ffffff" stroke="#1e2f47" strokeWidth="1.8" />
         <rect x="181" y="101" width="10" height="5" fill="#b47b4c" />
         <rect x="179" y="93" width="14" height="3.5" rx="1.5" fill="#1e2f47" />
         <path d="M 186 88 Q 189 82 185 77" fill="none" stroke="#94a3b8" strokeWidth="1.8" strokeLinecap="round" className="vv-anim-steam" />
-        <line x1="164" y1="100" x2="181" y2="104" stroke="#285bcc" strokeWidth="4.5" strokeLinecap="round" />
+        <circle cx="180.5" cy="104.5" r="3.6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.6" />
         {/* Shopping tote bag */}
-        <line x1="140" y1="100" x2="124" y2="114" stroke="#285bcc" strokeWidth="4.5" strokeLinecap="round" />
+        <line x1="140" y1="100" x2="124" y2="109" stroke="#1e2f47" strokeWidth="8.6" strokeLinecap="round" />
+        <line x1="140" y1="100" x2="124" y2="109" stroke="#285bcc" strokeWidth="4.6" strokeLinecap="round" />
         <rect x="112" y="114" width="22" height="24" rx="3" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2" />
         <path d="M 118 114 V 108 A 5 5 0 0 1 128 108 V 114" fill="none" stroke="#1e2f47" strokeWidth="1.8" />
+        <circle cx="123" cy="109" r="3.6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.6" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1032,7 +1038,11 @@ export const LESSON_VECTORS = {
           <line x1="4" y1="14" x2="14" y2="32" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
           <path d="M -10 -12 H 10 L 12 16 H -12 Z" fill={coat} stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
           <circle cx="2" cy="-22" r="9" fill={skin} stroke="#1e2f47" strokeWidth="2" />
-          <rect x="8" y="4" width="16" height="12" rx="2" fill="#85532c" stroke="#1e2f47" strokeWidth="1.6" />
+          <path d="M 7 -6 L 16 3" fill="none" stroke="#1e2f47" strokeWidth="7.6" strokeLinecap="round" />
+          <path d="M 7 -6 L 16 3" fill="none" stroke={coat} strokeWidth="4" strokeLinecap="round" />
+          <path d="M 14 7 V 3.5 H 20 V 7" fill="none" stroke="#1e2f47" strokeWidth="1.6" strokeLinejoin="round" />
+          <rect x="9" y="6.5" width="16" height="12" rx="2" fill="#85532c" stroke="#1e2f47" strokeWidth="1.6" />
+          <circle cx="17" cy="4" r="3.2" fill={skin} stroke="#1e2f47" strokeWidth="1.5" />
         </g>
       ))}
     </VocabSvgCanvas>
@@ -1207,9 +1217,14 @@ export const LESSON_VECTORS = {
         {/* Suit torso */}
         <rect x="-10" y="-18" width="20" height="38" rx="7" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
         {/* Pumping arms + briefcase */}
+        <path d="M 4 -10 L 24 -2 L 18 -14" fill="none" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M 4 -10 L 24 -2 L 18 -14" fill="none" stroke="#285bcc" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M -6 -8 L -22 6" fill="none" stroke="#285bcc" strokeWidth="5" strokeLinecap="round" />
-        <rect x="-34" y="4" width="20" height="14" rx="2.5" fill="#b47b4c" stroke="#1e2f47" strokeWidth="1.8" />
+        <circle cx="18" cy="-14.5" r="3.6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.6" />
+        <path d="M -6 -8 L -22 4" fill="none" stroke="#1e2f47" strokeWidth="9" strokeLinecap="round" />
+        <path d="M -6 -8 L -22 4" fill="none" stroke="#285bcc" strokeWidth="5" strokeLinecap="round" />
+        <path d="M -27 5 V 1.5 H -21 V 5" fill="none" stroke="#1e2f47" strokeWidth="1.7" strokeLinejoin="round" />
+        <rect x="-34" y="4.5" width="20" height="14" rx="2.5" fill="#b47b4c" stroke="#1e2f47" strokeWidth="1.8" />
+        <circle cx="-23" cy="3.5" r="3.6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.6" />
         <circle cx="2" cy="-30" r="10.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       </g>
 
@@ -1834,7 +1849,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of urban75Terms) LESSON_VECTORS[term]=()=> <Urban75Context term={term}/>
 
 export default LESSON_VECTORS

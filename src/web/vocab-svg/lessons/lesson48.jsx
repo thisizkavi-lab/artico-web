@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas.jsx'
-import {Tourism48Art,tourism48Terms} from './Tourism48Context'
-import {tourism48Motion} from './tourism48Motion'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -250,8 +247,9 @@ export const LESSON_VECTORS = {
         <circle cx="64" cy="99" r="5" fill="#bbf7d0" />
         <circle cx="82" cy="84" r="10" fill="#fbbf24" {...ST_THIN} />
         <text x="82" y="88" textAnchor="middle" fill="#78350f" fontSize="12" fontWeight="800">$</text>
-        <path d="M 18 102 L 46 102 C 52 102 54 112 46 112 L 18 112 Z" fill={P.skin} {...ST_THIN} />
-        <rect x="12" y="98" width="16" height="18" rx="3" fill="#285bcc" {...ST_THIN} />
+        <path d="M 24 101 L 48 101 C 55 101 55 113 47 113 L 24 113 Z" fill={P.skin} {...ST_THIN} />
+        <rect x="-20" y="98" width="48" height="18" rx="3" fill="#285bcc" {...ST_THIN} />
+        <rect x="20" y="98" width="8" height="18" rx="2" fill="#e2e8f0" {...ST_THIN} />
       </g>
     </VocabSvgCanvas>
   ),
@@ -571,9 +569,12 @@ export const LESSON_VECTORS = {
       <circle cx="78" cy="78" r="15" fill={P.skin} {...ST} />
       <path d="M 64 74 A 15 12 0 0 1 94 74 Z" fill="#ef4444" {...ST_THIN} />
       <circle cx="84" cy="78" r="2.2" fill={P.ink} />
-      {/* Extended arm + magnifying glass */}
-      <path d="M 84 108 L 114 98" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
-      <line x1="114" y1="98" x2="128" y2="88" stroke="#78350f" strokeWidth="4.5" strokeLinecap="round" />
+      {/* Extended outlined sleeve, hand & magnifying glass */}
+      <path d="M 84 108 L 112 98" stroke={P.ink} strokeWidth="10.5" strokeLinecap="round" />
+      <path d="M 84 108 L 112 98" stroke="#285bcc" strokeWidth="6.5" strokeLinecap="round" />
+      <line x1="114" y1="98" x2="129" y2="87" stroke={P.ink} strokeWidth="7.5" strokeLinecap="round" />
+      <line x1="114" y1="98" x2="129" y2="87" stroke="#78350f" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="114" cy="98" r="5.2" fill={P.skin} {...ST_THIN} />
       <circle cx="142" cy="78" r="17" fill="#e0f2fe" fillOpacity="0.7" {...ST} />
 
       {/* Bouncing curiosity exclamation badge */}
@@ -581,7 +582,7 @@ export const LESSON_VECTORS = {
         <circle cx="116" cy="48" r="13" fill="#ef4444" {...ST_THIN} />
         <text x="116" y="54" textAnchor="middle" fill="#ffffff" fontSize="18" fontWeight="800">!</text>
       </g>
-      <DirectionArrow x1={164} y1="96" x2={194} y2="96" color="#285bcc" width={3.2} head={8} />
+      <DirectionArrow x1={164} y1={96} x2={194} y2={96} color="#285bcc" width={3.2} head={8} />
     </VocabSvgCanvas>
   ),
 
@@ -616,7 +617,11 @@ export const LESSON_VECTORS = {
       <path d="M 128 101 Q 132 105 136 101" stroke={P.ink} strokeWidth="2" strokeLinecap="round" />
       <rect x="116" y="110" width="32" height="44" rx="8" fill="#3b82f6" {...ST} />
       <rect x="120" y="116" width="24" height="38" rx="4" fill="#ffffff" {...ST_THIN} />
-      <path d="M 148 118 L 164 104" stroke={P.skin} strokeWidth="6" strokeLinecap="round" />
+      <path d="M 146 118 L 156 112" stroke={P.ink} strokeWidth="10" strokeLinecap="round" />
+      <path d="M 146 118 L 156 112" stroke="#3b82f6" strokeWidth="6" strokeLinecap="round" />
+      <path d="M 156 112 L 164 105" stroke={P.ink} strokeWidth="8.5" strokeLinecap="round" />
+      <path d="M 156 112 L 164 105" stroke={P.skin} strokeWidth="4.8" strokeLinecap="round" />
+      <circle cx="165" cy="104" r="4.6" fill={P.skin} {...ST_THIN} />
 
       {/* Neighborhood location pin badge on right */}
       <circle cx="236" cy="78" r="28" fill="#22c55e" opacity="0.25" className="vv-box vv-anim-pulse-ring" />
@@ -784,9 +789,13 @@ export const LESSON_VECTORS = {
       {/* Sunhat */}
       <ellipse cx="82" cy="76" rx="26" ry="6" fill="#fde68a" {...ST_THIN} />
       <path d="M 66 76 A 16 13 0 0 1 98 76 Z" fill="#fbbf24" {...ST_THIN} />
+      {/* Raised arm & hand holding camera */}
+      <path d="M 94 122 L 108 118 L 105 105" fill="none" stroke={P.ink} strokeWidth="10.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 94 122 L 108 118 L 105 105" fill="none" stroke="#3b82f6" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
       {/* Camera held up + bright flash */}
       <rect x="94" y="88" width="26" height="18" rx="4" fill="#1e293b" {...ST_THIN} />
       <circle cx="107" cy="97" r="5.5" fill="#38bdf8" stroke="#ffffff" strokeWidth="1.6" />
+      <circle cx="104" cy="105" r="4.8" fill={P.skin} {...ST_THIN} />
       <StarFourPoint cx={130} cy={86} r={11} fill="#fde047" className="vv-anim-twinkle" />
 
       {/* Floating instant photo snapshot in center */}
@@ -1222,12 +1231,20 @@ export const LESSON_VECTORS = {
       <circle cx="182" cy="76" r="2.3" fill={P.ink} />
       <path d="M 170 86 Q 176 82 182 86" stroke={P.ink} strokeWidth="2" strokeLinecap="round" />
       <rect x="154" y="94" width="44" height="68" rx="10" fill="#0d9488" {...ST} />
+      {/* Sleeves reaching out to hold unfolded map */}
+      <path d="M 156 116 L 136 125" stroke={P.ink} strokeWidth="11" strokeLinecap="round" />
+      <path d="M 156 116 L 136 125" stroke="#0d9488" strokeWidth="7" strokeLinecap="round" />
+      <path d="M 196 116 L 215 122" stroke={P.ink} strokeWidth="11" strokeLinecap="round" />
+      <path d="M 196 116 L 215 122" stroke="#0d9488" strokeWidth="7" strokeLinecap="round" />
 
       {/* Huge crooked unfolded map */}
       <polygon points="134,102 162,96 184,104 212,96 218,144 190,150 164,142 138,148" fill="#fef3c7" {...ST} />
       <path d="M 146 126 Q 168 108 184 128 T 208 116" fill="none" stroke="#ef4444" strokeWidth="2.4" />
       <line x1="162" y1="96" x2="164" y2="142" stroke="#cbd5e1" strokeWidth="1.8" />
       <line x1="184" y1="104" x2="190" y2="150" stroke="#cbd5e1" strokeWidth="1.8" />
+      {/* Hands gripping left & right map edges */}
+      <circle cx="136" cy="125" r="5.2" fill={P.skin} {...ST_THIN} />
+      <circle cx="215" cy="122" r="5.2" fill={P.skin} {...ST_THIN} />
 
       {/* Floating question marks + spinning haywire compass */}
       <g className="vv-box vv-anim-float">
@@ -1463,9 +1480,12 @@ export const LESSON_VECTORS = {
       <rect x="60" y="86" width="22" height="28" rx="6" fill="#285bcc" {...ST} />
       <circle cx="72" cy="70" r="12" fill={P.skin} {...ST} />
       <ellipse cx="72" cy="62" rx="19" ry="4.5" fill="#b47b4c" {...ST_THIN} />
-      {/* Spyglass pointed toward distant peaks */}
-      <line x1="78" y1="92" x2="104" y2="82" stroke="#285bcc" strokeWidth="5.5" strokeLinecap="round" />
-      <line x1="102" y1="82" x2="124" y2="74" stroke="#f59e0b" strokeWidth="4.5" strokeLinecap="round" />
+      {/* Raised arm, hand & brass spyglass pointed toward distant peaks */}
+      <line x1="78" y1="92" x2="100" y2="83" stroke={P.ink} strokeWidth="9.5" strokeLinecap="round" />
+      <line x1="78" y1="92" x2="100" y2="83" stroke="#285bcc" strokeWidth="5.5" strokeLinecap="round" />
+      <polygon points="96,81 124,69 127,77 99,86" fill="#f59e0b" {...ST_THIN} />
+      <line x1="124" y1="69" x2="127" y2="77" stroke="#fde047" strokeWidth="2.4" strokeLinecap="round" />
+      <circle cx="101" cy="83" r="4.5" fill={P.skin} {...ST_THIN} />
 
       {/* Glowing adventure compass-heart emblem */}
       <g className="vv-box vv-anim-heartbeat">
@@ -1554,8 +1574,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(tourism48Terms.map(kind=>[kind,()=> <Tourism48Art kind={kind}/>])),
-  ...Object.fromEntries(Object.entries(tourism48Motion).map(([term,scene])=>[term,(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>])),
 }
 
 export default LESSON_VECTORS

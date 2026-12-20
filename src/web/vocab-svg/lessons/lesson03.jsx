@@ -1,5 +1,4 @@
 import React from 'react'
-import { ArrivalComparison, DurationCue, HorizonEvent, MiddayComparison } from './timeScenes'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -316,12 +315,40 @@ export const LESSON_VECTORS = {
       <StarFourPoint cx={66} cy={38} r={5} fill="#e2e8f0" className="vv-anim-dusk-fade" />
       <StarFourPoint cx={238} cy={32} r={4.5} fill="#e2e8f0" className="vv-anim-dusk-fade" />
       <circle cx="152" cy="138" r="68" fill={`url(#${uid}-aura)`} className="vv-box vv-anim-dawn-glow" />
-      {/* The sky has first light; at dawn the sun itself is still below the ridge. */}
+      {/* Sun rim barely peeking at ridge */}
+      <circle cx="152" cy="146" r="22" fill="#fde047" opacity="0.88" />
       <HorizonHills front="#1f2947" back="#333963" yBase={136} />
     </VocabSvgCanvas>
   ),
 
-  'sunrise': (uid) => <HorizonEvent uid={uid}/>,
+  'sunrise': (uid) => (
+    <VocabSvgCanvas bg="#dbeafe">
+      <defs>
+        <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#60a5fa" />
+          <stop offset="60%" stopColor="#fde68a" />
+          <stop offset="100%" stopColor="#fdba74" />
+        </linearGradient>
+        <clipPath id={`${uid}-above`}>
+          <rect x="0" y="0" width="304" height="134" />
+        </clipPath>
+      </defs>
+      <rect width="304" height="192" fill={`url(#${uid}-sky)`} />
+      <g clipPath={`url(#${uid}-above)`}>
+        <SunWithRays
+          cx={152}
+          cy={106}
+          r={25}
+          rayLen={11}
+          fill="#fde047"
+          rayColor="#f59e0b"
+          className="vv-box vv-anim-sunrise"
+        />
+      </g>
+      <HorizonHills front="#2d5a47" back="#4a7c66" yBase={134} />
+      <DirectionArrow x1={238} y1={110} x2={238} y2={62} color="#ffffff" width={3.2} head={8} className="vv-anim-slide-up" />
+    </VocabSvgCanvas>
+  ),
 
   'morning / in the morning': (uid) => (
     <VocabSvgCanvas bg="#e0f2fe">
@@ -346,9 +373,31 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'noon': () => <MiddayComparison/>,
+  'noon': (uid) => (
+    <VocabSvgCanvas bg="#bae6fd">
+      <defs>
+        <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#38bdf8" />
+          <stop offset="100%" stopColor="#e0f2fe" />
+        </linearGradient>
+      </defs>
+      <rect width="304" height="192" fill={`url(#${uid}-sky)`} />
+      <SunWithRays cx={152} cy={38} r={22} rayLen={10} />
+      <line x1="152" y1="74" x2="152" y2="104" stroke="#f59e0b" strokeWidth="2.4" strokeDasharray="4 4" />
+      <rect x="0" y="148" width="304" height="44" fill="#86efac" />
+      {/* Sundial pillar casting zero sideways shadow directly beneath */}
+      <ellipse cx="152" cy="158" rx="18" ry="5" fill="#14532d" opacity="0.28" />
+      <polygon points="146,112 158,112 161,156 143,156" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" />
+    </VocabSvgCanvas>
+  ),
 
-  'midday': () => <MiddayComparison approximate/>,
+  'midday': () => (
+    <VocabSvgCanvas bg="#e0f2fe">
+      <SunWithRays cx={76} cy={46} r={20} rayLen={8} />
+      <rect x="0" y="152" width="304" height="40" fill="#bbf7d0" />
+      <AnalogClockDial cx={186} cy={98} r={48} hourAngle={0} minuteAngle={0} rimColor="#f59e0b" />
+    </VocabSvgCanvas>
+  ),
 
   'afternoon / in the afternoon': (uid) => (
     <VocabSvgCanvas bg="#dbeafe">
@@ -368,7 +417,37 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'sunset': (uid) => <HorizonEvent uid={uid} setting/>,
+  'sunset': (uid) => (
+    <VocabSvgCanvas bg="#fed7aa">
+      <defs>
+        <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#4338ca" />
+          <stop offset="48%" stopColor="#f43f5e" />
+          <stop offset="100%" stopColor="#fb923c" />
+        </linearGradient>
+        <clipPath id={`${uid}-above`}>
+          <rect x="0" y="0" width="304" height="130" />
+        </clipPath>
+      </defs>
+      <rect width="304" height="192" fill={`url(#${uid}-sky)`} />
+      <g clipPath={`url(#${uid}-above)`}>
+        <SunWithRays
+          cx={152}
+          cy={108}
+          r={26}
+          rayLen={9}
+          fill="#fbbf24"
+          rayColor="#fde047"
+          className="vv-box vv-anim-sunset"
+        />
+      </g>
+      <rect x="0" y="130" width="304" height="62" fill="#1e3a8a" />
+      <line x1="116" y1="142" x2="188" y2="142" stroke="#fde047" strokeWidth="3.2" strokeLinecap="round" className="vv-anim-wave" />
+      <line x1="128" y1="154" x2="176" y2="154" stroke="#fb923c" strokeWidth="2.8" strokeLinecap="round" className="vv-anim-wave-delay" />
+      <line x1="138" y1="166" x2="166" y2="166" stroke="#f43f5e" strokeWidth="2.4" strokeLinecap="round" className="vv-anim-wave" />
+      <DirectionArrow x1={238} y1={62} x2={238} y2={110} color="#ffffff" width={3.2} head={8} className="vv-anim-slide-down" />
+    </VocabSvgCanvas>
+  ),
 
   'dusk': (uid) => (
     <VocabSvgCanvas bg="#1e1b4b">
@@ -471,13 +550,10 @@ export const LESSON_VECTORS = {
         sectorEnd={150}
         sectorFill="rgba(99, 102, 241, 0.24)"
       />
-      {/* A 4 p.m. example should not imply that p.m. only means nighttime. */}
-      <g data-time-pm-afternoon>
-        <rect x="176" y="42" width="100" height="108" rx="16" fill="#f8dfb8" stroke="#bc986f" strokeWidth="2" />
-        <circle cx="244" cy="91" r="14" fill="#e9a455" stroke="#a76e45" strokeWidth="1.4" />
-        <path d="M180 135q17-22 40-16t52-6v22h-92z" fill="#7d9d84" />
-        <path d="M180 137q23-13 44-7t48-8v24h-92z" fill="#567d74" />
-      </g>
+      <rect x="176" y="42" width="100" height="108" rx="16" fill="#1e1b4b" stroke="#4338ca" strokeWidth="2" />
+      <CrescentMoon cx={222} cy={86} r={17} />
+      <StarFourPoint cx={254} cy={64} r={5} className="vv-anim-twinkle" />
+      <StarFourPoint cx={196} cy={118} r={4.5} className="vv-anim-twinkle-2" />
     </VocabSvgCanvas>
   ),
 
@@ -557,11 +633,11 @@ export const LESSON_VECTORS = {
         <path d="M 152 96 L 220 96 A 68 68 0 0 1 152 164 Z" fill="#fde68a" stroke="#ffffff" strokeWidth="3" />
         <path d="M 152 96 L 152 164 A 68 68 0 0 1 84 96 Z" fill="#fed7aa" stroke="#ffffff" strokeWidth="3" />
         <path d="M 152 96 L 84 96 A 68 68 0 0 1 152 28 Z" fill="#bae6fd" stroke="#ffffff" strokeWidth="3" />
+        <circle cx="178" cy="68" r="8" fill="#ec4899" />
+        <circle cx="178" cy="122" r="9" fill="#f59e0b" />
+        <circle cx="124" cy="122" r="8" fill="#ea580c" />
+        <circle cx="124" cy="68" r="8" fill="#0284c7" />
       </g>
-      <circle cx="178" cy="68" r="8" fill="#ec4899" />
-      <circle cx="178" cy="122" r="9" fill="#f59e0b" />
-      <circle cx="124" cy="122" r="8" fill="#ea580c" />
-      <circle cx="124" cy="68" r="8" fill="#0284c7" />
       <circle cx="152" cy="96" r="14" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2.4" />
     </VocabSvgCanvas>
   ),
@@ -634,11 +710,52 @@ export const LESSON_VECTORS = {
   /* ========================================================================
      Group 5: Units and spans of time (11 terms)
      ======================================================================== */
-  'second': () => <DurationCue unit="second"/>,
+  'second': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <rect x="144" y="18" width="16" height="10" rx="3" fill="#334155" />
+      <AnalogClockDial cx={152} cy={102} r={54} hourAngle={0} minuteAngle={0} secondAngle={30} animateSecond rimColor="#ef4444" />
+    </VocabSvgCanvas>
+  ),
 
-  'minute': () => <DurationCue unit="minute"/>,
+  'minute': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <AnalogClockDial
+        cx={152}
+        cy={96}
+        r={54}
+        hourAngle={0}
+        minuteAngle={60}
+        animateMinute
+        sectorStart={0}
+        sectorEnd={60}
+        sectorFill="rgba(37, 99, 235, 0.25)"
+      />
+    </VocabSvgCanvas>
+  ),
 
-  'hour': () => <DurationCue unit="hour"/>,
+  'hour': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <AnalogClockDial
+        cx={112}
+        cy={96}
+        r={50}
+        hourAngle={30}
+        minuteAngle={0}
+        sectorStart={0}
+        sectorEnd={359}
+        sectorFill="rgba(37, 99, 235, 0.16)"
+      />
+      {/* Hourglass beside clock */}
+      <g transform="translate(196, 48)">
+        <line x1="6" y1="6" x2="54" y2="6" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+        <line x1="6" y1="90" x2="54" y2="90" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+        <path d="M 12 6 L 48 6 L 30 48 L 48 90 L 12 90 L 30 48 Z" fill="#ffffff" stroke="#285bcc" strokeWidth="2.4" strokeLinejoin="round" />
+        <polygon points="19,22 41,22 30,45" fill="#f59e0b" />
+        <polygon points="16,87 44,87 30,68" fill="#f59e0b" />
+        <line x1="30" y1="48" x2="30" y2="68" stroke="#f59e0b" strokeWidth="2.4" strokeDasharray="3 3" className="vv-anim-drip" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'day': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -698,11 +815,14 @@ export const LESSON_VECTORS = {
 
   'year': () => (
     <VocabSvgCanvas bg="#0f172a">
-      <ellipse cx="152" cy="96" rx="102" ry="52" stroke="#38bdf8" strokeWidth="2.2" strokeDasharray="6 5" />
+      <StarFourPoint cx={54} cy={42} r={5} fill="#bae6fd" className="vv-anim-twinkle" />
+      <StarFourPoint cx={252} cy={46} r={5.5} fill="#fde68a" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={244} cy={148} r={4.5} fill="#bae6fd" className="vv-anim-twinkle-3" />
+      <circle cx="152" cy="96" r="60" stroke="#38bdf8" strokeWidth="2.2" strokeDasharray="6 5" />
       <SunWithRays cx={152} cy={96} r={22} rayLen={8} />
       <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '152px 96px' }}>
-        <circle cx="152" cy="44" r="11" fill="#3b82f6" stroke="#ffffff" strokeWidth="2" />
-        <path d="M 148 40 Q 154 42 156 48" stroke="#4ade80" strokeWidth="3" strokeLinecap="round" />
+        <circle cx="152" cy="36" r="11" fill="#3b82f6" stroke="#ffffff" strokeWidth="2" />
+        <path d="M 148 32 Q 154 34 156 40" stroke="#4ade80" strokeWidth="3" strokeLinecap="round" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -800,10 +920,39 @@ export const LESSON_VECTORS = {
   ),
 
   'every other day': () => <WeekPillarCard activeIndices={[0, 2, 4, 6]} />,
-  'once a week': () => <WeekPillarCard activeIndices={[2]} />,
-
-  'twice a week': () => <WeekPillarCard activeIndices={[1, 4]} />,
-  'three times a week': () => <WeekPillarCard activeIndices={[0, 2, 4]} />,
+  'once a week': () => (
+    <WeekPillarCard
+      activeIndices={[2]}
+      badge={
+        <g>
+          <circle cx="272" cy="34" r="16" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.2" />
+          <text x="272" y="39" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">1×</text>
+        </g>
+      }
+    />
+  ),
+  'twice a week': () => (
+    <WeekPillarCard
+      activeIndices={[1, 4]}
+      badge={
+        <g>
+          <circle cx="272" cy="34" r="16" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
+          <text x="272" y="39" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">2×</text>
+        </g>
+      }
+    />
+  ),
+  'three times a week': () => (
+    <WeekPillarCard
+      activeIndices={[0, 2, 4]}
+      badge={
+        <g>
+          <circle cx="272" cy="34" r="16" fill="#0d9488" stroke="#1e2f47" strokeWidth="2.2" />
+          <text x="272" y="39" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800">3×</text>
+        </g>
+      }
+    />
+  ),
 
   'weekly / every week': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -1069,8 +1218,17 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'on time / late / early': () => <ArrivalComparison/>,
-
+  'on time / late / early': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <line x1="36" y1="118" x2="268" y2="118" stroke="#cbd5e1" strokeWidth="4" strokeLinecap="round" />
+      <line x1="152" y1="42" x2="152" y2="152" stroke="#285bcc" strokeWidth="2.6" strokeDasharray="5 4" />
+      {/* Early (green), On time (blue bullseye), Late (coral) */}
+      <circle cx="86" cy="118" r="12" fill="#22c55e" stroke="#15803d" strokeWidth="2.4" />
+      <circle cx="152" cy="118" r="15" fill="#285bcc" stroke="#ffffff" strokeWidth="3" />
+      <path d="M 147 118 L 151 122 L 158 114" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="218" cy="118" r="12" fill="#ef4444" stroke="#b91c1c" strokeWidth="2.4" />
+    </VocabSvgCanvas>
+  ),
 }
 
 export default LESSON_VECTORS

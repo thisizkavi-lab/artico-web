@@ -1,4 +1,3 @@
-import {Future77Context,future77Terms} from './Future77Context'
 import React from 'react'
 import {
   AnalogClockDial,
@@ -937,12 +936,12 @@ export const LESSON_VECTORS = {
       <line x1="116" y1="77" x2="136" y2="77" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" />
       <path d="M 110 104 Q 118 110 126 104" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
 
-      {/* Extended hands with VR motion controllers */}
-      <g className="vv-box vv-anim-float">
-        <path d="M 134 142 L 178 112" stroke="#3b82f6" strokeWidth="12" strokeLinecap="round" />
-        <circle cx="184" cy="108" r="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
-        <circle cx="190" cy="104" r="11" fill="none" stroke="#38bdf8" strokeWidth="2.6" />
-      </g>
+      {/* Extended arm with VR motion controller */}
+      <path d="M 134 144 L 178 112" fill="none" stroke="#0f172a" strokeWidth="16.4" strokeLinecap="round" />
+      <path d="M 134 144 L 178 112" fill="none" stroke="#3b82f6" strokeWidth="12" strokeLinecap="round" />
+      <circle cx="183" cy="108" r="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
+      <circle cx="189" cy="104" r="11" fill="none" stroke="#38bdf8" strokeWidth="2.6" />
+      <circle cx="189" cy="104" r="15" fill="none" stroke="#38bdf8" strokeWidth="1.8" opacity="0.55" className="vv-box vv-anim-pulse-ring" />
 
       {/* Floating 3D holographic wireframe cube & ringed planet */}
       <g className="vv-box vv-anim-float-delay">
@@ -963,15 +962,18 @@ export const LESSON_VECTORS = {
     <VocabSvgCanvas bg="#f4f8fd">
       <GroundShadow cx={152} cy={168} rx={98} ry={8} />
 
-      {/* Human forearm, wrist, and hand in crisp profile */}
+      {/* Human forearm, wrist, and hand anchored in a crisp shirt sleeve */}
       <path
-        d="M 24 84 L 204 84 C 224 84 242 76 254 78 C 260 79 258 88 246 90 L 268 92 C 274 93 274 102 264 103 L 268 106 C 272 108 270 116 260 116 L 254 124 C 244 130 226 130 204 126 L 24 128 Z"
+        d="M -4 84 L 204 84 C 224 84 242 76 254 78 C 260 79 258 88 246 90 L 268 92 C 274 93 274 102 264 103 L 268 106 C 272 108 270 116 260 116 L 254 124 C 244 130 226 130 204 126 L -4 128 Z"
         fill="#fbd3b4"
         stroke="#1e2f47"
         strokeWidth="2.4"
         strokeLinejoin="round"
       />
-      <path d="M 28 122 L 204 120" stroke="#dfa378" strokeWidth="4" strokeLinecap="round" opacity="0.55" />
+      <path d="M 48 122 L 204 120" stroke="#dfa378" strokeWidth="4" strokeLinecap="round" opacity="0.55" />
+      <rect x="-6" y="76" width="54" height="58" rx="4" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="42" y="79" width="14" height="52" rx="3" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="49" cy="117" r="2.2" fill="#94a3b8" />
 
       {/* Smartwatch band & squircle OLED case on wrist */}
       <rect x="132" y="64" width="36" height="84" rx="8" fill="#0d9488" stroke="#1e2f47" strokeWidth="2.4" />
@@ -1489,7 +1491,11 @@ export const LESSON_VECTORS = {
       <line x1="96" y1="72" x2="100" y2="72" stroke="#1e2f47" strokeWidth="1.8" />
       <path d="M 92 85 Q 98 90 105 85" fill="none" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
 
-      {/* Hands poised comfortably on keyboard */}
+      {/* Sleeves & hands poised comfortably on keyboard */}
+      <path d="M 122 126 L 156 142" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 122 126 L 156 142" fill="none" stroke="#0f766e" strokeWidth="8.6" strokeLinecap="round" />
+      <path d="M 94 126 Q 106 144 134 143" fill="none" stroke="#1e2f47" strokeWidth="14" strokeLinecap="round" />
+      <path d="M 94 126 Q 106 144 134 143" fill="none" stroke="#0d9488" strokeWidth="9.6" strokeLinecap="round" />
       <ellipse cx="140" cy="144" rx="9" ry="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       <ellipse cx="160" cy="144" rx="9" ry="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
 
@@ -1541,6 +1547,8 @@ export const LESSON_VECTORS = {
       <rect x="119" y="125" width="28" height="33" rx="3" transform="rotate(-10 133 142)" fill="#38bdf8" />
       <rect x="160" y="124" width="24" height="38" rx="5" transform="rotate(12 172 143)" fill="#1e293b" stroke="#1e2f47" strokeWidth="2.2" />
       <rect x="164" y="129" width="16" height="27" rx="2" transform="rotate(12 172 143)" fill="#4ade80" />
+      <ellipse cx="114" cy="146" rx="6.2" ry="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      <ellipse cx="185" cy="147" rx="5.8" ry="4.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
 
       {/* Beating hearts showing pure love for tech */}
       <g className="vv-box vv-anim-heartbeat">
@@ -1584,7 +1592,11 @@ export const LESSON_VECTORS = {
         {/* Sweat drop on temple */}
         <path d="M 54 68 Q 49 77 54 81 Q 59 77 54 68 Z" fill="#38bdf8" stroke="#0284c7" strokeWidth="1.5" />
 
-        {/* Defensive raised hands pushing away */}
+        {/* Defensive raised arms & hands pushing away */}
+        <path d="M 102 128 L 136 120" fill="none" stroke="#1e2f47" strokeWidth="13.4" strokeLinecap="round" />
+        <path d="M 102 128 L 136 120" fill="none" stroke="#d97706" strokeWidth="9" strokeLinecap="round" />
+        <path d="M 76 138 Q 98 134 118 114" fill="none" stroke="#1e2f47" strokeWidth="14.4" strokeLinecap="round" />
+        <path d="M 76 138 Q 98 134 118 114" fill="none" stroke="#f59e0b" strokeWidth="10" strokeLinecap="round" />
         <rect x="114" y="96" width="14" height="22" rx="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
         <rect x="132" y="102" width="14" height="22" rx="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
       </g>
@@ -1705,7 +1717,7 @@ export const LESSON_VECTORS = {
         fill="none"
         stroke="#fde68a"
         strokeWidth="15"
-        strokeLinecap="round"
+        strokeLinecap="butt"
       />
       <path
         d="M 48 192 C 48 154 188 160 188 130 C 188 106 96 112 102 94 C 108 78 212 86 226 78"
@@ -1713,7 +1725,7 @@ export const LESSON_VECTORS = {
         stroke="#d97706"
         strokeWidth="2"
         strokeDasharray="5 5"
-        strokeLinecap="round"
+        strokeLinecap="butt"
       />
 
       {/* Stage 1 (foreground start): tiny humble green sprout */}
@@ -1935,7 +1947,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of future77Terms) LESSON_VECTORS[term]=()=> <Future77Context term={term}/>
 
 export default LESSON_VECTORS

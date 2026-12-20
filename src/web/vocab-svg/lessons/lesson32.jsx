@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {table32Motion} from './table32Motion'
-import Table32Context, {table32IllustratedTerms} from './Table32Context'
 import {
   AnalogClockDial,
   CrescentMoon,
@@ -1119,16 +1116,17 @@ export const LESSON_VECTORS = {
   'gulp': () => (
     <VocabSvgCanvas bg="#e0f2fe">
       <GroundShadow cx={142} cy={166} rx={76} ry={9} />
-      {/* Head tilted sharply upward chugging fast */}
+      {/* Neck connecting head to shoulders + bulging throat gulp moving down neck */}
+      <path d="M 102 114 L 100 144 H 130 L 130 112 Z" fill="#fbd3b4" {...ST} />
       <path d="M 80 162 C 84 136 146 136 150 162 Z" fill="#0284c7" {...ST} />
       <g transform="rotate(-28 116 98)">
         <circle cx="112" cy="88" r="34" fill="#fbd3b4" {...ST} />
         <path d="M 78 82 C 80 54 114 48 134 64 C 118 66 96 72 86 88 Z" fill="#1e2f47" />
         <path d="M 124 76 Q 130 72 134 78" fill="none" {...ST_THIN} />
       </g>
-      {/* Bulging throat gulp moving down neck */}
+      {/* Bulging throat gulp sliding down the front of the neck */}
       <g className="vv-box vv-anim-slide-down">
-        <circle cx="128" cy="126" r="8" fill="#f8be96" {...ST_THIN} />
+        <path d="M 129 119 C 138 121 138 133 129 135 Z" fill="#f8be96" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
       </g>
       {/* Large bottle inverted steeply pouring rapid gulps */}
       <g transform="rotate(-118 176 62)">
@@ -1835,8 +1833,11 @@ export const LESSON_VECTORS = {
       <path d="M 106 56 L 112 59 M 126 56 L 120 59" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
       <path d="M 108 68 Q 116 63 124 68" fill="none" {...ST_THIN} />
       <path d="M 84 86 H 148 L 154 162 H 78 Z" fill="#3b82f6" {...ST} />
-      {/* Hands pressed over belly + rumbling growl lines */}
-      <path d="M 82 104 Q 96 128 114 128 M 150 104 Q 136 128 118 128" stroke="#fbd3b4" strokeWidth="9" strokeLinecap="round" fill="none" />
+      {/* Crisp outlined sleeves & hands pressed over rumbling belly */}
+      <path d="M 82 102 Q 94 128 112 128 M 150 102 Q 138 128 120 128" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" fill="none" />
+      <path d="M 82 102 Q 94 128 112 128 M 150 102 Q 138 128 120 128" stroke="#2563eb" strokeWidth="9" strokeLinecap="round" fill="none" />
+      <circle cx="111" cy="128" r="6" fill="#fbd3b4" {...ST_THIN} />
+      <circle cx="121" cy="128" r="6" fill="#fbd3b4" {...ST_THIN} />
       <g className="vv-box vv-anim-shiver">
         <path d="M 62 116 L 72 122 L 64 128 L 74 134" fill="none" stroke="#ea580c" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M 170 116 L 160 122 L 168 128 L 158 134" fill="none" stroke="#ea580c" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
@@ -1908,8 +1909,10 @@ export const LESSON_VECTORS = {
       <circle cx="78" cy="84" r="20" fill="#fbd3b4" {...ST} />
       <path d="M 58 80 C 60 60 88 58 98 74 C 86 74 68 78 60 84 Z" fill="#78350f" />
       <path d="M 52 108 H 104 L 108 160 H 48 Z" fill="#285bcc" {...ST} />
-      {/* Raised ordering hand */}
-      <path d="M 104 120 L 122 98 V 86" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      {/* Raised ordering sleeve & hand */}
+      <path d="M 102 120 L 122 100 V 89" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <path d="M 102 120 L 122 100 V 89" stroke="#285bcc" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <circle cx="122" cy="87" r="5.5" fill="#fbd3b4" {...ST_THIN} />
       {/* Speech bubble showing chosen dish & drink */}
       <g className="vv-box vv-anim-float">
         <rect x="108" y="24" width="68" height="42" rx="10" fill="#ffffff" {...ST} />
@@ -1921,10 +1924,17 @@ export const LESSON_VECTORS = {
       <circle cx="226" cy="74" r="20" fill="#dfa378" {...ST} />
       <path d="M 202 98 H 250 L 254 160 H 198 Z" fill="#1e2f47" {...ST} />
       <polygon points="218,98 234,98 226,120" fill="#ffffff" />
-      {/* Notepad & pen */}
+      {/* Server's left arm & hand holding notepad */}
+      <path d="M 204 124 Q 190 132 184 124" stroke="#1e2f47" strokeWidth="11.5" strokeLinecap="round" fill="none" />
+      <path d="M 204 124 Q 190 132 184 124" stroke="#334155" strokeWidth="7" strokeLinecap="round" fill="none" />
+      {/* Notepad & pen gripped by server's right hand */}
       <rect x="178" y="102" width="24" height="32" rx="3" fill="#fef9c3" {...ST_THIN} />
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '196px 114px' }}>
-        <line x1="206" y1="98" x2="186" y2="116" stroke="#ef4444" strokeWidth="3.2" strokeLinecap="round" />
+      <circle cx="182" cy="126" r="4.8" fill="#dfa378" {...ST_THIN} />
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '212px 112px' }}>
+        <path d="M 218 114 L 204 106" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" fill="none" />
+        <path d="M 218 114 L 204 106" stroke="#334155" strokeWidth="6.5" strokeLinecap="round" fill="none" />
+        <line x1="208" y1="98" x2="186" y2="116" stroke="#ef4444" strokeWidth="3.2" strokeLinecap="round" />
+        <circle cx="202" cy="105" r="4.8" fill="#dfa378" {...ST_THIN} />
       </g>
       <DirectionArrow x1={134} y1={96} x2={170} y2={96} color="#285bcc" width={2.6} head={7} />
     </VocabSvgCanvas>
@@ -1942,7 +1952,10 @@ export const LESSON_VECTORS = {
       <path d="M 114 76 H 132" {...ST_THIN} />
       <path d="M 120 76 V 86 A 4 4 0 0 0 128 86 V 76" fill="#fb7185" {...ST_THIN} className="vv-box vv-anim-shiver" />
       <path d="M 92 98 H 152 L 158 162 H 86 Z" fill="#f97316" {...ST} />
-      <path d="M 96 122 L 120 94" stroke="#fbd3b4" strokeWidth="8" strokeLinecap="round" />
+      {/* Crisp outlined sleeve & hand reaching up to parched throat */}
+      <path d="M 92 118 Q 98 116 118 96" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" fill="none" />
+      <path d="M 92 118 Q 98 116 118 96" stroke="#ea580c" strokeWidth="8" strokeLinecap="round" fill="none" />
+      <circle cx="120" cy="94" r="6" fill="#fbd3b4" {...ST_THIN} />
       {/* Thought bubble dreaming of cool ice water */}
       <circle cx="160" cy="60" r="4" fill="#ffffff" {...ST_THIN} />
       <circle cx="174" cy="52" r="6" fill="#ffffff" {...ST_THIN} />
@@ -1954,8 +1967,6 @@ export const LESSON_VECTORS = {
       </g>
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(Object.entries(table32Motion).map(([term, scene]) => [term, (_uid, _term, still) => <RoutineCanvas scene={scene} still={still} />])),
-  ...Object.fromEntries(table32IllustratedTerms.map(kind => [kind, () => <Table32Context kind={kind} />])),
 }
 
 export default LESSON_VECTORS

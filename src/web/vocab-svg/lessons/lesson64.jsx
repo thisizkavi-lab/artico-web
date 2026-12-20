@@ -1,7 +1,4 @@
 import React from 'react'
-import RoutineCanvas from '../routine04/RoutineCanvas'
-import {Music64Context,music64Terms} from './Music64Context'
-import {music64Motion} from './music64Motion'
 import {
   DirectionArrow,
   GroundShadow,
@@ -902,48 +899,71 @@ export const LESSON_VECTORS = {
       <NoteEighth x={52} y={42} scale={0.9} color="#285bcc" className="vv-anim-float" />
       <NoteBeamed x={246} y={40} scale={0.85} color="#ec4899" className="vv-anim-float-delay" />
 
-      {/* Back-center Drummer + Drum Kit */}
-      <circle cx="152" cy="58" r="10" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-      <path d="M 136 86 C 136 72 168 72 168 86 Z" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
-      <ellipse cx="122" cy="74" rx="14" ry="3.5" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
-      <ellipse cx="182" cy="74" rx="14" ry="3.5" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
-      <circle cx="152" cy="108" r="22" fill="#ef4444" stroke={INK} strokeWidth="2.4" />
-      <circle cx="152" cy="108" r="17" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
+      {/* Back-right-center Drummer + Drum Kit (cleanly separated from front singer) */}
+      <g>
+        {/* Cymbal stands & cymbals */}
+        <line x1="155" y1="73" x2="155" y2="132" stroke="#475569" strokeWidth="2" />
+        <line x1="209" y1="73" x2="209" y2="132" stroke="#475569" strokeWidth="2" />
+        <ellipse cx="155" cy="72" rx="13" ry="3.4" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
+        <ellipse cx="209" cy="72" rx="13" ry="3.4" fill="#fbbf24" stroke={INK} strokeWidth="1.8" />
+        {/* Drummer behind kit */}
+        <path d="M 167 88 C 167 74 197 74 197 88 Z" fill="#f59e0b" stroke={INK} strokeWidth="2.2" />
+        <circle cx="182" cy="59" r="9.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.1" />
+        <path d="M 172.5 57 C 174 47 190 47 191.5 57 Z" fill="#78350f" />
+        {/* Drumsticks */}
+        <line x1="170" y1="84" x2="160" y2="75" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="194" y1="84" x2="204" y2="75" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+        {/* Bass drum */}
+        <circle cx="182" cy="112" r="21" fill="#ef4444" stroke={INK} strokeWidth="2.4" />
+        <circle cx="182" cy="112" r="16" fill="#ffffff" stroke="#cbd5e1" strokeWidth="2" />
+        <line x1="168" y1="130" x2="163" y2="146" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
+        <line x1="196" y1="130" x2="201" y2="146" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
+      </g>
 
       {/* Left Bassist */}
       <g>
-        <line x1="70" y1="126" x2="64" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <line x1="84" y1="126" x2="90" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <path d="M 62 90 C 62 76 92 76 92 90 L 90 126 L 64 126 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
-        <circle cx="77" cy="64" r="11" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 66 61 C 68 50 88 50 88 61 Z" fill="#1e2f47" />
-        {/* Electric bass */}
-        <g transform="rotate(-24 78 108)">
-          <ellipse cx="72" cy="112" rx="14" ry="10" fill="#38bdf8" stroke={INK} strokeWidth="2" />
-          <line x1="84" y1="112" x2="114" y2="112" stroke={INK} strokeWidth="3.4" strokeLinecap="round" />
+        <line x1="49" y1="126" x2="44" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <line x1="63" y1="126" x2="68" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M 42 90 C 42 77 70 77 70 90 L 68 126 L 44 126 Z" fill="#285bcc" stroke={INK} strokeWidth="2.2" />
+        <circle cx="56" cy="65" r="10.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <path d="M 45.5 62 C 47 51 66 51 66.5 62 Z" fill="#1e2f47" />
+        {/* Electric bass + hands */}
+        <g transform="rotate(-24 58 108)">
+          <ellipse cx="52" cy="112" rx="13" ry="9.5" fill="#38bdf8" stroke={INK} strokeWidth="2" />
+          <line x1="63" y1="112" x2="91" y2="112" stroke={INK} strokeWidth="3.4" strokeLinecap="round" />
         </g>
+        <circle cx="54" cy="112" r="3.6" fill="#fbd3b4" stroke={INK} strokeWidth="1.5" />
+        <circle cx="77" cy="100" r="3.6" fill="#fbd3b4" stroke={INK} strokeWidth="1.5" />
       </g>
 
-      {/* Front-center Singer at mic */}
+      {/* Front-left-center Singer at mic */}
       <g>
-        <line x1="138" y1="134" x2="134" y2="164" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <line x1="152" y1="134" x2="156" y2="164" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <path d="M 130 98 C 130 84 160 84 160 98 L 158 134 L 132 134 Z" fill="#ec4899" stroke={INK} strokeWidth="2.2" />
-        <circle cx="145" cy="72" r="11" fill="#dfa378" stroke={INK} strokeWidth="2.2" />
-        <line x1="162" y1="86" x2="162" y2="166" stroke="#475569" strokeWidth="2.4" />
-        <circle cx="160" cy="84" r="4" fill="#1e293b" />
+        <line x1="107" y1="134" x2="103" y2="164" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <line x1="121" y1="134" x2="125" y2="164" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M 100 98 C 100 84 128 84 128 98 L 126 134 L 102 134 Z" fill="#ec4899" stroke={INK} strokeWidth="2.2" />
+        <circle cx="114" cy="72" r="10.5" fill="#dfa378" stroke={INK} strokeWidth="2.2" />
+        <path d="M 103.5 70 C 104 58 124 58 124.5 70 Z" fill="#1e293b" />
+        {/* Arm holding mic stand */}
+        <path d="M 124 98 L 135 90" stroke={INK} strokeWidth="7.5" strokeLinecap="round" />
+        <path d="M 124 98 L 135 90" stroke="#ec4899" strokeWidth="4.2" strokeLinecap="round" />
+        <line x1="135" y1="84" x2="135" y2="166" stroke="#475569" strokeWidth="2.4" />
+        <circle cx="133" cy="82" r="4" fill="#1e293b" />
+        <circle cx="135" cy="91" r="3.8" fill="#dfa378" stroke={INK} strokeWidth="1.5" />
       </g>
 
       {/* Right Lead Guitarist */}
       <g>
-        <line x1="218" y1="126" x2="212" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <line x1="232" y1="126" x2="238" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
-        <path d="M 210 90 C 210 76 240 76 240 90 L 238 126 L 212 126 Z" fill="#7c3aed" stroke={INK} strokeWidth="2.2" />
-        <circle cx="225" cy="64" r="11" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <g transform="rotate(-26 226 108)">
-          <polygon points="208,104 232,112 208,120 214,112" fill="#ef4444" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
-          <line x1="226" y1="112" x2="254" y2="112" stroke={INK} strokeWidth="3.4" strokeLinecap="round" />
+        <line x1="239" y1="126" x2="234" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <line x1="253" y1="126" x2="258" y2="158" stroke={INK} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M 232 90 C 232 77 260 77 260 90 L 258 126 L 234 126 Z" fill="#7c3aed" stroke={INK} strokeWidth="2.2" />
+        <circle cx="246" cy="65" r="10.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <path d="M 235.5 62 C 237 51 256 51 256.5 62 Z" fill="#0f172a" />
+        <g transform="rotate(-26 247 108)">
+          <polygon points="229,104 253,112 229,120 235,112" fill="#ef4444" stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+          <line x1="247" y1="112" x2="275" y2="112" stroke={INK} strokeWidth="3.4" strokeLinecap="round" />
         </g>
+        <circle cx="243" cy="112" r="3.6" fill="#fbd3b4" stroke={INK} strokeWidth="1.5" />
+        <circle cx="265" cy="100" r="3.6" fill="#fbd3b4" stroke={INK} strokeWidth="1.5" />
       </g>
     </VocabSvgCanvas>
   ),
@@ -1063,9 +1083,11 @@ export const LESSON_VECTORS = {
 
       {/* Raised tuxedo arm holding slender white conductor baton */}
       <path d="M 188 122 L 214 96" stroke="#0f172a" strokeWidth="13" strokeLinecap="round" />
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '216px 94px' }}>
+        <line x1="218" y1="92" x2="254" y2="52" stroke="#1e2f47" strokeWidth="4.2" strokeLinecap="round" />
+        <line x1="218" y1="92" x2="254" y2="52" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" />
+      </g>
       <circle cx="216" cy="94" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
-      <line x1="218" y1="92" x2="254" y2="52" stroke="#1e2f47" strokeWidth="4.2" strokeLinecap="round" />
-      <line x1="218" y1="92" x2="254" y2="52" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" />
 
       {/* Conductor's podium rail & open orchestral score stand */}
       <rect x="86" y="156" width="132" height="14" rx="4" fill="#85532c" stroke={INK} strokeWidth="2.4" />
@@ -1260,14 +1282,22 @@ export const LESSON_VECTORS = {
       <polygon points="128,0 176,0 208,162 96,162" fill="#fde047" opacity="0.22" />
       <ellipse cx="152" cy="162" rx="54" ry="11" fill="#fef08a" opacity="0.38" />
 
-      {/* Lone soloist playing flute/violin at center */}
+      {/* Lone soloist playing violin at center with connected arms */}
       <line x1="145" y1="124" x2="142" y2="160" stroke="#f8fafc" strokeWidth="3.8" strokeLinecap="round" />
       <line x1="159" y1="124" x2="162" y2="160" stroke="#f8fafc" strokeWidth="3.8" strokeLinecap="round" />
       <path d="M 136 86 C 136 72 168 72 168 86 L 166 124 L 138 124 Z" fill="#3b82f6" stroke="#ffffff" strokeWidth="2" />
       <circle cx="152" cy="60" r="12" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Left arm supporting violin neck */}
+      <path d="M 164 84 L 178 78" stroke="#ffffff" strokeWidth="8.4" strokeLinecap="round" />
+      <path d="M 164 84 L 178 78" stroke="#3b82f6" strokeWidth="5.2" strokeLinecap="round" />
       {/* Violin & bow in solo spotlight */}
       <ellipse cx="166" cy="78" rx="9" ry="5.5" transform="rotate(-15 166 78)" fill="#f59e0b" stroke="#1e2f47" strokeWidth="1.6" />
-      <line x1="156" y1="88" x2="184" y2="66" stroke="#fde68a" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="179" cy="76" r="3.6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.4" />
+      <line x1="154" y1="90" x2="184" y2="66" stroke="#fde68a" strokeWidth="2.2" strokeLinecap="round" />
+      {/* Right arm drawing bow */}
+      <path d="M 140 84 Q 146 95 157 88" fill="none" stroke="#ffffff" strokeWidth="8.4" strokeLinecap="round" />
+      <path d="M 140 84 Q 146 95 157 88" fill="none" stroke="#3b82f6" strokeWidth="5.2" strokeLinecap="round" />
+      <circle cx="157" cy="88" r="3.8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.4" />
 
       <NoteEighth x={188} y={48} scale={0.9} color="#fde047" className="vv-anim-float" />
       <StarFourPoint cx={116} cy={46} r={6.5} fill="#fde047" className="vv-anim-twinkle" />
@@ -1666,7 +1696,9 @@ export const LESSON_VECTORS = {
       <line x1="60" y1="78" x2="88" y2="78" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
       <line x1="60" y1="78" x2="88" y2="78" stroke="#dc2626" strokeWidth="3" strokeLinecap="round" />
 
-      {/* Hand cupping dynamic microphone right at mouth */}
+      {/* Bent hoodie arm & hand cupping dynamic microphone right at mouth */}
+      <path d="M 130 140 Q 148 130 140 108" fill="none" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+      <path d="M 130 140 Q 148 130 140 108" fill="none" stroke="#1e293b" strokeWidth="12" strokeLinecap="round" />
       <g transform="rotate(25 144 98)">
         <rect x="138" y="92" width="10" height="32" rx="3" fill="#334155" stroke={INK} strokeWidth="2" />
         <circle cx="143" cy="86" r="9" fill="#cbd5e1" stroke={INK} strokeWidth="2.2" />
@@ -1726,9 +1758,14 @@ export const LESSON_VECTORS = {
         className="vv-box vv-anim-twinkle"
       />
 
-      {/* Classic rock-on horns hand sign on right */}
+      {/* Classic rock-on horns hand sign anchored to bottom frame with studded cuff & sleeve */}
       <g transform="translate(256 136)">
-        <rect x="-14" y="-6" width="28" height="28" rx="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+        <rect x="-17" y="28" width="34" height="34" rx="4" fill="#1f2937" stroke="#64748b" strokeWidth="2" />
+        <rect x="-15" y="19" width="30" height="10" rx="2.5" fill="#0f172a" stroke="#64748b" strokeWidth="1.8" />
+        {[-8, 0, 8].map((sx) => (
+          <circle key={sx} cx={sx} cy="24" r="1.9" fill="#e2e8f0" />
+        ))}
+        <rect x="-14" y="-6" width="28" height="27" rx="8" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
         <rect x="-14" y="-28" width="7.5" height="24" rx="3.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
         <rect x="6.5" y="-26" width="7.5" height="22" rx="3.5" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
         <rect x="-6.5" y="-12" width="6.5" height="12" rx="3" fill="#dfa378" stroke={INK} strokeWidth="1.8" />
@@ -2308,8 +2345,12 @@ export const LESSON_VECTORS = {
         <circle key={cx} cx={cx} cy={161 + (i % 2) * 2} r="5.5" fill="#fbbf24" stroke="#b45309" strokeWidth="1.6" />
       ))}
 
-      {/* Passerby hand dropping a golden $ coin into the open case */}
-      <path d="M 280 92 L 236 102" stroke="#dfa378" strokeWidth="9" strokeLinecap="round" />
+      {/* Passerby sleeve & hand entering from right edge dropping a golden $ coin into open case */}
+      <path d="M 308 86 L 256 98" stroke={INK} strokeWidth="18.5" strokeLinecap="round" />
+      <path d="M 308 86 L 256 98" stroke="#6366f1" strokeWidth="14" strokeLinecap="round" />
+      <path d="M 254 98 L 231 103" stroke={INK} strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M 254 98 L 231 103" stroke="#dfa378" strokeWidth="8.2" strokeLinecap="round" />
+      <circle cx="228" cy="104" r="6" fill="#dfa378" stroke={INK} strokeWidth="2" />
       <g className="vv-anim-slide-down">
         <circle cx="222" cy="124" r="9" fill="#fde047" stroke="#b45309" strokeWidth="2" />
         <text x="222" y="128" textAnchor="middle" fill="#92400e" fontSize="11" fontWeight="800">$</text>
@@ -2344,11 +2385,13 @@ export const LESSON_VECTORS = {
       </g>
 
       {/* Hand + fountain pen actively writing fresh musical notes onto the staff */}
-      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '242px 136px' }}>
+      <g className="vv-pivot vv-anim-swing" style={{ transformOrigin: '296px 116px' }}>
         <path d="M 180 92 L 236 48" stroke="#1e293b" strokeWidth="7" strokeLinecap="round" />
         <polygon points="174,97 183,88 186,94" fill="#f59e0b" stroke={INK} strokeWidth="1.4" />
         <circle cx="212" cy="72" r="12" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
-        <path d="M 220 68 L 266 96" stroke="#3b82f6" strokeWidth="14" strokeLinecap="round" />
+        <path d="M 222 72 L 314 126" stroke={INK} strokeWidth="19.5" strokeLinecap="round" />
+        <path d="M 222 72 L 314 126" stroke="#3b82f6" strokeWidth="15" strokeLinecap="round" />
+        <line x1="226" y1="68" x2="219" y2="80" stroke="#ffffff" strokeWidth="4.5" strokeLinecap="round" />
       </g>
 
       <StarFourPoint cx={266} cy={52} r={8} fill="#fbbf24" className="vv-anim-twinkle" />
@@ -2412,13 +2455,17 @@ export const LESSON_VECTORS = {
       <line x1="114" y1="154" x2="144" y2="157" stroke="#94a3b8" strokeWidth="1.8" />
       <line x1="160" y1="157" x2="190" y2="154" stroke="#94a3b8" strokeWidth="1.8" />
 
-      {/* Expressive left cueing hand */}
-      <path d="M 64 168 L 92 126" stroke="#0f172a" strokeWidth="14" strokeLinecap="round" />
+      {/* Expressive left cueing hand anchored cleanly off bottom edge */}
+      <path d="M 42 204 L 92 126" stroke={INK} strokeWidth="19" strokeLinecap="round" />
+      <path d="M 42 204 L 92 126" stroke="#0f172a" strokeWidth="14.5" strokeLinecap="round" />
+      <line x1="84" y1="127" x2="96" y2="135" stroke="#ffffff" strokeWidth="4.5" strokeLinecap="round" />
       <circle cx="96" cy="120" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
 
-      {/* Animated right hand swinging conductor baton */}
-      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '214px 136px' }}>
-        <path d="M 238 172 L 214 132" stroke="#0f172a" strokeWidth="14" strokeLinecap="round" />
+      {/* Animated right hand swinging conductor baton anchored cleanly off bottom edge */}
+      <g className="vv-pivot vv-anim-pendulum" style={{ transformOrigin: '248px 194px' }}>
+        <path d="M 260 206 L 214 132" stroke={INK} strokeWidth="19" strokeLinecap="round" />
+        <path d="M 260 206 L 214 132" stroke="#0f172a" strokeWidth="14.5" strokeLinecap="round" />
+        <line x1="210" y1="140" x2="222" y2="132" stroke="#ffffff" strokeWidth="4.5" strokeLinecap="round" />
         <circle cx="212" cy="126" r="9" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
         <line x1="210" y1="122" x2="156" y2="46" stroke={INK} strokeWidth="5" strokeLinecap="round" />
         <line x1="210" y1="122" x2="156" y2="46" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" />
@@ -2456,9 +2503,11 @@ export const LESSON_VECTORS = {
         <path d="M 160 114 L 184 132 L 170 154" fill="none" stroke={INK} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
 
         {/* Flared vibrant outfit & raised arms */}
+        <path d="M 136 78 L 106 54" stroke={INK} strokeWidth="11.2" strokeLinecap="round" />
+        <path d="M 136 78 L 106 54" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" />
+        <path d="M 168 78 L 200 62" stroke={INK} strokeWidth="11.2" strokeLinecap="round" />
+        <path d="M 168 78 L 200 62" stroke="#fbd3b4" strokeWidth="6.8" strokeLinecap="round" />
         <path d="M 134 74 L 170 74 L 182 118 L 122 118 Z" fill="#ec4899" stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
-        <path d="M 136 78 L 106 54" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
-        <path d="M 168 78 L 200 62" stroke="#fbd3b4" strokeWidth="7" strokeLinecap="round" />
 
         <circle cx="152" cy="52" r="14" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" />
         <path d="M 138 48 C 138 32 168 32 166 48 Z" fill="#1e293b" stroke={INK} strokeWidth="2" />
@@ -2541,20 +2590,22 @@ export const LESSON_VECTORS = {
       <path d="M 188 114 Q 196 118 202 113" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" />
       <path d="M 192 70 C 198 52 246 52 252 84 C 254 104 244 114 238 112" fill="#1e293b" stroke={INK} strokeWidth="2.2" />
 
-      {/* Prominent ear + cupped hand amplifying the incoming sound */}
+      {/* Prominent ear + connected arm & cupped hand amplifying the incoming sound */}
       <path d="M 218 90 A 9 12 0 1 1 218 112" fill="#fbd3b4" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 244 152 Q 252 130 237 118" fill="none" stroke={INK} strokeWidth="15.5" strokeLinecap="round" />
+      <path d="M 244 152 Q 252 130 237 118" fill="none" stroke="#0d9488" strokeWidth="11" strokeLinecap="round" />
       <path
         d="M 230 82 C 246 84 248 116 228 122"
         fill="none"
-        stroke="#dfa378"
-        strokeWidth="9"
+        stroke={INK}
+        strokeWidth="13.5"
         strokeLinecap="round"
       />
       <path
         d="M 230 82 C 246 84 248 116 228 122"
         fill="none"
-        stroke={INK}
-        strokeWidth="2.4"
+        stroke="#dfa378"
+        strokeWidth="8.8"
         strokeLinecap="round"
       />
     </VocabSvgCanvas>
@@ -2615,13 +2666,14 @@ export const LESSON_VECTORS = {
       <path d="M 102 88 A 7 7 0 0 1 102 100" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" />
 
       {/* Arms raised holding the trumpet & pressing valves */}
+      <path d="M 108 130 L 154 102" stroke={INK} strokeWidth="15.5" strokeLinecap="round" />
       <path d="M 108 130 L 154 102" stroke="#285bcc" strokeWidth="11" strokeLinecap="round" />
       <circle cx="158" cy="96" r="6.5" fill="#fbd3b4" stroke={INK} strokeWidth="2" />
 
       {/* Golden trumpet tilted slightly upward to the right */}
       <g transform="rotate(-10 156 92)">
-        <line x1="112" y1="92" x2="188" y2="92" stroke="#f59e0b" strokeWidth="7" strokeLinecap="round" />
-        <line x1="112" y1="92" x2="188" y2="92" stroke={INK} strokeWidth="2" strokeLinecap="round" />
+        <line x1="112" y1="92" x2="188" y2="92" stroke={INK} strokeWidth="11" strokeLinecap="round" />
+        <line x1="112" y1="92" x2="188" y2="92" stroke="#f59e0b" strokeWidth="6.8" strokeLinecap="round" />
         {[148, 158, 168].map((vx) => (
           <rect key={vx} x={vx - 2.5} y="80" width="5" height="22" rx="1.5" fill="#fbbf24" stroke={INK} strokeWidth="1.6" />
         ))}
@@ -2647,9 +2699,18 @@ export const LESSON_VECTORS = {
       <line x1="104" y1="128" x2="108" y2="168" stroke={INK} strokeWidth="4" strokeLinecap="round" />
       <path d="M 76 88 C 76 74 116 74 116 88 L 112 128 L 80 128 Z" fill="#3b82f6" stroke={INK} strokeWidth="2.3" />
       <circle cx="96" cy="60" r="14" fill="#fbd3b4" stroke={INK} strokeWidth="2.2" />
+      <path d="M 82 57 C 84 43 108 43 110 57 Z" fill="#1e293b" />
+      {/* Left arm supporting violin */}
+      <path d="M 110 86 L 124 80" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <path d="M 110 86 L 124 80" stroke="#3b82f6" strokeWidth="6" strokeLinecap="round" />
       {/* Violin & bow */}
       <ellipse cx="114" cy="78" rx="11" ry="6.5" transform="rotate(-12 114 78)" fill="#d97706" stroke={INK} strokeWidth="2" />
-      <line x1="106" y1="90" x2="134" y2="66" stroke="#78350f" strokeWidth="2.4" strokeLinecap="round" />
+      <circle cx="126" cy="77" r="4" fill="#fbd3b4" stroke={INK} strokeWidth="1.6" />
+      <line x1="104" y1="92" x2="134" y2="66" stroke="#78350f" strokeWidth="2.4" strokeLinecap="round" />
+      {/* Right arm drawing bow */}
+      <path d="M 82 88 Q 92 100 105 91" fill="none" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <path d="M 82 88 Q 92 100 105 91" fill="none" stroke="#3b82f6" strokeWidth="6" strokeLinecap="round" />
+      <circle cx="105" cy="91" r="4" fill="#fbd3b4" stroke={INK} strokeWidth="1.6" />
 
       {/* Tall music stand facing the learner */}
       <line x1="164" y1="100" x2="164" y2="168" stroke="#475569" strokeWidth="3" />
@@ -2795,8 +2856,5 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 }
-
-for (const term of music64Terms) LESSON_VECTORS[term]=()=> <Music64Context term={term}/>
-for (const [term,scene] of Object.entries(music64Motion)) LESSON_VECTORS[term]=(_uid,_term,still)=> <RoutineCanvas scene={scene} still={still}/>
 
 export default LESSON_VECTORS

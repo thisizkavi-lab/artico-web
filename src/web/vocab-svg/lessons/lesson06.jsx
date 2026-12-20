@@ -1,6 +1,4 @@
 import React from 'react'
-import { opinionPositiveArt, opinionOtherArt } from './opinionContextScenes'
-import { BrilliantIdea, FantasticConcert, HorribleSmell } from './opinionScenes'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -53,7 +51,45 @@ export const LESSON_VECTORS = {
      Group 0: Positive opinions and impressions (25 terms)
      ======================================================================== */
 
-  'amazing': opinionPositiveArt.amazing,
+  'amazing': (uid) => (
+    <VocabSvgCanvas bg="#172554">
+      <defs>
+        <radialGradient id={`${uid}-glow`} cx="50%" cy="42%" r="50%">
+          <stop offset="0%" stopColor="#fde047" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#172554" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="152" cy="86" r="82" fill={`url(#${uid}-glow)`} />
+      <GroundShadow cx={152} cy={170} rx={68} ry={8} opacity={0.35} />
+      {/* Bursting wonder rays from magician hat */}
+      <g className="vv-pivot vv-anim-rays" style={{ transformOrigin: '152px 108px' }}>
+        <line x1="152" y1="98" x2="96" y2="34" stroke="#fbbf24" strokeWidth="2.8" strokeLinecap="round" strokeDasharray="8 6" />
+        <line x1="152" y1="98" x2="152" y2="20" stroke="#fde047" strokeWidth="3.2" strokeLinecap="round" strokeDasharray="10 6" />
+        <line x1="152" y1="98" x2="208" y2="34" stroke="#fbbf24" strokeWidth="2.8" strokeLinecap="round" strokeDasharray="8 6" />
+        <line x1="152" y1="98" x2="72" y2="68" stroke="#38bdf8" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="6 6" />
+        <line x1="152" y1="98" x2="232" y2="68" stroke="#f472b6" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="6 6" />
+      </g>
+      {/* Floating stars & prism gems */}
+      <g className="vv-box vv-anim-float">
+        <FiveStar cx={152} cy={46} r={16} fill="#fde047" stroke="#ca8a04" strokeWidth={2.2} />
+        <polygon points="108,58 116,46 124,58 116,70" fill="#38bdf8" stroke="#0284c7" strokeWidth="2" />
+        <polygon points="184,56 192,44 200,56 192,68" fill="#f472b6" stroke="#db2777" strokeWidth="2" />
+      </g>
+      <StarFourPoint cx={78} cy={44} r={9} fill="#fef08a" className="vv-anim-twinkle" />
+      <StarFourPoint cx={226} cy={42} r={10} fill="#fef08a" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={130} cy={28} r={7} fill="#ffffff" className="vv-anim-twinkle-3" />
+      {/* Upside-down magician top hat */}
+      <path d="M 114 112 L 122 162 Q 152 168 182 162 L 190 112 Z" fill="#1e293b" stroke="#0f172a" strokeWidth="2.6" strokeLinejoin="round" />
+      <path d="M 118 126 Q 152 132 186 126 L 184 137 Q 152 143 120 137 Z" fill="#ef4444" stroke="#991b1b" strokeWidth="2" />
+      <ellipse cx="152" cy="112" rx="54" ry="12" fill="#334155" stroke="#0f172a" strokeWidth="2.6" />
+      <ellipse cx="152" cy="112" rx="36" ry="7" fill="#0f172a" />
+      {/* Magic wand */}
+      <g transform="rotate(-24 212 102)">
+        <rect x="176" y="99" width="66" height="7" rx="3.5" fill="#1e293b" stroke="#0f172a" strokeWidth="2" />
+        <rect x="228" y="99" width="14" height="7" rx="2" fill="#f8fafc" stroke="#0f172a" strokeWidth="2" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'beautiful': (uid) => (
     <VocabSvgCanvas bg="#fdf2f8">
@@ -120,11 +156,117 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'brilliant': () => <BrilliantIdea/>,
+  'brilliant': (uid) => (
+    <VocabSvgCanvas bg="#0f172a">
+      <defs>
+        <radialGradient id={`${uid}-shine`} cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#0f172a" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="152" cy="96" r="88" fill={`url(#${uid}-shine)`} />
+      {/* Radiant light beams */}
+      <g className="vv-pivot vv-anim-rays" style={{ transformOrigin: '152px 96px' }}>
+        {Array.from({ length: 12 }, (_, i) => {
+          const a = (i * Math.PI) / 6
+          const x1 = 152 + Math.cos(a) * 52
+          const y1 = 96 + Math.sin(a) * 52
+          const x2 = 152 + Math.cos(a) * (i % 2 === 0 ? 78 : 66)
+          const y2 = 96 + Math.sin(a) * (i % 2 === 0 ? 78 : 66)
+          return (
+            <line
+              key={i}
+              x1={x1.toFixed(1)}
+              y1={y1.toFixed(1)}
+              x2={x2.toFixed(1)}
+              y2={y2.toFixed(1)}
+              stroke={i % 2 === 0 ? '#fde047' : '#7dd3fc'}
+              strokeWidth="3"
+              strokeLinecap="round"
+            />
+          )
+        })}
+      </g>
+      {/* Precision-cut brilliant diamond */}
+      <g className="vv-box vv-anim-float">
+        <polygon points="112,56 192,56 216,84 152,154 88,84" fill="#bae6fd" stroke="#e0f2fe" strokeWidth="2.6" strokeLinejoin="round" />
+        <polygon points="112,56 192,56 176,84 128,84" fill="#e0f2fe" />
+        <polygon points="88,84 128,84 152,154" fill="#38bdf8" />
+        <polygon points="128,84 176,84 152,154" fill="#7dd3fc" />
+        <polygon points="176,84 216,84 152,154" fill="#0284c7" />
+        <polyline points="88,84 216,84" stroke="#ffffff" strokeWidth="2" />
+        <polyline points="112,56 128,84 152,154 176,84 192,56" stroke="#ffffff" strokeWidth="1.8" fill="none" />
+      </g>
+      <StarFourPoint cx={98} cy={46} r={10} fill="#ffffff" className="vv-anim-twinkle" />
+      <StarFourPoint cx={210} cy={52} r={11} fill="#fde047" className="vv-anim-twinkle-2" />
+      <StarFourPoint cx={152} cy={68} r={8} fill="#ffffff" className="vv-anim-twinkle-3" />
+    </VocabSvgCanvas>
+  ),
 
-  'delicious': opinionPositiveArt.delicious,
+  'delicious': () => (
+    <VocabSvgCanvas bg="#fff7ed">
+      <GroundShadow cx={148} cy={168} rx={74} ry={9} />
+      {/* Savory rising steam */}
+      <path d="M 114 68 Q 106 52 116 38 Q 124 26 116 16" stroke="#fb923c" strokeWidth="3" strokeLinecap="round" fill="none" className="vv-anim-steam" />
+      <path d="M 148 64 Q 140 48 150 34 Q 158 22 150 12" stroke="#f97316" strokeWidth="3" strokeLinecap="round" fill="none" className="vv-anim-steam-2" />
+      {/* Chopsticks lifting golden noodles */}
+      <line x1="168" y1="28" x2="246" y2="18" stroke="#78350f" strokeWidth="4.2" strokeLinecap="round" />
+      <line x1="168" y1="38" x2="246" y2="34" stroke="#92400e" strokeWidth="4.2" strokeLinecap="round" />
+      <path d="M 176 34 Q 172 64 176 92 M 184 34 Q 180 64 184 92 M 192 35 Q 188 64 192 92" stroke="#fbbf24" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+      {/* Ramen soup surface & toppings */}
+      <ellipse cx="148" cy="96" rx="72" ry="22" fill="#fed7aa" stroke="#1e2f47" strokeWidth="2.4" />
+      <ellipse cx="148" cy="98" rx="64" ry="17" fill="#f59e0b" />
+      {/* Soft-boiled egg half */}
+      <ellipse cx="116" cy="96" rx="16" ry="11" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
+      <ellipse cx="116" cy="96" rx="8" ry="6" fill="#ea580c" />
+      {/* Narutomaki & scallions */}
+      <circle cx="152" cy="101" r="10" fill="#ffffff" stroke="#ec4899" strokeWidth="2" />
+      <path d="M 148 101 A 4 4 0 1 1 155 103" stroke="#ec4899" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <circle cx="136" cy="90" r="4" fill="#16a34a" />
+      <circle cx="168" cy="98" r="4" fill="#16a34a" />
+      {/* Ceramic ramen bowl */}
+      <path d="M 76 96 C 78 146 108 160 148 160 C 188 160 218 146 220 96 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.6" strokeLinejoin="round" />
+      <rect x="122" y="158" width="52" height="9" rx="4" fill="#b91c1c" stroke="#1e2f47" strokeWidth="2.2" />
+      <path d="M 84 114 Q 148 126 212 114" stroke="#fde047" strokeWidth="3" fill="none" />
+      {/* Savoring heart badge */}
+      <g className="vv-box vv-anim-heartbeat">
+        <HeartIcon cx={68} cy={54} s={16} fill="#f43f5e" stroke="#1e2f47" strokeWidth={2.2} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  'exciting': opinionPositiveArt.exciting,
+  'exciting': () => (
+    <VocabSvgCanvas bg="#fefce8">
+      <GroundShadow cx={152} cy={170} rx={58} ry={8} />
+      {/* Radiating celebration streamers & confetti */}
+      <path d="M 132 94 Q 88 52 56 64" stroke="#ec4899" strokeWidth="3.4" strokeLinecap="round" fill="none" />
+      <path d="M 172 94 Q 216 48 248 62" stroke="#3b82f6" strokeWidth="3.4" strokeLinecap="round" fill="none" />
+      <path d="M 152 88 Q 148 38 124 22" stroke="#10b981" strokeWidth="3.4" strokeLinecap="round" fill="none" />
+      <polygon points="74,40 84,34 82,46" fill="#f59e0b" />
+      <polygon points="224,38 236,42 228,52" fill="#8b5cf6" />
+      <circle cx="96" cy="78" r="4.5" fill="#3b82f6" />
+      <circle cx="208" cy="76" r="4.5" fill="#ef4444" />
+      {/* Bouncing popped gift lid & exclamation star */}
+      <g className="vv-box vv-anim-bounce">
+        <FiveStar cx={152} cy={48} r={17} fill="#fbbf24" stroke="#1e2f47" strokeWidth={2.2} />
+        <g transform="rotate(-12 152 82)">
+          <rect x="104" y="74" width="96" height="18" rx="5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" />
+          <rect x="144" y="74" width="16" height="18" fill="#fde047" stroke="#1e2f47" strokeWidth="2" />
+          <path d="M 152 74 C 134 56 124 68 144 74 C 164 68 170 56 152 74 Z" fill="#fde047" stroke="#1e2f47" strokeWidth="2.2" />
+        </g>
+      </g>
+      {/* Gift box base */}
+      <rect x="110" y="106" width="84" height="62" rx="8" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.6" />
+      <rect x="144" y="106" width="16" height="62" fill="#fde047" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Exclamation bursts */}
+      <g className="vv-box vv-anim-float">
+        <circle cx="62" cy="108" r="14" fill="#dbeafe" stroke="#285bcc" strokeWidth="2.2" />
+        <text x="62" y="114" textAnchor="middle" fill="#285bcc" fontSize="18" fontWeight="900">!</text>
+        <circle cx="242" cy="108" r="14" fill="#fce7f3" stroke="#db2777" strokeWidth="2.2" />
+        <text x="242" y="114" textAnchor="middle" fill="#db2777" fontSize="18" fontWeight="900">!</text>
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'extraordinary': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -165,15 +307,168 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'fantastic': () => <FantasticConcert/>,
+  'fantastic': (uid) => (
+    <VocabSvgCanvas bg="#eef2ff">
+      <defs>
+        <linearGradient id={`${uid}-rb`} x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#f43f5e" />
+          <stop offset="50%" stopColor="#fbbf24" />
+          <stop offset="100%" stopColor="#38bdf8" />
+        </linearGradient>
+      </defs>
+      {/* Sweeping rainbow arc */}
+      <path d="M 38 156 A 118 118 0 0 1 266 156" stroke={`url(#${uid}-rb)`} strokeWidth="14" strokeLinecap="round" fill="none" opacity="0.75" />
+      {/* Floating fairytale sky-island castle */}
+      <g className="vv-box vv-anim-float">
+        {/* Turrets & spires */}
+        <rect x="114" y="68" width="22" height="44" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+        <polygon points="110,68 125,42 140,68" fill="#8b5cf6" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <rect x="168" y="68" width="22" height="44" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+        <polygon points="164,68 179,42 194,68" fill="#8b5cf6" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        <rect x="134" y="54" width="36" height="58" fill="#ede9fe" stroke="#1e2f47" strokeWidth="2.4" />
+        <polygon points="130,54 152,20 174,54" fill="#ec4899" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+        <line x1="152" y1="20" x2="152" y2="10" stroke="#1e2f47" strokeWidth="2" />
+        <polygon points="152,10 166,15 152,20" fill="#fbbf24" />
+        <path d="M 144 112 L 144 92 A 8 8 0 0 1 160 92 L 160 112 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2" />
+        {/* Fluffy sky-cloud base */}
+        <path d="M 94 118 Q 92 102 112 104 Q 124 94 144 102 Q 162 92 182 104 Q 208 100 208 118 Q 208 134 186 134 L 116 134 Q 94 134 94 118 Z" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" />
+      </g>
+      <StarFourPoint cx={74} cy={58} r={9} fill="#f59e0b" className="vv-anim-twinkle" />
+      <StarFourPoint cx={232} cy={54} r={9} fill="#ec4899" className="vv-anim-twinkle-2" />
+    </VocabSvgCanvas>
+  ),
 
-  'fun': opinionPositiveArt.fun,
+  'fun': () => (
+    <VocabSvgCanvas bg="#eff6ff">
+      <GroundShadow cx={142} cy={172} rx={78} ry={8} />
+      {/* Ferris wheel support A-frame */}
+      <line x1="136" y1="92" x2="104" y2="170" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+      <line x1="136" y1="92" x2="168" y2="170" stroke="#1e2f47" strokeWidth="4" strokeLinecap="round" />
+      <rect x="92" y="166" width="88" height="8" rx="4" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Spinning colorful Ferris wheel */}
+      <g className="vv-pivot vv-anim-spin" style={{ transformOrigin: '136px 92px' }}>
+        <circle cx="136" cy="92" r="54" stroke="#3b82f6" strokeWidth="3.5" fill="none" />
+        <circle cx="136" cy="92" r="36" stroke="#93c5fd" strokeWidth="1.8" fill="none" />
+        {Array.from({ length: 8 }, (_, i) => {
+          const a = (i * Math.PI) / 4
+          const gx = 136 + Math.cos(a) * 54
+          const gy = 92 + Math.sin(a) * 54
+          const colors = ['#ef4444', '#f59e0b', '#10b981', '#8b5cf6']
+          return (
+            <g key={i}>
+              <line x1="136" y1="92" x2={gx.toFixed(1)} y2={gy.toFixed(1)} stroke="#64748b" strokeWidth="2" />
+              <circle cx={gx.toFixed(1)} cy={gy.toFixed(1)} r="8.5" fill={colors[i % 4]} stroke="#1e2f47" strokeWidth="2" />
+            </g>
+          )
+        })}
+      </g>
+      <circle cx="136" cy="92" r="8" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Floating party balloons on right */}
+      <g className="vv-box vv-anim-float">
+        <path d="M 226 88 Q 222 118 232 142" stroke="#64748b" strokeWidth="1.8" fill="none" />
+        <path d="M 252 74 Q 248 108 232 142" stroke="#64748b" strokeWidth="1.8" fill="none" />
+        <ellipse cx="226" cy="68" rx="14" ry="18" fill="#f43f5e" stroke="#1e2f47" strokeWidth="2.2" />
+        <ellipse cx="252" cy="54" rx="14" ry="18" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  'good': opinionPositiveArt.good,
+  'good': () => (
+    <VocabSvgCanvas bg="#f0fdf4">
+      <GroundShadow cx={152} cy={171} rx={62} ry={8} />
+      <circle cx="152" cy="96" r="64" fill="#dcfce7" stroke="#86efac" strokeWidth="2.6" />
+      {/* Crisp thumbs-up hand */}
+      <g className="vv-box vv-anim-float">
+        {/* Sleeve cuff */}
+        <rect x="88" y="88" width="26" height="48" rx="6" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.6" />
+        <circle cx="101" cy="124" r="3" fill="#ffffff" />
+        {/* Palm + thumb + curled fingers */}
+        <path
+          d="M 114 92 L 126 92 C 128 74 134 50 145 50 C 154 50 156 62 152 84 L 182 84 C 190 84 192 95 184 97 C 192 99 192 110 183 111 C 190 113 189 123 180 124 C 186 126 184 136 174 136 L 114 136 Z"
+          fill="#fbd3b4"
+          stroke="#1e2f47"
+          strokeWidth="2.6"
+          strokeLinejoin="round"
+        />
+        <line x1="168" y1="97" x2="183" y2="97" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <line x1="168" y1="111" x2="182" y2="111" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+        <line x1="166" y1="124" x2="179" y2="124" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      </g>
+      {/* Green checkmark badge */}
+      <circle cx="204" cy="50" r="18" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 196 50 L 202 56 L 213 44" stroke="#ffffff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+    </VocabSvgCanvas>
+  ),
 
-  'great': opinionPositiveArt.great,
+  'great': (uid) => (
+    <VocabSvgCanvas bg="#fffbeb">
+      <defs>
+        <linearGradient id={`${uid}-cup`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#fde047" />
+          <stop offset="55%" stopColor="#f59e0b" />
+          <stop offset="100%" stopColor="#d97706" />
+        </linearGradient>
+      </defs>
+      <GroundShadow cx={152} cy={172} rx={66} ry={8} />
+      {/* Laurel wreath arcs */}
+      <path d="M 88 128 C 68 100 76 58 104 42" stroke="#16a34a" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+      <path d="M 216 128 C 236 100 228 58 200 42" stroke="#16a34a" strokeWidth="3.2" strokeLinecap="round" fill="none" />
+      {[56, 78, 100].map((y, idx) => (
+        <g key={y}>
+          <ellipse cx={80 - idx * 2} cy={y} rx="9" ry="4.5" transform={`rotate(-35 ${80 - idx * 2} ${y})`} fill="#22c55e" />
+          <ellipse cx={224 + idx * 2} cy={y} rx="9" ry="4.5" transform={`rotate(35 ${224 + idx * 2} ${y})`} fill="#22c55e" />
+        </g>
+      ))}
+      {/* Trophy handles */}
+      <path d="M 112 52 C 84 52 86 92 118 96" stroke="#d97706" strokeWidth="6" fill="none" strokeLinecap="round" />
+      <path d="M 192 52 C 220 52 218 92 186 96" stroke="#d97706" strokeWidth="6" fill="none" strokeLinecap="round" />
+      {/* Grand golden trophy cup */}
+      <path d="M 108 38 L 196 38 C 196 92 176 114 152 114 C 128 114 108 92 108 38 Z" fill={`url(#${uid}-cup)`} stroke="#1e2f47" strokeWidth="2.6" strokeLinejoin="round" />
+      <path d="M 120 48 L 124 84" stroke="#fef9c3" strokeWidth="3.2" strokeLinecap="round" opacity="0.85" />
+      <FiveStar cx={152} cy={72} r={14} fill="#ffffff" stroke="#b45309" strokeWidth={2} />
+      {/* Stem & stepped marble base */}
+      <rect x="144" y="114" width="16" height="24" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="120" y="138" width="64" height="12" rx="4" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="106" y="150" width="92" height="18" rx="5" fill="#1e293b" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="134" y="155" width="36" height="8" rx="2" fill="#fbbf24" />
+      <StarFourPoint cx={94} cy={30} r={9} fill="#f59e0b" className="vv-anim-twinkle" />
+      <StarFourPoint cx={212} cy={30} r={9} fill="#f59e0b" className="vv-anim-twinkle-2" />
+    </VocabSvgCanvas>
+  ),
 
-  'incredible': opinionPositiveArt.incredible,
+  'incredible': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={170} rx={76} ry={8} />
+      {/* Giant iron barbell held effortlessly overhead */}
+      <g className="vv-box vv-anim-float">
+        <line x1="46" y1="62" x2="258" y2="62" stroke="#334155" strokeWidth="5.5" strokeLinecap="round" />
+        {/* Left weight plates */}
+        <rect x="54" y="28" width="18" height="68" rx="6" fill="#1e293b" stroke="#0f172a" strokeWidth="2.4" />
+        <rect x="74" y="36" width="14" height="52" rx="5" fill="#475569" stroke="#0f172a" strokeWidth="2.2" />
+        {/* Right weight plates */}
+        <rect x="232" y="28" width="18" height="68" rx="6" fill="#1e293b" stroke="#0f172a" strokeWidth="2.4" />
+        <rect x="216" y="36" width="14" height="52" rx="5" fill="#475569" stroke="#0f172a" strokeWidth="2.2" />
+      </g>
+      {/* Tiny determined red ant lifting the giant barbell */}
+      <ellipse cx="152" cy="148" rx="11" ry="8" fill="#dc2626" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="152" cy="132" r="7.5" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="152" cy="116" r="9" fill="#dc2626" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="149" cy="114" r="1.8" fill="#ffffff" />
+      <circle cx="155" cy="114" r="1.8" fill="#ffffff" />
+      {/* Ant antennae */}
+      <path d="M 148 108 Q 142 98 136 100" stroke="#1e2f47" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <path d="M 156 108 Q 162 98 168 100" stroke="#1e2f47" strokeWidth="2" fill="none" strokeLinecap="round" />
+      {/* Tiny ant arms holding bar overhead */}
+      <path d="M 145 128 L 134 64" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M 159 128 L 170 64" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+      {/* Ant legs */}
+      <path d="M 144 152 L 132 168 M 160 152 L 172 168 M 142 144 L 128 152 M 162 144 L 176 152" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+      {/* Shock / awe lines */}
+      <line x1="112" y1="108" x2="98" y2="102" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" />
+      <line x1="192" y1="108" x2="206" y2="102" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" />
+      <StarFourPoint cx={152} cy={30} r={9} fill="#f59e0b" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 
   'interesting': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -273,9 +568,56 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'nice': opinionPositiveArt.nice,
+  'nice': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={170} rx={72} ry={8} />
+      <SunWithRays cx={238} cy={46} r={16} rayLen={6} />
+      {/* Friendly smiling greeting card / cozy note & warm cup */}
+      <rect x="64" y="48" width="112" height="114" rx="14" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="74" y="58" width="92" height="62" rx="10" fill="#dbeafe" />
+      {/* Warm friendly smiling face emblem */}
+      <circle cx="120" cy="89" r="22" fill="#fde047" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="112" cy="84" r="2.6" fill="#1e2f47" />
+      <circle cx="128" cy="84" r="2.6" fill="#1e2f47" />
+      <circle cx="107" cy="91" r="3.5" fill="#fb7185" opacity="0.55" />
+      <circle cx="133" cy="91" r="3.5" fill="#fb7185" opacity="0.55" />
+      <path d="M 111 94 Q 120 102 129 94" stroke="#1e2f47" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      <line x1="88" y1="134" x2="152" y2="134" stroke="#94a3b8" strokeWidth="3" strokeLinecap="round" />
+      <line x1="98" y1="146" x2="142" y2="146" stroke="#cbd5e1" strokeWidth="3" strokeLinecap="round" />
+      {/* Warm mug beside it */}
+      <g className="vv-box vv-anim-float">
+        <path d="M 228 124 C 242 124 242 146 228 146" stroke="#1e2f47" strokeWidth="3.2" fill="none" />
+        <rect x="188" y="114" width="40" height="46" rx="8" fill="#38bdf8" stroke="#1e2f47" strokeWidth="2.4" />
+        <HeartIcon cx={208} cy={138} s={8} fill="#ffffff" stroke="#0284c7" strokeWidth={1.6} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  'outstanding': opinionPositiveArt.outstanding,
+  'outstanding': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={171} rx={114} ry={8} />
+      {/* Spotlight cone illuminating the standout center figure */}
+      <polygon points="152,10 106,166 198,166" fill="#fef08a" opacity="0.5" />
+      {/* Four ordinary background figures */}
+      {[54, 98, 206, 250].map((cx) => (
+        <g key={cx}>
+          <circle cx={cx} cy="116" r="10" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" />
+          <path d={`M ${cx - 14} 162 C ${cx - 14} 136 ${cx + 14} 136 ${cx + 14} 162 Z`} fill="#94a3b8" stroke="#64748b" strokeWidth="2" />
+        </g>
+      ))}
+      {/* Elevated golden pedestal & standout star figure */}
+      <rect x="122" y="132" width="60" height="34" rx="6" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
+      <text x="152" y="155" textAnchor="middle" fill="#ffffff" fontSize="16" fontWeight="900">#1</text>
+      <g className="vv-box vv-anim-float">
+        <circle cx="152" cy="70" r="14" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+        <path d="M 130 132 C 130 96 174 96 174 132 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" />
+        {/* Raised celebratory arms */}
+        <path d="M 134 102 L 116 78" stroke="#285bcc" strokeWidth="6" strokeLinecap="round" />
+        <path d="M 170 102 L 188 78" stroke="#285bcc" strokeWidth="6" strokeLinecap="round" />
+        <FiveStar cx={152} cy={38} r={12} fill="#fbbf24" stroke="#1e2f47" strokeWidth={2} />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'pleasant': () => (
     <VocabSvgCanvas bg="#ecfdf5">
@@ -438,7 +780,38 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'superb': opinionPositiveArt.superb,
+  'superb': () => (
+    <VocabSvgCanvas bg="#fffbeb">
+      <GroundShadow cx={152} cy={172} rx={84} ry={8} />
+      {/* Five golden stars arched overhead */}
+      {[
+        [72, 68, 11],
+        [110, 46, 13],
+        [152, 36, 16],
+        [194, 46, 13],
+        [232, 68, 11],
+      ].map(([cx, cy, r], idx) => (
+        <FiveStar
+          key={idx}
+          cx={cx}
+          cy={cy}
+          r={r}
+          fill="#fbbf24"
+          stroke="#1e2f47"
+          strokeWidth={2}
+          className={idx === 2 ? 'vv-box vv-anim-twinkle' : ''}
+        />
+      ))}
+      {/* Royal masterwork crown & ribbon seal */}
+      <polygon points="122,152 108,176 124,170 132,180 142,152" fill="#dc2626" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <polygon points="182,152 196,176 180,170 172,180 162,152" fill="#dc2626" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="152" cy="116" r="42" fill="#1e293b" stroke="#fbbf24" strokeWidth="4" />
+      <circle cx="152" cy="116" r="34" fill="#285bcc" stroke="#93c5fd" strokeWidth="1.6" />
+      {/* Golden royal crown inside seal */}
+      <path d="M 128 128 L 124 102 L 138 114 L 152 96 L 166 114 L 180 102 L 176 128 Z" fill="#fde047" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <rect x="128" y="128" width="48" height="7" rx="2" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2" />
+    </VocabSvgCanvas>
+  ),
 
   'thrilling': () => (
     <VocabSvgCanvas bg="#eff6ff">
@@ -499,9 +872,54 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'awful': opinionOtherArt['awful'],
+  'awful': () => (
+    <VocabSvgCanvas bg="#1e293b">
+      {/* Dark storm clouds & lightning */}
+      <path d="M 38 56 Q 38 34 64 36 Q 82 18 112 32 Q 140 18 164 38 Q 188 36 188 56 Z" fill="#475569" stroke="#0f172a" strokeWidth="2.4" />
+      <polygon points="116,56 102,84 116,84 106,110 132,76 118,76" fill="#fde047" stroke="#ca8a04" strokeWidth="1.6" />
+      {/* Slanted pouring rain */}
+      <line x1="68" y1="68" x2="56" y2="96" stroke="#60a5fa" strokeWidth="2.5" strokeLinecap="round" className="vv-anim-rain" />
+      <line x1="152" y1="68" x2="140" y2="96" stroke="#60a5fa" strokeWidth="2.5" strokeLinecap="round" className="vv-anim-rain-2" />
+      <line x1="226" y1="54" x2="214" y2="82" stroke="#60a5fa" strokeWidth="2.5" strokeLinecap="round" className="vv-anim-rain-3" />
+      {/* Muddy puddle + spilled coffee cup */}
+      <ellipse cx="114" cy="162" rx="64" ry="12" fill="#334155" />
+      <ellipse cx="102" cy="162" rx="34" ry="7" fill="#78350f" />
+      <g transform="rotate(-76 78 152)">
+        <polygon points="68,138 88,138 85,164 71,164" fill="#f8fafc" stroke="#0f172a" strokeWidth="2.2" />
+        <rect x="69" y="146" width="18" height="9" fill="#b45309" />
+      </g>
+      {/* Inside-out broken umbrella blown by wind */}
+      <g transform="rotate(18 206 112)">
+        <path d="M 206 94 L 206 154 A 8 8 0 0 1 190 154" stroke="#e2e8f0" strokeWidth="3.2" fill="none" strokeLinecap="round" />
+        <path d="M 164 68 Q 206 112 248 68 L 234 96 Q 206 106 178 96 Z" fill="#ef4444" stroke="#0f172a" strokeWidth="2.4" strokeLinejoin="round" />
+        <line x1="206" y1="98" x2="160" y2="62" stroke="#94a3b8" strokeWidth="2" />
+        <line x1="206" y1="98" x2="252" y2="62" stroke="#94a3b8" strokeWidth="2" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
-  'bad': opinionPositiveArt.bad,
+  'bad': () => (
+    <VocabSvgCanvas bg="#fef2f2">
+      <GroundShadow cx={152} cy={172} rx={62} ry={8} />
+      <circle cx="152" cy="96" r="64" fill="#fee2e2" stroke="#fca5a5" strokeWidth="2.6" />
+      {/* Crisp thumbs-down hand */}
+      <rect x="88" y="56" width="26" height="48" rx="6" fill="#475569" stroke="#1e2f47" strokeWidth="2.6" />
+      <circle cx="101" cy="68" r="3" fill="#ffffff" />
+      <path
+        d="M 114 100 L 126 100 C 128 118 134 142 145 142 C 154 142 156 130 152 108 L 182 108 C 190 108 192 97 184 95 C 192 93 192 82 183 81 C 190 79 189 69 180 68 C 186 66 184 56 174 56 L 114 56 Z"
+        fill="#fbd3b4"
+        stroke="#1e2f47"
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+      <line x1="168" y1="95" x2="183" y2="95" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <line x1="168" y1="81" x2="182" y2="81" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      <line x1="166" y1="68" x2="179" y2="68" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
+      {/* Red cross X badge */}
+      <circle cx="204" cy="138" r="18" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 197 131 L 211 145 M 211 131 L 197 145" stroke="#ffffff" strokeWidth="3.2" strokeLinecap="round" />
+    </VocabSvgCanvas>
+  ),
 
   'boring': () => (
     <VocabSvgCanvas bg="#f1f5f9">
@@ -518,8 +936,8 @@ export const LESSON_VECTORS = {
       <path d="M 100 84 A 5 4 0 0 0 108 84 M 118 84 A 5 4 0 0 0 126 84" fill="#1e2f47" />
       {/* Flat yawn / sigh mouth & propped arm */}
       <ellipse cx="114" cy="100" rx="5" ry="3.5" fill="#1e2f47" />
-      <path d="M 92 144 L 98 108" stroke="#fbd3b4" strokeWidth="10" strokeLinecap="round" />
-      <path d="M 92 144 L 98 108" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M 92 144 L 98 108" stroke="#1e2f47" strokeWidth="14.5" strokeLinecap="round" />
+      <path d="M 92 144 L 98 108" stroke="#fbd3b4" strokeWidth="9.5" strokeLinecap="round" />
       {/* Floating drowsiness bubbles */}
       <g className="vv-box vv-anim-float">
         <circle cx="150" cy="68" r="5" fill="#ffffff" stroke="#94a3b8" strokeWidth="2" />
@@ -529,7 +947,31 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'confusing': opinionOtherArt['confusing'],
+  'confusing': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Tangled contradictory arrows looping everywhere */}
+      <path d="M 52 96 C 52 32 184 24 196 76 C 206 118 108 118 116 68 C 122 36 244 48 248 106" stroke="#285bcc" strokeWidth="3.6" fill="none" strokeLinecap="round" />
+      <DirectionArrow x1={246} y1={94} x2={248} y2={114} color="#285bcc" width={3.6} />
+      <path d="M 244 62 C 198 22 86 128 62 72" stroke="#ef4444" strokeWidth="3.4" fill="none" strokeLinecap="round" strokeDasharray="7 5" />
+      <DirectionArrow x1={72} y1={84} x2={58} y2={66} color="#ef4444" width={3.4} />
+      <DirectionArrow x1={96} y1={138} x2={54} y2={138} color="#f59e0b" width={3.4} />
+      <DirectionArrow x1={208} y1={138} x2={250} y2={138} color="#10b981" width={3.4} />
+      {/* Puzzled head in center */}
+      <circle cx="152" cy="134" r="24" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+      <circle cx="144" cy="130" r="2.6" fill="#1e2f47" />
+      <circle cx="160" cy="128" r="3.4" fill="#1e2f47" />
+      <line x1="139" y1="122" x2="148" y2="124" stroke="#1e2f47" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M 155 120 Q 160 116 165 121" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      <path d="M 145 143 Q 152 139 159 144" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      {/* Floating question marks */}
+      <g className="vv-box vv-anim-float">
+        <text x="86" y="50" textAnchor="middle" fill="#7c3aed" fontSize="24" fontWeight="900">?</text>
+      </g>
+      <g className="vv-box vv-anim-float-delay">
+        <text x="218" y="48" textAnchor="middle" fill="#ef4444" fontSize="24" fontWeight="900">?</text>
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'disappointing': () => (
     <VocabSvgCanvas bg="#f8fafc">
@@ -579,7 +1021,31 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'disgusting': opinionOtherArt['disgusting'],
+  'disgusting': () => (
+    <VocabSvgCanvas bg="#f7fee7">
+      <GroundShadow cx={152} cy={168} rx={76} ry={8} />
+      {/* Wavy green stink fumes rising */}
+      <path d="M 118 86 Q 108 66 120 48 Q 130 32 118 18" stroke="#65a30d" strokeWidth="3.5" strokeLinecap="round" fill="none" className="vv-anim-steam" />
+      <path d="M 152 80 Q 142 60 154 42 Q 164 26 152 12" stroke="#4d7c0f" strokeWidth="3.5" strokeLinecap="round" fill="none" className="vv-anim-steam-2" />
+      <path d="M 186 86 Q 176 66 188 48 Q 198 32 186 18" stroke="#65a30d" strokeWidth="3.5" strokeLinecap="round" fill="none" className="vv-anim-steam" />
+      {/* Circling flies */}
+      <g className="vv-anim-wave">
+        <circle cx="96" cy="56" r="3.5" fill="#1e293b" />
+        <ellipse cx="93" cy="52" rx="4" ry="2" fill="#cbd5e1" />
+        <circle cx="208" cy="60" r="3.5" fill="#1e293b" />
+        <ellipse cx="211" cy="56" rx="4" ry="2" fill="#cbd5e1" />
+      </g>
+      {/* Plate with spoiled moldy green-brown apple core & sludge */}
+      <ellipse cx="152" cy="152" rx="76" ry="16" fill="#e2e8f0" stroke="#1e2f47" strokeWidth="2.4" />
+      <ellipse cx="152" cy="150" rx="52" ry="9" fill="#84cc16" opacity="0.65" />
+      {/* Spoiled lumpy apple with mold spots */}
+      <path d="M 152 104 C 134 94 114 108 118 134 C 122 150 142 152 152 146 C 162 152 182 150 186 134 C 190 108 170 94 152 104 Z" fill="#78716c" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 152 104 Q 156 90 164 92" stroke="#3f6212" strokeWidth="3.2" fill="none" strokeLinecap="round" />
+      <circle cx="134" cy="122" r="7" fill="#a3e635" opacity="0.85" />
+      <circle cx="168" cy="130" r="9" fill="#84cc16" opacity="0.85" />
+      <circle cx="148" cy="136" r="5" fill="#bef264" opacity="0.85" />
+    </VocabSvgCanvas>
+  ),
 
   'frightening': () => (
     <VocabSvgCanvas bg="#0f172a">
@@ -614,9 +1080,48 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'horrible': () => <HorribleSmell/>,
+  'horrible': () => (
+    <VocabSvgCanvas bg="#1e1b4b">
+      <GroundShadow cx={152} cy={172} rx={72} ry={8} opacity={0.4} />
+      {/* Eerie purple lightning & cobweb corner */}
+      <path d="M 0 0 L 72 0 M 0 0 L 58 48 M 0 0 L 0 68 M 36 0 Q 32 22 26 22 Q 20 34 0 36" stroke="#64748b" strokeWidth="1.6" fill="none" />
+      <polyline points="236,16 218,48 232,48 214,82" stroke="#c084fc" strokeWidth="2.8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {/* Bubbling sinister cauldron oozing green slime */}
+      <circle cx="136" cy="76" r="8" fill="#a3e635" className="vv-anim-float" />
+      <circle cx="166" cy="68" r="11" fill="#84cc16" className="vv-anim-float-delay" />
+      <ellipse cx="152" cy="96" rx="50" ry="12" fill="#84cc16" stroke="#0f172a" strokeWidth="2.4" />
+      <path d="M 98 96 C 88 148 116 168 152 168 C 188 168 216 148 206 96 Z" fill="#334155" stroke="#0f172a" strokeWidth="2.6" />
+      <ellipse cx="152" cy="96" rx="54" ry="10" fill="none" stroke="#1e293b" strokeWidth="5" />
+      {/* Dripping slime over cauldron rim */}
+      <path d="M 122 102 L 122 124 A 5 5 0 0 0 132 124 L 132 104 Z" fill="#a3e635" />
+      <circle cx="127" cy="134" r="4.5" fill="#a3e635" className="vv-anim-drip" />
+      {/* Skull emblem on cauldron front */}
+      <circle cx="152" cy="132" r="13" fill="#e2e8f0" />
+      <rect x="146" y="140" width="12" height="8" rx="2" fill="#e2e8f0" />
+      <circle cx="147" cy="131" r="3" fill="#0f172a" />
+      <circle cx="157" cy="131" r="3" fill="#0f172a" />
+    </VocabSvgCanvas>
+  ),
 
-  'irritating': opinionOtherArt['irritating'],
+  'irritating': () => (
+    <VocabSvgCanvas bg="#fff1f2">
+      {/* Leaky chrome faucet endlessly dripping */}
+      <rect x="44" y="42" width="66" height="18" rx="4" fill="#94a3b8" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 110 42 C 142 42 152 56 152 80 L 134 80 C 134 66 126 60 110 60 Z" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="70" y="26" width="14" height="16" fill="#64748b" stroke="#1e2f47" strokeWidth="2.2" />
+      <rect x="54" y="20" width="46" height="8" rx="4" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Relentless falling water drop */}
+      <path d="M 143 88 C 137 98 137 104 143 104 C 149 104 149 98 143 88 Z" fill="#3b82f6" stroke="#1d4ed8" strokeWidth="1.8" className="vv-anim-drip" />
+      {/* Concentric water ripples at bottom */}
+      <ellipse cx="143" cy="154" rx="48" ry="12" fill="#dbeafe" />
+      <ellipse cx="143" cy="154" rx="28" ry="7" fill="none" stroke="#3b82f6" strokeWidth="2.2" className="vv-box vv-anim-pulse-ring" />
+      {/* Red irritation anger-vein symbol pulsing */}
+      <g className="vv-box vv-anim-heartbeat">
+        <circle cx="226" cy="72" r="28" fill="#fee2e2" stroke="#ef4444" strokeWidth="2.4" />
+        <path d="M 214 58 Q 222 68 212 70 M 238 58 Q 230 68 240 70 M 212 82 Q 222 76 214 88 M 240 82 Q 230 76 238 88" stroke="#dc2626" strokeWidth="3.6" fill="none" strokeLinecap="round" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'mediocre': (uid) => (
     <VocabSvgCanvas bg="#f8fafc">
@@ -648,7 +1153,33 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'nasty': opinionOtherArt['nasty'],
+  'nasty': () => (
+    <VocabSvgCanvas bg="#fef2f2">
+      {/* Mean-spirited sneering face hurling a barbed dark speech bubble at a small flower */}
+      <circle cx="94" cy="96" r="40" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.6" />
+      {/* Sharp V-shaped mean eyebrows & squinted eyes */}
+      <line x1="74" y1="76" x2="90" y2="86" stroke="#1e2f47" strokeWidth="3.5" strokeLinecap="round" />
+      <line x1="118" y1="76" x2="102" y2="86" stroke="#1e2f47" strokeWidth="3.5" strokeLinecap="round" />
+      <circle cx="84" cy="90" r="3" fill="#1e2f47" />
+      <circle cx="108" cy="90" r="3" fill="#1e2f47" />
+      {/* Sneering crooked smirk with sharp tooth */}
+      <path d="M 80 114 Q 98 106 116 116 L 108 122 L 102 113 Z" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      {/* Jagged spiky dark-red speech bubble */}
+      <g className="vv-box vv-anim-shiver">
+        <polygon
+          points="138,88 158,66 172,74 190,54 202,72 226,62 218,86 236,98 212,108 218,124 194,114 176,126 168,108 148,112 156,96"
+          fill="#1e293b"
+          stroke="#dc2626"
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <polyline points="178,76 190,90 182,92 196,108" stroke="#ef4444" strokeWidth="3" fill="none" strokeLinecap="round" />
+      </g>
+      {/* Wilting small flower recoiling on right */}
+      <path d="M 254 166 Q 256 142 268 138" stroke="#15803d" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <circle cx="270" cy="140" r="8" fill="#fda4af" stroke="#1e2f47" strokeWidth="2" />
+    </VocabSvgCanvas>
+  ),
 
   'terrible': () => (
     <VocabSvgCanvas bg="#fff1f2">
@@ -714,21 +1245,83 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'unpleasant': opinionOtherArt['unpleasant'],
+  'unpleasant': () => (
+    <VocabSvgCanvas bg="#f1f5f9">
+      {/* Blaring megaphone on left + dark exhaust smoke on right around grimacing person */}
+      <g transform="rotate(-12 58 84)">
+        <polygon points="32,76 78,56 78,104 32,88" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+        <rect x="22" y="76" width="12" height="14" rx="2" fill="#1e293b" />
+      </g>
+      <path d="M 90 66 Q 100 82 90 98" stroke="#ef4444" strokeWidth="3" fill="none" strokeLinecap="round" className="vv-box vv-anim-pulse-ring" />
+      {/* Grimacing person covering both ears */}
+      <circle cx="152" cy="98" r="28" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 138 92 L 146 96 L 138 100 M 166 92 L 158 96 L 166 100" stroke="#1e2f47" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 140 112 Q 152 104 164 112" stroke="#1e2f47" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      {/* Torso & connected arms raised to press hands over ears */}
+      <path d="M 118 168 C 120 132 184 132 186 168 Z" fill="#64748b" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 124 146 Q 108 124 122 98" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 124 146 Q 108 124 122 98" fill="none" stroke="#64748b" strokeWidth="8.5" strokeLinecap="round" />
+      <path d="M 180 146 Q 196 124 182 98" fill="none" stroke="#1e2f47" strokeWidth="13.5" strokeLinecap="round" />
+      <path d="M 180 146 Q 196 124 182 98" fill="none" stroke="#64748b" strokeWidth="8.5" strokeLinecap="round" />
+      {/* Hands pressed over ears */}
+      <circle cx="122" cy="98" r="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="182" cy="98" r="8" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Dark exhaust pipe & grey smoke on right */}
+      <rect x="242" y="108" width="42" height="14" rx="3" fill="#475569" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="224" cy="96" r="12" fill="#94a3b8" opacity="0.75" className="vv-anim-steam" />
+      <circle cx="212" cy="76" r="15" fill="#64748b" opacity="0.6" className="vv-anim-steam-2" />
+    </VocabSvgCanvas>
+  ),
 
   /* ========================================================================
      Group 2: Other descriptions and reactions (14 terms)
      ======================================================================== */
 
-  'grateful': opinionOtherArt['grateful'],
+  'grateful': () => (
+    <VocabSvgCanvas bg="#fff1f2">
+      <GroundShadow cx={152} cy={172} rx={88} ry={8} />
+      {/* Warm glowing heart between giver and grateful receiver */}
+      <g className="vv-box vv-anim-heartbeat">
+        <circle cx="152" cy="54" r="24" fill="#ffe4e6" />
+        <HeartIcon cx={152} cy={56} s={16} fill="#f43f5e" stroke="#1e2f47" strokeWidth={2.2} />
+      </g>
+      {/* Helping hand entering from right edge offering wrapped gift */}
+      <g>
+        <rect x="242" y="108" width="66" height="24" rx="4" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.4" />
+        <rect x="234" y="110" width="10" height="20" rx="2" fill="#ffffff" stroke="#1e2f47" strokeWidth="2" />
+        {/* Connected palm cradling gift */}
+        <path d="M 234 112 L 204 114 C 194 114 194 132 206 132 L 234 128 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+        {/* Wrapped gift box + ribbon & bow */}
+        <rect x="180" y="84" width="42" height="36" rx="6" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.3" />
+        <line x1="201" y1="84" x2="201" y2="120" stroke="#ef4444" strokeWidth="5" />
+        <line x1="180" y1="102" x2="222" y2="102" stroke="#ef4444" strokeWidth="4.5" />
+        <path d="M 201 84 C 190 72 182 80 194 84 C 208 80 212 72 201 84 Z" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.8" strokeLinejoin="round" />
+        {/* Fingers steadying side of gift */}
+        <ellipse cx="222" cy="116" rx="7" ry="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
+      </g>
+      {/* Grateful person bowing gently with connected arms & hands pressed over heart */}
+      <g transform="rotate(8 98 118)">
+        <circle cx="98" cy="78" r="22" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+        <path d="M 90 76 Q 94 72 98 76 M 104 76 Q 108 72 112 76" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+        <path d="M 94 86 Q 102 92 110 86" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+        <path d="M 68 164 C 70 118 126 118 128 164 Z" fill="#10b981" stroke="#1e2f47" strokeWidth="2.4" />
+        {/* Connected arm folding warmly across chest */}
+        <path d="M 78 140 Q 86 134 104 126" fill="none" stroke="#1e2f47" strokeWidth="12.5" strokeLinecap="round" />
+        <path d="M 78 140 Q 86 134 104 126" fill="none" stroke="#059669" strokeWidth="7.5" strokeLinecap="round" />
+        {/* Hands folded warmly at chest */}
+        <ellipse cx="108" cy="126" rx="10" ry="7.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      </g>
+    </VocabSvgCanvas>
+  ),
 
   'harmless': () => (
     <VocabSvgCanvas bg="#f0fdf4">
       <GroundShadow cx={152} cy={172} rx={64} ry={8} />
       {/* Soft green safety shield */}
       <path d="M 152 22 L 222 46 L 222 98 C 222 138 188 162 152 172 C 116 162 82 138 82 98 L 82 46 Z" fill="#dcfce7" stroke="#16a34a" strokeWidth="3" strokeLinejoin="round" />
-      {/* Open palm gently cradling a cute red ladybug */}
-      <path d="M 106 124 Q 152 142 198 122 C 204 118 202 108 194 110 Q 152 124 112 112 C 102 110 100 120 106 124 Z" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Gentle green leaf cradling a cute red ladybug inside the safety shield */}
+      <path d="M 102 126 Q 148 98 202 114 Q 160 144 102 126 Z" fill="#4ade80" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      <path d="M 96 128 Q 148 118 190 116" fill="none" stroke="#15803d" strokeWidth="2.2" strokeLinecap="round" />
       {/* Cute harmless ladybug */}
       <g className="vv-box vv-anim-float">
         <circle cx="168" cy="96" r="9" fill="#1e293b" />
@@ -744,7 +1337,25 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'important': opinionOtherArt['important'],
+  'important': () => (
+    <VocabSvgCanvas bg="#fffbeb">
+      <GroundShadow cx={152} cy={172} rx={68} ry={8} />
+      {/* Pulsing highlight ring behind top-priority document */}
+      <circle cx="152" cy="96" r="68" fill="none" stroke="#f59e0b" strokeWidth="2.6" className="vv-box vv-anim-pulse-ring" />
+      {/* Official document with red pushpin & golden seal */}
+      <rect x="94" y="30" width="116" height="136" rx="12" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.6" />
+      <rect x="108" y="54" width="88" height="14" rx="4" fill="#fef3c7" stroke="#f59e0b" strokeWidth="1.8" />
+      <line x1="108" y1="84" x2="196" y2="84" stroke="#64748b" strokeWidth="3.2" strokeLinecap="round" />
+      <line x1="108" y1="100" x2="184" y2="100" stroke="#94a3b8" strokeWidth="3.2" strokeLinecap="round" />
+      <line x1="108" y1="116" x2="162" y2="116" stroke="#cbd5e1" strokeWidth="3.2" strokeLinecap="round" />
+      {/* Red pushpin at top */}
+      <circle cx="152" cy="28" r="10" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" />
+      <line x1="152" y1="38" x2="152" y2="46" stroke="#1e2f47" strokeWidth="2.6" strokeLinecap="round" />
+      {/* Bold exclamation seal at bottom-right */}
+      <circle cx="198" cy="144" r="22" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.6" />
+      <text x="198" y="152" textAnchor="middle" fill="#ffffff" fontSize="24" fontWeight="900">!</text>
+    </VocabSvgCanvas>
+  ),
 
   'odd': () => (
     <VocabSvgCanvas bg="#f4f8fd">
@@ -792,9 +1403,51 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'respectable': opinionOtherArt['respectable'],
+  'respectable': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <GroundShadow cx={152} cy={172} rx={72} ry={8} />
+      {/* Well-tailored dignified navy suit, crisp white collar, crimson tie & approval badge */}
+      <path d="M 88 66 L 130 52 L 174 52 L 216 66 L 224 164 L 80 164 Z" fill="#1e3a8a" stroke="#1e2f47" strokeWidth="2.6" strokeLinejoin="round" />
+      {/* White dress shirt V-neck & collar */}
+      <polygon points="130,52 152,118 174,52" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <polygon points="130,52 152,70 140,80 122,60" fill="#f8fafc" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
+      <polygon points="174,52 152,70 164,80 182,60" fill="#f8fafc" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
+      {/* Neat crimson tie */}
+      <polygon points="146,70 158,70 160,108 152,120 144,108" fill="#dc2626" stroke="#1e2f47" strokeWidth="2" strokeLinejoin="round" />
+      {/* Suit lapels & pocket square */}
+      <polyline points="122,60 114,96 152,126 190,96 182,60" stroke="#1e2f47" strokeWidth="2.2" fill="none" strokeLinejoin="round" />
+      <polygon points="178,98 194,98 188,88" fill="#ffffff" stroke="#1e2f47" strokeWidth="1.6" />
+      <line x1="176" y1="98" x2="196" y2="98" stroke="#1e2f47" strokeWidth="2.4" strokeLinecap="round" />
+      {/* Golden seal of respectability */}
+      <circle cx="222" cy="48" r="18" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 215 48 L 220 53 L 230 43" stroke="#1e2f47" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+    </VocabSvgCanvas>
+  ),
 
-  'shocking': opinionOtherArt['shocking'],
+  'shocking': () => (
+    <VocabSvgCanvas bg="#fefce8">
+      {/* High-voltage starburst shock frame */}
+      <polygon
+        points="152,12 174,42 214,22 206,58 254,54 226,86 266,112 222,124 242,162 194,148 180,180 152,152 124,180 110,148 62,162 82,124 38,112 78,86 50,54 98,58 90,22 130,42"
+        fill="#fde047"
+        stroke="#ea580c"
+        strokeWidth="2.8"
+        strokeLinejoin="round"
+      />
+      {/* Shocked wide-eyed gasped face */}
+      <g className="vv-box vv-anim-shiver">
+        <circle cx="152" cy="100" r="34" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.6" />
+        <circle cx="139" cy="92" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+        <circle cx="139" cy="92" r="3" fill="#1e2f47" />
+        <circle cx="165" cy="92" r="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.2" />
+        <circle cx="165" cy="92" r="3" fill="#1e2f47" />
+        <ellipse cx="152" cy="116" rx="8" ry="11" fill="#1e2f47" />
+      </g>
+      {/* Twin lightning bolts */}
+      <polygon points="78,44 64,70 76,70 66,94 90,64 78,64" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.8" />
+      <polygon points="226,44 212,70 224,70 214,94 238,64 226,64" fill="#ef4444" stroke="#1e2f47" strokeWidth="1.8" />
+    </VocabSvgCanvas>
+  ),
 
   'strange': () => (
     <VocabSvgCanvas bg="#eef2ff">
@@ -822,7 +1475,36 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'comfortable': opinionOtherArt['comfortable'],
+  'comfortable': () => (
+    <VocabSvgCanvas bg="#fff7ed">
+      <GroundShadow cx={152} cy={170} rx={88} ry={8} />
+      {/* Warm floor lamp glow on left */}
+      <line x1="58" y1="62" x2="58" y2="164" stroke="#78350f" strokeWidth="3.5" strokeLinecap="round" />
+      <ellipse cx="58" cy="164" rx="16" ry="5" fill="#78350f" />
+      <polygon points="42,62 74,62 68,38 48,38" fill="#fde68a" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      {/* Plush overstuffed velvet armchair + cozy cushion + footstool */}
+      <rect x="108" y="48" width="88" height="74" rx="22" fill="#3b82f6" stroke="#1e2f47" strokeWidth="2.6" />
+      {/* Tufted button accents */}
+      <circle cx="136" cy="76" r="3" fill="#1d4ed8" />
+      <circle cx="168" cy="76" r="3" fill="#1d4ed8" />
+      {/* Rolled armrests & deep seat cushion */}
+      <rect x="90" y="88" width="28" height="54" rx="14" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="186" y="88" width="28" height="54" rx="14" fill="#2563eb" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="112" y="108" width="80" height="34" rx="12" fill="#60a5fa" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Soft throw pillow */}
+      <g transform="rotate(-12 138 98)">
+        <rect x="122" y="84" width="32" height="28" rx="8" fill="#fde047" stroke="#1e2f47" strokeWidth="2" />
+      </g>
+      {/* Chair wooden legs */}
+      <line x1="108" y1="142" x2="104" y2="164" stroke="#78350f" strokeWidth="4.5" strokeLinecap="round" />
+      <line x1="196" y1="142" x2="200" y2="164" stroke="#78350f" strokeWidth="4.5" strokeLinecap="round" />
+      {/* Padded ottoman footstool */}
+      <rect x="224" y="128" width="46" height="22" rx="10" fill="#60a5fa" stroke="#1e2f47" strokeWidth="2.2" />
+      <line x1="232" y1="150" x2="230" y2="164" stroke="#78350f" strokeWidth="3.5" strokeLinecap="round" />
+      <line x1="262" y1="150" x2="264" y2="164" stroke="#78350f" strokeWidth="3.5" strokeLinecap="round" />
+      <StarFourPoint cx={216} cy={52} r={8} fill="#f59e0b" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 
   'expensive': () => (
     <VocabSvgCanvas bg="#fffbeb">
@@ -869,11 +1551,80 @@ export const LESSON_VECTORS = {
     </VocabSvgCanvas>
   ),
 
-  'useful': opinionOtherArt['useful'],
+  'useful': () => (
+    <VocabSvgCanvas bg="#f0fdf4">
+      <GroundShadow cx={152} cy={170} rx={84} ry={8} />
+      {/* Unfolded Swiss-army multi-tool with blade, scissors, screwdriver & magnifier */}
+      {/* Blade upper-left */}
+      <path d="M 114 114 L 58 58 C 72 48 92 60 124 102 Z" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.4" strokeLinejoin="round" />
+      {/* Screwdriver upper-center */}
+      <line x1="152" y1="108" x2="152" y2="38" stroke="#94a3b8" strokeWidth="5" strokeLinecap="round" />
+      <rect x="145" y="30" width="14" height="10" rx="2" fill="#64748b" stroke="#1e2f47" strokeWidth="2" />
+      {/* Magnifier upper-right */}
+      <line x1="186" y1="114" x2="218" y2="74" stroke="#94a3b8" strokeWidth="4.5" strokeLinecap="round" />
+      <circle cx="228" cy="60" r="16" fill="#dbeafe" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Bottle opener lower-left */}
+      <path d="M 114 128 L 72 152 C 66 144 76 134 86 138 L 108 122 Z" fill="#cbd5e1" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      {/* Red multi-tool body */}
+      <rect x="96" y="102" width="112" height="36" rx="18" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.8" />
+      <circle cx="114" cy="120" r="4" fill="#e2e8f0" />
+      <circle cx="190" cy="120" r="4" fill="#e2e8f0" />
+      {/* White cross emblem */}
+      <rect x="148" y="111" width="8" height="18" rx="1.5" fill="#ffffff" />
+      <rect x="143" y="116" width="18" height="8" rx="1.5" fill="#ffffff" />
+      {/* Green checkmark badge */}
+      <circle cx="68" cy="108" r="16" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 61 108 L 66 113 L 76 103" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+    </VocabSvgCanvas>
+  ),
 
-  'useless': opinionOtherArt['useless'],
+  'useless': () => (
+    <VocabSvgCanvas bg="#fef2f2">
+      {/* Umbrella full of giant holes with rain pouring straight through! */}
+      <path d="M 76 86 A 76 58 0 0 1 228 86 Z" fill="#94a3b8" stroke="#1e2f47" strokeWidth="2.6" />
+      {/* Giant holes punched right through canopy */}
+      <circle cx="118" cy="66" r="14" fill="#fef2f2" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="156" cy="54" r="16" fill="#fef2f2" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="192" cy="68" r="13" fill="#fef2f2" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Handle */}
+      <path d="M 152 86 L 152 156 A 10 10 0 0 1 132 156" stroke="#1e2f47" strokeWidth="4" fill="none" strokeLinecap="round" />
+      {/* Rain streaming right through the holes */}
+      <line x1="118" y1="22" x2="114" y2="136" stroke="#3b82f6" strokeWidth="2.6" strokeLinecap="round" strokeDasharray="10 8" className="vv-anim-rain" />
+      <line x1="158" y1="18" x2="154" y2="136" stroke="#3b82f6" strokeWidth="2.6" strokeLinecap="round" strokeDasharray="10 8" className="vv-anim-rain-2" />
+      <line x1="192" y1="24" x2="188" y2="136" stroke="#3b82f6" strokeWidth="2.6" strokeLinecap="round" strokeDasharray="10 8" className="vv-anim-rain-3" />
+      {/* Red X badge */}
+      <circle cx="242" cy="134" r="18" fill="#ef4444" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 235 127 L 249 141 M 249 127 L 235 141" stroke="#ffffff" strokeWidth="3.2" strokeLinecap="round" />
+    </VocabSvgCanvas>
+  ),
 
-  'worth it': opinionOtherArt['worth it'],
+  'worth it': () => (
+    <VocabSvgCanvas bg="#f0fdf4">
+      <GroundShadow cx={152} cy={172} rx={78} ry={8} />
+      {/* Brass balance scale showing coins outweighed/matched by gleaming diamond value */}
+      <rect x="114" y="156" width="76" height="12" rx="4" fill="#d97706" stroke="#1e2f47" strokeWidth="2.4" />
+      <rect x="146" y="48" width="12" height="108" fill="#f59e0b" stroke="#1e2f47" strokeWidth="2.4" />
+      {/* Slightly tilted balance beam favoring the treasure side */}
+      <g transform="rotate(6 152 56)">
+        <line x1="68" y1="56" x2="236" y2="56" stroke="#1e2f47" strokeWidth="4.5" strokeLinecap="round" />
+        {/* Left pan: stacked gold coins ($) */}
+        <line x1="74" y1="56" x2="58" y2="106" stroke="#64748b" strokeWidth="1.8" />
+        <line x1="74" y1="56" x2="90" y2="106" stroke="#64748b" strokeWidth="1.8" />
+        <path d="M 48 106 Q 74 120 100 106 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
+        <ellipse cx="74" cy="100" rx="14" ry="5" fill="#fde047" stroke="#1e2f47" strokeWidth="1.8" />
+        <ellipse cx="74" cy="93" rx="14" ry="5" fill="#fde047" stroke="#1e2f47" strokeWidth="1.8" />
+        {/* Right pan: radiant treasure gem */}
+        <line x1="230" y1="56" x2="214" y2="106" stroke="#64748b" strokeWidth="1.8" />
+        <line x1="230" y1="56" x2="246" y2="106" stroke="#64748b" strokeWidth="1.8" />
+        <path d="M 204 106 Q 230 120 256 106 Z" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
+        <polygon points="216,84 244,84 252,94 230,108 208,94" fill="#38bdf8" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      </g>
+      {/* Green checkmark seal at fulcrum */}
+      <circle cx="152" cy="52" r="15" fill="#16a34a" stroke="#1e2f47" strokeWidth="2.4" />
+      <path d="M 146 52 L 151 57 L 159 47" stroke="#ffffff" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+      <StarFourPoint cx={256} cy={72} r={8} fill="#f59e0b" className="vv-anim-twinkle" />
+    </VocabSvgCanvas>
+  ),
 
   /* ========================================================================
      Group 3: Giving an opinion (2 terms)
@@ -927,7 +1678,8 @@ export const LESSON_VECTORS = {
       <path d="M 68 172 C 70 128 138 128 140 172 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.6" />
       {/* Hand pointing directly at own chest ("my") with subtle highlight ring */}
       <circle cx="104" cy="144" r="16" fill="#fef08a" opacity="0.55" className="vv-box vv-anim-pulse-ring" />
-      <path d="M 76 152 L 98 144" stroke="#1e2f47" strokeWidth="7" strokeLinecap="round" />
+      <path d="M 76 154 Q 84 146 98 144" fill="none" stroke="#1e2f47" strokeWidth="13" strokeLinecap="round" />
+      <path d="M 76 154 Q 84 146 98 144" fill="none" stroke="#3b82f6" strokeWidth="8.5" strokeLinecap="round" />
       <circle cx="102" cy="144" r="7" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       {/* Prominent personal speech bubble containing lightbulb + star judgment */}
       <g className="vv-box vv-anim-float">

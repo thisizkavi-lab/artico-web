@@ -1,5 +1,4 @@
 import React from 'react'
-import BodyMinorArt from './body14MinorArt'
 import {
   CrescentMoon,
   DirectionArrow,
@@ -995,9 +994,9 @@ export const LESSON_VECTORS = {
       />
       <path d="M 146 92 Q 152 100 146 108" stroke={SKIN_DEEP} strokeWidth="2" strokeLinecap="round" />
 
-      {/* Muted hand beyond wrist so arm vs hand boundary is crystal clear */}
+      {/* Muted anatomical hand beyond wrist so arm vs hand boundary is crystal clear */}
       <path
-        d="M 222 92 L 246 84 L 268 92 L 268 108 L 246 114 L 222 108 Z"
+        d="M 222 92 L 238 80 C 242 77 247 80 244 85 L 238 91 L 266 86 C 271 86 272 92 267 93 L 246 97 L 270 97 C 275 97 275 103 270 104 L 246 104 L 266 109 C 270 110 269 116 264 115 L 238 111 L 222 108 Z"
         fill={SKIN_MUTED}
         stroke="#94a3b8"
         strokeWidth="2"
@@ -1741,12 +1740,12 @@ export const LESSON_VECTORS = {
         />
 
         {/* Both forearms & open palms raised outward */}
-        <path d="M 106 118 L 88 136 L 62 108" fill="none" stroke="#3b82f6" strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 106 118 L 88 136 L 62 108" fill="none" stroke={INK} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 106 118 L 88 136 L 62 108" fill="none" stroke={INK} strokeWidth="18.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 106 118 L 88 136 L 62 108" fill="none" stroke="#3b82f6" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" />
         <ellipse cx="55" cy="101" rx="11" ry="7" transform="rotate(-20 55 101)" fill={SKIN} stroke={INK} strokeWidth="2.3" />
 
-        <path d="M 198 118 L 216 136 L 242 108" fill="none" stroke="#3b82f6" strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M 198 118 L 216 136 L 242 108" fill="none" stroke={INK} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 198 118 L 216 136 L 242 108" fill="none" stroke={INK} strokeWidth="18.5" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M 198 118 L 216 136 L 242 108" fill="none" stroke="#3b82f6" strokeWidth="13.5" strokeLinecap="round" strokeLinejoin="round" />
         <ellipse cx="249" cy="101" rx="11" ry="7" transform="rotate(20 249 101)" fill={SKIN} stroke={INK} strokeWidth="2.3" />
 
         {/* Head nestled low between raised shoulders */}
@@ -1824,8 +1823,8 @@ export const LESSON_VECTORS = {
       <path d="M 180 120 L 230 120 L 224 164 L 186 164 Z" fill="#fb923c" />
 
       {/* Bent drinking straw from drink to puckered lips */}
-      <path d="M 138 88 L 196 88 L 206 154" fill="none" stroke="#cbd5e1" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 138 88 L 196 88 L 206 154" fill="none" stroke={INK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 138 88 L 196 88 L 206 154" fill="none" stroke={INK} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 138 88 L 196 88 L 206 154" fill="none" stroke="#f1f5f9" strokeWidth="5.6" strokeLinecap="round" strokeLinejoin="round" />
 
       {/* Liquid & bubbles being sucked upward */}
       <g className="vv-anim-slide-up">
@@ -1948,7 +1947,9 @@ export const LESSON_VECTORS = {
       <path d="M 142 64 L 154 68 L 142 72" fill="none" stroke={INK} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
       <ellipse cx="160" cy="95" rx="6" ry="8" fill="#7f1d1d" stroke={INK} strokeWidth="2" />
 
-      {/* Raised fist near mouth */}
+      {/* Connected bent arm & raised fist near mouth */}
+      <path d="M 106 164 L 138 148 L 152 122" fill="none" stroke={INK} strokeWidth="18" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 106 164 L 138 148 L 152 122" fill="none" stroke="#60a5fa" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
       <circle cx="154" cy="118" r="11" fill={SKIN} stroke={INK} strokeWidth="2.3" />
 
       {/* Sharp bark cough bursts */}
@@ -1976,8 +1977,10 @@ export const LESSON_VECTORS = {
       <g className="vv-box vv-anim-shiver">
         <path d="M 104 174 L 110 118 C 112 106 192 106 194 118 L 200 174 Z" fill="#60a5fa" stroke={INK} strokeWidth="2.5" />
         {/* Crossed arms hugging self */}
-        <path d="M 110 132 L 186 154 M 194 132 L 118 154" stroke="#2563eb" strokeWidth="13" strokeLinecap="round" />
-        <path d="M 110 132 L 186 154 M 194 132 L 118 154" stroke={INK} strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M 194 132 L 118 154" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+        <path d="M 194 132 L 118 154" stroke="#1d4ed8" strokeWidth="12" strokeLinecap="round" />
+        <path d="M 110 132 L 186 154" stroke={INK} strokeWidth="17" strokeLinecap="round" />
+        <path d="M 110 132 L 186 154" stroke="#2563eb" strokeWidth="12" strokeLinecap="round" />
 
         <circle cx="152" cy="76" r="34" fill={SKIN} stroke={INK} strokeWidth="2.5" />
         <path d="M 118 68 C 118 40 134 32 152 32 C 170 32 186 40 186 68 C 174 54 164 50 152 50 C 140 50 130 54 118 68 Z" fill={HAIR} stroke={INK} strokeWidth="2.3" />
@@ -2131,17 +2134,204 @@ export const LESSON_VECTORS = {
      Group 5: Minor injuries and symptoms (6 terms)
      ======================================================================== */
 
-  'bruise': () => <BodyMinorArt term='bruise' />,
+  'bruise': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Forearm across center */}
+      <path
+        d="M 32 76 C 104 72 198 74 272 80 L 272 130 C 198 136 104 136 32 130 Z"
+        fill={SKIN}
+        stroke={INK}
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
 
-  'burn': () => <BodyMinorArt term='burn' />,
+      {/* Mottled purple-blue-violet contusion bruise (unbroken skin) */}
+      <ellipse cx="152" cy="104" rx="32" ry="18" fill="#eab308" opacity="0.28" />
+      <path
+        d="M 126 102 C 130 88 152 86 170 92 C 182 96 180 114 166 118 C 148 122 124 116 126 102 Z"
+        fill="#7c3aed"
+        opacity="0.68"
+      />
+      <ellipse cx="150" cy="104" rx="16" ry="9" fill="#312e81" opacity="0.72" />
+      <circle cx="164" cy="100" r="5" fill="#6d28d9" opacity="0.6" />
 
-  'cut': () => <BodyMinorArt term='cut' />,
+      <CalloutRing cx={152} cy={104} rx={40} ry={24} color="#7c3aed" />
+      <DirectionArrow x1={152} y1={30} x2={152} y2={70} color="#7c3aed" width={3.4} />
+    </VocabSvgCanvas>
+  ),
 
-  'scrape': () => <BodyMinorArt term='scrape' />,
+  'burn': (uid) => (
+    <VocabSvgCanvas bg="#fff7ed">
+      <defs>
+        <clipPath id={`${uid}-frame`}>
+          <rect x="0" y="0" width="304" height="192" />
+        </clipPath>
+      </defs>
+      {/* Lit candle / burner on the left with animated flickering flame */}
+      <rect x="54" y="120" width="32" height="48" rx="6" fill="#cbd5e1" stroke={INK} strokeWidth="2.4" />
+      <line x1="70" y1="112" x2="70" y2="120" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
+      <g className="vv-box vv-anim-flame">
+        <path
+          d="M 70 64 C 86 84 88 100 82 110 C 76 118 64 118 58 110 C 52 100 54 84 70 64 Z"
+          fill="#f97316"
+          stroke="#c2410c"
+          strokeWidth="2.2"
+        />
+        <path d="M 70 80 C 78 92 78 102 74 108 C 71 112 69 112 66 108 C 62 102 62 92 70 80 Z" fill="#fde047" />
+      </g>
 
-  'sore': () => <BodyMinorArt term='sore' />,
+      {/* Pulsing red heat rings on burned fingertip */}
+      <circle cx="136" cy="94" r="20" fill="none" stroke={CORAL} strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
 
-  'swelling': () => <BodyMinorArt term='swelling' />,
+      {/* Hand & index finger pulling back with glowing red burn mark + sleeve exiting right edge */}
+      <g clipPath={`url(#${uid}-frame)`}>
+        <path
+          d="M 270 80 L 214 80 L 138 84 C 126 84 126 104 138 104 L 194 104 L 184 120 C 180 128 190 134 198 128 L 216 116 L 270 118 Z"
+          fill={SKIN}
+          stroke={INK}
+          strokeWidth="2.5"
+          strokeLinejoin="round"
+        />
+        <rect x="262" y="75" width="12" height="48" rx="3" fill="#ffffff" stroke={INK} strokeWidth="2.2" />
+        <rect x="272" y="72" width="40" height="54" rx="4" fill="#3b82f6" stroke={INK} strokeWidth="2.5" />
+      </g>
+      <circle cx="136" cy="94" r="9" fill={CORAL} opacity="0.82" />
+      <DirectionArrow x1={182} y1={52} x2={228} y2={52} color={CORAL} width={3.2} className="vv-anim-slide-right" />
+    </VocabSvgCanvas>
+  ),
+
+  'cut': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Forearm / finger close-up */}
+      <path
+        d="M 40 82 L 236 82 C 254 82 264 94 264 108 C 264 122 254 134 236 134 L 40 134 Z"
+        fill={SKIN}
+        stroke={INK}
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+      <rect x="236" y="88" width="20" height="40" rx="8" fill="#fde8d7" stroke={SKIN_DEEP} strokeWidth="1.6" />
+
+      {/* Sharp linear blade incision with tiny crimson droplets */}
+      <CalloutRing cx={146} cy={108} rx={30} ry={22} />
+      <ellipse cx="146" cy="108" rx="22" ry="9" transform="rotate(-22 146 108)" fill={CORAL_SOFT} />
+      <line x1="128" y1="115" x2="164" y2="101" stroke="#991b1b" strokeWidth="3.6" strokeLinecap="round" />
+      <circle cx="142" cy="112" r="3" fill={CORAL} />
+      <circle cx="154" cy="107" r="2.2" fill={CORAL} />
+
+      {/* Small angled steel blade icon showing sharp-cut cause */}
+      <polygon points="196,48 236,28 242,42 206,58" fill="#e2e8f0" stroke={INK} strokeWidth="2.2" strokeLinejoin="round" />
+      <line x1="196" y1="48" x2="236" y2="28" stroke="#94a3b8" strokeWidth="1.6" />
+
+      <DirectionArrow x1={146} y1={38} x2={146} y2={78} color={CORAL} width={3.4} />
+    </VocabSvgCanvas>
+  ),
+
+  'scrape': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Rough gray pavement/gravel ground below */}
+      <rect x="34" y="152" width="236" height="20" rx="6" fill="#cbd5e1" stroke="#64748b" strokeWidth="2" />
+      {[64, 98, 136, 174, 212, 240].map((gx, i) => (
+        <circle key={gx} cx={gx} cy={161 + (i % 2) * 3} r="2.2" fill="#64748b" />
+      ))}
+
+      {/* Bent knee with classic grazed abrasion patch (parallel rough scratch streaks) */}
+      <path
+        d="M 82 22 L 132 22 L 178 78 C 186 88 186 102 176 112 L 138 148 L 102 148 L 136 96 L 82 44 Z"
+        fill={SKIN}
+        stroke={INK}
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+
+      <CalloutRing cx={166} cy={94} rx={26} ry={24} />
+      <ellipse cx="164" cy="94" rx="16" ry="15" fill={CORAL_SOFT} />
+      {[
+        [152, 85, 172, 83],
+        [150, 90, 176, 88],
+        [154, 95, 175, 94],
+        [151, 100, 173, 99],
+        [156, 105, 170, 104],
+      ].map(([x1, y1, x2, y2], idx) => (
+        <line key={idx} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#dc2626" strokeWidth="2" strokeLinecap="round" />
+      ))}
+
+      <DirectionArrow x1={250} y1={94} x2={200} y2={94} color={CORAL} width={3.4} />
+    </VocabSvgCanvas>
+  ),
+
+  'sore': (uid) => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      <defs>
+        <clipPath id={`${uid}-frame`}>
+          <rect x="0" y="0" width="304" height="192" />
+        </clipPath>
+      </defs>
+      {/* Forearm across bottom half */}
+      <path
+        d="M 36 108 L 268 108 L 268 156 L 36 156 Z"
+        fill={SKIN}
+        stroke={INK}
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+
+      {/* Tender inflamed red spot */}
+      <ellipse cx="152" cy="120" rx="28" ry="12" fill={CORAL} opacity="0.35" />
+      <ellipse cx="152" cy="116" rx="16" ry="7" fill={CORAL} opacity="0.55" />
+      <circle cx="152" cy="110" r="24" fill="none" stroke={CORAL} strokeWidth="2.4" className="vv-box vv-anim-pulse-ring" />
+
+      {/* Connected hand & probing index finger gently touching the tender area from top edge */}
+      <g clipPath={`url(#${uid}-frame)`}>
+        <rect x="128" y="-8" width="52" height="22" rx="4" fill="#3b82f6" stroke={INK} strokeWidth="2.4" />
+        <path
+          d="M 132 14 L 176 14 L 176 36 C 176 46 168 50 162 48 L 160 88 C 160 96 144 96 144 88 L 142 46 C 134 46 132 38 132 32 Z"
+          fill={SKIN_SHADE}
+          stroke={INK}
+          strokeWidth="2.4"
+          strokeLinejoin="round"
+        />
+        <path d="M 162 32 C 168 32 172 36 172 44 M 136 32 C 136 38 140 42 143 44" fill="none" stroke={SKIN_DEEP} strokeWidth="1.8" strokeLinecap="round" />
+      </g>
+
+      {/* Sharp radiating pain zigzags */}
+      <path d="M 114 96 L 102 86 L 108 82 L 94 72" fill="none" stroke={CORAL} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 190 96 L 202 86 L 196 82 L 210 72" fill="none" stroke={CORAL} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 124 78 L 116 64" fill="none" stroke="#f59e0b" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M 180 78 L 188 64" fill="none" stroke="#f59e0b" strokeWidth="2.6" strokeLinecap="round" />
+    </VocabSvgCanvas>
+  ),
+
+  'swelling': () => (
+    <VocabSvgCanvas bg="#f4f8fd">
+      {/* Forearm with a pronounced raised puffy swollen dome rising above normal contour */}
+      <path
+        d="M 34 104 L 106 104 C 120 64 184 64 198 104 L 270 104 L 270 152 L 34 152 Z"
+        fill={SKIN}
+        stroke={INK}
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+
+      {/* Pulsing inflamed red-pink swelling dome */}
+      <g className="vv-box vv-anim-heartbeat">
+        <path
+          d="M 108 104 C 122 66 182 66 196 104 Z"
+          fill="#fb7185"
+          opacity="0.58"
+        />
+        <path d="M 128 84 Q 152 72 176 84" fill="none" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" opacity="0.65" />
+      </g>
+
+      {/* Dashed baseline showing normal flat skin level */}
+      <line x1="94" y1="104" x2="210" y2="104" stroke={INK} strokeWidth="2.2" strokeDasharray="5 4" />
+
+      {/* Upward expansion arrows */}
+      <DirectionArrow x1={126} y1={62} x2={120} y2={42} color={CORAL} width={2.8} head={6} />
+      <DirectionArrow x1={152} y1={56} x2={152} y2={34} color={CORAL} width={3} head={7} />
+      <DirectionArrow x1={178} y1={62} x2={184} y2={42} color={CORAL} width={2.8} head={6} />
+    </VocabSvgCanvas>
+  ),
 }
 
 export default LESSON_VECTORS

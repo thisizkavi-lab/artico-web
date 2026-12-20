@@ -1,5 +1,4 @@
 import React from 'react'
-import {Workplace43Art,workplace43Terms} from './Workplace43Context'
 import {
   AnalogClockDial,
   DirectionArrow,
@@ -1306,8 +1305,12 @@ export const LESSON_VECTORS = {
       <path d="M 175 86 Q 180 90 185 86" stroke="#1e2f47" strokeWidth="2" strokeLinecap="round" />
       <path d="M 156 154 C 158 116 168 100 180 100 C 192 100 202 116 204 154 Z" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.5" />
       <StarFourPoint cx={180} cy={124} r={8} fill="#fbbf24" />
-      {/* Passing golden puzzle brick toward teammates */}
+      {/* Connected passing arm & hand + golden puzzle brick passed toward teammates */}
+      <path d="M 164 114 L 154 118" stroke="#1e2f47" strokeWidth="11" strokeLinecap="round" />
+      <path d="M 164 114 L 154 118" stroke="#285bcc" strokeWidth="7" strokeLinecap="round" />
       <rect x="128" y="106" width="28" height="22" rx="5" fill="#fbbf24" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="155" cy="118" r="5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
+      <circle cx="129" cy="118" r="4.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="1.8" />
       <DirectionArrow x1={158} y1={96} x2={132} y2={96} color="#16a34a" width={3} head={6} className="vv-anim-slide-left" />
     </VocabSvgCanvas>
   ),
@@ -1348,15 +1351,15 @@ export const LESSON_VECTORS = {
         strokeWidth="2.4"
         strokeLinejoin="round"
       />
-      {/* Four collaborative hands reaching in from each corner */}
-      <line x1="42" y1="34" x2="88" y2="56" stroke="#285bcc" strokeWidth="10" strokeLinecap="round" />
-      <circle cx="90" cy="57" r="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
-      <line x1="262" y1="34" x2="216" y2="56" stroke="#15803d" strokeWidth="10" strokeLinecap="round" />
-      <circle cx="214" cy="57" r="6" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
-      <line x1="42" y1="158" x2="88" y2="136" stroke="#d97706" strokeWidth="10" strokeLinecap="round" />
-      <circle cx="90" cy="135" r="6" fill="#dfa378" stroke="#1e2f47" strokeWidth="2" />
-      <line x1="262" y1="158" x2="216" y2="136" stroke="#6d28d9" strokeWidth="10" strokeLinecap="round" />
-      <circle cx="214" cy="135" r="6" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2" />
+      {/* Four collaborative sleeved arms entering cleanly flush with canvas edges */}
+      <polygon points="0,8 90,51 84,62 0,21" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="90" cy="57" r="6.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
+      <polygon points="304,8 214,51 220,62 304,21" fill="#15803d" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="214" cy="57" r="6.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.1" />
+      <polygon points="0,184 90,141 84,130 0,171" fill="#d97706" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="90" cy="135" r="6.5" fill="#dfa378" stroke="#1e2f47" strokeWidth="2.1" />
+      <polygon points="304,184 214,141 220,130 304,171" fill="#6d28d9" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="214" cy="135" r="6.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.1" />
       <StarFourPoint cx={152} cy={22} r={9} fill="#fbbf24" className="vv-anim-twinkle" />
     </VocabSvgCanvas>
   ),
@@ -1419,9 +1422,11 @@ export const LESSON_VECTORS = {
       <line x1="82" y1="128" x2="109" y2="128" stroke="#64748b" strokeWidth="7" />
       <line x1="135" y1="128" x2="162" y2="128" stroke="#64748b" strokeWidth="7" />
       <line x1="122" y1="141" x2="122" y2="168" stroke="#64748b" strokeWidth="7" />
-      {/* Driver hands */}
-      <circle cx="84" cy="104" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
-      <circle cx="160" cy="104" r="9" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      {/* Connected driver sleeves & hands gripping wheel at 10 & 2 (flush at bottom edge) */}
+      <polygon points="30,192 75,105 90,111 48,192" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <polygon points="194,192 169,105 154,111 176,192" fill="#285bcc" stroke="#1e2f47" strokeWidth="2.2" strokeLinejoin="round" />
+      <circle cx="84" cy="104" r="9.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
+      <circle cx="160" cy="104" r="9.5" fill="#fbd3b4" stroke="#1e2f47" strokeWidth="2.2" />
       {/* Approved driver license badge on right */}
       <rect x="196" y="124" width="88" height="52" rx="8" fill="#ffffff" stroke="#1e2f47" strokeWidth="2.3" />
       <rect x="196" y="124" width="88" height="14" rx="6" fill="#285bcc" />
@@ -1942,7 +1947,6 @@ export const LESSON_VECTORS = {
       ))}
     </VocabSvgCanvas>
   ),
-  ...Object.fromEntries(workplace43Terms.map(kind=>[kind,()=> <Workplace43Art kind={kind}/>])),
 }
 
 export default LESSON_VECTORS

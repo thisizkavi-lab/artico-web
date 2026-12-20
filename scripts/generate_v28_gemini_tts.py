@@ -109,9 +109,9 @@ CAST_OVERRIDES: dict[tuple[str, str], tuple[str, str]] = {
 
 # Silent text-message & email blocks: never assign room ambience
 TEXT_MESSAGE_SCENES = {
-    "l18-conv-2", "l34-conv-2", "l41-conv-2", "l48-conv-2", "l66-conv-2",
-    "l74-conv-1", "l74-conv-2", "l90-conv-2", "l94-conv-1", "l94-conv-2",
-    "l98-conv-1", "l108-conv-1",
+    "l41-conv-2", "l48-conv-2", "l66-conv-2",
+    "l74-conv-1", "l74-conv-2", "l94-conv-1", "l94-conv-2",
+    "l98-conv-1",
 }
 
 FEMALE_PHRASE_VOICE = "Erinome"

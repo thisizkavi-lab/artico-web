@@ -67,16 +67,16 @@ with sync_playwright() as p:
 with sync_playwright() as p:
     browser=p.chromium.launch(args=['--enable-webgl','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
     page=browser.new_page(viewport={'width':390,'height':844})
-    page.goto('http://127.0.0.1:5173/#/lesson/34/study',wait_until='domcontentloaded')
-    chat=page.locator('#l34-conv-2 .pia-message-thread')
+    page.goto('http://127.0.0.1:5173/#/lesson/41/study',wait_until='domcontentloaded')
+    chat=page.locator('#l41-conv-2 .pia-message-thread')
     chat.scroll_into_view_if_needed(timeout=45000)
     assert chat.locator('.pia-dialogue-turn').count()==4
-    assert not page.locator('#l34-conv-2 canvas').count()
+    assert not page.locator('#l41-conv-2 canvas').count()
     chat.locator('.pia-dialogue-turn').nth(2).click()
     assert chat.locator('.pia-dialogue-turn').nth(2).get_attribute('aria-current')=='true'
     shot=chat.screenshot(type='jpeg',quality=70)
-    (root/'l34-message-thread.jpg').write_bytes(shot)
-    print('REVIEW_IMAGE l34-message-thread.jpg '+base64.b64encode(shot).decode(),flush=True)
+    (root/'l41-message-thread.jpg').write_bytes(shot)
+    print('REVIEW_IMAGE l41-message-thread.jpg '+base64.b64encode(shot).decode(),flush=True)
     browser.close()
 
 with sync_playwright() as p:

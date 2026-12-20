@@ -12,17 +12,13 @@ const CAST_SRC = fs.readFileSync(
 );
 
 const TEXT_MESSAGE_SCENES = new Set([
-  'l18-conv-2',
-  'l34-conv-2',
   'l41-conv-2',
   'l48-conv-2',
   'l66-conv-2',
   'l74-conv-2',
-  'l90-conv-2',
   'l94-conv-1',
   'l94-conv-2',
   'l98-conv-1',
-  'l108-conv-1',
 ]);
 
 const FORBIDDEN_AVATARS = new Set([
@@ -80,7 +76,7 @@ test('all 25 Rocketbox full avatars exist on disk and exclude forbidden IDs', ()
   }
 });
 
-test('every speaker across all 145 chapters (all 278 spoken scenes) maps cleanly with 0 unmapped fallbacks and 0 twins', () => {
+test('every speaker across all 145 chapters (all 282 spoken scenes) maps cleanly with 0 unmapped fallbacks and 0 twins', () => {
   let spokenScenes = 0;
   let totalTurns = 0;
   const unmapped = new Set();
@@ -107,8 +103,8 @@ test('every speaker across all 145 chapters (all 278 spoken scenes) maps cleanly
     }
   }
 
-  assert.equal(spokenScenes, 278);
-  assert.equal(totalTurns, 1118);
+  assert.equal(spokenScenes, 282);
+  assert.equal(totalTurns, 1134);
   assert.deepEqual([...unmapped], [], 'Found unmapped speakers across 145 chapters');
 });
 

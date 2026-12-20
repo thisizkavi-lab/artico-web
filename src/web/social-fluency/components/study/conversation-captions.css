@@ -10,6 +10,26 @@
   --pia-cinema-accent: var(--ui-link, var(--brand, #2350c4));
   --pia-cinema-hover: var(--ui-raised, color-mix(in srgb, var(--pia-cinema-accent) 6%, var(--pia-cinema-paper)));
   --pia-cinema-selected: var(--ui-selected, color-mix(in srgb, var(--pia-cinema-accent) 10%, var(--pia-cinema-paper)));
+  --nuance-blue-bg: rgb(64 114 232 / 14%);
+  --nuance-blue-bg-hi: rgb(64 114 232 / 24%);
+  --nuance-blue-ink: #244eb8;
+  --nuance-amber-bg: rgb(230 162 46 / 18%);
+  --nuance-amber-bg-hi: rgb(230 162 46 / 30%);
+  --nuance-amber-ink: #99580d;
+  --nuance-mint-bg: rgb(38 158 116 / 15%);
+  --nuance-mint-bg-hi: rgb(38 158 116 / 26%);
+  --nuance-mint-ink: #166e50;
+}
+.aw-app[data-theme="ink"] .pia-player[data-cinema-caption] {
+  --nuance-blue-bg: rgb(148 180 255 / 18%);
+  --nuance-blue-bg-hi: rgb(148 180 255 / 30%);
+  --nuance-blue-ink: #b2cbff;
+  --nuance-amber-bg: rgb(245 194 106 / 19%);
+  --nuance-amber-bg-hi: rgb(245 194 106 / 31%);
+  --nuance-amber-ink: #f5c879;
+  --nuance-mint-bg: rgb(104 214 176 / 18%);
+  --nuance-mint-bg-hi: rgb(104 214 176 / 30%);
+  --nuance-mint-ink: #7ee0bd;
 }
 
 .pia-player[data-cinema-caption] .pia-scene-world:is(.is-stage-3d,.is-stage-pending):not(:has(.pia-compare2d-stage.is-split-mode)) {
@@ -42,7 +62,16 @@
 .pia-scene-placeholder svg { opacity: .42; }
 .pia-player[data-cinema-caption=messages] .pia-scene-world {
   background: var(--ui-raised, color-mix(in srgb, var(--pia-cinema-paper) 88%, var(--pia-cinema-line)));
-  border-bottom: 1px solid var(--pia-cinema-line);
+  border-bottom: 0;
+}
+.pia-player[data-cinema-caption=messages] .pia-caption-dock {
+  padding: 12px clamp(16px, 4cqi, 28px);
+  gap: 8px;
+}
+.pia-message-meaning {
+  margin: 0;
+  max-width: 600px;
+  text-align: center;
 }
 .pia-player[data-cinema-caption] .pia-scene-world.is-stage-3d::after {
   content: '';
@@ -86,27 +115,6 @@
   background: var(--pia-cinema-paper);
   color: var(--pia-cinema-ink);
   border-top: 1px solid var(--pia-cinema-line);
-  --nuance-blue-bg: rgb(64 114 232 / 14%);
-  --nuance-blue-bg-hi: rgb(64 114 232 / 24%);
-  --nuance-blue-ink: #244eb8;
-  --nuance-amber-bg: rgb(230 162 46 / 18%);
-  --nuance-amber-bg-hi: rgb(230 162 46 / 30%);
-  --nuance-amber-ink: #99580d;
-  --nuance-mint-bg: rgb(38 158 116 / 15%);
-  --nuance-mint-bg-hi: rgb(38 158 116 / 26%);
-  --nuance-mint-ink: #166e50;
-}
-
-.aw-app[data-theme="ink"] .pia-caption-dock {
-  --nuance-blue-bg: rgb(148 180 255 / 18%);
-  --nuance-blue-bg-hi: rgb(148 180 255 / 30%);
-  --nuance-blue-ink: #b2cbff;
-  --nuance-amber-bg: rgb(245 194 106 / 19%);
-  --nuance-amber-bg-hi: rgb(245 194 106 / 31%);
-  --nuance-amber-ink: #f5c879;
-  --nuance-mint-bg: rgb(104 214 176 / 18%);
-  --nuance-mint-bg-hi: rgb(104 214 176 / 30%);
-  --nuance-mint-ink: #7ee0bd;
 }
 
 .pia-caption-progress {
@@ -196,35 +204,35 @@
   border-bottom: 1.5px solid color-mix(in srgb, var(--pia-cinema-accent) 44%, transparent);
 }
 /* Line-free soft pastel color-coded phrase spans when Nuance breakdown is open */
-.pia-caption-english .pia-nuance-span {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span {
   padding: 1px 5px;
   border-radius: 6px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
   transition: background-color 150ms ease, opacity 150ms ease;
 }
-.pia-caption-english .pia-nuance-span.is-tone-blue {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-blue {
   background: var(--nuance-blue-bg);
   color: var(--nuance-blue-ink);
 }
-.pia-caption-english .pia-nuance-span.is-tone-amber {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-amber {
   background: var(--nuance-amber-bg);
   color: var(--nuance-amber-ink);
 }
-.pia-caption-english .pia-nuance-span.is-tone-mint {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-mint {
   background: var(--nuance-mint-bg);
   color: var(--nuance-mint-ink);
 }
-.pia-caption-english .pia-nuance-span.is-tone-blue.is-spotlight {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-blue.is-spotlight {
   background: var(--nuance-blue-bg-hi);
 }
-.pia-caption-english .pia-nuance-span.is-tone-amber.is-spotlight {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-amber.is-spotlight {
   background: var(--nuance-amber-bg-hi);
 }
-.pia-caption-english .pia-nuance-span.is-tone-mint.is-spotlight {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-tone-mint.is-spotlight {
   background: var(--nuance-mint-bg-hi);
 }
-.pia-caption-english .pia-nuance-span.is-softened {
+:is(.pia-caption-english, .pia-message-thread) .pia-nuance-span.is-softened {
   opacity: 0.45;
 }
 .pia-caption-english .is-current-sentence {

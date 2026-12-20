@@ -155,12 +155,11 @@ test('drawn-stage routing, cast uniqueness, cel coordinates, exposure sheets, an
     assert.equal(dir.STAGINGS['l9-conv-1'].room, 'market');
     assert.equal(dir.STAGINGS['l10-conv-1'].room, 'street');
     assert.equal(dir.STAGINGS['l10-conv-2'].room, 'street_evening');
-    // Verify 100% COURSE COVERAGE: EVERY SINGLE spoken Lesson 1..145 conversation (278/278 incl. phone & video split calls)
-    // resolves under ?stage=drawn, while ALL 11 text-message scenes & 1 email block (l74-conv-1) remain untouched!
+    // Verify 100% COURSE COVERAGE: EVERY SINGLE spoken Lesson 1..145 conversation (282/282 incl. phone & video split calls)
+    // resolves under ?stage=drawn, while ALL 7 text-message scenes & 1 email block (l74-conv-1) remain untouched!
     const nonSpokenAll = new Set([
-      'l18-conv-2', 'l34-conv-2', 'l41-conv-2',
-      'l48-conv-2', 'l66-conv-2', 'l74-conv-1', 'l74-conv-2',
-      'l90-conv-2', 'l94-conv-1', 'l94-conv-2', 'l98-conv-1', 'l108-conv-1',
+      'l41-conv-2', 'l48-conv-2', 'l66-conv-2', 'l74-conv-1', 'l74-conv-2',
+      'l94-conv-1', 'l94-conv-2', 'l98-conv-1',
     ]);
     let spokenCount = 0;
     for (let l = 1; l <= 145; l++) {
@@ -175,7 +174,11 @@ test('drawn-stage routing, cast uniqueness, cel coordinates, exposure sheets, an
         }
       }
     }
-    assert.equal(spokenCount, 278, 'All 278 spoken conversations across Lessons 1..145 must resolve under ?stage=drawn');
+    assert.equal(spokenCount, 282, 'All 282 spoken conversations across Lessons 1..145 must resolve under ?stage=drawn');
+    assert.equal(dir.STAGINGS['l18-conv-2'].room, 'phone_split');
+    assert.equal(dir.STAGINGS['l34-conv-2'].room, 'phone_split');
+    assert.equal(dir.STAGINGS['l90-conv-2'].room, 'desk_right');
+    assert.equal(dir.STAGINGS['l108-conv-1'].room, 'phone_split');
     assert.equal(dir.STAGINGS['l45-conv-1'].room, 'bistro_server_l');
     assert.equal(dir.STAGINGS['l52-conv-1'].room, 'salon_mixed_l');
     assert.equal(dir.STAGINGS['l64-conv-1'].room, 'transit');

@@ -858,6 +858,43 @@ export const UNIT3_STAGINGS: Record<string, StagingSpec> = {
       },
     },
   },
+  'l90-conv-2': {
+    id: 'l90-conv-2',
+    blockId: 'l90-conv-2',
+    room: 'desk_right',
+    cast: ['sam', 'raju'],
+    atlases: ['ted-office', 'ted-work-props', 'ted-sam-stand', 'ted-raju-seat'],
+    turns: {
+      1: {
+        shot: 'wide',
+        base: ['sam_stand_r_ask', 'raju_seat_listen'],
+        posesL: [[1.45, INF, 'sam_stand_r_gesture']],
+        eyesL: [[0.5, 1.02, 'right'], [1.7, 1.83, 'blink']],
+        eyesR: [[2.15, 2.28, 'blink']],
+      },
+      2: {
+        shot: 'closeup',
+        base: ['sam_stand_r_listen', 'raju_seat_search'],
+        posesR: [[1.8, INF, 'raju_seat_explain']],
+        eyesL: [[1.75, 1.88, 'blink']],
+        eyesR: [[0.62, 1.14, 'left'], [2.55, 2.68, 'blink']],
+      },
+      3: {
+        shot: 'near',
+        base: ['sam_stand_r_warm', 'raju_seat_listen'],
+        posesL: [[1.75, INF, 'sam_stand_r_gesture']],
+        eyesL: [[0.48, 1.0, 'right'], [1.9, 2.03, 'blink']],
+        eyesR: [[2.25, 2.38, 'blink']],
+      },
+      4: {
+        shot: 'two',
+        base: ['sam_stand_r_warm', 'raju_seat_snap'],
+        posesR: [[1.0, INF, 'raju_seat_explain']],
+        eyesL: [[1.15, 1.28, 'blink']],
+        eyesR: [[0.45, 0.97, 'left'], [1.6, 1.73, 'blink']],
+      },
+    },
+  },
   'l91-conv-1': {
     id: 'l91-conv-1',
     blockId: 'l91-conv-1',

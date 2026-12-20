@@ -1249,14 +1249,27 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
       {turns.map((turn, index) => {
         const current = turn === activeTurn;
         return (
-          <button key={turn.id} type="button" className="pia-dialogue-turn"
+          <button key={turn.id} type="button"
+            id={messages && current ? `line-${turn.id}` : undefined}
+            className={`pia-dialogue-turn${messages && current && isSpeechActive ? ' is-speaking-now' : ''}${messages && highlightedLineId === turn.id ? ' is-focused-line' : ''}`}
             {...warm(turn.id, turn.spokenText)}
             data-side={messages ? turn.side : undefined}
             aria-current={current ? 'true' : undefined}
             onClick={current ? handleReplayCurrentLine : () => handleStepToTurn(index)}>
             <span className="pia-dialogue-speaker" lang="en">{turn.who}</span>
             <span className="pia-bubble-lines">
-              <span lang="en">{current ? renderSubtleHighlights(turn.en, turn.highlights) : turn.en}</span>
+              <span lang="en">
+                {current
+                  ? messages && nuanceOpen && turn.nuanceItems?.length
+                    ? renderNuanceColorCodedSentence(
+                        turn.en,
+                        turn.nuanceItems,
+                        hoveredNuanceIdx,
+                        setHoveredNuanceIdx
+                      )
+                    : renderSubtleHighlights(turn.en, turn.highlights)
+                  : turn.en}
+              </span>
             </span>
             <PlayOrSpeakerSvg />
           </button>
@@ -1504,40 +1517,48 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
               aria-hidden="true"
             />
           )}
-          <button
-            id={`line-${activeTurn.id}`}
-            type="button"
-            className={`pia-cinema-caption${isSpeechActive ? ' is-speaking-now' : ''}${highlightedLineId === activeTurn.id ? ' is-focused-line' : ''}`}
-            data-speaker-side={activeTurn.side}
-            aria-labelledby={`${captionId}-speaker ${captionId}-en`}
-            aria-describedby={activeTurnMeaning ? `${captionId}-meaning` : undefined}
-            {...warm(activeTurn.id, activeTurn.spokenText)}
-            onClick={handleReplayCurrentLine}
-          >
-            <span className="pia-caption-speaker" id={`${captionId}-speaker`} lang="en">{activeTurn.who}</span>
-            <span className="pia-caption-english" id={`${captionId}-en`} lang="en">
-              {bubbleSentences.map((sentence, index) => (
-                <React.Fragment key={index}>
-                  {index > 0 && ' '}
-                  <span className={index === activeSentenceIdx ? 'is-current-sentence' : undefined}>
-                    {nuanceOpen && activeTurn.nuanceItems?.length
-                      ? renderNuanceColorCodedSentence(
-                          sentence,
-                          activeTurn.nuanceItems,
-                          hoveredNuanceIdx,
-                          setHoveredNuanceIdx
-                        )
-                      : renderSubtleHighlights(sentence, activeTurn.highlights)}
-                  </span>
-                </React.Fragment>
-              ))}
-            </span>
-            {activeTurnMeaning && (
-              <span className="pia-caption-meaning" id={`${captionId}-meaning`} lang={lang}>
-                {activeTurnMeaning}
+          {!textMessage ? (
+            <button
+              id={`line-${activeTurn.id}`}
+              type="button"
+              className={`pia-cinema-caption${isSpeechActive ? ' is-speaking-now' : ''}${highlightedLineId === activeTurn.id ? ' is-focused-line' : ''}`}
+              data-speaker-side={activeTurn.side}
+              aria-labelledby={`${captionId}-speaker ${captionId}-en`}
+              aria-describedby={activeTurnMeaning ? `${captionId}-meaning` : undefined}
+              {...warm(activeTurn.id, activeTurn.spokenText)}
+              onClick={handleReplayCurrentLine}
+            >
+              <span className="pia-caption-speaker" id={`${captionId}-speaker`} lang="en">{activeTurn.who}</span>
+              <span className="pia-caption-english" id={`${captionId}-en`} lang="en">
+                {bubbleSentences.map((sentence, index) => (
+                  <React.Fragment key={index}>
+                    {index > 0 && ' '}
+                    <span className={index === activeSentenceIdx ? 'is-current-sentence' : undefined}>
+                      {nuanceOpen && activeTurn.nuanceItems?.length
+                        ? renderNuanceColorCodedSentence(
+                            sentence,
+                            activeTurn.nuanceItems,
+                            hoveredNuanceIdx,
+                            setHoveredNuanceIdx
+                          )
+                        : renderSubtleHighlights(sentence, activeTurn.highlights)}
+                    </span>
+                  </React.Fragment>
+                ))}
               </span>
-            )}
-          </button>
+              {activeTurnMeaning && (
+                <span className="pia-caption-meaning" id={`${captionId}-meaning`} lang={lang}>
+                  {activeTurnMeaning}
+                </span>
+              )}
+            </button>
+          ) : (
+            activeTurnMeaning && (
+              <p className="pia-caption-meaning pia-message-meaning" id={`${captionId}-meaning`} lang={lang}>
+                {activeTurnMeaning}
+              </p>
+            )
+          )}
           <div className="pia-caption-controls">
             <button
               type="button"

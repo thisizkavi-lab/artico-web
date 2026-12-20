@@ -13,7 +13,7 @@ import {
 } from './data/refSpeakingData.js'
 import { getUnifiedSpeakingSets } from './data/refUnifiedBank.js'
 import { formatRefTime, useRefAudioClip } from './RefAudioPlayer.jsx'
-import { SpeakingStudio3D } from './studio/SpeakingStudio3D.jsx'
+import { SpeakingStudio3D } from './studio/LazySpeakingStudio3D.jsx'
 import {
   IconChevronRight,
   IconClock,

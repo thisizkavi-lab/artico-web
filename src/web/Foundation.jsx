@@ -3,7 +3,7 @@ import { RichText, SourceContent } from './ContentBlocks'
 import { useLanguage } from './Language'
 import { useFoundationLanguage } from './useFoundationLanguage'
 import studyMessages from '../course/locales/foundationStudy'
-import { Fragment, useEffect, useRef, useState } from 'react'
+import { Fragment, lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { foundationReading, twisterGuidance } from '../course/foundations-en'
 import { alphabet, tongueGroups, allTwisters } from '../data'
 import { getFoundationNavigation } from './pathway'
@@ -16,24 +16,39 @@ import {
   readFoundationDoneIds,
 } from './milestoneCatalog'
 import { playCompletionChime } from './completionFeedback'
-import { ChapterCompleteModal } from './social-fluency/components/ChapterCompleteModal'
-import { TheoryAudioSample, YouTubeLessonPlayer } from './FoundationContent'
-import { AlphabetSongPlayer } from './AlphabetSongPlayer'
 import { Glyph } from './LessonExperience'
 import LessonFooter from './LessonFooter'
 import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
 import OrientationFigure, { orientationFigures } from './OrientationFigures'
-import OrientationPractice from './OrientationPractice'
-import StudyPlan from './StudyPlan.jsx'
 import { useLetterAudio } from './useLetterAudio'
 import { pronunciationIntent } from './pronunciationAudio'
-import AlphabetRecognition from './AlphabetRecognition.jsx'
-import HandwritingWorksheets from './HandwritingWorksheets.jsx'
-import IpaReference from './IpaReference.jsx'
-import HandwritingAnimator from './HandwritingAnimator.jsx'
 import './foundation-readable.css'
 import './tongue-twisters.css'
-import { TongueTwisterStudy, TongueTwisterPractice } from './TongueTwisters'
+
+const ChapterCompleteModal = lazy(() =>
+  import('./social-fluency/components/ChapterCompleteModal').then((m) => ({ default: m.ChapterCompleteModal }))
+)
+const TheoryAudioSample = lazy(() =>
+  import('./FoundationContent').then((m) => ({ default: m.TheoryAudioSample }))
+)
+const YouTubeLessonPlayer = lazy(() =>
+  import('./FoundationContent').then((m) => ({ default: m.YouTubeLessonPlayer }))
+)
+const AlphabetSongPlayer = lazy(() =>
+  import('./AlphabetSongPlayer').then((m) => ({ default: m.AlphabetSongPlayer }))
+)
+const OrientationPractice = lazy(() => import('./OrientationPractice'))
+const StudyPlan = lazy(() => import('./StudyPlan.jsx'))
+const AlphabetRecognition = lazy(() => import('./AlphabetRecognition.jsx'))
+const HandwritingWorksheets = lazy(() => import('./HandwritingWorksheets.jsx'))
+const IpaReference = lazy(() => import('./IpaReference.jsx'))
+const HandwritingAnimator = lazy(() => import('./HandwritingAnimator.jsx'))
+const TongueTwisterStudy = lazy(() =>
+  import('./TongueTwisters').then((m) => ({ default: m.TongueTwisterStudy }))
+)
+const TongueTwisterPractice = lazy(() =>
+  import('./TongueTwisters').then((m) => ({ default: m.TongueTwisterPractice }))
+)
 
 const scrollTo = (id) =>
   document.getElementById(id)?.scrollIntoView({
@@ -483,19 +498,23 @@ export default function Foundation({ route, learning, update }) {
         sections={model.sections}
         completion={completion}
       >
-        {isOrientationGuide || route.view === 'study' ? (
-          route.id === 'tongue-intro' ? <TongueTwisterStudy /> :
-            route.id === 'letters' ? <AlphabetLessonStudy model={model} /> : <Reading model={model} />
-        ) : (
-          <FoundationPractice id={route.id} learning={learning} update={update} initialTwister={route.legacyTwister} />
-        )}
+        <Suspense fallback={null}>
+          {isOrientationGuide || route.view === 'study' ? (
+            route.id === 'tongue-intro' ? <TongueTwisterStudy /> :
+              route.id === 'letters' ? <AlphabetLessonStudy model={model} /> : <Reading model={model} />
+          ) : (
+            <FoundationPractice id={route.id} learning={learning} update={update} initialTwister={route.legacyTwister} />
+          )}
+        </Suspense>
       </FoundationShell>
       {milestoneOpen && milestonePayload && (
-        <ChapterCompleteModal
-          payload={milestonePayload}
-          lang={language}
-          onClose={() => setMilestoneOpen(false)}
-        />
+        <Suspense fallback={null}>
+          <ChapterCompleteModal
+            payload={milestonePayload}
+            lang={language}
+            onClose={() => setMilestoneOpen(false)}
+          />
+        </Suspense>
       )}
     </>
   )

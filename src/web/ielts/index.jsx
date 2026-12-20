@@ -1,30 +1,9 @@
 /**
  * Unified Entry Controller for Artico IELTS.
- *
- * Delivers the calm pure-white Artico IELTS learning sequence:
- * - Home entrance (Academic / General Training switch, Everything about IELTS, 4 skill tiles, Mock tests)
- * - Everything about IELTS (4-chapter exploration space + band average calculator, no Study/Practice switch)
- * - Skill Entrance → Part Study with worked example → Practice Set → Review
- * - Real-time Three.js 3D Speaking Studio (Study observed interview + Practice/Mock candidate's seat)
- * - 17-step Interactive Guided Test + 4-section Timed Simulated Test
- * - Browser-local Notebook drawer with audio excerpt replay
- *
- * Preserves full backward compatibility with direct bookmarks (?unit=, ?task=, ?set=, ?form=, ?attempt=),
- * existing saved progress, Language Bank, and My Attempts.
+ * Keeps legacy v2 curriculum/practice banks (~1.1 MB) and Three.js (~690 KB)
+ * out of initial IELTS loads via lazy code-splitting.
  */
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { OVERVIEW_LESSONS } from './data/overviewCurriculum.js'
-import { LISTENING_LESSONS } from './data/listeningCurriculum.js'
-import { READING_LESSONS } from './data/readingCurriculum.js'
-import { WRITING_LESSONS } from './data/writingCurriculum.js'
-import { SPEAKING_LESSONS } from './data/speakingCurriculum.js'
-import { LISTENING_PRACTICE_TASKS } from './data/listeningPracticeBank.js'
-import { READING_PRACTICE_TASKS } from './data/readingPracticeBank.js'
-import { WRITING_PRACTICE_TASKS } from './data/writingPracticeBank.js'
-import { SPEAKING_PRACTICE_TASKS } from './data/speakingPracticeBank.js'
-import { GUIDED_TEST_SETS } from './data/guidedTestsData.js'
-import { MOCK_EXAM_FORMS } from './data/mockFormsData.js'
-import { AUDIO_TIMINGS_V2 } from './data/audioTimingsV2.js'
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   emptyIeltsStore,
   IELTS_V2_STORAGE_KEY,
@@ -32,13 +11,6 @@ import {
   sanitiseIeltsV2,
   saveIeltsV2,
 } from './ieltsStorage.js'
-import { OverviewModule } from './components/OverviewModule.jsx'
-import { StudyLessonView } from './components/StudyLessonView.jsx'
-import { PracticeRunner } from './components/PracticeRunner.jsx'
-import { GuidedTestRunner } from './components/GuidedTestRunner.jsx'
-import { CdiMockSimulator } from './components/CdiMockSimulator.jsx'
-import { LanguageReference } from './components/LanguageReference.jsx'
-import { AttemptsHistory } from './components/AttemptsHistory.jsx'
 import { getSkillMeta, REF_OVERVIEW_TOPICS } from './ref/data/refGuideData.js'
 import { RefNotebookButton, RefNotebookProvider } from './ref/RefNotebook.jsx'
 import { RefHomeView } from './ref/RefHomeView.jsx'
@@ -53,43 +25,31 @@ import { RefListeningView } from './ref/RefListeningView.jsx'
 import { RefReadingView } from './ref/RefReadingView.jsx'
 import { RefWritingView } from './ref/RefWritingView.jsx'
 import { RefSpeakingView } from './ref/RefSpeakingView.jsx'
-import { RefPracticePaperPage } from './ref/RefPaperView.jsx'
 import { RefGuidedWalkthrough } from './ref/RefGuidedWalkthrough.jsx'
-import { RefMocksHub, RefSimulatedTest } from './ref/RefMocksView.jsx'
+import { RefMocksHub } from './ref/RefMocksView.jsx'
+import RefCdiMockPrototype, { RefCdiPracticeSession } from './ref/RefCdiMockPrototype.jsx'
+import { RefPartPracticePicker, RefPracticeHub } from './ref/RefPracticeHub.jsx'
+import {
+  getUnifiedListeningSets,
+  getUnifiedReadingSets,
+  getUnifiedSpeakingSets,
+  getUnifiedWritingSets,
+} from './ref/data/refUnifiedBank.js'
 import {
   refHomeHref,
   refMocksHubHref,
   refOverviewHref,
+  refPartIntroHref,
+  refPartPracticeHref,
   refSkillHref,
 } from './ref/refRoutes.js'
 import { IconChevronRight } from './ref/RefIcons.jsx'
 import './ielts.css'
 import './ielts-vd.css'
 import './ref/ielts-ref.css'
+import './ref/ielts-cdi-mock.css'
 
-function hydrateTranscriptAndRanges(audioPath, transcript, questions) {
-  const meta = AUDIO_TIMINGS_V2[audioPath]
-  if (!meta || !Array.isArray(transcript)) return { transcript, questions }
-  const nextTranscript = transcript.map((line) => {
-    const t = meta.lines?.[line.id]
-    return t ? { ...line, start: t.start, end: t.end } : line
-  })
-  const byId = Object.fromEntries(nextTranscript.map((l) => [l.id, l]))
-  const nextQuestions = (questions || []).map((q) => {
-    const refLine = byId[q.paragraph]
-    if (refLine && typeof refLine.start === 'number' && typeof refLine.end === 'number') {
-      return {
-        ...q,
-        replayRange: [
-          Math.max(0, Number((refLine.start - 1.2).toFixed(1))),
-          Number((refLine.end + 1.2).toFixed(1)),
-        ],
-      }
-    }
-    return q
-  })
-  return { transcript: nextTranscript, questions: nextQuestions }
-}
+const LegacyIeltsRoutes = lazy(() => import('./LegacyIeltsRoutes.jsx'))
 
 function useIeltsV2Store() {
   const [store, setStore] = useState(() => {
@@ -129,7 +89,6 @@ function useIeltsV2Store() {
   }, [])
 
   const update = useCallback((updater) => {
-    // Commit before changing the hash so active sittings never vanish across navigation.
     const current = latest.current
     const next = updater(current)
     latest.current = next
@@ -142,25 +101,6 @@ function useIeltsV2Store() {
   }, [])
 
   return { store, update }
-}
-
-const LEGACY_SKILL_META = {
-  listening: {
-    title: 'Listening',
-    subtitle: 'Parts 1 to 4 walkthroughs, distractor replay labs, maps, and full drills.',
-  },
-  reading: {
-    title: 'Reading',
-    subtitle: 'All 11 official question types, paraphrase bridges, and exam-length passages.',
-  },
-  writing: {
-    title: 'Writing',
-    subtitle: 'Task 1 visual and letter structures, Task 2 essay archetypes, and annotated models.',
-  },
-  speaking: {
-    title: 'Speaking',
-    subtitle: 'Part 1 rhythm, Part 2 prep and long turn models, Part 3 discussion, and voice recording.',
-  },
 }
 
 const SKILL_CONTENT_VIEW = {
@@ -194,149 +134,63 @@ export default function IeltsCourseV2({ route }) {
     [update]
   )
 
-  const handleMarkDone = useCallback(
-    (unitId) => {
-      update((prev) => ({
-        ...prev,
-        completedLessons: { ...prev.completedLessons, [unitId]: Date.now() },
-      }))
-    },
-    [update]
-  )
-
-  const handleSavePlan = useCallback(
-    (plan) => {
-      update((prev) => ({ ...prev, plan }))
-    },
-    [update]
-  )
-
-  const handleStartPractice = useCallback(
-    (attempt) => {
-      update((prev) => ({ ...prev, practiceAttempts: [...prev.practiceAttempts, attempt] }))
-    },
-    [update]
-  )
-
-  const handleUpdatePractice = useCallback(
-    (attemptId, patch) => {
-      update((prev) => ({
-        ...prev,
-        practiceAttempts: prev.practiceAttempts.map((a) =>
-          a.id === attemptId ? { ...a, ...patch } : a
+  const legacyHandlers = useMemo(
+    () => ({
+      handleMarkDone: (unitId) =>
+        update((prev) => ({
+          ...prev,
+          completedLessons: { ...prev.completedLessons, [unitId]: Date.now() },
+        })),
+      handleSavePlan: (plan) => update((prev) => ({ ...prev, plan })),
+      handleStartPractice: (attempt) =>
+        update((prev) => ({ ...prev, practiceAttempts: [...prev.practiceAttempts, attempt] })),
+      handleUpdatePractice: (attemptId, patch) =>
+        update((prev) => ({
+          ...prev,
+          practiceAttempts: prev.practiceAttempts.map((a) =>
+            a.id === attemptId ? { ...a, ...patch } : a
+          ),
+        })),
+      handleFinishPractice: (attemptId, scoreSummary) =>
+        update((prev) => ({
+          ...prev,
+          practiceAttempts: prev.practiceAttempts.map((a) =>
+            a.id === attemptId
+              ? { ...a, status: 'completed', completedAt: Date.now(), pausedAt: null, scoreSummary }
+              : a
+          ),
+        })),
+      handleSaveGuided: (setId, data) =>
+        update((prev) => ({
+          ...prev,
+          guidedAttempts: { ...prev.guidedAttempts, [setId]: data },
+        })),
+      handleStartMock: (attempt) =>
+        update((prev) => ({ ...prev, mockAttempts: [...prev.mockAttempts, attempt] })),
+      handleUpdateMock: (attemptId, patch) =>
+        update((prev) => ({
+          ...prev,
+          mockAttempts: prev.mockAttempts.map((m) =>
+            m.id === attemptId ? { ...m, ...patch } : m
+          ),
+        })),
+      handleCompleteMock: (attemptId, report) =>
+        update((prev) => ({
+          ...prev,
+          mockAttempts: prev.mockAttempts.map((m) =>
+            m.id === attemptId
+              ? { ...m, status: 'completed', stage: 'report', completedAt: Date.now(), report }
+              : m
+          ),
+        })),
+      handleDeleteAttempt: (kind, id) =>
+        update((prev) =>
+          kind === 'mock'
+            ? { ...prev, mockAttempts: prev.mockAttempts.filter((m) => m.id !== id) }
+            : { ...prev, practiceAttempts: prev.practiceAttempts.filter((a) => a.id !== id) }
         ),
-      }))
-    },
+    }),
     [update]
-  )
-
-  const handleFinishPractice = useCallback(
-    (attemptId, scoreSummary) => {
-      update((prev) => ({
-        ...prev,
-        practiceAttempts: prev.practiceAttempts.map((a) =>
-          a.id === attemptId
-            ? { ...a, status: 'completed', completedAt: Date.now(), pausedAt: null, scoreSummary }
-            : a
-        ),
-      }))
-    },
-    [update]
-  )
-
-  const handleSaveGuided = useCallback(
-    (setId, data) => {
-      update((prev) => ({
-        ...prev,
-        guidedAttempts: { ...prev.guidedAttempts, [setId]: data },
-      }))
-    },
-    [update]
-  )
-
-  const handleStartMock = useCallback(
-    (attempt) => {
-      update((prev) => ({ ...prev, mockAttempts: [...prev.mockAttempts, attempt] }))
-    },
-    [update]
-  )
-
-  const handleUpdateMock = useCallback(
-    (attemptId, patch) => {
-      update((prev) => ({
-        ...prev,
-        mockAttempts: prev.mockAttempts.map((m) =>
-          m.id === attemptId ? { ...m, ...patch } : m
-        ),
-      }))
-    },
-    [update]
-  )
-
-  const handleCompleteMock = useCallback(
-    (attemptId, report) => {
-      update((prev) => ({
-        ...prev,
-        mockAttempts: prev.mockAttempts.map((m) =>
-          m.id === attemptId
-            ? { ...m, status: 'completed', stage: 'report', completedAt: Date.now(), report }
-            : m
-        ),
-      }))
-    },
-    [update]
-  )
-
-  const handleDeleteAttempt = useCallback(
-    (kind, id) => {
-      update((prev) =>
-        kind === 'mock'
-          ? { ...prev, mockAttempts: prev.mockAttempts.filter((m) => m.id !== id) }
-          : { ...prev, practiceAttempts: prev.practiceAttempts.filter((a) => a.id !== id) }
-      )
-    },
-    [update]
-  )
-
-  const listeningLessonsHydrated = useMemo(
-    () =>
-      LISTENING_LESSONS.map((lesson) => {
-        if (!lesson.workedLab?.audio) return lesson
-        const { transcript, questions } = hydrateTranscriptAndRanges(
-          lesson.workedLab.audio,
-          lesson.workedLab.transcript,
-          lesson.workedLab.questions
-        )
-        return { ...lesson, workedLab: { ...lesson.workedLab, transcript, questions } }
-      }),
-    []
-  )
-
-  const listeningPracticeHydrated = useMemo(
-    () =>
-      LISTENING_PRACTICE_TASKS.map((task) => {
-        const { transcript, questions } = hydrateTranscriptAndRanges(
-          task.audio,
-          task.transcript,
-          task.questions
-        )
-        return { ...task, transcript, questions }
-      }),
-    []
-  )
-
-  const guidedSetsHydrated = useMemo(
-    () =>
-      GUIDED_TEST_SETS.map((set) => {
-        if (!set.listening?.audio) return set
-        const { transcript, questions } = hydrateTranscriptAndRanges(
-          set.listening.audio,
-          set.listening.transcript,
-          set.listening.questions
-        )
-        return { ...set, listening: { ...set.listening, transcript, questions } }
-      }),
-    []
   )
 
   const area = route.area || 'home'
@@ -347,7 +201,6 @@ export default function IeltsCourseV2({ route }) {
       ? Math.max(1, Math.min(skillMeta.parts.length, Number(route.part)))
       : null
 
-  // Compute clean page title and quiet inner IELTS breadcrumb
   let pageTitle = 'IELTS'
   let crumbNode = null
   if (area === 'overview') {
@@ -365,9 +218,15 @@ export default function IeltsCourseV2({ route }) {
       : skillMeta.name
     crumbNode =
       clampedPart || route.unit || route.lesson || route.task ? (
-        <a href={refSkillHref(area, isPractice ? 'practice' : 'study', { track })}>
+        <a href={refSkillHref(area, 'study', { track })}>
           {skillMeta.name}
         </a>
+      ) : isPractice ? (
+        <>
+          <a href={refSkillHref(area, 'study', { track })}>{skillMeta.name}</a>
+          <IconChevronRight size={15} />
+          <strong>Practice</strong>
+        </>
       ) : (
         <strong>{skillMeta.name}</strong>
       )
@@ -388,7 +247,6 @@ export default function IeltsCourseV2({ route }) {
     crumbNode = <strong>My Attempts</strong>
   }
 
-  // Reset scroll cleanly when navigating between IELTS pages
   useEffect(() => {
     const vp = typeof document !== 'undefined' ? document.getElementById('aw-content') : null
     if (vp) vp.scrollTop = 0
@@ -396,6 +254,18 @@ export default function IeltsCourseV2({ route }) {
   }, [route.path])
 
   const hideNotebookInSim = area === 'simulation' && !route.form && !route.attempt
+
+  const renderLegacy = () => (
+    <Suspense fallback={<div style={{ padding: '40px 0', color: 'var(--muted)' }}>Loading...</div>}>
+      <LegacyIeltsRoutes
+        area={area}
+        route={route}
+        track={track}
+        store={store}
+        handlers={legacyHandlers}
+      />
+    </Suspense>
+  )
 
   const renderContent = () => {
     if (area === 'home') {
@@ -409,17 +279,7 @@ export default function IeltsCourseV2({ route }) {
     }
 
     if (area === 'overview') {
-      if (route.unit || route.lesson) {
-        return (
-          <OverviewModule
-            route={route}
-            store={store}
-            track={track}
-            onMarkDone={handleMarkDone}
-            onSavePlan={handleSavePlan}
-          />
-        )
-      }
+      if (route.unit || route.lesson) return renderLegacy()
       return (
         <RefOverviewView
           chapter={route.part || 1}
@@ -429,146 +289,96 @@ export default function IeltsCourseV2({ route }) {
       )
     }
 
-    if (area === 'language') {
-      return <LanguageReference initialTab={route.tab || 'concepts'} />
-    }
-
-    if (area === 'attempts') {
-      return <AttemptsHistory store={store} onDeleteAttempt={handleDeleteAttempt} />
+    if (area === 'language' || area === 'attempts') {
+      return renderLegacy()
     }
 
     if (area === 'guided') {
-      if (route.set) {
-        return (
-          <GuidedTestRunner
-            sets={guidedSetsHydrated}
-            track={track}
-            route={route}
-            store={store}
-            onSaveGuided={handleSaveGuided}
-          />
-        )
-      }
+      if (route.set) return renderLegacy()
       return <RefGuidedWalkthrough track={track} />
     }
 
     if (area === 'mock' || area === 'mocks') {
-      if (route.form || route.attempt) {
-        return (
-          <CdiMockSimulator
-            forms={MOCK_EXAM_FORMS}
-            track={track}
-            route={route}
-            store={store}
-            onStartMock={handleStartMock}
-            onUpdateMock={handleUpdateMock}
-            onCompleteMock={handleCompleteMock}
-          />
-        )
-      }
+      if (route.form || route.attempt) return renderLegacy()
       return <RefMocksHub track={track} />
     }
 
     if (area === 'simulation') {
-      if (route.form || route.attempt) {
-        return (
-          <CdiMockSimulator
-            forms={MOCK_EXAM_FORMS}
-            track={track}
-            route={route}
-            store={store}
-            onStartMock={handleStartMock}
-            onUpdateMock={handleUpdateMock}
-            onCompleteMock={handleCompleteMock}
-          />
-        )
-      }
-      return <RefSimulatedTest track={track} setId={route.set} />
+      if (route.form || route.attempt) return renderLegacy()
+      return <RefCdiMockPrototype track={track} setId={route.set} />
     }
 
     if (isSkill) {
-      const legacyMeta = LEGACY_SKILL_META[area]
-      const lessonMap = {
-        listening: listeningLessonsHydrated,
-        reading: READING_LESSONS.filter((l) => l.track === 'shared' || l.track === track),
-        writing: WRITING_LESSONS.filter((l) => l.track === 'shared' || l.track === track),
-        speaking: SPEAKING_LESSONS,
-      }
-      const practiceMap = {
-        listening: listeningPracticeHydrated,
-        reading: READING_PRACTICE_TASKS.filter((t) => t.track === track),
-        writing: WRITING_PRACTICE_TASKS.filter((t) => t.track === 'shared' || t.track === track),
-        speaking: SPEAKING_PRACTICE_TASKS,
+      if (route.task || route.attempt || route.unit || route.lesson) {
+        return renderLegacy()
       }
 
-      // Direct legacy Practice task bookmark (?task=...) or saved attempt (?attempt=...)
-      if (route.task || route.attempt) {
-        return (
-          <PracticeRunner
-            skill={area}
-            skillTitle={legacyMeta.title}
-            skillSubtitle={legacyMeta.subtitle}
-            tasks={
-              area === 'listening'
-                ? listeningPracticeHydrated
-                : area === 'reading'
-                  ? READING_PRACTICE_TASKS
-                  : area === 'writing'
-                    ? WRITING_PRACTICE_TASKS
-                    : SPEAKING_PRACTICE_TASKS
-            }
-            track={track}
-            route={route}
-            store={store}
-            studyHref={refSkillHref(area, 'study', { track })}
-            onStartAttempt={handleStartPractice}
-            onUpdateAttempt={handleUpdatePractice}
-            onFinishAttempt={handleFinishPractice}
-          />
-        )
-      }
-
-      // Direct legacy Study unit bookmark (?unit=... or ?lesson=...)
-      if (route.unit || route.lesson) {
-        return (
-          <StudyLessonView
-            skill={area}
-            skillTitle={legacyMeta.title}
-            skillSubtitle={legacyMeta.subtitle}
-            lessons={
-              area === 'listening'
-                ? listeningLessonsHydrated
-                : area === 'reading'
-                  ? READING_LESSONS
-                  : area === 'writing'
-                    ? WRITING_LESSONS
-                    : SPEAKING_LESSONS
-            }
-            activeUnitId={route.unit || route.lesson}
-            track={track}
-            store={store}
-            onMarkDone={handleMarkDone}
-            practiceHref={refSkillHref(area, 'practice', { track })}
-          />
-        )
-      }
-
-      // Skill Entrance (Study or Practice) when no part is selected
       if (!clampedPart) {
+        if (route.view === 'practice') {
+          return <RefPracticeHub skill={area} track={track} />
+        }
         return (
           <RefSkillEntrance
             skill={area}
-            practice={route.view === 'practice'}
+            practice={false}
             track={track}
           />
         )
       }
 
-      // Older intro and worked-example bookmarks share one Study page.
       const isPractice = route.view === 'practice'
       const isIntro = !isPractice && route.tab === 'intro'
       const isShortDrill = isPractice && route.tab === 'short'
       const SkillBody = SKILL_CONTENT_VIEW[area]
+
+      if (isPractice && !isShortDrill) {
+        const isGtTrack = track === 'gt'
+        const sets =
+          area === 'listening'
+            ? getUnifiedListeningSets(clampedPart)
+            : area === 'reading'
+              ? getUnifiedReadingSets(clampedPart, isGtTrack)
+              : area === 'writing'
+                ? getUnifiedWritingSets(clampedPart, isGtTrack)
+                : getUnifiedSpeakingSets(clampedPart)
+        const selectedSet = route.set ? sets.find((s) => s.id === route.set) : null
+        if (selectedSet) {
+          return (
+            <RefCdiPracticeSession
+              skill={area}
+              set={selectedSet}
+              part={clampedPart}
+              track={track}
+              backHref={refPartPracticeHref(area, clampedPart, track)}
+              backLabel={`Back to ${skillMeta.unit} ${clampedPart} practice sets`}
+            />
+          )
+        }
+        return (
+          <>
+            <RefLessonNav
+              skill={area}
+              mode="practice"
+              part={clampedPart}
+              track={track}
+              isIntro={false}
+            />
+            <RefPartPracticePicker
+              skill={area}
+              part={clampedPart}
+              track={track}
+              sets={sets}
+            />
+            <RefLessonFoot
+              skill={area}
+              mode="practice"
+              part={clampedPart}
+              track={track}
+              isShortDrill={false}
+            />
+          </>
+        )
+      }
 
       return (
         <>
@@ -582,8 +392,6 @@ export default function IeltsCourseV2({ route }) {
           {!isPractice ? (
             <RefPartStudy key={`${area}-${clampedPart}-${track}`} skill={area} part={clampedPart}
               track={track} isIntro={isIntro} Body={SkillBody} />
-          ) : (area === 'listening' || area === 'reading') && !isShortDrill ? (
-            <RefPracticePaperPage skill={area} part={clampedPart} track={track} />
           ) : (
             <SkillBody part={clampedPart} practice track={track} />
           )}

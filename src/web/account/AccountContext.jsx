@@ -6,6 +6,32 @@ import { reloadLearnerState } from '../social-fluency/lib/store'
 
 const API = '/api/artico'
 const IDENTITY_SYNC_KEY = 'artico.account.sync.v1'
+const BOOT_CACHE_KEY = 'artico.account.boot.v1'
+
+function readBootCache() {
+  try {
+    const raw = window.sessionStorage.getItem(BOOT_CACHE_KEY)
+    if (!raw) return null
+    const parsed = JSON.parse(raw)
+    if (!parsed || typeof parsed !== 'object' || !parsed.data) return null
+    if (Date.now() - Number(parsed.at || 0) > 10 * 60 * 1000) return null
+    return parsed.data
+  } catch {
+    return null
+  }
+}
+
+function writeBootCache(data) {
+  try {
+    window.sessionStorage.setItem(BOOT_CACHE_KEY, JSON.stringify({ at: Date.now(), data }))
+  } catch { /* private mode */ }
+}
+
+function clearBootCache() {
+  try {
+    window.sessionStorage.removeItem(BOOT_CACHE_KEY)
+  } catch { /* private mode */ }
+}
 
 const NOTICES = {
   en: {
@@ -125,9 +151,28 @@ export async function initializeAccount() {
   else if (checkoutFlag === 'error') noticeKey = 'checkout_error'
 
   if (signinFlag || checkoutFlag) {
+    clearBootCache()
     current.searchParams.delete('signin')
     current.searchParams.delete('checkout')
     window.history.replaceState(null, '', current.toString())
+  }
+
+  let storage = null
+  try { storage = window.localStorage } catch { /* private mode */ }
+
+  // Fast-boot path: if we already verified /me in this browser session and no
+  // OAuth/checkout redirect flag is pending, paint immediately from cache and
+  // revalidate silently in the background.
+  const cached = !signinFlag && !checkoutFlag ? readBootCache() : null
+  if (cached) {
+    if (typeof document !== 'undefined') {
+      const ents = Array.isArray(cached.entitlements) ? cached.entitlements : []
+      document.documentElement.dataset.articoSocialAccess =
+        Boolean(cached.user) && ents.includes('social-fluency') ? 'open' : 'locked'
+    }
+    selectLearner(cached.user?.id || null, storage)
+    reloadLearnerState()
+    return { data: cached, noticeKey: null, fromCache: true }
   }
 
   let data = {
@@ -139,6 +184,7 @@ export async function initializeAccount() {
   }
   try {
     data = await apiFetch('/me')
+    writeBootCache(data)
   } catch {
     data = { ...data, socialFluencyStatus: 'error' }
   }
@@ -153,14 +199,15 @@ export async function initializeAccount() {
     document.documentElement.dataset.articoSocialAccess =
       Boolean(data.user) && ents.includes('social-fluency') ? 'open' : 'locked'
   }
-  let storage = null
-  try { storage = window.localStorage } catch { /* private mode */ }
   selectLearner(data.user?.id || null, storage)
-  if (data.user?.id && storage) {
-    await hydrateCloudProgress(data.user.id, storage)
-  }
   reloadLearnerState()
-  return { data, noticeKey }
+  // Hydrate cloud progress asynchronously without blocking First Contentful Paint.
+  if (data.user?.id && storage) {
+    void hydrateCloudProgress(data.user.id, storage)
+      .then(() => reloadLearnerState())
+      .catch(() => {})
+  }
+  return { data, noticeKey, fromCache: false }
 }
 
 export function AccountProvider({ initial, children }) {
@@ -182,8 +229,10 @@ function ConnectedAccountProvider({ initial, children }) {
     try {
       const next = await apiFetch('/me')
       if (versionRef.current !== seq) return next
+      writeBootCache(next)
       const nextUid = next.user?.id || null
       if (nextUid !== userIdRef.current) {
+        clearBootCache()
         // Account switched in another tab -> reload cleanly so per-account progress swaps safely
         window.location.reload()
         return next
@@ -196,8 +245,22 @@ function ConnectedAccountProvider({ initial, children }) {
   }, [])
 
   useEffect(() => {
+    if (initial.fromCache) {
+      void refresh().then((fresh) => {
+        try {
+          if (fresh?.user?.id && window.localStorage) {
+            void hydrateCloudProgress(fresh.user.id, window.localStorage)
+              .then(() => reloadLearnerState())
+              .catch(() => {})
+          }
+        } catch { /* private mode */ }
+      })
+    }
     const onStorage = (e) => {
-      if (e.key === IDENTITY_SYNC_KEY) window.location.reload()
+      if (e.key === IDENTITY_SYNC_KEY) {
+        clearBootCache()
+        window.location.reload()
+      }
     }
     const onVisible = () => {
       if (!document.hidden) void refresh()
@@ -234,6 +297,7 @@ function ConnectedAccountProvider({ initial, children }) {
     try {
       const target = returnTo || modal?.returnTo || window.location.hash || '#/home'
       const res = await apiFetch('/auth/google', { returnTo: target })
+      clearBootCache()
       window.location.assign(res.url)
     } catch {
       setNoticeKey('signin_error')
@@ -246,6 +310,7 @@ function ConnectedAccountProvider({ initial, children }) {
     setNoticeKey(null)
     try {
       await apiFetch('/auth/email-login', { email, password })
+      clearBootCache()
       notifyOtherTabs()
       const target = returnTo || modal?.returnTo || window.location.hash || '#/home'
       setModal(null)
@@ -260,6 +325,7 @@ function ConnectedAccountProvider({ initial, children }) {
 
   const signOut = useCallback(async () => {
     setBusy(true)
+    clearBootCache()
     try {
       await apiFetch('/auth/logout', {})
     } catch { /* ignore */ }
@@ -275,6 +341,7 @@ function ConnectedAccountProvider({ initial, children }) {
       const target = returnTo || window.location.hash || '#/lesson/02/study'
       const res = await apiFetch('/checkout/create', { courseId: 'social-fluency', returnTo: target })
       if (res?.status === 'checkout' && res.url) {
+        clearBootCache()
         window.location.assign(res.url)
         return
       }

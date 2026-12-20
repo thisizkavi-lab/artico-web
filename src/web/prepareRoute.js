@@ -1,8 +1,9 @@
 import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
 import { loadLessonData } from './social-fluency/lib/data'
 import {
-  loadApplication, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
-  loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
+  loadApplication, loadConnect, loadFoundation, loadHome, loadIeltsCourse, loadLibrary,
+  loadOtherHalf, loadProgress, loadSelfAssessment, loadSocialFluency, loadToeicCourse,
+  loadVocabulary,
 } from './screenLoaders'
 
 const screens = {
@@ -10,6 +11,7 @@ const screens = {
   saved: loadLibrary,
   practice: loadLibrary,
   home: loadHome,
+  connect: loadConnect,
   progress: loadProgress,
   'self-assessment': loadSelfAssessment,
   foundation: loadFoundation,
@@ -31,5 +33,9 @@ export function prepareLesson(route) {
 export function prepareFirstScreen(route) {
   const load = screens[route.page]
   if (load) void load().catch(() => {})
+  if (route.page === 'application' && route.id === 'tests') {
+    if (route.exam === 'toeic') void loadToeicCourse().catch(() => {})
+    else if (route.exam) void loadIeltsCourse().catch(() => {})
+  }
   prepareLesson(route)
 }

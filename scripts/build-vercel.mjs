@@ -91,6 +91,8 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/onboarding',
   'audio/segments',
   'audio/tongue-twisters',
+  // TOEIC public Listening Guide (4 exam accents + Part 1-4 demo audio)
+  'audio/toeic/guide',
   // Level Zero free printable A4 handwriting worksheets (58 PDFs + ZIP collection)
   'worksheets',
   // Shared ambient beds (subtle background noise, no speech)

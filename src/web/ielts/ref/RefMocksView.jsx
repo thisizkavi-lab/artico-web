@@ -21,7 +21,7 @@ import {
   useRefPaperResponses,
 } from './RefPaperView.jsx'
 import { RefLineChart } from './RefWritingView.jsx'
-import { SpeakingStudio3D } from './studio/SpeakingStudio3D.jsx'
+import { SpeakingStudio3D } from './studio/LazySpeakingStudio3D.jsx'
 import {
   refGuidedHref,
   refMocksHubHref,

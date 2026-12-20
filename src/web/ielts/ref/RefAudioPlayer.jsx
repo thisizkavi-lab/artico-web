@@ -46,7 +46,10 @@ export function useRefAudioClip(source, interactive = true) {
   const { id, track, script } = useMemo(() => resolveTrackAndScript(source), [source])
   const audio = useMemo(() => {
     if (typeof Audio === 'undefined' || !track?.src) return null
-    return new Audio(track.src)
+    const el = new Audio()
+    el.preload = 'none'
+    el.src = track.src
+    return el
   }, [track?.src])
 
   const [playing, setPlaying] = useState(false)

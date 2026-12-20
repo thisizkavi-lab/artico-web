@@ -4,130 +4,16 @@ import ToeicReviewAudioNotice from './components/ToeicReviewAudioNotice'
 import ToeicIcon from './components/ToeicIcons'
 import ToeicWaveformPlayer, { findAudioTiming } from './components/ToeicWaveformPlayer'
 import ToeicGraphicCard from './components/ToeicGraphicCard'
+import {
+  ETS_PART_DIRECTIONS,
+  EtsDirectionsBox,
+  EtsDocument,
+  EtsQuestionItem,
+  EtsReferenceLine,
+} from './components/ToeicEtsBooklet'
 import { TOEIC_PARTS, toeicHash, toeicPartByNumber } from './toeicNavigation'
 
-export const ORIGINAL_PART_DIRECTIONS = {
-  1: 'For each photograph, listen to four short statements (A-D) played once and choose the one that best describes what you see.',
-  2: 'Listen to a spoken question or statement followed by three responses (A-C). Nothing is printed for this part; mark the best reply on your answer sheet.',
-  3: 'Listen to each workplace conversation once, review any accompanying graphic, and choose the best answer (A-D) for each of the three questions.',
-  4: 'Listen to each short talk once, inspect any accompanying graphic, and choose the best answer (A-D) for each of the three questions.',
-  5: 'Read each incomplete sentence and select the word or phrase (A-D) that best completes it.',
-  6: 'Read each workplace passage and select the word, phrase, or sentence (A-D) that best fits each numbered blank.',
-  7: 'Read the single or linked workplace documents and select the best answer (A-D) for each question.',
-}
-
-function renderMarkText(text, highlights = [], active = false) {
-  if (!active || !highlights.length || typeof text !== 'string') return text
-  const valid = Array.from(new Set(highlights.filter((h) => typeof h === 'string' && h.trim().length >= 2).map((h) => h.trim()))).sort((a, b) => b.length - a.length)
-  if (!valid.length) return text
-  const escaped = valid.map((p) => {
-    const safe = p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    return p.length <= 3 && /^[a-zA-Z0-9]+$/.test(p) ? `\\b${safe}\\b` : safe
-  })
-  const regex = new RegExp(`(${escaped.join('|')})`, 'gi')
-  return text.split(regex).map((chunk, i) =>
-    valid.some((v) => v.toLowerCase() === chunk.toLowerCase()) ? <mark key={i}>{chunk}</mark> : chunk,
-  )
-}
-
-function rowHasClue(row, highlights = [], active = false) {
-  if (!active || !highlights.length || !Array.isArray(row)) return false
-  const text = row.join(' ').toLowerCase()
-  return highlights.some((h) => typeof h === 'string' && h.trim().length >= 2 && text.includes(h.trim().toLowerCase()))
-}
-
-function PaperDocument({ doc, highlights = [], showMarks = false }) {
-  if (!doc) return null
-  const isEmail = doc.genre === 'email' || doc.genre === 'memo' || doc.meta?.length > 0
-  return (
-    <div className={`paperDoc${isEmail ? ' order' : ''}`} lang="en">
-      {doc.meta?.length > 0 && (
-        <div className="from">
-          {doc.meta.map(([k, v]) => (
-            <div key={k}>
-              <b>{k}:</b> {renderMarkText(v, highlights, showMarks)}
-            </div>
-          ))}
-        </div>
-      )}
-      {doc.title && <h3 style={{ fontSize: 16, marginBottom: 6 }}>{doc.title}</h3>}
-      {doc.subtitle && <p className="sm mute" style={{ marginTop: 0 }}>{doc.subtitle}</p>}
-      {doc.genre === 'chat' && Array.isArray(doc.messages) ? (
-        doc.messages.map((m, i) => (
-          <p key={i}>
-            <b>{m.sender} ({m.time}):</b> {renderMarkText(m.text, highlights, showMarks)}
-          </p>
-        ))
-      ) : (
-        <>
-          {doc.paragraphs?.map((para, i) => (
-            <p key={i}>{renderMarkText(para, highlights, showMarks)}</p>
-          ))}
-          {doc.table && (
-            <table>
-              <thead>
-                <tr>
-                  {doc.table.headers.map((h) => <th key={h}>{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {doc.table.rows.map((row, ri) => (
-                  <tr key={ri} className={rowHasClue(row, highlights, showMarks) ? 'markrow' : undefined}>
-                    {row.map((cell, ci) => (
-                      <td key={ci}>{renderMarkText(cell, highlights, showMarks)}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-          {doc.bullets?.map((b, i) => (
-            <p key={i}>· {renderMarkText(b, highlights, showMarks)}</p>
-          ))}
-          {doc.footerNote && <p style={{ fontSize: 13 }}>{renderMarkText(doc.footerNote, highlights, showMarks)}</p>}
-        </>
-      )}
-    </div>
-  )
-}
-
-function Part6PaperDoc({ doc, blanks, showMarks = false }) {
-  if (!doc) return null
-  return (
-    <div className="paperDoc order" lang="en">
-      {doc.meta?.length > 0 && (
-        <div className="from">
-          {doc.meta.map(([k, v]) => (
-            <div key={k}>
-              <b>{k}:</b> {v}
-            </div>
-          ))}
-        </div>
-      )}
-      {doc.title && <h3 style={{ fontSize: 16, marginBottom: 6 }}>{doc.title}</h3>}
-      {doc.paragraphs.map((para, pi) => (
-        <p key={pi}>
-          {para.map((seg, si) => {
-            if (typeof seg === 'string') return seg
-            if (seg.blank) {
-              const b = blanks.find((x) => x.number === seg.blank)
-              if (showMarks && b) {
-                const ans = b.options.find((o) => o.key === b.correctKey)?.text || ''
-                return <mark key={si}>{ans}</mark>
-              }
-              return (
-                <span key={si} className="gap">
-                  -------<small>{seg.blank}.</small>
-                </span>
-              )
-            }
-            return seg.text || ''
-          })}
-        </p>
-      ))}
-    </div>
-  )
-}
+export const ORIGINAL_PART_DIRECTIONS = ETS_PART_DIRECTIONS
 
 function Verdict({ chosen, correctKey, ja }) {
   const gotIt = chosen === correctKey
@@ -295,7 +181,7 @@ export default function ToeicPracticeRunner({
 
       {/* Exact Prototype Mode Bar (.modes) + Set Picker Dropdown (.pick) */}
       <div className="modes">
-        <nav className="tabs" aria-label="Lesson mode">
+        <nav className="tabs" aria-label="Lesson mode" data-mode="practice">
           <a href={studyHref}>
             <ToeicIcon name="book-open" />
             <span>Study</span>
@@ -349,24 +235,22 @@ export default function ToeicPracticeRunner({
       </div>
 
       {!submitted ? (
-        /* Exact Prototype .bookDesk: Left pure-white .booklet + Right sticky .sheet */
-        <div className="bookDesk">
-          <section className={`booklet p${task.part}${task.section === 'reading' ? ' zeroMark' : ''}`} aria-label="Test booklet">
-            <div className="directions" lang="en">
-              <b>PART {task.part}</b>
-              <p>
-                <b>Directions</b> &nbsp;{task.directions || ORIGINAL_PART_DIRECTIONS[task.part]}
-              </p>
-            </div>
+        /* Official ETS Test Booklet (.bookDesk.ets-desk) + OMR Bubble Sheet (.sheet.ets-sheet) */
+        <div className="bookDesk ets-desk">
+          <section className={`booklet ets-booklet p${task.part}${task.section === 'reading' ? ' zeroMark' : ''}`} aria-label="Test booklet">
+            <EtsDirectionsBox
+              part={task.part}
+              directions={task.directions || ORIGINAL_PART_DIRECTIONS[task.part]}
+            />
 
             {task.kind === 'part1' && (
-              <div className="bookColumns">
+              <div className="ets-p1-stack">
                 {task.items.map((it) => (
-                  <div key={it.id} className="item">
-                    <b>{it.number}.</b>
+                  <div key={it.id} className="ets-p1-item">
+                    <b className="ets-p1-num">{it.number}.</b>
                     <div>
-                      <img className="bookPhoto" src={it.photo.src} alt={it.photo.alt} />
-                      {it.photo.credit && <p className="sm mute" style={{ marginTop: 6 }}>{it.photo.credit}</p>}
+                      <img className="ets-p1-photo" src={it.photo.src} alt={it.photo.alt} />
+                      {it.photo.credit && <p className="ets-p1-credit">{it.photo.credit}</p>}
                     </div>
                   </div>
                 ))}
@@ -374,117 +258,107 @@ export default function ToeicPracticeRunner({
             )}
 
             {task.kind === 'part2' && (
-              <div>
-                {task.items.map((it) => (
-                  <div key={it.id} className="spoken" lang="en">
+              <div className="ets-p2-list" lang="en">
+                {task.items.map((it, idx) => (
+                  <div
+                    key={it.id}
+                    className={`ets-p2-row${audioStatus === 'playing' && playingTrackIdx === idx ? ' is-active' : ''}`}
+                  >
                     <b>{it.number}.</b>
-                    <span>Mark your choice on the answer sheet.</span>
+                    <span>Mark your answer on your answer sheet.</span>
                   </div>
                 ))}
               </div>
             )}
 
             {task.kind === 'part34' && (
-              <div>
-                {task.graphic && (
-                  <div style={{ marginBottom: 18 }}>
-                    <ToeicGraphicCard graphic={task.graphic} showBridge={false} language={language} />
+              task.graphic ? (
+                <div className="ets-p34-with-graphic">
+                  <ToeicGraphicCard graphic={task.graphic} showBridge={false} language={language} />
+                  <div className="ets-q-stack">
+                    {task.questions.map((q) => (
+                      <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                    ))}
+                    <div className="ets-set-rule" aria-hidden="true" />
                   </div>
-                )}
-                <div className={`bookColumns p${task.part}`}>
-                  {task.questions.map((q) => (
-                    <div key={q.number} className="item" lang="en">
-                      <b>{q.number}.</b>
-                      <div>
-                        <div>{q.prompt}</div>
-                        {q.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
                 </div>
-              </div>
+              ) : (
+                <div className="ets-q-stack">
+                  {task.questions.map((q) => (
+                    <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                  ))}
+                  <div className="ets-set-rule" aria-hidden="true" />
+                </div>
+              )
             )}
 
             {task.kind === 'part5' && (
-              <div className="bookColumns p5">
+              <div className="ets-q-grid-2">
                 {task.items.map((it) => (
-                  <div key={it.id} className="item" lang="en">
-                    <b>{it.number}.</b>
-                    <div>
-                      <div>{it.sentence}</div>
-                      {it.options.map((o) => (
-                        <div key={o.key} className="printOption">
-                          <span>({o.key})</span>
-                          <span>{o.text}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+                  <EtsQuestionItem
+                    key={it.id}
+                    number={it.number}
+                    sentence={it.sentence}
+                    options={it.options}
+                  />
                 ))}
               </div>
             )}
 
             {task.kind === 'part6' && (
               <div>
-                <p className="ref" lang="en">
-                  <b>Questions {task.blanks[0]?.number}-{task.blanks[task.blanks.length - 1]?.number}</b> refer to the following document.
-                </p>
-                <Part6PaperDoc doc={task.doc} blanks={task.blanks} showMarks={false} />
-                <div className="bookColumns p6">
+                <EtsReferenceLine
+                  range={[task.blanks[0]?.number, task.blanks[task.blanks.length - 1]?.number]}
+                  docs={[task.doc]}
+                />
+                <EtsDocument doc={task.doc} isPart6={true} blanks={task.blanks} showMarks={false} />
+                <div className="ets-q-grid-2">
                   {task.blanks.map((b) => (
-                    <div key={b.number} className="item" lang="en">
-                      <b>{b.number}.</b>
-                      <div>
-                        {b.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                    <EtsQuestionItem key={b.number} number={b.number} options={b.options} />
                   ))}
                 </div>
               </div>
             )}
 
             {task.kind === 'part7' && (
-              <div className="spread">
+              task.docs.length === 1 ? (
+                <div className="ets-p7-single">
+                  <EtsReferenceLine
+                    range={[task.questions[0]?.number, task.questions[task.questions.length - 1]?.number]}
+                    docs={task.docs}
+                  />
+                  <EtsDocument doc={task.docs[0]} />
+                  <div className="ets-q-grid-2">
+                    {task.questions.map((q) => (
+                      <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                    ))}
+                  </div>
+                </div>
+              ) : (
                 <div>
-                  <p className="ref" lang="en">
-                    <b>Questions {task.questions[0]?.number}-{task.questions[task.questions.length - 1]?.number}</b> refer to the following {task.docs.length > 1 ? 'documents' : 'document'}.
-                  </p>
-                  {task.docs.map((doc) => (
-                    <PaperDocument key={doc.id} doc={doc} />
-                  ))}
-                </div>
-                <div className="bookColumns p7">
-                  {task.questions.map((q) => (
-                    <div key={q.number} className="item" lang="en">
-                      <b>{q.number}.</b>
-                      <div>
-                        <div>{q.prompt}</div>
-                        {q.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
+                  <EtsReferenceLine
+                    range={[task.questions[0]?.number, task.questions[task.questions.length - 1]?.number]}
+                    docs={task.docs}
+                  />
+                  <div className="ets-p7-spread">
+                    <div>
+                      {task.docs.map((doc) => (
+                        <EtsDocument key={doc.id} doc={doc} />
+                      ))}
                     </div>
-                  ))}
+                    <div className="ets-q-stack">
+                      {task.questions.map((q) => (
+                        <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                      ))}
+                    </div>
+                  </div>
                 </div>
-              </div>
+              )
             )}
           </section>
 
-          {/* Right Sticky Circular-Oval Answer Sheet (.sheet) */}
-          <section className="sheet" aria-label="Answer sheet">
+          {/* Right Sticky Optical-Scan Answer Sheet (.sheet.ets-sheet) */}
+          <section className="sheet ets-sheet" aria-label="Answer sheet">
             {audioHeld && <ToeicReviewAudioNotice language={language} />}
             {!audioHeld && audioClips.length > 0 && (
               <div className="lockPlay">
@@ -517,21 +391,24 @@ export default function ToeicPracticeRunner({
               </div>
             )}
 
-            <div className="sheetTitle">
-              <h3>{ja ? '解答用紙' : 'Answer sheet'}</h3>
-              <span className="sm mute">
+            <div className="ets-sheet-head">
+              <h3>{ja ? '解答用紙' : 'Answer Sheet'}</h3>
+              <span>
                 {answeredCount} / {items.length}
               </span>
             </div>
 
             <div className="bubblesheet">
+              <div className="ets-sheet-part">PART {task.part}</div>
               {items.map((it, idx) => {
                 const key = it.id ?? it.number ?? idx + 1
                 const num = it.number ?? idx + 1
                 const letters = task.part === 2 ? ['A', 'B', 'C'] : ['A', 'B', 'C', 'D']
                 return (
                   <div key={key} className="sheetRow" role="group" aria-label={`Question ${num}`}>
-                    <b>{num}</b>
+                    <button type="button" className="sheetRowNum" disabled>
+                      {num}
+                    </button>
                     {letters.map((l) => (
                       <button
                         key={l}
@@ -584,7 +461,7 @@ export default function ToeicPracticeRunner({
                 <ToeicIcon name="chevron-down" />
               </summary>
               <div>
-                <Part6PaperDoc doc={task.doc} blanks={task.blanks} showMarks={true} />
+                <EtsDocument doc={task.doc} isPart6={true} blanks={task.blanks} showMarks={true} />
               </div>
             </details>
           )}
@@ -597,7 +474,7 @@ export default function ToeicPracticeRunner({
               </summary>
               <div>
                 {task.docs.map((doc) => (
-                  <PaperDocument key={doc.id} doc={doc} highlights={allHighlights} showMarks={true} />
+                  <EtsDocument key={doc.id} doc={doc} highlights={allHighlights} showMarks={true} />
                 ))}
               </div>
             </details>

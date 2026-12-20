@@ -52,7 +52,7 @@ export const REF_ORIENTATION = {
 }
 
 // Tuple format for each entry in REF_PART_INTROS:
-// [label, heading, prompt, quote, answer, explanation, audioRange, { rule, trap, group? }]
+// [label, prompt, quote, answer, explanation, audioRange, { marks, group? }]
 export const REF_PART_INTROS = {
   "listening": [
     [
@@ -60,68 +60,76 @@ export const REF_PART_INTROS = {
       [
         [
           "Form completion",
-          "Predict what goes in the gap",
-          "Class day   _____   (ONE WORD ONLY)",
+          "Class day _____ (ONE WORD ONLY)",
           "“Tuesday would be great. Oh, actually, I’ve got a late shift that day. Could we make it Thursday instead?”",
           "Thursday",
-          "“Actually” cancels the first choice, and “instead” confirms Thursday as the final booking.",
+          "“Actually” cancels the first choice. Wait through pivot words before writing.",
           ["booking", 3, 5],
           {
-            rule: "Read the form label and word limit before listening so you know the exact type of detail to catch.",
-            trap: "Writing the first plausible answer you hear. Wait through pivots like “actually”, “sorry” or “instead”."
+            marks: [
+              ["Tuesday", "rejected"],
+              ["actually", "cue"],
+              ["Thursday", "answer"],
+              ["instead", "cue"]
+            ]
           }
         ],
         [
           "Table completion",
-          "Match both row and column",
-          "Standard bike · Deposit   £_____   (A NUMBER ONLY)",
+          "Standard bike · Deposit £_____ (A NUMBER ONLY)",
           "“We normally ask for fifty pounds, but for a standard bike it’s just thirty.”",
           "30",
-          "£50 is the normal deposit, while “for a standard bike” narrows the row to 30. The £ sign is already printed.",
+          "Anchor on the row name first. £50 is the default; the £ sign is already printed.",
           ["bikes", 4, 6],
           {
-            rule: "Scan the column headers first. Answers move left to right across each row before stepping down.",
-            trap: "Catching the right column (deposit) for the wrong row (electric or standard). Anchor on the row name first."
+            marks: [
+              ["fifty pounds", "rejected"],
+              ["for a standard bike", "cue"],
+              ["thirty", "answer"]
+            ]
           }
         ],
         [
           "Short-answer questions",
-          "Catch the exact noun asked for",
-          "Where should the callers collect their bikes?   _____   (NO MORE THAN TWO WORDS)",
+          "Where should the callers collect their bikes? (NO MORE THAN TWO WORDS)",
           "“Our office is at the station, but the bikes are kept in the garage opposite. Pick them up there.”",
           "the garage",
-          "“Pick them up” paraphrases “collect”. The station is the office location, not where the bikes are kept.",
+          "“Pick them up” paraphrases “collect”. The station is the office, not the pickup spot.",
           ["bikes", 7, 8],
           {
-            rule: "Underline the question word (Where, What, Who) and listen for everyday synonyms of the verb.",
-            trap: "Writing a nearby place or item mentioned first. Check which noun directly answers the question."
+            marks: [
+              ["the station", "rejected"],
+              ["the garage", "answer"],
+              ["Pick them up", "cue"]
+            ]
           }
         ],
         [
           "Multiple choice",
-          "Listen for paraphrased meaning",
           "Why did the caller change his class day?",
           "“Oh, actually, I’ve got a late shift that day.”",
           "He has to work late.",
-          "The prompt rarely repeats the recording word for word. “A late shift” translates directly to working late.",
+          "Options paraphrase the recording. Match core meaning rather than identical words.",
           ["booking", 4, 4],
           {
-            rule: "Focus on the core meaning of each choice rather than waiting for identical phrasing from the audio.",
-            trap: "Choosing an option only because you heard one matching word inside a sentence that meant something else."
+            marks: [
+              ["actually", "cue"],
+              ["a late shift", "answer"]
+            ]
           }
         ],
         [
           "Spelling and numbers",
-          "Track every letter as it is spoken",
-          "Surname   _____",
+          "Surname _____",
           "“It’s Hayes. H A Y E S.”",
           "Hayes",
-          "Count all five letters as they come. The E between Y and S is easy to drop when spelling from memory.",
+          "Track every spoken letter as it comes. One dropped letter (like the E) costs the mark.",
           ["booking", 7, 12],
           {
             group: "skill",
-            rule: "Spelled names, postcodes and numbers carry zero tolerance for a single missing or swapped letter.",
-            trap: "Guessing familiar spellings (“Hays”) or mixing stressed “-teen” endings (15) with crisp “-ty” endings (50)."
+            marks: [
+              ["H A Y E S", "answer"]
+            ]
           }
         ]
       ]
@@ -131,55 +139,64 @@ export const REF_PART_INTROS = {
       [
         [
           "Plan and map labelling",
-          "Start at the anchor landmark",
           "Which building is the studio?",
           "“We’re just inside the south gate. Walk straight ahead to the fountain. Turn right and go past the café. The first building after the café is the studio.”",
           "First building past the café",
-          "Trace each landmark in order: south gate, fountain, right past the café, then stop at the first building.",
+          "Anchor on the starting point before audio begins, then trace each turn without stopping early.",
           ["map", 0, 3],
           {
-            rule: "Find the starting point, compass and printed landmarks before the recording starts, then trace the route live.",
-            trap: "Stopping at the landmark mentioned as a reference point (“past the café”) or a warning (“reach the lake, gone too far”)."
+            marks: [
+              ["south gate", "cue"],
+              ["Turn right", "cue"],
+              ["first building after the café", "answer"]
+            ]
           }
         ],
         [
           "Matching",
-          "Pair numbered items with a lettered list",
           "Tall bird sculpture → Choose a feature (A-D)",
           "“Take the tall bird beside the entrance. From a distance you might think it’s wood. Look closely, though, and you’ll see that it’s made entirely of metal from an old railway bridge.”",
           "Made from recycled materials",
-          "“Wood” is a decoy. “Look closely, though” pivots to reused bridge metal, paraphrasing recycled materials.",
+          "“You might think” signals a decoy. Wait for the reversal to catch the paraphrased feature.",
           ["set2", 4, 5],
           {
-            rule: "Numbered items follow the recording in order, while the lettered feature box is mixed and paraphrased.",
-            trap: "Locking in an option after phrases like “you might think” or “it looks like”, which signal an upcoming reversal."
+            marks: [
+              ["wood", "rejected"],
+              ["Look closely, though", "cue"],
+              ["metal from an old railway bridge", "answer"]
+            ]
           }
         ],
         [
           "Multiple choice (Choose two)",
-          "Verify every detail in both choices",
           "Which TWO statements match today’s garden visit?",
           "“It’s usually at two, but we’ve got a school party then, so today it’s been moved to three… You’ll find our resident sculptor working outside until lunchtime. She’s happy to answer questions but please ask before taking any photographs.”",
-          "The talk starts at 3 pm · A sculptor is working outside",
-          "Today’s moved time (3 pm) replaces the usual time (2 pm), and asking before photos rules out unrestricted photography.",
+          "Talk at 3 pm · Sculptor outside",
+          "Today’s moved time replaces the usual schedule, and the photo rule eliminates free photography.",
           ["set2", 7, 8],
           {
-            rule: "Read all five options before listening and cross out choices actively as the speaker rules them out.",
-            trap: "Picking a usual schedule time instead of today’s exception, or missing one flipped condition inside an otherwise true option."
+            marks: [
+              ["usually at two", "rejected"],
+              ["today it’s been moved to three", "answer"],
+              ["sculptor working outside", "answer"],
+              ["please ask before taking any photographs", "cue"]
+            ]
           }
         ],
         [
           "Wrong-direction distractors",
-          "Wait for the speaker to commit",
           "Which direction does the tour take from the fountain?",
           "“The path on your right leads to the lake, but we’re going the other way. Take the path to your left. The first building you pass is the gallery.”",
           "Left, towards the gallery",
-          "The speaker names the right-hand path only to rule it out before turning left.",
+          "Speakers often name an alternative path only to rule it out. Wait for them to commit.",
           ["trail", 0, 2],
           {
             group: "skill",
-            rule: "In tours and briefings, speakers frequently describe an alternative route or rule before giving the real one.",
-            trap: "Moving your cursor the instant you hear “right” or “lake” without waiting for “but we’re going the other way”."
+            marks: [
+              ["on your right", "rejected"],
+              ["going the other way", "cue"],
+              ["to your left", "answer"]
+            ]
           }
         ]
       ]
@@ -189,41 +206,47 @@ export const REF_PART_INTROS = {
       [
         [
           "Multiple choice (Single answer)",
-          "Follow the reply, not just the worry",
           "What does the tutor want the students to focus on when measuring noise?",
           "“I was a bit worried about the cost of hiring equipment.” “It’s not the cost. Apparently the college has meters we can borrow. She wants us to measure at exactly the same distance from the main path in each park.”",
-          "Measuring at a consistent distance from the path",
-          "Daniel raises cost as a personal concern; Priya rules it out directly and states the tutor’s actual requirement.",
+          "Consistent distance from the path",
+          "One student raises a personal worry; wait for the reply that states the agreed requirement.",
           ["set3", 6, 7],
           {
-            rule: "Expect all three options (A, B, C) to be touched on. Only one reflects the final agreed reason or stance.",
-            trap: "Picking the first concern mentioned without waiting to hear how the second speaker responds to it."
+            marks: [
+              ["the cost of hiring equipment", "rejected"],
+              ["It’s not the cost", "cue"],
+              ["exactly the same distance from the main path", "answer"]
+            ]
           }
         ],
         [
           "Matching speakers",
-          "Track who agrees to do each job",
           "Who will print paper copies of the survey?",
           "“I’d put a link in the student newsletter.” “Too late for this week’s edition. Let’s ask people after the lecture instead.” “Good idea. I’ll print a few copies.”",
           "Ben",
-          "Maya proposes asking after the lecture, and Ben accepts the action directly with “I’ll print a few copies.”",
+          "Listen for commitment verbs (“I’ll…”) rather than assigning the job to who had the idea.",
           ["survey", 3, 5],
           {
-            rule: "Tune in to each speaker’s voice at the start and listen for commitment verbs (“I’ll handle…”, “Let’s both…”).",
-            trap: "Assigning a task to the speaker who suggested the idea rather than the speaker who volunteers to carry it out."
+            marks: [
+              ["student newsletter", "rejected"],
+              ["Too late", "cue"],
+              ["I’ll print a few copies", "answer"]
+            ]
           }
         ],
         [
           "Flow-chart completion",
-          "Wait for the final agreed order",
-          "Step 1: Open the presentation with a _____   (ONE WORD ONLY)",
-          "“I thought we could start our presentation with the survey results.” “We could, but wouldn’t a photo make people curious?” “You’re right. Let’s open with a picture, then explain how we collected the data.” “Fine. We can save the results for the last slide.”",
+          "Step 1: Open the presentation with a _____ (ONE WORD ONLY)",
+          "“I thought we could start our presentation with the survey results.” “We could, but wouldn’t a photo make people curious?” “You’re right. Let’s open with a picture, then explain how we collected the data.”",
           "picture",
-          "Survey results are proposed first, then moved to the final slide once both students agree to open with a picture.",
+          "Draft ideas often get reordered mid-turn. Wait until both speakers agree on step one.",
           ["design", 0, 3],
           {
-            rule: "Read the arrows and stage verbs before listening, and listen for sequence words like “open with”, “then” and “last”.",
-            trap: "Filling the first box with a draft idea that the speakers immediately reorder in the next turn."
+            marks: [
+              ["survey results", "rejected"],
+              ["Let’s open with", "cue"],
+              ["picture", "answer"]
+            ]
           }
         ]
       ]
@@ -233,42 +256,47 @@ export const REF_PART_INTROS = {
       [
         [
           "Note completion",
-          "Predict the grammar of each gap",
-          "Method 1: Leaves block sunlight by casting _____   (ONE WORD ONLY)",
+          "Method 1: Leaves block sunlight by casting _____ (ONE WORD ONLY)",
           "“Let’s look at two ways in which trees cool our cities. The first is straightforward. Leaves cast shade, so less sunlight reaches the pavement.”",
           "shade",
-          "“The first” marks bullet one, and the verb “casting” points straight to the uncountable noun “shade”.",
+          "Predict the word type before listening; “casting” points straight to the noun “shade”.",
           ["trees", 0, 1],
           {
-            rule: "Use the pre-listening time to read all ten bullets and predict singular nouns, plural nouns or adjectives.",
-            trap: "Dropping a required plural “-s” or freezing on one missed gap instead of jumping ahead to the next bold heading."
+            marks: [
+              ["The first", "cue"],
+              ["cast", "cue"],
+              ["shade", "answer"]
+            ]
           }
         ],
         [
           "Sentence and summary completion",
-          "Bridge the paraphrase before the blank",
-          "By holding rainwater in soil, green roofs lower the chance of _____   (ONE WORD ONLY)",
+          "Holding rainwater in soil lowers the chance of _____ (ONE WORD ONLY)",
           "“During heavy rain, the soil holds water that would otherwise flow straight into the drains. In other words, green roofs can reduce the risk of flooding.”",
           "flooding",
-          "“Lower the chance of” paraphrases “reduce the risk of”, leading directly to the verbatim word “flooding”.",
+          "Words before the gap are paraphrased (“reduce the risk of”), while the answer is spoken verbatim.",
           ["roofs", 1, 2],
           {
-            rule: "Expect heavy paraphrasing before the blank, while the missing word itself is spoken verbatim in the lecture.",
-            trap: "Waiting to hear the exact printed phrase (“lower the chance”) and missing the answer when it is paraphrased."
+            marks: [
+              ["reduce the risk of", "cue"],
+              ["flooding", "answer"]
+            ]
           }
         ],
         [
           "Following lecture signposts",
-          "Track transitions to stay aligned",
           "Process where evaporating water absorbs heat: _____",
           "“The second is less obvious. Water moves from the roots to the leaves. As that water evaporates, it absorbs heat from the surrounding air. This process is known as transpiration.”",
           "transpiration",
-          "Signposts like “The second” and “known as” show you when a new point opens and when a key term arrives.",
+          "Use structural signposts like “The second” and “known as” to stay locked onto the notes.",
           ["trees", 2, 4],
           {
             group: "skill",
-            rule: "Listen for structural markers (“The first…”, “Turning now to…”, “This process is known as…”) to lock onto the notes.",
-            trap: "Trying to catch every technical word in the lecture instead of tracking the headings that announce each question."
+            marks: [
+              ["The second", "cue"],
+              ["known as", "cue"],
+              ["transpiration", "answer"]
+            ]
           }
         ]
       ]
@@ -280,41 +308,45 @@ export const REF_PART_INTROS = {
       [
         [
           "True, False, Not Given",
-          "Test the entire claim",
           "Statement: All insect visits took place soon after sunset.",
           "“Most of the visits took place in the first two hours after sunset, although a few insects remained active until dawn.”",
           "False",
-          "“Most” plus activity until dawn directly contradicts “all”. If a detail is simply absent from the text, choose Not Given.",
+          "“Most” plus activity until dawn contradicts “all”. If detail is absent, choose Not Given.",
           null,
           {
-            rule: "TRUE matches the meaning, FALSE directly contradicts the text, and NOT GIVEN lacks evidence either way.",
-            trap: "Missing extreme qualifiers (“all”, “only”, “never”) or picking FALSE using real-world knowledge instead of the text."
+            marks: [
+              ["Most", "cue"],
+              ["a few insects remained active until dawn", "answer"]
+            ]
           }
         ],
         [
           "Note and table completion",
-          "Copy exact words within the limit",
-          "Burlap bags anchor seeds against strong winter _____   (ONE WORD ONLY)",
+          "Burlap bags anchor seeds against strong winter _____ (ONE WORD ONLY)",
           "“Volunteers pack seed pods into biodegradable burlap pouches so that strong winter currents do not sweep them away.”",
           "currents",
-          "“Anchor seeds against” maps to “do not sweep them away”, leaving the exact plural noun “currents” for the gap.",
+          "Copy the exact verbatim word without repeating words already printed before the blank.",
           null,
           {
-            rule: "Copy words verbatim from the passage without changing spelling or plural endings, and obey every word limit.",
-            trap: "Repeating a word already printed before the gap (“winter currents”) and breaking a ONE WORD ONLY limit."
+            marks: [
+              ["strong winter", "cue"],
+              ["currents", "answer"],
+              ["do not sweep them away", "cue"]
+            ]
           }
         ],
         [
           "Short-answer questions",
-          "Match the exact noun asked for",
-          "What fabric is used to make the seed pouches?   (NO MORE THAN TWO WORDS)",
+          "What fabric is used to make the seed pouches? (NO MORE THAN TWO WORDS)",
           "“Volunteers pack seed pods into biodegradable burlap pouches made by local community groups.”",
           "burlap",
-          "“Biodegradable” describes a property; “burlap” directly answers “What fabric”.",
+          "“Biodegradable” is a property; match the exact noun that answers “What fabric”.",
           null,
           {
-            rule: "Scan for concrete nouns or dates from the question first, then verify your answer matches the WH-question word.",
-            trap: "Copying an adjacent adjective instead of the core noun that satisfies “What material” or “Which group”."
+            marks: [
+              ["biodegradable", "rejected"],
+              ["burlap", "answer"]
+            ]
           }
         ]
       ]
@@ -324,41 +356,44 @@ export const REF_PART_INTROS = {
       [
         [
           "Matching headings",
-          "Summarise the whole paragraph first",
           "Choose a heading for the paragraph below.",
           "“First, the team lowered a sensor into the ice. They then used the echoes to calculate its depth.”",
           "A method for measuring ice",
-          "The sensor is only one tool; both sentences work together to describe a measurement technique.",
+          "Sum up the whole paragraph’s job before checking headings; avoid matching one single word.",
           null,
           {
-            rule: "Read the paragraph first and sum up its main job in five words before checking the heading list. Unused headings are normal.",
-            trap: "Grabbing a heading just because it repeats one striking word from a single example inside the paragraph."
+            marks: [
+              ["lowered a sensor", "cue"],
+              ["used the echoes to calculate its depth", "answer"]
+            ]
           }
         ],
         [
           "Matching information",
-          "Locate one specific detail out of order",
           "Which paragraph explains how ice depth was measured?",
           "“A sensor under the ice recorded the echoes used to calculate depth.”",
-          "The paragraph describing the sensor",
-          "Unlike Matching headings, one single sentence inside a paragraph is enough to match an information prompt.",
+          "Paragraph with the sensor detail",
+          "Questions come out of order, and a single sentence is enough to match a detail prompt.",
           null,
           {
-            rule: "Questions are NOT in passage order. Finish in-order questions on the passage first so you already know what each paragraph covers.",
-            trap: "Skipping the right paragraph because the required detail appears in just one line rather than as the main theme."
+            marks: [
+              ["recorded the echoes used to calculate depth", "answer"]
+            ]
           }
         ],
         [
-          "Sentence completion and diagram labelling",
-          "Check both meaning and grammar",
-          "Rubber _____ beneath the floor absorb track vibration.   (ONE WORD ONLY)",
+          "Sentence completion & diagrams",
+          "Rubber _____ beneath the floor absorb track vibration. (ONE WORD ONLY)",
           "“Beneath the carriage floor, thick rubber mounts isolate the cabin from metallic track vibration.”",
           "mounts",
-          "“Isolate from” paraphrases “absorb”, and the plural verb “absorb” confirms you must copy the plural “mounts”.",
+          "Check grammar around the blank: the plural verb “absorb” requires keeping the plural “-s”.",
           null,
           {
-            rule: "Read the words immediately before and after the gap (or diagram labels) to confirm grammar and singular/plural form.",
-            trap: "Dropping a plural “-s” or choosing a word that matches the topic but breaks the sentence’s grammar."
+            marks: [
+              ["rubber", "cue"],
+              ["mounts", "answer"],
+              ["isolate the cabin from", "cue"]
+            ]
           }
         ]
       ]
@@ -368,54 +403,59 @@ export const REF_PART_INTROS = {
       [
         [
           "Yes, No, Not Given",
-          "Separate the writer’s view from others",
           "Statement: The writer thinks a park should be finished before it opens.",
           "“Some planners want a finished design. I would leave space for residents to shape it.”",
           "No",
-          "The first sentence belongs to “some planners”. “I would” reveals the writer’s own opposing position.",
+          "Separate cited opinions (“some planners”) from the writer’s own stance (“I would”).",
           null,
           {
-            rule: "Judge each statement strictly against the WRITER’S opinion, and write YES / NO / NOT GIVEN rather than True/False.",
-            trap: "Treating a quoted critic or “some argue…” view as the author’s stance before reading the turn after “however” or “while”."
+            marks: [
+              ["Some planners want a finished design", "rejected"],
+              ["I would", "cue"],
+              ["leave space for residents to shape it", "answer"]
+            ]
           }
         ],
         [
           "Multiple choice",
-          "Answer in your own words before reading A-D",
           "Why do reviewers hesitate to critique a highly polished prototype?",
           "“When a model looks final, colleagues treat it as a closed decision rather than an open question, offering polite praise instead of structural suggestions.”",
-          "They assume decisions have already been finalised.",
-          "“Closed decision” directly paraphrases “already finalised”, ruling out distractors that invent unrelated causes.",
+          "They assume decisions are finalised.",
+          "Answer in your own words from the text first, then rule out plausible outside guesses.",
           null,
           {
-            rule: "Find the relevant paragraph, state the answer plainly yourself, then eliminate the three wrong options with evidence.",
-            trap: "Picking an option that sounds sensible in real life even though the passage never states it."
+            marks: [
+              ["looks final", "cue"],
+              ["a closed decision", "answer"]
+            ]
           }
         ],
         [
-          "Matching features and sentence endings",
-          "Verify both grammar and meaning",
+          "Matching features & endings",
           "Teams that test rough paper models early…",
           "“Dr Sato observed that groups sketching on index cards caught navigation bottlenecks weeks before engineering began.”",
-          "…spot layout flaws before writing code.",
-          "“Caught navigation bottlenecks weeks before engineering began” matches both the grammar and meaning of the ending.",
+          "…spot layout flaws before coding.",
+          "Verify both grammatical fit and exact meaning against the named evidence in the text.",
           null,
           {
-            rule: "For researchers or time periods, scan and circle every mention first. For sentence endings, test grammar before verifying meaning.",
-            trap: "Choosing a sentence ending solely because it reads smoothly in English without proving it against the text."
+            marks: [
+              ["sketching on index cards", "cue"],
+              ["caught navigation bottlenecks weeks before engineering began", "answer"]
+            ]
           }
         ],
         [
           "Summary completion (Word bank)",
-          "Use part of speech plus synonym matching",
-          "Unfinished drafts reduce reviewer _____ and encourage practical fixes.   (Choose A-D)",
+          "Unfinished drafts reduce reviewer _____ and encourage fixes. (Choose A-D)",
           "“Leaving rough edges visible removes the reluctance to speak up that polished slides often create.”",
           "A · hesitation",
-          "The gap needs a singular noun after “reviewer”, and “hesitation” is a direct synonym of “reluctance”.",
+          "Match part of speech first (singular noun), then map the text word to its box synonym.",
           null,
           {
-            rule: "Narrow the word bank by part of speech first, then match the idea from the text to its closest synonym in the box.",
-            trap: "Picking an exact word from the text that sits in the box as a decoy instead of the synonym that fits the summary."
+            marks: [
+              ["removes the", "cue"],
+              ["reluctance", "answer"]
+            ]
           }
         ]
       ]
@@ -427,41 +467,44 @@ export const REF_PART_INTROS = {
       [
         [
           "Matching details",
-          "Scan for the exact condition",
           "Where can a visitor borrow equipment?",
           "A · Bring your own tools.   B · Tools are available to borrow at reception.",
           "Notice B",
-          "Both notices mention tools, but the verb “available to borrow” matches the question directly.",
+          "Both notices repeat “tools”; check the verb and condition before locking in a letter.",
           null,
           {
-            rule: "Scan titles and bold labels across short texts first so you only read the matching notice in detail.",
-            trap: "Stopping at the first notice that repeats a noun (“tools”) without checking the verb or restriction around it."
+            marks: [
+              ["Bring your own tools", "rejected"],
+              ["available to borrow", "answer"],
+              ["at reception", "cue"]
+            ]
           }
         ],
         [
           "True, False, Not Given",
-          "Separate exceptions from general rules",
           "Statement: Visitors must pay a deposit to borrow tools.",
           "“Tools are available to borrow at reception.”",
           "Not Given",
-          "The notice confirms borrowing is available, yet says nothing either way about paying a deposit.",
+          "The notice confirms borrowing is possible but says nothing either way about a deposit.",
           null,
           {
-            rule: "Check every qualifier (“only on weekdays”, “free for members”, “guide dogs only”) strictly against what is printed.",
-            trap: "Assuming a rule applies to everyone when the notice grants an exception only to one group."
+            marks: [
+              ["available to borrow at reception", "cue"]
+            ]
           }
         ],
         [
           "Short-answer questions",
-          "Lift exact everyday facts cleanly",
-          "By what time must borrowed bicycles be returned?   (A NUMBER AND/OR ONE WORD)",
+          "By what time must borrowed bicycles be returned? (A NUMBER AND/OR ONE WORD)",
           "“Bicycles must be returned to the workshop by 5 pm on the last day of your loan.”",
           "5 pm",
-          "Scan straight for the time figure attached to “returned” and copy it cleanly within the limit.",
+          "Use numbers and times as anchors, and verify the label matches “returned” not opening hours.",
           null,
           {
-            rule: "Use proper nouns, numbers and times as visual anchors to jump directly to the answer line.",
-            trap: "Copying the wrong number when a notice lists both opening hours, loan length and return deadlines."
+            marks: [
+              ["returned", "cue"],
+              ["5 pm", "answer"]
+            ]
           }
         ]
       ]
@@ -471,41 +514,45 @@ export const REF_PART_INTROS = {
       [
         [
           "Note and flow-chart completion",
-          "Match the exact workplace noun",
-          "Collect a _____ before your shift.   (ONE WORD ONLY)",
+          "Collect a _____ before your shift. (ONE WORD ONLY)",
           "“All staff must pick up a badge before starting work.”",
           "badge",
           "“Pick up” paraphrases “collect”, and the article “a” is already printed before the blank.",
           null,
           {
-            rule: "Read procedures as a sequence and check the words next to the gap so you copy the exact verbatim form.",
-            trap: "Copying a forbidden option (“do not leave it in the locker”) instead of the required action."
+            marks: [
+              ["pick up", "cue"],
+              ["badge", "answer"]
+            ]
           }
         ],
         [
           "Matching headings",
-          "Identify the purpose of each policy block",
           "Choose a heading for the induction paragraph below.",
           "“If a headset stops working, hand it straight to the shift supervisor so a replacement can be logged before the next shift.”",
           "Reporting faulty equipment",
-          "The whole paragraph explains the procedure for damaged gear rather than general shift schedules.",
+          "Identify the workplace problem the whole block solves, not one repeated word like “shift”.",
           null,
           {
-            rule: "Ask what practical workplace problem the whole section answers before matching it to the heading list.",
-            trap: "Choosing a heading triggered by one familiar workplace word (“shift”) instead of the paragraph’s real purpose."
+            marks: [
+              ["stops working", "cue"],
+              ["hand it straight to the shift supervisor so a replacement can be logged", "answer"]
+            ]
           }
         ],
         [
           "Short-answer questions",
-          "Track who is responsible",
-          "Who approves staff requests?   (NO MORE THAN TWO WORDS)",
+          "Who approves staff requests? (NO MORE THAN TWO WORDS)",
           "“Send requests to the assistant for approval by the manager.”",
           "the manager",
-          "The assistant only receives the form; “for approval by the manager” names the decision-maker.",
+          "Connect each job title to its exact verb; the assistant only receives the form.",
           null,
           {
-            rule: "Workplace texts often mention several job titles in one sentence. Connect each role to its exact verb.",
-            trap: "Writing the first job title you see (“the assistant”) instead of the person who performs the action asked."
+            marks: [
+              ["the assistant", "rejected"],
+              ["for approval by", "cue"],
+              ["the manager", "answer"]
+            ]
           }
         ]
       ]
@@ -515,41 +562,45 @@ export const REF_PART_INTROS = {
       [
         [
           "Yes, No, Not Given",
-          "Separate expectation from reality",
           "Statement: The writer found the night market noisy and competitive.",
           "“I expected noise and rivalry for corner pitches, yet what genuinely caught me off guard was the quiet cooperation between adjacent stalls.”",
           "No",
-          "Noise and rivalry were only what the writer expected beforehand; the actual experience was quiet cooperation.",
+          "Track contrast words like “yet” to separate expectations from what actually happened.",
           null,
           {
-            rule: "Track contrast signals (“yet”, “however”, “in fact”) to separate what the author expected from what actually happened.",
-            trap: "Matching keywords in the first clause (“noise and rivalry”) while missing the reversal right after “yet”."
+            marks: [
+              ["I expected noise and rivalry", "rejected"],
+              ["yet", "cue"],
+              ["quiet cooperation", "answer"]
+            ]
           }
         ],
         [
           "Multiple choice",
-          "Eliminate exaggerated distractors",
           "What surprised the writer most about the market?",
           "“What genuinely caught me off guard was the quiet cooperation as adjacent stalls shared power cables and stools without a word of dispute.”",
-          "How smoothly stallholders shared space and equipment",
-          "“Caught me off guard” paraphrases “surprised”, pointing directly to quiet cooperation.",
+          "How smoothly stalls shared equipment",
+          "“Caught me off guard” paraphrases “surprised”; eliminate options that invent outside details.",
           null,
           {
-            rule: "Locate the exact paragraph, summarise the answer in plain words and cross off options that exaggerate or invent details.",
-            trap: "Picking a distractor that mentions a real market detail from elsewhere in the article instead of answering the question."
+            marks: [
+              ["caught me off guard", "cue"],
+              ["quiet cooperation as adjacent stalls shared power cables and stools", "answer"]
+            ]
           }
         ],
         [
           "Summary completion",
-          "Use the summary title to jump straight to the right paragraphs",
-          "Adjacent stalls shared power cables without any _____ .   (ONE WORD ONLY)",
+          "Adjacent stalls shared power cables without any _____. (ONE WORD ONLY)",
           "“…shared power cables and stools without a word of dispute.”",
           "dispute",
-          "“Without any” leads straight to the singular noun “dispute” from the matching sentence.",
+          "Anchor on the first concrete noun to find the one or two paragraphs the summary condenses.",
           null,
           {
-            rule: "Most summaries cover only one or two consecutive paragraphs of the long text. Anchor on the first concrete noun.",
-            trap: "Scanning the whole article randomly instead of locking onto the exact paragraph first."
+            marks: [
+              ["without a word of", "cue"],
+              ["dispute", "answer"]
+            ]
           }
         ]
       ]
@@ -561,41 +612,46 @@ export const REF_PART_INTROS = {
       [
         [
           "Charts over time",
-          "Lead with the big-picture overview",
-          "Line or bar chart · What changed most clearly from 2000 to 2020?",
-          "Car travel fell from 60% to 26%. Train travel rose from 20% to 55%.",
-          "Overall, rail overtook the car.",
-          "Put the main upward and downward trends in an unmistakable overview before giving exact figures in your body paragraphs.",
+          "Car 60% → 26% · Train 20% → 55% (2000-2020)",
+          "“Overall, rail overtook the car as the main way to commute, while car use fell by more than half.”",
+          "Lead with the overview",
+          "State the biggest shifts without raw numbers first, then group figures cleanly in body paragraphs.",
           null,
           {
-            rule: "Follow four clean blocks: Paraphrase, Overview (zero raw numbers), Body 1 (grouped trends), Body 2 (contrasting trends).",
-            trap: "Skipping the overview or speculating about outside reasons (“because petrol got expensive”) that are not shown on the chart."
+            marks: [
+              ["Overall", "cue"],
+              ["rail overtook the car", "answer"],
+              ["fell by more than half", "answer"]
+            ]
           }
         ],
         [
           "Tables and pie charts",
-          "Group highs, lows and clean ratios",
-          "Static snapshot · How do two groups compare without a timeline?",
-          "Half of workers cited health (50%), compared with a quarter of students (25%).",
-          "Health was twice as common among workers.",
-          "Without years to trace, organise body paragraphs by highest vs lowest categories or compare the two groups directly using ratios.",
+          "Static snapshot · Workers 50% vs Students 25% citing health",
+          "“Health was twice as common among workers (50%) as among students (25%), making it the clearest gap in the table.”",
+          "Group highs, lows and ratios",
+          "Without a timeline, compare standout highs, lows and ratios instead of listing cells mechanically.",
           null,
           {
-            rule: "Look for the standout largest share, smallest share and clearest gap or similarity across groups.",
-            trap: "Listing every single cell or slice mechanically from left to right with zero grouping or comparison."
+            marks: [
+              ["twice as common", "answer"],
+              ["clearest gap", "cue"]
+            ]
           }
         ],
         [
           "Maps and processes",
-          "Choose the right organising lens and tense",
-          "Process diagram or two-year map · How should you structure the body?",
+          "Glass recycling diagram · Sorting through moulding",
           "“Once sorted bottles have been washed and crushed, the glass is melted in a furnace and moulded into new containers.”",
-          "Processes: stage order in passive voice · Maps: grouped by zone",
-          "State the total stages or biggest overall transformation in your overview, then move logically step by step or area by area.",
+          "Stage order in passive voice",
+          "Use present passive for man-made steps, and match map verb tense strictly to the printed years.",
           null,
           {
-            rule: "Use present passive voice for man-made processes (“is heated”, “are sorted”), and match map verb tense to the printed years.",
-            trap: "Skipping a stage arrow in a process or using past tense (“was built”) on a future redevelopment map."
+            marks: [
+              ["Once", "cue"],
+              ["have been washed and crushed", "answer"],
+              ["is melted", "answer"]
+            ]
           }
         ]
       ]
@@ -605,67 +661,75 @@ export const REF_PART_INTROS = {
       [
         [
           "Opinion",
-          "State a clear extent from paragraph one",
-          "Should public transport be free for everyone? To what extent do you agree or disagree?",
+          "Should public transport be free for everyone? To what extent do you agree?",
           "“I largely support free transit for lower-income commuters, though making every journey free could strain city budgets.”",
-          "A clear, consistent position",
-          "Whether you fully agree, disagree or take a qualified view, state your verdict in the introduction and sustain it to the end.",
+          "Clear extent from line one",
+          "State a clear personal position in paragraph one and sustain it without sitting on the fence.",
           null,
           {
-            rule: "Develop one central idea per body paragraph: claim, clear explanation of why, and one concrete everyday example.",
-            trap: "Sitting on the fence (“there are pros and cons, so it depends”) without giving a clear personal judgement."
+            marks: [
+              ["I largely support", "answer"],
+              ["though", "cue"],
+              ["could strain city budgets", "cue"]
+            ]
           }
         ],
         [
           "Discussion",
-          "Develop both views plus your own verdict",
-          "Some people favour exams. Others prefer coursework. Discuss both views and give your own opinion.",
+          "Exams vs coursework · Discuss both views and give your own opinion.",
           "“While exams test independent recall under pressure, coursework reflects sustained research; on balance, combining both is fairest.”",
-          "Three parts: View A, View B and your opinion",
-          "Give both camps a fair body paragraph, then make your own position unmistakable in both the introduction and conclusion.",
+          "View A, View B and your verdict",
+          "Give both sides a fair paragraph, and make your own opinion unmistakable in intro and conclusion.",
           null,
           {
-            rule: "Explain WHY people hold each view before evaluating which side is stronger.",
-            trap: "Writing only about the side you agree with, or forgetting to include your own opinion until the final line."
+            marks: [
+              ["While", "cue"],
+              ["on balance", "cue"],
+              ["combining both is fairest", "answer"]
+            ]
           }
         ],
         [
           "Problem and solution",
-          "Link every solution to a stated cause",
           "Why is urban loneliness increasing, and what measures could address it?",
-          "“Long commutes leave residents with little evening energy (cause), so funding walkable neighbourhood hubs near housing helps rebuild daily contact (matched solution).”",
-          "Matched causes and practical solutions",
-          "Give Body 1 to one or two root causes and Body 2 to realistic solutions that directly tackle those same causes.",
+          "“Long commutes drain evening energy, so funding walkable neighbourhood hubs near housing helps rebuild daily contact.”",
+          "Match each fix to a cause",
+          "Develop one or two root causes in Body 1 and remedies that directly counter them in Body 2.",
           null,
           {
-            rule: "Focus deeply on one or two well-explained causes and matching solutions rather than listing five shallow bullet points.",
-            trap: "Proposing generic solutions in Body 2 that do not solve the specific problems you raised in Body 1."
+            marks: [
+              ["Long commutes drain evening energy", "cue"],
+              ["funding walkable neighbourhood hubs", "answer"]
+            ]
           }
         ],
         [
           "Advantages outweigh disadvantages",
-          "Make an explicit comparative judgement",
-          "Remote work is expanding rapidly. Do the advantages outweigh the disadvantages?",
+          "Remote work is expanding. Do the advantages outweigh the disadvantages?",
           "“Although working from home can blur office boundaries, the daily time saved from commuting far outweighs that drawback.”",
-          "Explicitly judge which side is stronger",
-          "Discuss the weaker side first, then show clearly why the stronger side carries greater practical weight.",
+          "Declare which side wins",
+          "Make an explicit comparative judgement showing which side matters more, not a neutral 50/50 list.",
           null,
           {
-            rule: "An “outweigh” prompt requires a direct comparison showing which side wins, not a neutral 50/50 list.",
-            trap: "Listing advantages in Body 1 and disadvantages in Body 2 without ever stating which side outweighs the other."
+            marks: [
+              ["Although", "cue"],
+              ["far outweighs that drawback", "answer"]
+            ]
           }
         ],
         [
           "Two-part questions",
-          "Give each question its own body paragraph",
-          "Why do people keep old possessions, and is this a positive or negative habit?",
-          "Body 1 answers why (emotional anchors and craftsmanship); Body 2 evaluates when it is healthy vs clutter.",
-          "One dedicated paragraph per question",
-          "Treat the two questions symmetrically so the examiner sees both halves answered completely and logically.",
+          "Why do people keep old possessions, and is this positive or negative?",
+          "“People hold onto worn objects for emotional continuity, yet the habit turns unhelpful once storage crowds out daily life.”",
+          "One body paragraph per question",
+          "Signal both answers briefly in the intro, then give Question 1 and Question 2 equal weight.",
           null,
           {
-            rule: "Signal your answers to both questions briefly in the introduction, then unpack Question 1 in Body 1 and Question 2 in Body 2.",
-            trap: "Spending 200 words on the first question and rushing the second question into two weak lines."
+            marks: [
+              ["for emotional continuity", "answer"],
+              ["yet", "cue"],
+              ["turns unhelpful once storage crowds out daily life", "answer"]
+            ]
           }
         ]
       ]
@@ -677,41 +741,45 @@ export const REF_PART_INTROS = {
       [
         [
           "Formal letter",
-          "Write clearly to someone you do not know",
-          "Ask a company or unknown manager for an extension.",
+          "Ask an unknown manager or company for a two-day extension.",
           "“Dear Sir or Madam, I am writing to enquire whether it would be possible to extend the deadline by two days.”",
-          "Dear Sir or Madam → Yours faithfully",
-          "State your exact purpose in sentence one, avoid contractions and close with “Yours faithfully” when you have no name.",
+          "Formal tone · Yours faithfully",
+          "State your purpose immediately, avoid contractions, and close with “Yours faithfully” without a name.",
           null,
           {
-            rule: "Give each of the three bullet points its own short, clear paragraph so nothing is half-covered.",
-            trap: "Mixing casual phrasing (“Hey”, “can’t”, “thanks a lot”) into a formal complaint or official request."
+            marks: [
+              ["Dear Sir or Madam", "cue"],
+              ["I am writing to enquire", "answer"]
+            ]
           }
         ],
         [
           "Semi-formal letter",
-          "Stay polite and specific with someone you know professionally",
-          "Write to a landlord, tutor or line manager about a problem.",
+          "Write to a landlord or manager about a broken heater.",
           "“Dear Ms Patel, I am writing regarding the heating in Flat 4B, which has not worked reliably since Monday evening.”",
-          "Dear Ms Patel → Yours sincerely",
-          "A respectful, direct opening fits a known professional contact; pair a named greeting with “Yours sincerely”.",
+          "Polite & direct · Yours sincerely",
+          "Pair a named professional greeting with “Yours sincerely”, and give each prompt bullet equal weight.",
           null,
           {
-            rule: "Keep the tone courteous and practical without sounding overly stiff or overly chatty.",
-            trap: "Rushing bullet three into a single six-word line after spending most of your 150 words on bullet one."
+            marks: [
+              ["Dear Ms Patel", "cue"],
+              ["regarding the heating in Flat 4B", "answer"]
+            ]
           }
         ],
         [
           "Informal letter",
-          "Write warmly to a close friend",
-          "Ask a friend if you can keep a borrowed book a few extra days.",
+          "Ask a close friend if you can keep a borrowed book a few extra days.",
           "“Hi Sam, I hope your week’s going well! I’m really sorry I haven’t returned your book yet. Could I keep it until Friday?”",
-          "Hi Sam → Warmly / See you soon",
-          "Natural contractions and friendly warmth fit a personal relationship while still covering every prompt bullet.",
+          "Warm & natural · See you soon",
+          "Use everyday contractions and warmth instead of stiff business phrases while covering every bullet.",
           null,
           {
-            rule: "Sound like a real friend writing an email, while making sure every required detail from the prompt is clearly answered.",
-            trap: "Using rigid business phrases (“I am writing to inform you…”) in a letter to a close friend."
+            marks: [
+              ["Hi Sam", "cue"],
+              ["I’m really sorry", "answer"],
+              ["Could I keep it until Friday?", "answer"]
+            ]
           }
         ]
       ]
@@ -721,41 +789,44 @@ export const REF_PART_INTROS = {
       [
         [
           "Opinion and discussion",
-          "Support a clear stance with everyday examples",
-          "Flexible working hours are becoming common. To what extent do you agree this benefits families?",
+          "Do flexible working hours benefit families? To what extent do you agree?",
           "“Flexible schedules help parents stay in full-time work because they can match school pick-up times without cutting total output.”",
-          "Direct reasoning over memorised clichés",
-          "A specific everyday mechanism beats vague filler openings like “Every coin has two sides in this modern era.”",
+          "Concrete everyday mechanism",
+          "Explain one realistic real-life mechanism instead of leaning on memorised clichés or fake statistics.",
           null,
           {
-            rule: "Open with a clean paraphrase plus your clear position, then develop two focused body paragraphs with concrete real-life examples.",
-            trap: "Dropping memorised proverbs or forced fake statistics instead of explaining one realistic cause and effect."
+            marks: [
+              ["because", "cue"],
+              ["match school pick-up times without cutting total output", "answer"]
+            ]
           }
         ],
         [
           "Problem and solution",
-          "Pair real community causes with workable fixes",
-          "Why are local high-street shops closing, and what can towns do to help?",
-          "“High rents and convenient next-day delivery draw shoppers online, so lower business rates and weekend pedestrian markets give locals a reason to visit in person.”",
-          "Specific causes paired with matching remedies",
-          "Keep Body 1 focused on one or two concrete causes and Body 2 on practical actions that directly counter them.",
+          "Why are local high-street shops closing, and how can towns help?",
+          "“High rents and next-day delivery draw shoppers online, so lower business rates and weekend markets give locals a reason to visit.”",
+          "Causes paired with remedies",
+          "Ensure every practical solution in Body 2 directly resolves a specific cause explained in Body 1.",
           null,
           {
-            rule: "Check that every solution in Body 2 directly resolves a cause you explained in Body 1.",
-            trap: "Listing vague wishes (“the government should educate people”) without explaining how the action fixes the problem."
+            marks: [
+              ["High rents and next-day delivery", "cue"],
+              ["lower business rates and weekend markets", "answer"]
+            ]
           }
         ],
         [
           "Advantages outweigh disadvantages",
-          "Weigh both sides and declare a winner",
-          "More adults are taking evening courses online. Do the advantages outweigh the disadvantages?",
-          "“While screen fatigue can make evening study tiring, the ability to learn without a commute clearly outweighs that drawback for working adults.”",
+          "Adults taking evening courses online · Do the advantages outweigh the drawbacks?",
+          "“While screen fatigue can make evening study tiring, learning without a commute clearly outweighs that drawback for working adults.”",
           "Clear comparative verdict",
-          "Acknowledge the real downside honestly, then show why the main benefit matters more in daily life.",
+          "Acknowledge the downside honestly, then state explicitly why the stronger side carries more weight.",
           null,
           {
-            rule: "State clearly which side is stronger in your introduction, develop both sides, and reinforce your verdict in the conclusion.",
-            trap: "Describing both sides equally and forgetting to answer whether one outweighs the other."
+            marks: [
+              ["While", "cue"],
+              ["clearly outweighs that drawback", "answer"]
+            ]
           }
         ]
       ]
@@ -767,28 +838,29 @@ export const REF_PART_INTROS = {
       [
         [
           "Direct answer",
-          "Start with the answer right away",
           "Where do you usually go to relax?",
           "“There’s a little park just behind my flat.”",
-          "A specific place in sentence one",
-          "Starting straight away sounds natural and confident without wasting time on rehearsed filler phrases.",
+          "A specific place in line one",
+          "Answer directly right away instead of repeating the question or using rehearsed filler.",
           ["s1", 0, 1],
           {
-            rule: "Give your real answer in the very first sentence instead of repeating the question back word for word.",
-            trap: "Opening every reply with robotic templates like “Thank you for that fascinating question.”"
+            marks: [
+              ["There’s a little park just behind my flat", "answer"]
+            ]
           }
         ],
         [
           "Extending an answer",
-          "Add one concrete personal habit",
           "What do you do there?",
           "“I like to sit by the pond after work, especially when it’s quiet.”",
-          "A vivid two-to-three-sentence reply",
-          "One specific routine (when, where, why) lets the examiner hear natural vocabulary and phrasing without rambling.",
+          "One concrete personal habit",
+          "Add one specific detail (when, where, why) and stop cleanly after two or three sentences.",
           ["s1", 2, 2],
           {
-            rule: "Follow your direct answer with one detail only you would know, then stop cleanly after two or three sentences.",
-            trap: "Stopping after three words (“Usually a park”) so the examiner has to keep prompting “Why?”."
+            marks: [
+              ["sit by the pond after work", "answer"],
+              ["especially when it’s quiet", "cue"]
+            ]
           }
         ]
       ]
@@ -798,41 +870,45 @@ export const REF_PART_INTROS = {
       [
         [
           "Cue card notes",
-          "Plan a story in keywords, not sentences",
           "Describe a skill you learned from another person.",
           "Last winter · brother · bread · too much flour · stretch test · Sundays now",
-          "A clear four-beat arc",
-          "Short keywords free you to look up and speak naturally instead of reading stiff written lines.",
+          "A four-beat keyword arc",
+          "Jot 4-6 keywords instead of full sentences so you can look up and speak naturally.",
           ["longturn", 0, 1],
           {
-            rule: "Use your preparation minute to jot 4-6 prompts across beginning, middle struggle, turning point and today.",
-            trap: "Trying to write full sentences during the minute and running out of prep time halfway through."
+            marks: [
+              ["too much flour", "cue"],
+              ["stretch test", "answer"],
+              ["Sundays now", "cue"]
+            ]
           }
         ],
         [
           "Developing the story",
-          "Zoom in on one concrete moment",
           "How did he teach you?",
           "“He tore off a tiny piece and stretched it between his fingers until you could almost see through it. Mine broke straight away.”",
-          "A vivid sensory turning point",
-          "Slowing down on one specific mistake and demonstration naturally fills the full two minutes with rich language.",
+          "One vivid turning point",
+          "Slow down on one concrete mistake and demonstration to fill two full minutes naturally.",
           ["longturn", 5, 6],
           {
-            rule: "Spend most of your talk on bullet three (“how it happened”), describing what went wrong and what changed.",
-            trap: "Speed-running all four cue-card bullets in 30 seconds and running out of things to say."
+            marks: [
+              ["stretched it between his fingers", "answer"],
+              ["Mine broke straight away", "cue"]
+            ]
           }
         ],
         [
           "Closing in the present",
-          "Bring the story back to today",
           "How do you feel about this skill now?",
           "“Now I make a loaf nearly every Sunday. My brother still comes over for coffee, but these days it’s my kitchen that smells of bread.”",
-          "A natural present-day takeaway",
-          "Shifting smoothly from past tenses into present habits shows flexible grammar control and lands the story cleanly.",
+          "Bring the story to today",
+          "Shift smoothly from past tense to present habits until the examiner says “Thank you”.",
           ["longturn", 8, 9],
           {
-            rule: "Keep speaking smoothly into how the experience still matters today until the examiner gently says “Thank you”.",
-            trap: "Slipping out of past tense during the story (“My dad teach me”) or ending abruptly with “That’s all”."
+            marks: [
+              ["Now", "cue"],
+              ["these days it’s my kitchen that smells of bread", "answer"]
+            ]
           }
         ]
       ]
@@ -842,28 +918,31 @@ export const REF_PART_INTROS = {
       [
         [
           "Position and example",
-          "Connect a broader claim to one concrete example",
-          "Do you think schools should spend more time teaching practical skills?",
+          "Should schools spend more time teaching practical skills?",
           "“On balance, yes. Learning to cook, for instance, can make a real difference when students first leave home.”",
-          "Clear stance plus a grounded example",
-          "“On balance” signals a considered view, and naming a specific skill makes the reason immediately concrete.",
+          "Clear stance plus real example",
+          "Zoom out from yourself to people in general and ground your view in one concrete example.",
           ["s3", 0, 1],
           {
-            rule: "Zoom out from “I” to “students, families or cities”, state a clear view and ground it with one real-world example.",
-            trap: "Simply repeating the question in slightly different words (“Yes, practical skills are very useful in life”)."
+            marks: [
+              ["On balance, yes", "answer"],
+              ["for instance", "cue"],
+              ["when students first leave home", "answer"]
+            ]
           }
         ],
         [
           "Qualifying with nuance",
-          "Acknowledge a practical trade-off",
           "What could make teaching practical skills difficult?",
           "“That said, schools would need the right equipment, and that can be expensive.”",
-          "Balanced reasoning without losing your stance",
-          "“That said” lets you weigh a real-world constraint while still standing behind your main opinion.",
+          "Weigh a real-world trade-off",
+          "Use signposts like “That said” to show balanced thinking without losing your main stance.",
           ["s3", 2, 2],
           {
-            rule: "Use natural signposts like “That said…”, “Depending on…” or “At the same time…” to show nuanced thinking.",
-            trap: "Staying stuck in Part 1 personal mode (“My school had no kitchen”) instead of discussing the broader issue."
+            marks: [
+              ["That said", "cue"],
+              ["need the right equipment", "answer"]
+            ]
           }
         ]
       ]

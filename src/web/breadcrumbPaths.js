@@ -17,11 +17,13 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
       items.push({ label:route.exam === 'ielts' ? 'IELTS' : 'TOEIC', href:route.exam === 'ielts' ? '#' + ieltsPath('home', 'study') : '#/application/tests/toeic/home' })
       if (route.area && route.area !== 'home') items.push({ label:(route.exam === 'ielts' ? ieltsArea(route.area)?.title : { overview:'Everything about TOEIC', listening:'Listening', reading:'Reading', mocks:'Mock Tests' }[route.area]) || route.area, href:`#/application/tests/${route.exam}/${route.area}${route.exam === 'ielts' ? '/' + route.view : ''}` })
       if (route.exam === 'toeic' && (route.lesson || route.task || route.form)) {
-        const subLabel = route.form
-          ? (ja ? '模試' : 'Mock Exam')
-          : route.task
-            ? (ja ? '実践演習' : 'Practice')
-            : (ja ? '学習レッスン' : 'Study Lesson')
+        const subLabel = route.form === 'guided-walkthrough'
+          ? (ja ? 'ガイド付き模試' : 'Guided Test')
+          : route.form
+            ? (ja ? '模試' : 'Mock Exam')
+            : route.task
+              ? (ja ? '実践演習' : 'Practice')
+              : (ja ? '学習レッスン' : 'Study Lesson')
         items.push({ label: subLabel, href: '#' + route.path })
       } else if (route.task) {
         items.push({ label:t('Practice'), href:'#' + route.path })

@@ -190,7 +190,7 @@
   border-color: var(--ui-rule);
   color: var(--ui-copy);
 }
-.aw-app.is-english-pilot .part-study :is(.audio-frame,.part-example-reason) { background-color: var(--ui-selected); color: var(--ui-copy); }
+.aw-app.is-english-pilot .part-study .audio-frame { background-color: var(--ui-selected); color: var(--ui-copy); }
 .aw-app.is-english-pilot .part-study :is(.listen-explanation,.part-note,.note) { background-color: var(--ui-warn-bg); color: var(--ui-warn); }
 .aw-app.is-english-pilot .part-study .ink-rejected { background-color: var(--ui-bad-bg); color: var(--ui-bad); }
 .aw-app.is-english-pilot .part-study .ink-cue { background-color: var(--ui-warn-bg); color: var(--ui-warn); }
@@ -218,9 +218,16 @@
   background-color: var(--ui-track);
   color: var(--ui-muted);
 }
-.aw-app.is-english-pilot .tc-page :is(.tabs,.filterTabs,.miniTabs) > :is([aria-current],[aria-pressed="true"],.active,.selected) {
+.aw-app.is-english-pilot .tc-page :is(.filterTabs,.miniTabs) > :is([aria-current],[aria-selected="true"],[aria-pressed="true"],.active,.selected) {
   background-color: var(--ui-sheet);
   color: var(--ui-link);
+}
+.aw-app.is-english-pilot .tc-page .tabs > :is([aria-current],[aria-selected="true"],[aria-pressed="true"],.active,.selected) {
+  background-color: transparent;
+  color: var(--ui-link);
+}
+.aw-app.is-english-pilot .tc-page .tabs::before {
+  background-color: var(--ui-sheet);
 }
 .aw-app.is-english-pilot .tc-page .popup :is(.selected,[aria-current]) { background-color: var(--ui-selected); color: var(--ui-link); }
 
@@ -498,7 +505,10 @@
 .aw-app.is-english-pilot .ie2-ref :is(.audio-frame,.paper-tools,.part-worked) { border-color: var(--ui-rule); }
 .aw-app.is-english-pilot .tc-page :is(.hero,.taskHero,.heroCard,.explain,.number) { background-color: var(--ui-raised); color: var(--ui-copy); }
 .aw-app.is-english-pilot .tc-page .tabs :is(a,button) span { color: inherit; }
-.aw-app.is-english-pilot .tc-page .tabs :is(a,button):not([aria-current],.active,.selected) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .tc-page .tabs :is(a,button):not([aria-current],[aria-selected="true"],[aria-pressed="true"],.active,.selected) {
+  background-color: transparent;
+  color: var(--ui-muted);
+}
 .aw-app.is-english-pilot .tc-page .hero :is(p,span,small), .aw-app.is-english-pilot .tc-page .number { color: var(--ui-muted); }
 .aw-app.is-english-pilot .ohb-workspace :is(.ohb-modes,.ohb-moment-picker) {
   background: var(--ui-track);
@@ -554,16 +564,6 @@
 }
 .aw-app.is-english-pilot .ie2-ref .ie2-ref-cat-strip button :is(span,small) { color: inherit; }
 .aw-app.is-english-pilot .tc-page .hero .action span { color: inherit; }
-.aw-app.is-english-pilot .tc-page .homeModes button {
-  background: var(--ui-sheet);
-  color: var(--ui-muted);
-  border-color: var(--ui-rule);
-}
-.aw-app.is-english-pilot .tc-page .homeModes button:is(:hover,[aria-pressed=true],.active) {
-  background: var(--ui-selected);
-  color: var(--ui-link);
-  border-color: var(--ui-outline);
-}
 
 /* Independent Application palettes retain their semantic states and artwork. */
 .aw-app.is-english-pilot .pr2-page {

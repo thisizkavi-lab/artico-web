@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import { emptyLearning, isGuidePath, parseRoute } from './learning'
+import { prepareFirstScreen } from './prepareRoute'
 import { savedApplicationCourse } from './breadcrumbPaths'
 import { foundationSteps } from './content'
 import { isArticoIOS } from './iosCourseHost'
@@ -59,8 +60,18 @@ function lastActivity(path, lang, language, t) {
   }
 }
 
+function prefetchHref(href) {
+  if (!href || typeof window === 'undefined') return
+  prepareFirstScreen(parseRoute(href))
+}
+
 function DeskLink({ href, icon, art, title, detail, count, primary = false }) {
-  return <a className={primary ? 'ah-row ah-row--primary' : 'ah-row'} href={href}>
+  return <a
+    className={primary ? 'ah-row ah-row--primary' : 'ah-row'}
+    href={href}
+    onMouseEnter={() => prefetchHref(href)}
+    onFocus={() => prefetchHref(href)}
+  >
     {art ? <HomeDeskArtwork kind={art} /> : <span className={'ah-symbol ah-symbol--' + icon}><Glyph name={icon} size={21} /></span>}
     <span className="ah-row-copy"><strong>{title}</strong>{detail && <span>{detail}</span>}</span>
     {count != null && <span className="ah-count">{count}</span>}
@@ -115,7 +126,11 @@ function Explore({ copy, t }) {
     <div className="ah-section-head"><h2 id="ah-explore-title">{copy.explore}</h2></div>
     <ul className="ah-course-links">
       {courseShortcuts.filter(([id]) => id !== 'application' || !isArticoIOS).map(([id, title]) =>
-        <li key={id}><a href={'#/courses?' + id}>
+        <li key={id}><a
+          href={'#/courses?' + id}
+          onMouseEnter={() => prefetchHref('#/courses?' + id)}
+          onFocus={() => prefetchHref('#/courses?' + id)}
+        >
           <span>{t(title)}</span><Glyph name="chevronRight" size={15} />
         </a></li>)}
     </ul>
@@ -204,7 +219,12 @@ export default function Home({ learning = emptyLearning, name = '' }) {
         {greeting.before}{greeting.name && <bdi dir="auto">{greeting.name}</bdi>}{greeting.after}
       </h1></header>
       <div className="ah-dashboard">
-        <a className={'ah-feature ah-option--' + card.art} href={card.href}>
+        <a
+          className={'ah-feature ah-option--' + card.art}
+          href={card.href}
+          onMouseEnter={() => prefetchHref(card.href)}
+          onFocus={() => prefetchHref(card.href)}
+        >
           <div className="ah-feature-copy">
             {card.detail && <p className="ah-context">{card.detail.filter(Boolean).join(' · ')}</p>}
             <h2>{card.title}</h2>

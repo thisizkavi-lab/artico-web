@@ -2,14 +2,17 @@ import ExamArtwork from './ExamArtwork'
 import Glyph from './Glyph'
 import { useLanguage } from './Language'
 import { ieltsPath } from './ieltsNavigation'
+import { loadIeltsCourse, loadToeicCourse } from './screenLoaders'
 import './exam-directory.css'
 
 export default function EnglishTestsDirectory() {
   const { t, activeLanguage } = useLanguage()
   const exams = [
     { id: 'ielts', href: '#' + ieltsPath('home', 'study'), title: 'IELTS',
+      prefetch: loadIeltsCourse,
       description: t('Prepare for listening, reading, writing, and speaking in Academic or General Training.') },
     { id: 'toeic', href: '#/application/tests/toeic/home', title: 'TOEIC Listening & Reading',
+      prefetch: loadToeicCourse,
       description: t('Practise listening and reading in workplace situations across the seven test parts.') },
   ]
   return (
@@ -19,8 +22,14 @@ export default function EnglishTestsDirectory() {
         <p>{t('Prepare for IELTS or TOEIC with guided practice and timed tests.')}</p>
       </header>
       <nav className="exam-options" aria-label={t('Choose your exam')}>
-        {exams.map(({ id, href, title, description }) => (
-          <a className={'exam-option exam-' + id} key={id} href={href}>
+        {exams.map(({ id, href, title, description, prefetch }) => (
+          <a
+            className={'exam-option exam-' + id}
+            key={id}
+            href={href}
+            onMouseEnter={() => { void prefetch().catch(() => {}) }}
+            onFocus={() => { void prefetch().catch(() => {}) }}
+          >
             <div className="exam-art"><ExamArtwork exam={id} /></div>
             <div className="exam-caption">
               <h2 lang="en">{title}</h2>

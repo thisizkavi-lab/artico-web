@@ -125,12 +125,16 @@ export function RefSkillEntrance({ skill, practice, track }) {
 
   const { name, unit, parts, imageKey } = meta
 
+  const practiceHubLabel =
+    skill === 'listening' || skill === 'reading'
+      ? 'Practice by question type'
+      : 'All practice exercises'
+
   return (
     <div className="index-page">
       <div className={`skill-title ${skill}`}>
         <div>
           <h1>{name}</h1>
-          <RefModeSwitch skill={skill} practice={practice} track={track} />
         </div>
         <img src={REF_ART_SVG[imageKey]} alt="" />
       </div>
@@ -169,6 +173,15 @@ export function RefSkillEntrance({ skill, practice, track }) {
           )
         })}
       </div>
+
+      {!practice && (
+        <nav className="lesson-foot skill-practice-foot" aria-label="Practice exercises">
+          <a className="text-link" href={refSkillHref(skill, 'practice', { track })}>
+            {practiceHubLabel}
+            <IconArrowRight size={17} />
+          </a>
+        </nav>
+      )}
     </div>
   )
 }
@@ -243,13 +256,13 @@ export function RefLessonNav({ skill, mode, part, track, isIntro }) {
         )}
       </div>
 
-      {practice && (
-        <a href={refPartIntroHref(skill, part, track)} className="intro-link">
-          Intro<span>duction</span>
-        </a>
-      )}
-
-      <RefModeSwitch skill={skill} practice={practice} part={part} track={track} studyIntro={isIntro} />
+      <RefModeSwitch
+        skill={skill}
+        practice={practice}
+        part={part}
+        track={track}
+        studyIntro={practice || isIntro}
+      />
     </div>
   )
 }
@@ -269,7 +282,7 @@ export function RefLessonFoot({ skill, mode, part, track, isShortDrill = false }
 
   return (
     <nav className="lesson-foot" aria-label="Continue">
-      <a className="text-link" href={refSkillHref(skill, mode, { track })}>
+      <a className="text-link" href={refSkillHref(skill, 'study', { track })}>
         <IconArrowLeft size={17} />
         All {meta.name.toLowerCase()}
       </a>

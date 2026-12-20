@@ -1,12 +1,11 @@
 import { breadcrumbItems, savedApplicationCourse } from './breadcrumbPaths'
 import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
-import { Component, lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { Component, lazy, startTransition, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Button, Icon } from './components'
 import ProfileDialog, { Account, ProfilePortrait, usePreferences } from './ProfileDialog'
-import OnboardingModal from './OnboardingModal'
-import FloatingClock from './floating-clock/FloatingClock'
 import { ORIENTATION_RESPONSE_KEY } from './orientationProfile'
+import { prepareFirstScreen } from './prepareRoute'
 import { resolveAccountPortrait } from './profileIdentity'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta } from './social-fluency/catalog'
@@ -44,6 +43,14 @@ const Application = import.meta.env.MODE === 'ios' ? null : lazy(loadApplication
 const Vocabulary = lazy(loadVocabulary)
 const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(loadOtherHalf)
 const SocialFluencyLesson = lazy(loadSocialFluency)
+const OnboardingModal = lazy(() => import('./OnboardingModal'))
+const FloatingClock = lazy(() => import('./floating-clock/FloatingClock'))
+
+function prefetchHash(href) {
+  if (!href || typeof window === 'undefined') return
+  const parsed = parseRoute(href)
+  prepareFirstScreen(parsed)
+}
 const destinations = [
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'courses', label: 'Learn', icon: 'book' },
@@ -87,7 +94,7 @@ function useRoute(beforeChange) {
       if (next.path === currentRoute.current.path) return
       beforeChangeRef.current(currentRoute.current)
       currentRoute.current = next
-      setRoute(next)
+      startTransition(() => setRoute(next))
     }
     window.addEventListener('hashchange', change)
     window.addEventListener('popstate', change)
@@ -483,6 +490,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               href={`#/${destination.id}`}
               className={activeNav === destination.id ? 'is-active' : ''}
               aria-current={activeNav === destination.id ? 'page' : undefined}
+              onPointerEnter={() => prefetchHash(`#/${destination.id}`)}
+              onFocus={() => prefetchHash(`#/${destination.id}`)}
             >
               <Icon name={destination.icon} />
               <span>{t(destination.label)}</span>
@@ -518,11 +527,39 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               )
             })}
           </nav>
+        ) : route.exam === 'toeic' ? (
+          <nav className="aw-ielts-rail" aria-label="TOEIC course navigation">
+            <p className="aw-my-course">TOEIC COURSE</p>
+            {[
+              { id: 'home', label: 'Course Hub', href: '#/application/tests/toeic/home' },
+              { id: 'overview', label: 'Everything about TOEIC', href: '#/application/tests/toeic/overview' },
+              { id: 'listening', label: 'Listening', href: '#/application/tests/toeic/listening' },
+              { id: 'reading', label: 'Reading', href: '#/application/tests/toeic/reading' },
+              { id: 'mocks', label: 'Mock Tests', href: '#/application/tests/toeic/mocks' },
+            ].map((item) => {
+              const isCurrent = (route.area || 'home') === item.id
+              return (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
+                  aria-current={isCurrent ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              )
+            })}
+          </nav>
         ) : route.page !== 'courses' && (savedCourse || (lastStage && lastStage.id !== 'orientation')) && (
           <>
             <div className="aw-divider" />
             <p className="aw-my-course">{t("MY COURSE")}</p>
-            <a className="aw-course-name" href={savedCourse?.href ?? '#' + lastStage.overview}>
+            <a
+              className="aw-course-name"
+              href={savedCourse?.href ?? '#' + lastStage.overview}
+              onPointerEnter={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
+              onFocus={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
+            >
               {savedCourse?.title ?? t(lastStage.title)}
             </a>
             <p className="aw-course-status">
@@ -598,34 +635,40 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           </button>
         </div>
       )}
-      {!isArticoIOS && <FloatingClock />}
+      {!isArticoIOS && (
+        <Suspense fallback={null}>
+          <FloatingClock />
+        </Suspense>
+      )}
       {modal && (
         <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
           onClose={() => setModal(false)} />
       )}
       {!isArticoIOS && (!preferences.onboardingDone || onboardingPreview) && !accountNotice && (
-        <OnboardingModal
-          preferences={preferences}
-          suggestOrientation={
-            !orientationAnswers &&
-            !['lesson', 'vocabulary', 'application', 'other-half'].includes(route.page) &&
-            !(route.page === 'foundation' && route.id !== 'orientation')
-          }
-          alreadyOnOrientation={route.page === 'foundation' && route.id === 'orientation'}
-          onComplete={({ startOrientation }) => {
-            setOnboardingPreview(false)
-            if (typeof window !== 'undefined' && window.location?.href) {
-              const url = new URL(window.location.href)
-              if (url.searchParams.has('onboarding')) {
-                url.searchParams.delete('onboarding')
-                window.history.replaceState(null, '', url.toString())
+        <Suspense fallback={null}>
+          <OnboardingModal
+            preferences={preferences}
+            suggestOrientation={
+              !orientationAnswers &&
+              !['lesson', 'vocabulary', 'application', 'other-half'].includes(route.page) &&
+              !(route.page === 'foundation' && route.id !== 'orientation')
+            }
+            alreadyOnOrientation={route.page === 'foundation' && route.id === 'orientation'}
+            onComplete={({ startOrientation }) => {
+              setOnboardingPreview(false)
+              if (typeof window !== 'undefined' && window.location?.href) {
+                const url = new URL(window.location.href)
+                if (url.searchParams.has('onboarding')) {
+                  url.searchParams.delete('onboarding')
+                  window.history.replaceState(null, '', url.toString())
+                }
               }
-            }
-            if (startOrientation && !(route.page === 'foundation' && route.id === 'orientation')) {
-              window.location.hash = '#/foundation/orientation/study'
-            }
-          }}
-        />
+              if (startOrientation && !(route.page === 'foundation' && route.id === 'orientation')) {
+                window.location.hash = '#/foundation/orientation/study'
+              }
+            }}
+          />
+        </Suspense>
       )}
     </div>
   )

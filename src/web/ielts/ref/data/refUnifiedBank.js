@@ -306,6 +306,12 @@ export function getUnifiedReadingSets(part, isGt = false) {
   return list
 }
 
+const GENERIC_T1_CHECKS = [
+  'Did you open with a clear overview without raw numbers?',
+  'Did you group and compare the main highs, lows, and shifts directly?',
+  'Did you use accurate figures, time periods, and units throughout?',
+]
+
 function modelToText(band8Model) {
   if (!band8Model) return ''
   if (typeof band8Model === 'string') return band8Model
@@ -364,7 +370,7 @@ export function getUnifiedWritingSets(part, isGt = false) {
         minWords: t.minWords || 150,
         minutes: t.minutes || 20,
         visual: t.visual,
-        checks: t.selfChecks || BM.report.checks,
+        checks: t.selfChecks || GENERIC_T1_CHECKS,
         excerpt: modelToText(t.band8Model),
       })
     })

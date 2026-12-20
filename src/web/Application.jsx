@@ -6,13 +6,14 @@ import CourseAccessGate from './CourseAccessGate'
 import Glyph from './Glyph'
 import { useAccount } from './account/AccountContext'
 import { getApplicationGate, isProtectedMode } from './account/accessPolicy'
+import { loadIeltsCourse, loadOtherHalf, loadToeicCourse } from './screenLoaders'
 import outlines from './publicCourseOutlines.json'
 import './application.css'
 import './course-access.css'
 
-const OtherHalfCourse = lazy(() => import('./OtherHalfCourse'))
-const IeltsCourse = lazy(() => import('./IeltsCourse'))
-const ToeicCourse = lazy(() => import('./ToeicCourse'))
+const OtherHalfCourse = lazy(loadOtherHalf)
+const IeltsCourse = lazy(loadIeltsCourse)
+const ToeicCourse = lazy(loadToeicCourse)
 const ReadingCourse = lazy(() => import('./ReadingCourse'))
 const IdeasCourse = lazy(() => import('./IdeasCourse'))
 const JobsCourse = lazy(() => import('./JobsCourse'))

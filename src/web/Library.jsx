@@ -7,6 +7,8 @@ import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
 import { introductionAliases } from '../course/introductions'
 import { parseVocabularyBookmark, vocabularyModeHref } from './vocabularyStudyMode'
 import { learningStages } from './pathway'
+import { parseRoute } from './learning'
+import { prepareFirstScreen } from './prepareRoute'
 import { foundationSteps, savedItems } from './content'
 import ApplicationDirectory from './ApplicationDirectory'
 import {
@@ -108,8 +110,11 @@ function CourseLesson({
   locked = false,
 }) {
   const { language, t } = useLanguage()
+  const prefetch = locked ? undefined : () => prepareFirstScreen(parseRoute(href))
   return (
     <a className={'rl-vertical-lesson' + (active ? ' is-current' : '') + (locked ? ' is-locked' : '') + (completed ? ' is-completed' : '')} href={href}
+      onMouseEnter={prefetch}
+      onFocus={prefetch}
       aria-current={active ? 'location' : undefined}>
       <span className="rl-vertical-lesson-number">
         {completed && !locked ? (

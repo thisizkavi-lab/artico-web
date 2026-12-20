@@ -12,6 +12,7 @@ import {
 } from './data/refPapersData.js'
 import { REF_LISTENING_STUDIES } from './data/refListeningData.js'
 import { REF_GUIDED_STEPS } from './data/refGuidedData.js'
+import { REF_PART_INTROS } from './data/refGuideData.js'
 import {
   getUnifiedListeningSets,
   getUnifiedMockTests,
@@ -278,7 +279,42 @@ test('part Study bookmarks open the real example without leaving the page', asyn
   assert.doesNotMatch(intro, /Compare example answers/)
   assert.match(render(refPartStudyHref('speaking', 1)), /Compare example answers/)
 
-  const practice = render(refPartPracticeHref('listening', 1))
-  assert.doesNotMatch(practice, /data-study-part=/)
-  assert.match(practice, /class="intro-link"/)
+  const practicePicker = render(refPartPracticeHref('listening', 1))
+  assert.doesNotMatch(practicePicker, /data-study-part=/)
+  assert.match(practicePicker, /aria-label="Learning mode"/)
+  assert.match(practicePicker, /3 practice sets/)
+  assert.match(practicePicker, /set=ref-l-p1/)
+
+  const practiceSession = render('#/application/tests/ielts/listening/practice?part=1&set=ref-l-p1')
+  assert.match(practiceSession, /class="cdi-shell is-fullscreen"/)
+  assert.match(practiceSession, /Questions 1 - 10/)
+
+  const readingHub = render('#/application/tests/ielts/reading/practice')
+  assert.match(readingHub, /By question type/)
+  assert.match(readingHub, /Diagram labelling/)
+  assert.match(readingHub, /Summary completion/)
+})
+
+test('all REF_PART_INTROS inline annotations match verbatim in order and audio ranges stay in bounds', () => {
+  for (const [bankKey, parts] of Object.entries(REF_PART_INTROS)) {
+    parts.forEach(([, examples], partIdx) => {
+      assert.ok(examples.length >= 2, `${bankKey} part ${partIdx + 1} needs examples`)
+      for (const [label, prompt, quote, answer, explanation, audioRange, meta] of examples) {
+        assert.ok(label && prompt && quote && answer && explanation, `${bankKey} p${partIdx + 1} missing fields`)
+        assert.ok(Array.isArray(meta?.marks) && meta.marks.length >= 1, `${bankKey} p${partIdx + 1} ${label} missing marks`)
+        let cursor = 0
+        for (const [phrase, kind] of meta.marks) {
+          assert.ok(['rejected', 'cue', 'answer'].includes(kind), `Bad mark kind "${kind}" in ${label}`)
+          const idx = quote.indexOf(phrase, cursor)
+          assert.ok(idx >= 0, `Mark "${phrase}" not found in order inside ${bankKey} p${partIdx + 1} ${label}`)
+          cursor = idx + phrase.length
+        }
+        if (audioRange) {
+          const [audioId, first, last] = audioRange
+          const maxIdx = REF_TRANSCRIPT_LINES[audioId].length - 1
+          assert.ok(first >= 0 && last <= maxIdx && first <= last, `Bad audio range for ${label}`)
+        }
+      }
+    })
+  }
 })

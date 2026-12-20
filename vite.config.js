@@ -46,6 +46,7 @@ const PROTECTED_MODULE_ALIASES = {
   'ielts/components/CdiMockSimulator': NULL_VIEW,
   'ielts/components/LanguageReference': NULL_VIEW,
   'ielts/components/AttemptsHistory': NULL_VIEW,
+  'ielts/LegacyIeltsRoutes': NULL_VIEW,
   'ielts/ref/RefPartStudy': NULL_VIEW,
   'ielts/ref/RefListeningView': NULL_VIEW,
   'ielts/ref/RefReadingView': NULL_VIEW,
@@ -53,6 +54,8 @@ const PROTECTED_MODULE_ALIASES = {
   'ielts/ref/RefSpeakingView': NULL_VIEW,
   'ielts/ref/RefPaperView': NULL_VIEW,
   'ielts/ref/RefGuidedWalkthrough': NULL_VIEW,
+  'ielts/ref/RefCdiMockPrototype': NULL_VIEW,
+  'ielts/ref/RefSelfAssessmentFeedback': NULL_VIEW,
 
   // TOEIC — keep ToeicHome, ToeicOverview, ToeicStudyLessonView (Free Part 1 Lesson 1); strip Parts 2-7 & mocks
   'toeic/study/index': path.join(STUBS_DIR, 'toeic-study-index.js'),
@@ -65,6 +68,7 @@ const PROTECTED_MODULE_ALIASES = {
   'toeic/audioTimings.generated': path.join(STUBS_DIR, 'toeic-timings.json'),
   'toeic/ToeicPracticeRunner': NULL_VIEW,
   'toeic/ToeicMockEngine': NULL_VIEW,
+  'toeic/ToeicGuidedWalkthrough': NULL_VIEW,
   'toeic/ToeicReviewHub': NULL_VIEW,
 
   // Reading — keep ReadingHome, all shelves, and Free Story 1 (lion-and-mouse) in ElementaryReader

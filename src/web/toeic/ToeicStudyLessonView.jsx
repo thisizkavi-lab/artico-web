@@ -168,7 +168,7 @@ export default function ToeicStudyLessonView({
 
       {/* Exact Prototype Mode Bar (.modes) with Study | Practice tabs + In this lesson dropdown */}
       <div className="modes">
-        <nav className="tabs" aria-label="Lesson mode">
+        <nav className="tabs" aria-label="Lesson mode" data-mode="study">
           <a href={toeicHash(section, { mode: 'study', lesson: lesson.id })} aria-current="page">
             <ToeicIcon name="book-open" />
             <span>Study</span>

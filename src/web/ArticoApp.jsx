@@ -1,17 +1,19 @@
-import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react'
+import { lazy, startTransition, Suspense, useEffect, useLayoutEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import { parseRoute, shouldShowLanding } from './learning'
 import { isArticoIOS } from './iosCourseHost'
 import { useAccount } from './account/AccountContext'
 import { isProtectedMode, requiredCourseForRoute } from './account/accessPolicy'
-import Landing from './Landing'
-import SignInModal from './SignInModal'
-import InvitePage from './InvitePage'
 import { prepareFirstScreen, prepareLesson } from './prepareRoute'
 import './english-shell.css'
 
 const loadLearningApp = () => import('./ArticoWeb')
+const loadLanding = () => import('./Landing')
+const loadInvitePage = () => import('./InvitePage')
 const LearningApp = lazy(loadLearningApp)
+const Landing = lazy(loadLanding)
+const SignInModal = lazy(() => import('./SignInModal'))
+const InvitePage = lazy(loadInvitePage)
 
 function parseInviteToken(hash) {
   const clean = String(hash || '').replace(/^#/, '').split('?')[0]
@@ -22,7 +24,11 @@ function parseInviteToken(hash) {
 // An explicit app URL always opens that screen, including after a reload.
 if (typeof window !== 'undefined') {
   const { hash } = window.location
-  if (!shouldShowLanding(hash) && !parseInviteToken(hash)) {
+  if (parseInviteToken(hash)) {
+    void loadInvitePage().catch(() => {})
+  } else if (shouldShowLanding(hash)) {
+    void loadLanding().catch(() => {})
+  } else {
     void loadLearningApp().catch(() => {})
     const route = parseRoute(hash)
     if (!isProtectedMode() || !requiredCourseForRoute(route)) {
@@ -46,7 +52,7 @@ function readLoadingTheme() {
 
 export default function ArticoApp() {
   const [entry, setEntry] = useState(readEntry)
-  const { enabled, canStudySocial, canStudyApplication } = useAccount()
+  const { enabled, canStudySocial, canStudyApplication, modal } = useAccount()
   const { t } = useLanguage()
 
   useEffect(() => {
@@ -59,7 +65,7 @@ export default function ArticoApp() {
         const allowed = !req || (req === 'social-fluency' ? canStudySocial : canStudyApplication)
         if (allowed) prepareFirstScreen(route)
       }
-      setEntry(next)
+      startTransition(() => setEntry(next))
     }
     window.addEventListener('hashchange', change)
     window.addEventListener('popstate', change)
@@ -74,11 +80,25 @@ export default function ArticoApp() {
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [entry.landing, entry.inviteToken])
 
+  const modalNode = modal ? (
+    <Suspense fallback={null}>
+      <SignInModal />
+    </Suspense>
+  ) : null
+
+  const fallbackScreen = (
+    <div className="aw-app is-english-pilot al-loading" data-theme={readLoadingTheme()} role="status">
+      {t('Loading your lesson…')}
+    </div>
+  )
+
   if (entry.inviteToken) {
     return (
       <>
-        <InvitePage token={entry.inviteToken} />
-        <SignInModal />
+        <Suspense fallback={fallbackScreen}>
+          <InvitePage token={entry.inviteToken} />
+        </Suspense>
+        {modalNode}
       </>
     )
   }
@@ -86,18 +106,20 @@ export default function ArticoApp() {
   if (entry.landing) {
     return (
       <>
-        <Landing />
-        <SignInModal />
+        <Suspense fallback={fallbackScreen}>
+          <Landing />
+        </Suspense>
+        {modalNode}
       </>
     )
   }
 
   return (
     <>
-      <Suspense fallback={<div className="aw-app is-english-pilot al-loading" data-theme={readLoadingTheme()} role="status">{t('Loading your lesson…')}</div>}>
+      <Suspense fallback={fallbackScreen}>
         <LearningApp prepareRoute={prepareLesson} />
       </Suspense>
-      <SignInModal />
+      {modalNode}
     </>
   )
 }

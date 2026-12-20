@@ -1,5 +1,6 @@
 import { useLanguage } from './Language'
 import { applicationTracks } from './applicationTracks'
+import { loadApplication } from './screenLoaders'
 import TrackArtwork from './TrackArtwork'
 import ApplicationArtwork from './ApplicationArtwork'
 import Glyph from './Glyph'
@@ -24,9 +25,13 @@ function replayArtwork(event) {
 }
 
 function CourseCover({ track, title }) {
+  const onHover = (event) => {
+    replayArtwork(event)
+    void loadApplication().catch(() => {})
+  }
   return (
     <a className="ag-cover" data-course={track.id} href={'#/application/' + track.id}
-      onPointerEnter={replayArtwork} onFocus={replayArtwork}>
+      onPointerEnter={onHover} onFocus={onHover}>
       <div className="ag-art">
         <ApplicationArtwork name={track.id} />
       </div>

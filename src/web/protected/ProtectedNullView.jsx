@@ -17,6 +17,9 @@ export const RefWritingView = NullView
 export const RefSpeakingView = NullView
 export const RefPracticePaperPage = NullView
 export const RefGuidedWalkthrough = NullView
+export const RefCdiPracticeSession = NullView
+export const CdiWritingFeedback = NullView
+export const CdiSpeakingFeedback = NullView
 
 // Other Half locked views (essay stays open on #/other-half)
 export const OhAdultReferenceView = NullView

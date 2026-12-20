@@ -4,12 +4,20 @@ import ToeicReviewAudioNotice from './components/ToeicReviewAudioNotice'
 import ToeicIcon from './components/ToeicIcons'
 import ToeicWaveformPlayer from './components/ToeicWaveformPlayer'
 import ToeicGraphicCard from './components/ToeicGraphicCard'
-import { ORIGINAL_PART_DIRECTIONS } from './ToeicPracticeRunner'
+import {
+  ETS_PART_DIRECTIONS,
+  EtsBookletFooter,
+  EtsDirectionsBox,
+  EtsDocument,
+  EtsQuestionItem,
+  EtsReferenceLine,
+} from './components/ToeicEtsBooklet'
 import { formatMmSs } from './toeicState'
 import { toeicHash, toeicPartByNumber } from './toeicNavigation'
 
 const FULL_READING_LIMIT_SECONDS = 75 * 60
 const DIAGNOSTIC_READING_LIMIT_SECONDS = 15 * 60
+const PART5_PER_PAGE = 6
 
 function playSoundCheckChime() {
   try {
@@ -46,7 +54,17 @@ function buildListeningSteps(listening) {
 function buildReadingSteps(reading) {
   if (!reading) return []
   const steps = []
-  for (const item of reading.part5 || []) steps.push({ id: `r-q${item.number}`, part: 5, kind: 'part5', range: [item.number, item.number], data: item })
+  const p5 = reading.part5 || []
+  for (let i = 0; i < p5.length; i += PART5_PER_PAGE) {
+    const chunk = p5.slice(i, i + PART5_PER_PAGE)
+    steps.push({
+      id: `r-p5-${chunk[0].number}-${chunk[chunk.length - 1].number}`,
+      part: 5,
+      kind: 'part5page',
+      range: [chunk[0].number, chunk[chunk.length - 1].number],
+      data: { items: chunk },
+    })
+  }
   for (const set of reading.part6 || []) steps.push({ id: set.id, part: 6, kind: 'part6', range: set.range, data: set })
   for (const set of reading.part7 || []) steps.push({ id: set.id, part: 7, kind: 'part7', range: set.range, data: set })
   return steps
@@ -71,58 +89,9 @@ function flattenQuestionMap(listening, reading) {
 function stepQuestions(step) {
   if (!step) return []
   if (step.kind === 'part1' || step.kind === 'part2' || step.kind === 'part5') return [step.data]
+  if (step.kind === 'part5page') return step.data.items || []
   if (step.kind === 'part6') return step.data.blanks || []
   return step.data.questions || []
-}
-
-function PaperDocCompact({ doc }) {
-  if (!doc) return null
-  return (
-    <div className={`paperDoc${doc.meta?.length ? ' order' : ''}`} lang="en">
-      {doc.meta?.length > 0 && (
-        <div className="from">
-          {doc.meta.map(([k, v]) => (
-            <div key={k}>
-              <b>{k}:</b> {v}
-            </div>
-          ))}
-        </div>
-      )}
-      {doc.title && <h3 style={{ fontSize: 16, marginBottom: 6 }}>{doc.title}</h3>}
-      {doc.subtitle && <p className="sm mute" style={{ marginTop: 0 }}>{doc.subtitle}</p>}
-      {doc.genre === 'chat' && Array.isArray(doc.messages) ? (
-        doc.messages.map((m, i) => (
-          <p key={i}>
-            <b>{m.sender} ({m.time}):</b> {m.text}
-          </p>
-        ))
-      ) : (
-        <>
-          {doc.paragraphs?.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-          {doc.table && (
-            <table>
-              <thead>
-                <tr>
-                  {doc.table.headers.map((h) => <th key={h}>{h}</th>)}
-                </tr>
-              </thead>
-              <tbody>
-                {doc.table.rows.map((r, ri) => (
-                  <tr key={ri}>
-                    {r.map((c, ci) => <td key={ci}>{c}</td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
-          {doc.bullets?.map((b, i) => <p key={i}>· {b}</p>)}
-          {doc.footerNote && <p style={{ fontSize: 13 }}>{doc.footerNote}</p>}
-        </>
-      )}
-    </div>
-  )
 }
 
 export default function ToeicMockEngine({
@@ -162,13 +131,62 @@ export default function ToeicMockEngine({
   const finishedRef = useRef(false)
   const autoAdvanceRef = useRef(null)
   const readingPartRef = useRef(5)
+  const sheetListRef = useRef(null)
+  const activeSheetRowRef = useRef(null)
   const saveCheckpointRef = useRef(onSaveCheckpoint)
   saveCheckpointRef.current = onSaveCheckpoint
 
-  const currentStep = stage === 'listening' ? listeningSteps[stepIdx] : stage === 'reading' ? readingSteps[stepIdx] : null
+  const stepsList = stage === 'listening' ? listeningSteps : stage === 'reading' ? readingSteps : []
+  const safeStepIdx = Math.min(stepIdx, Math.max(0, stepsList.length - 1))
+  const currentStep = stepsList[safeStepIdx] || null
   const activeQuestions = useMemo(() => stepQuestions(currentStep), [currentStep])
+  const activeNumberSet = useMemo(() => new Set(activeQuestions.map((q) => q.number)), [activeQuestions])
+  const firstActiveNumber = activeQuestions[0]?.number ?? null
   const nextListeningAudio =
-    stage === 'listening' && stepIdx + 1 < listeningSteps.length ? listeningSteps[stepIdx + 1]?.data?.audioSrc || null : null
+    stage === 'listening' && safeStepIdx + 1 < listeningSteps.length ? listeningSteps[safeStepIdx + 1]?.data?.audioSrc || null : null
+
+  // Map each question number in Reading to its step index so clicking any row on the OMR sheet jumps straight there
+  const readingStepByQuestion = useMemo(() => {
+    const map = new Map()
+    readingSteps.forEach((step, idx) => {
+      for (const q of stepQuestions(step)) map.set(q.number, idx)
+    })
+    return map
+  }, [readingSteps])
+
+  const allSectionQuestions = useMemo(
+    () => stepsList.flatMap((s) => stepQuestions(s).map((q) => ({ number: q.number, part: s.part }))),
+    [stepsList],
+  )
+
+  const part2Block = useMemo(() => {
+    if (!currentStep || currentStep.kind !== 'part2') return []
+    const p2Items = form.listening?.part2 || []
+    const idxInP2 = p2Items.findIndex((x) => x.number === currentStep.data.number)
+    const blockStart = Math.floor(Math.max(0, idxInP2) / 10) * 10
+    return p2Items.slice(blockStart, blockStart + 10)
+  }, [currentStep, form.listening])
+
+  const sheetParts = useMemo(() => {
+    const groups = []
+    for (const q of allSectionQuestions) {
+      const last = groups[groups.length - 1]
+      if (!last || last.part !== q.part) groups.push({ part: q.part, items: [q] })
+      else last.items.push(q)
+    }
+    return groups
+  }, [allSectionQuestions])
+
+  // Auto-scroll the active OMR row smoothly into center when changing steps
+  useEffect(() => {
+    const list = sheetListRef.current
+    const row = activeSheetRowRef.current
+    if (!list || !row) return
+    const listRect = list.getBoundingClientRect()
+    const rowRect = row.getBoundingClientRect()
+    const delta = (rowRect.top - listRect.top) - list.clientHeight / 2 + rowRect.height / 2
+    list.scrollTop = Math.max(0, list.scrollTop + delta)
+  }, [firstActiveNumber, stage])
 
   useEffect(() => {
     if (stage === 'reading' && currentStep) readingPartRef.current = currentStep.part
@@ -182,21 +200,21 @@ export default function ToeicMockEngine({
       launcherId: launcherId || form.id,
       mode,
       stage,
-      stepIdx,
+      stepIdx: safeStepIdx,
       answers,
       listeningElapsed,
       readingDeadlineMs,
       readingPartSeconds,
       interruptions,
     })
-  }, [answers, form.id, interruptions, launcherId, listeningElapsed, mode, readingDeadlineMs, readingPartSeconds, stage, stepIdx])
+  }, [answers, form.id, interruptions, launcherId, listeningElapsed, mode, readingDeadlineMs, readingPartSeconds, safeStepIdx, stage])
 
   useEffect(() => {
     if (stage !== 'listening') return undefined
     const id = window.setInterval(() => setListeningElapsed((p) => p + 1), 1000)
     const onVis = () => {
       if (document.hidden) {
-        setInterruptions((prev) => [...prev, { at: new Date().toISOString(), reason: 'tab-hidden', stepIdx }])
+        setInterruptions((prev) => [...prev, { at: new Date().toISOString(), reason: 'tab-hidden', stepIdx: safeStepIdx }])
       }
     }
     document.addEventListener('visibilitychange', onVis)
@@ -204,7 +222,7 @@ export default function ToeicMockEngine({
       window.clearInterval(id)
       document.removeEventListener('visibilitychange', onVis)
     }
-  }, [stage, stepIdx])
+  }, [stage, safeStepIdx])
 
   const buildReport = useCallback(() => {
     const partStats = {}
@@ -338,28 +356,32 @@ export default function ToeicMockEngine({
     if (!hasCheckpoint) return startFresh()
     finishedRef.current = false
     setAnswers(savedCheckpoint.answers || {})
-    setStepIdx(savedCheckpoint.stepIdx || 0)
     setListeningElapsed(savedCheckpoint.listeningElapsed || 0)
     setReadingPartSeconds(savedCheckpoint.readingPartSeconds || { 5: 0, 6: 0, 7: 0 })
     setInterruptions([...(savedCheckpoint.interruptions || []), { at: new Date().toISOString(), reason: 'resumed', stepIdx: savedCheckpoint.stepIdx || 0 }])
     if (savedCheckpoint.stage === 'reading') {
+      const clampedIdx = Math.min(savedCheckpoint.stepIdx || 0, Math.max(0, readingSteps.length - 1))
+      setStepIdx(clampedIdx)
       const dl = savedCheckpoint.readingDeadlineMs || Date.now() + readingLimitSeconds * 1000
       setReadingDeadlineMs(dl)
       setReadingSecondsLeft(Math.max(0, Math.ceil((dl - Date.now()) / 1000)))
       setStage('reading')
     } else if (savedCheckpoint.stage === 'transition') {
+      setStepIdx(0)
       setStage('transition')
     } else {
+      const clampedIdx = Math.min(savedCheckpoint.stepIdx || 0, Math.max(0, listeningSteps.length - 1))
+      setStepIdx(clampedIdx)
       setStage('listening')
     }
   }
 
   const nextListening = useCallback(() => {
     window.clearTimeout(autoAdvanceRef.current)
-    if (stepIdx < listeningSteps.length - 1) setStepIdx((i) => i + 1)
+    if (safeStepIdx < listeningSteps.length - 1) setStepIdx(safeStepIdx + 1)
     else if (mode === 'listening') finishExam()
     else setStage('transition')
-  }, [finishExam, listeningSteps.length, mode, stepIdx])
+  }, [finishExam, listeningSteps.length, mode, safeStepIdx])
 
   const beginReading = () => {
     setStepIdx(0)
@@ -368,7 +390,7 @@ export default function ToeicMockEngine({
     setStage('reading')
   }
 
-  // SETUP SCREEN (calm prototype style)
+  // SETUP SCREEN (Official ETS Test Book Cover layout)
   if (stage === 'setup') {
     const lCount = listeningSteps.reduce((n, s) => n + stepQuestions(s).length, 0)
     const rCount = readingSteps.reduce((n, s) => n + stepQuestions(s).length, 0)
@@ -379,31 +401,66 @@ export default function ToeicMockEngine({
           <span>{ja ? '模擬試験' : 'Mock tests'}</span>
         </button>
 
-        <h1 className="late">{ja ? form.jaTitle || form.title : form.title}</h1>
-        <p className="late mute">
-          {mode !== 'reading' ? `Listening ${lCount} Qs` : ''}
-          {mode !== 'reading' && mode !== 'listening' ? ' · ' : ''}
-          {mode !== 'listening' ? `Reading ${rCount} Qs (${Math.round(readingLimitSeconds / 60)} min)` : ''}
-        </p>
+        <section className="ets-cover-card" aria-label={form.title}>
+          <div className="ets-cover-top">
+            <div>
+              <div className="ets-cover-form">{form.code || form.id.toUpperCase()}</div>
+              <h1 className="ets-cover-title">
+                {ja ? form.jaTitle || form.title : form.title}
+              </h1>
+            </div>
+            <div className="ets-cover-icons" aria-hidden="true">
+              {mode !== 'reading' && (
+                <span className="ets-cover-icon-box">
+                  <ToeicIcon name="headphones" />
+                </span>
+              )}
+              {mode !== 'reading' && mode !== 'listening' && <b>+</b>}
+              {mode !== 'listening' && (
+                <span className="ets-cover-icon-box">
+                  <ToeicIcon name="book-open" />
+                </span>
+              )}
+            </div>
+          </div>
 
-        {exposedInfo && mode === 'full' && (
-          <p className="late miss">
-            {ja
-              ? `注意: このフォームは以前にセクション模試 (${exposedInfo.via}) で使用済みです。`
-              : `Note: This form was previously opened in a section mock (${exposedInfo.via}).`}
-          </p>
-        )}
+          <div className="ets-cover-grid">
+            {mode !== 'reading' && (
+              <div className="ets-cover-sec">
+                <strong>LISTENING TEST</strong>
+                <span>
+                  {lCount} questions · Parts 1-4 · {isDiagnostic ? '~10 min' : '~45 min'}
+                </span>
+              </div>
+            )}
+            {mode !== 'listening' && (
+              <div className="ets-cover-sec">
+                <strong>READING TEST</strong>
+                <span>
+                  {rCount} questions · Parts 5-7 · {Math.round(readingLimitSeconds / 60)} min
+                </span>
+              </div>
+            )}
+          </div>
 
-        <div className="callout late">
-          <h3>{ja ? '開始前チェック' : 'Before you begin'}</h3>
-          <p>
+          {exposedInfo && mode === 'full' && (
+            <p className="miss sm" style={{ marginBottom: 12 }}>
+              {ja
+                ? `注意: このフォームは以前にセクション模試 (${exposedInfo.via}) で使用済みです。`
+                : `Note: This form was previously opened in a section mock (${exposedInfo.via}).`}
+            </p>
+          )}
+
+          <p className="ets-cover-rules">
             {ja
-              ? 'リスニング音声は1回のみ再生されます。リーディングでは問題用紙に書き込まず、時間終了で自動提出されます。結果は素点（正答数・無回答数・パート別）で報告します。'
-              : 'Each Listening recording plays once with no replay. Reading shares one deadline clock across Parts 5-7 and submits automatically at 00:00. Results report exact raw counts only.'}
+              ? 'リスニング音声は1回のみ再生されます。リーディングは1つの制限時間をPart 5-7で共有し、解答用紙の番号から自由に問題へ戻れます。'
+              : 'Each Listening recording plays once with no replay. Reading shares one clock across Parts 5-7 and lets you jump back to any question from the answer sheet.'}
           </p>
-          {mode !== 'reading' && listeningSteps.some(step => isReviewRecordingHeld(step.data?.audioSrc)) && (
+
+          {mode !== 'reading' && listeningSteps.some((step) => isReviewRecordingHeld(step.data?.audioSrc)) && (
             <ToeicReviewAudioNotice language={language} />
           )}
+
           <div className="studyFoot">
             {mode !== 'reading' && (
               <button
@@ -419,7 +476,7 @@ export default function ToeicMockEngine({
               </button>
             )}
             <button type="button" className="action" onClick={startFresh}>
-              <span>{ja ? '開始する' : 'Start test'}</span>
+              <span>{ja ? 'テストを開始' : 'Start test'}</span>
               <ToeicIcon name="arrow-right" />
             </button>
             {hasCheckpoint && (
@@ -433,7 +490,7 @@ export default function ToeicMockEngine({
               </button>
             )}
           </div>
-        </div>
+        </section>
       </div>
     )
   }
@@ -441,38 +498,43 @@ export default function ToeicMockEngine({
   // TRANSITION
   if (stage === 'transition') {
     return (
-      <div className="callout late">
-        <h2>{ja ? 'リスニング終了 · リーディングへ' : 'Listening complete · Reading next'}</h2>
-        <p>
+      <section className="ets-cover-card">
+        <div className="ets-section-head">END OF LISTENING TEST</div>
+        <p className="ets-cover-rules" style={{ marginTop: 10 }}>
           {ja
-            ? `リスニングの解答は確定しました。準備ができたら ${Math.round(readingLimitSeconds / 60)} 分のリーディングを開始してください。`
-            : `Your Listening answers are locked. Start the ${Math.round(readingLimitSeconds / 60)}-minute Reading section when ready.`}
+            ? `リスニングの解答は確定しました。準備ができたら ${Math.round(readingLimitSeconds / 60)} 分のリーディング（Part 5-7）を開始してください。`
+            : `Your Listening answers are locked. Turn to Part 5 to begin the ${Math.round(readingLimitSeconds / 60)}-minute Reading test.`}
         </p>
         <div className="studyFoot">
           <button type="button" className="action" onClick={beginReading}>
-            <span>{ja ? 'リーディングを開始' : 'Start Reading'}</span>
+            <span>{ja ? 'リーディングを開始' : 'Turn to Part 5'}</span>
             <ToeicIcon name="arrow-right" />
           </button>
         </div>
-      </div>
+      </section>
     )
   }
 
-  // ACTIVE EXAM (.mockBar + .bookDesk)
+  // ACTIVE EXAM (.mockBar + .bookDesk.ets-desk)
   if ((stage === 'listening' || stage === 'reading') && currentStep) {
     const isListening = stage === 'listening'
-    const stepsList = isListening ? listeningSteps : readingSteps
     const partMeta = toeicPartByNumber(currentStep.part)
-    const allSectionQuestions = stepsList.flatMap((s) => stepQuestions(s).map((q) => ({ number: q.number, part: s.part })))
+    const isFirstStepOfPart = safeStepIdx === 0 || stepsList[safeStepIdx - 1]?.part !== currentStep.part
+    const isFirstStepOfSection = safeStepIdx === 0
+    const isLastStepOfSection = safeStepIdx === stepsList.length - 1
+
+    const bookletPageNum = isListening ? safeStepIdx + 2 : listeningSteps.length + safeStepIdx + 2
 
     return (
       <div>
-        {nextListeningAudio && !isReviewRecordingHeld(nextListeningAudio) && <audio src={nextListeningAudio} preload="auto" style={{ display: 'none' }} />}
+        {nextListeningAudio && !isReviewRecordingHeld(nextListeningAudio) && (
+          <audio src={nextListeningAudio} preload="auto" style={{ display: 'none' }} />
+        )}
 
         <div className="mockBar split">
           <div>
             <small>
-              {isListening ? 'Listening' : 'Reading'} · {stepIdx + 1} / {stepsList.length}
+              {isListening ? 'Listening Test' : 'Reading Test'} · Page {safeStepIdx + 1} / {stepsList.length}
             </small>
             <h2>
               Part {currentStep.part} · {ja ? partMeta.jaName : partMeta.name}
@@ -487,168 +549,147 @@ export default function ToeicMockEngine({
           </div>
         </div>
 
-        <div className="bookDesk">
-          <section className={`booklet p${currentStep.part} zeroMark`} aria-label="Test booklet">
-            <div className="directions" lang="en">
-              <b>PART {currentStep.part}</b>
-              <p>
-                <b>Directions</b> &nbsp;{form.directions?.[String(currentStep.part)] || ORIGINAL_PART_DIRECTIONS[currentStep.part]}
-              </p>
-            </div>
+        <div className="bookDesk ets-desk">
+          <section className={`booklet ets-booklet p${currentStep.part} zeroMark`} aria-label="Test booklet">
+            {isFirstStepOfPart ? (
+              <EtsDirectionsBox
+                part={currentStep.part}
+                sectionStart={isFirstStepOfSection ? (isListening ? 'listening' : 'reading') : null}
+                directions={form.directions?.[String(currentStep.part)] || ETS_PART_DIRECTIONS[currentStep.part]}
+              />
+            ) : (
+              <div className="ets-part-kicker">PART {currentStep.part}</div>
+            )}
 
             {currentStep.kind === 'part1' && (
-              <div className="item">
-                <b>{currentStep.data.number}.</b>
-                <img className="bookPhoto" src={currentStep.data.photo.src} alt={currentStep.data.photo.alt} />
+              <div className="ets-p1-stack">
+                <div className="ets-p1-item">
+                  <b className="ets-p1-num">{currentStep.data.number}.</b>
+                  <div>
+                    <img
+                      className="ets-p1-photo"
+                      src={currentStep.data.photo.src}
+                      alt={currentStep.data.photo.alt}
+                    />
+                  </div>
+                </div>
               </div>
             )}
 
             {currentStep.kind === 'part2' && (
-              <div className="spoken" lang="en">
-                <b>{currentStep.data.number}.</b>
-                <span>Mark your choice on the answer sheet.</span>
+              <div className="ets-p2-list" lang="en">
+                {part2Block.map((it) => {
+                  const isActive = it.number === currentStep.data.number
+                  return (
+                    <div key={it.number} className={`ets-p2-row${isActive ? ' is-active' : ''}`}>
+                      <b>{it.number}.</b>
+                      <span>Mark your answer on your answer sheet.</span>
+                    </div>
+                  )
+                })}
               </div>
             )}
 
             {currentStep.kind === 'part34' && (
-              <div>
-                {currentStep.data.graphic && (
-                  <div style={{ marginBottom: 16 }}>
-                    <ToeicGraphicCard graphic={currentStep.data.graphic} showBridge={false} language={language} />
+              currentStep.data.graphic ? (
+                <div className="ets-p34-with-graphic">
+                  <ToeicGraphicCard graphic={currentStep.data.graphic} showBridge={false} language={language} />
+                  <div className="ets-q-stack">
+                    {currentStep.data.questions.map((q) => (
+                      <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                    ))}
+                    <div className="ets-set-rule" aria-hidden="true" />
                   </div>
-                )}
-                <div className={`bookColumns p${currentStep.part}`}>
-                  {currentStep.data.questions.map((q) => (
-                    <div key={q.number} className="item" lang="en">
-                      <b>{q.number}.</b>
-                      <div>
-                        <div>{q.prompt}</div>
-                        {q.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
                 </div>
-              </div>
+              ) : (
+                <div className="ets-q-stack">
+                  {currentStep.data.questions.map((q) => (
+                    <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                  ))}
+                  <div className="ets-set-rule" aria-hidden="true" />
+                </div>
+              )
             )}
 
-            {currentStep.kind === 'part5' && (
-              <div className="item" lang="en">
-                <b>{currentStep.data.number}.</b>
-                <div>
-                  <div>{currentStep.data.sentence}</div>
-                  {currentStep.data.options.map((o) => (
-                    <div key={o.key} className="printOption">
-                      <span>({o.key})</span>
-                      <span>{o.text}</span>
-                    </div>
-                  ))}
-                </div>
+            {currentStep.kind === 'part5page' && (
+              <div className="ets-q-grid-2">
+                {currentStep.data.items.map((item) => (
+                  <EtsQuestionItem
+                    key={item.number}
+                    number={item.number}
+                    sentence={item.sentence}
+                    options={item.options}
+                  />
+                ))}
               </div>
             )}
 
             {currentStep.kind === 'part6' && (
               <div>
-                <p className="ref" lang="en">
-                  <b>Questions {currentStep.range[0]}-{currentStep.range[1]}</b> refer to the following document.
-                </p>
-                <div className="paperDoc order" lang="en">
-                  {currentStep.data.doc.meta?.length > 0 && (
-                    <div className="from">
-                      {currentStep.data.doc.meta.map(([k, v]) => (
-                        <div key={k}><b>{k}:</b> {v}</div>
-                      ))}
-                    </div>
-                  )}
-                  {currentStep.data.doc.paragraphs.map((para, pi) => (
-                    <p key={pi}>
-                      {para.map((seg, si) =>
-                        typeof seg === 'string' ? seg : seg.blank ? <span key={si} className="gap">-------<small>{seg.blank}.</small></span> : seg.text || '',
-                      )}
-                    </p>
-                  ))}
-                </div>
-                <div className="bookColumns p6">
+                <EtsReferenceLine range={currentStep.range} docs={[currentStep.data.doc]} />
+                <EtsDocument doc={currentStep.data.doc} isPart6={true} blanks={currentStep.data.blanks} />
+                <div className="ets-q-grid-2">
                   {currentStep.data.blanks.map((b) => (
-                    <div key={b.number} className="item" lang="en">
-                      <b>{b.number}.</b>
-                      <div>
-                        {b.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                    <EtsQuestionItem key={b.number} number={b.number} options={b.options} />
                   ))}
                 </div>
               </div>
             )}
 
             {currentStep.kind === 'part7' && (
-              <div className="spread">
+              currentStep.data.docs.length === 1 ? (
+                <div className="ets-p7-single">
+                  <EtsReferenceLine range={currentStep.range} docs={currentStep.data.docs} />
+                  <EtsDocument doc={currentStep.data.docs[0]} />
+                  <div className="ets-q-grid-2">
+                    {currentStep.data.questions.map((q) => (
+                      <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                    ))}
+                  </div>
+                </div>
+              ) : (
                 <div>
-                  <p className="ref" lang="en">
-                    <b>Questions {currentStep.range[0]}-{currentStep.range[1]}</b> refer to the following {currentStep.data.docs.length > 1 ? 'documents' : 'document'}.
-                  </p>
-                  {currentStep.data.docs.map((doc) => (
-                    <PaperDocCompact key={doc.id} doc={doc} />
-                  ))}
-                </div>
-                <div className="bookColumns p7">
-                  {currentStep.data.questions.map((q) => (
-                    <div key={q.number} className="item" lang="en">
-                      <b>{q.number}.</b>
-                      <div>
-                        <div>{q.prompt}</div>
-                        {q.options.map((o) => (
-                          <div key={o.key} className="printOption">
-                            <span>({o.key})</span>
-                            <span>{o.text}</span>
-                          </div>
-                        ))}
-                      </div>
+                  <EtsReferenceLine range={currentStep.range} docs={currentStep.data.docs} />
+                  <div className="ets-p7-spread">
+                    <div>
+                      {currentStep.data.docs.map((doc) => (
+                        <EtsDocument key={doc.id} doc={doc} />
+                      ))}
                     </div>
-                  ))}
+                    <div className="ets-q-stack">
+                      {currentStep.data.questions.map((q) => (
+                        <EtsQuestionItem key={q.number} number={q.number} prompt={q.prompt} options={q.options} />
+                      ))}
+                    </div>
+                  </div>
                 </div>
-              </div>
+              )
             )}
 
-            <div className="split studyFoot">
-              {!isListening ? (
-                <button type="button" className="bare" disabled={stepIdx === 0} onClick={() => setStepIdx((i) => Math.max(0, i - 1))}>
-                  <ToeicIcon name="chevron-left" />
-                  <span>{ja ? '前へ' : 'Previous'}</span>
-                </button>
-              ) : (
-                <span className="sm mute">{ja ? 'リスニングは前へ戻れません' : 'Listening moves forward only'}</span>
-              )}
-
-              {isListening ? (
-                <button type="button" className="bare" onClick={nextListening}>
-                  <span>{stepIdx < listeningSteps.length - 1 ? (ja ? '次へ' : 'Next') : (ja ? 'リーディングへ' : 'Finish Listening')}</span>
-                  <ToeicIcon name="chevron-right" />
-                </button>
-              ) : stepIdx < readingSteps.length - 1 ? (
-                <button type="button" className="bare" onClick={() => setStepIdx((i) => i + 1)}>
-                  <span>{ja ? '次へ' : 'Next'}</span>
-                  <ToeicIcon name="chevron-right" />
-                </button>
-              ) : (
-                <button type="button" className="bare" onClick={finishExam}>
-                  <span>{ja ? '提出する' : 'Submit test'}</span>
-                  <ToeicIcon name="arrow-right" />
-                </button>
-              )}
-            </div>
+            <EtsBookletFooter
+              pageNumber={bookletPageNum}
+              showPrev={!isListening && safeStepIdx > 0}
+              onPrev={() => setStepIdx(Math.max(0, safeStepIdx - 1))}
+              showGoOn={true}
+              onGoOn={
+                isListening
+                  ? nextListening
+                  : !isLastStepOfSection
+                    ? () => setStepIdx(safeStepIdx + 1)
+                    : finishExam
+              }
+              goOnLabel={
+                !isLastStepOfSection
+                  ? 'GO ON TO THE NEXT PAGE'
+                  : isListening
+                    ? (mode === 'listening' ? 'FINISH LISTENING' : 'TURN TO PART 5')
+                    : 'SUBMIT TEST'
+              }
+              endBanner={isLastStepOfSection ? (isListening ? 'listening' : 'reading') : null}
+            />
           </section>
 
-          <section className="sheet" aria-label="Answer sheet">
+          <section className="sheet ets-sheet" aria-label="Answer sheet">
             {isListening && currentStep.data.audioSrc && (
               <ToeicWaveformPlayer
                 key={currentStep.id}
@@ -662,34 +703,60 @@ export default function ToeicMockEngine({
               />
             )}
 
-            <div className="sheetTitle">
-              <h3>{ja ? '解答用紙' : 'Answer sheet'}</h3>
-              <span className="sm mute">
+            <div className="ets-sheet-head">
+              <h3>{ja ? '解答用紙' : 'Answer Sheet'}</h3>
+              <span>
                 {allSectionQuestions.filter((q) => Boolean(answers[q.number])).length} / {allSectionQuestions.length}
               </span>
             </div>
 
-            <div className="bubblesheet">
-              {activeQuestions.map((q) => {
-                const letters = currentStep.part === 2 ? ['A', 'B', 'C'] : ['A', 'B', 'C', 'D']
-                return (
-                  <div key={q.number} className="sheetRow current" role="group" aria-label={`Question ${q.number}`}>
-                    <b>{q.number}</b>
-                    {letters.map((l) => (
-                      <button
-                        key={l}
-                        type="button"
-                        className="oval"
-                        aria-pressed={answers[q.number] === l}
-                        aria-label={`${q.number} ${l}`}
-                        onClick={() => setAnswers((prev) => ({ ...prev, [q.number]: l }))}
+            <div ref={sheetListRef} className="bubblesheet">
+              {sheetParts.map((group) => (
+                <div key={group.part}>
+                  <div className="ets-sheet-part">PART {group.part}</div>
+                  {group.items.map((q) => {
+                    const letters = q.part === 2 ? ['A', 'B', 'C'] : ['A', 'B', 'C', 'D']
+                    const isCurrent = activeNumberSet.has(q.number)
+                    const isFirstCurrent = q.number === firstActiveNumber
+                    const canJump = !isListening && readingStepByQuestion.has(q.number)
+                    const canMark = !isListening || isCurrent
+                    return (
+                      <div
+                        key={q.number}
+                        ref={isFirstCurrent ? activeSheetRowRef : undefined}
+                        className={`sheetRow${isCurrent ? ' current' : ''}`}
+                        role="group"
+                        aria-label={`Question ${q.number}`}
                       >
-                        {l}
-                      </button>
-                    ))}
-                  </div>
-                )
-              })}
+                        <button
+                          type="button"
+                          className="sheetRowNum"
+                          disabled={!canJump}
+                          onClick={() => {
+                            if (canJump) setStepIdx(readingStepByQuestion.get(q.number))
+                          }}
+                          title={canJump ? `Jump to Question ${q.number}` : undefined}
+                        >
+                          {q.number}
+                        </button>
+                        {letters.map((l) => (
+                          <button
+                            key={l}
+                            type="button"
+                            className="oval"
+                            disabled={!canMark}
+                            aria-pressed={answers[q.number] === l}
+                            aria-label={`${q.number} ${l}`}
+                            onClick={() => setAnswers((prev) => ({ ...prev, [q.number]: l }))}
+                          >
+                            {l}
+                          </button>
+                        ))}
+                      </div>
+                    )
+                  })}
+                </div>
+              ))}
             </div>
 
             <button
@@ -713,7 +780,7 @@ export default function ToeicMockEngine({
     )
   }
 
-  // RESULTS (Exact Prototype results() flat folds - honest raw counts only!)
+  // RESULTS (honest raw counts only)
   const report = finalReport
   if (!report) return null
   const activeParts = [1, 2, 3, 4, 5, 6, 7].filter((p) => report.partStats[p]?.total > 0)

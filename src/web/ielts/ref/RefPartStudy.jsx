@@ -4,6 +4,53 @@ import { useRefAudioClip } from './RefAudioPlayer.jsx'
 import { IconChevronDown, IconPause, IconVolume2 } from './RefIcons.jsx'
 import './ielts-part-study.css'
 
+const KEY_ORDER = ['rejected', 'cue', 'answer']
+
+function getMarkLabels(skill) {
+  if (skill === 'writing' || skill === 'speaking') {
+    return { rejected: 'Avoid', cue: 'Signal', answer: 'Key move' }
+  }
+  return { rejected: 'Distractor', cue: 'Cue', answer: 'Answer' }
+}
+
+function AnnotatedQuote({ text, marks }) {
+  if (!marks || !marks.length) return text
+  const nodes = []
+  let cursor = 0
+  for (const [phrase, kind] of marks) {
+    const idx = text.indexOf(phrase, cursor)
+    if (idx < 0) continue
+    if (idx > cursor) nodes.push(text.slice(cursor, idx))
+    nodes.push(
+      <mark key={`${idx}-${kind}`} className={`ink-${kind}`}>
+        {phrase}
+      </mark>
+    )
+    cursor = idx + phrase.length
+  }
+  if (cursor < text.length) nodes.push(text.slice(cursor))
+  return <>{nodes}</>
+}
+
+function PromptLine({ text }) {
+  const limitMatch = text.match(/^(.*?)\s*\((ONE WORD ONLY|A NUMBER ONLY|NO MORE THAN TWO WORDS|A NUMBER AND\/OR ONE WORD|Choose A-D)\)\s*$/)
+  const mainText = limitMatch ? limitMatch[1] : text
+  const limit = limitMatch ? limitMatch[2] : null
+  const segments = mainText.split(/(_{3,})/)
+  return (
+    <>
+      <span>
+        {segments.map((part, idx) =>
+          /^_{3,}$/.test(part)
+            ? <span key={idx} className="part-example-blank" aria-label="blank" />
+            : <React.Fragment key={idx}>{part}</React.Fragment>
+        )}
+      </span>
+      {limit && <span className="part-example-limit">{limit}</span>}
+    </>
+  )
+}
+
 function ExampleRecording({ range: [audioId, first, last] }) {
   const clip = useRefAudioClip(audioId)
   if (!clip.track.src || !clip.track.lines[first] || !clip.track.lines[last]) return null
@@ -11,99 +58,124 @@ function ExampleRecording({ range: [audioId, first, last] }) {
     <div className="part-recording">
       <button
         type="button"
-        className="secondary"
+        className="part-audio-pill"
+        aria-pressed={clip.playing}
         onClick={() => clip.playing ? clip.stop() : clip.segment(first, last)}
       >
-        {clip.playing ? <IconPause size={17} /> : <IconVolume2 size={17} />}
-        {clip.playing ? 'Pause recording' : 'Hear the example'}
+        {clip.playing ? <IconPause size={14} /> : <IconVolume2 size={14} />}
+        <span>{clip.playing ? 'Pause' : 'Listen'}</span>
       </button>
-      {clip.problem && <p role="status">{clip.problem} You can read the example below.</p>}
+      {clip.problem && <p className="part-recording-note" role="status">{clip.problem}</p>}
     </div>
   )
 }
 
-function ExampleCard({ example, main }) {
-  const [label, heading, prompt, quote, answer, explanation, audioRange, meta] = example
+function ExampleCard({ example, skill, showMarks }) {
+  const [label, prompt, quote, answer, explanation, audioRange, meta] = example
+  const reasonLabel = skill === 'speaking' ? 'Why it works' : skill === 'writing' ? 'Key move' : 'Answer'
   return (
     <article className="part-example-card" aria-label={label}>
       <div className="part-example-source">
-        <span className="part-example-tag">{label}</span>
-        <h3>{heading}</h3>
-        {meta?.rule && <p className="part-example-rule">{meta.rule}</p>}
-        <p className="part-example-prompt">{prompt}</p>
-        {audioRange && <ExampleRecording range={audioRange} />}
-        <blockquote>{quote}</blockquote>
+        <div className="part-example-top">
+          <span className="part-example-tag">{label}</span>
+          {audioRange && <ExampleRecording range={audioRange} />}
+        </div>
+        <p className="part-example-prompt"><PromptLine text={prompt} /></p>
+        <blockquote>
+          <AnnotatedQuote text={quote} marks={showMarks ? meta?.marks : null} />
+        </blockquote>
       </div>
       <div className="part-example-reason">
-        <p className="eyebrow">{main ? 'Why it works' : 'Answer and reason'}</p>
+        <p className="eyebrow">{reasonLabel}</p>
         <strong>{answer}</strong>
         <p>{explanation}</p>
-        {meta?.trap && (
-          <div className="part-example-trap">
-            <p className="eyebrow">Common trap</p>
-            <p>{meta.trap}</p>
-          </div>
-        )}
       </div>
     </article>
   )
 }
 
-function PartExamples({ examples, skill, part, unit, title, main = false, action }) {
+function AnnotationToolbar({ kinds, showMarks, onToggle, skill }) {
+  if (!kinds.length) return null
+  const labels = getMarkLabels(skill)
+  return (
+    <div className="part-marks-bar">
+      <div className={'part-marks-key' + (showMarks ? '' : ' is-muted')} aria-label="Annotation key">
+        {kinds.map((kind) => (
+          <span key={kind} className="part-key-item">
+            <span className={`part-key-swatch ink-${kind}`} aria-hidden="true" />
+            {labels[kind]}
+          </span>
+        ))}
+      </div>
+      <button
+        type="button"
+        className="part-marks-toggle"
+        aria-pressed={showMarks}
+        onClick={onToggle}
+      >
+        <span className="slider-dot" aria-hidden="true" />
+        Annotations
+      </button>
+    </div>
+  )
+}
+
+function PartExamples({ examples, skill, title, main = false, action }) {
   const labelId = useId()
-  const formatItems = examples.filter((item) => item[7]?.group !== 'skill')
-  const skillItems = examples.filter((item) => item[7]?.group === 'skill')
+  const [showMarks, setShowMarks] = useState(true)
+  const formatItems = examples.filter((item) => item[6]?.group !== 'skill')
+  const skillItems = examples.filter((item) => item[6]?.group === 'skill')
   const hasListeningSplit = skill === 'listening' && formatItems.length > 0 && skillItems.length > 0
+
+  const usedKinds = KEY_ORDER.filter((kind) =>
+    examples.some((item) => item[6]?.marks?.some(([, k]) => k === kind))
+  )
+
   const sections = hasListeningSplit
     ? [
-        {
-          id: 'formats',
-          heading: 'Question formats',
-          note: `Common question types introduced in Part ${part}.`,
-          items: formatItems,
-        },
-        {
-          id: 'skill',
-          heading: 'Listening skill',
-          note: `A core habit that helps across Part ${part}.`,
-          items: skillItems,
-        },
+        { id: 'formats', label: 'Question formats', showHeading: false, items: formatItems },
+        { id: 'skill', label: 'Listening skill', showHeading: true, items: skillItems },
       ]
-    : [{ id: 'all', heading: null, note: null, items: examples }]
+    : [{ id: 'all', label: null, showHeading: false, items: examples }]
 
-  const sectionTitle = main
-    ? title
-    : skill === 'writing'
-      ? 'Task types'
-      : hasListeningSplit
-        ? 'Question formats and skills'
-        : 'Question formats'
+  const sectionTitle = main ? title : skill === 'writing' ? 'Task types' : 'Question formats'
 
   return (
     <section className={'part-short-examples' + (main ? ' is-main-example' : '')} aria-labelledby={labelId}>
-      <header>
+      <header className="part-examples-head">
         <div className="part-example-title">
           <h2 id={labelId}>{sectionTitle}</h2>
-          {action}
+          {action || (
+            <AnnotationToolbar
+              kinds={usedKinds}
+              showMarks={showMarks}
+              onToggle={() => setShowMarks((v) => !v)}
+              skill={skill}
+            />
+          )}
         </div>
-        {!main && <p>{skill === 'listening'
-          ? `Understand each format, hear a real example and spot the common trap in Part ${part}.`
-          : skill === 'reading'
-            ? `Understand each format, see how the evidence works and avoid common traps. Formats can appear in any ${unit.toLowerCase()}.`
-            : `Understand each task type, study a focused example and avoid common traps.`}</p>}
+        {action && usedKinds.length > 0 && (
+          <div className="part-examples-subbar">
+            <AnnotationToolbar
+              kinds={usedKinds}
+              showMarks={showMarks}
+              onToggle={() => setShowMarks((v) => !v)}
+              skill={skill}
+            />
+          </div>
+        )}
       </header>
       <div className="part-example-groups">
         {sections.map((group) => (
-          <div key={group.id} className="part-example-group" aria-label={group.heading || undefined}>
-            {group.heading && (
+          <div key={group.id} className="part-example-group" aria-label={group.label || undefined}>
+            {group.showHeading && (
               <div className="part-example-group-head">
-                <h3>{group.heading}</h3>
-                {group.note && <p>{group.note}</p>}
+                <h3>{group.label}</h3>
               </div>
             )}
             <div className="part-example-stack">
               {group.items.map((example) => (
-                <ExampleCard key={example[0]} example={example} main={main} />
+                <ExampleCard key={example[0]} example={example} skill={skill} showMarks={showMarks} />
               ))}
             </div>
           </div>
@@ -113,7 +185,7 @@ function PartExamples({ examples, skill, part, unit, title, main = false, action
   )
 }
 
-function PartSpeakingStudy({ Body, part, track, initiallyOpen, examples, unit }) {
+function PartSpeakingStudy({ Body, part, track, initiallyOpen, examples }) {
   const [open, setOpen] = useState(initiallyOpen)
   const regionId = useId()
   const region = useRef(null)
@@ -133,7 +205,7 @@ function PartSpeakingStudy({ Body, part, track, initiallyOpen, examples, unit })
   )
   return (
     <>
-      <PartExamples examples={examples} skill="speaking" part={part} unit={unit} title="Worked example" main action={action} />
+      <PartExamples examples={examples} skill="speaking" title="Worked example" main action={action} />
       <section id={regionId} className="part-room" tabIndex={-1} hidden={!open} ref={region}
         aria-label="Interview room">
         {open && <>
@@ -173,14 +245,14 @@ export default function RefPartStudy({ skill, part, track, isIntro, Body }) {
       </header>
       {isSpeaking ? (
         <PartSpeakingStudy key={String(isIntro)} Body={Body} part={part} track={track}
-          initiallyOpen={!isIntro} examples={examples} unit={meta.unit} />
+          initiallyOpen={!isIntro} examples={examples} />
       ) : (
         <>
           <section className="part-worked" aria-label="Worked example">
             <p className="eyebrow part-worked-label">Worked example</p>
             <Body part={part} track={track} />
           </section>
-          <PartExamples examples={examples} skill={skill} part={part} unit={meta.unit} title="Short examples" />
+          <PartExamples examples={examples} skill={skill} title="Question formats" />
         </>
       )}
     </div>

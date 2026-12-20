@@ -35,7 +35,15 @@ export function prepareFirstScreen(route) {
   if (load) void load().catch(() => {})
   if (route.page === 'application' && route.id === 'tests') {
     if (route.exam === 'toeic') void loadToeicCourse().catch(() => {})
-    else if (route.exam) void loadIeltsCourse().catch(() => {})
+    else if (route.exam) {
+      void loadIeltsCourse().catch(() => {})
+      const needsLegacyIelts = Boolean(
+        route.unit || route.lesson || route.task || route.form || route.attempt ||
+        route.area === 'language' || route.area === 'attempts' ||
+        (route.area === 'guided' && route.set)
+      )
+      if (needsLegacyIelts) void import('./ielts/LegacyIeltsRoutes.jsx').catch(() => {})
+    }
   }
   prepareLesson(route)
 }

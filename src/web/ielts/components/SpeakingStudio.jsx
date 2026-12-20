@@ -106,6 +106,7 @@ function ModelPlayer({ lab }) {
   const [selected, setSelected] = useState(null)
   const [showAll, setShowAll] = useState(false)
   const replayEnd = useRef(null)
+  const pendingSeek = useRef(null)
   const index = selected ?? turnAtTime(turns, time)
   const turn = turns[index]
   const active = playing && isTurnSpeaking(turn, time)
@@ -128,7 +129,12 @@ function ModelPlayer({ lab }) {
     setSelected(i)
     setTime(target.start)
     replayEnd.current = replay ? target.end : null
-    audio.current.currentTime = target.start
+    if (audio.current.readyState >= 1) {
+      pendingSeek.current = null
+      audio.current.currentTime = target.start
+    } else {
+      pendingSeek.current = target.start
+    }
     if (replay) start()
   }
   const updateTime = event => {
@@ -142,7 +148,15 @@ function ModelPlayer({ lab }) {
       <Room turn={turn} active={active} shot={shot} clock={clock} comparison={comparison} coaching={coaching}/>
       <CameraControls shot={shot} setShot={setShot} coaching={coaching}/>
       <audio ref={audio} src={resolveIeltsAudioUrl(lab.audio)} preload="metadata"
-        onLoadedMetadata={e => { const d = e.currentTarget.duration; setDuration(Number.isFinite(d) ? d : 0) }}
+        onLoadedMetadata={e => {
+          const el = e.currentTarget
+          const d = el.duration
+          setDuration(Number.isFinite(d) ? d : 0)
+          if (pendingSeek.current != null) {
+            el.currentTime = pendingSeek.current
+            pendingSeek.current = null
+          }
+        }}
         onPlaying={() => setPlaying(true)} onWaiting={() => setPlaying(false)} onPause={() => setPlaying(false)}
         onEnded={() => { setPlaying(false); replayEnd.current = null }} onTimeUpdate={updateTime}
         onSeeked={updateTime} onError={() => { setPlaying(false); setError('Recording is unavailable. You can still read the transcript.') }}/>

@@ -1,4 +1,5 @@
 import { lazy, useMemo, useState } from 'react'
+import Glyph from './Glyph'
 import organized from './vocabularyOrganized.json'
 import { useLanguage } from './Language'
 import { UI_STRINGS } from './social-fluency/lib/i18n'
@@ -194,14 +195,7 @@ const FLIP_COPY = {
 }
 
 function FlipGlyph() {
-  return (
-    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M4.5 9.5a5.5 5.5 0 0 1 9.6-3.6L16 7.8" />
-      <path d="M16 4v3.8h-3.8" />
-      <path d="M15.5 10.5a5.5 5.5 0 0 1-9.6 3.6L4 12.2" />
-      <path d="M4 16v-3.8h3.8" />
-    </svg>
-  )
+  return <Glyph name="repeat" size={14} />
 }
 
 function SpokenHighlight({ sentence, highlight }) {

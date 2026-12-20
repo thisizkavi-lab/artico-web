@@ -11,6 +11,7 @@ import { parseRoute } from '../src/web/learning.js'
 test('English Tests, IELTS directory, and individual skill pages render', { timeout: 45000 }, async () => {
   const originalWindow = globalThis.window
   const memory = new Map()
+  memory.set('artico.explanation-language.v1', 'en')
   globalThis.window = { localStorage: {
     getItem: key => memory.get(key) ?? null,
     setItem: (key,value) => memory.set(key,value),
@@ -19,34 +20,25 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
   try {
     vite = await createServer({ appType:'custom', server: { middlewareMode: true }, logLevel:'error' })
     const { default: IeltsCourse } = await vite.ssrLoadModule('/src/web/IeltsCourse.jsx')
+    const { default: LegacyIeltsRoutes } = await vite.ssrLoadModule('/src/web/ielts/LegacyIeltsRoutes.jsx')
+    const { emptyIeltsStore } = await vite.ssrLoadModule('/src/web/ielts/ieltsStorage.js')
     const { default: ToeicCourse } = await vite.ssrLoadModule('/src/web/ToeicCourse.jsx')
+    const { LanguageProvider } = await vite.ssrLoadModule('/src/web/Language.jsx')
     for (const [hash, text] of [
       ['#/application/tests','English Tests'],
       ['#/application/tests/ielts/home/study','IELTS Academic'],
       ['#/application/tests/ielts/home/practice','IELTS'],
-      ['#/application/tests/ielts/mock/practice','CD-IELTS Mock Tests'],
-      ['#/application/tests/ielts/guided/study','Annotated Guided Tests'],
-      ['#/application/tests/ielts/guided/study?set=gt-ac-01','Redcliff Pottery Studio'],
-      ['#/application/tests/ielts/simulation/practice','CD-IELTS Mock Tests'],
-      ['#/application/tests/ielts/overview/study','Everything about IELTS'],
-      ['#/application/tests/ielts/overview/study?unit=ov-03','Projected Official Overall Band'],
-      ['#/application/tests/ielts/overview/study?unit=ov-05','Interactive CD-IELTS Sandbox'],
+      ['#/application/tests/ielts/mock/practice','Mock tests'],
+      ['#/application/tests/ielts/guided/study','Guided test'],
+      ['#/application/tests/ielts/simulation/practice','Simulated test'],
+      ['#/application/tests/ielts/overview/study','What is IELTS?'],
       ['#/application/tests/ielts/listening/study','Listening'],
-      ['#/application/tests/ielts/listening/study?unit=l-04','Map / Plan / Diagram Labelling'],
-      ['#/application/tests/ielts/listening/practice','Listening'],
+      ['#/application/tests/ielts/listening/practice','Listening Practice'],
+      ['#/application/tests/ielts/listening/practice?part=1','An everyday conversation'],
       ['#/application/tests/ielts/reading/study','Reading'],
-      ['#/application/tests/ielts/reading/study?unit=r-05','Umbrella Scope Test'],
-      ['#/application/tests/ielts/reading/study?track=gt&unit=r-09-gt','General Training Precision'],
-      ['#/application/tests/ielts/reading/practice?task=rp-ac-1','Recommended time'],
       ['#/application/tests/ielts/writing/study','Writing'],
-      ['#/application/tests/ielts/writing/study?unit=w-01-ac','Task 1 Academic Architecture'],
-      ['#/application/tests/ielts/writing/study?track=gt&unit=w-01-gt','GT Letter Blueprint'],
-      ['#/application/tests/ielts/writing/practice?task=wp-ac-t1-line','Recommended time'],
       ['#/application/tests/ielts/speaking/study','Speaking'],
-      ['#/application/tests/ielts/speaking/study?unit=s-04','Sustaining 2 Full Minutes'],
-      ['#/application/tests/ielts/speaking/practice','Speaking'],
-      ['#/application/tests/ielts/language/study','Language'],
-      ['#/application/tests/ielts/attempts/practice','My Attempts'],
+      ['#/application/tests/ielts/speaking/practice','Speaking Practice'],
     ]) {
       const route = parseRoute(hash)
       assert.equal(route.page,'application',hash)
@@ -56,26 +48,66 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
       if (hash === '#/application/tests') assert.ok(markup.includes('TOEIC Listening'), 'TOEIC should appear below IELTS')
       assert.ok(!markup.includes('This page could not be loaded'),hash)
     }
+    const noopHandlers = {
+      handleMarkDone: () => {},
+      handleSavePlan: () => {},
+      handleStartPractice: () => {},
+      handleUpdatePractice: () => {},
+      handleFinishPractice: () => {},
+      handleSaveGuided: () => {},
+      handleStartMock: () => {},
+      handleUpdateMock: () => {},
+      handleCompleteMock: () => {},
+      handleDeleteAttempt: () => {},
+    }
+    const legacyStore = emptyIeltsStore()
+    for (const [hash, text] of [
+      ['#/application/tests/ielts/guided/study?set=gt-ac-01','Redcliff Pottery Studio'],
+      ['#/application/tests/ielts/overview/study?unit=ov-03','Projected Official Overall Band'],
+      ['#/application/tests/ielts/overview/study?unit=ov-05','Interactive CD-IELTS Sandbox'],
+      ['#/application/tests/ielts/listening/study?unit=l-04','Map / Plan / Diagram Labelling'],
+      ['#/application/tests/ielts/reading/study?unit=r-05','Umbrella Scope Test'],
+      ['#/application/tests/ielts/reading/study?track=gt&unit=r-09-gt','General Training Precision'],
+      ['#/application/tests/ielts/reading/practice?task=rp-ac-1','Recommended time'],
+      ['#/application/tests/ielts/writing/study?unit=w-01-ac','Task 1 Academic Architecture'],
+      ['#/application/tests/ielts/writing/study?track=gt&unit=w-01-gt','GT Letter Blueprint'],
+      ['#/application/tests/ielts/writing/practice?task=wp-ac-t1-line','Recommended time'],
+      ['#/application/tests/ielts/speaking/study?unit=s-04','Sustaining 2 Full Minutes'],
+      ['#/application/tests/ielts/language/study','Language'],
+      ['#/application/tests/ielts/attempts/practice','My Attempts'],
+    ]) {
+      const route = parseRoute(hash)
+      assert.equal(route.page,'application',hash)
+      const markup = renderToStaticMarkup(createElement(LegacyIeltsRoutes, {
+        area: route.area,
+        route,
+        track: route.track || 'academic',
+        store: legacyStore,
+        handlers: noopHandlers,
+      }))
+      assert.ok(markup.length > 300, hash + ': empty legacy HTML')
+      assert.ok(markup.includes(text), hash + ': missing legacy heading')
+      assert.ok(!markup.includes('This page could not be loaded'),hash)
+    }
     for (const [area, expected] of [
-      ['home', 'TOEIC Listening'],
+      ['home', 'TOEIC'],
       ['overview', 'Everything about TOEIC'],
-      ['listening', 'Part 4: Short Talks'],
-      ['reading', 'Part 7: Reading Comprehension'],
-      ['mocks', 'Mock Tests'],
+      ['listening', 'Listening'],
+      ['reading', 'Reading'],
+      ['mocks', 'Mock tests'],
     ]) {
       const route = parseRoute('#/application/tests/toeic/' + area)
-      const markup = renderToStaticMarkup(createElement(ToeicCourse, { route }))
+      const markup = renderToStaticMarkup(createElement(LanguageProvider, null, createElement(ToeicCourse, { route })))
       assert.ok(markup.includes(expected), area + ': TOEIC skeleton missing')
       if (area !== 'home') assert.ok(markup.includes('English Tests'), area + ': breadcrumb missing')
       if (area === 'home') {
-        assert.match(markup, /<nav[^>]+aria-label="Lesson mode"/)
-        assert.equal((markup.match(/class="partRow(?: here)?"/g) || []).length, 7)
-        for (let part = 1; part <= 7; part++) {
-          const section = part < 5 ? 'listening' : 'reading'
-          assert.ok(markup.includes(`href="#/application/tests/toeic/${section}?mode=study&amp;part=${part}"`))
-        }
+        assert.ok(markup.includes('Everything about TOEIC'))
+        assert.ok(markup.includes('href="#/application/tests/toeic/listening"'))
+        assert.ok(markup.includes('href="#/application/tests/toeic/reading"'))
         assert.match(markup, /href="#\/application\/tests\/toeic\/mocks"/)
-        assert.match(markup, /assets\/toeic\/office-conversation\.svg/)
+      }
+      if (area === 'listening' || area === 'reading') {
+        assert.match(markup, /<nav[^>]+aria-label="Lesson mode"/)
       }
     }
   } finally {

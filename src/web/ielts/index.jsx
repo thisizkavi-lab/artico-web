@@ -89,6 +89,7 @@ function useIeltsV2Store() {
   }, [])
 
   const update = useCallback((updater) => {
+    // Commit before changing the hash so active sittings never vanish across navigation.
     const current = latest.current
     const next = updater(current)
     latest.current = next

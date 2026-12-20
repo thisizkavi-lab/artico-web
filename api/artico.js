@@ -11,6 +11,7 @@ import {
 } from './_lib/session.js'
 import { buildProxyResponse } from './_lib/proxy.js'
 import { applyLessonNuanceOverlay } from './_lib/nuanceOverlay.js'
+import { INK_TIMING_FALLBACK } from './_lib/inkTimingFallback.js'
 import {
   buildGoogleAuthorizeUrl,
   canUseDirectGoogleOAuth,
@@ -391,6 +392,10 @@ async function handleRequest(request) {
           applyLessonNuanceOverlay(lesson, Number(sfLessonMatch[1]))
           return jsonResponse(200, lesson, cookieHeaders)
         }
+      }
+      const inkTimingMatch = /^\/content\/ink-timing\/([a-zA-Z0-9_-]{2,64})$/.exec(subpath)
+      if (inkTimingMatch && upstream.status === 404 && Object.prototype.hasOwnProperty.call(INK_TIMING_FALLBACK, inkTimingMatch[1])) {
+        return jsonResponse(200, INK_TIMING_FALLBACK[inkTimingMatch[1]], cookieHeaders)
       }
       return buildProxyResponse(upstream, cookieHeaders, request.headers.get('range'))
     }

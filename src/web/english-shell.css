@@ -64,10 +64,196 @@ html[data-artico-boot] body {
 .is-artico-ios .rl-vertical-lesson.is-locked { cursor: default; }
 .is-artico-ios .rl-vertical-lock { color: var(--muted); justify-self: end; }
 .is-english-pilot .aw-sidebar {
-  width: 204px;
-  flex-basis: 204px;
-  padding: 26px 20px;
-  gap: 22px;
+  position: relative;
+  z-index: 25;
+  width: 212px;
+  flex: 0 0 212px;
+  padding: 24px 12px;
+  gap: 20px;
+  overflow: visible;
+  transition:
+    width 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    flex-basis 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: width, flex-basis;
+}
+.is-english-pilot.is-sidebar-collapsed .aw-sidebar {
+  width: 68px;
+  flex-basis: 68px;
+}
+.is-english-pilot .aw-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  padding: 0 10px;
+  line-height: 36px;
+  transition: padding-left 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-wordmark {
+  padding-left: 11px;
+}
+.is-english-pilot .aw-wordmark-head {
+  display: inline-block;
+}
+.is-english-pilot .aw-wordmark-tail {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  max-width: 78px;
+  opacity: 1;
+  transition:
+    max-width 250ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 170ms ease;
+}
+.is-english-pilot.is-sidebar-collapsed .aw-wordmark-tail {
+  max-width: 0;
+  opacity: 0;
+}
+.is-english-pilot .aw-destinations {
+  gap: 6px;
+}
+.is-english-pilot .aw-destinations a {
+  position: relative;
+  min-height: 44px;
+  padding: 0 10px;
+  gap: 10px;
+  border-radius: 12px;
+  white-space: nowrap;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    gap 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a {
+  gap: 0;
+}
+.is-english-pilot .aw-destinations .aw-icon {
+  flex: none;
+  margin-right: 0;
+}
+.is-english-pilot .aw-nav-label {
+  display: inline-block;
+  overflow: hidden;
+  max-width: 136px;
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    max-width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 160ms ease,
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-nav-label {
+  max-width: 0;
+  opacity: 0;
+  transform: translateX(-6px);
+  pointer-events: none;
+}
+/* Floating hover/focus tooltip when sidebar is shrunk */
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a:hover {
+  filter: none;
+  background: color-mix(in srgb, var(--surface-strong) 65%, transparent);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a.is-active:hover {
+  background: var(--surface-strong);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 6px 11px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 12.5px;
+  font-weight: 560;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+  transition:
+    opacity 120ms ease,
+    transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 40;
+}
+.is-english-pilot.is-sidebar-collapsed[data-theme="ink"] .aw-destinations a::after {
+  background: #273347;
+  color: #f2f5fb;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a:is(:hover, :focus-visible)::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+.is-english-pilot .aw-sidebar-secondary {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0 10px;
+  overflow: hidden;
+  max-height: 600px;
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    max-height 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease,
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-english-pilot.is-sidebar-collapsed .aw-sidebar-secondary {
+  max-height: 0;
+  opacity: 0;
+  transform: translateX(-8px);
+  pointer-events: none;
+}
+.is-english-pilot .aw-sidebar-toggle {
+  appearance: none;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  margin-right: -4px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ui-icon-muted, var(--muted));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+.is-english-pilot .aw-sidebar-toggle:hover {
+  background: var(--surface-strong);
+  color: var(--ink);
+}
+.is-english-pilot .aw-sidebar-toggle:active {
+  transform: scale(0.95);
+}
+.is-english-pilot .aw-sidebar-toggle:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.is-english-pilot .aw-sidebar-toggle-pane {
+  fill-opacity: 0.22;
+  transform-origin: 3.3px 10px;
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    fill-opacity 200ms ease;
+}
+.is-english-pilot .aw-sidebar-toggle-divider {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.is-english-pilot .aw-sidebar-toggle.is-collapsed .aw-sidebar-toggle-pane {
+  transform: scaleX(0.32);
+  fill-opacity: 0.08;
+}
+.is-english-pilot .aw-sidebar-toggle.is-collapsed .aw-sidebar-toggle-divider {
+  transform: translateX(-2px);
 }
 .is-english-pilot .aw-topbar {
   height: 60px;
@@ -106,43 +292,23 @@ html[data-artico-boot] body {
 .is-english-pilot .aw-sync {
   gap: 12px;
 }
-@media (min-width: 761px) and (max-width: 1100px) {
-  .is-english-pilot .aw-sidebar {
-    width: 88px;
-    flex-basis: 88px;
-    padding: 23px 10px;
-    align-items: center;
-  }
-  .is-english-pilot .aw-wordmark {
-    font-size: 23px;
-  }
-  .is-english-pilot .aw-destinations {
-    width: 100%;
-  }
-  .is-english-pilot .aw-destinations a {
-    flex-direction: column;
-    gap: 5px;
-    padding: 10px 4px;
-    font-size: 11px;
-  }
-  .is-english-pilot .aw-destinations .aw-icon {
-    margin-right: 0;
-  }
-  .is-english-pilot .aw-tagline,
-  .is-english-pilot .aw-sidebar > .aw-divider,
-  .is-english-pilot .aw-my-course,
-  .is-english-pilot .aw-course-name,
-  .is-english-pilot .aw-course-status,
-  .is-english-pilot .aw-sync strong,
-  .is-english-pilot .aw-sync span {
-    display: none;
-  }
-  .is-english-pilot .aw-sync {
-    padding: 12px;
+.is-english-pilot[data-motion="reduced"] .aw-sidebar,
+.is-english-pilot[data-motion="reduced"] .aw-sidebar *,
+.is-english-pilot[data-motion="reduced"] .aw-sidebar-toggle,
+.is-english-pilot[data-motion="reduced"] .aw-sidebar-toggle * {
+  transition-duration: 0.01ms !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .is-english-pilot .aw-sidebar,
+  .is-english-pilot .aw-sidebar *,
+  .is-english-pilot .aw-sidebar-toggle,
+  .is-english-pilot .aw-sidebar-toggle * {
+    transition-duration: 0.01ms !important;
   }
 }
 @media (max-width: 760px) {
-  .is-english-pilot .aw-sidebar {
+  .is-english-pilot .aw-sidebar,
+  .is-english-pilot .aw-sidebar-toggle {
     display: none;
   }
 }

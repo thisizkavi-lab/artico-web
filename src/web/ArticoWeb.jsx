@@ -129,6 +129,20 @@ function useRoute(beforeChange) {
   return route
 }
 const RELOAD_MARKER = 'artico.stale-assets-reload-at'
+const SIDEBAR_COLLAPSED_KEY = 'artico.sidebar-collapsed.v1'
+
+function readInitialSidebarCollapsed() {
+  if (typeof window === 'undefined' || isArticoIOS) return false
+  if (window.__ARTICO_DEMO_SANDBOX__) return false
+  try {
+    const saved = window.localStorage.getItem(SIDEBAR_COLLAPSED_KEY)
+    if (saved === '1') return true
+    if (saved === '0') return false
+  } catch {
+    // Ignore blocked storage
+  }
+  return window.innerWidth > 760 && window.innerWidth <= 1040
+}
 class LearningBoundary extends Component {
   state = { failed: false, staleAssets: false }
   static getDerivedStateFromError(error) {
@@ -190,6 +204,32 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [learning, update] = useState(readLearning)
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(readInitialSidebarCollapsed)
+  const toggleSidebar = useCallback(() => {
+    setSidebarCollapsed((previous) => {
+      const next = !previous
+      try {
+        window.localStorage.setItem(SIDEBAR_COLLAPSED_KEY, next ? '1' : '0')
+      } catch {
+        // Ignore blocked storage
+      }
+      return next
+    })
+  }, [])
+  useEffect(() => {
+    if (isArticoIOS) return undefined
+    const onKeyDown = (event) => {
+      if (!(event.metaKey || event.ctrlKey) || event.altKey || event.shiftKey) return
+      if (String(event.key).toLowerCase() !== 'b') return
+      const target = event.target
+      const tag = target?.tagName
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) return
+      event.preventDefault()
+      toggleSidebar()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [toggleSidebar])
   const [onboardingPreview, setOnboardingPreview] = useState(() =>
     typeof window !== 'undefined' &&
     Boolean(window.location?.search) &&
@@ -625,8 +665,18 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     screen = <Home learning={learning} name={preferences.name} />
   }
   return (
-    <div className={'aw-app is-english-pilot' + (isArticoIOS ? ' is-artico-ios' : '')} data-language={language} data-support-lang={activeLanguage}
-      data-theme={preferences.theme} data-motion={preferences.reduceMotion ? 'reduced' : 'system'}>
+    <div
+      className={
+        'aw-app is-english-pilot' +
+        (isArticoIOS ? ' is-artico-ios' : '') +
+        (!isArticoIOS && sidebarCollapsed ? ' is-sidebar-collapsed' : '')
+      }
+      data-language={language}
+      data-support-lang={activeLanguage}
+      data-theme={preferences.theme}
+      data-motion={preferences.reduceMotion ? 'reduced' : 'system'}
+      data-sidebar={!isArticoIOS ? (sidebarCollapsed ? 'collapsed' : 'expanded') : undefined}
+    >
       <a
         className="aw-skip"
         href="#aw-content"
@@ -635,9 +685,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           mainRef.current.focus()
         }}
       > {t("Skip to content")} </a>
-      <aside className="aw-sidebar">
-        <a className="aw-wordmark artico-wordmark" href="#/home" aria-label={t("Home")}>
-          artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
+      <aside id="aw-sidebar" className="aw-sidebar" aria-label={t("Main navigation")}>
+        <a className="aw-wordmark artico-wordmark" href="#/home" aria-label={t("Home")} title={sidebarCollapsed ? 'artico' : undefined}>
+          <span className="aw-wordmark-head">a</span>
+          <span className="aw-wordmark-tail" aria-hidden={sidebarCollapsed || undefined}>rtico</span>
+          <span className="artico-wordmark-dot" aria-hidden="true">.</span>
         </a>
         <nav className="aw-destinations" aria-label={t("Main navigation")}>
           {destinations.map((destination) => (
@@ -646,91 +698,135 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
               href={`#/${destination.id}`}
               className={activeNav === destination.id ? 'is-active' : ''}
               aria-current={activeNav === destination.id ? 'page' : undefined}
+              aria-label={t(destination.label)}
+              data-tooltip={t(destination.label)}
               onPointerEnter={() => prefetchHash(`#/${destination.id}`)}
               onFocus={() => prefetchHash(`#/${destination.id}`)}
             >
               <Icon name={destination.icon} />
-              <span>{t(destination.label)}</span>
+              <span className="aw-nav-label">{t(destination.label)}</span>
             </a>
           ))}
         </nav>
-        {route.exam === 'ielts' ? (
-          <nav className="aw-ielts-rail" aria-label="IELTS course navigation">
-            <p className="aw-my-course">IELTS COURSE</p>
-            {[
-              { id: 'home', label: 'Course Hub', href: '#/application/tests/ielts/home/study' },
-              { id: 'overview', label: 'Everything about IELTS', href: '#/application/tests/ielts/overview/study' },
-              { id: 'listening', label: 'Listening', href: '#/application/tests/ielts/listening/study' },
-              { id: 'reading', label: 'Reading', href: '#/application/tests/ielts/reading/study' },
-              { id: 'writing', label: 'Writing', href: '#/application/tests/ielts/writing/study' },
-              { id: 'speaking', label: 'Speaking', href: '#/application/tests/ielts/speaking/study' },
-              { id: 'mock', label: 'Mock Tests', href: '#/application/tests/ielts/mock/practice' },
-              { id: 'language', label: 'Language Bank', href: '#/application/tests/ielts/language/study' },
-              { id: 'attempts', label: 'My Attempts', href: '#/application/tests/ielts/attempts/practice' },
-            ].map((item) => {
-              const isCurrent =
-                route.area === item.id ||
-                (item.id === 'mock' && ['simulation', 'mocks', 'guided'].includes(route.area))
-              return (
-                <a
-                  key={item.id}
-                  href={item.href}
-                  className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
-                  aria-current={isCurrent ? 'page' : undefined}
-                >
-                  {item.label}
-                </a>
-              )
-            })}
-          </nav>
-        ) : route.exam === 'toeic' ? (
-          <nav className="aw-ielts-rail" aria-label="TOEIC course navigation">
-            <p className="aw-my-course">TOEIC COURSE</p>
-            {[
-              { id: 'home', label: 'Course Hub', href: '#/application/tests/toeic/home' },
-              { id: 'overview', label: 'Everything about TOEIC', href: '#/application/tests/toeic/overview' },
-              { id: 'listening', label: 'Listening', href: '#/application/tests/toeic/listening' },
-              { id: 'reading', label: 'Reading', href: '#/application/tests/toeic/reading' },
-              { id: 'mocks', label: 'Mock Tests', href: '#/application/tests/toeic/mocks' },
-            ].map((item) => {
-              const isCurrent = (route.area || 'home') === item.id
-              return (
-                <a
-                  key={item.id}
-                  href={item.href}
-                  className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
-                  aria-current={isCurrent ? 'page' : undefined}
-                >
-                  {item.label}
-                </a>
-              )
-            })}
-          </nav>
-        ) : route.page !== 'courses' && (savedCourse || (lastStage && lastStage.id !== 'orientation')) && (
-          <>
-            <div className="aw-divider" />
-            <p className="aw-my-course">{t("MY COURSE")}</p>
-            <a
-              className="aw-course-name"
-              href={savedCourse?.href ?? '#' + lastStage.overview}
-              onPointerEnter={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
-              onFocus={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
-            >
-              {savedCourse?.title ?? t(lastStage.title)}
-            </a>
-            <p className="aw-course-status">
-              {savedCourse ? savedCourse.detail || t('Application')
-                : lastChapter
-                ? `${t('Chapter {id}', { id: lastChapter.id })} · ${learning.last.includes('/practice') ? t("Practice") : t("Study")}`
-                : lastFoundation
-                  ? `${language === 'ja' ? lastFoundation.ja : t(lastFoundation.en)} · ${/\/(practice|chunks|whole)(\/|$)/.test(learning.last) ? t("Practice") : t("Study")}`
-                  : t("Start at your own pace.")}
-            </p>
-          </>
-        )}
+        <div className="aw-sidebar-secondary" aria-hidden={sidebarCollapsed || undefined}>
+          {route.exam === 'ielts' ? (
+            <nav className="aw-ielts-rail" aria-label="IELTS course navigation">
+              <p className="aw-my-course">IELTS COURSE</p>
+              {[
+                { id: 'home', label: 'Course Hub', href: '#/application/tests/ielts/home/study' },
+                { id: 'overview', label: 'Everything about IELTS', href: '#/application/tests/ielts/overview/study' },
+                { id: 'listening', label: 'Listening', href: '#/application/tests/ielts/listening/study' },
+                { id: 'reading', label: 'Reading', href: '#/application/tests/ielts/reading/study' },
+                { id: 'writing', label: 'Writing', href: '#/application/tests/ielts/writing/study' },
+                { id: 'speaking', label: 'Speaking', href: '#/application/tests/ielts/speaking/study' },
+                { id: 'mock', label: 'Mock Tests', href: '#/application/tests/ielts/mock/practice' },
+                { id: 'language', label: 'Language Bank', href: '#/application/tests/ielts/language/study' },
+                { id: 'attempts', label: 'My Attempts', href: '#/application/tests/ielts/attempts/practice' },
+              ].map((item) => {
+                const isCurrent =
+                  route.area === item.id ||
+                  (item.id === 'mock' && ['simulation', 'mocks', 'guided'].includes(route.area))
+                return (
+                  <a
+                    key={item.id}
+                    href={item.href}
+                    className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
+                    aria-current={isCurrent ? 'page' : undefined}
+                    tabIndex={sidebarCollapsed ? -1 : undefined}
+                  >
+                    {item.label}
+                  </a>
+                )
+              })}
+            </nav>
+          ) : route.exam === 'toeic' ? (
+            <nav className="aw-ielts-rail" aria-label="TOEIC course navigation">
+              <p className="aw-my-course">TOEIC COURSE</p>
+              {[
+                { id: 'home', label: 'Course Hub', href: '#/application/tests/toeic/home' },
+                { id: 'overview', label: 'Everything about TOEIC', href: '#/application/tests/toeic/overview' },
+                { id: 'listening', label: 'Listening', href: '#/application/tests/toeic/listening' },
+                { id: 'reading', label: 'Reading', href: '#/application/tests/toeic/reading' },
+                { id: 'mocks', label: 'Mock Tests', href: '#/application/tests/toeic/mocks' },
+              ].map((item) => {
+                const isCurrent = (route.area || 'home') === item.id
+                return (
+                  <a
+                    key={item.id}
+                    href={item.href}
+                    className={`aw-ielts-rail-link${isCurrent ? ' is-current' : ''}`}
+                    aria-current={isCurrent ? 'page' : undefined}
+                    tabIndex={sidebarCollapsed ? -1 : undefined}
+                  >
+                    {item.label}
+                  </a>
+                )
+              })}
+            </nav>
+          ) : route.page !== 'courses' && (savedCourse || (lastStage && lastStage.id !== 'orientation')) && (
+            <>
+              <div className="aw-divider" />
+              <p className="aw-my-course">{t("MY COURSE")}</p>
+              <a
+                className="aw-course-name"
+                href={savedCourse?.href ?? '#' + lastStage.overview}
+                tabIndex={sidebarCollapsed ? -1 : undefined}
+                onPointerEnter={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
+                onFocus={() => prefetchHash(savedCourse?.href ?? '#' + lastStage.overview)}
+              >
+                {savedCourse?.title ?? t(lastStage.title)}
+              </a>
+              <p className="aw-course-status">
+                {savedCourse ? savedCourse.detail || t('Application')
+                  : lastChapter
+                  ? `${t('Chapter {id}', { id: lastChapter.id })} · ${learning.last.includes('/practice') ? t("Practice") : t("Study")}`
+                  : lastFoundation
+                    ? `${language === 'ja' ? lastFoundation.ja : t(lastFoundation.en)} · ${/\/(practice|chunks|whole)(\/|$)/.test(learning.last) ? t("Practice") : t("Study")}`
+                    : t("Start at your own pace.")}
+              </p>
+            </>
+          )}
+        </div>
       </aside>
       <div className="aw-main">
         <header className="aw-topbar">
+          {!isArticoIOS && (
+            <button
+              type="button"
+              className={`aw-sidebar-toggle${sidebarCollapsed ? ' is-collapsed' : ''}`}
+              aria-label={t(sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar')}
+              aria-expanded={!sidebarCollapsed}
+              aria-controls="aw-sidebar"
+              title={t(sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar')}
+              onClick={toggleSidebar}
+            >
+              <svg
+                className="aw-sidebar-toggle-icon"
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.55"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2.5" y="3.5" width="15" height="13" rx="3" />
+                <rect
+                  className="aw-sidebar-toggle-pane"
+                  x="3.3"
+                  y="4.3"
+                  width="4.4"
+                  height="11.4"
+                  rx="2.1"
+                  stroke="none"
+                  fill="currentColor"
+                />
+                <line className="aw-sidebar-toggle-divider" x1="8" y1="3.8" x2="8" y2="16.2" />
+              </svg>
+            </button>
+          )}
           <Breadcrumbs route={route} language={language} activeLanguage={activeLanguage} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
           {!isArticoIOS && route.page !== 'account' && <button type="button" className={

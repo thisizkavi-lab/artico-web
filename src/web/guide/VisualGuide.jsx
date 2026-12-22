@@ -2,39 +2,9 @@ import { useEffect, useState } from 'react'
 import { useLanguage } from '../Language'
 import Glyph from '../Glyph'
 import { GUIDE_SECTIONS, getGuideCopy } from './guideCopy'
+import { GUIDE_SECTION_LINKS as SECTION_LINKS, useActiveAppTheme } from './GuideWalkthrough'
 import LiveGuideDemo from './LiveGuideDemos'
 import './visual-guide.css'
-
-const SECTION_LINKS = {
-  overview: '#/courses',
-  study: '#/lesson/01/study',
-  scenes: '#/lesson/01/study',
-  practice: '#/lesson/01/practice',
-  rehearsal: '#/lesson/01/practice',
-  check: '#/lesson/01/practice',
-  review: '#/lesson/146/study/04',
-}
-
-function useActiveAppTheme() {
-  const readTheme = () => {
-    if (typeof document === 'undefined') return 'paper'
-    return document.querySelector('.aw-app')?.getAttribute('data-theme') || 'paper'
-  }
-  const [theme, setTheme] = useState(readTheme)
-
-  useEffect(() => {
-    const appEl = document.querySelector('.aw-app')
-    if (!appEl || typeof MutationObserver === 'undefined') return undefined
-    setTheme(readTheme())
-    const obs = new MutationObserver(() => {
-      setTheme(readTheme())
-    })
-    obs.observe(appEl, { attributes: true, attributeFilter: ['data-theme'] })
-    return () => obs.disconnect()
-  }, [])
-
-  return theme
-}
 
 export default function VisualGuide({ route }) {
   const { activeLanguage, supportLanguage } = useLanguage()

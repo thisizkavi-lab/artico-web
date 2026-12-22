@@ -491,5 +491,7 @@ export default {
   "shoulder": "肩",
   "arm": "腕",
   "knee": "膝",
-  "ankle": "足首"
+  "ankle": "足首",
+  "Collapse sidebar": "サイドバーを折りたたむ",
+  "Expand sidebar": "サイドバーを開く"
 }

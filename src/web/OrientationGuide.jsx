@@ -1,12 +1,15 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { useFoundationLanguage } from './useFoundationLanguage'
 import PathArtwork from './PathArtwork'
 import Glyph from './Glyph'
 import OrientationAccentMap, { WORLD_ACCENTS } from './OrientationAccentMap'
 import { FrictionVisual, LoopMiniArt } from './OrientationArtwork'
-import { triggerIOSHaptic } from './iosCourseHost'
+import { isArticoIOS, triggerIOSHaptic } from './iosCourseHost'
 import { prefersReducedMotion } from './completionFeedback'
 import './orientation-guide.css'
+
+const GuideWalkthrough =
+  import.meta.env.MODE === 'ios' ? null : lazy(() => import('./guide/GuideWalkthrough'))
 
 export { WORLD_ACCENTS }
 
@@ -371,7 +374,7 @@ export default function OrientationGuide({ completion }) {
       </section>
 
       {/* 05 · How artico works + Choose where to begin */}
-      <section className="og-beat" id="orientation-how">
+      <section className="og-beat og-beat--how" id="orientation-how">
         <div className="og-beat-head">
           <span className="og-num" aria-hidden="true">05</span>
           <h2>{copy.b5Title}</h2>
@@ -379,17 +382,37 @@ export default function OrientationGuide({ completion }) {
         <div className="og-body">
           <p>{copy.b5Lead}</p>
 
-          <div className="og-loop-grid">
-            {copy.loop.map((step) => (
-              <div key={step.kind} className="og-loop-item">
-                <div className="og-loop-art">
-                  <LoopMiniArt kind={step.kind} />
+          {!isArticoIOS && GuideWalkthrough ? (
+            <Suspense
+              fallback={
+                <div className="og-loop-grid">
+                  {copy.loop.map((step) => (
+                    <div key={step.kind} className="og-loop-item">
+                      <div className="og-loop-art">
+                        <LoopMiniArt kind={step.kind} />
+                      </div>
+                      <h3>{step.title}</h3>
+                      <p>{step.body}</p>
+                    </div>
+                  ))}
                 </div>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
-              </div>
-            ))}
-          </div>
+              }
+            >
+              <GuideWalkthrough />
+            </Suspense>
+          ) : (
+            <div className="og-loop-grid">
+              {copy.loop.map((step) => (
+                <div key={step.kind} className="og-loop-item">
+                  <div className="og-loop-art">
+                    <LoopMiniArt kind={step.kind} />
+                  </div>
+                  <h3>{step.title}</h3>
+                  <p>{step.body}</p>
+                </div>
+              ))}
+            </div>
+          )}
 
           <div className="og-paths-block">
             <h3 className="og-paths-heading">{copy.pathsHeading}</h3>

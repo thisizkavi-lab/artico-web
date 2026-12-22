@@ -20,9 +20,10 @@
   --og-map-active-country: color-mix(in srgb, var(--ui-action, #2255cc) 52%, var(--og-map-land));
   --og-map-pin-halo: #ffffff;
 
-  width: min(760px, 100%);
+  width: min(860px, 100%);
   margin: 0 auto;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(36px, 5.2vh, 52px);
   color: var(--ui-copy, var(--ink));
 }
@@ -103,6 +104,8 @@
 /* Numbered Editorial Beats */
 .og-beat {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
   gap: 16px;
 }
 
@@ -143,6 +146,8 @@
 
 .og-body {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
   gap: 18px;
 }
 
@@ -792,7 +797,189 @@
 }
 
 /* ==========================================================================
-   Beat 05 · Landing-Style Animated Loop Miniatures + Choose Where to Begin
+   Beat 05 · Embedded Real-App Visual Walkthrough + Choose Where to Begin
+   ========================================================================== */
+
+.og-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 24px;
+  margin-top: 4px;
+}
+
+.og-guide-rail-scope {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 28px;
+}
+
+.og-guide-nav {
+  position: sticky;
+  top: 0;
+  z-index: 16;
+  min-width: 0;
+  max-width: 100%;
+  padding: 10px 0;
+  background: color-mix(in srgb, var(--ui-canvas, var(--paper)) 92%, transparent);
+  -webkit-backdrop-filter: blur(10px) saturate(1.25);
+  backdrop-filter: blur(10px) saturate(1.25);
+  border-bottom: 1px solid color-mix(in srgb, var(--ui-rule, var(--path-hairline)) 75%, transparent);
+}
+
+.og-guide-pills {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+  max-width: 100%;
+}
+
+.og-guide-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.og-guide-pill {
+  flex: none;
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ui-muted, var(--muted));
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 560;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.og-guide-pill:hover {
+  color: var(--ui-copy, var(--ink));
+  background: color-mix(in srgb, var(--ui-selected, var(--surface-strong)) 55%, transparent);
+}
+
+.og-guide-pill.is-current {
+  background: var(--ui-selected, var(--surface-strong));
+  border-color: color-mix(in srgb, var(--ui-action, var(--brand)) 28%, transparent);
+  color: var(--ui-link, var(--path-link));
+  font-weight: 660;
+}
+
+.og-guide-pill:focus-visible {
+  outline: 2px solid var(--ui-action, var(--brand));
+  outline-offset: 2px;
+}
+
+.og-guide-pill-num {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.65;
+}
+
+.og-guide-steps {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(44px, 6vw, 68px);
+  min-width: 0;
+}
+
+.og-guide-step {
+  scroll-margin-top: 68px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.og-guide-step-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.og-guide-step-num {
+  flex: none;
+  font-size: 12px;
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+  color: var(--ui-link, var(--path-link));
+  opacity: 0.85;
+}
+
+.og-guide-step-head h3 {
+  margin: 0;
+  font-size: clamp(18.5px, 2vw, 21.5px);
+  font-weight: 710;
+  letter-spacing: -0.02em;
+  line-height: 1.28;
+  color: var(--ui-copy, var(--ink));
+}
+
+.og-page:is(:lang(ja), :lang(zh), :lang(ko), :lang(ne)) .og-guide-step-head h3 {
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.og-guide-step-body {
+  margin: 0 0 4px;
+  max-width: 64ch;
+  font-size: 15px;
+  line-height: 1.66;
+  color: var(--ui-muted, var(--muted));
+  text-wrap: pretty;
+}
+
+.og-guide-step-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 2px;
+}
+
+.og-guide-try-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 630;
+  color: var(--ui-link, var(--path-link));
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 999px;
+  transition: background-color 150ms ease;
+}
+
+.og-guide-try-link:hover {
+  background: var(--ui-selected, var(--surface-strong));
+}
+
+.og-guide-try-link:focus-visible {
+  outline: 2px solid var(--ui-action, var(--brand));
+  outline-offset: 2px;
+}
+
+.og-guide-app-note {
+  margin: 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--ui-rule, var(--path-hairline));
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ui-muted, var(--muted));
+  max-width: 64ch;
+}
+
+/* ==========================================================================
+   Beat 05 · Fallback Animated Loop Miniatures (iOS / loading) + Paths
    ========================================================================== */
 
 .og-loop-grid {

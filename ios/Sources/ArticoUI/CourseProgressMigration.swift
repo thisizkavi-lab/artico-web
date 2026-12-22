@@ -4,8 +4,16 @@ import ArticoCore
 
 @MainActor
 enum CourseProgressMigration {
+    private static let checkedKey = "artico.ios.migrationChecked.v1"
+
     static func script() -> String {
-        guard let data = try? Data(contentsOf: LearningStore.defaultURL),
+        if UserDefaults.standard.bool(forKey: checkedKey) { return "" }
+        let url = LearningStore.defaultURL
+        guard FileManager.default.fileExists(atPath: url.path) else {
+            UserDefaults.standard.set(true, forKey: checkedKey)
+            return ""
+        }
+        guard let data = try? Data(contentsOf: url),
               let previous = try? JSONDecoder().decode(LearningState.self, from: data) else { return "" }
         let numeric = previous.visitedLessons.compactMap(Int.init).filter { (1...145).contains($0) }
         let completed = previous.sessions.compactMap { id, session in session.completed ? Int(id) : nil }

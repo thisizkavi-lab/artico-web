@@ -103,31 +103,66 @@
 .ip-page .ln-navigation button.sf-nav-complete-btn,
 .sf-nav-complete-btn {
   position: relative;
+  overflow: hidden;
   appearance: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 11px;
-  min-height: 50px;
-  padding: 0 26px 0 20px;
+  min-height: 52px;
+  padding: 0 24px 0 20px;
   border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
-  border-radius: 14px;
-  background: color-mix(in srgb, var(--ui-sheet, var(--surface, #ffffff)) 74%, var(--ui-canvas, var(--paper, #f8f5ef)));
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--ui-sheet, var(--surface, #ffffff)) 82%, var(--ui-canvas, var(--paper, #f8f5ef)));
   color: var(--ui-copy, var(--ink, #141c2f));
   font: inherit;
   font-size: 15px;
-  font-weight: 560;
+  font-weight: 580;
   letter-spacing: -0.005em;
   line-height: 1.25;
   cursor: pointer;
   white-space: nowrap;
-  box-shadow: 0 1px 2px color-mix(in srgb, var(--ui-copy, var(--ink, #141c2f)) 4%, transparent);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--ui-copy, var(--ink, #141c2f)) 5%, transparent);
   transition:
     transform 200ms cubic-bezier(0.22, 1.35, 0.36, 1),
-    background-color 200ms ease,
-    border-color 200ms ease,
-    color 200ms ease,
-    box-shadow 200ms ease;
+    background-color 220ms ease,
+    border-color 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.sf-complete-btn::before,
+.sf-nav-complete-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--ui-good, #1d6952) 16%, transparent),
+    color-mix(in srgb, var(--ui-good, #1d6952) 7%, transparent)
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+}
+
+.sf-complete-btn.is-stamping::before,
+.sf-nav-complete-btn.is-stamping::before {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .ip-page button.sf-complete-btn,
+  .sf-complete-btn,
+  .ip-page .ln-navigation button.sf-nav-complete-btn,
+  .sf-nav-complete-btn {
+    width: 100%;
+    padding: 0 20px;
+  }
 }
 
 .ip-page .ln-navigation button.sf-nav-complete-btn,
@@ -269,8 +304,37 @@
   animation: sf-stamp-ripple 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+.sf-stamp-sparks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sf-stamp-spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 5.5px;
+  height: 5.5px;
+  margin: -2.75px 0 0 -2.75px;
+  border-radius: 999px;
+  background: var(--sc, #22a56b);
+  opacity: 0;
+  animation: sf-stamp-spark 580ms cubic-bezier(0.16, 1, 0.3, 1) var(--sd, 0ms) forwards;
+}
+
 .sf-complete-label {
+  position: relative;
   white-space: nowrap;
+}
+
+.ccm-confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
 }
 
 /* ---- Intermediary Celebration Modal (Creamy Blur + Bespoke Ink Seal) ---- */
@@ -670,6 +734,12 @@
 @keyframes sf-stamp-ripple {
   0% { opacity: 0.65; transform: scale(0.85); }
   100% { opacity: 0; transform: scale(1.7); }
+}
+
+@keyframes sf-stamp-spark {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.35); }
+  22% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0.85); }
 }
 
 @keyframes ccm-fade-in {

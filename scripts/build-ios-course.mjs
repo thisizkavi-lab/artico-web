@@ -90,7 +90,9 @@ async function bundleFonts() {
   const urls = /url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g
   const files = new Map()
   const css = stylesheetText.replace(urls, (_, address) => {
-    const extension = new URL(address).pathname.split('.').pop()
+    const pathname = new URL(address).pathname
+    const extMatch = /\.([a-z0-9]{2,6})$/i.exec(pathname)
+    const extension = extMatch ? extMatch[1].toLowerCase() : 'woff2'
     const name = createHash('sha256').update(address).digest('hex').slice(0, 20) + '.' + extension
     files.set(address, name)
     return 'url("./' + name + '")'
@@ -126,22 +128,21 @@ try {
     logLevel: 'warn',
   })
 
-  const vocabulary = (await readdir(source(''), { withFileTypes: true }))
-    .filter(item => item.isDirectory() && item.name.startsWith('vocabulary-'))
-    .map(item => item.name)
   await Promise.all([
-    'favicon.svg', 'fonts', 'social-fluency', 'models', 'booklets',
-    'assets/course', 'assets/figma', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
+    'favicon.svg', 'fonts', 'social-fluency', 'ink-stage', 'worksheets', 'booklets',
+    'models/rehearsal', 'models/rocketbox',
+    'assets/alphabet', 'assets/course', 'assets/figma', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
     ...applicationIds.map(applicationArtworkPath),
     audio + '/index',
-    ...vocabulary,
+    audio + '/ambience',
+    'audio/alphabet', 'audio/ipa-words-ga', 'audio/onboarding', 'audio/orientation',
   ].map(copy))
   // Legacy exercises still use these recordings. The authored course MP3s and
   // the current tongue twisters are served from the existing native bundle.
   const audioFolder = await readdir(source('audio'), { withFileTypes: true })
   await Promise.all(audioFolder.filter(item => item.name.endsWith('.wav') ||
     item.name === 'segments' || item.name === 'ipa-one-voice').map(item => copy('audio/' + item.name)))
-  await Promise.all([copyOrientationArt(), bundleFonts()])
+  await bundleFonts()
 
   const index = join(course, audio, 'index')
   const entries = await readdir(index)

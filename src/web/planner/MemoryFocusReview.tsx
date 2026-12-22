@@ -23,6 +23,7 @@ import {
   PracticeItemArtwork,
   resolvePhraseSpotVisual,
 } from '../social-fluency/components/practice/practiceVisuals';
+import { setIOSChromeHidden, triggerIOSHaptic } from '../iosCourseHost';
 import { useLearnerStore } from '../social-fluency/lib/store';
 import { useLearnerVoiceGender } from '../voicePreference';
 import { adaptTextForVoice } from '../voiceGenderText';
@@ -545,6 +546,7 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
   const handleRate = useCallback(
     (rating: FsrsRating) => {
       if (!currentId) return;
+      triggerIOSHaptic(rating >= 4 ? 'success' : rating >= 3 ? 'selection' : 'light');
       stopAllAudio();
       recordMemoryReview(currentId, rating, currentChapter, effectiveDay);
       recordRecall(currentId, fsrsRatingToLegacy(rating), effectiveDay);
@@ -559,6 +561,12 @@ export const MemoryFocusReview: React.FC<MemoryFocusReviewProps> = ({
     },
     [currentId, currentChapter, effectiveDay, recordMemoryReview, stopAllAudio]
   );
+
+  // Hide native iOS bottom tab bar while full-screen Memory Review is open
+  useEffect(() => {
+    setIOSChromeHidden(true);
+    return () => setIOSChromeHidden(false);
+  }, []);
 
   // Keyboard shortcuts: Esc closes, Space/Enter reveals, 1-4 rates after reveal
   useEffect(() => {

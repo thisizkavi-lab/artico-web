@@ -23,7 +23,7 @@ export const applicationTracks = [
     ],
   },
   {
-    id:'interviews', group:'work', icon:'briefcase', en:'Jobs & Interviews', ja:'仕事・面接',
+    id:'interviews', group:'work', icon:'briefcase', en:'Interviews', ja:'面接',
     enSummary:'Write a résumé and rehearse answers from your own experience.',
     jaSummary:'レジュメを書き、自分の経験を面接で伝える練習をします。',
     tasks:[], // Routed to the dedicated eight-stage JobsCourse.

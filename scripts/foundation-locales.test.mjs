@@ -38,7 +38,7 @@ test('each foundation article has translated headings, explanations, and example
   }
 })
 
-test('saved support languages render in Orientation and Level Zero Study and Practice', { timeout: 30_000 }, async () => {
+test('saved support languages render in Orientation and Level Zero Study and Practice', { timeout: 60_000 }, async () => {
   const previousWindow = globalThis.window
   let language = 'zh'
   globalThis.window = {
@@ -83,6 +83,8 @@ test('saved support languages render in Orientation and Level Zero Study and Pra
       [PLAN_RESPONSE_KEY]: serializeStudyPlan(DEFAULT_PLAN),
     } }
 
+    const unifiedOrientationTitles = { zh: '开始之前', ko: '시작하기 전에', ne: 'सुरु गर्नुअघि' }
+
     for (const [locale, script] of Object.entries(scripts)) {
       language = locale
       const messages = {
@@ -90,14 +92,22 @@ test('saved support languages render in Orientation and Level Zero Study and Pra
         ...practiceMessages[locale], ...planningMessages[locale],
       }
       for (const [id, prompt] of Object.entries(practicePrompts)) {
+        const isUnifiedOrientation = id === 'orientation' || id === 'how-it-works'
         const section = id === 'tongue-intro' ? 'Why tongue twisters?' : foundationReading[id].sections[0].title
         const studyDesc = `${locale}, ${id}, study`
-        assert.match(messages[section] ?? '', script, `${studyDesc}: ${section}`)
         const studyHtml = id === 'tongue-intro'
           ? `${render(id, 'study')}${renderWithLang(createElement(TongueTwisterStudy))}`
           : render(id, 'study')
         assert.ok(studyHtml.includes(`lang="${locale}"`), studyDesc)
-        assert.ok(studyHtml.includes(messages[section]), `${studyDesc}: missing ${section}`)
+        if (isUnifiedOrientation) {
+          assert.match(unifiedOrientationTitles[locale], script, studyDesc)
+          assert.ok(studyHtml.includes(unifiedOrientationTitles[locale]), `${studyDesc}: missing unified Orientation heading`)
+          assert.ok(studyHtml.includes('og-world-svg'), `${studyDesc}: missing world accent map`)
+          assert.ok(studyHtml.includes('og-friction-stage'), `${studyDesc}: missing interactive friction visual`)
+        } else {
+          assert.match(messages[section] ?? '', script, `${studyDesc}: ${section}`)
+          assert.ok(studyHtml.includes(messages[section]), `${studyDesc}: missing ${section}`)
+        }
 
         const practiceDesc = `${locale}, ${id}, practice`
         assert.match(messages[prompt] ?? '', script, `${practiceDesc}: ${prompt}`)

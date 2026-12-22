@@ -304,8 +304,8 @@ try {
     interviews: {
       id: 'interviews',
       eyebrow: 'APPLICATION · CAREERS',
-      title: 'Jobs & Interviews',
-      jaTitle: '仕事・面接',
+      title: 'Interviews',
+      jaTitle: '面接',
       summary: 'Write a clear résumé, prepare strong STAR stories, and rehearse real English interview answers.',
       jaSummary: '英文レジュメ作成から面接の受け答えまで、実戦的に準備します。',
       freeRoute: `#/application/interviews/lesson/${firstJob.id}`,

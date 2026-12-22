@@ -518,7 +518,7 @@ Deno.serve(async (req: Request) => {
       });
     }
 
-    // 5. Email + Password Sign-In (for invited learners returning without Google)
+    // 5. Email + Password Sign-In (for invited or registered learners)
     if (method === "POST" && route === "/auth/email-login") {
       if (!isInternalAuthorized(req, cfg)) return json(403, { error: "forbidden" });
       const body = await req.json().catch(() => ({}));
@@ -533,6 +533,10 @@ Deno.serve(async (req: Request) => {
       });
       const authData = await authRes.json().catch(() => ({}));
       if (!authRes.ok || !authData?.access_token) {
+        const msg = String(authData?.msg || authData?.error_description || authData?.error || "").toLowerCase();
+        if (msg.includes("email not confirmed")) {
+          return json(403, { error: "email_not_confirmed" });
+        }
         return json(401, { error: "invalid_credentials" });
       }
       return json(200, {
@@ -540,6 +544,119 @@ Deno.serve(async (req: Request) => {
         refresh_token: authData.refresh_token,
         expires_in: authData.expires_in,
       });
+    }
+
+    // 5b. Public Email + Password Sign-Up
+    if (method === "POST" && route === "/auth/email-signup") {
+      if (!isInternalAuthorized(req, cfg)) return json(403, { error: "forbidden" });
+      const body = await req.json().catch(() => ({}));
+      const email = String(body?.email || "").trim().toLowerCase();
+      const password = String(body?.password || "");
+      const name = String(body?.name || "").trim().slice(0, 80);
+      const origin = isValidAppOrigin(body?.origin) ? String(body.origin).replace(/\/$/, "") : "";
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+        return json(400, { error: "invalid_email" });
+      }
+      if (password.length < 8 || password.length > 128) {
+        return json(400, { error: "weak_password" });
+      }
+
+      const signupPayload: Record<string, unknown> = {
+        email,
+        password,
+        data: name ? { full_name: name, name } : {},
+      };
+      const signupUrl = origin
+        ? `${SUPABASE_URL}/auth/v1/signup?redirect_to=${encodeURIComponent(`${origin}/#/home`)}`
+        : `${SUPABASE_URL}/auth/v1/signup`;
+      const authRes = await fetch(signupUrl, {
+        method: "POST",
+        headers: { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json" },
+        body: JSON.stringify(signupPayload),
+      });
+      const authData = await authRes.json().catch(() => ({}));
+      if (!authRes.ok) {
+        const code = String(authData?.error_code || authData?.code || "").toLowerCase();
+        const msg = String(authData?.msg || authData?.error_description || authData?.error || "").toLowerCase();
+        if (code.includes("user_already_exists") || msg.includes("already registered")) {
+          return json(409, { error: "email_already_registered" });
+        }
+        if (code.includes("weak_password") || msg.includes("password")) {
+          return json(400, { error: "weak_password" });
+        }
+        if (authRes.status === 429) return json(429, { error: "rate_limited" });
+        return json(400, { error: "signup_failed" });
+      }
+
+      // Supabase returns empty `identities` when email confirmation is enabled and the email already exists.
+      const userObj = authData?.user ?? (authData?.id ? authData : null);
+      if (Array.isArray(userObj?.identities) && userObj.identities.length === 0) {
+        return json(409, { error: "email_already_registered" });
+      }
+
+      if (userObj?.id) {
+        try {
+          await admin.from("profiles").upsert(
+            {
+              id: userObj.id,
+              display_name: name || email.split("@")[0].slice(0, 60),
+              auth_method: "email",
+            },
+            { onConflict: "id" },
+          );
+        } catch {
+          // Best-effort profile seed; /me falls back cleanly to auth metadata.
+        }
+      }
+
+      if (authData?.access_token) {
+        return json(200, {
+          access_token: authData.access_token,
+          refresh_token: authData.refresh_token,
+          expires_in: authData.expires_in,
+          needsEmailConfirmation: false,
+        });
+      }
+      return json(200, { ok: true, needsEmailConfirmation: true });
+    }
+
+    // 5c. Password Reset Request (non-enumerating)
+    if (method === "POST" && route === "/auth/password-reset") {
+      if (!isInternalAuthorized(req, cfg)) return json(403, { error: "forbidden" });
+      const body = await req.json().catch(() => ({}));
+      const email = String(body?.email || "").trim().toLowerCase();
+      const origin = isValidAppOrigin(body?.origin) ? String(body.origin).replace(/\/$/, "") : "";
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+        return json(400, { error: "invalid_email" });
+      }
+      const recoverUrl = origin
+        ? `${SUPABASE_URL}/auth/v1/recover?redirect_to=${encodeURIComponent(`${origin}/#/account`)}`
+        : `${SUPABASE_URL}/auth/v1/recover`;
+      await fetch(recoverUrl, {
+        method: "POST",
+        headers: { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      }).catch(() => {});
+      return json(200, { ok: true });
+    }
+
+    // 5d. Self-Service Account Deletion (App Store 5.1.1(v) & privacy compliance)
+    if ((method === "DELETE" && route === "/account") || (method === "POST" && route === "/account/delete")) {
+      const user = await requireUser(req);
+      if (!user) return json(401, { error: "unauthorized" });
+      const body = await req.json().catch(() => ({}));
+      if (body?.confirm !== "DELETE") {
+        return json(400, { error: "confirmation_required" });
+      }
+      try { await admin.from("learner_progress").delete().eq("user_id", user.id); } catch { /* ignore */ }
+      try { await admin.from("entitlements").delete().eq("user_id", user.id); } catch { /* ignore */ }
+      try { await admin.from("profiles").delete().eq("id", user.id); } catch { /* ignore */ }
+      const { error: delErr } = await admin.auth.admin.deleteUser(user.id);
+      if (delErr) {
+        console.error("[artico-api] deleteUser failed:", delErr.message);
+        return json(500, { error: "account_delete_failed" });
+      }
+      return json(200, { ok: true });
     }
 
     // 6. Cloud Learner Progress Sync

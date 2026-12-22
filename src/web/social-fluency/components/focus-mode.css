@@ -290,7 +290,15 @@ html[data-artico-focus="active"] .aw-app > :is(.aw-sidebar, .aw-main, .fc-root) 
 .fm-scene-slide {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+}
+
+.fm-overlay .pia-player[data-cinema-caption="scene"] {
+  --pia-frame-height: clamp(190px, min(46cqi, calc(100dvh - 425px)), 376px);
+}
+
+.fm-overlay .pia-player[data-cinema-caption="scene"] .pia-scene-world:is(.is-stage-3d, .is-stage-pending):not(:has(.pia-compare2d-stage.is-split-mode)) {
+  --pia-frame-height: clamp(190px, min(46cqi, calc(100dvh - 425px)), 376px);
 }
 
 .fm-slide-kicker {
@@ -605,6 +613,19 @@ html[data-artico-focus="active"] .aw-app > :is(.aw-sidebar, .aw-main, .fc-root) 
 
   .fm-jump-trigger {
     padding: 0 10px;
+  }
+
+  .fm-stage-scroll {
+    padding: 8px 12px 10px;
+  }
+
+  .fm-scene-slide {
+    gap: 6px;
+  }
+
+  .fm-overlay .pia-player[data-cinema-caption="scene"],
+  .fm-overlay .pia-player[data-cinema-caption="scene"] .pia-scene-world:is(.is-stage-3d, .is-stage-pending):not(:has(.pia-compare2d-stage.is-split-mode)) {
+    --pia-frame-height: clamp(176px, min(58cqi, calc(100dvh - 420px)), 230px);
   }
 }
 

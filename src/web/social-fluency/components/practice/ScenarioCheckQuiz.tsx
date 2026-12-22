@@ -10,6 +10,7 @@ import {
   socialRecordingGroup,
 } from '../../../recordedCourseAudio';
 import { resolveRoleVoiceGender } from '../../../voicePreference';
+import { triggerIOSHaptic } from '../../../iosCourseHost';
 import { SpotArtwork } from '../SpotArtwork';
 import { resolveQuizPromptVisual } from './practiceVisuals';
 
@@ -304,6 +305,7 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
 
   const handleOptionMainClick = (optionIndex: number) => {
     if (!isRevealed) {
+      triggerIOSHaptic(optionIndex === currentQuestion.correctIndex ? 'success' : 'warning');
       setAnswersByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
       setInspectedByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
       // Auto-play the natural right reply so the learner hears the target phrasing immediately
@@ -315,6 +317,7 @@ export const ScenarioCheckQuiz: React.FC<ScenarioCheckQuizProps> = ({
     }
     // After revealing, tapping any other option lets the learner inspect why it fits or feels off
     if (hasOptionExplanations) {
+      triggerIOSHaptic('selection');
       setInspectedByIdx((prev) => ({ ...prev, [currentQuestionIndex]: optionIndex }));
     }
   };

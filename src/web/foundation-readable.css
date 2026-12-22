@@ -663,12 +663,12 @@
 }
 
 /* Pair both cases while keeping the selected letter unmistakable during playback. */
-.rf-alphabet button[data-paired] { color: var(--ip-blue); background: #edf3fe; }
-.rf-alphabet button[data-playing][aria-pressed='true'] { color: white; background: #285bcc; border-color: #285bcc; }
+.rf-alphabet button[data-paired] { color: var(--ui-link, var(--ip-blue)); background: var(--ui-selected, #e7effe); }
+.rf-alphabet button[data-playing][aria-pressed='true'] { color: var(--ui-on-action, #ffffff); background: var(--ui-action, #2255cc); border-color: var(--ui-action, #2255cc); }
 .rf-alphabet .ip-context { min-height: 24px; display: grid; place-items: center; }
 .rf-letter-name { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; line-height: 24px; }
-.rf-letter-name strong { color: var(--ink); }
-.rf-letter-name svg { color: #285bcc; }
+.rf-letter-name strong { color: var(--ui-copy, var(--ink)); }
+.rf-letter-name svg { color: var(--ui-link, var(--brand, #2255cc)); }
 @media (prefers-reduced-motion: no-preference) {
   .rf-alphabet button { transition: color 100ms ease-out, background-color 100ms ease-out; }
 }

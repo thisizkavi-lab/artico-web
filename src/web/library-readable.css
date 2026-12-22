@@ -562,21 +562,22 @@
 .rl-option-caption { min-width: 0; }
 .rl-part-art {
   display: grid; place-items: center; flex: none; width: 44px; height: 44px;
-  border-radius: 12px; border: 1px solid color-mix(in srgb, var(--ink) 9%, transparent);
-  background: var(--rl-part-paper, #e0ecfd);
+  border-radius: 12px; border: 1px solid color-mix(in srgb, var(--ink) 11%, transparent);
+  background: var(--rl-part-paper, var(--path-blue, #e4ecfe));
 }
 .rl-part-art svg { display: block; width: 37px; height: 37px; }
 .rl-unit-trigger .rl-part-art { width: 32px; height: 32px; border-radius: 8px; }
 .rl-unit-trigger .rl-part-art svg { width: 28px; height: 28px; }
-.rl-part-art[data-part=II] { --rl-part-paper: #d9efde; }
-.rl-part-art[data-part=III] { --rl-part-paper: #f8e9c9; }
-.rl-part-art[data-part=IV] { --rl-part-paper: #f6e0d2; }
-.rl-part-art[data-part=V] { --rl-part-paper: #eae2f9; }
-.aw-app[data-theme=ink] .rl-part-art[data-part=I] { --rl-part-paper: #344d73; }
-.aw-app[data-theme=ink] .rl-part-art[data-part=II] { --rl-part-paper: #355348; }
-.aw-app[data-theme=ink] .rl-part-art[data-part=III] { --rl-part-paper: #5a4b35; }
-.aw-app[data-theme=ink] .rl-part-art[data-part=IV] { --rl-part-paper: #63463d; }
-.aw-app[data-theme=ink] .rl-part-art[data-part=V] { --rl-part-paper: #554a71; }
+.rl-part-art[data-part=II] { --rl-part-paper: var(--path-mint, #dcf2e7); }
+.rl-part-art[data-part=III] { --rl-part-paper: var(--path-yellow, #fdf0cc); }
+.rl-part-art[data-part=IV] { --rl-part-paper: var(--path-peach, #fbe4d6); }
+.rl-part-art[data-part=V] { --rl-part-paper: var(--surface-strong, #e7effe); }
+.aw-app[data-theme=ink] .rl-part-art { border-color: color-mix(in srgb, var(--ink) 14%, transparent); }
+.aw-app[data-theme=ink] .rl-part-art[data-part=I] { --rl-part-paper: #283f62; }
+.aw-app[data-theme=ink] .rl-part-art[data-part=II] { --rl-part-paper: #244a43; }
+.aw-app[data-theme=ink] .rl-part-art[data-part=III] { --rl-part-paper: #4c3d29; }
+.aw-app[data-theme=ink] .rl-part-art[data-part=IV] { --rl-part-paper: #523633; }
+.aw-app[data-theme=ink] .rl-part-art[data-part=V] { --rl-part-paper: #3b355c; }
 .rl-vertical-arrow {
   display: block; flex: 0 0 8px; width: 8px; height: 8px;
   border: solid currentColor; border-width: 0 1.8px 1.8px 0;
@@ -693,9 +694,19 @@
 .rl-vertical-empty { margin: 42px 0; color: var(--muted); font-size: 16px; text-align: center; }
 .rl-vertical-page a:focus-visible, .rl-unit-trigger:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 .rl-lesson-recommended {
-  display: inline-block; margin-left: 9px; padding: 3px 8px; border-radius: 12px;
-  font-size: 11px; font-weight: 650; vertical-align: middle; white-space: nowrap;
-  background: var(--surface-strong); color: var(--path-link);
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  width: fit-content;
+  margin-top: 3px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.3;
+  white-space: nowrap;
+  background: var(--surface-strong);
+  color: var(--path-link);
 }
 .rl-social-find {
   display: flex; align-items: center; gap: 10px;

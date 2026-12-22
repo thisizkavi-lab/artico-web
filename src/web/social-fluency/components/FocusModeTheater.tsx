@@ -25,6 +25,7 @@ import {
 } from './study/StudyBlocks';
 import { PracticeLessonView, type PracticeFocusStage } from './PracticeLessonView';
 import { isTextMessageScene } from './study/stage3d/sceneMedium';
+import { setIOSChromeHidden, triggerIOSHaptic } from '../../iosCourseHost';
 import './focus-mode.css';
 
 export const FOCUS_UI_COPY: Record<
@@ -315,8 +316,10 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
     document.body.style.overflow = 'hidden';
     if (viewport) viewport.style.overflow = 'hidden';
     document.documentElement.dataset.articoFocus = 'active';
+    setIOSChromeHidden(true);
     return () => {
       stopSpeech();
+      setIOSChromeHidden(false);
       document.body.style.overflow = prevBodyOverflow;
       if (viewport) viewport.style.overflow = prevViewportOverflow;
       delete document.documentElement.dataset.articoFocus;
@@ -341,6 +344,7 @@ export const FocusModeTheater: React.FC<FocusModeTheaterProps> = ({
         return;
       }
       stopSpeech();
+      triggerIOSHaptic('selection');
       setJumpOpen(false);
       setSlideIdx(clamped);
       scrollStageTop();

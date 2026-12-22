@@ -1,0 +1,396 @@
+/* Live Real-App Choreographer Stage — renders the actual Artico web app */
+
+.la-stage {
+  margin: 0;
+  border-radius: 20px;
+  border: 1px solid var(--ui-rule, #dde2e7);
+  background: var(--ui-sheet, #ffffff);
+  box-shadow:
+    0 16px 40px color-mix(in srgb, var(--ui-copy, #18202c) 7%, transparent),
+    0 2px 6px color-mix(in srgb, var(--ui-copy, #18202c) 4%, transparent);
+  overflow: hidden;
+}
+
+.la-chrome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--ui-raised, #f4f1ea);
+  border-bottom: 1px solid var(--ui-rule, #dde2e7);
+}
+
+.la-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.la-dots i {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ui-muted, #526071) 28%, transparent);
+}
+
+.la-route-pill {
+  font-size: 12px;
+  font-weight: 560;
+  color: var(--ui-muted, #526071);
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: var(--ui-sheet, #ffffff);
+  border: 1px solid var(--ui-rule, #dde2e7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 300px;
+}
+
+.la-chrome-btn {
+  appearance: none;
+  border: 1px solid var(--ui-rule, #dde2e7);
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-muted, #526071);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex: none;
+  transition: border-color 150ms ease, color 150ms ease, background-color 150ms ease;
+}
+
+.la-chrome-btn:hover {
+  border-color: var(--ui-outline, #98aecb);
+  color: var(--ui-copy, #18202c);
+}
+
+.la-chrome-btn.is-accent {
+  border-color: var(--ui-outline, #98aecb);
+  background: var(--ui-selected, #e7effe);
+  color: var(--ui-link, #2255cc);
+}
+
+.la-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1160 / 700;
+  overflow: hidden;
+  background: var(--ui-canvas, #f6f4ef);
+}
+
+.la-camera {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.la-camera.is-native {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+  transition: none;
+  will-change: auto;
+}
+
+.la-iframe {
+  display: block;
+  width: 1160px;
+  height: 700px;
+  border: 0;
+  background: var(--ui-canvas, #f6f4ef);
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.la-iframe.is-native {
+  width: 100%;
+  height: 100%;
+}
+
+.la-iframe.is-ready {
+  opacity: 1;
+}
+
+.la-loading {
+  position: absolute;
+  inset: 0;
+  padding: 36px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: var(--ui-canvas, #f6f4ef);
+  pointer-events: none;
+}
+
+.la-skeleton-bar {
+  width: 240px;
+  height: 22px;
+  border-radius: 10px;
+  background: var(--ui-track, #ebe8e0);
+}
+
+.la-skeleton-card {
+  flex: 1 1 auto;
+  border-radius: 20px;
+  background: var(--ui-sheet, #ffffff);
+  border: 1px solid var(--ui-rule, #dde2e7);
+  opacity: 0.72;
+}
+
+/* Captures clicks in demo mode so outer page wheel scrolling never gets trapped in the iframe */
+.la-shield {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.la-click-ring {
+  position: absolute;
+  z-index: 35;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  margin-top: -18px;
+  border-radius: 50%;
+  border: 2.2px solid var(--ui-action, #2255cc);
+  background: color-mix(in srgb, var(--ui-action, #2255cc) 18%, transparent);
+  pointer-events: none;
+}
+
+.la-spotlight {
+  position: absolute;
+  z-index: 30;
+  border-radius: 14px;
+  border: 2.5px solid var(--ui-action, #2255cc);
+  background: color-mix(in srgb, var(--ui-action, #2255cc) 10%, transparent);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--ui-action, #2255cc) 14%, transparent);
+  pointer-events: none;
+  animation: laSpotIn 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes laSpotIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.la-click-ring::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid var(--ui-action, #2255cc);
+  animation: laClickBloom 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes laClickBloom {
+  0% {
+    transform: scale(0.45);
+    opacity: 0.92;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+.la-cursor {
+  position: absolute;
+  left: -4px;
+  top: -3px;
+  z-index: 40;
+  pointer-events: none;
+  transform-origin: 4px 3px;
+  filter: drop-shadow(0 6px 12px rgba(14, 20, 32, 0.3));
+  will-change: transform;
+}
+
+.la-cursor svg {
+  display: block;
+  transition: transform 130ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.la-cursor.is-pressing svg {
+  transform: scale(0.84);
+}
+
+/* Bottom control dock */
+.la-dock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px 15px;
+  background: var(--ui-sheet, #ffffff);
+  border-top: 1px solid var(--ui-rule, #dde2e7);
+}
+
+.la-caption-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.la-step-counter {
+  font-size: 11.5px;
+  font-weight: 660;
+  font-variant-numeric: tabular-nums;
+  color: var(--ui-link, #2255cc);
+  background: var(--ui-selected, #e7effe);
+  padding: 2px 8px;
+  border-radius: 999px;
+  flex: none;
+}
+
+.la-stage .la-caption {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ui-copy, #18202c);
+}
+
+.la-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.la-steps {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.la-step-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 4px 0 2px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  color: var(--ui-muted, #526071);
+  font: inherit;
+  transition: color 150ms ease;
+}
+
+.la-step-btn:hover,
+.la-step-btn.is-active {
+  color: var(--ui-copy, #18202c);
+}
+
+.la-step-track {
+  display: block;
+  width: 100%;
+  height: 3.5px;
+  border-radius: 999px;
+  background: var(--ui-track, #ebe8e0);
+  overflow: hidden;
+}
+
+.la-step-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ui-action, #2255cc);
+  transform-origin: left center;
+}
+
+.la-step-btn.is-done .la-step-fill {
+  opacity: 0.42;
+}
+
+.la-step-label {
+  font-size: 11.5px;
+  font-weight: 560;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.la-step-btn.is-active .la-step-label {
+  font-weight: 650;
+}
+
+.la-transport {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.la-icon-btn {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-rule, #dde2e7);
+  background: var(--ui-raised, #f4f1ea);
+  color: var(--ui-copy, #18202c);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.la-icon-btn:hover {
+  background: var(--ui-selected, #e7effe);
+  border-color: var(--ui-outline, #98aecb);
+  color: var(--ui-link, #2255cc);
+}
+
+.la-icon-btn:focus-visible,
+.la-step-btn:focus-visible,
+.la-chrome-btn:focus-visible {
+  outline: 2px solid var(--ui-action, #2255cc);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .la-route-pill {
+    max-width: 165px;
+  }
+  .la-step-label {
+    font-size: 10.5px;
+  }
+  .la-dock {
+    padding: 12px 13px 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .la-camera,
+  .la-cursor,
+  .la-click-ring::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

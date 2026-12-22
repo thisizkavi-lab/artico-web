@@ -572,6 +572,19 @@ export function parseRoute(hash) {
   if (page === 'account') return { path: '/account', page: 'account' }
   if (page === 'home') return { path: '/home', page: 'home' }
   if (page === 'connect') return { path: '/connect', page: 'connect' }
+  if (page === 'guide') {
+    const rawSection = new URLSearchParams(path.split('?')[1] ?? '').get('section')
+    const section = ['overview', 'study', 'scenes', 'practice', 'rehearsal', 'check', 'review'].includes(rawSection ?? '')
+      ? rawSection
+      : null
+    return {
+      path: section ? `/guide?section=${section}` : '/guide',
+      page: 'guide',
+      ...(section ? { section } : {}),
+    }
+  }
+  if (page === 'privacy') return { path: '/privacy', page: 'privacy' }
+  if (page === 'terms') return { path: '/terms', page: 'terms' }
   if (page === 'self-assessment') return { path: '/self-assessment', page: 'self-assessment' }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
@@ -644,6 +657,15 @@ export function visit(learning, path) {
 export function markTongueTwistersDone(learning) {
   if (learning.responses[TONGUE_TWISTERS_DONE_KEY] === '1') return learning
   return { ...learning, responses: { ...learning.responses, [TONGUE_TWISTERS_DONE_KEY]: '1' } }
+}
+
+export function shouldResetRouteScrollToTop(route) {
+  if (!route) return true
+  if (route.page === 'lesson') return !route.line
+  if (route.page === 'foundation') return true
+  if (route.page === 'vocabulary') return Boolean(route.topic)
+  if (route.page === 'courses') return !String(route.path || '').includes('?')
+  return true
 }
 
 export function toggleSaved(saved, id) {

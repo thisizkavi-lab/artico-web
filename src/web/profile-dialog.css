@@ -164,6 +164,73 @@
 .ap-settings .ap-session-btn.is-signin:hover:not(:disabled) {
   filter: brightness(1.06);
 }
+.ap-session-stack {
+  width: 100%;
+  display: grid;
+  gap: 8px;
+}
+.ap-settings .ap-delete-trigger {
+  justify-self: center;
+  padding: 4px 10px;
+  font-size: 12.5px;
+  font-weight: 560;
+  color: var(--muted);
+  transition: color 140ms ease;
+}
+.ap-settings .ap-delete-trigger:hover {
+  color: var(--ui-bad, #9c2f34);
+}
+.ap-delete-confirm {
+  padding: 12px 14px;
+  border-radius: 13px;
+  background: var(--ui-bad-bg, #fae2e2);
+  border: 1px solid color-mix(in srgb, var(--ui-bad, #9c2f34) 26%, transparent);
+  display: grid;
+  gap: 6px;
+}
+.ap-delete-confirm strong {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ui-bad, #9c2f34);
+}
+.ap-delete-confirm p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.ap-delete-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 6px;
+}
+.ap-settings .ap-session-btn.is-danger {
+  background: var(--ui-bad, #9c2f34);
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+.aw-app[data-theme="ink"] .ap-settings .ap-session-btn.is-danger {
+  color: #1f0e13;
+}
+.ap-legal-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  padding-top: 2px;
+}
+.ap-legal-links a {
+  color: inherit;
+  padding: 4px 2px;
+}
+.ap-legal-links a:hover {
+  color: var(--path-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .ap-name-copy { min-width: 0; }
 .ap-account-label {
   display: block;
@@ -402,30 +469,37 @@
 .ap-settings .ap-themes label { padding: 6px 6px 9px; display: grid; grid-template-columns: minmax(0,1fr); text-align: center; }
 .ap-themes svg { position: absolute; bottom: 10px; right: 8px; }
 .ap-sample {
-  --sample-ink: #39465b;
-  display: grid; gap: 5px; height: 70px; padding: 12px;
-  border-radius: 10px; background: #faf6ee; align-content: center;
+  --sample-accent: #2255cc;
+  --sample-ink: #18202c;
+  --sample-sheet: #ffffff;
+  --sample-border: rgba(24, 32, 44, 0.1);
+  display: grid; gap: 5px; height: 70px; padding: 11px;
+  border-radius: 10px; background: #f6f4ef;
+  box-shadow: inset 0 0 0 1px var(--sample-border);
+  align-content: center;
 }
-[data-swatch=mist] .ap-sample { background: #e6effb; --sample-ink: #395582; }
-[data-swatch=sage] .ap-sample { background: #e0efe5; --sample-ink: #29695d; }
-[data-swatch=ink] .ap-sample { background: #253147; --sample-ink: #adc4ff; }
-[data-swatch=sand] .ap-sample { background: #f4e3ca; --sample-ink: #88492c; }
-[data-swatch=lilac] .ap-sample { background: #ede2f7; --sample-ink: #644497; }
-.ap-sample i { width: 90%; height: 4px; border-radius: 4px; background: var(--sample-ink); opacity: .32; }
-.ap-sample i:first-child { width: 46%; height: 7px; opacity: 1; margin-bottom: 4px; }
-.ap-sample i:last-child { width: 68%; }
+[data-swatch=mist] .ap-sample { background: #e9f0fa; --sample-accent: #1d4ed8; --sample-ink: #141b28; --sample-border: rgba(20, 32, 56, 0.11); }
+[data-swatch=sage] .ap-sample { background: #e8f1eb; --sample-accent: #156b58; --sample-ink: #14201c; --sample-border: rgba(20, 36, 30, 0.11); }
+[data-swatch=ink] .ap-sample { background: #111620; --sample-accent: #8eb2ff; --sample-ink: #f2f5fb; --sample-border: rgba(255, 255, 255, 0.14); }
+[data-swatch=sand] .ap-sample { background: #f0e6d5; --sample-accent: #9a4622; --sample-ink: #1e1914; --sample-border: rgba(42, 28, 16, 0.12); }
+[data-swatch=lilac] .ap-sample { background: #eee7f6; --sample-accent: #683ea3; --sample-ink: #1b1625; --sample-border: rgba(34, 22, 54, 0.12); }
+.ap-sample i { width: 90%; height: 4px; border-radius: 4px; background: var(--sample-ink); opacity: .28; }
+.ap-sample i:first-child { width: 46%; height: 7px; background: var(--sample-accent); opacity: 1; margin-bottom: 4px; }
+.ap-sample i:last-child { width: 68%; opacity: .55; }
 .ap-settings .ap-motion { padding: 20px 0 2px; border-top: 1px solid var(--path-hairline); text-align: left; }
 .ap-settings .ap-motion.ap-guide-switch + .ap-motion { padding-top: 16px; }
 .ap-switch-copy { display: grid; gap: 2px; min-width: 0; }
 .ap-switch-copy strong { font-weight: 700; font-size: 17px; color: var(--ink); line-height: 1.25; }
 .ap-switch-copy small { font-size: 12.5px; font-weight: 500; color: var(--muted); line-height: 1.35; }
 .ap-settings button.ap-motion { border-radius: 0; }
-.ap-motion span { border-radius: 25px; width: 46px; padding: 3px; background: #838c99; flex: none; }
+.ap-motion span { border-radius: 25px; width: 46px; padding: 3px; background: color-mix(in srgb, var(--muted) 56%, var(--path-track)); flex: none; transition: background-color var(--path-ease); }
 .ap-motion span::after {
-  display: block; content: ""; border-radius: 50%; width: 22px; height: 22px; background: white;
+  display: block; content: ""; border-radius: 50%; width: 22px; height: 22px; background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
   transition: transform var(--path-ease);
 }
 .ap-motion[aria-checked=true] span { background: var(--brand); }
+.aw-app[data-theme="ink"] .ap-motion[aria-checked=true] span::after { background: var(--on-brand); }
 .ap-motion[aria-checked=true] span::after { transform: translateX(18px); }
 @media (max-width: 485px) {
   .ap-panel { padding: 18px; gap: 20px; }

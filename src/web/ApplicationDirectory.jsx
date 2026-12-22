@@ -24,10 +24,24 @@ function replayArtwork(event) {
   }
 }
 
-function CourseCover({ track, title }) {
+function CourseCover({ track, title, locked = false, soonLabel = 'Coming soon' }) {
+  const canOpen = !locked || track.id === 'tests'
   const onHover = (event) => {
     replayArtwork(event)
-    void loadApplication().catch(() => {})
+    if (!locked) void loadApplication().catch(() => {})
+  }
+  if (!canOpen) {
+    return (
+      <div className="ag-cover is-coming-soon" data-course={track.id} aria-disabled="true">
+        <div className="ag-art">
+          <ApplicationArtwork name={track.id} />
+        </div>
+        <div className="ag-cover-copy">
+          <h3>{title}</h3>
+          <span className="ag-soon">{soonLabel}</span>
+        </div>
+      </div>
+    )
   }
   return (
     <a className="ag-cover" data-course={track.id} href={'#/application/' + track.id}
@@ -43,15 +57,13 @@ function CourseCover({ track, title }) {
 
 export default function ApplicationDirectory({ locked = false, embedded = false }) {
   const { language, activeLanguage, t } = useLanguage()
-  const Row = locked ? 'div' : 'a'
-  const gallery = embedded && !locked
+  const gallery = embedded
+  const soonLabel = t('Coming soon')
   return (
     <div className={embedded ? 'rl-application' : 'aw-page ac-directory'} lang={activeLanguage}>
-      {(!embedded || locked) && <header className="ac-directory-head">
-        {!embedded && <h1>{t('Application')}</h1>}
-        {locked
-          ? <p className="ac-availability"><strong>{t('Locked')}</strong><span aria-hidden="true"> · </span>{t('These courses are available on the web.')}</p>
-          : <p>{t('What would you like to do in English?')}</p>}
+      {!embedded && <header className="ac-directory-head">
+        <h1>{t('Application')}</h1>
+        <p>{locked ? soonLabel : t('What would you like to do in English?')}</p>
       </header>}
       <div className={gallery ? 'ag-gallery' : 'ac-directory-groups'}>
         {groups.map(group => (
@@ -60,13 +72,15 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
             <ul>
               {applicationTracks.filter(track => track.group === group.id).map(track => {
                 const title = language === 'ja' ? track.ja : t(track.en)
+                const canOpen = !locked || track.id === 'tests'
+                const Row = canOpen ? 'a' : 'div'
                 return (
                   <li key={track.id}>
-                    {gallery ? <CourseCover track={track} title={title} /> : (
-                      <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={locked ? undefined : '#/application/' + track.id}>
+                    {gallery ? <CourseCover track={track} title={title} locked={locked} soonLabel={soonLabel} /> : (
+                      <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={canOpen ? '#/application/' + track.id : undefined}>
                         <TrackArtwork name={track.id} />
                         <strong className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>{title}</strong>
-                        {!locked && <span className="ac-chevron" aria-hidden="true" />}
+                        {canOpen ? <span className="ac-chevron" aria-hidden="true" /> : <span className="ag-soon">{soonLabel}</span>}
                       </Row>
                     )}
                   </li>

@@ -2,15 +2,142 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#fbfaf7" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f4ef" />
     <meta
       name="description"
-      content="artico — One language. Many possibilities. ひとつの言語、たくさんの可能性。場面で理解して、声に出して練習する。登録なしで始められる英語学習。"
+      content="artico — One language. Many possibilities. ひとつの言語、たくさんの可能性。場面で理解して、声に出して練習する英語学習。"
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="artico" />
+    <meta property="og:title" content="artico — One language. Many possibilities." />
+    <meta
+      property="og:description"
+      content="Learn English for the conversations you want to have, the work you do, and the ideas you want to share."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="artico" />
     <title>artico — One language. Many possibilities.</title>
     <script>
       (() => {
+        const params = new URLSearchParams(location.search)
+        if (params.get('demo') === '1') {
+          const validThemes = ['paper', 'mist', 'sage', 'ink', 'sand', 'lilac']
+          const validLangs = ['en', 'ja', 'zh', 'ko', 'ne']
+          const validSupports = ['ja', 'zh', 'ko', 'ne']
+          const demoTheme = validThemes.includes(params.get('theme')) ? params.get('theme') : 'paper'
+          const demoLang = validLangs.includes(params.get('lang')) ? params.get('lang') : 'en'
+          const demoSupport = validSupports.includes(params.get('support'))
+            ? params.get('support')
+            : (validSupports.includes(demoLang) ? demoLang : 'ja')
+
+          const makeMemoryStorage = () => {
+            const store = new Map()
+            return {
+              get length() { return store.size },
+              clear() { store.clear() },
+              getItem(k) { const key = String(k); return store.has(key) ? store.get(key) : null },
+              key(i) { return Array.from(store.keys())[i] ?? null },
+              removeItem(k) { store.delete(String(k)) },
+              setItem(k, v) { store.set(String(k), String(v)) },
+            }
+          }
+
+          const memLocal = makeMemoryStorage()
+          const memSession = makeMemoryStorage()
+          try {
+            Object.defineProperty(window, 'localStorage', { value: memLocal, configurable: true })
+            Object.defineProperty(window, 'sessionStorage', { value: memSession, configurable: true })
+          } catch {}
+
+          memLocal.setItem('artico.preferences.v1', JSON.stringify({
+            theme: demoTheme,
+            onboardingDone: true,
+            voiceGender: 'female',
+            sceneNuance: true,
+            reduceMotion: false,
+            focusMode: false,
+            guideMode: false,
+          }))
+          memLocal.setItem('artico.explanation-language.v1', demoLang)
+          memLocal.setItem('artico.support-language.v1', demoSupport)
+          memLocal.setItem('artico.sf.tour.v1', JSON.stringify({ studyDone: true, practiceDone: true }))
+
+          if (params.get('seedReview') === '1') {
+            const now = new Date()
+            const fmt = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+            const today = fmt(now)
+            const prev = new Date(now.getTime() - 2 * 86400000)
+            const last = fmt(prev)
+            const card = (id) => ({
+              id,
+              lesson: 1,
+              stability: 1.8,
+              difficulty: 5.0,
+              reps: 1,
+              lapses: 0,
+              last,
+              due: today,
+              enrolledAt: last,
+              lastRating: 3,
+            })
+            memLocal.setItem('artico-web-en:v5', JSON.stringify({
+              version: 5,
+              completedLessons: [],
+              practicedLessons: [1],
+              phraseRatings: { 'l1-st-1': 'practicing', 'l1-st-2': 'practicing', 'l1-st-6': 'practicing' },
+              savedPhrases: ['l1-st-1'],
+              practiceSelectedByLesson: { 1: ['l1-st-1', 'l1-st-2', 'l1-st-6'] },
+              memoryCards: {
+                'l1-st-1': card('l1-st-1'),
+                'l1-st-2': card('l1-st-2'),
+                'l1-st-6': card('l1-st-6'),
+              },
+            }))
+          }
+
+          window.__ARTICO_DEMO_SANDBOX__ = true
+          window.__ARTICO_DEMO_MUTED__ = true
+          document.documentElement.dataset.articoDemo = '1'
+          document.documentElement.dataset.articoBoot = demoTheme
+
+          // Mute audio & speech synthesis during automated choreography; interactive mode unmutes cleanly.
+          try {
+            const origPlay = HTMLMediaElement.prototype.play
+            HTMLMediaElement.prototype.play = function (...args) {
+              if (window.__ARTICO_DEMO_MUTED__) return Promise.resolve()
+              return origPlay.apply(this, args)
+            }
+          } catch {}
+          try {
+            if (window.speechSynthesis && typeof window.speechSynthesis.speak === 'function') {
+              const origSpeak = window.speechSynthesis.speak.bind(window.speechSynthesis)
+              window.speechSynthesis.speak = function (utterance) {
+                if (window.__ARTICO_DEMO_MUTED__) {
+                  try { utterance?.onend?.(new Event('end')) } catch {}
+                  return
+                }
+                return origSpeak(utterance)
+              }
+            }
+          } catch {}
+
+          // Keep internal demo hash clicks from adding phantom entries to the parent browser Back stack.
+          document.addEventListener('click', (event) => {
+            const anchor = event.target && event.target.closest ? event.target.closest('a[href^="#"]') : null
+            if (!anchor) return
+            const href = anchor.getAttribute('href')
+            if (!href || href === '#aw-content') return
+            event.preventDefault()
+            if (window.location.hash !== href) {
+              window.history.replaceState(null, '', href)
+              window.dispatchEvent(new HashChangeEvent('hashchange'))
+            }
+          }, true)
+          return
+        }
+
         const path = location.hash.slice(1).split('?')[0].replace(/\/$/, '')
         if (!path || path === '/landing') return
         let theme = 'paper'

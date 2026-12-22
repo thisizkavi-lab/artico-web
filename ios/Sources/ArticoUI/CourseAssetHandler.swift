@@ -8,11 +8,13 @@ import ArticoCore
 final class CourseAssetHandler: NSObject, WKURLSchemeHandler {
     static let scheme = "artico-course"
     let root: URL
+    let resolvedRootPrefix: String
     let host: String
     private var requests: [ObjectIdentifier: Task<Void, Never>] = [:]
 
     init(root: URL, host: String) {
         self.root = root
+        self.resolvedRootPrefix = root.resolvingSymlinksInPath().path + "/"
         self.host = host
     }
 
@@ -20,10 +22,11 @@ final class CourseAssetHandler: NSObject, WKURLSchemeHandler {
         let key = ObjectIdentifier(request as AnyObject)
         let incoming = request.request
         let root = root
+        let resolvedRootPrefix = resolvedRootPrefix
         let host = host
         requests[key] = Task { [weak self] in
             let content = await Task.detached(priority: .userInitiated) {
-                CourseAsset.read(incoming, in: root, host: host)
+                CourseAsset.read(incoming, in: root, resolvedRootPrefix: resolvedRootPrefix, host: host)
             }.value
             guard !Task.isCancelled, self?.requests[key] != nil else { return }
             guard let url = incoming.url, let response = HTTPURLResponse(
@@ -44,6 +47,14 @@ final class CourseAssetHandler: NSObject, WKURLSchemeHandler {
     func webView(_ webView: WKWebView, stop request: any WKURLSchemeTask) {
         requests.removeValue(forKey: ObjectIdentifier(request as AnyObject))?.cancel()
     }
+
+    nonisolated static func resolveFileURL(_ url: URL, in root: URL, host: String) -> URL? {
+        guard url.scheme == scheme, url.host == host else { return nil }
+        let parts = url.pathComponents.filter { $0 != "/" }
+        guard !parts.contains(".."), !parts.contains(".") else { return nil }
+        let path = parts.isEmpty ? "index.html" : parts.joined(separator: "/")
+        return CourseAsset.asset(path, in: root, resolvedRootPrefix: root.resolvingSymlinksInPath().path + "/")
+    }
 }
 
 private struct CourseAsset: Sendable {
@@ -51,16 +62,16 @@ private struct CourseAsset: Sendable {
     let status: Int
     let headers: [String: String]
 
-    static func read(_ request: URLRequest, in root: URL, host: String) -> Self {
+    static func read(_ request: URLRequest, in root: URL, resolvedRootPrefix: String, host: String) -> Self {
         guard let url = request.url,
               url.scheme == "artico-course", url.host == host,
               ["GET", "HEAD"].contains(request.httpMethod ?? "GET") else { return missing }
         let parts = url.pathComponents.filter { $0 != "/" }
         guard !parts.contains(".."), !parts.contains(".") else { return missing }
         let path = parts.isEmpty ? "index.html" : parts.joined(separator: "/")
-        guard let file = asset(path, in: root),
+        guard let file = asset(path, in: root, resolvedRootPrefix: resolvedRootPrefix),
               let size = try? file.resourceValues(forKeys: [.fileSizeKey]).fileSize else { return missing }
-        let type = mime(file.pathExtension)
+        let type = mime(file.pathExtension.lowercased())
         var headers = [
             "Content-Type": type,
             "Content-Length": String(size),
@@ -68,6 +79,9 @@ private struct CourseAsset: Sendable {
             "Access-Control-Allow-Origin": "*",
             "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
         ]
+        if path.hasPrefix("assets/") || path.hasPrefix("fonts/") || path.hasPrefix("ink-stage/") || path.hasPrefix("audio/") {
+            headers["Cache-Control"] = "public, max-age=31536000, immutable"
+        }
         if let rangeHeader = request.value(forHTTPHeaderField: "Range") {
             guard let range = byteRange(rangeHeader, size: size) else {
                 headers["Content-Range"] = "bytes */\(size)"
@@ -95,7 +109,7 @@ private struct CourseAsset: Sendable {
         ])
     }
 
-    private static func asset(_ path: String, in root: URL) -> URL? {
+    static func asset(_ path: String, in root: URL, resolvedRootPrefix: String) -> URL? {
         let recordings = "audio/artico-course/v1/clips/"
         let twisters = "audio/tongue-twisters/ga-v01/"
         if path.hasPrefix(recordings) {
@@ -109,19 +123,29 @@ private struct CourseAsset: Sendable {
             return ipa
         }
         let file = root.appendingPathComponent(path).resolvingSymlinksInPath()
-        guard file.path.hasPrefix(root.resolvingSymlinksInPath().path + "/"),
+        guard file.path.hasPrefix(resolvedRootPrefix),
               (try? file.resourceValues(forKeys: [.isRegularFileKey]).isRegularFile) == true else { return nil }
         return file
     }
 
     private static func mime(_ ext: String) -> String {
         switch ext {
-        case "js", "mjs": return "text/javascript"
-        case "css": return "text/css"
-        case "json": return "application/json"
+        case "js", "mjs": return "text/javascript; charset=utf-8"
+        case "css": return "text/css; charset=utf-8"
+        case "html": return "text/html; charset=utf-8"
+        case "json": return "application/json; charset=utf-8"
         case "svg": return "image/svg+xml"
+        case "webp": return "image/webp"
+        case "png": return "image/png"
+        case "jpg", "jpeg": return "image/jpeg"
+        case "pdf": return "application/pdf"
+        case "zip": return "application/zip"
         case "glb": return "model/gltf-binary"
         case "mp3": return "audio/mpeg"
+        case "mp4": return "video/mp4"
+        case "m4a": return "audio/mp4"
+        case "wav": return "audio/wav"
+        case "vtt": return "text/vtt; charset=utf-8"
         case "woff2": return "font/woff2"
         default: return UTType(filenameExtension: ext)?.preferredMIMEType ?? "application/octet-stream"
         }

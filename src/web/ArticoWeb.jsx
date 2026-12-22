@@ -10,27 +10,34 @@ import { resolveAccountPortrait } from './profileIdentity'
 import { foundationSteps } from './content'
 import { findSocialLessonMeta } from './social-fluency/catalog'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
-import { loadLearning, parseRoute, STORAGE_KEY, toggleSaved, visit } from './learning'
+import { loadLearning, parseRoute, shouldResetRouteScrollToTop, STORAGE_KEY, toggleSaved, visit } from './learning'
 import { useAccount } from './account/AccountContext'
 import { learnerStorage } from './account/learnerStorage'
 import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } from './account/accessPolicy'
 import CourseAccessGate from './CourseAccessGate'
+import EnglishTestsDirectory from './EnglishTestsDirectory'
+import LegalPage from './LegalPage'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import {
-  loadApplication, loadConnect, loadFoundation, loadHome, loadLibrary, loadOtherHalf,
+  loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadLibrary, loadOtherHalf,
   loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
 import { selfAssessmentCopy } from './selfAssessmentModel'
+import { getGuideCopy } from './guide/guideCopy'
 import './english-shell.css'
 import { getLearningStage } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
-import { isArticoIOS, nativeNavigation } from './iosCourseHost'
+import { isArticoIOS, nativeNavigation, subscribeIOSAppReturn, triggerIOSHaptic } from './iosCourseHost'
+import { useLearnerStore } from './social-fluency/lib/store'
+import { duePhrases, readReviews } from './planner/schedule'
+import { localDayKey, prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
 
 // Route-level chunks: old devices do not parse Home, Progress and the course
 // directory when opening a vocabulary lesson directly.
 const webScreens = import.meta.env.MODE === 'ios' ? null : {
   Home: lazy(loadHome),
   Connect: lazy(loadConnect),
+  Guide: lazy(loadGuide),
   Courses: lazy(() => loadLibrary().then(mod => ({ default: mod.Courses }))),
   Progress: lazy(loadProgress),
   SelfAssessment: lazy(loadSelfAssessment),
@@ -44,6 +51,10 @@ const Vocabulary = lazy(loadVocabulary)
 const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(loadOtherHalf)
 const SocialFluencyLesson = lazy(loadSocialFluency)
 const OnboardingModal = lazy(() => import('./OnboardingModal'))
+const ReturnReviewPrompt = lazy(() => import('./ReturnReviewPrompt'))
+const MemoryFocusReview = lazy(() =>
+  import('./planner/MemoryFocusReview').then((m) => ({ default: m.MemoryFocusReview }))
+)
 const FloatingClock = lazy(() => import('./floating-clock/FloatingClock'))
 
 function prefetchHash(href) {
@@ -59,6 +70,15 @@ const mobileDestinations = [
   ...destinations,
   { id: 'account', label: 'Account', icon: 'user' },
 ]
+
+const THEME_META_COLORS = {
+  paper: '#f6f4ef',
+  mist: '#e9f0fa',
+  sage: '#e8f1eb',
+  ink: '#111620',
+  sand: '#f0e6d5',
+  lilac: '#eee7f6',
+}
 
 function warmSocialFluency() {
   void loadSocialFluency().catch(() => {
@@ -76,7 +96,10 @@ function readLearning() {
 function learnerRoute(hash) {
   const route = parseRoute(hash)
   if (!isArticoIOS) return route
-  if (route.page === 'application') return parseRoute('#/courses?application')
+  if (route.page === 'application') {
+    if (route.id === 'tests') return parseRoute('#/application/tests')
+    return parseRoute('#/courses?application')
+  }
   if (route.page === 'other-half') return parseRoute('#/courses?social')
   return route
 }
@@ -142,19 +165,24 @@ class LearningBoundary extends Component {
 }
 
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
-  const { Home, Connect = webScreens?.Connect, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
+  const { Home, Connect = webScreens?.Connect, Guide = webScreens?.Guide, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
   const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
-  const pendingScroll = useRef(null)
-  const vocabularyPositions = useRef({})
+  const directoryPositions = useRef({})
   const route = useRoute((outgoing) => {
     const viewport = mainRef.current
+    if (scrollTimer.current) {
+      clearTimeout(scrollTimer.current)
+      scrollTimer.current = null
+    }
     if (!viewport) return
-    if (['lesson', 'foundation'].includes(outgoing.page))
-      pendingScroll.current = { path: outgoing.path, top: viewport.scrollTop }
-    if (outgoing.page === 'vocabulary')
-      vocabularyPositions.current[outgoing.path] = viewport.scrollTop
+    if (
+      (outgoing.page === 'vocabulary' && !outgoing.topic) ||
+      (outgoing.page === 'courses' && String(outgoing.path || '').includes('?'))
+    ) {
+      directoryPositions.current[outgoing.path] = viewport.scrollTop
+    }
     // Stop any section-jump animation before replacing the page. Capture the
     // outgoing position before React changes its height or the browser clamps it.
     viewport.scrollTo({ top: viewport.scrollTop, behavior: 'instant' })
@@ -168,6 +196,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     new URLSearchParams(window.location.search).get('onboarding') === '1'
   )
   const preferences = usePreferences()
+  const practiceStore = useLearnerStore()
   const accountPortrait = resolveAccountPortrait({
     avatar: preferences.avatar,
     customPhoto: preferences.customPhoto,
@@ -179,15 +208,124 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const hasTopPortrait = Boolean(accountPortrait.photoUrl || accountPortrait.avatar)
   const orientationAnswers = learning.responses?.[ORIENTATION_RESPONSE_KEY]
   const [toast, setToast] = useState('')
+  const [returnReviewOffer, setReturnReviewOffer] = useState(null)
+  const [globalMemoryReview, setGlobalMemoryReview] = useState(null)
   const contentRef = useRef(null)
   const learningRef = useRef(learning)
+  const practiceRef = useRef(practiceStore)
+  const preferencesRef = useRef(preferences)
+  const modalRef = useRef(modal)
+  const globalReviewRef = useRef(globalMemoryReview)
+  const onboardingVisibleRef = useRef(false)
+  const didInitialReturnCheck = useRef(false)
   const previousBookmarks = useRef(learning.saved)
   const scrollTimer = useRef(null)
   const prevRoutePathRef = useRef(route.path)
   const prevRouteRef = useRef(route)
   learningRef.current = learning
+  practiceRef.current = practiceStore
+  preferencesRef.current = preferences
+  modalRef.current = modal
+  globalReviewRef.current = globalMemoryReview
+  onboardingVisibleRef.current = (!preferences.onboardingDone || onboardingPreview) && !accountNotice
+
+  const offerReturnReview = useCallback(() => {
+    if (!isArticoIOS) return
+    if (!preferencesRef.current.onboardingDone || onboardingVisibleRef.current) return
+    if (modalRef.current || globalReviewRef.current) return
+    if (prevRouteRef.current?.path === '/progress?review') return
+
+    const today = localDayKey()
+    const practice = practiceRef.current
+    const cards = practice?.memoryCards ?? {}
+    const memorySummary = summarizeMemory(cards, today)
+    if (memorySummary.dueTodayCount > 0) {
+      setReturnReviewOffer({
+        mode: 'due',
+        kind: 'fsrs',
+        count: memorySummary.dueTodayCount,
+        reviewDay: today,
+        previewMode: false,
+      })
+      return
+    }
+    const legacyDue = duePhrases(readReviews(), practice, learningRef.current.saved, today)
+    if (legacyDue.length > 0) {
+      setReturnReviewOffer({
+        mode: 'due',
+        kind: 'legacy',
+        count: legacyDue.length,
+      })
+      return
+    }
+    if (memorySummary.enrolledCount > 0) {
+      const tomorrow = shiftDayKey(today, 1)
+      const count = Math.min(memorySummary.enrolledCount, 12)
+      setReturnReviewOffer({
+        mode: 'upcoming',
+        kind: 'fsrs',
+        count,
+        reviewDay: tomorrow,
+        previewMode: true,
+      })
+      return
+    }
+    const savedCount = learningRef.current.saved?.length ?? 0
+    if (savedCount > 0) {
+      setReturnReviewOffer({
+        mode: 'saved',
+        kind: 'saved',
+        count: savedCount,
+      })
+    }
+  }, [])
+
+  useEffect(() => {
+    if (!isArticoIOS) return
+    if (!didInitialReturnCheck.current) {
+      didInitialReturnCheck.current = true
+      if (preferencesRef.current.onboardingDone && !onboardingVisibleRef.current) {
+        const timer = window.setTimeout(() => offerReturnReview(), 180)
+        return () => window.clearTimeout(timer)
+      }
+    }
+  }, [offerReturnReview])
+
+  useEffect(() => {
+    if (!isArticoIOS) return undefined
+    return subscribeIOSAppReturn(() => {
+      offerReturnReview()
+    })
+  }, [offerReturnReview])
+
+  const startReturnReview = useCallback(() => {
+    const offer = returnReviewOffer
+    setReturnReviewOffer(null)
+    if (!offer) return
+    if (offer.kind === 'fsrs') {
+      const cards = practiceRef.current?.memoryCards ?? {}
+      const phraseIds = prioritizeDueCards(cards, offer.reviewDay, {
+        maxCount: 12,
+        includeUpcoming: offer.previewMode,
+      }).map((c) => c.id)
+      if (phraseIds.length > 0) {
+        setGlobalMemoryReview({
+          phraseIds,
+          reviewDay: offer.reviewDay,
+          previewMode: offer.previewMode,
+        })
+        return
+      }
+    }
+    if (offer.kind === 'saved') {
+      window.location.hash = '#/saved'
+      return
+    }
+    window.location.hash = '#/progress?review'
+  }, [returnReviewOffer])
   const notify = (message) => setToast(message)
-  const save = useCallback((item) =>
+  const save = useCallback((item) => {
+    triggerIOSHaptic('light')
     update((previous) => {
       const id = typeof item === 'string' ? item : item.id
       const saved = toggleSaved(previous.saved, id)
@@ -196,7 +334,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       else if (typeof item !== 'string')
         savedDetails[id] = { id, en: item.en, ja: item.ja ?? '', chapter: item.chapter }
       return { ...previous, saved, savedDetails }
-    }), [])
+    })
+  }, [])
   useEffect(() => {
     const changedBookmarks = previousBookmarks.current !== learning.saved
     previousBookmarks.current = learning.saved
@@ -206,7 +345,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     } catch {
       setStorageAvailable(false)
       if (changedBookmarks)
-        setToast(t("Browser storage is unavailable. Your progress will be lost when you close this tab."))
+        setToast(t(isArticoIOS
+          ? "Device storage is unavailable right now. Your progress may not be saved."
+          : "Browser storage is unavailable. Your progress will be lost when you close this tab."))
     }
   }, [learning, t])
   const requiredCourse = accountsEnabled ? requiredCourseForRoute(route) : null
@@ -220,19 +361,19 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       clearTimeout(scrollTimer.current)
       scrollTimer.current = null
     }
-    const outgoing = pendingScroll.current
-    pendingScroll.current = null
     update((previous) => {
-      const withScroll = outgoing
-        ? {
-            ...previous,
-            positions: {
-              ...previous.positions,
-              [outgoing.path]: outgoing.top,
-            },
+      const nextBase = routeLocked ? previous : visit(previous, route.path)
+      if (!routeLocked && ['lesson', 'foundation'].includes(route.page)) {
+        // Keep the route key in `positions` at 0 so "previously opened" history
+        // still tracks visited lessons while re-opening always starts at the top.
+        if (nextBase.positions[route.path] !== 0) {
+          return {
+            ...nextBase,
+            positions: { ...nextBase.positions, [route.path]: 0 },
           }
-        : previous
-      return routeLocked ? withScroll : visit(withScroll, route.path)
+        }
+      }
+      return nextBase
     })
     const viewport = mainRef.current
     const prevRoute = prevRouteRef.current
@@ -248,34 +389,32 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     ) {
       return undefined
     }
-    const switchedBetweenLessons =
-      prevRoute !== route &&
-      ['lesson', 'foundation'].includes(prevRoute?.page) &&
-      ['lesson', 'foundation'].includes(route.page) &&
-      (prevRoute.id !== route.id || prevRoute.page !== route.page || prevRoute.view !== route.view)
+    const routeChanged = prevRoute !== route
+    const resetToTop = shouldResetRouteScrollToTop(route)
     if (
-      switchedBetweenLessons &&
+      routeChanged &&
+      resetToTop &&
       typeof document !== 'undefined' &&
       document.activeElement instanceof HTMLElement &&
       viewport?.contains(document.activeElement)
     ) {
       document.activeElement.blur()
     }
-    const target = switchedBetweenLessons
-      ? 0
-      : route.page === 'vocabulary'
-        ? vocabularyPositions.current[route.path] ?? 0
-        : learningRef.current.positions[route.path] ?? 0
-    if (switchedBetweenLessons) {
-      update((previous) => {
-        if (!previous.positions[route.path]) return previous
-        return { ...previous, positions: { ...previous.positions, [route.path]: 0 } }
-      })
+    const target = resetToTop ? 0 : (directoryPositions.current[route.path] ?? 0)
+    const applyScroll = (top) => {
+      if (!viewport) return
+      if (typeof viewport.scrollTo === 'function') {
+        viewport.scrollTo({ top, left: 0, behavior: 'instant' })
+      }
+      viewport.scrollTop = top
+      if (top === 0 && typeof window !== 'undefined' && window.scrollY > 0) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+      }
     }
     let restoring = true
     const observer = new ResizeObserver(() => {
       if (!restoring) return
-      viewport.scrollTop = target
+      applyScroll(target)
       if (target > 0 && Math.abs(viewport.scrollTop - target) < 1) stopRestoring()
     })
     const stopRestoring = () => {
@@ -286,26 +425,28 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       viewport.removeEventListener('pointerdown', stopRestoring)
       viewport.removeEventListener('keydown', stopRestoring)
     }
-    viewport.scrollTop = target
-    const shouldKeepResettingAsyncTop = switchedBetweenLessons && target === 0
+    applyScroll(target)
     let topResetTimer = null
-    if (shouldKeepResettingAsyncTop) {
-      observer.observe(contentRef.current)
+    let topResetRaf = null
+    if (resetToTop) {
+      topResetRaf = window.requestAnimationFrame(() => {
+        if (restoring) applyScroll(0)
+      })
+      if (contentRef.current) observer.observe(contentRef.current)
       viewport.addEventListener('wheel', stopRestoring, { passive: true })
       viewport.addEventListener('touchstart', stopRestoring, { passive: true })
       viewport.addEventListener('pointerdown', stopRestoring, { passive: true })
       viewport.addEventListener('keydown', stopRestoring)
-      topResetTimer = window.setTimeout(stopRestoring, 900)
+      topResetTimer = window.setTimeout(stopRestoring, 1200)
     } else if (Math.abs(viewport.scrollTop - target) >= 1) {
-      observer.observe(contentRef.current)
+      if (contentRef.current) observer.observe(contentRef.current)
       viewport.addEventListener('wheel', stopRestoring, { passive: true })
       viewport.addEventListener('touchstart', stopRestoring, { passive: true })
-      viewport.addEventListener('pointerdown', stopRestoring, {
-        passive: true,
-      })
+      viewport.addEventListener('pointerdown', stopRestoring, { passive: true })
       viewport.addEventListener('keydown', stopRestoring)
     } else stopRestoring()
     return () => {
+      if (topResetRaf) window.cancelAnimationFrame(topResetRaf)
       if (topResetTimer) window.clearTimeout(topResetTimer)
       stopRestoring()
     }
@@ -335,8 +476,22 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       document.title = `${selfAssessmentCopy(activeLanguage).pageTitle} · artico`
       return
     }
+    if (route.page === 'guide') {
+      document.title = `${getGuideCopy(activeLanguage).pageTitle} · artico`
+      return
+    }
     const foundation = foundationSteps.find((step) => step.id === route.id)
-    const pageName = { home: 'Home', account: 'Account', connect: 'Artico Connect', courses: 'Learn', practice: 'Practice', progress: 'Your progress', saved: 'Saved phrases' }[route.page]
+    const pageName = {
+      home: 'Home',
+      account: 'Account',
+      connect: 'Artico Connect',
+      privacy: language === 'ja' ? 'プライバシーポリシー' : 'Privacy Policy',
+      terms: language === 'ja' ? '利用規約' : 'Terms of Service',
+      courses: 'Learn',
+      practice: 'Practice',
+      progress: 'Your progress',
+      saved: 'Saved phrases',
+    }[route.page]
     const chapterTitle = route.page === 'lesson' ? socialChapterTitle(route.id, activeLanguage) : null
     const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
     document.title = `${chapterTitle ?? foundationTitle ?? t(pageName ?? 'Courses')} · artico`
@@ -348,28 +503,25 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     return () => clearTimeout(timeout)
   }, [toast])
   const recordScroll = (event) => {
-    if (!['lesson', 'foundation'].includes(route.page)) return
-    const top = event.currentTarget.scrollTop
-    const path = route.path
-    pendingScroll.current = { path, top }
-    clearTimeout(scrollTimer.current)
-    scrollTimer.current = setTimeout(
-      () =>
-        update((previous) => ({
-          ...previous,
-          positions: { ...previous.positions, [path]: top },
-        })),
-      180,
-    )
+    if (
+      (route.page === 'vocabulary' && !route.topic) ||
+      (route.page === 'courses' && String(route.path || '').includes('?'))
+    ) {
+      directoryPositions.current[route.path] = event.currentTarget.scrollTop
+    }
   }
   const guide = route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
-  const activeNav = guide || ['home', 'connect', 'progress', 'self-assessment', 'saved'].includes(route.page)
+  const activeNav = guide || ['home', 'connect', 'guide', 'progress', 'self-assessment', 'saved'].includes(route.page)
     ? 'home'
-    : route.page === 'account' ? 'account' : 'courses'
+    : ['account', 'privacy', 'terms'].includes(route.page) ? 'account' : 'courses'
   // The phone tab owns settings at narrow widths. Close an open desktop
   // overlay when navigating back, following a link or changing devices.
   useEffect(() => setModal(false), [route.path])
   const host = nativeNavigation()
+  useEffect(() => {
+    const color = THEME_META_COLORS[preferences.theme] || THEME_META_COLORS.paper
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color)
+  }, [preferences.theme])
   useEffect(() => {
     host?.postMessage({
       selected: activeNav,
@@ -424,14 +576,18 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       screen = <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}><OtherHalfCourse route={route} /></Suspense>
     }
   } else if (route.page === 'application')
-    screen = (
-      <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
-        <Application route={route} learning={learning} update={update} />
-      </Suspense>
-    )
+    screen = isArticoIOS && route.id === 'tests'
+      ? <EnglishTestsDirectory locked />
+      : (
+        <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
+          <Application route={route} learning={learning} update={update} />
+        </Suspense>
+      )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
   else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
   else if (route.page === 'connect' && Connect) screen = <Connect />
+  else if (route.page === 'guide' && Guide) screen = <Guide route={route} />
+  else if (route.page === 'privacy' || route.page === 'terms') screen = <LegalPage kind={route.page} />
   else if (route.page === 'self-assessment') screen = <SelfAssessment learning={learning} update={update} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
@@ -644,7 +800,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
         <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
           onClose={() => setModal(false)} />
       )}
-      {!isArticoIOS && (!preferences.onboardingDone || onboardingPreview) && !accountNotice && (
+      {(!preferences.onboardingDone || onboardingPreview) && !accountNotice && (
         <Suspense fallback={null}>
           <OnboardingModal
             preferences={preferences}
@@ -667,6 +823,28 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
                 window.location.hash = '#/foundation/orientation/study'
               }
             }}
+          />
+        </Suspense>
+      )}
+      {isArticoIOS && returnReviewOffer && preferences.onboardingDone && !onboardingPreview && !accountNotice && !globalMemoryReview && (
+        <Suspense fallback={null}>
+          <ReturnReviewPrompt
+            mode={returnReviewOffer.mode}
+            count={returnReviewOffer.count}
+            lang={activeLanguage}
+            onReview={startReturnReview}
+            onSkip={() => setReturnReviewOffer(null)}
+          />
+        </Suspense>
+      )}
+      {globalMemoryReview && (
+        <Suspense fallback={null}>
+          <MemoryFocusReview
+            phraseIds={globalMemoryReview.phraseIds}
+            reviewDay={globalMemoryReview.reviewDay}
+            previewMode={globalMemoryReview.previewMode}
+            lang={activeLanguage}
+            onClose={() => setGlobalMemoryReview(null)}
           />
         </Suspense>
       )}

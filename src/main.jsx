@@ -8,7 +8,9 @@ import './web/base.css'
 import './web/artico.css'
 
 async function mount() {
-  const initialAccount = await initializeAccount().catch(() => null)
+  const initialAccount = window.__ARTICO_DEMO_SANDBOX__
+    ? null
+    : await initializeAccount().catch(() => null)
   createRoot(document.getElementById('root')).render(
     <React.StrictMode>
       <LanguageProvider>

@@ -984,12 +984,12 @@ export function paint(
   const panSign = cam ? Math.max(-1, Math.min(1, cam.pan)) : (leftSpeaking ? 1 : -1);
   const panStrength = cam ? Math.max(0, (zt - 0.55) / 0.45) : (closeup ? 1 : 0);
 
-  const safe = caption === null
+  const safe = caption === null || caption <= 0
     ? h * (wide ? .185 : .145)
     : Math.max(
         h * (near && !lift ? .285 : .26),
         Math.min(h * .52, caption + 28),
-        w < 550 && !wide ? 148 : 0,
+        w < 550 && !wide ? Math.min(148, h * .36) : 0,
       );
   const ground = h - Math.max(40, h * .09);
   const full = Math.max(120, ground - safe);

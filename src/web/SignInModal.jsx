@@ -9,81 +9,181 @@ const MODAL_COPY = {
   en: {
     titleLanding: 'Start learning with artico',
     titleGate: 'Sign up to continue',
+    titleSignIn: 'Welcome back',
     subLanding: 'Save your progress across devices, or take a guided tour first.',
     subGate: 'Choose how you’d like to continue. You’ll return right to this lesson.',
+    subSignIn: 'Sign in to pick up right where you left off.',
     google: 'Continue with Google',
     emailBtn: 'Continue with email',
     or: 'or',
     tour: 'Take a tour first',
+    tabSignUp: 'Create account',
+    tabSignIn: 'Sign in',
     emailLabel: 'Email',
     passwordLabel: 'Password',
-    signInEmail: 'Continue',
+    passwordHint: 'At least 8 characters',
+    createAccount: 'Create account',
+    signInEmail: 'Sign in',
+    forgotLink: 'Forgot password?',
+    resetTitle: 'Reset password',
+    resetHint: 'Enter your email and we’ll send a reset link.',
+    resetAction: 'Send reset link',
+    resetSent: 'If an account exists for that email, a reset link is on the way.',
+    confirmSent: 'Check your email to confirm your account, then sign in.',
     back: 'Back to options',
+    backSignIn: 'Back to sign in',
     invalidCreds: 'Incorrect email or password. Please check and try again.',
+    emailNotConfirmed: 'Please confirm your email address first, then sign in.',
+    emailExists: 'An account with this email already exists. Try signing in instead.',
+    weakPassword: 'Please choose a password of at least 8 characters.',
+    invalidEmail: 'Please enter a valid email address.',
+    signupFailed: 'Could not create your account right now. Please try again.',
+    terms: 'Terms',
+    privacy: 'Privacy',
     close: 'Close sign-in window',
   },
   ja: {
     titleLanding: 'artico で学び始める',
     titleGate: 'サインアップして続ける',
+    titleSignIn: 'おかえりなさい',
     subLanding: '進捗を保存して学習を始めるか、まずはツアーで体験できます。',
     subGate: '続ける方法を選んでください。完了後、このレッスンに戻ります。',
+    subSignIn: 'サインインして前回の続きから学習できます。',
     google: 'Google で続ける',
     emailBtn: 'メールで続ける',
     or: 'または',
     tour: 'まずはツアーを見る',
+    tabSignUp: 'アカウント作成',
+    tabSignIn: 'サインイン',
     emailLabel: 'メールアドレス',
     passwordLabel: 'パスワード',
-    signInEmail: '続ける',
+    passwordHint: '8文字以上',
+    createAccount: 'アカウントを作成',
+    signInEmail: 'サインイン',
+    forgotLink: 'パスワードをお忘れですか？',
+    resetTitle: 'パスワードを再設定',
+    resetHint: '登録メールアドレス宛に再設定リンクをお送りします。',
+    resetAction: '再設定リンクを送る',
+    resetSent: '該当するアカウントがある場合、再設定リンクを送信しました。',
+    confirmSent: '確認メールを送信しました。メール内のリンクを開いてからサインインしてください。',
     back: '他の方法に戻る',
+    backSignIn: 'サインインに戻る',
     invalidCreds: 'メールアドレスまたはパスワードが正しくありません。',
+    emailNotConfirmed: '先に確認メールのリンクを開いてからサインインしてください。',
+    emailExists: 'このメールアドレスはすでに登録されています。サインインをお試しください。',
+    weakPassword: 'パスワードは8文字以上で入力してください。',
+    invalidEmail: '有効なメールアドレスを入力してください。',
+    signupFailed: '現在アカウントを作成できませんでした。少し時間をおいてお試しください。',
+    terms: '利用規約',
+    privacy: 'プライバシー',
     close: '閉じる',
   },
   ne: {
     titleLanding: 'artico बाट सिक्न सुरु गर्नुहोस्',
     titleGate: 'जारी राख्न साइन अप गर्नुहोस्',
+    titleSignIn: 'फेरि स्वागत छ',
     subLanding: 'प्रगति सुरक्षित गर्न सुरु गर्नुहोस्, वा पहिले टुर हेर्नुहोस्।',
     subGate: 'जारी राख्ने तरिका छान्नुहोस्। तपाईं यही पाठमा फर्कनुहुनेछ।',
+    subSignIn: 'छाडेको ठाउँबाटै जारी राख्न साइन इन गर्नुहोस्।',
     google: 'Google मार्फत जारी राख्नुहोस्',
     emailBtn: 'इमेल मार्फत जारी राख्नुहोस्',
     or: 'वा',
     tour: 'पहिले टुर हेर्नुहोस्',
+    tabSignUp: 'खाता खोल्नुहोस्',
+    tabSignIn: 'साइन इन',
     emailLabel: 'इमेल',
     passwordLabel: 'पासवर्ड',
-    signInEmail: 'जारी राख्नुहोस्',
+    passwordHint: 'कम्तीमा ८ अक्षर',
+    createAccount: 'खाता खोल्नुहोस्',
+    signInEmail: 'साइन इन गर्नुहोस्',
+    forgotLink: 'पासवर्ड बिर्सनुभयो?',
+    resetTitle: 'पासवर्ड रिसेट',
+    resetHint: 'आफ्नो इमेल लेख्नुहोस्, हामी रिसेट लिङ्क पठाउनेछौं।',
+    resetAction: 'रिसेट लिङ्क पठाउनुहोस्',
+    resetSent: 'त्यो इमेलमा खाता छ भने, रिसेट लिङ्क पठाइएको छ।',
+    confirmSent: 'खाता पुष्टि गर्न आफ्नो इमेल जाँच गर्नुहोस्, त्यसपछि साइन इन गर्नुहोस्।',
     back: 'विकल्पमा फर्कनुहोस्',
+    backSignIn: 'साइन इनमा फर्कनुहोस्',
     invalidCreds: 'इमेल वा पासवर्ड मिलेन। कृपया फेरि जाँच गर्नुहोस्।',
+    emailNotConfirmed: 'कृपया पहिले इमेल पुष्टि गर्नुहोस्, त्यसपछि साइन इन गर्नुहोस्।',
+    emailExists: 'यो इमेलमा पहिले नै खाता छ। कृपया साइन इन गर्नुहोस्।',
+    weakPassword: 'पासवर्ड कम्तीमा ८ अक्षरको हुनुपर्छ।',
+    invalidEmail: 'कृपया सही इमेल ठेगाना लेख्नुहोस्।',
+    signupFailed: 'अहिले खाता खोल्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।',
+    terms: 'सर्तहरू',
+    privacy: 'गोपनीयता',
     close: 'बन्द गर्नुहोस्',
   },
   zh: {
     titleLanding: '开始使用 artico 学习',
     titleGate: '注册以继续',
+    titleSignIn: '欢迎回来',
     subLanding: '登录以跨设备同步进度，或先体验课程导览。',
     subGate: '选择继续方式，完成后将直接返回本课。',
+    subSignIn: '登录以接着上次的进度继续学习。',
     google: '使用 Google 继续',
     emailBtn: '使用邮箱继续',
     or: '或',
     tour: '先体验导览',
+    tabSignUp: '创建账号',
+    tabSignIn: '登录',
     emailLabel: '邮箱',
     passwordLabel: '密码',
-    signInEmail: '继续',
+    passwordHint: '至少 8 位字符',
+    createAccount: '创建账号',
+    signInEmail: '登录',
+    forgotLink: '忘记密码？',
+    resetTitle: '重置密码',
+    resetHint: '输入您的邮箱，我们将发送密码重置链接。',
+    resetAction: '发送重置链接',
+    resetSent: '如果该邮箱已注册，重置链接已发送至您的收件箱。',
+    confirmSent: '请前往邮箱点击确认链接，然后返回登录。',
     back: '返回其他方式',
+    backSignIn: '返回登录',
     invalidCreds: '邮箱或密码不正确，请重试。',
+    emailNotConfirmed: '请先在邮箱中确认账号后再登录。',
+    emailExists: '该邮箱已注册，请直接登录。',
+    weakPassword: '密码长度需至少 8 位字符。',
+    invalidEmail: '请输入有效的邮箱地址。',
+    signupFailed: '暂时无法创建账号，请稍后再试。',
+    terms: '服务条款',
+    privacy: '隐私政策',
     close: '关闭',
   },
   ko: {
     titleLanding: 'artico와 함께 학습 시작하기',
     titleGate: '가입하고 계속하기',
+    titleSignIn: '다시 오신 것을 환영해요',
     subLanding: '학습 진도를 저장하거나 먼저 둘러보기를 시작하세요.',
     subGate: '계속할 방법을 선택하세요. 완료 후 이 레슨으로 바로 돌아옵니다.',
+    subSignIn: '로그인하고 이전 학습을 이어서 진행하세요.',
     google: 'Google로 계속하기',
     emailBtn: '이메일로 계속하기',
     or: '또는',
     tour: '먼저 둘러보기',
+    tabSignUp: '계정 만들기',
+    tabSignIn: '로그인',
     emailLabel: '이메일',
     passwordLabel: '비밀번호',
-    signInEmail: '계속하기',
+    passwordHint: '8자 이상',
+    createAccount: '계정 만들기',
+    signInEmail: '로그인',
+    forgotLink: '비밀번호를 잊으셨나요?',
+    resetTitle: '비밀번호 재설정',
+    resetHint: '이메일을 입력하시면 재설정 링크를 보내드려요.',
+    resetAction: '재설정 링크 보내기',
+    resetSent: '해당 이메일로 가입된 계정이 있다면 재설정 링크가 발송되었습니다.',
+    confirmSent: '이메일에서 인증 링크를 확인한 뒤 로그인해 주세요.',
     back: '다른 방법으로 돌아가기',
+    backSignIn: '로그인으로 돌아가기',
     invalidCreds: '이메일 또는 비밀번호가 올바르지 않습니다.',
+    emailNotConfirmed: '먼저 이메일 인증을 완료한 뒤 로그인해 주세요.',
+    emailExists: '이미 가입된 이메일입니다. 로그인해 주세요.',
+    weakPassword: '비밀번호는 8자 이상이어야 합니다.',
+    invalidEmail: '유효한 이메일 주소를 입력해 주세요.',
+    signupFailed: '지금은 계정을 만들 수 없습니다. 잠시 후 다시 시도해 주세요.',
+    terms: '이용약관',
+    privacy: '개인정보처리방침',
     close: '닫기',
   },
 }
@@ -111,19 +211,32 @@ export function GoogleLogo() {
 export default function SignInModal() {
   const { activeLanguage } = useLanguage()
   const copy = MODAL_COPY[activeLanguage] ?? MODAL_COPY.en
-  const { modal, busy, notice, closeSignInModal, signInWithGoogle, signInWithEmail, startTour } = useAccount()
-  const [emailMode, setEmailMode] = useState(false)
+  const {
+    modal,
+    busy,
+    notice,
+    closeSignInModal,
+    signInWithGoogle,
+    signInWithEmail,
+    signUpWithEmail,
+    requestPasswordReset,
+    startTour,
+  } = useAccount()
+  // 'options' | 'signup' | 'signin' | 'reset'
+  const [step, setStep] = useState('options')
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
+  const [info, setInfo] = useState('')
   const dialogRef = useRef(null)
 
   useEffect(() => {
     if (!modal) {
-      setEmailMode(false)
+      setStep('options')
       setEmail('')
       setPassword('')
       setError('')
+      setInfo('')
       return
     }
     const onKey = (e) => {
@@ -140,17 +253,76 @@ export default function SignInModal() {
       document.querySelector('.aw-app')?.getAttribute('data-theme')) ||
     'paper'
 
+  const defaultEmailStep = modal.initialIntent === 'signin' ? 'signin' : 'signup'
+
   async function submitEmail(e) {
     e.preventDefault()
     setError('')
-    const res = await signInWithEmail(email.trim(), password, modal.returnTo)
-    if (!res?.ok) setError(copy.invalidCreds)
+    setInfo('')
+    const cleanEmail = email.trim()
+    if (step === 'reset') {
+      const res = await requestPasswordReset(cleanEmail)
+      if (!res?.ok) {
+        setError(copy.invalidEmail)
+        return
+      }
+      setInfo(copy.resetSent)
+      return
+    }
+    if (step === 'signup') {
+      if (password.length < 8) {
+        setError(copy.weakPassword)
+        return
+      }
+      const res = await signUpWithEmail(cleanEmail, password, '', modal.returnTo)
+      if (!res?.ok) {
+        if (res?.code === 'email_already_registered') {
+          setError(copy.emailExists)
+          setStep('signin')
+        } else if (res?.code === 'weak_password') {
+          setError(copy.weakPassword)
+        } else if (res?.code === 'invalid_email') {
+          setError(copy.invalidEmail)
+        } else {
+          setError(copy.signupFailed)
+        }
+        return
+      }
+      if (res.needsEmailConfirmation) {
+        setInfo(copy.confirmSent)
+        setPassword('')
+        setStep('signin')
+      }
+      return
+    }
+    const res = await signInWithEmail(cleanEmail, password, modal.returnTo)
+    if (!res?.ok) {
+      setError(res?.code === 'email_not_confirmed' ? copy.emailNotConfirmed : copy.invalidCreds)
+    }
   }
 
   const portalHost =
     typeof document !== 'undefined'
       ? document.querySelector('.aw-app') ?? document.body
       : null
+
+  const heading =
+    step === 'reset'
+      ? copy.resetTitle
+      : modal.showTour
+        ? copy.titleLanding
+        : modal.initialIntent === 'signin'
+          ? copy.titleSignIn
+          : copy.titleGate
+
+  const subtitle =
+    step === 'reset'
+      ? copy.resetHint
+      : modal.showTour
+        ? copy.subLanding
+        : modal.initialIntent === 'signin'
+          ? copy.subSignIn
+          : copy.subGate
 
   const modalNode = (
     <div
@@ -185,14 +357,12 @@ export default function SignInModal() {
             artico<span className="artico-wordmark-dot" aria-hidden="true">.</span>
           </p>
           <h2 id="ac-signin-title" className="ac-modal-title">
-            {modal.showTour ? copy.titleLanding : copy.titleGate}
+            {heading}
           </h2>
-          <p className="ac-modal-sub">
-            {modal.showTour ? copy.subLanding : copy.subGate}
-          </p>
+          <p className="ac-modal-sub">{subtitle}</p>
         </div>
 
-        {!emailMode ? (
+        {step === 'options' ? (
           <div className="ac-stack">
             <button
               type="button"
@@ -210,7 +380,8 @@ export default function SignInModal() {
               disabled={busy}
               onClick={() => {
                 setError('')
-                setEmailMode(true)
+                setInfo('')
+                setStep(defaultEmailStep)
               }}
             >
               <MailIcon />
@@ -235,6 +406,37 @@ export default function SignInModal() {
           </div>
         ) : (
           <form className="ac-email-form" onSubmit={submitEmail}>
+            {step !== 'reset' && (
+              <div className="ac-auth-tabs" role="tablist">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={step === 'signup'}
+                  className={step === 'signup' ? 'is-active' : ''}
+                  onClick={() => {
+                    setError('')
+                    setInfo('')
+                    setStep('signup')
+                  }}
+                >
+                  {copy.tabSignUp}
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={step === 'signin'}
+                  className={step === 'signin' ? 'is-active' : ''}
+                  onClick={() => {
+                    setError('')
+                    setInfo('')
+                    setStep('signin')
+                  }}
+                >
+                  {copy.tabSignIn}
+                </button>
+              </div>
+            )}
+
             <div className="ac-field">
               <label htmlFor="ac-email-input">{copy.emailLabel}</label>
               <input
@@ -247,37 +449,72 @@ export default function SignInModal() {
                 autoFocus
               />
             </div>
-            <div className="ac-field">
-              <label htmlFor="ac-password-input">{copy.passwordLabel}</label>
-              <input
-                id="ac-password-input"
-                type="password"
-                autoComplete="current-password"
-                required
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-              />
-            </div>
+
+            {step !== 'reset' && (
+              <div className="ac-field">
+                <div className="ac-field-row">
+                  <label htmlFor="ac-password-input">{copy.passwordLabel}</label>
+                  {step === 'signin' && (
+                    <button
+                      type="button"
+                      className="ac-text-link"
+                      onClick={() => {
+                        setError('')
+                        setInfo('')
+                        setStep('reset')
+                      }}
+                    >
+                      {copy.forgotLink}
+                    </button>
+                  )}
+                </div>
+                <input
+                  id="ac-password-input"
+                  type="password"
+                  autoComplete={step === 'signup' ? 'new-password' : 'current-password'}
+                  minLength={step === 'signup' ? 8 : undefined}
+                  placeholder={step === 'signup' ? copy.passwordHint : undefined}
+                  required
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                />
+              </div>
+            )}
+
             {error && <p className="ac-error" role="alert">{error}</p>}
+            {info && <p className="ac-success-box" role="status">{info}</p>}
+
             <button type="submit" className="ac-primary-btn" disabled={busy}>
-              {copy.signInEmail}
+              {step === 'reset'
+                ? copy.resetAction
+                : step === 'signup'
+                  ? copy.createAccount
+                  : copy.signInEmail}
             </button>
+
             <button
               type="button"
               className="ac-tour-btn"
               disabled={busy}
               onClick={() => {
                 setError('')
-                setEmailMode(false)
+                setInfo('')
+                setStep(step === 'reset' ? 'signin' : 'options')
               }}
             >
               <Glyph name="back" size={15} />
-              <span>{copy.back}</span>
+              <span>{step === 'reset' ? copy.backSignIn : copy.back}</span>
             </button>
           </form>
         )}
 
         {notice && <p className="ac-notice" role="status">{notice}</p>}
+
+        <p className="ac-legal-note">
+          <a href="#/terms" onClick={closeSignInModal}>{copy.terms}</a>
+          <span aria-hidden="true">·</span>
+          <a href="#/privacy" onClick={closeSignInModal}>{copy.privacy}</a>
+        </p>
       </div>
     </div>
   )

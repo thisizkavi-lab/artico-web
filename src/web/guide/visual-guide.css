@@ -1,0 +1,231 @@
+/* Living Visual User Guide — Linear Docs / Notion Help editorial calm */
+
+.vg-page {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  padding: clamp(28px, 4.5vw, 48px) clamp(18px, 3.6vw, 36px) 96px;
+  color: var(--ui-copy, #18202c);
+}
+
+.vg-hero {
+  max-width: 660px;
+  margin-bottom: clamp(32px, 5vw, 48px);
+}
+
+.vg-hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(30px, 4.4vw, 42px);
+  font-weight: 740;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--ui-copy, #18202c);
+}
+
+.vg-hero .vg-subtitle {
+  margin: 0;
+  font-size: clamp(15.5px, 1.8vw, 17px);
+  line-height: 1.62;
+  color: var(--ui-muted, #526071);
+  text-wrap: pretty;
+}
+
+.vg-layout {
+  display: grid;
+  grid-template-columns: 204px minmax(0, 1fr);
+  gap: clamp(28px, 4.5vw, 52px);
+  align-items: start;
+}
+
+/* Sticky Linear-style left section rail */
+.vg-toc {
+  position: sticky;
+  top: 24px;
+}
+
+.vg-toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 1px solid var(--ui-rule, #dde2e7);
+}
+
+.vg-toc-link {
+  position: relative;
+  appearance: none;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 9px 12px 9px 16px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 560;
+  color: var(--ui-muted, #526071);
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+
+.vg-toc-link:hover {
+  color: var(--ui-copy, #18202c);
+}
+
+.vg-toc-link.is-current {
+  color: var(--ui-link, #2255cc);
+  font-weight: 660;
+}
+
+.vg-toc-link.is-current::before {
+  content: '';
+  position: absolute;
+  left: -1.5px;
+  top: 7px;
+  bottom: 7px;
+  width: 2.5px;
+  border-radius: 999px;
+  background: var(--ui-action, #2255cc);
+}
+
+.vg-toc-num {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.6;
+}
+
+.vg-content {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(56px, 7vw, 84px);
+  min-width: 0;
+}
+
+.vg-section {
+  scroll-margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vg-section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.vg-section-num {
+  font-size: 12.5px;
+  font-weight: 660;
+  font-variant-numeric: tabular-nums;
+  color: var(--ui-link, #2255cc);
+}
+
+.vg-section-head h2 {
+  margin: 0;
+  font-size: clamp(21px, 2.5vw, 25px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.24;
+  color: var(--ui-copy, #18202c);
+}
+
+.vg-section .vg-section-body {
+  margin: 0 0 6px;
+  max-width: 64ch;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ui-muted, #526071);
+  text-wrap: pretty;
+}
+
+.vg-section-foot {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 2px;
+}
+
+.vg-try-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13.5px;
+  font-weight: 630;
+  color: var(--ui-link, #2255cc);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 999px;
+  transition: background-color 150ms ease;
+}
+
+.vg-try-link:hover {
+  background: var(--ui-selected, #e7effe);
+}
+
+.vg-content .vg-app-note {
+  margin: 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--ui-rule, #dde2e7);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ui-muted, #526071);
+  max-width: 64ch;
+}
+
+.vg-toc-link:focus-visible,
+.vg-try-link:focus-visible {
+  outline: 2px solid var(--ui-action, #2255cc);
+  outline-offset: 2px;
+}
+
+@media (max-width: 860px) {
+  .vg-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .vg-toc {
+    position: sticky;
+    top: 0;
+    z-index: 12;
+    margin: 0 -18px;
+    padding: 8px 18px;
+    background: color-mix(in srgb, var(--ui-canvas, #f6f4ef) 92%, transparent);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--ui-rule, #dde2e7);
+  }
+
+  .vg-toc ul {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 6px;
+    border-left: 0;
+    scrollbar-width: none;
+  }
+
+  .vg-toc ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  .vg-toc-link {
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--ui-sheet, #ffffff);
+    border: 1px solid var(--ui-rule, #dde2e7);
+    font-size: 12.5px;
+  }
+
+  .vg-toc-link.is-current {
+    background: var(--ui-selected, #e7effe);
+    border-color: var(--ui-outline, #98aecb);
+  }
+
+  .vg-toc-link.is-current::before {
+    display: none;
+  }
+}

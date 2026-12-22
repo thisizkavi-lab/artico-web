@@ -1,7 +1,7 @@
 import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
 import { loadLessonData } from './social-fluency/lib/data'
 import {
-  loadApplication, loadConnect, loadFoundation, loadHome, loadIeltsCourse, loadLibrary,
+  loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadIeltsCourse, loadLibrary,
   loadOtherHalf, loadProgress, loadSelfAssessment, loadSocialFluency, loadToeicCourse,
   loadVocabulary,
 } from './screenLoaders'
@@ -12,6 +12,7 @@ const screens = {
   practice: loadLibrary,
   home: loadHome,
   connect: loadConnect,
+  guide: loadGuide,
   progress: loadProgress,
   'self-assessment': loadSelfAssessment,
   foundation: loadFoundation,
@@ -42,7 +43,7 @@ export function prepareFirstScreen(route) {
         route.area === 'language' || route.area === 'attempts' ||
         (route.area === 'guided' && route.set)
       )
-      if (needsLegacyIelts) void import('./ielts/LegacyIeltsRoutes.jsx').catch(() => {})
+      if (import.meta.env?.MODE !== 'ios' && needsLegacyIelts) void import('./ielts/LegacyIeltsRoutes.jsx').catch(() => {})
     }
   }
   prepareLesson(route)

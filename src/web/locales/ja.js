@@ -18,6 +18,7 @@ export default {
   "Study voice": "学習用の音声",
   "Account": "アカウント",
   "Coming later": "準備中",
+  "Coming soon": "準備中",
   "Male": "男性",
   "Female": "女性",
   "Start with letters and sounds.": "文字と音から始める。",

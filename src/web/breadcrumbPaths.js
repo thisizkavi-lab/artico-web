@@ -4,6 +4,7 @@ import { parseRoute } from './learning'
 import { findSocialLessonMeta } from './social-fluency/catalog'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
 import { selfAssessmentCopy } from './selfAssessmentModel'
+import { getGuideCopy } from './guide/guideCopy'
 
 export function breadcrumbItems(route, { t = value => value, language = 'en', activeLanguage = language, foundationTitle, stageTitle } = {}) {
   const ja = language === 'ja'
@@ -184,8 +185,15 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
   else if (route.page === 'courses' && ['/courses?social', '/courses?foundation'].includes(route.path))
     items = [learn, { label:t(route.path === '/courses?social' ? 'Social Fluency' : 'Level Zero') }]
   else if (route.page === 'account') items = [{label:t('Account')}]
+  else if (route.page === 'privacy' || route.page === 'terms')
+    items = [
+      { label:t('Account'), href:'#/account' },
+      { label:route.page === 'privacy' ? (ja ? 'プライバシーポリシー' : 'Privacy Policy') : (ja ? '利用規約' : 'Terms of Service') },
+    ]
   else if (route.page === 'connect')
     items = [{ label:t('Home'), href:'#/home' }, { label:t('Artico Connect') }]
+  else if (route.page === 'guide')
+    items = [{ label:t('Home'), href:'#/home' }, { label:getGuideCopy(activeLanguage).pageTitle }]
   else if (route.page === 'self-assessment')
     items = [{ label:t('Home'), href:'#/home' }, { label:selfAssessmentCopy(activeLanguage).pageTitle }]
   else if (route.page === 'saved' || route.page === 'progress')

@@ -1,16 +1,21 @@
-/* Supplemental reading in Social Fluency Study. A quiet annotation belongs
-   to the lesson surface, not to the warning palette or the phrase buttons. */
-.aw-app[data-theme="ink"] .sfv5-page { --ar-note-strength: 75%; }
-.aw-app:is([data-theme="sand"],[data-theme="lilac"]) .sfv5-page { --ar-note-strength: 87%; }
+/* Supplemental reading in Social Fluency Study: quiet, slightly dimmer
+   warm-yellowish book-margin notes that gently separate from phrase buttons
+   without turning into loud warning boxes, harmonized across all 6 themes. */
 .sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) {
-  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #586474) var(--ar-note-strength, 94%), var(--ui-canvas, #fbfaf7));
-  --ar-note-keyline: color-mix(in srgb, var(--ui-rule, #e3e5e8) 76%, var(--ui-muted, #586474));
+  --ar-note-bg: color-mix(in srgb, var(--ui-warn-bg, #fdf0cc) 46%, var(--ui-sheet, #ffffff));
+  --ar-note-keyline: color-mix(in srgb, var(--ui-warn, #7b520c) 44%, var(--ui-warn-bg, #fdf0cc));
+  --ar-note-prefix: color-mix(in srgb, var(--ui-warn, #7b520c) 82%, var(--ui-muted, #526071));
+  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #526071) 86%, var(--ui-warn, #7b520c));
   --ar-note-leading: 1.57;
 }
-/* Section-wide notes sit on the darker section tint, rather than inside a
-   phrase group's lighter sheet. Keep the smaller type legible on both. */
-.aw-app:is([data-theme="mist"],[data-theme="sand"],[data-theme="lilac"]) .sfv5-page .ar-clusters-wrap > .ar-spatial-note {
-  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #586474) 96%, var(--ui-canvas, #fbfaf7));
+.aw-app[data-theme="sand"] .sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) {
+  --ar-note-bg: color-mix(in srgb, var(--ui-warn-bg, #f8e4b6) 54%, var(--ui-sheet, #fffdf8));
+}
+.aw-app[data-theme="ink"] .sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) {
+  --ar-note-bg: color-mix(in srgb, #f4cf82 10%, var(--ui-sheet, #1b2332));
+  --ar-note-keyline: color-mix(in srgb, #f4cf82 44%, var(--ui-sheet, #1b2332));
+  --ar-note-prefix: color-mix(in srgb, #f6d48a 82%, var(--ui-muted, #adbcd2));
+  --ar-note-quiet: color-mix(in srgb, var(--ui-muted, #adbcd2) 84%, #f4cf82);
 }
 .sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(
   .ar-spatial-note, .ar-note, .ar-shelf-note, .ip-note, .ar-teaching-note,
@@ -18,14 +23,14 @@
   .ar-c03-idea, .ar-c03-lesson-tip, .ar-f14-subnote
 ):not(:where([role="alert"],.is-warning,.is-error,[data-severity])) {
   min-height: 0;
-  padding: .25rem .65rem;
+  padding: .42rem .75rem;
   border: 0;
-  border-inline-start: 1px solid var(--ar-note-keyline);
-  border-radius: 0;
-  background: transparent;
+  border-inline-start: 2.5px solid var(--ar-note-keyline);
+  border-radius: 0 9px 9px 0;
+  background: var(--ar-note-bg);
   box-shadow: none;
   color: var(--ar-note-quiet);
-  font-size: .75rem;
+  font-size: .76rem;
   font-weight: 430;
   line-height: var(--ar-note-leading);
 }
@@ -45,10 +50,10 @@
   .ar-phrase-note-label, .ar-study-note-label, .ar-ch06-note-label,
   .ar-note > strong:first-child, .ar-c03-idea > strong:first-child, .ar-c03-lesson-tip > strong:first-child
 ) {
-  color: var(--ar-note-quiet);
+  color: var(--ar-note-prefix);
   font-size: inherit;
   line-height: inherit;
-  font-weight: 620;
+  font-weight: 660;
   letter-spacing: .01em;
   text-transform: none;
 }
@@ -56,10 +61,10 @@
   .ar-note-copy, .ar-teaching-note-copy, .ar-spatial-note > span:not(.ar-spatial-note-prefix),
   .ar-reference-note p, .ar-ch06-note p, .ar-c03-idea p, .ar-c03-lesson-tip p
 ) strong {
-  color: var(--ui-copy, #212d3d);
+  color: color-mix(in srgb, var(--ui-copy, #18202c) 82%, var(--ui-warn, #7b520c));
   font-size: inherit;
   line-height: inherit;
-  font-weight: 680;
+  font-weight: 660;
 }
 /* Inline coaching stays in place without independently drawing a box. */
 .sfv5-page.ip-page .ip-reading.ar-compact-study-notes:is(.ar-shared-study,.ar-page) :is(

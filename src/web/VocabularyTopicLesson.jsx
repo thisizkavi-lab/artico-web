@@ -1,5 +1,6 @@
 import { lazy, useEffect, useMemo, useState } from 'react'
 import Glyph from './Glyph'
+import { triggerIOSHaptic } from './iosCourseHost'
 import { stopSpeech } from './social-fluency/lib/speech'
 import organized from './vocabularyOrganized.json'
 import { useLanguage } from './Language'
@@ -260,6 +261,7 @@ function VocabCard({ entry, topic, lang, override, usageTable }) {
   const handleToggle = (event) => {
     if (event.target instanceof Element && event.target.closest('button, a')) return
     stopSpeech()
+    triggerIOSHaptic('light')
     setFlipped((value) => !value)
   }
   const handleKeyDown = (event) => {

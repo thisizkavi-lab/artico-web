@@ -69,7 +69,7 @@ function copyTree(srcDir, destDir, filterFn = () => true) {
 }
 
 // Root static files
-for (const rootFile of ['favicon.svg', 'landing-hero-background.svg']) {
+for (const rootFile of ['favicon.svg', 'landing-hero-background.svg', 'privacy.html', 'terms.html']) {
   const src = path.join(PUBLIC_DIR, rootFile)
   if (fs.existsSync(src)) copyFile(src, path.join(DIST_DIR, rootFile))
 }
@@ -89,6 +89,7 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/alphabet',
   'audio/ipa-words-ga',
   'audio/onboarding',
+  'audio/orientation',
   'audio/segments',
   'audio/tongue-twisters',
   // TOEIC public Listening Guide (4 exam accents + Part 1-4 demo audio)

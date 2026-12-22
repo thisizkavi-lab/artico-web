@@ -1,12 +1,15 @@
+import { lazy } from 'react'
 import ArticoWeb from './ArticoWeb'
 import Home from './Home'
 import Progress from './Progress'
 import SelfAssessment from './SelfAssessment'
 import { Courses, PracticeLibrary, Saved } from './Library'
+import { loadConnect } from './screenLoaders'
 import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
 import { loadLessonData } from './social-fluency/lib/data'
 
-const screens = { Home, Courses, Progress, SelfAssessment, PracticeLibrary, Saved }
+const Connect = lazy(loadConnect)
+const screens = { Home, Connect, Courses, Progress, SelfAssessment, PracticeLibrary, Saved }
 
 function prepareRoute(route) {
   if (route.page !== 'lesson') return

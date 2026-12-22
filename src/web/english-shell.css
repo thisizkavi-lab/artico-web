@@ -3,13 +3,13 @@
 .aw-app.is-english-pilot,
 html[data-artico-boot],
 .aw-landing {
-  --paper: #fbfaf7;
+  --paper: #f6f4ef;
   --surface: #ffffff;
-  --ink: #212d3d;
-  --muted: #586474;
-  --line: #e2e6e5;
-  --brand: #285bcc;
-  --surface-strong: #eaf0fc;
+  --ink: #18202c;
+  --muted: #526071;
+  --line: #dde2e7;
+  --brand: #2255cc;
+  --surface-strong: #e7effe;
 }
 html[data-artico-boot],
 html[data-artico-boot] body,
@@ -24,6 +24,43 @@ html[data-artico-boot] body {
 }
 .aw-app.is-english-pilot.al-loading { display: grid; place-items: center; text-align: center; }
 .aw-app.is-artico-ios > .aw-sidebar { display: none; }
+.is-artico-ios {
+  -webkit-tap-highlight-color: transparent;
+}
+.is-artico-ios :is(button, a, [role="button"], .vsc-flippable) {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.is-artico-ios .aw-viewport {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  scroll-padding-bottom: 104px;
+}
+.is-artico-ios .aw-viewport > div {
+  padding-bottom: 104px;
+}
+.aw-icon .aw-icon-fill,
+.aw-icon .aw-icon-ribbon {
+  transition: fill-opacity 180ms ease, fill 180ms ease;
+}
+:is(.aw-destinations a.is-active, .aw-mobile-nav a.is-active) .aw-icon {
+  stroke-width: 1.85;
+}
+:is(.aw-destinations a.is-active, .aw-mobile-nav a.is-active) .aw-icon .aw-icon-fill {
+  fill-opacity: 0.18;
+}
+.aw-app[data-theme="ink"] :is(.aw-destinations a.is-active, .aw-mobile-nav a.is-active) .aw-icon .aw-icon-fill {
+  fill-opacity: 0.28;
+}
+:is(.aw-destinations a.is-active, .aw-mobile-nav a.is-active) .aw-icon--book .aw-icon-ribbon {
+  fill: #d94b4b;
+  fill-opacity: 1;
+}
+.aw-app[data-theme="ink"] :is(.aw-destinations a.is-active, .aw-mobile-nav a.is-active) .aw-icon--book .aw-icon-ribbon {
+  fill: #eb6060;
+  fill-opacity: 1;
+}
 .is-artico-ios .rl-vertical-lesson.is-locked { cursor: default; }
 .is-artico-ios .rl-vertical-lock { color: var(--muted); justify-self: end; }
 .is-english-pilot .aw-sidebar {
@@ -121,9 +158,43 @@ html[data-artico-boot] body {
 }
 
 @media (max-width: 760px) {
-  .is-english-pilot .aw-mobile-nav { display: flex; flex: 0 0 auto; justify-content: space-around; gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--paper); }
-  .is-english-pilot .aw-mobile-nav a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 48px; min-width: 76px; border-radius: 12px; padding: 8px 16px; font-size: 12px; line-height: 16px; }
-  .is-english-pilot .aw-mobile-nav a.is-active { background: var(--surface-strong); }
+  .is-english-pilot .aw-mobile-nav {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-around;
+    gap: 4px;
+    margin: 0 16px calc(8px + env(safe-area-inset-bottom));
+    padding: 5px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: color-mix(in srgb, var(--paper) 84%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    backdrop-filter: blur(18px) saturate(1.4);
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  }
+  .is-english-pilot[data-theme="ink"] .aw-mobile-nav {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  }
+  .is-english-pilot .aw-mobile-nav a {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 48px;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 560;
+    line-height: 15px;
+    transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+  }
+  .is-english-pilot .aw-mobile-nav a.is-active {
+    background: var(--surface-strong);
+    color: var(--brand);
+    font-weight: 640;
+  }
 }
 
 /* Shared navigation, course selectors and account settings. */
@@ -133,99 +204,155 @@ html[data-artico-boot] body {
   --path-gap: clamp(15px, 1.6vw, 22px);
   --path-width: 1056px;
   --path-ease: .22s cubic-bezier(.2,.72,.3,1);
-  --path-hairline: #e3e5e8;
-  --path-track: #eeefee;
-  --path-shadow: 0 2px 3px #24324c03, 0 4px 15px #24324c04;
-  --path-link: #244fae;
-  --on-brand: #fff;
-  --path-blue: #eaf0fc;
-  --path-peach: #fcece1;
-  --path-mint: #e4f3ec;
-  --path-yellow: #fff3d6;
+  --path-hairline: #dde2e7;
+  --path-track: #eaece9;
+  --path-shadow: 0 1px 2px rgba(24, 32, 44, 0.05), 0 6px 18px -4px rgba(24, 32, 44, 0.06);
+  --path-link: #1b46b0;
+  --on-brand: #ffffff;
+  --ui-icon: #334155;
+  --ui-icon-muted: #64748b;
+  --path-illustrated-copy: #3d4c5f;
+  --path-blue: #e4ecfe;
+  --path-blue-ink: #1c47ad;
+  --path-peach: #fbe4d6;
+  --path-peach-ink: #8f3b22;
+  --path-mint: #dcf2e7;
+  --path-mint-ink: #165e47;
+  --path-yellow: #fdf0cc;
+  --path-yellow-ink: #7b520c;
   color: var(--ink);
 }
 .aw-app.is-english-pilot[data-theme="mist"],
 html[data-artico-boot="mist"] {
-  --paper: #f1f5fb;
-  --surface: #f9fbff;
-  --line: #d7e1ef;
-  --path-track: #e0e7f1;
-  --path-blue: #dfe9ff;
-  --path-hairline: #dce4ef;
-  --surface-strong: #dfe8fb;
+  --paper: #e9f0fa;
+  --surface: #ffffff;
+  --ink: #141b28;
+  --muted: #4d5e76;
+  --line: #cfdceb;
+  --brand: #1d4ed8;
+  --path-link: #1740b5;
+  --on-brand: #ffffff;
+  --surface-strong: #dce8fe;
+  --path-hairline: #cfdceb;
+  --path-track: #dce5f2;
+  --path-shadow: 0 1px 2px rgba(20, 32, 56, 0.05), 0 6px 18px -4px rgba(28, 52, 96, 0.07);
+  --ui-icon: #2c3e5a;
+  --ui-icon-muted: #5b6f8b;
+  --path-illustrated-copy: #364966;
+  --path-blue: #d9e6ff;
+  --path-blue-ink: #1640ad;
+  --path-mint: #d6f0e9;
+  --path-mint-ink: #125d4c;
+  --path-peach: #f9e0d7;
+  --path-peach-ink: #8c3926;
+  --path-yellow: #f9ecc7;
+  --path-yellow-ink: #784f0c;
 }
 .aw-app.is-english-pilot[data-theme="sage"],
 html[data-artico-boot="sage"] {
-  --paper: #f0f6f1;
-  --surface: #fbfdfb;
-  --line: #d7e4d9;
-  --ink: #233b36;
-  --muted: #4e655c;
-  --path-hairline: #dce7df;
-  --path-track: #e1ebe4;
-  --path-mint: #d7eee3;
-  --brand: #1b705e;
-  --path-link: #126151;
-  --surface-strong: #d6ece3;
+  --paper: #e8f1eb;
+  --surface: #fcfefd;
+  --ink: #14201c;
+  --muted: #475f56;
+  --line: #cddfd3;
+  --brand: #156b58;
+  --path-link: #0f5948;
+  --on-brand: #ffffff;
+  --surface-strong: #d5ece2;
+  --path-hairline: #cddfd3;
+  --path-track: #dbe8e0;
+  --path-shadow: 0 1px 2px rgba(20, 36, 30, 0.05), 0 6px 18px -4px rgba(20, 56, 44, 0.07);
+  --ui-icon: #24463c;
+  --ui-icon-muted: #4e6d62;
+  --path-illustrated-copy: #354e46;
+  --path-blue: #dcebf3;
+  --path-blue-ink: #1c5474;
+  --path-mint: #d0ecdf;
+  --path-mint-ink: #0f5a46;
+  --path-peach: #f6e2d5;
+  --path-peach-ink: #8a3e24;
+  --path-yellow: #f6ecc9;
+  --path-yellow-ink: #74500e;
 }
 .aw-app.is-english-pilot[data-theme="ink"],
 html[data-artico-boot="ink"] {
   color-scheme: dark;
-  --paper: #171d28;
-  --surface: #222c3a;
-  --ink: #f1f4fb;
-  --muted: #b8c5d8;
-  --line: #39465a;
-  --brand: #adc4ff;
-  --on-brand: #182944;
-  --surface-strong: #2e4163;
-  --path-hairline: #39465a;
-  --path-track: #273244;
-  --path-link: #c2d3ff;
-  --path-shadow: 0 2px 12px #080f1a48;
-  --path-blue: #243956;
-  --path-mint: #213e3a;
-  --path-peach: #42333a;
-  --path-yellow: #3c352b;
-  --path-illustrated-copy: #c8d2e3;
-  --path-mint-ink: #a4ddd0;
-  --path-peach-ink: #fac2af;
-  --path-yellow-ink: #f4d491;
-  --forest: #bbcffa;
+  --paper: #111620;
+  --surface: #1b2332;
+  --ink: #f2f5fb;
+  --muted: #adbcd2;
+  --line: #2d3a4e;
+  --brand: #8eb2ff;
+  --on-brand: #0f1d36;
+  --surface-strong: #273957;
+  --path-hairline: #2d3a4e;
+  --path-track: #222c3e;
+  --path-link: #adc8ff;
+  --path-shadow: 0 2px 14px rgba(4, 8, 16, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --ui-icon: #d5e1f5;
+  --ui-icon-muted: #94a7c4;
+  --path-blue: #1f3352;
+  --path-blue-ink: #a8c7ff;
+  --path-mint: #1b3834;
+  --path-mint-ink: #8de0cb;
+  --path-peach: #3d2930;
+  --path-peach-ink: #f9b49e;
+  --path-yellow: #382f21;
+  --path-yellow-ink: #f4cf82;
+  --path-illustrated-copy: #c4d1e5;
+  --forest: #b8ceff;
 }
 .aw-app.is-english-pilot[data-theme="sand"],
 html[data-artico-boot="sand"] {
-  --paper: #f6eee0;
-  --surface: #fffbf3;
-  --ink: #3b2f25;
-  --muted: #685443;
-  --line: #e6d7c4;
-  --brand: #88492c;
-  --surface-strong: #f4e0ca;
-  --path-hairline: #e7d6c3;
-  --path-track: #efe2d0;
-  --path-link: #763d26;
-  --path-blue: #ebe8df;
-  --path-mint: #e6ebda;
-  --path-peach: #f5dccb;
-  --path-yellow: #f4e5c8;
+  --paper: #f0e6d5;
+  --surface: #fffdf8;
+  --ink: #1e1914;
+  --muted: #5e4d3f;
+  --line: #ded0bc;
+  --brand: #9a4622;
+  --on-brand: #ffffff;
+  --surface-strong: #f2dcc5;
+  --path-hairline: #ded0bc;
+  --path-track: #e7dac6;
+  --path-link: #7d3618;
+  --path-shadow: 0 1px 2px rgba(42, 28, 16, 0.06), 0 6px 18px -4px rgba(68, 42, 20, 0.08);
+  --ui-icon: #463427;
+  --ui-icon-muted: #755e4c;
+  --path-illustrated-copy: #4c3c2f;
+  --path-blue: #e0e7ec;
+  --path-blue-ink: #264f6c;
+  --path-mint: #dde9d8;
+  --path-mint-ink: #265c3b;
+  --path-peach: #f7d8c4;
+  --path-peach-ink: #8c3519;
+  --path-yellow: #f8e4b6;
+  --path-yellow-ink: #7a4c09;
 }
 .aw-app.is-english-pilot[data-theme="lilac"],
 html[data-artico-boot="lilac"] {
-  --paper: #f4eff9;
-  --surface: #fdfaff;
-  --ink: #332742;
-  --muted: #61526e;
-  --line: #e1d5ee;
-  --brand: #644497;
-  --surface-strong: #ede2f7;
-  --path-hairline: #e5d9ef;
-  --path-track: #eee5f5;
-  --path-link: #593982;
-  --path-blue: #e6e7f9;
-  --path-mint: #e8edf0;
-  --path-peach: #f5e5ef;
-  --path-yellow: #f4e8e0;
+  --paper: #eee7f6;
+  --surface: #fefcff;
+  --ink: #1b1625;
+  --muted: #564a67;
+  --line: #d8cae8;
+  --brand: #683ea3;
+  --on-brand: #ffffff;
+  --surface-strong: #e6d9f6;
+  --path-hairline: #d8cae8;
+  --path-track: #e4daef;
+  --path-link: #532e89;
+  --path-shadow: 0 1px 2px rgba(34, 22, 54, 0.05), 0 6px 18px -4px rgba(56, 36, 94, 0.08);
+  --ui-icon: #3c2d54;
+  --ui-icon-muted: #695980;
+  --path-illustrated-copy: #453957;
+  --path-blue: #dfe3fb;
+  --path-blue-ink: #2c3f99;
+  --path-mint: #d9eee8;
+  --path-mint-ink: #175f4d;
+  --path-peach: #f6dce9;
+  --path-peach-ink: #8a2f58;
+  --path-yellow: #f6e8cb;
+  --path-yellow-ink: #784f10;
 }
 .aw-app.is-english-pilot[data-theme="ink"] .aw-wordmark.artico-wordmark { color: var(--ink); }
 .aw-app.is-english-pilot[data-theme="ink"] .aw-skip { color: var(--paper); }

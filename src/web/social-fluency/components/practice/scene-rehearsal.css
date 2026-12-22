@@ -1009,6 +1009,9 @@
   .sr-console {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .sr-stage {
+    max-height: 36dvh;
+  }
   .sr .sr-picture[data-split="true"] {
     aspect-ratio: auto;
     grid-template-columns: minmax(0, 1fr);

@@ -3,6 +3,7 @@ import { useLanguage } from './Language'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
 import HomeDeskArtwork from './HomeDeskArtwork'
 import Glyph from './Glyph'
+import { isArticoIOS, setIOSChromeHidden, triggerIOSHaptic } from './iosCourseHost'
 import './onboarding-modal.css'
 
 const BASE_URL = import.meta.env?.BASE_URL ?? '/'
@@ -16,19 +17,19 @@ const LANGUAGE_CHOICES = [
 ]
 
 const THEME_SWATCHES = [
-  { id: 'paper', canvas: '#faf9f5', sheet: '#ffffff', ink: '#141c2f', accent: '#2350c4' },
-  { id: 'mist', canvas: '#f3f7fb', sheet: '#ffffff', ink: '#17283b', accent: '#2563c7' },
-  { id: 'sage', canvas: '#f3f7f3', sheet: '#fbfdfb', ink: '#1a2c22', accent: '#2a7250' },
-  { id: 'sand', canvas: '#f6f1e6', sheet: '#fdfbf6', ink: '#2c2419', accent: '#9b5c25' },
-  { id: 'lilac', canvas: '#f6f4fb', sheet: '#fdfcff', ink: '#251d3a', accent: '#6248b5' },
-  { id: 'ink', canvas: '#141821', sheet: '#1c2230', ink: '#eef2f9', accent: '#6b9cff' },
+  { id: 'paper', canvas: '#f6f4ef', sheet: '#ffffff', ink: '#18202c', accent: '#2255cc' },
+  { id: 'mist', canvas: '#e9f0fa', sheet: '#fafcff', ink: '#141b28', accent: '#1d4ed8' },
+  { id: 'sage', canvas: '#e8f1eb', sheet: '#f9fcf9', ink: '#14201c', accent: '#156b58' },
+  { id: 'sand', canvas: '#f0e6d5', sheet: '#fdfaf3', ink: '#1e1914', accent: '#9a4622' },
+  { id: 'lilac', canvas: '#eee7f6', sheet: '#fcfaff', ink: '#1b1625', accent: '#683ea3' },
+  { id: 'ink', canvas: '#111620', sheet: '#1b2232', ink: '#f2f5fb', accent: '#8eb2ff' },
 ]
 
 const COPY = {
   en: {
     stepLabel: (s) => `Step ${s} of 4`,
     langTitle: 'Which language do you speak?',
-    langSub: 'You’re here to learn English — pick your native language for explanations and hints.',
+    langSub: 'Pick your language for explanations and hints while you learn English.',
     voiceTitle: 'Choose your primary voice',
     voiceSub: 'Tap either voice to hear a quick hello. Your partner in conversations will use the opposite voice.',
     femaleTitle: 'Female voice',
@@ -210,7 +211,13 @@ export default function OnboardingModal({
     setPlayingVoice(null)
   }
 
-  useEffect(() => () => stopPreview(), [])
+  useEffect(() => {
+    setIOSChromeHidden(true)
+    return () => {
+      stopPreview()
+      setIOSChromeHidden(false)
+    }
+  }, [])
 
   const playVoiceSample = (gender) => {
     stopPreview()
@@ -230,27 +237,32 @@ export default function OnboardingModal({
   }
 
   const pickLanguage = (id) => {
+    triggerIOSHaptic('selection')
     setChosenLang(id)
     if (id === 'en') setLanguage('en')
     else setSupportLanguage(id)
   }
 
   const pickVoice = (gender) => {
+    triggerIOSHaptic('selection')
     setChosenVoice(gender)
     preferences.change({ voiceGender: gender })
     playVoiceSample(gender)
   }
 
   const pickTheme = (themeId) => {
+    triggerIOSHaptic('selection')
     preferences.change({ theme: themeId })
   }
 
   const goStep = (nextStep) => {
+    triggerIOSHaptic('light')
     stopPreview()
     setStep(nextStep)
   }
 
   const finish = (startOrientation = false) => {
+    triggerIOSHaptic('success')
     stopPreview()
     if (!chosenLang) {
       setLanguage('en')
@@ -262,7 +274,7 @@ export default function OnboardingModal({
   const currentLangMeta = LANGUAGE_CHOICES.find((l) => l.id === (chosenLang || activeLanguage)) ?? LANGUAGE_CHOICES[0]
 
   return (
-    <div className="ob-backdrop" role="presentation">
+    <div className={`ob-backdrop${isArticoIOS ? ' is-ios' : ''}`} role="presentation">
       <div
         className="ob-card"
         role="dialog"

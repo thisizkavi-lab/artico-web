@@ -16,6 +16,7 @@
   padding: 0 !important;
   overflow: hidden !important;
   outline: none;
+  scroll-margin-top: 64px;
 }
 
 .pia-player:focus-visible,
@@ -69,7 +70,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #7c8b9e;
+  color: var(--ui-muted, #526071);
 }
 
 .pia-topic-title,
@@ -79,7 +80,7 @@
   font-weight: 680;
   line-height: 1.32;
   letter-spacing: -0.012em;
-  color: #1b2a3d;
+  color: var(--ui-copy, #18202c);
 }
 
 .pia-topic-subtext,
@@ -88,7 +89,7 @@
   font-size: 13.5px;
   font-weight: 400;
   line-height: 1.55;
-  color: #5b6b7f;
+  color: var(--ui-muted, #526071);
 }
 
 /* ==========================================================================
@@ -669,32 +670,42 @@
   .pia-player,
   .ip-page .ar-page .ar-v3-conversation.pia-player {
     border-radius: 16px !important;
+    scroll-margin-top: 58px;
   }
 
   .pia-clean-header,
   .ip-page .ar-page .pia-clean-header {
-    padding: 15px 16px 13px !important;
+    padding: 10px 14px 9px !important;
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
-    gap: 4px 8px;
+    gap: 2px 8px;
   }
-  .pia-clean-note { padding: 11px 16px 13px; }
-  .pia-scene-world { min-height: 404px; }
+  .pia-eyebrow { font-size: 10px; line-height: 1.2; }
+  .pia-topic-title,
+  .ip-page .ar-page .pia-topic-title { font-size: 15.5px; line-height: 1.26; }
+  .pia-topic-subtext,
+  .ip-page .ar-page .pia-topic-subtext {
+    margin: 1px 0 0;
+    font-size: 12.5px;
+    line-height: 1.38;
+  }
+  .pia-clean-note { padding: 9px 14px 10px; font-size: 12px; line-height: 1.44; }
+  .pia-scene-world { min-height: 190px; }
   .pia-header-copy { display: contents; }
-  .pia-controls { grid-area: 1 / 2; gap: 8px; }
-  .pia-ambience-toggle, .ip-page .ar-page .pia-ambience-toggle { width: 32px; padding: 0; justify-content: center; }
+  .pia-controls { grid-area: 1 / 2; gap: 6px; }
+  .pia-ambience-toggle, .ip-page .ar-page .pia-ambience-toggle { width: 32px; height: 32px; padding: 0; justify-content: center; }
   .pia-ambience-label { display: none; }
   .pia-topic-title, .pia-topic-subtext { grid-column: 1 / -1; }
 
   .pia-scene-world.is-stage-3d .pia-standing-actor {
-    width: 78px;
-    height: 214px;
+    width: 74px;
+    height: min(176px, calc(var(--pia-frame-height, 220px) - 24px));
   }
 
   .pia-scene-world.is-stage-3d .pia-standing-label {
-    font-size: 11px;
-    padding: 2.5px 9px;
+    font-size: 10.5px;
+    padding: 2.5px 8px;
     max-width: 92px;
   }
 

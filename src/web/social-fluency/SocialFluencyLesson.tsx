@@ -11,7 +11,7 @@ import './social-fluency-v5.css';
 import '../social-study-notes.css';
 
 import { useLanguage } from '../Language';
-import { isArticoIOS } from '../iosCourseHost';
+import { isArticoIOS, triggerIOSHaptic } from '../iosCourseHost';
 import { loadRecordingGroup, socialRecordingGroup } from '../recordedCourseAudio';
 import type { LessonData, SupportLang } from './types/course';
 import {
@@ -446,6 +446,7 @@ function SocialFluencyLesson({
     }
     if (stampingComplete) return;
     stopSpeech();
+    triggerIOSHaptic('medium');
     playCompletionChime(milestonePayload.tier);
     setStampingComplete(true);
     stampTimerRef.current = window.setTimeout(() => {
@@ -687,12 +688,19 @@ function SocialFluencyLesson({
               >
                 <span className="sf-stamp-seal" aria-hidden="true">
                   <span className="sf-stamp-pulse" />
+                  {stampingComplete && (
+                    <span className="sf-stamp-sparks">
+                      {[['-20px','-22px','#22a56b','0ms'],['20px','-22px','#3b6de0','30ms'],['-28px','-2px','#eab308','50ms'],['28px','-2px','#de6b54','65ms'],['-16px','20px','#3b6de0','80ms'],['16px','20px','#22a56b','95ms']].map(([sx, sy, sc, sd], idx) => (
+                        <span key={idx} className="sf-stamp-spark" style={{ '--sx': sx, '--sy': sy, '--sc': sc, '--sd': sd } as React.CSSProperties} />
+                      ))}
+                    </span>
+                  )}
                   <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
                     <circle className="sf-stamp-ring" cx="12" cy="12" r="8.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
                     <path className="sf-stamp-check" d="M8.4 12.4 L10.9 14.8 L15.8 9.6" stroke="currentColor" strokeWidth="2.05" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </span>
-                <span>{completeCopy.markComplete}</span>
+                <span className="sf-complete-label">{completeCopy.markComplete}</span>
               </button>
             )}
           </div>
@@ -731,6 +739,13 @@ function SocialFluencyLesson({
             >
               <span className="sf-stamp-seal" aria-hidden="true">
                 <span className="sf-stamp-pulse" />
+                {stampingComplete && (
+                  <span className="sf-stamp-sparks">
+                    {[['-20px','-22px','#22a56b','0ms'],['20px','-22px','#3b6de0','30ms'],['-28px','-2px','#eab308','50ms'],['28px','-2px','#de6b54','65ms'],['-16px','20px','#3b6de0','80ms'],['16px','20px','#22a56b','95ms']].map(([sx, sy, sc, sd], idx) => (
+                      <span key={idx} className="sf-stamp-spark" style={{ '--sx': sx, '--sy': sy, '--sc': sc, '--sd': sd } as React.CSSProperties} />
+                    ))}
+                  </span>
+                )}
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
                   <circle className="sf-stamp-ring" cx="12" cy="12" r="8.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
                   <path className="sf-stamp-check" d="M8.4 12.4 L10.9 14.8 L15.8 9.6" stroke="currentColor" strokeWidth="2.05" strokeLinecap="round" strokeLinejoin="round" />

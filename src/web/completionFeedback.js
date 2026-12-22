@@ -1,6 +1,8 @@
 // Lightweight tactile completion audio and reduced-motion helpers.
 // Synthesizes warm harmonic chimes scaled to milestone tier (chapter / part / course / graduation).
 
+import { triggerIOSHaptic } from './iosCourseHost'
+
 let sharedCtx = null
 
 export function prefersReducedMotion() {
@@ -65,6 +67,7 @@ const TIER_NOTES = {
 
 export function playCompletionChime(tier = 'chapter') {
   if (typeof window === 'undefined') return false
+  triggerIOSHaptic('success')
   const AudioCtx = window.AudioContext || window.webkitAudioContext
   if (!AudioCtx) return false
 

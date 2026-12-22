@@ -7,29 +7,39 @@
 .aw-app.is-english-pilot {
   --ui-canvas: var(--paper);
   --ui-sheet: var(--surface);
-  --ui-raised: color-mix(in srgb, var(--surface) 66%, var(--path-track));
+  --ui-raised: color-mix(in srgb, var(--surface) 70%, var(--path-track));
   --ui-track: var(--path-track);
   --ui-selected: var(--surface-strong);
   --ui-rule: var(--path-hairline);
-  --ui-outline: color-mix(in srgb, var(--muted) 55%, var(--path-hairline));
+  --ui-outline: color-mix(in srgb, var(--muted) 52%, var(--path-hairline));
   --ui-copy: var(--ink);
   --ui-muted: var(--muted);
   --ui-link: var(--path-link);
   --ui-action: var(--brand);
   --ui-on-action: var(--on-brand);
-  --ui-good: #1d6952;
+  --ui-good: var(--path-mint-ink, #14664a);
   --ui-good-bg: var(--path-mint);
-  --ui-warn: #795313;
+  --ui-warn: var(--path-yellow-ink, #7b520c);
   --ui-warn-bg: var(--path-yellow);
-  --ui-bad: #973e40;
-  --ui-bad-bg: #f9e3e2;
+  --ui-bad: #9c2f34;
+  --ui-bad-bg: #fae2e2;
 }
 
 .aw-app.is-english-pilot[data-theme="ink"] {
-  --ui-good: #b4ecda;
-  --ui-warn: #f6d99f;
-  --ui-bad: #ffc0ba;
-  --ui-bad-bg: #472e37;
+  --ui-good: #7ee3c3;
+  --ui-warn: #f6d48a;
+  --ui-bad: #ffb4ae;
+  --ui-bad-bg: #44262f;
+}
+
+.aw-app.is-english-pilot[data-theme="sand"] {
+  --ui-bad: #962f26;
+  --ui-bad-bg: #f8ddd6;
+}
+
+.aw-app.is-english-pilot[data-theme="lilac"] {
+  --ui-bad: #922a4e;
+  --ui-bad-bg: #f8dce7;
 }
 
 .aw-app.is-english-pilot .aw-viewport {

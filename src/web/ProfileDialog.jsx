@@ -4,7 +4,7 @@ import Glyph from './Glyph'
 import { getLearnerVoiceGender } from './voicePreference'
 import { LanguageSelector, useLanguage } from './Language'
 import { FloatingClockSettings } from './floating-clock/FloatingClock'
-import { isArticoIOS } from './iosCourseHost'
+import { isArticoIOS, triggerIOSHaptic } from './iosCourseHost'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
 import {
   avatarOptions,
@@ -34,6 +34,14 @@ const ACCOUNT_UI_COPY = {
   en: {
     signIn: 'Sign in',
     signOut: 'Sign out',
+    deleteAccount: 'Delete account',
+    deleteTitle: 'Delete your account permanently?',
+    deleteBody: 'Your account and synced cloud progress will be removed permanently. This cannot be undone.',
+    deleteCancel: 'Cancel',
+    deleteConfirm: 'Delete permanently',
+    deleteError: 'Could not delete your account right now. Please try again.',
+    privacy: 'Privacy Policy',
+    terms: 'Terms of Service',
     focusMode: 'Open lessons in focus mode',
     focusModeHint: 'Start lessons one card at a time by default (exit anytime for a single session)',
     guideMode: 'Guide mode',
@@ -44,6 +52,14 @@ const ACCOUNT_UI_COPY = {
   ja: {
     signIn: 'サインイン',
     signOut: 'ログアウト',
+    deleteAccount: 'アカウントを削除',
+    deleteTitle: 'アカウントを完全に削除しますか？',
+    deleteBody: 'アカウントとクラウド上の学習記録が完全に削除されます。この操作は取り消せません。',
+    deleteCancel: 'キャンセル',
+    deleteConfirm: '完全に削除する',
+    deleteError: '現在アカウントを削除できませんでした。もう一度お試しください。',
+    privacy: 'プライバシーポリシー',
+    terms: '利用規約',
     focusMode: '常にフォーカスモードで開く',
     focusModeHint: 'レッスンを1枚ずつ集中表示で開きます（いつでも一時終了できます）',
     guideMode: 'ガイドモード',
@@ -54,6 +70,14 @@ const ACCOUNT_UI_COPY = {
   ne: {
     signIn: 'साइन इन',
     signOut: 'साइन आउट',
+    deleteAccount: 'खाता मेटाउनुहोस्',
+    deleteTitle: 'खाता स्थायी रूपमा मेटाउने?',
+    deleteBody: 'तपाईंको खाता र क्लाउडमा सुरक्षित प्रगति स्थायी रूपमा मेटिनेछ। यो फिर्ता गर्न सकिँदैन।',
+    deleteCancel: 'रद्द गर्नुहोस्',
+    deleteConfirm: 'स्थायी रूपमा मेटाउनुहोस्',
+    deleteError: 'अहिले खाता मेटाउन सकिएन। कृपया फेरि प्रयास गर्नुहोस्।',
+    privacy: 'गोपनीयता नीति',
+    terms: 'सेवा सर्तहरू',
     focusMode: 'सधैँ फोकस मोडमा खोल्नुहोस्',
     focusModeHint: 'पाठहरू स्वतः फोकस मोडमा खुल्छन् (कुनै पनि बेला यो सत्रको लागि बन्द गर्न मिल्छ)',
     guideMode: 'गाइड मोड',
@@ -64,6 +88,14 @@ const ACCOUNT_UI_COPY = {
   zh: {
     signIn: '登录',
     signOut: '退出登录',
+    deleteAccount: '删除账号',
+    deleteTitle: '确定要永久删除账号吗？',
+    deleteBody: '您的账号和云端同步进度将被永久移除，且无法恢复。',
+    deleteCancel: '取消',
+    deleteConfirm: '永久删除',
+    deleteError: '暂时无法删除账号，请稍后再试。',
+    privacy: '隐私政策',
+    terms: '服务条款',
     focusMode: '默认以专注模式打开课程',
     focusModeHint: '打开课程时自动逐张呈现（可随时退出本次专注）',
     guideMode: '引导模式',
@@ -74,6 +106,14 @@ const ACCOUNT_UI_COPY = {
   ko: {
     signIn: '로그인',
     signOut: '로그아웃',
+    deleteAccount: '계정 삭제',
+    deleteTitle: '계정을 영구적으로 삭제할까요?',
+    deleteBody: '계정과 클라우드에 동기화된 학습 기록이 영구 삭제되며 복구할 수 없습니다.',
+    deleteCancel: '취소',
+    deleteConfirm: '영구 삭제',
+    deleteError: '지금은 계정을 삭제할 수 없습니다. 다시 시도해 주세요.',
+    privacy: '개인정보처리방침',
+    terms: '이용약관',
     focusMode: '항상 집중 모드로 열기',
     focusModeHint: '레슨을 기본으로 한 카드씩 엽니다 (언제든 이번 세션만 종료 가능)',
     guideMode: '가이드 모드',
@@ -358,13 +398,15 @@ function LearningProfilePicker({ value, suggestion, onChange, roleLabel }) {
 
 function Profile({ preferences, orientationAnswers, onClose }) {
   const { t, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, user, accountBadge, openSignInModal, signOut, busy } = useAccount()
+  const { enabled: accountsEnabled, user, accountBadge, openSignInModal, signOut, deleteAccount, busy } = useAccount()
   const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
   const badgeTag = accountBadge === 'admin' || accountBadge === 'beta' ? accountBadge : null
   const { name, handle, avatar, customPhoto = '', learningRole = '', change } = preferences
   const [draft, setDraft] = useState(null)
   const [invalid, setInvalid] = useState(false)
   const [photoError, setPhotoError] = useState('')
+  const [confirmDelete, setConfirmDelete] = useState(false)
+  const [deleteError, setDeleteError] = useState('')
   const inputId = useId()
   const nameInput = useRef(null)
   const handleInput = useRef(null)
@@ -494,14 +536,57 @@ function Profile({ preferences, orientationAnswers, onClose }) {
       {accountsEnabled && !draft && (
         <div className="ap-account-session">
           {user ? (
-            <button
-              type="button"
-              className="ap-session-btn is-signout"
-              disabled={busy}
-              onClick={() => signOut()}
-            >
-              {accountCopy.signOut}
-            </button>
+            <div className="ap-session-stack">
+              <button
+                type="button"
+                className="ap-session-btn is-signout"
+                disabled={busy}
+                onClick={() => signOut()}
+              >
+                {accountCopy.signOut}
+              </button>
+              {!confirmDelete ? (
+                <button
+                  type="button"
+                  className="ap-delete-trigger"
+                  disabled={busy}
+                  onClick={() => {
+                    setDeleteError('')
+                    setConfirmDelete(true)
+                  }}
+                >
+                  {accountCopy.deleteAccount}
+                </button>
+              ) : (
+                <div className="ap-delete-confirm" role="alertdialog" aria-labelledby={inputId + '-del-title'}>
+                  <strong id={inputId + '-del-title'}>{accountCopy.deleteTitle}</strong>
+                  <p>{accountCopy.deleteBody}</p>
+                  {deleteError && <p className="ap-handle-error" role="alert">{deleteError}</p>}
+                  <div className="ap-delete-actions">
+                    <button
+                      type="button"
+                      className="ap-session-btn is-signout"
+                      disabled={busy}
+                      onClick={() => setConfirmDelete(false)}
+                    >
+                      {accountCopy.deleteCancel}
+                    </button>
+                    <button
+                      type="button"
+                      className="ap-session-btn is-danger"
+                      disabled={busy}
+                      onClick={async () => {
+                        setDeleteError('')
+                        const res = await deleteAccount()
+                        if (!res?.ok) setDeleteError(accountCopy.deleteError)
+                      }}
+                    >
+                      {accountCopy.deleteConfirm}
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
           ) : (
             <button
               type="button"
@@ -509,7 +594,7 @@ function Profile({ preferences, orientationAnswers, onClose }) {
               disabled={busy}
               onClick={() => {
                 onClose?.()
-                openSignInModal(window.location.hash || '#/home', { showTour: false })
+                openSignInModal(window.location.hash || '#/home', { showTour: false, initialIntent: 'signin' })
               }}
             >
               {accountCopy.signIn}
@@ -622,6 +707,10 @@ function Profile({ preferences, orientationAnswers, onClose }) {
 function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false, sceneNuance = true, voiceGender = 'female', change }) {
   const { t, activeLanguage } = useLanguage()
   const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
+  const updatePref = (patch) => {
+    triggerIOSHaptic('selection')
+    change(patch)
+  }
   return (
     <>
       <LanguageSelector profile />
@@ -630,7 +719,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <div>
           {Object.entries(voices).map(([id, title]) => (
             <label key={id}>
-              <input type="radio" name="voiceGender" checked={voiceGender === id} onChange={() => change({ voiceGender: id })} />
+              <input type="radio" name="voiceGender" checked={voiceGender === id} onChange={() => updatePref({ voiceGender: id })} />
               <span>{t(title)}</span>
               {voiceGender === id && <Glyph name="check" size={16} />}
             </label>
@@ -642,7 +731,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <div>
           {Object.entries(themes).map(([id, title]) => (
             <label key={id} data-swatch={id}>
-              <input type="radio" name="theme" checked={theme === id} onChange={() => change({ theme: id })} />
+              <input type="radio" name="theme" checked={theme === id} onChange={() => updatePref({ theme: id })} />
               <span className="ap-sample" aria-hidden="true"><i /><i /><i /></span>
               <span>{t(title)}</span>
               {theme === id && <Glyph name="check" size={16} />}
@@ -651,7 +740,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         </div>
       </fieldset>
       <button className="ap-motion ap-guide-switch" type="button" role="switch" aria-checked={focusMode}
-        onClick={() => change({ focusMode: !focusMode })}>
+        onClick={() => updatePref({ focusMode: !focusMode })}>
         <div className="ap-switch-copy">
           <strong>{accountCopy.focusMode}</strong>
           <small>{accountCopy.focusModeHint}</small>
@@ -659,7 +748,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <span aria-hidden="true" />
       </button>
       <button className="ap-motion ap-guide-switch" type="button" role="switch" aria-checked={sceneNuance}
-        onClick={() => change({ sceneNuance: !sceneNuance })}>
+        onClick={() => updatePref({ sceneNuance: !sceneNuance })}>
         <div className="ap-switch-copy">
           <strong>{accountCopy.sceneNuance}</strong>
           <small>{accountCopy.sceneNuanceHint}</small>
@@ -667,7 +756,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <span aria-hidden="true" />
       </button>
       <button className="ap-motion ap-guide-switch" type="button" role="switch" aria-checked={guideMode}
-        onClick={() => change({ guideMode: !guideMode })}>
+        onClick={() => updatePref({ guideMode: !guideMode })}>
         <div className="ap-switch-copy">
           <strong>{accountCopy.guideMode}</strong>
           <small>{accountCopy.guideModeHint}</small>
@@ -675,7 +764,7 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
         <span aria-hidden="true" />
       </button>
       <button className="ap-motion" type="button" role="switch" aria-checked={reduceMotion}
-        onClick={() => change({ reduceMotion: !reduceMotion })}>
+        onClick={() => updatePref({ reduceMotion: !reduceMotion })}>
         {t('Reduce motion')}<span aria-hidden="true" />
       </button>
     </>
@@ -683,7 +772,8 @@ function Preferences({ theme, reduceMotion, focusMode = false, guideMode = false
 }
 
 function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswers }) {
-  const { t } = useLanguage()
+  const { t, activeLanguage } = useLanguage()
+  const accountCopy = ACCOUNT_UI_COPY[activeLanguage] || ACCOUNT_UI_COPY.en
   return (
     <div className="ap-panel">
       <header>
@@ -704,6 +794,11 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
           <Icon name="discuss" /><span>{t('Discussion with other learners')}</span><Glyph name="chevronRight" />
         </a>
       </div>
+      <nav className="ap-legal-links" aria-label="Legal">
+        <a href="#/privacy" onClick={onClose}>{accountCopy.privacy}</a>
+        <span aria-hidden="true">·</span>
+        <a href="#/terms" onClick={onClose}>{accountCopy.terms}</a>
+      </nav>
     </div>
   )
 }

@@ -143,9 +143,9 @@ export const twister = {
 export const foundationSteps = [
   {
     id: 'orientation',
-    en: 'Why learn a language?',
-    description: 'Find your reason to learn.',
-    ja: '言葉と、学ぶ理由',
+    en: 'Orientation',
+    description: 'Before you begin.',
+    ja: 'はじめに',
   },
   {
     id: 'how-it-works',

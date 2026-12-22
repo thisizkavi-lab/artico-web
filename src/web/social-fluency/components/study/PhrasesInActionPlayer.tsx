@@ -46,7 +46,12 @@ import {
 import { PlayOrSpeakerSvg, renderRichInline } from './StudyBlocks';
 import { resolveBackdropTheme, type CharacterPose } from './StageCharacters';
 import type { ActorScreenAnchor3D, Stage3DWorldProps } from './stage3d/Stage3DWorld';
-import { isArticoIOS } from '../../../iosCourseHost';
+import {
+  isArticoIOS,
+  subscribeIOSMediaCommand,
+  triggerIOSHaptic,
+  updateIOSNowPlaying,
+} from '../../../iosCourseHost';
 import './phrases-in-action-player.css';
 import './conversation-captions.css';
 import { isTextMessageScene } from './stage3d/sceneMedium';
@@ -941,6 +946,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   }, [clearTimers, currentTurnIdx, turns, resetTurn, textMessage, recordingGroup, block.id, seamlessTurns]);
 
   const handleTogglePlay = useCallback(() => {
+    triggerIOSHaptic('selection');
     if (status === 'playing') {
       pausePlayback();
       return;
@@ -963,6 +969,7 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   const handleStepToTurn = useCallback(
     (targetIdx: number) => {
       if (targetIdx < 0 || targetIdx >= turns.length) return;
+      triggerIOSHaptic('selection');
       playSessionRef.current += 1;
       clearTimers();
       stopSeamlessScene();
@@ -1046,6 +1053,47 @@ export const PhrasesInActionPlayer: React.FC<PhrasesInActionPlayerProps> = ({
   };
 
   const titleText = resolveText(block.title, lang);
+
+  useEffect(() => {
+    if (!isArticoIOS) return;
+    if (status === 'playing') {
+      updateIOSNowPlaying({
+        title: titleText,
+        subtitle: 'artico · Social Fluency',
+        playing: true,
+      });
+    } else if (status === 'paused') {
+      updateIOSNowPlaying({
+        title: titleText,
+        subtitle: 'artico · Social Fluency',
+        playing: false,
+      });
+    }
+  }, [status, titleText]);
+
+  useEffect(() => {
+    if (!isArticoIOS) return () => {};
+    return () => {
+      updateIOSNowPlaying({ title: '', playing: false });
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!isArticoIOS || (status !== 'playing' && status !== 'paused')) return () => {};
+    return subscribeIOSMediaCommand((command) => {
+      if (command === 'pause' && status === 'playing') {
+        pausePlayback();
+      } else if (command === 'play' && status === 'paused') {
+        handleTogglePlay();
+      } else if (command === 'toggle') {
+        handleTogglePlay();
+      } else if (command === 'next' && currentTurnIdx + 1 < turns.length) {
+        handleStepToTurn(currentTurnIdx + 1);
+      } else if (command === 'previous' && currentTurnIdx > 0) {
+        handleStepToTurn(currentTurnIdx - 1);
+      }
+    });
+  }, [status, pausePlayback, handleTogglePlay, handleStepToTurn, currentTurnIdx, turns.length]);
   const storyPartText = block.storyPart
     ? resolveText(block.storyPart, lang).trim()
     : '';

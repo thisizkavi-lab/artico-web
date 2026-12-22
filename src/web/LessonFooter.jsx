@@ -4,7 +4,7 @@ import { foundationSteps } from './content'
 import { parseRoute } from './learning'
 import { getLessonNavigation } from './pathway'
 import { socialChapterTitle } from './social-fluency/navigationLabels'
-import { isArticoIOS } from './iosCourseHost'
+import { isArticoIOS, triggerIOSHaptic } from './iosCourseHost'
 import { playCompletionChime, prefersReducedMotion } from './completionFeedback'
 import Glyph from './Glyph'
 import './lesson-navigation.css'
@@ -18,7 +18,7 @@ const SPARK_OFFSETS = [
   ['18px', '22px', '#22a56b', '100ms'],
 ]
 
-export default function LessonFooter({ route, practice, practicePath, completion, hidePracticeCta = false }) {
+export default function LessonFooter({ route, practice, practicePath, completion, hidePracticeCta = false, hidePrevious = false }) {
   const { t, language, activeLanguage } = useLanguage()
   const navigation = getLessonNavigation(route, { continueToSocial: isArticoIOS })
   const [celebrating, setCelebrating] = useState(false)
@@ -46,6 +46,7 @@ export default function LessonFooter({ route, practice, practicePath, completion
 
   function handleMarkDone() {
     if (!completion || celebrating) return
+    triggerIOSHaptic('medium')
     if (completion.replaceNext) {
       if (prefersReducedMotion()) {
         completion.onComplete?.()
@@ -84,6 +85,7 @@ export default function LessonFooter({ route, practice, practicePath, completion
       )}
       <nav className="ln-navigation" aria-label={t('Lesson navigation')}>
         {['previous', 'next'].map((direction) => {
+          if (direction === 'previous' && hidePrevious) return null
           const path = navigation[direction]
           const useCompletionButton =
             direction === 'next' &&

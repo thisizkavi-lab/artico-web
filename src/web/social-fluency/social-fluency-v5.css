@@ -44,7 +44,7 @@
 .ar-target-en {
   font-family: var(--ar-font-en);
   font-weight: 650;
-  color: #1b2d45;
+  color: var(--ui-copy, #18202c);
   letter-spacing: -0.008em;
 }
 
@@ -61,14 +61,14 @@
   margin: 0;
   font-size: clamp(14.5px, 1.5vw, 17px);
   font-weight: 550;
-  color: #53677d;
+  color: var(--ui-muted, #526071);
   line-height: 1.4;
 }
 
 .ln-nav-localized {
   font-size: 12px;
   font-weight: 450;
-  color: #637588;
+  color: var(--ui-muted, #526071);
   line-height: 1.35;
 }
 
@@ -512,21 +512,21 @@
   gap: 7px;
   padding: 3px 11px 3px 4px;
   border-radius: 999px;
-  border: 1px solid #d5e0ee;
-  background: #ffffff;
-  color: #354f73;
+  border: 1px solid var(--ui-rule, #dde2e7);
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-copy, #18202c);
   font-size: 11.5px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.14s ease, border-color 0.14s ease;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
 }
 
 .ar-qa-play-circle {
   width: 21px;
   height: 21px;
   border-radius: 50%;
-  background: #3d6cb9;
-  color: #ffffff !important;
+  background: var(--ui-action, var(--brand, #2255cc));
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
   display: inline-grid;
   place-items: center;
   flex-shrink: 0;
@@ -536,25 +536,25 @@
 .ar-qa-play-circle svg {
   width: 11.5px;
   height: 11.5px;
-  fill: #ffffff !important;
-  color: #ffffff !important;
+  fill: currentColor !important;
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
 }
 
 .ar-qa-play-circle svg path,
 .ar-qa-play-circle svg rect {
-  fill: #ffffff !important;
+  fill: currentColor !important;
 }
 
 .ar-qa-play-btn:hover,
 .ar-qa-play-btn.is-playing {
-  background: #edf4ff;
-  border-color: #96b6e8;
-  color: #1f489c;
+  background: var(--ui-selected, #e7effe);
+  border-color: color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 42%, var(--ui-rule, #dde2e7));
+  color: var(--ui-link, #1b46b0);
 }
 
 .ar-qa-play-btn:hover .ar-qa-play-circle,
 .ar-qa-play-btn.is-playing .ar-qa-play-circle {
-  background: #2b569e;
+  background: color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 88%, var(--ui-copy, #18202c));
 }
 
 .ar-qa-exchange {
@@ -2156,24 +2156,24 @@ mark.ar-key-highlight:nth-of-type(even) {
 .ip-page .ar-page .ar-play:not(.ar-play-progress),
 .ip-page .ar-play:not(.ar-play-progress),
 .ar-play:not(.ar-play-progress) {
-  background: #3d6cb9 !important;
-  color: #ffffff !important;
+  background: var(--ui-action, var(--brand, #2255cc)) !important;
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
   border: 0 !important;
-  box-shadow: 0 1px 3px rgba(24, 52, 104, 0.16);
+  box-shadow: 0 1px 4px color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 24%, transparent);
 }
 
 .ip-page .ar-page .ar-play:not(.ar-play-progress):hover,
 .ip-page .ar-play:not(.ar-play-progress):hover,
 .ar-play:not(.ar-play-progress):hover {
-  background: #2b569e !important;
-  color: #ffffff !important;
+  background: color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 88%, var(--ui-copy, #18202c)) !important;
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
 }
 
 .ar-play:not(.ar-play-progress) svg,
 .ar-play:not(.ar-play-progress) svg path,
 .ar-play:not(.ar-play-progress) svg rect {
-  fill: #ffffff !important;
-  color: #ffffff !important;
+  fill: currentColor !important;
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
 }
 
 .ip-page .ar-page .ar-conversation-heading .ar-play.ar-play-progress,
@@ -2212,13 +2212,13 @@ mark.ar-key-highlight:nth-of-type(even) {
 
 .ar-play-ring-track {
   fill: none !important;
-  stroke: rgba(45, 86, 158, 0.2);
+  stroke: color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 22%, transparent);
   stroke-width: 2.5;
 }
 
 .ar-play-ring-arc {
   fill: none !important;
-  stroke: #1f6ae5;
+  stroke: var(--ui-action, var(--brand, #2255cc));
   stroke-width: 2.8;
   stroke-linecap: round;
   transition: opacity 0.12s ease;
@@ -2230,20 +2230,20 @@ mark.ar-key-highlight:nth-of-type(even) {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #3d6cb9;
-  color: #ffffff;
+  background: var(--ui-action, var(--brand, #2255cc));
+  color: var(--ui-on-action, var(--on-brand, #ffffff));
   display: grid;
   place-items: center;
-  box-shadow: 0 1px 3px rgba(24, 52, 104, 0.18);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 26%, transparent);
   transition: background-color 0.14s ease;
 }
 
 .ar-play.ar-play-progress:hover .ar-play-core {
-  background: #2b569e;
+  background: color-mix(in srgb, var(--ui-action, var(--brand, #2255cc)) 88%, var(--ui-copy, #18202c));
 }
 
 .ar-play.ar-play-progress.is-playing .ar-play-core {
-  background: #1f6ae5;
+  background: var(--ui-link, var(--brand, #2255cc));
 }
 
 .ar-play.ar-play-progress:not(.is-playing) .ar-play-core svg {
@@ -2253,8 +2253,8 @@ mark.ar-key-highlight:nth-of-type(even) {
 .ar-play.ar-play-progress .ar-play-core svg,
 .ar-play.ar-play-progress .ar-play-core svg path,
 .ar-play.ar-play-progress .ar-play-core svg rect {
-  fill: #ffffff !important;
-  color: #ffffff !important;
+  fill: currentColor !important;
+  color: var(--ui-on-action, var(--on-brand, #ffffff)) !important;
 }
 
 @media (width <= 620px) {
@@ -3573,22 +3573,31 @@ mark.ar-key-highlight:nth-of-type(even) {
 
 @media (max-width: 600px) {
   .sfv5-page .ip-mode-bar {
-    gap: 8px 6px;
-    flex-wrap: wrap;
-    padding-block: 8px;
+    gap: 6px;
+    flex-wrap: nowrap;
+    min-height: 48px;
+    padding-block: 6px;
+    margin-bottom: 10px;
   }
 
+  .aw-app.is-english-pilot .sfv5-page .ip-mode-switch,
   .sfv5-page .ip-mode-switch {
-    flex: 1 1 168px;
-    min-width: 168px;
+    flex: 1 1 auto;
+    min-width: 0;
     gap: 2px;
     padding: 3px;
+    border-radius: 13px;
   }
 
+  .aw-app.is-english-pilot .sfv5-page .ip-mode-switch > a,
   .sfv5-page .ip-mode-switch a {
-    flex: 1;
-    min-height: 44px;
-    padding: 4px 7px;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 32px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    white-space: nowrap;
     text-align: center;
   }
 
@@ -3602,39 +3611,52 @@ mark.ar-key-highlight:nth-of-type(even) {
     display: block;
   }
 
+  .sfv5-page .ip-mode-bar-actions {
+    gap: 5px;
+    flex: none;
+  }
+
+  .sfv5-page .fm-trigger-btn {
+    width: 34px;
+    height: 36px;
+  }
+
   .sfv5-phone-adjacent {
     display: flex;
     align-items: center;
-    border: 1px solid var(--ip-border);
+    flex: none;
+    border: 1px solid var(--ui-rule, var(--ip-border));
     border-radius: 10px;
-    background: white;
+    background: var(--ui-sheet, #ffffff);
   }
 
   .sfv5-phone-adjacent :is(a, span),
   .sfv5-page .ip-contents summary {
     display: grid;
     place-items: center;
-    width: 44px;
-    min-height: 44px;
-    color: var(--ip-blue);
+    width: 32px;
+    min-height: 34px;
+    color: var(--ui-link, var(--ip-blue));
   }
 
   .sfv5-phone-adjacent > :first-child {
-    border-inline-end: 1px solid var(--ip-border);
+    border-inline-end: 1px solid var(--ui-rule, var(--ip-border));
   }
 
   .sfv5-phone-adjacent > span {
-    color: #b7bfc5;
+    color: var(--ui-muted, #b7bfc5);
+    opacity: 0.45;
   }
 
   .sfv5-page .ip-contents summary {
-    border: 1px solid var(--ip-border);
+    width: 34px;
+    border: 1px solid var(--ui-rule, var(--ip-border));
     border-radius: 10px;
-    background: white;
+    background: var(--ui-sheet, #ffffff);
   }
 
   .sfv5-page .ip-contents[open] summary {
-    background: var(--ip-blue-soft);
+    background: var(--ui-selected, var(--ip-blue-soft));
   }
 }
 

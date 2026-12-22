@@ -1,0 +1,95 @@
+.aw-page.lg-page {
+  width: min(740px, 100%);
+  margin: 0 auto;
+  padding: clamp(24px, 4.5vh, 48px) var(--path-pad, 24px) 56px;
+  display: grid;
+  gap: 24px;
+}
+
+.lg-head {
+  display: grid;
+  gap: 8px;
+}
+
+.lg-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--path-link, #1b46b0);
+}
+
+.lg-head h1 {
+  margin: 0;
+  font-size: clamp(28px, 3.2vw, 36px);
+  font-weight: 760;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.lg-lead {
+  margin: 2px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 56ch;
+}
+
+.lg-updated {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.lg-sheet {
+  background: var(--surface);
+  border: 1px solid var(--path-hairline);
+  border-radius: var(--path-radius, 22px);
+  box-shadow: var(--path-shadow);
+  padding: clamp(20px, 3vw, 32px);
+  display: grid;
+  gap: 22px;
+}
+
+.lg-section {
+  display: grid;
+  gap: 6px;
+}
+
+.lg-section + .lg-section {
+  padding-top: 20px;
+  border-top: 1px solid var(--path-hairline);
+}
+
+.lg-section h2 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 710;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.lg-section p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.lg-footer {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.lg-footer a {
+  font-size: 14px;
+  font-weight: 640;
+  color: var(--path-link);
+}
+
+.lg-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

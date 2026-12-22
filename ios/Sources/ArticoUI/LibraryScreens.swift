@@ -254,7 +254,7 @@ struct LockedApplicationScreen: View {
     private var tracks: [(String, String, String)] {
         [
             ("English Tests", "英語試験", "doc.text"),
-            ("Jobs & Interviews", "仕事・面接", "briefcase"),
+            ("Interviews", "面接", "briefcase"),
             ("Presentations & Public Speaking", "プレゼンテーション・スピーチ", "person.wave.2"),
             ("Academic & Research Writing", "学術・研究ライティング", "graduationcap"),
             ("Writing", "ライティング", "pencil.line"),

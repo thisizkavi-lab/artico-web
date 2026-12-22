@@ -106,7 +106,7 @@ export default function InkStage(props: Props) {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const scene = el.closest('.pia-scene-world');
     let bubble: Element | null = null;
-    let caption = 0;
+    let caption: number | null = null;
     let w = 0, h = 0;
     const observer = new ResizeObserver(() => refresh.current());
     const visibility = new IntersectionObserver((entries) => {
@@ -251,7 +251,7 @@ export default function InkStage(props: Props) {
         if (next) observer.observe(next);
         bubble = next;
       }
-      const height = bubble?.getBoundingClientRect().height ?? 0;
+      const height = bubble ? bubble.getBoundingClientRect().height : null;
       const dpr = Math.min(devicePixelRatio || 1, adaptiveMaxDpr());
       const width = el!.clientWidth, heightPx = el!.clientHeight;
       const px = Math.round(width * dpr), py = Math.round(heightPx * dpr);

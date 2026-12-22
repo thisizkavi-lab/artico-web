@@ -213,6 +213,8 @@ export default function Landing() {
         <small>© {new Date().getFullYear()} artico</small>
         <nav aria-label={copy.footerNavigation}>
           <a href="#/foundation/how-it-works/study">{copy.footerHowTo}</a>
+          <a href="#/privacy">{language === 'ja' ? 'プライバシー' : 'Privacy'}</a>
+          <a href="#/terms">{language === 'ja' ? '利用規約' : 'Terms'}</a>
           <Feedback copy={copy} />
         </nav>
         <a className="al-to-top" href="#al-top" onClick={moveToTop} aria-label={copy.backToLanding}>

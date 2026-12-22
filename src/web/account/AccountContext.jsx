@@ -102,6 +102,9 @@ const DEFAULT_ACCOUNT = {
   startTour: () => { window.location.hash = '#/foundation/orientation/study' },
   signInWithGoogle: async () => {},
   signInWithEmail: async () => ({ ok: false }),
+  signUpWithEmail: async () => ({ ok: false }),
+  requestPasswordReset: async () => ({ ok: false }),
+  deleteAccount: async () => ({ ok: false }),
   signOut: async () => {},
   buySocialFluency: async () => {},
 }
@@ -273,11 +276,12 @@ function ConnectedAccountProvider({ initial, children }) {
     }
   }, [refresh])
 
-  const openSignInModal = useCallback((returnTo, { showTour = false } = {}) => {
+  const openSignInModal = useCallback((returnTo, { showTour = false, initialIntent = 'signup' } = {}) => {
     setNoticeKey(null)
     setModal({
       returnTo: returnTo || window.location.hash || '#/home',
       showTour: Boolean(showTour),
+      initialIntent: initialIntent === 'signin' ? 'signin' : 'signup',
     })
   }, [])
 
@@ -322,6 +326,54 @@ function ConnectedAccountProvider({ initial, children }) {
       return { ok: false, code: err?.code || 'invalid_credentials' }
     }
   }, [modal])
+
+  const signUpWithEmail = useCallback(async (email, password, name, returnTo) => {
+    setBusy(true)
+    setNoticeKey(null)
+    try {
+      const res = await apiFetch('/auth/email-signup', { email, password, name })
+      if (res?.needsEmailConfirmation) {
+        setBusy(false)
+        return { ok: true, needsEmailConfirmation: true }
+      }
+      clearBootCache()
+      notifyOtherTabs()
+      const target = returnTo || modal?.returnTo || window.location.hash || '#/home'
+      setModal(null)
+      if (target && target !== '#/landing') window.location.hash = target
+      window.location.reload()
+      return { ok: true, needsEmailConfirmation: false }
+    } catch (err) {
+      setBusy(false)
+      return { ok: false, code: err?.code || 'signup_failed' }
+    }
+  }, [modal])
+
+  const requestPasswordReset = useCallback(async (email) => {
+    setBusy(true)
+    try {
+      await apiFetch('/auth/password-reset', { email })
+      setBusy(false)
+      return { ok: true }
+    } catch (err) {
+      setBusy(false)
+      return { ok: false, code: err?.code || 'invalid_email' }
+    }
+  }, [])
+
+  const deleteAccount = useCallback(async () => {
+    setBusy(true)
+    try {
+      await apiFetch('/account/delete', { confirm: 'DELETE' })
+      clearBootCache()
+      notifyOtherTabs()
+      window.location.replace('/#/landing')
+      return { ok: true }
+    } catch (err) {
+      setBusy(false)
+      return { ok: false, code: err?.code || 'account_delete_failed' }
+    }
+  }, [])
 
   const signOut = useCallback(async () => {
     setBusy(true)
@@ -386,6 +438,9 @@ function ConnectedAccountProvider({ initial, children }) {
     startTour,
     signInWithGoogle,
     signInWithEmail,
+    signUpWithEmail,
+    requestPasswordReset,
+    deleteAccount,
     signOut,
     buySocialFluency,
   }

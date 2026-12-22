@@ -1,0 +1,190 @@
+/* Calm returning-learner Review sheet (iOS native feel, theme-native across all 6 themes) */
+
+.rr-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1240;
+  display: grid;
+  place-items: center;
+  padding:
+    calc(18px + env(safe-area-inset-top, 0px))
+    18px
+    calc(18px + env(safe-area-inset-bottom, 0px));
+  background: rgba(15, 21, 34, 0.44);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  animation: rrFadeIn 190ms ease-out;
+}
+
+@keyframes rrFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.rr-sheet {
+  --rr-ink: #223633;
+  --rr-card: #fcfaf5;
+  --rr-coral: #df5632;
+  --rr-gold: #f0bc52;
+  --rr-sage: #789984;
+  --rr-accent: var(--ui-action, #2255cc);
+
+  width: min(390px, 100%);
+  border-radius: 26px;
+  padding: 18px 22px 22px;
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-copy, #18202c);
+  border: 1px solid var(--ui-rule, rgba(24, 32, 44, 0.12));
+  box-shadow: 0 22px 56px rgba(12, 18, 30, 0.24);
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  animation: rrSheetUp 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.aw-app[data-theme='ink'] .rr-sheet {
+  --rr-ink: #dbe4f2;
+  --rr-card: #1d2738;
+  --rr-coral: #f06d57;
+  --rr-gold: #dfb357;
+  --rr-sage: #6e9b85;
+}
+
+@keyframes rrSheetUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.rr-handle {
+  display: none;
+  width: 36px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--ui-rule, rgba(24, 32, 44, 0.18));
+  margin-bottom: 10px;
+}
+
+.rr-art {
+  width: 126px;
+  height: auto;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.rr-art-ground { stroke: var(--rr-sage); opacity: 0.45; }
+.rr-art-back-a { fill: color-mix(in srgb, var(--rr-sage) 34%, var(--rr-card)); stroke: var(--rr-ink); }
+.rr-art-back-b { fill: color-mix(in srgb, var(--rr-gold) 44%, var(--rr-card)); stroke: var(--rr-ink); }
+.rr-art-front { fill: var(--rr-card); stroke: var(--rr-ink); }
+.rr-art-ribbon { fill: var(--rr-coral); stroke: var(--rr-ink); }
+.rr-art-lines { stroke: var(--rr-ink); }
+.rr-art-check { stroke: var(--rr-accent); }
+.rr-art-orbit,
+.rr-art-orbit-tip { stroke: var(--rr-coral); }
+
+.rr-sheet h2 {
+  margin: 4px 0 8px;
+  font-size: 21px;
+  font-weight: 740;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: var(--ui-copy, #18202c);
+  text-wrap: balance;
+}
+
+.rr-sheet .rr-sub {
+  margin: 0 0 20px;
+  max-width: 32ch;
+  font-size: 14.5px;
+  line-height: 1.54;
+  color: var(--ui-muted, #526071);
+  text-wrap: pretty;
+}
+
+.rr-actions {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.rr-primary {
+  appearance: none;
+  width: 100%;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 0;
+  background: var(--ui-action, var(--brand, #2255cc));
+  color: var(--ui-on-action, var(--on-brand, #ffffff));
+  font: inherit;
+  font-size: 15.5px;
+  font-weight: 680;
+  cursor: pointer;
+  transition: transform 130ms ease, opacity 130ms ease;
+}
+
+.rr-primary:active {
+  transform: scale(0.985);
+}
+
+.rr-primary:focus-visible {
+  outline: 2px solid var(--ui-action, #2255cc);
+  outline-offset: 2px;
+}
+
+.rr-skip {
+  appearance: none;
+  width: 100%;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--ui-muted, #526071);
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 130ms ease, background-color 130ms ease;
+}
+
+.rr-skip:hover {
+  color: var(--ui-copy, #18202c);
+  background: var(--ui-raised, rgba(24, 32, 44, 0.05));
+}
+
+.rr-skip:focus-visible {
+  outline: 2px solid var(--ui-action, #2255cc);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .rr-backdrop {
+    align-items: end;
+    padding:
+      calc(16px + env(safe-area-inset-top, 0px))
+      12px
+      calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  .rr-sheet {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 26px;
+    padding: 12px 20px 18px;
+  }
+  .rr-handle {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rr-backdrop,
+  .rr-sheet {
+    animation: none;
+  }
+}

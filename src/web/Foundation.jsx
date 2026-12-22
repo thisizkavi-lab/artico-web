@@ -22,6 +22,7 @@ import CurriculumIcon, { foundationIcon } from './CurriculumIcon'
 import OrientationFigure, { orientationFigures } from './OrientationFigures'
 import { useLetterAudio } from './useLetterAudio'
 import { pronunciationIntent } from './pronunciationAudio'
+import OrientationGuide from './OrientationGuide'
 import './foundation-readable.css'
 import './tongue-twisters.css'
 
@@ -447,6 +448,7 @@ export default function Foundation({ route, learning, update }) {
   const model = foundationModel(route.id, language, t)
   const copy = tongueCompletionCopy(language)
   const isOrientationGuide = ['orientation', 'how-it-works'].includes(route.id)
+  const isUnifiedOrientationStudy = isOrientationGuide && route.view === 'study'
   const [doneIds, setDoneIds] = useState(readFoundationDoneIds)
   const [milestoneOpen, setMilestoneOpen] = useState(false)
 
@@ -457,30 +459,33 @@ export default function Foundation({ route, learning, update }) {
   const isDone =
     route.id === 'tongue-intro'
       ? learning.responses[TONGUE_TWISTERS_DONE_KEY] === '1'
-      : doneIds.includes(route.id)
+      : isUnifiedOrientationStudy
+        ? doneIds.includes('how-it-works') || doneIds.includes('orientation')
+        : doneIds.includes(route.id)
 
-  const hasMilestone = route.id !== 'orientation'
+  const milestoneId = isUnifiedOrientationStudy ? 'how-it-works' : route.id
 
-  const milestonePayload = !isArticoIOS && hasMilestone
-    ? buildFoundationMilestonePayload({
-        id: route.id,
-        learning,
-        socialStore: readSocialStoreSnapshot(),
-        lang: language,
-      })
-    : null
+  const milestonePayload = buildFoundationMilestonePayload({
+    id: milestoneId,
+    learning,
+    socialStore: readSocialStoreSnapshot(),
+    lang: language,
+  })
 
-  const completion = !isArticoIOS && milestonePayload
+  const completion = milestonePayload
     ? {
         ...copy,
         done: isDone,
         tier: milestonePayload.tier,
         replaceNext: true,
-        isBoundary: route.id === 'how-it-works' || route.id === 'tongue-intro',
+        isBoundary: isUnifiedOrientationStudy || route.id === 'how-it-works' || route.id === 'tongue-intro',
         onComplete: () => {
           playCompletionChime(milestonePayload.tier)
           if (route.id === 'tongue-intro') {
             update(markTongueTwistersDone)
+          } else if (isUnifiedOrientationStudy) {
+            markFoundationLessonDone('orientation')
+            setDoneIds(markFoundationLessonDone('how-it-works'))
           } else {
             setDoneIds(markFoundationLessonDone(route.id))
           }
@@ -488,6 +493,25 @@ export default function Foundation({ route, learning, update }) {
         },
       }
     : null
+
+  if (isUnifiedOrientationStudy) {
+    return (
+      <>
+        <div className="ip-page rf-page rf-orientation-lesson" lang={language}>
+          <OrientationGuide completion={completion} />
+        </div>
+        {milestoneOpen && milestonePayload && (
+          <Suspense fallback={null}>
+            <ChapterCompleteModal
+              payload={milestonePayload}
+              lang={language}
+              onClose={() => setMilestoneOpen(false)}
+            />
+          </Suspense>
+        )}
+      </>
+    )
+  }
 
   return (
     <>

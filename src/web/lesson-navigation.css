@@ -54,6 +54,33 @@
   .ln-navigation a { gap: 8px; align-items: flex-start; }
   .ln-navigation svg { margin-top: 2px; }
   .ln-navigation strong { font-size: 13px; }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    padding-top: 18px;
+  }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) .sf-nav-complete-btn,
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) .ln-completion {
+    order: -1;
+    width: 100%;
+    justify-self: stretch;
+  }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) .ln-completion {
+    min-height: 0;
+    padding-block: 0;
+    justify-content: stretch;
+  }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) .ln-done-btn {
+    width: 100%;
+  }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) a[rel='prev'] {
+    min-height: 52px;
+    padding-block: 10px 14px;
+    align-items: center;
+  }
+  .ln-navigation:has(.sf-nav-complete-btn, .ln-completion) a[rel='prev'] svg {
+    margin-top: 0;
+  }
 }
 
 .ln-completion {
@@ -126,29 +153,50 @@
 .ip-page button.ln-done-btn,
 .ln-done-btn {
   position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 11px;
-  min-height: 50px;
-  padding: 0 26px 0 20px;
+  min-height: 52px;
+  padding: 0 24px 0 20px;
   border: 1px solid var(--ui-rule, var(--path-hairline, #dce5f0));
-  border-radius: 14px;
-  background: color-mix(in srgb, var(--ui-sheet, var(--surface, #ffffff)) 74%, var(--ui-canvas, var(--paper, #f8f5ef)));
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--ui-sheet, var(--surface, #ffffff)) 82%, var(--ui-canvas, var(--paper, #f8f5ef)));
   color: var(--ui-copy, var(--ink, #141c2f));
   font: inherit;
   font-size: 15px;
-  font-weight: 560;
+  font-weight: 580;
   letter-spacing: -0.005em;
   line-height: 1.25;
   cursor: pointer;
-  box-shadow: 0 1px 2px color-mix(in srgb, var(--ui-copy, var(--ink, #141c2f)) 4%, transparent);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--ui-copy, var(--ink, #141c2f)) 5%, transparent);
   transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
     transform 0.2s cubic-bezier(0.22, 1.35, 0.36, 1),
-    box-shadow 0.2s ease;
+    box-shadow 0.22s ease;
+}
+.ln-done-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--ui-good, #1d6952) 16%, transparent),
+    color-mix(in srgb, var(--ui-good, #1d6952) 8%, transparent)
+  );
+  transform: scaleX(0);
+  transform-origin: left center;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+.ln-done-btn.is-celebrating::before {
+  transform: scaleX(1);
+  opacity: 1;
 }
 .ip-page button.ln-done-btn:hover:not(:disabled),
 .ln-done-btn:hover:not(:disabled) {

@@ -212,7 +212,7 @@ async function handleRequest(request) {
       return new Response(null, { status: 303, headers })
     }
 
-    // 4. Email + Password Login (for invited learners returning without Google)
+    // 4. Email + Password Login
     if (method === 'POST' && subpath === '/auth/email-login') {
       const body = await request.json().catch(() => ({}))
       const upstream = await fetch(`${env.EDGE_BASE}/auth/email-login`, {
@@ -227,6 +227,75 @@ async function handleRequest(request) {
       const headers = new Headers()
       setSessionCookie(headers, data, env.ARTICO_SESSION_SECRET, secure)
       return jsonResponse(200, { ok: true }, headers)
+    }
+
+    // 4b. Public Email + Password Sign-Up (direct to Supabase Auth — zero extra Edge hop)
+    if (method === 'POST' && subpath === '/auth/email-signup') {
+      const body = await request.json().catch(() => ({}))
+      const email = String(body?.email || '').trim().toLowerCase()
+      const password = String(body?.password || '')
+      const name = String(body?.name || '').trim().slice(0, 80)
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+        return jsonResponse(400, { error: 'invalid_email' })
+      }
+      if (password.length < 8 || password.length > 128) {
+        return jsonResponse(400, { error: 'weak_password' })
+      }
+      const signupUrl = `${env.ARTICO_SUPABASE_URL}/auth/v1/signup?redirect_to=${encodeURIComponent(`${origin}/#/home`)}`
+      const authRes = await fetch(signupUrl, {
+        method: 'POST',
+        headers: {
+          apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          email,
+          password,
+          data: name ? { full_name: name, name } : {},
+        }),
+      })
+      const authData = await authRes.json().catch(() => ({}))
+      if (!authRes.ok) {
+        const code = String(authData?.error_code || authData?.code || '').toLowerCase()
+        const msg = String(authData?.msg || authData?.error_description || authData?.error || '').toLowerCase()
+        if (code.includes('user_already_exists') || msg.includes('already registered')) {
+          return jsonResponse(409, { error: 'email_already_registered' })
+        }
+        if (code.includes('weak_password') || msg.includes('password')) {
+          return jsonResponse(400, { error: 'weak_password' })
+        }
+        if (authRes.status === 429) return jsonResponse(429, { error: 'rate_limited' })
+        return jsonResponse(400, { error: 'signup_failed' })
+      }
+      const userObj = authData?.user ?? (authData?.id ? authData : null)
+      if (Array.isArray(userObj?.identities) && userObj.identities.length === 0) {
+        return jsonResponse(409, { error: 'email_already_registered' })
+      }
+      const headers = new Headers()
+      if (authData?.access_token) {
+        setSessionCookie(headers, authData, env.ARTICO_SESSION_SECRET, secure)
+        return jsonResponse(200, { ok: true, needsEmailConfirmation: false }, headers)
+      }
+      return jsonResponse(200, { ok: true, needsEmailConfirmation: true })
+    }
+
+    // 4c. Password Reset Request (direct to Supabase Auth, non-enumerating)
+    if (method === 'POST' && subpath === '/auth/password-reset') {
+      const body = await request.json().catch(() => ({}))
+      const email = String(body?.email || '').trim().toLowerCase()
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+        return jsonResponse(400, { error: 'invalid_email' })
+      }
+      const recoverUrl = `${env.ARTICO_SUPABASE_URL}/auth/v1/recover?redirect_to=${encodeURIComponent(`${origin}/#/account`)}`
+      await fetch(recoverUrl, {
+        method: 'POST',
+        headers: {
+          apikey: env.ARTICO_SUPABASE_PUBLISHABLE_KEY,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email }),
+      }).catch(() => {})
+      return jsonResponse(200, { ok: true })
     }
 
     // 5. Logout
@@ -312,6 +381,23 @@ async function handleRequest(request) {
       })
       const data = await upstream.json().catch(() => ({ user: null, entitlements: [] }))
       return jsonResponse(upstream.status, data, cookieHeaders)
+    }
+
+    // 7b. Self-Service Account Deletion
+    if ((method === 'DELETE' && subpath === '/account') || (method === 'POST' && subpath === '/account/delete')) {
+      if (!session?.access_token) return jsonResponse(401, { error: 'unauthorized' }, cookieHeaders)
+      const body = await request.json().catch(() => ({}))
+      const upstream = await fetch(`${env.EDGE_BASE}/account/delete`, {
+        method: 'POST',
+        headers: buildEdgeHeaders(env, session.access_token, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ confirm: body?.confirm }),
+      })
+      const data = await upstream.json().catch(() => ({ error: 'account_delete_failed' }))
+      if (!upstream.ok) return jsonResponse(upstream.status, data, cookieHeaders)
+      const headers = new Headers(cookieHeaders)
+      clearSessionCookie(headers, secure)
+      clearOAuthCookie(headers, secure)
+      return jsonResponse(200, { ok: true }, headers)
     }
 
     // 8. Cloud Learner Progress Sync
@@ -416,5 +502,9 @@ export async function POST(request) {
 }
 
 export async function PUT(request) {
+  return handleRequest(request)
+}
+
+export async function DELETE(request) {
   return handleRequest(request)
 }

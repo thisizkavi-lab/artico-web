@@ -871,6 +871,23 @@
   }
 }
 
+@media (max-width: 520px) {
+  .mfr-badge {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .mfr-badge span {
+    display: none;
+  }
+
+  .mfr-topbar-right {
+    gap: 8px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .mfr-overlay,
   .mfr-card,

@@ -13,19 +13,30 @@ const icons = {
 export const asset = (file) => `${import.meta.env.BASE_URL}assets/figma/${file}`
 export function Icon({ name, className = '' }) {
   if (['user','progress','home','book','discuss'].includes(name)) return (
-    <svg className={`aw-icon ${className}`} width="24" height="24" viewBox="0 0 24 24"
-      fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      {name === 'home' ? (
-        <path d="m3 10 8-7a1.6 1.6 0 0 1 2 0l8 7v9.5a1.5 1.5 0 0 1-1.5 1.5H15v-8H9v8H4.5A1.5 1.5 0 0 1 3 19.5Z" />
-      ) : name === 'book' ? (
-        <path d="M12 6c-3-2.5-7-2.4-10-1v14c3-1.4 7-1.5 10 1 3-2.5 7-2.4 10-1V5c-3-1.4-7-1.5-10 1Zm0 0v14" />
-      ) : name === 'discuss' ? <>
+    <svg className={`aw-icon aw-icon--${name} ${className}`} width="24" height="24" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {name === 'home' ? <>
+        <path className="aw-icon-fill" stroke="none" fill="currentColor" fillOpacity="0"
+          d="M4 10.6Q7.4 7.1 11.2 4.1q.8-.7 1.6 0 3.8 3 7.2 6.5v8q0 2-2.2 2h-3v-5c0-2.7-5.6-2.7-5.6 0v5h-3q-2.2 0-2.2-2Z" />
+        <path d="M2.8 11.4Q6.8 7.4 11.1 4.1q.9-.8 1.8 0 4.3 3.3 8.3 7.3" />
+        <path d="M4.4 10.3v8.1q0 2.1 2.1 2.1h11q2.1 0 2.1-2.1v-8.1" />
+        <path d="M9.4 20.5v-4.9c0-2.6 5.2-2.6 5.2 0v4.9" />
+      </> : name === 'book' ? <>
+        <path className="aw-icon-fill" stroke="none" fill="currentColor" fillOpacity="0"
+          d="M12 6.4C9.4 4.7 6 4.4 3.2 4.9v13.5c2.8-.5 6.2-.2 8.8 1.5 2.6-1.7 6-2 8.8-1.5V4.9c-2.8-.5-6.2-.2-8.8 1.5Z" />
+        <path className="aw-icon-ribbon" stroke="none" fill="currentColor" fillOpacity="0.34"
+          d="M15.1 5.2 18.1 4.9v6.5l-1.5-1.3-1.5 1.4Z" />
+        <path d="M12 6.4C9.3 4.7 5.9 4.3 3 4.9v13.5c2.9-.6 6.3-.2 9 1.5 2.7-1.7 6.1-2.1 9-1.5V4.9c-2.9-.6-6.3-.2-9 1.5Zm0 0v13.5" />
+        <path d="M5.8 9.4l3.3.4M5.8 12.8l3 .3" />
+      </> : name === 'discuss' ? <>
         <path d="M4.5 7.5A2.5 2.5 0 0 1 7 5h8a2.5 2.5 0 0 1 2.5 2.5v4.5A2.5 2.5 0 0 1 15 14.5H9.6L6.3 17v-2.5H7a2.5 2.5 0 0 1-2.5-2.5v-4.5Z" />
         <path d="M17.5 10.2h.5a2 2 0 0 1 2 2v3.3a2 2 0 0 1-2 2h-.3V19.8l-2.6-2.3H12" />
       </> : name === 'user' ? <>
-        <circle cx="12" cy="12" r="9" />
-        <circle cx="12" cy="9" r="2.7" />
-        <path d="M6.8 19.2v-1.1a5.2 5.2 0 0 1 10.4 0v1.1" />
+        <circle className="aw-icon-fill" cx="12" cy="7.5" r="3.7" fill="currentColor" fillOpacity="0" stroke="none" />
+        <path className="aw-icon-fill" stroke="none" fill="currentColor" fillOpacity="0"
+          d="M4.6 19.4c.2-3.8 3.5-5.6 7.4-5.6s7.2 1.8 7.4 5.6q0 1.2-1.6 1.2H6.2q-1.6 0-1.6-1.2Z" />
+        <circle cx="12" cy="7.5" r="3.7" />
+        <path d="M4.6 19.4c.2-3.8 3.5-5.6 7.4-5.6s7.2 1.8 7.4 5.6q0 1.2-1.6 1.2H6.2q-1.6 0-1.6-1.2Z" />
       </> : <>
         <rect x="3.5" y="13.5" width="3.5" height="6.5" rx="1.1" />
         <rect x="10.25" y="9" width="3.5" height="11" rx="1.1" />

@@ -357,7 +357,7 @@ test('Application directories preserve course access with minimal navigation', {
     assert.equal((habits.match(/class="oh-habit-card"/g) || []).length, 8, 'all eight illustrated principles render cleanly inside The Other Half of English')
     assert.ok(habits.includes('href="#/lesson/146/study"'), 'links to Lesson 146 Vocabulary')
     const jobsHome = await render('JobsCourse', '#/application/interviews')
-    assert.ok(jobsHome.includes('Jobs &amp; Interviews') && jobsHome.includes('Resume &amp; CV Studio'), 'Jobs home exposes redesigned career workspaces')
+    assert.ok(jobsHome.includes('Interviews') && jobsHome.includes('Resume &amp; CV Studio'), 'Jobs home exposes redesigned career workspaces')
     assert.ok(jobsHome.includes('/application/interviews/curriculum') && jobsHome.includes('/application/interviews/mock'), 'Jobs home links to curriculum and mock simulator')
     const jobsCurriculum = await render('JobsCourse', '#/application/interviews/curriculum')
     assert.ok(jobsCurriculum.includes('All 6 Stages (18)') && jobsCurriculum.includes('01-how-hiring-works'), 'Jobs curriculum lists all 6 stages and 18 lessons')
@@ -469,8 +469,9 @@ test('Application directories preserve course access with minimal navigation', {
     assert.match(groups[1], /Reading &amp; expression/)
     const locked = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(ApplicationDirectory, { locked:true })))
-    assert.match(locked, /These courses are available on the web\./)
-    assert.doesNotMatch(locked, /<a\b|role="button"/)
+    assert.match(locked, /Coming soon/)
+    assert.match(locked, /href="#\/application\/tests"/)
+    assert.doesNotMatch(locked, /href="#\/application\/(?:interviews|presentations|academic|writing|reading|ideas)"/)
     for (const track of applicationTracks) {
       const href = 'href="#/application/' + track.id + '"'
       assert.equal(learn.split(href).length, 2, track.id + ' has a single entry')

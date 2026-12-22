@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { triggerIOSHaptic } from '../../../iosCourseHost';
 import type {
   AdjacentLessonLink,
   PhraseRating,
@@ -593,12 +594,13 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
             type="button"
             className="prac-rate-pill is-needs-work"
             aria-pressed={currentRating === 'needs-work'}
-            onClick={() =>
+            onClick={() => {
+              triggerIOSHaptic('light');
               onRatePhrase(
                 item.id,
                 currentRating === 'needs-work' ? null : 'needs-work'
-              )
-            }
+              );
+            }}
           >
             <span className="ip-rating-dot" aria-hidden="true" />
             <span>{ui.needsWork}</span>
@@ -608,12 +610,13 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
             type="button"
             className="prac-rate-pill is-practicing"
             aria-pressed={currentRating === 'practicing'}
-            onClick={() =>
+            onClick={() => {
+              triggerIOSHaptic('selection');
               onRatePhrase(
                 item.id,
                 currentRating === 'practicing' ? null : 'practicing'
-              )
-            }
+              );
+            }}
           >
             <span className="ip-rating-dot" aria-hidden="true" />
             <span>{ui.practicing}</span>
@@ -623,12 +626,13 @@ export const PracticeFocusSession: React.FC<PracticeFocusSessionProps> = ({
             type="button"
             className="prac-rate-pill is-comfortable"
             aria-pressed={currentRating === 'comfortable'}
-            onClick={() =>
+            onClick={() => {
+              triggerIOSHaptic('success');
               onRatePhrase(
                 item.id,
                 currentRating === 'comfortable' ? null : 'comfortable'
-              )
-            }
+              );
+            }}
           >
             <span className="ip-rating-dot" aria-hidden="true" />
             <span>{ui.comfortable}</span>

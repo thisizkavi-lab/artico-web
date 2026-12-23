@@ -71,8 +71,8 @@ export function googleCalendarScheduleUrl(input, plan, language = 'en', now = ne
   const isJapanese = language === 'ja'
   const summary = isJapanese ? 'artico — 英語の学習と練習' : 'artico — English study & speaking practice'
   const details = isJapanese
-    ? '学習 ' + study + ' 分 ＋ 声に出す練習 ' + practice + ' 分。\nArtico: https://thisizkavi-lab.github.io/artico-web/#/progress\n12週間の予定です。変更・削除はGoogleカレンダーで行ってください。'
-    : 'Study ' + study + ' min + speaking practice ' + practice + ' min.\nArtico: https://thisizkavi-lab.github.io/artico-web/#/progress\n12-week routine. Change or remove recurring events in Google Calendar.'
+    ? '学習 ' + study + ' 分 ＋ 声に出す練習 ' + practice + ' 分。\nArtico: https://articoweb.com/#/progress\n12週間の予定です。変更・削除はGoogleカレンダーで行ってください。'
+    : 'Study ' + study + ' min + speaking practice ' + practice + ' min.\nArtico: https://articoweb.com/#/progress\n12-week routine. Change or remove recurring events in Google Calendar.'
   const url = new URL('https://calendar.google.com/calendar/render')
   url.searchParams.set('action', 'TEMPLATE')
   url.searchParams.set('text', summary)

@@ -11,9 +11,16 @@ import {
   EtsQuestionItem,
   EtsReferenceLine,
 } from './components/ToeicEtsBooklet'
-import { TOEIC_PARTS, toeicHash, toeicPartByNumber } from './toeicNavigation'
+import { toeicHash, toeicPartByNumber } from './toeicNavigation'
 
 export const ORIGINAL_PART_DIRECTIONS = ETS_PART_DIRECTIONS
+
+function cleanPracticeSetTitle(raw = '') {
+  return String(raw)
+    .replace(/^Part\s+\d+\s+(?:Drill|Set)\s*:\s*/i, '')
+    .replace(/^Part\s+\d+\s+演習\s*[:：]\s*/, '')
+    .trim()
+}
 
 function Verdict({ chosen, correctKey, ja }) {
   const gotIt = chosen === correctKey
@@ -42,7 +49,6 @@ export default function ToeicPracticeRunner({
   language = 'en',
 }) {
   const ja = language === 'ja'
-  const pickerRef = useRef(null)
   const audioQueueRef = useRef(null)
   const [answers, setAnswers] = useState({})
   const [submitted, setSubmitted] = useState(false)
@@ -161,77 +167,38 @@ export default function ToeicPracticeRunner({
     ? items.filter((it, idx) => answers[it.id ?? it.number ?? idx + 1] === it.correctKey).length
     : 0
   const partMeta = toeicPartByNumber(task.part)
-  const studyHref = task.remedialLessonId
-    ? toeicHash(task.section, { mode: 'study', lesson: task.remedialLessonId })
-    : toeicHash(task.section, { mode: 'study', part: task.part })
+  const partSetsHref = toeicHash(task.section, { mode: 'practice', part: task.part })
+  const currentSetIdx = Math.max(
+    0,
+    partTasks.findIndex((t) => t.id === task.id),
+  )
+  const cleanTitle = cleanPracticeSetTitle(ja && task.jaTitle ? task.jaTitle : task.title)
   const allHighlights = submitted ? (task.questions || []).flatMap((q) => q.evidence || []) : []
-  const closePicker = () => {
-    if (pickerRef.current) pickerRef.current.open = false
-  }
 
   return (
     <div>
-      {/* Exact Prototype Part Header */}
-      <div className="lead">
-        <div>
-          <h1>{ja ? partMeta.jaName : partMeta.name}</h1>
-          <p>{ja ? '解答用紙にマークし、すべて解答してから答えを確認しましょう。' : 'Use the answer sheet. Check your answers when you finish the set.'}</p>
-        </div>
+      <div className="tcc-runner-bar">
+        <a href={partSetsHref} className="tcc-back-btn">
+          <ToeicIcon name="chevron-left" />
+          <span>{ja ? `Part ${task.part} セット一覧` : `Part ${task.part} sets`}</span>
+        </a>
+        {partTasks.length > 0 && (
+          <span className="tcc-runner-set-num">
+            {ja
+              ? `セット ${currentSetIdx + 1} / ${partTasks.length}`
+              : `Set ${currentSetIdx + 1} of ${partTasks.length}`}
+          </span>
+        )}
       </div>
 
-      {/* Exact Prototype Mode Bar (.modes) + Set Picker Dropdown (.pick) */}
-      <div className="modes">
-        <nav className="tabs" aria-label="Lesson mode" data-mode="practice">
-          <a href={studyHref}>
-            <ToeicIcon name="book-open" />
-            <span>Study</span>
-          </a>
-          <a href={toeicHash(task.section, { mode: 'practice', task: task.id })} aria-current="page">
-            <ToeicIcon name="headphones" />
-            <span>Practice</span>
-          </a>
-        </nav>
-
-        <details ref={pickerRef} className="pick">
-          <summary>
-            <span>{ja ? 'セットを選ぶ' : 'Choose a set'}</span>
-            <ToeicIcon name="chevron-down" />
-          </summary>
-          <div className="popup">
-            {partTasks.length > 0 && (
-              <>
-                <small>{ja ? `Part ${task.part} の演習セット` : `Part ${task.part} sets`}</small>
-                {partTasks.map((t, idx) => (
-                  <a
-                    key={t.id}
-                    href={toeicHash(t.section, { mode: 'practice', task: t.id })}
-                    className={t.id === task.id ? 'selected' : ''}
-                    onClick={closePicker}
-                  >
-                    <span className="number">{String(idx + 1).padStart(2, '0')}</span>
-                    <span>{ja ? t.jaTitle || t.title : t.title}</span>
-                  </a>
-                ))}
-                <div className="rule" />
-              </>
-            )}
-            <a href={toeicHash('home')} onClick={closePicker}>
-              <ToeicIcon name="book-open" />
-              <span>{ja ? 'コース一覧' : 'Course overview'}</span>
-            </a>
-            {TOEIC_PARTS.map((p) => (
-              <a
-                key={p.number}
-                href={toeicHash(p.section, { mode: 'practice', part: p.number })}
-                className={p.number === task.part ? 'selected' : ''}
-                onClick={closePicker}
-              >
-                <span className="number">{String(p.number).padStart(2, '0')}</span>
-                <span>{ja ? p.jaName : p.name}</span>
-              </a>
-            ))}
-          </div>
-        </details>
+      {/* Clean Set Header (no Study/Practice toggle or Choose-a-set dropdown once entered) */}
+      <div className="lead">
+        <div>
+          <h1>
+            {ja ? `Part ${task.part} · セット ${currentSetIdx + 1}` : `Part ${task.part} · Set ${currentSetIdx + 1}`}
+          </h1>
+          <p>{cleanTitle || (ja ? partMeta.jaName : partMeta.name)}</p>
+        </div>
       </div>
 
       {!submitted ? (
@@ -545,18 +512,18 @@ export default function ToeicPracticeRunner({
           )}
 
           <div className="split studyFoot">
-            <a href={toeicHash('home')} className="back">
+            <a href={partSetsHref} className="back">
               <ToeicIcon name="chevron-left" />
-              <span>TOEIC</span>
+              <span>{ja ? `Part ${task.part} セット一覧` : `Part ${task.part} sets`}</span>
             </a>
             {nextTask ? (
-              <a href={toeicHash(nextTask.section, { mode: 'practice', task: nextTask.id })} className="action">
+              <a href={toeicHash(nextTask.section, { mode: 'practice', part: nextTask.part, task: nextTask.id })} className="action">
                 <span>{ja ? '次のセットへ' : 'Next set'}</span>
                 <ToeicIcon name="arrow-right" />
               </a>
             ) : (
-              <a href={toeicHash('mocks')} className="action">
-                <span>{ja ? '模擬試験へ' : 'Mock tests'}</span>
+              <a href={partSetsHref} className="action">
+                <span>{ja ? `Part ${task.part} に戻る` : `All Part ${task.part} sets`}</span>
                 <ToeicIcon name="arrow-right" />
               </a>
             )}

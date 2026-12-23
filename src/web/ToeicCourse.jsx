@@ -28,16 +28,16 @@ import { getStudyLessonById, getStudyLessons } from './toeic/study/index'
 import { getPracticeTaskById } from './toeic/practice/index'
 import { getMockLauncherById } from './toeic/mocks/index'
 import ToeicOverview from './toeic/ToeicOverview'
-import ToeicListeningGuide from './toeic/ToeicListeningGuide'
-import ToeicReadingGuide from './toeic/ToeicReadingGuide'
 import ToeicStudyLessonView from './toeic/ToeicStudyLessonView'
 import ToeicPracticeRunner from './toeic/ToeicPracticeRunner'
 import ToeicMockEngine from './toeic/ToeicMockEngine'
 import ToeicGuidedWalkthrough from './toeic/ToeicGuidedWalkthrough'
 import ToeicReviewHub from './toeic/ToeicReviewHub'
+import { ToeicChapterShell } from './toeic/components/ToeicChapterShell'
 import ToeicIcon from './toeic/components/ToeicIcons'
 import { REF_ART_SVG } from './ielts/ref/refArtSvg.js'
 import './toeic/toeic.css'
+import './toeic/toeic-cards.css'
 
 function DraftNotice({ language, onBackHref }) {
   const ja = language === 'ja'
@@ -119,15 +119,7 @@ function SkillSectionView({
   const activeMode = route.mode === 'practice' || route.task ? 'practice' : 'study'
   const selectedPart = route.part ?? null
 
-  // Resolve target task when entering a part in Practice mode directly (just like the prototype!)
-  const targetTaskId = useMemo(() => {
-    if (route.task) return route.task
-    if (activeMode === 'practice' && selectedPart && selectedPart >= 1) {
-      const partTasks = getAllPracticeCatalog(section, selectedPart)
-      return partTasks.find(task => !isDraftPractice(task.id))?.id || null
-    }
-    return null
-  }, [activeMode, route.task, section, selectedPart])
+  const targetTaskId = route.task || null
 
   const [loadedTask, setLoadedTask] = useState(() => (targetTaskId ? getPracticeTaskById(targetTaskId) : null))
   const [loadingTask, setLoadingTask] = useState(false)
@@ -159,10 +151,9 @@ function SkillSectionView({
     }
   }, [targetTaskId])
 
-  // Direct Study Lesson (when ?lesson= or ?part= is given)
-  if (activeMode === 'study' && (route.lesson || selectedPart !== null)) {
-    const partLessons = selectedPart !== null ? getStudyLessons(section, selectedPart) : []
-    const lesson = route.lesson ? getStudyLessonById(route.lesson) : partLessons[0]
+  // Direct legacy Study Lesson deep link (when ?lesson= is explicitly given)
+  if (activeMode === 'study' && route.lesson) {
+    const lesson = getStudyLessonById(route.lesson)
     if (lesson) {
       const samePartLessons = getStudyLessons(section, lesson.part)
       const allSecLessons = getStudyLessons(section)
@@ -185,7 +176,7 @@ function SkillSectionView({
     }
   }
 
-  // Direct Practice Booklet (when ?task= or ?part= is given)
+  // Direct Practice Booklet (when ?task= is chosen from inside a Part)
   if (activeMode === 'practice' && targetTaskId) {
     if (isDraftPractice(targetTaskId)) {
       return <DraftNotice language={language} onBackHref={toeicHash(section, { mode: 'practice', part: selectedPart })} />
@@ -210,81 +201,17 @@ function SkillSectionView({
     }
   }
 
-  // IELTS-style Skill Entrance (Listening / Reading) with gliding Study | Practice slider
-  const sectionParts = TOEIC_PARTS.filter((p) => p.section === section)
-  const sectionMeta = toeicSectionById(section)
-  const sectionPractice = useMemo(() => getAllPracticeCatalog(section), [section])
-
+  // Clean TypeScript Part Shell:
+  // - Entrance (selectedPart === null): About row + Square Part cards (no Study | Practice toggle)
+  // - Inside a Part: Stationary Study | Practice + Focus Mode Theater + Scroll view / Practice set picker
   return (
-    <div className="tc-index-page">
-      <div className={`tc-skill-header is-${section}`}>
-        <div>
-          <h1>{ja ? sectionMeta.jaTitle : sectionMeta.title}</h1>
-          <nav className="tabs" aria-label="Lesson mode" data-mode={activeMode}>
-            <a href={toeicHash(section, { mode: 'study' })} aria-current={activeMode === 'study' ? 'page' : undefined}>
-              <ToeicIcon name="book-open" />
-              <span>Study</span>
-            </a>
-            <a href={toeicHash(section, { mode: 'practice' })} aria-current={activeMode === 'practice' ? 'page' : undefined}>
-              <ToeicIcon name="headphones" />
-              <span>Practice</span>
-            </a>
-          </nav>
-        </div>
-        <img
-          src={section === 'listening' ? REF_ART_SVG.skillListening : REF_ART_SVG.skillReading}
-          alt=""
-        />
-      </div>
-
-      {activeMode === 'study' ? (
-        section === 'listening' ? (
-          <ToeicListeningGuide language={language} />
-        ) : (
-          <ToeicReadingGuide language={language} />
-        )
-      ) : (
-        <>
-          <p className="tc-practice-lead">
-            {section === 'listening'
-              ? (ja
-                  ? 'パートを選んで実践セットに取り組みます。音声を聞き、マークシートで解答して解説を確認しましょう。'
-                  : 'Choose a part and open a practice set. Listen to the recordings, mark your answers and review the evidence.')
-              : (ja
-                  ? 'パートを選んで読解・文法セットに取り組みます。目標時間を意識して解き、すべての根拠を確認しましょう。'
-                  : 'Choose a part and open a practice set. Work through realistic workplace items and verify every answer against the text.')}
-          </p>
-
-          <div className="tc-part-list">
-            {sectionParts.map((p) => {
-              const partTasks = sectionPractice.filter((t) => t.part === p.number && !isDraftPractice(t.id))
-              const done =
-                partTasks.length > 0 && partTasks.some((t) => Boolean(state.practiceHistory[t.id]))
-
-              const desc = ja
-                ? `${partTasks.length} セット · ${p.count}問構成 (${p.range})`
-                : `${partTasks.length} ${partTasks.length === 1 ? 'set' : 'sets'} · ${p.count} exam questions (${p.range})`
-
-              return (
-                <a
-                  key={p.number}
-                  href={toeicHash(section, { mode: 'practice', part: p.number })}
-                  className="tc-part-item"
-                >
-                  <span className="tc-part-num">Part {p.number}</span>
-                  <div className="tc-part-copy">
-                    <strong>{ja ? p.jaName : p.name}</strong>
-                    <p>{desc}</p>
-                  </div>
-                  {done && <ToeicIcon name="check" className="tc-part-done" />}
-                  <ToeicIcon name="chevron-right" className="tc-part-chev" />
-                </a>
-              )
-            })}
-          </div>
-        </>
-      )}
-    </div>
+    <ToeicChapterShell
+      section={section}
+      selectedPart={selectedPart}
+      activeMode={activeMode}
+      practiceHistory={state.practiceHistory}
+      language={language}
+    />
   )
 }
 

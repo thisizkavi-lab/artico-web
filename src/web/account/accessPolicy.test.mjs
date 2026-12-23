@@ -98,7 +98,8 @@ test('Reading, Jobs, Presentations, Academic, Writing, Ideas, and Other Half ope
 
   // Free Lesson 1 / Story 1 / Opening Essay
   assert.equal(classifyApplicationRoute({ id: 'reading', stage: 'elementary', text: 'lion-and-mouse', path: '/application/reading/elementary/lion-and-mouse' }, outlines).kind, 'free')
-  assert.equal(classifyApplicationRoute({ id: 'interviews', section: 'curriculum', lesson: '01-how-hiring-works', mode: 'study', path: '/application/interviews/curriculum?mode=study&lesson=01-how-hiring-works' }, outlines).kind, 'free')
+  assert.equal(classifyApplicationRoute({ id: 'interviews', section: 'home', panel: 'about', path: '/application/interviews?panel=about' }, outlines).kind, 'free')
+  assert.equal(classifyApplicationRoute({ id: 'tests', exam: 'toeic', area: 'listening', part: 0, path: '/application/tests/toeic/listening?part=0' }, outlines).kind, 'free')
   assert.equal(classifyApplicationRoute({ id: 'presentations', lesson: '01', mode: 'study', path: '/application/presentations/01/study' }, outlines).kind, 'free')
   assert.equal(classifyApplicationRoute({ id: 'academic', section: 'lesson', lesson: '01', mode: 'study', path: '/application/academic/lesson/01/study' }, outlines).kind, 'free')
   assert.equal(classifyApplicationRoute({ id: 'writing', section: 'expression', lesson: '01', mode: 'study', path: '/application/writing/expression/01/study' }, outlines).kind, 'free')

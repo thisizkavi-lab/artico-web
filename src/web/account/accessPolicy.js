@@ -224,11 +224,11 @@ export function classifyApplicationRoute(route, outlines) {
       if (isPractice && part === null && !task) {
         return { kind: 'outline', outline, ...links }
       }
-      // Free Chapter 01: Part 1 Study Lesson 1 (l1-photo-aspect)
+      // Free preview: About Listening / About Reading (part=0) + Part 1 Study
       if (
-        area === 'listening' &&
         !isPractice &&
-        (lesson === 'l1-photo-aspect' || (!lesson && part === 1))
+        (part === 0 ||
+          (area === 'listening' && (lesson === 'l1-photo-aspect' || (!lesson && part === 1))))
       ) {
         return { kind: 'free', outline, ...links }
       }

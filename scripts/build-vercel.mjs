@@ -117,11 +117,13 @@ for (const relDir of ALLOWED_PUBLIC_DIRS) {
   copyTree(path.join(PUBLIC_DIR, relDir), path.join(DIST_DIR, relDir))
 }
 
-// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) assets ONLY
+// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) & Part 1 Study specimen photos ONLY
 const FREE_TOEIC_FILES = [
   'assets/toeic/office-conversation.svg',
   'assets/toeic/part1/p1-study-01.jpg',
   'assets/toeic/part1/p1-study-02.svg',
+  'assets/toeic/part1/p1-study-02-hall.jpg',
+  'assets/toeic/part1/p1-study-group.jpg',
   'audio/toeic/study/study-p1-lab-dial.m4a',
   'audio/toeic/study/study-p1-empty-hall.m4a',
 ]

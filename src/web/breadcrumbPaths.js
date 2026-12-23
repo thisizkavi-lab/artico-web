@@ -17,15 +17,31 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
     if (route.exam) {
       items.push({ label:route.exam === 'ielts' ? 'IELTS' : 'TOEIC', href:route.exam === 'ielts' ? '#' + ieltsPath('home', 'study') : '#/application/tests/toeic/home' })
       if (route.area && route.area !== 'home') items.push({ label:(route.exam === 'ielts' ? ieltsArea(route.area)?.title : { overview:'Everything about TOEIC', listening:'Listening', reading:'Reading', mocks:'Mock Tests' }[route.area]) || route.area, href:`#/application/tests/${route.exam}/${route.area}${route.exam === 'ielts' ? '/' + route.view : ''}` })
-      if (route.exam === 'toeic' && (route.lesson || route.task || route.form)) {
-        const subLabel = route.form === 'guided-walkthrough'
-          ? (ja ? 'ガイド付き模試' : 'Guided Test')
-          : route.form
-            ? (ja ? '模試' : 'Mock Exam')
-            : route.task
-              ? (ja ? '実践演習' : 'Practice')
-              : (ja ? '学習レッスン' : 'Study Lesson')
-        items.push({ label: subLabel, href: '#' + route.path })
+      if (route.exam === 'toeic' && (route.lesson || route.task || route.form || route.part !== undefined)) {
+        if (route.part !== undefined && !route.form) {
+          const partLabel =
+            route.part === 0
+              ? route.area === 'reading'
+                ? (ja ? 'リーディングの基本' : 'About Reading')
+                : (ja ? 'リスニングの基本' : 'About Listening')
+              : `Part ${route.part}`
+          items.push({
+            label: partLabel,
+            href: `#/application/tests/toeic/${route.area}?part=${route.part}`,
+          })
+        }
+        if (route.form || route.task || route.lesson) {
+          const subLabel = route.form === 'guided-walkthrough'
+            ? (ja ? 'ガイド付き模試' : 'Guided Test')
+            : route.form
+              ? (ja ? '模試' : 'Mock Exam')
+              : route.task === 'review'
+                ? (ja ? '間違いノート' : 'Review')
+                : route.task
+                  ? (ja ? '実践演習' : 'Practice')
+                  : (ja ? '学習レッスン' : 'Study Lesson')
+          items.push({ label: subLabel, href: '#' + route.path })
+        }
       } else if (route.task) {
         items.push({ label:t('Practice'), href:'#' + route.path })
       } else if (route.exam === 'ielts' && ['listening', 'reading', 'writing', 'speaking'].includes(route.area) && route.part) {

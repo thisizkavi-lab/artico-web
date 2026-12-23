@@ -106,9 +106,24 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
         assert.ok(markup.includes('href="#/application/tests/toeic/reading"'))
         assert.match(markup, /href="#\/application\/tests\/toeic\/mocks"/)
       }
-      if (area === 'listening' || area === 'reading') {
-        assert.match(markup, /<nav[^>]+aria-label="Lesson mode"/)
+      if (area === 'listening') {
+        assert.ok(markup.includes('About Listening'))
+        assert.ok(markup.includes('Photographs'))
+        assert.doesNotMatch(markup, /<nav[^>]+aria-label="Lesson mode"/)
       }
+      if (area === 'reading') {
+        assert.ok(markup.includes('About Reading'))
+        assert.ok(markup.includes('Incomplete Sentences'))
+        assert.doesNotMatch(markup, /<nav[^>]+aria-label="Lesson mode"/)
+      }
+    }
+    for (const partHash of [
+      '#/application/tests/toeic/listening?part=1',
+      '#/application/tests/toeic/reading?part=5',
+    ]) {
+      const partRoute = parseRoute(partHash)
+      const partMarkup = renderToStaticMarkup(createElement(LanguageProvider, null, createElement(ToeicCourse, { route: partRoute })))
+      assert.match(partMarkup, /<nav[^>]+aria-label="Lesson mode"/, partHash + ': Study/Practice toggle inside Part')
     }
   } finally {
     await vite?.close()

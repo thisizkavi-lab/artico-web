@@ -1,6 +1,8 @@
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto'
 
 export const DEFAULT_DIRECT_GOOGLE_ORIGINS = Object.freeze([
+  'https://articoweb.com',
+  'https://www.articoweb.com',
   'https://artico-app.vercel.app',
   'https://artico-web.vercel.app',
 ])

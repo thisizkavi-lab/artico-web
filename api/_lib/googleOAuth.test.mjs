@@ -26,7 +26,9 @@ test('verifyOAuthState validates matching state in constant time and rejects mis
   assert.equal(verifyOAuthState(state, null), false)
 })
 
-test('isDirectGoogleOriginAllowed defaults to clean artico vercel origins and respects custom allowlists', () => {
+test('isDirectGoogleOriginAllowed defaults to clean artico custom and vercel origins and respects custom allowlists', () => {
+  assert.equal(isDirectGoogleOriginAllowed('https://articoweb.com', ''), true)
+  assert.equal(isDirectGoogleOriginAllowed('https://www.articoweb.com', ''), true)
   assert.equal(isDirectGoogleOriginAllowed('https://artico-app.vercel.app', ''), true)
   assert.equal(isDirectGoogleOriginAllowed('https://artico-web.vercel.app', ''), true)
   assert.equal(

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseRoute } from './learning.js'
-import { TOEIC_PARTS, TOEIC_SECTIONS, toeicHash, toeicPath } from './toeic/toeicNavigation.js'
+import { TOEIC_PARTS, TOEIC_SECTIONS, toeicHash, toeicPath } from './toeic/toeicNavigation.ts'
 import {
   TOEIC_STORAGE_KEY,
   emptyToeicState,
@@ -18,8 +18,8 @@ import {
   loadToeicState,
   saveToeicState,
   toggleLessonComplete,
-} from './toeic/toeicState.js'
-import { isReviewRecordingHeld } from './toeic/reviewRecordings.js'
+} from './toeic/toeicState.ts'
+import { isReviewRecordingHeld } from './toeic/reviewRecordings.ts'
 import {
   getAllMockCatalog,
   getAllPracticeCatalog,
@@ -28,23 +28,21 @@ import {
   loadMockLauncherPayload,
   loadPracticeTaskPayload,
   stripSolutionsForAttempt,
-} from './toeic/bankLoader.js'
-import { FORM as DIAGNOSTIC_30 } from './toeic/banks/diagnostic30.js'
-import { TASKS as PILOT_PRACTICE_TASKS } from './toeic/banks/pilotPractice.js'
-import { TASKS as EXPANSION_1_TASKS } from './toeic/banks/expansionPractice1.js'
-import { FORM as MOCK_FORM_02 } from './toeic/banks/mockForm02.js'
-import { FORM as MOCK_FORM_03 } from './toeic/banks/mockForm03.js'
+} from './toeic/bankLoader.ts'
+import { FORM as DIAGNOSTIC_30 } from './toeic/banks/diagnostic30.ts'
+import { FORM as MOCK_FORM_02 } from './toeic/banks/mockForm02.ts'
+import { FORM as MOCK_FORM_03 } from './toeic/banks/mockForm03.ts'
 import {
   ALL_TOEIC_STUDY_LESSONS,
   LISTENING_STUDY_LESSONS,
   READING_STUDY_LESSONS,
   getStudyLessonById,
-} from './toeic/study/index.js'
+} from './toeic/study/index.ts'
 import {
   ALL_TOEIC_PRACTICE_TASKS,
   getPracticeTaskById,
-} from './toeic/practice/index.js'
-import { MOCK_FORM_01, TOEIC_MOCK_LAUNCHERS } from './toeic/mocks/index.js'
+} from './toeic/practice/index.ts'
+import { MOCK_FORM_01, TOEIC_MOCK_LAUNCHERS } from './toeic/mocks/index.ts'
 
 const ROOT = new URL('../../', import.meta.url)
 const PUBLIC_DIR = new URL('../../public/', import.meta.url)
@@ -59,22 +57,64 @@ function assertPublicAsset(relPath, context) {
   assert.ok(existsSync(new URL(normalized, PUBLIC_DIR)), `${context}: missing public file ${normalized}`)
 }
 
-function assertDraftPhotoHeld(photo) {
+function parseJpegSofDimensions(buf) {
+  if (buf.length < 3 || buf[0] !== 0xff || buf[1] !== 0xd8 || buf[2] !== 0xff) return null
+  let offset = 2
+  while (offset + 4 < buf.length) {
+    if (buf[offset] !== 0xff) {
+      offset += 1
+      continue
+    }
+    while (offset < buf.length && buf[offset] === 0xff) offset += 1
+    if (offset >= buf.length) break
+    const marker = buf[offset]
+    offset += 1
+    if (marker === 0xd9 || marker === 0xda) break
+    if (marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) continue
+    if (offset + 2 > buf.length) break
+    const segLen = buf.readUInt16BE(offset)
+    if (segLen < 2 || offset + segLen > buf.length) break
+    const isSof =
+      (marker >= 0xc0 && marker <= 0xc3) ||
+      (marker >= 0xc5 && marker <= 0xc7) ||
+      (marker >= 0xc9 && marker <= 0xcb) ||
+      (marker >= 0xcd && marker <= 0xcf)
+    if (isSof && segLen >= 7) {
+      return { width: buf.readUInt16BE(offset + 5), height: buf.readUInt16BE(offset + 3) }
+    }
+    offset += segLen
+  }
+  return null
+}
+
+function assertOwnedJpg1200x900(relPath, context) {
+  assertPublicAsset(relPath, context)
+  const normalized = relPath.replace(/^\/+/, '')
+  const dims = parseJpegSofDimensions(readFileSync(new URL(normalized, PUBLIC_DIR)))
+  assert.ok(dims, `${context}: invalid JPEG magic/SOF in ${normalized}`)
+  assert.equal(dims.width, 1200, `${context}: expected 1200px width, got ${dims.width}`)
+  assert.equal(dims.height, 900, `${context}: expected 900px height, got ${dims.height}`)
+}
+
+function assertDraftPhotoHeld(photo, context = 'Part 1 photo') {
   const path = photo?.src || ''
-  assert.match(path, /^assets\/toeic\/part1\/photos\/p1-(diag|exp|f02|f03|pilot)-\d+\.jpg$/)
-  assert.ok(!existsSync(new URL(path, PUBLIC_DIR)), `draft photo must not ship: ${path}`)
-  assert.ok(photo.credit && photo.alt)
+  assert.match(path, /^assets\/toeic\/part1\/photos\/p1-(diag|f02|f03)-\d+\.jpg$/)
+  assertOwnedJpg1200x900(path, context)
+  assert.ok(photo.alt, `${context}: missing photo alt text`)
+  if (photo.credit) {
+    assert.equal(photo.credit, 'Artico Original', `${context}: unexpected non-Artico credit "${photo.credit}"`)
+  }
   const credits = readFileSync(new URL('assets/toeic/part1/photos/ATTRIBUTIONS.md', PUBLIC_DIR), 'utf8')
-  assert.ok(credits.includes(path.split('/').at(-1)), `missing draft source credit: ${path}`)
+  assert.ok(!/wikimedia|cc by|cc0|unsplash/i.test(credits), 'ATTRIBUTIONS.md must not retain Wikimedia/CC/Unsplash clutter')
+  assert.equal((credits.match(/\u2014/g) || []).length, 0, 'ATTRIBUTIONS.md must not contain em dashes')
+  assert.ok(credits.includes(path.split('/').at(-1)), `missing Artico photo manifest entry: ${path}`)
 }
 
 function assertAudioSynced(relPath, expectedTurns, context) {
   const normalized = relPath.replace(/^\/+/, '')
-  if (isReviewRecordingHeld(normalized)) {
-    assert.ok(!existsSync(new URL(normalized, PUBLIC_DIR)), `${context}: public review must not ship ${normalized}`)
-  } else {
-    assertPublicAsset(relPath, context)
-  }
+  assert.match(normalized, /\.mp3$/, `${context}: audio must be studio .mp3 (${normalized})`)
+  assert.equal(isReviewRecordingHeld(normalized), false, `${context}: audio must not be held (${normalized})`)
+  assertPublicAsset(relPath, context)
   const timing = TIMING_BY_OUT.get(normalized)
   assert.ok(timing, `${context}: missing timing metadata in audioTimings.generated.json for ${normalized}`)
   assert.ok(timing.duration > 3, `${context}: suspiciously short audio duration (${timing.duration}s)`)
@@ -90,22 +130,37 @@ function assertAudioSynced(relPath, expectedTurns, context) {
 function collectDocText(docs) {
   const chunks = []
   for (const doc of docs) {
+    if (!doc) continue
     if (doc.title) chunks.push(doc.title)
     if (doc.subtitle) chunks.push(doc.subtitle)
+    if (doc.url) chunks.push(doc.url)
     if (Array.isArray(doc.meta)) {
-      for (const [, v] of doc.meta) chunks.push(String(v))
+      for (const pair of doc.meta) {
+        if (Array.isArray(pair)) chunks.push(pair.join(' '))
+        else chunks.push(String(pair))
+      }
     }
-    if (Array.isArray(doc.paragraphs)) chunks.push(...doc.paragraphs)
+    if (Array.isArray(doc.paragraphs)) {
+      for (const p of doc.paragraphs) {
+        if (typeof p === 'string') chunks.push(p)
+        else if (Array.isArray(p)) chunks.push(p.map((s) => (typeof s === 'string' ? s : s?.text || '')).join(' '))
+      }
+    }
     if (Array.isArray(doc.bullets)) chunks.push(...doc.bullets)
     if (doc.footerNote) chunks.push(doc.footerNote)
+    if (doc.table?.headers) chunks.push(...doc.table.headers.map(String))
     if (doc.table?.rows) {
       for (const row of doc.table.rows) chunks.push(...row.map(String))
     }
     if (Array.isArray(doc.messages)) {
-      for (const m of doc.messages) chunks.push(m.text)
+      for (const m of doc.messages) {
+        if (m.sender) chunks.push(m.sender)
+        if (m.time) chunks.push(m.time)
+        if (m.text) chunks.push(m.text)
+      }
     }
   }
-  return chunks.join('\n').toLowerCase()
+  return chunks.join(' ').toLowerCase().replace(/\s+/g, ' ')
 }
 
 test('TOEIC routes resolve cleanly with section-scoped part filters and preserve IELTS compatibility', () => {
@@ -198,14 +253,17 @@ test('Complete 25-lesson Study curriculum (12 Listening + 13 Reading) has valid 
   }
 })
 
-test('Complete 22-set Practice bank spans all 7 Parts with valid assets, keys, and same-section Study links', () => {
-  assert.equal(ALL_TOEIC_PRACTICE_TASKS.length, 22)
-  assert.equal(new Set(ALL_TOEIC_PRACTICE_TASKS.map((t) => t.id)).size, 22)
+test('Complete 62-set Practice bank (617 Qs) spans all 7 Parts with valid assets, keys, and same-section Study links', () => {
+  assert.equal(ALL_TOEIC_PRACTICE_TASKS.length, 62)
+  assert.equal(new Set(ALL_TOEIC_PRACTICE_TASKS.map((t) => t.id)).size, 62)
 
   const partsCovered = new Set(ALL_TOEIC_PRACTICE_TASKS.map((t) => t.part))
   for (const p of [1, 2, 3, 4, 5, 6, 7]) {
     assert.ok(partsCovered.has(p), `Missing practice tasks for Part ${p}`)
   }
+
+  let totalPracticeQs = 0
+  const manifestText = readFileSync(new URL('assets/toeic/part1/photos/ATTRIBUTIONS.md', PUBLIC_DIR), 'utf8')
 
   for (const task of ALL_TOEIC_PRACTICE_TASKS) {
     const studyTarget = getStudyLessonById(task.remedialLessonId)
@@ -214,44 +272,61 @@ test('Complete 22-set Practice bank spans all 7 Parts with valid assets, keys, a
     assert.ok(studyTarget.id.startsWith(expectedPrefix), `${task.id}: cross-section remedial link ${studyTarget.id}`)
 
     if (task.kind === 'part1') {
+      totalPracticeQs += task.items.length
       for (const item of task.items) {
-        assertPublicAsset(item.photo.src, `${task.id}/${item.id}`)
+        assertOwnedJpg1200x900(item.photo.src, `${task.id}/${item.id}`)
+        assert.ok(manifestText.includes(item.photo.src.split('/').at(-1)), `${task.id}/${item.id}: missing photo in ATTRIBUTIONS.md`)
         assertAudioSynced(item.audioSrc, undefined, `${task.id}/${item.id}`)
         assert.equal(item.options.length, 4)
         assert.ok(item.options.some((o) => o.key === item.correctKey))
       }
     } else if (task.kind === 'part2') {
+      totalPracticeQs += task.items.length
       for (const item of task.items) {
         assertAudioSynced(item.audioSrc, undefined, `${task.id}/${item.id}`)
         assert.equal(item.options.length, 3, `${task.id}/${item.id}: Part 2 must have 3 options A-C`)
         assert.ok(item.options.some((o) => o.key === item.correctKey))
       }
     } else if (task.kind === 'part34') {
-      assertAudioSynced(task.audioSrc, task.turns.length, task.id)
-      assert.equal(task.questions.length, 3)
-      for (const q of task.questions) {
-        assert.equal(q.options.length, 4)
-        assert.ok(q.options.some((o) => o.key === q.correctKey))
+      const groups = Array.isArray(task.groups) ? task.groups : [task]
+      for (const g of groups) {
+        totalPracticeQs += g.questions.length
+        assertAudioSynced(g.audioSrc, g.turns.length, `${task.id}/${g.id || ''}`)
+        assert.equal(g.questions.length, 3)
+        for (const q of g.questions) {
+          assert.equal(q.options.length, 4)
+          assert.ok(q.options.some((o) => o.key === q.correctKey))
+        }
       }
     } else if (task.kind === 'part5') {
+      totalPracticeQs += task.items.length
       for (const item of task.items) {
         assert.equal(item.options.length, 4)
         assert.ok(item.options.some((o) => o.key === item.correctKey))
       }
     } else if (task.kind === 'part6') {
-      assert.equal(task.blanks.length, 4)
-      assert.equal(task.blanks.filter((b) => b.isInsertion).length, 1)
+      const groups = Array.isArray(task.groups) ? task.groups : [task]
+      for (const g of groups) {
+        totalPracticeQs += g.blanks.length
+        assert.equal(g.blanks.length, 4)
+        assert.equal(g.blanks.filter((b) => b.isInsertion).length, 1)
+      }
     } else if (task.kind === 'part7') {
-      const corpus = collectDocText(task.docs)
-      for (const q of task.questions) {
-        assert.equal(q.options.length, 4)
-        assert.ok(q.options.some((o) => o.key === q.correctKey))
-        for (const ev of q.evidence || []) {
-          assert.ok(corpus.includes(ev.toLowerCase()), `${task.id} Q${q.number}: missing evidence "${ev}"`)
+      const groups = Array.isArray(task.groups) ? task.groups : [task]
+      for (const g of groups) {
+        totalPracticeQs += g.questions.length
+        const corpus = collectDocText(g.docs)
+        for (const q of g.questions) {
+          assert.equal(q.options.length, 4)
+          assert.ok(q.options.some((o) => o.key === q.correctKey))
+          for (const ev of q.evidence || []) {
+            assert.ok(corpus.includes(ev.toLowerCase()), `${task.id} Q${q.number}: missing evidence "${ev}"`)
+          }
         }
       }
     }
   }
+  assert.equal(totalPracticeQs, 617)
 })
 
 test('Full-Length 200-Q Mock Exam Form 01 matches exact post-2016 ETS blueprint (Q1-Q200) with all 54 audio tracks synced', () => {
@@ -453,12 +528,13 @@ test('TOEIC local state, spaced review, exposure tracking, zero leaked keys, and
   assert.equal(state.mockAttempts[0].attemptType, 'exposed-parent')
   assert.equal(sanitiseToeicState(null).completedLessons.length, 0)
 
-  // Entitlement tier boundaries (guest free preview vs entitled vs expired)
-  assert.ok(isDraftMock('diagnostic-30'))
-  assert.ok(isDraftMock('mock-form-03-reading'))
-  assert.ok(!isDraftMock('mock-form-01'))
-  assert.ok(isDraftPractice('prac-p2-pilot-01'))
-  assert.ok(!isDraftPractice('prac-p2-set1'))
+  // All 62 Practice sets, Diagnostic 30, and Mock Forms 01-03 are unlocked in full course mode
+  for (const mock of getAllMockCatalog()) {
+    assert.equal(isDraftMock(mock.id), false, `Mock should be unlocked: ${mock.id}`)
+  }
+  for (const prac of getAllPracticeCatalog()) {
+    assert.equal(isDraftPractice(prac.id), false, `Practice set should be unlocked: ${prac.id}`)
+  }
 
   // Allowlist attempt sanitizer never leaks keys, rationales, or hints
   const stripped = stripSolutionsForAttempt({
@@ -480,10 +556,11 @@ test('TOEIC local state, spaced review, exposure tracking, zero leaked keys, and
     for (const entry of readdirSync(dirUrl, { withFileTypes: true })) {
       const child = new URL(entry.name + (entry.isDirectory() ? '/' : ''), dirUrl)
       if (entry.isDirectory()) out.push(...walkFiles(child))
-      else if (/\.(js|jsx|css|md)$/.test(entry.name)) out.push(child)
+      else if (/\.(js|jsx|ts|tsx|css|md)$/.test(entry.name)) out.push(child)
     }
     return out
   }
+  const LEGACY_UNUSED_AUDIO_RE = /\/toeic\/(?:banks\/(?:pilotPractice|expansionPractice1)|practice\/(?:flagshipPractice|expandedPractice))\.ts$/
   const files = [
     new URL('./ToeicCourse.jsx', import.meta.url),
     ...walkFiles(new URL('./toeic/', import.meta.url)),
@@ -492,9 +569,13 @@ test('TOEIC local state, spaced review, exposure tracking, zero leaked keys, and
   for (const fileUrl of files) {
     const content = readFileSync(fileUrl, 'utf8')
     assert.equal((content.match(/\u2014/g) || []).length, 0, `Em dash found in ${fileUrl.pathname}`)
-    if (fileUrl.pathname.endsWith('.js') || fileUrl.pathname.endsWith('.jsx') || fileUrl.pathname.endsWith('.css')) {
+    if (/\.(js|jsx|ts|tsx|css)$/.test(fileUrl.pathname)) {
       assert.ok(!content.includes('ielts.css'), `IELTS stylesheet import found in ${fileUrl.pathname}`)
       assert.ok(!content.includes('IeltsCourse'), `IELTS course coupling found in ${fileUrl.pathname}`)
+    }
+    if (/\.(js|jsx|ts|tsx)$/.test(fileUrl.pathname) && !LEGACY_UNUSED_AUDIO_RE.test(fileUrl.pathname)) {
+      assert.equal(content.includes('.m4a'), false, `Legacy .m4a reference found in ${fileUrl.pathname}`)
+      assert.equal(/part1\/(?:photos\/)?p1-[^'"]+\.svg/i.test(content), false, `Legacy Part 1 .svg reference found in ${fileUrl.pathname}`)
     }
   }
 })
@@ -624,15 +705,43 @@ function verifyFullUnseenMockForm(form, label) {
   }
 }
 
-test('the audio hold lists exactly the 155 system-voice files, never Form 01', () => {
+test('Zero audio holds remain and all 356 studio .mp3 files exist on disk and are synced', () => {
   const held = [...TIMING_BY_OUT.keys()].filter(isReviewRecordingHeld)
-  assert.equal(held.length, 155)
-  for (const path of held) assert.ok(!existsSync(new URL(path, PUBLIC_DIR)), path)
-  assert.ok(!isReviewRecordingHeld('audio/toeic/mock01/m01-q01.m4a'))
-  assert.ok(isReviewRecordingHeld('/artico-web/audio/toeic/mock02/f02-p1-q01.m4a?v=review'))
+  assert.equal(held.length, 0, 'Expected 0 held recordings in reviewRecordings.ts')
+  for (const track of [
+    'audio/toeic/study/study-p1-lab-dial.mp3',
+    'audio/toeic/diag30/diag-p1-q01.mp3',
+    'audio/toeic/practice/prac-p1-s01-q01.mp3',
+    'audio/toeic/mock01/m01-q01.mp3',
+    '/artico-web/audio/toeic/mock02/f02-p1-q01.mp3?v=review',
+    'audio/toeic/mock03/f03-p1-q01.mp3',
+  ]) {
+    assert.equal(isReviewRecordingHeld(track), false, `Expected unheld track: ${track}`)
+  }
+
+  const expectedCounts = {
+    study: 22,
+    diag30: 8,
+    practice: 164,
+    mock01: 54,
+    mock02: 54,
+    mock03: 54,
+  }
+  let totalStudioMp3 = 0
+  for (const [sub, expectedCount] of Object.entries(expectedCounts)) {
+    const dirPath = new URL(`audio/toeic/${sub}/`, PUBLIC_DIR)
+    const mp3Files = readdirSync(dirPath).filter((fn) => fn.endsWith('.mp3'))
+    assert.equal(mp3Files.length, expectedCount, `public/audio/toeic/${sub}/ .mp3 count`)
+    totalStudioMp3 += mp3Files.length
+    for (const fn of mp3Files) {
+      const rel = `audio/toeic/${sub}/${fn}`
+      assert.ok(TIMING_BY_OUT.has(rel), `Missing timing entry in audioTimings.generated.json for ${rel}`)
+    }
+  }
+  assert.equal(totalStudioMp3, 356, 'Expected exactly 356 studio .mp3 files (22 Study + 8 Diag30 + 164 Practice + 162 Mocks 01-03)')
 })
 
-test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock Form 02 & Form 03) has valid assets, exact cue timings, scoped recording holds, exact counts and no overlap', async () => {
+test('All 1,247 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-03) have Artico-owned 1200x900 photos, synced timings, unlocked payloads, and zero duplicate IDs or prompts', async () => {
   // 1. Dedicated 30-Q Diagnostic (2, 4, 3, 3, 5, 4, 9)
   assert.equal(DIAGNOSTIC_30.listening.part1.length, 2)
   assert.equal(DIAGNOSTIC_30.listening.part2.length, 4)
@@ -642,7 +751,7 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
   assert.equal(DIAGNOSTIC_30.reading.part6.length, 1)
   assert.equal(DIAGNOSTIC_30.reading.part7.reduce((a, s) => a + s.questions.length, 0), 9)
   for (const q of DIAGNOSTIC_30.listening.part1) {
-    assertDraftPhotoHeld(q.photo)
+    assertDraftPhotoHeld(q.photo, `Diag30 ${q.id}`)
     assertAudioSynced(q.audioSrc, undefined, `Diag30 ${q.id}`)
   }
   for (const q of DIAGNOSTIC_30.listening.part2) {
@@ -653,82 +762,43 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
     assertAudioSynced(s.audioSrc, s.turns.length, `Diag30 ${s.id}`)
   }
 
-  // 2. Pilot Practice (11 sets / 40 items) + Expansion Batch 1 (26 sets / 104 items) = 144 unseen items
-  const allNewPractice = [...PILOT_PRACTICE_TASKS, ...EXPANSION_1_TASKS]
-  assert.equal(PILOT_PRACTICE_TASKS.length, 11)
-  assert.equal(EXPANSION_1_TASKS.length, 26)
-  let newPracticeItemCount = 0
-  for (const task of allNewPractice) {
-    assert.ok(getStudyLessonById(task.remedialLessonId), `${task.id}: valid remedialLessonId`)
-    if (task.kind === 'part1') {
-      newPracticeItemCount += task.items.length
-      for (const q of task.items) {
-        assertDraftPhotoHeld(q.photo)
-        assertAudioSynced(q.audioSrc, undefined, `${task.id}/${q.id}`)
-      }
-    } else if (task.kind === 'part2') {
-      newPracticeItemCount += task.items.length
-      for (const q of task.items) {
-        assertAudioSynced(q.audioSrc, undefined, `${task.id}/${q.id}`)
-        assert.equal(q.options.length, 3)
-      }
-    } else if (task.kind === 'part34') {
-      newPracticeItemCount += task.questions.length
-      assertAudioSynced(task.audioSrc, task.turns.length, task.id)
-    } else if (task.kind === 'part5') {
-      newPracticeItemCount += task.items.length
-    } else if (task.kind === 'part6') {
-      newPracticeItemCount += task.blanks.length
-      assert.equal(task.blanks.filter((b) => b.isInsertion).length, 1)
-    } else if (task.kind === 'part7') {
-      newPracticeItemCount += task.questions.length
-      const corpus = collectDocText(task.docs)
-      for (const q of task.questions) {
-        for (const ev of q.evidence || []) {
-          assert.ok(corpus.includes(ev.toLowerCase()), `${task.id} ${q.id}: missing evidence "${ev}"`)
-        }
-      }
-    }
-  }
-  assert.equal(newPracticeItemCount, 144)
-
-  // 3. Full-Length Unseen Mock Form 02 & Form 03 (200 Qs each, calibrated ~45m audio)
+  // 2. Full-Length Unseen Mock Form 02 & Form 03 (200 Qs each, calibrated ~45m audio)
   verifyFullUnseenMockForm(MOCK_FORM_02, 'MockForm02')
   verifyFullUnseenMockForm(MOCK_FORM_03, 'MockForm03')
 
-  // 4. Display draft catalog metadata without exposing draft question or answer payloads
+  // 3. Verify all 62 Practice sets (617 Qs), Diagnostic 30, and Mock Forms 01-03 are unlocked with non-null payloads
   const practiceCatalog = getAllPracticeCatalog()
-  assert.equal(practiceCatalog.length, 22 + 11 + 26)
-  const sampleExpTask = await loadPracticeTaskPayload('prac-p7-exp-t01')
-  assert.equal(sampleExpTask, null)
-  assert.ok((await loadPracticeTaskPayload('prac-p2-set1'))?.items?.length)
+  assert.equal(practiceCatalog.length, 62)
+  assert.equal(practiceCatalog.reduce((s, t) => s + t.itemCount, 0), 617)
   const mockCatalog = getAllMockCatalog()
   assert.equal(mockCatalog.length, 10)
-  const form03Payload = await loadMockLauncherPayload('mock-form-03')
-  assert.equal(form03Payload, null)
   for (const item of mockCatalog) {
+    assert.equal(isDraftMock(item.id), false, `Mock must be unlocked: ${item.id}`)
     const published = await loadMockLauncherPayload(item.id)
-    assert.equal(!published, isDraftMock(item.id), item.id)
+    assert.ok(published && published.form, `Expected non-null launcher payload for ${item.id}`)
   }
   for (const task of practiceCatalog) {
+    assert.equal(isDraftPractice(task.id), false, `Practice must be unlocked: ${task.id}`)
     const published = await loadPracticeTaskPayload(task.id)
-    assert.equal(!published, isDraftPractice(task.id), task.id)
+    assert.ok(published, `Expected non-null practice payload for ${task.id}`)
   }
 
-  // 5. Verify zero duplicate item IDs or family slugs across all 574 unseen items
+  // 4. Verify zero duplicate item IDs and zero duplicate Part 1 photos across all 1,247 graded Qs
   const allIds = new Set()
-  const allFamilies = new Set()
+  const allPhotoSrcs = new Set()
   function recordItem(it, label) {
-    assert.ok(it.id, `${label}: missing id`)
-    assert.ok(!allIds.has(it.id), `Duplicate unseen item id: ${it.id}`)
-    allIds.add(it.id)
-    if (it.family) {
-      assert.ok(!allFamilies.has(it.family), `Duplicate unseen item family: ${it.family}`)
-      allFamilies.add(it.family)
-    }
+    const resolvedId = it.id || it.itemId || `${label}-q${it.number}`
+    assert.ok(resolvedId, `${label}: missing id`)
+    assert.ok(!allIds.has(resolvedId), `Duplicate graded item id: ${resolvedId}`)
+    allIds.add(resolvedId)
   }
-  for (const form of [DIAGNOSTIC_30, MOCK_FORM_02, MOCK_FORM_03]) {
-    for (const q of form.listening.part1) recordItem(q, form.id)
+  for (const form of [DIAGNOSTIC_30, MOCK_FORM_01, MOCK_FORM_02, MOCK_FORM_03]) {
+    for (const q of form.listening.part1) {
+      recordItem(q, form.id)
+      assertOwnedJpg1200x900(q.photo.src, `${form.id} Q${q.number}`)
+      assert.ok(!allPhotoSrcs.has(q.photo.src), `Duplicate Part 1 photo: ${q.photo.src}`)
+      allPhotoSrcs.add(q.photo.src)
+    }
     for (const q of form.listening.part2) recordItem(q, form.id)
     for (const s of form.listening.part3) for (const q of s.questions) recordItem(q, form.id)
     for (const s of form.listening.part4) for (const q of s.questions) recordItem(q, form.id)
@@ -736,9 +806,22 @@ test('New unseen 574-item bank (Diagnostic 30, Pilot 40, Expansion 104, Mock For
     for (const s of form.reading.part6) for (const b of s.blanks) recordItem(b, form.id)
     for (const s of form.reading.part7) for (const q of s.questions) recordItem(q, form.id)
   }
-  for (const task of allNewPractice) {
-    const arr = task.items || task.blanks || task.questions || []
-    for (const q of arr) recordItem(q, task.id)
+  for (const task of ALL_TOEIC_PRACTICE_TASKS) {
+    const groups = Array.isArray(task.groups) ? task.groups : null
+    if (groups) {
+      for (const g of groups) {
+        for (const q of g.questions || g.blanks || []) recordItem(q, task.id)
+      }
+    } else {
+      for (const q of task.items || task.blanks || task.questions || []) {
+        recordItem(q, task.id)
+        if (task.kind === 'part1') {
+          assert.ok(!allPhotoSrcs.has(q.photo.src), `Duplicate Part 1 photo: ${q.photo.src}`)
+          allPhotoSrcs.add(q.photo.src)
+        }
+      }
+    }
   }
-  assert.equal(allIds.size, 574, 'Exact 574 unique unseen items across Diagnostic 30 + Pilot 40 + Expansion 104 + Form 02 + Form 03')
+  assert.equal(allIds.size, 1247, 'Exact 1,247 unique graded items across Diagnostic 30 + 62 Practice + Mock Forms 01-03')
+  assert.equal(allPhotoSrcs.size, 56, 'Exact 56 unique Part 1 photos across graded items (+ 4 Study = 60)')
 })

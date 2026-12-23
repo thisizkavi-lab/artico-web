@@ -1,0 +1,27 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "sttModel": "gemini-3.5-flash-lite",
+  "sampleRate": 24000,
+  "targetLufs": -16.0,
+  "defaultStyle": "clear, calm, natural professional workplace delivery, steady exam pace around 155 words per minute, pure dry studio recording, verbatim reading with zero filler words",
+  "narratorStyle": "calm, neutral official exam announcer, crisp diction, steady pace, pure dry studio recording, verbatim reading",
+  "voices": {
+    "NARRATOR": { "id": "en-us-tutor-1", "accent": "US", "gender": "M", "city": "East Coast", "role": "Official exam announcer (ear-verified M/US)" },
+    "US-F": { "id": "en-us-assistant-1", "accent": "US", "gender": "F", "city": "Midwest", "role": "US Female 1 (ear-verified F/US)" },
+    "US-F2": { "id": "en-us-podcaster-11", "accent": "US", "gender": "F", "city": "West Coast", "role": "US Female 2 (ear-verified F/US)" },
+    "US-M": { "id": "en-us-tutor-3", "accent": "US", "gender": "M", "city": "Northwest", "role": "US Male 1 (ear-verified M/US)" },
+    "US-M2": { "id": "en-us-advisor-8", "accent": "US", "gender": "M", "city": "Midwest", "role": "US Male 2 (ear-verified M/US)" },
+    "UK-F": { "id": "en-gb-csagent-7", "accent": "UK", "gender": "F", "city": "Winchester", "role": "UK Female 1 (ear-verified BBC RP F/UK)" },
+    "UK-F2": { "id": "en-gb-tutor-13", "accent": "UK", "gender": "F", "city": "Winchester", "role": "UK Female 2 (ear-verified F/UK)" },
+    "UK-M": { "id": "en-gb-assistant-10", "accent": "UK", "gender": "M", "city": "Winchester", "role": "UK Male 1 (ear-verified M/UK)" },
+    "UK-M2": { "id": "en-gb-advisor-8", "accent": "UK", "gender": "M", "city": "Winchester", "role": "UK Male 2 (ear-verified M/UK)" },
+    "CA-F": { "id": "en-ca-assistant-6", "accent": "CA", "gender": "F", "city": "Toronto", "role": "CA Female 1 (ear-verified F/CA)" },
+    "CA-F2": { "id": "en-ca-techagent-8", "accent": "CA", "gender": "F", "city": "Vancouver", "role": "CA Female 2 (ear-verified F/CA)" },
+    "CA-M": { "id": "en-ca-concierge-2", "accent": "CA", "gender": "M", "city": "Toronto", "role": "CA Male 1 (ear-verified M/CA)" },
+    "CA-M2": { "id": "en-ca-podcaster-7", "accent": "CA", "gender": "M", "city": "Vancouver", "role": "CA Male 2 (ear-verified M/CA)" },
+    "AU-F": { "id": "en-au-concierge-6", "accent": "AU", "gender": "F", "city": "Sydney", "role": "AU Female 1 (ear-verified F/AU)" },
+    "AU-F2": { "id": "en-au-tutor-4", "accent": "AU", "gender": "F", "city": "Sydney", "role": "AU Female 2 (ear-verified F/AU)" },
+    "AU-M": { "id": "en-au-advisor-3", "accent": "AU", "gender": "M", "city": "Sydney", "role": "AU Male 1 (ear-verified M/AU)" },
+    "AU-M2": { "id": "en-au-tutor-5", "accent": "AU", "gender": "M", "city": "Sydney", "role": "AU Male 2 (ear-verified M/AU)" }
+  }
+}

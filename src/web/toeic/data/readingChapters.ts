@@ -539,7 +539,7 @@ export const TOEIC_READING_MODULES: readonly ToeicPartModule[] = [
           en: 'The sentence begins with This upgrade and talks about faster boarding. Slot [2] sits directly after automated mobile-ticket scanners (the upgrade) and before the topic shifts to fares.',
           ja: '挿入文は This upgrade（この改良）で始まり搭乗時間の短縮を述べています。自動改札スキャナー導入の直後かつ運賃の話題に変わる直前の [2] だけが自然につながります。',
         },
-        reasonMarksEn: [['This upgrade', 'cue'], ['automated mobile-ticket scanners', 'cue'], ['[2]', 'answer']],
+        reasonMarksEn: [['This upgrade', 'cue'], ['[2]', 'answer'], ['automated mobile-ticket scanners', 'cue']],
         reasonMarksJa: [['This upgrade', 'cue'], ['自動改札スキャナー導入', 'cue'], ['[2]', 'answer']],
       },
       {
@@ -590,7 +590,6 @@ export const TOEIC_READING_MODULES: readonly ToeicPartModule[] = [
           emailBody:
             'Hi Nora, I am submitting registration today for myself and Elena Ruiz. Because our organization holds a partner membership, please apply the $30 total partner credit to our invoice.',
           emailMarks: [
-            ['May 18', 'cue'],
             ['myself and Elena Ruiz', 'cue'],
             ['$30 total partner credit', 'answer'],
           ],

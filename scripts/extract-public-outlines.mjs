@@ -39,8 +39,8 @@ try {
   const ieltsReading = await vite.ssrLoadModule('/src/web/ielts/data/readingCurriculum.js')
   const ieltsWriting = await vite.ssrLoadModule('/src/web/ielts/data/writingCurriculum.js')
   const ieltsSpeaking = await vite.ssrLoadModule('/src/web/ielts/data/speakingCurriculum.js')
-  const toeicNav = await vite.ssrLoadModule('/src/web/toeic/toeicNavigation.js')
-  const toeicStudy = await vite.ssrLoadModule('/src/web/toeic/study/index.js')
+  const toeicNav = await vite.ssrLoadModule('/src/web/toeic/toeicNavigation.ts')
+  const toeicStudy = await vite.ssrLoadModule('/src/web/toeic/study/index.ts')
   const jobs = await vite.ssrLoadModule('/src/web/jobs/curriculum/index.js')
   const pres = await vite.ssrLoadModule('/src/web/presentations/curriculum/index.js')
   const acad = await vite.ssrLoadModule('/src/web/academic/curriculum/index.js')
@@ -50,7 +50,7 @@ try {
   const ohBook = await vite.ssrLoadModule('/src/web/other-half/ohBookData.js')
 
   const firstReading = readingElem.ELEMENTARY_STORIES[0]
-  const firstToeic = toeicStudy.getStudyLessonById('l0-connected-speech') || toeicStudy.getStudyLessons()[0]
+  const firstToeic = toeicStudy.getStudyLessonById('l1-photo-aspect') || toeicStudy.getStudyLessons('listening')[0]
   const firstIelts = ieltsOverview.OVERVIEW_LESSONS[0]
   const firstJob = jobs.JOBS_LESSONS[0]
   const firstPres = pres.PRESENTATION_LESSONS[0]
@@ -146,7 +146,7 @@ try {
       freePreview: {
         kind: 'lesson',
         id: firstIelts?.id || 'overview-1',
-        title: firstIelts?.title || 'Everything about IELTS — Format & Band Scoring',
+        title: firstIelts?.title || 'Everything about IELTS - Format & Band Scoring',
         subtitle: trimText(firstIelts?.subtitle || firstIelts?.summary || 'Understand Academic vs General Training, how the 0–9 band score works, and how to plan your preparation.', 400),
         highlights: toList(firstIelts?.keyPoints || firstIelts?.objectives || [
           'Four sections: Listening (30 min), Reading (60 min), Writing (60 min), Speaking (11–14 min).',
@@ -246,17 +246,17 @@ try {
       jaTitle: 'TOEIC L&R対策',
       summary: 'Complete 7-part TOEIC L&R curriculum, connected-speech & grammar mastery, part drills, and full 200-question timed mock tests.',
       jaSummary: 'Part 1〜7の戦略、リスニング音声変化、速読文法、200問模試でスコアアップを目指します。',
-      freeRoute: `#/application/tests/toeic/study/${firstToeic.id}`,
+      freeRoute: toeicNav.toeicHash('listening', { mode: 'study', lesson: firstToeic.id }),
       freeLessonId: firstToeic.id,
       freePreview: {
         kind: 'lesson',
         id: firstToeic.id,
-        title: firstToeic.title || 'Connected Speech & Listening Foundations',
+        title: firstToeic.title || 'Active Action vs. Stative State & the "is being" Empty-Scene Trap',
         subtitle: trimText(firstToeic.subtitle || firstToeic.summary || firstToeic.goal || '', 400),
-        highlights: toList(firstToeic.keyTakeaways || firstToeic.objectives || firstToeic.rules || [
-          'Recognize natural American/British/Australian linking, weak forms, and flapping in rapid TOEIC audio.',
-          'Preview photograph subjects and actions before the 4 spoken options begin in Part 1.',
-          'Track wh-question words and indirect replies in Part 2 rather than matching repeated words.',
+        highlights: toList(firstToeic.principles || firstToeic.keyTakeaways || firstToeic.objectives || firstToeic.rules || [
+          'Classify every Part 1 photograph within 1 second (1 person, multiple people, or 0 people) before the audio starts.',
+          'Distinguish dynamic putting on / being arranged from static wearing / have been arranged.',
+          'Listen for hypernym workplace nouns such as equipment, produce, merchandise, and vessels.',
         ]).map(x => (typeof x === 'string' ? x : x?.title || x?.point || x?.en || '')).filter(Boolean).slice(0, 8),
       },
       sections: [
@@ -265,12 +265,12 @@ try {
           title: 'Listening · Parts 1–4',
           jaTitle: 'リスニング（Part 1–4）',
           description: 'Photographs, Question-Response, Conversations, and Talks.',
-          items: toeicStudy.getStudyLessons().filter(l => l.id.startsWith('l')).map((l, idx) => ({
+          items: toeicStudy.getStudyLessons('listening').map((l, idx) => ({
             id: l.id,
             number: String(idx + 1).padStart(2, '0'),
             title: l.title,
             description: trimText(l.subtitle || l.summary || ''),
-            href: `#/application/tests/toeic/study/${l.id}`,
+            href: toeicNav.toeicHash('listening', { mode: 'study', lesson: l.id }),
             free: l.id === firstToeic.id,
           })),
         },
@@ -280,12 +280,12 @@ try {
           jaTitle: 'リーディング（Part 5–7）・模試',
           description: 'Incomplete sentences, text completion, multi-passage reading, and timed 200-question mocks.',
           items: [
-            ...toeicStudy.getStudyLessons().filter(l => l.id.startsWith('r')).map((l, idx) => ({
+            ...toeicStudy.getStudyLessons('reading').map((l, idx) => ({
               id: l.id,
               number: String(idx + 1).padStart(2, '0'),
               title: l.title,
               description: trimText(l.subtitle || l.summary || ''),
-              href: `#/application/tests/toeic/study/${l.id}`,
+              href: toeicNav.toeicHash('reading', { mode: 'study', lesson: l.id }),
               free: false,
             })),
             {
@@ -293,7 +293,7 @@ try {
               number: 'M',
               title: 'Full-Length Timed TOEIC Mock Tests',
               description: '200-question Listening & Reading simulated exams with score estimates.',
-              href: '#/application/tests/toeic/mock',
+              href: toeicNav.toeicHash('mocks'),
               free: false,
             },
           ],
@@ -506,7 +506,7 @@ try {
       freePreview: {
         kind: 'lesson',
         id: 'introduction',
-        title: firstOh?.title || 'Introduction — What Grammar Never Teaches You',
+        title: firstOh?.title || 'Introduction - What Grammar Never Teaches You',
         subtitle: trimText(firstOh?.subtitle || firstOh?.summary || 'Why two grammatically identical sentences can feel warm in one room and abrupt in another.', 400),
         highlights: [
           'Register, politeness, and indirectness carry half the real meaning of spoken English.',

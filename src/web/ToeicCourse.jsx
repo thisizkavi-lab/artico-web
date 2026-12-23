@@ -60,6 +60,37 @@ function DraftNotice({ language, onBackHref }) {
   )
 }
 
+function LockedNotice({ language, onBackHref }) {
+  const ja = language === 'ja'
+  return (
+    <div className="callout late">
+      <h2>{ja ? '会員向けコンテンツです' : 'Included in full access'}</h2>
+      <p>
+        {ja
+          ? 'この演習・模擬試験は公開プレビューの対象外です。無料プレビューでは「TOEIC のすべて」「Part 1 学習レッスン1」「30問診断チェック (Diagnostic 30)」をお試しいただけます。'
+          : 'This lesson, practice set, or mock exam is not included in the public preview. Free preview includes Everything about TOEIC, Part 1 Study Lesson 1, and Diagnostic 30.'}
+      </p>
+      <div className="studyFoot">
+        <a className="action" href={toeicHash('mocks', { form: 'diagnostic-30' })}>
+          <span>{ja ? 'Diagnostic 30 を試す' : 'Try Diagnostic 30'}</span>
+          <ToeicIcon name="arrow-right" />
+        </a>
+        <a className="bare" href={toeicHash('listening', { mode: 'study', lesson: 'l1-photo-aspect' })}>
+          <span>{ja ? 'Part 1 レッスン1' : 'Part 1 Study Lesson 1'}</span>
+        </a>
+        <a className="bare" href={toeicHash('overview')}>
+          <span>{ja ? 'TOEIC のすべて' : 'Everything about TOEIC'}</span>
+        </a>
+        {onBackHref && (
+          <a className="bare" href={onBackHref}>
+            <span>{ja ? '戻る' : 'Back'}</span>
+          </a>
+        )}
+      </div>
+    </div>
+  )
+}
+
 function ToeicHome({ language }) {
   const ja = language === 'ja'
 
@@ -102,6 +133,17 @@ function ToeicHome({ language }) {
         <span>{ja ? 'ガイド付き・本番模試' : 'Guided & simulated'}</span>
         <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
       </a>
+
+      <a
+        className="tc-hub-card tc-hub-row"
+        href={toeicHash('mocks', { form: 'diagnostic-30' })}
+        style={{ marginTop: 18 }}
+      >
+        <ToeicIcon name="timer" className="tc-hub-icon" />
+        <strong>{ja ? '30問診断チェック' : '30-Question Diagnostic'}</strong>
+        <span>{ja ? 'Diagnostic 30 · 全7パート · 約20分' : 'Diagnostic 30 · Parts 1-7 · ~20 min'}</span>
+        <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
+      </a>
     </div>
   )
 }
@@ -122,39 +164,47 @@ function SkillSectionView({
   const targetTaskId = route.task || null
 
   const [loadedTask, setLoadedTask] = useState(() => (targetTaskId ? getPracticeTaskById(targetTaskId) : null))
-  const [loadingTask, setLoadingTask] = useState(false)
+  const [settledTaskId, setSettledTaskId] = useState(() =>
+    targetTaskId && (isDraftPractice(targetTaskId) || getPracticeTaskById(targetTaskId)) ? targetTaskId : null,
+  )
 
   useEffect(() => {
     let cancelled = false
     if (!targetTaskId || isDraftPractice(targetTaskId)) {
       setLoadedTask(null)
+      setSettledTaskId(targetTaskId || null)
       return undefined
     }
     const syncFound = getPracticeTaskById(targetTaskId)
     if (syncFound) {
       setLoadedTask(syncFound)
+      setSettledTaskId(targetTaskId)
       return undefined
     }
-    setLoadingTask(true)
     loadPracticeTaskPayload(targetTaskId)
       .then((res) => {
         if (!cancelled) {
           setLoadedTask(res)
-          setLoadingTask(false)
+          setSettledTaskId(targetTaskId)
         }
       })
       .catch(() => {
-        if (!cancelled) setLoadingTask(false)
+        if (!cancelled) {
+          setLoadedTask(null)
+          setSettledTaskId(targetTaskId)
+        }
       })
     return () => {
       cancelled = true
     }
   }, [targetTaskId])
 
+  const loadingTask = Boolean(targetTaskId && !isDraftPractice(targetTaskId) && settledTaskId !== targetTaskId)
+
   // Direct legacy Study Lesson deep link (when ?lesson= is explicitly given)
   if (activeMode === 'study' && route.lesson) {
     const lesson = getStudyLessonById(route.lesson)
-    if (lesson) {
+    if (lesson && lesson.labType) {
       const samePartLessons = getStudyLessons(section, lesson.part)
       const allSecLessons = getStudyLessons(section)
       const idx = allSecLessons.findIndex((item) => item.id === lesson.id)
@@ -174,6 +224,12 @@ function SkillSectionView({
         />
       )
     }
+    return (
+      <LockedNotice
+        language={language}
+        onBackHref={toeicHash(section, { mode: 'study', part: lesson?.part ?? selectedPart })}
+      />
+    )
   }
 
   // Direct Practice Booklet (when ?task= is chosen from inside a Part)
@@ -199,6 +255,7 @@ function SkillSectionView({
         />
       )
     }
+    return <LockedNotice language={language} onBackHref={toeicHash(section, { mode: 'practice', part: selectedPart })} />
   }
 
   // Clean TypeScript Part Shell:
@@ -229,46 +286,57 @@ function MocksHubView({
   const catalog = useMemo(() => getAllMockCatalog(), [])
   const dueCount = useMemo(() => getDueMistakes(state).length, [state])
   const isGuided = route.form === 'guided-walkthrough'
-  const [loadedLauncher, setLoadedLauncher] = useState(() => {
-    if (isGuided) return getMockLauncherById('mock-form-01')
-    return route.form ? getMockLauncherById(route.form) : null
-  })
-  const [loadingForm, setLoadingForm] = useState(false)
+  const targetFormId = isGuided ? 'mock-form-01' : route.form || null
+  const [loadedLauncher, setLoadedLauncher] = useState(() =>
+    targetFormId ? getMockLauncherById(targetFormId) : null,
+  )
+  const [settledFormId, setSettledFormId] = useState(() =>
+    targetFormId && ((!isGuided && isDraftMock(targetFormId)) || getMockLauncherById(targetFormId))
+      ? targetFormId
+      : null,
+  )
 
   useEffect(() => {
     let cancelled = false
-    const targetId = isGuided ? 'mock-form-01' : route.form
-    if (!targetId || (!isGuided && isDraftMock(targetId))) {
+    if (!targetFormId || (!isGuided && isDraftMock(targetFormId))) {
       setLoadedLauncher(null)
+      setSettledFormId(targetFormId || null)
       return undefined
     }
-    const syncFound = getMockLauncherById(targetId)
+    const syncFound = getMockLauncherById(targetFormId)
     if (syncFound) {
       setLoadedLauncher(syncFound)
+      setSettledFormId(targetFormId)
       return undefined
     }
-    setLoadingForm(true)
-    loadMockLauncherPayload(targetId)
+    loadMockLauncherPayload(targetFormId)
       .then((res) => {
         if (!cancelled) {
           setLoadedLauncher(res)
-          setLoadingForm(false)
+          setSettledFormId(targetFormId)
         }
       })
       .catch(() => {
-        if (!cancelled) setLoadingForm(false)
+        if (!cancelled) {
+          setLoadedLauncher(null)
+          setSettledFormId(targetFormId)
+        }
       })
     return () => {
       cancelled = true
     }
-  }, [route.form, isGuided])
+  }, [targetFormId, isGuided])
+
+  const loadingForm = Boolean(
+    targetFormId && (isGuided || !isDraftMock(targetFormId)) && settledFormId !== targetFormId,
+  )
 
   if (isGuided) {
     if (loadingForm) return <p className="mute late">{ja ? '読み込み中...' : 'Loading guided test...'}</p>
     if (loadedLauncher?.form) {
       return <ToeicGuidedWalkthrough form={loadedLauncher.form} language={language} />
     }
-    return <DraftNotice language={language} onBackHref={toeicHash('mocks')} />
+    return <LockedNotice language={language} onBackHref={toeicHash('mocks')} />
   }
 
   if (route.form) {
@@ -308,6 +376,7 @@ function MocksHubView({
         />
       )
     }
+    return <LockedNotice language={language} onBackHref={toeicHash('mocks')} />
   }
 
   const liveMocks = catalog.filter((launcher) => !isDraftMock(launcher.id))
@@ -461,13 +530,25 @@ export default function ToeicCourse({ route }) {
   const updateState = useCallback(
     (updater) => {
       setState((prev) => {
-        const next = updater(prev)
+        const latest = typeof window !== 'undefined' && window.localStorage ? loadToeicState() : prev
+        const next = updater(latest)
         saveToeicState(next)
         return next
       })
     },
     [],
   )
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined
+    const onStorage = (e) => {
+      if (!e.key || e.key === 'artico.toeic.workbook.v1') {
+        setState(loadToeicState())
+      }
+    }
+    window.addEventListener('storage', onStorage)
+    return () => window.removeEventListener('storage', onStorage)
+  }, [])
 
   useEffect(() => {
     if (area === 'listening' || area === 'reading') {
@@ -512,6 +593,26 @@ export default function ToeicCourse({ route }) {
             updateState((prev) =>
               recordItemOutcomes(prev, [
                 { itemId: item.itemId, part: item.part, section: item.section, skill: item.skill, ok: true },
+              ]),
+            )
+          }
+          onRecordReviewOutcome={(item, ok, picked) =>
+            updateState((prev) =>
+              recordItemOutcomes(prev, [
+                {
+                  itemId: item.itemId,
+                  sourceKind: item.sourceKind,
+                  sourceId: item.sourceId,
+                  part: item.part,
+                  section: item.section,
+                  skill: item.skill,
+                  promptPreview: item.promptPreview,
+                  userChoice: picked,
+                  correctKey: item.correctKey,
+                  remedialLessonId: item.remedialLessonId,
+                  snapshot: item.snapshot,
+                  ok,
+                },
               ]),
             )
           }

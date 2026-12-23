@@ -1,0 +1,319 @@
+{
+  "version": "2.0.0",
+  "description": "Critic-audited post-2016 ETS TOEIC L&R pattern, genre, distractor-engine, and Japanese L1 trap matrix enforcing >= 3 escalating Practice exposures (Wave 1 Clean -> Wave 2 Disguised -> Wave 3 Blind Mix) plus cold Mock coverage.",
+  "targets": {
+    "practice": {
+      "1": { "sets": 6, "itemsPerSet": 6, "totalQuestions": 36, "mappingMode": "one-to-one", "wavePlan": { "wave1": [1, 2], "wave2": [3, 4], "wave3": [5, 6] }, "minExposuresPerPattern": 3 },
+      "2": { "sets": 8, "itemsPerSet": 10, "totalQuestions": 80, "mappingMode": "one-to-one", "wavePlan": { "wave1": [1, 2, 3], "wave2": [4, 5, 6], "wave3": [7, 8] }, "minExposuresPerPattern": 3 },
+      "3": { "sets": 8, "groupsPerSet": 3, "totalGroups": 24, "itemsPerSet": 9, "totalQuestions": 72, "mappingMode": "primary-plus-secondary", "wavePlan": { "wave1": [1, 2, 3], "wave2": [4, 5, 6], "wave3": [7, 8] }, "minExposuresPerPattern": 3 },
+      "4": { "sets": 8, "groupsPerSet": 3, "totalGroups": 24, "itemsPerSet": 9, "totalQuestions": 72, "mappingMode": "primary-plus-secondary", "wavePlan": { "wave1": [1, 2, 3], "wave2": [4, 5, 6], "wave3": [7, 8] }, "minExposuresPerPattern": 3 },
+      "5": { "sets": 12, "itemsPerSet": 15, "totalQuestions": 180, "mappingMode": "one-to-one", "wavePlan": { "wave1": [1, 2, 3, 4], "wave2": [5, 6, 7, 8], "wave3": [9, 10, 11, 12] }, "minExposuresPerPattern": 3 },
+      "6": { "sets": 9, "groupsPerSet": 2, "totalGroups": 18, "itemsPerSet": 8, "totalQuestions": 72, "mappingMode": "one-to-one", "wavePlan": { "wave1": [1, 2, 3], "wave2": [4, 5, 6], "wave3": [7, 8, 9] }, "minExposuresPerPattern": 3 },
+      "7": {
+        "sets": 11,
+        "singleSets": 5, "groupsPerSingleSet": 3, "itemsPerSingleSet": 9, "singlePassageItemPattern": [2, 3, 4],
+        "doubleSets": 3, "groupsPerDoubleSet": 2, "itemsPerDoubleSet": 10,
+        "tripleSets": 3, "groupsPerTripleSet": 2, "itemsPerTripleSet": 10,
+        "totalGroups": 27,
+        "totalQuestions": 105,
+        "mappingMode": "primary-plus-secondary",
+        "wavePlan": { "wave1": [1, 2, 6, 9], "wave2": [3, 4, 7, 10], "wave3": [5, 8, 11] },
+        "minExposuresPerPattern": 3
+      }
+    },
+    "psychometricGates": {
+      "accentTargets": { "scope": "listeningSection", "appliesTo": ["practice", "mocks"], "US": 0.25, "UK": 0.25, "CA": 0.25, "AU": 0.25, "tolerance": 0.05 },
+      "lengthBias": { "metric": "meanKeyToDistractorWordRatio", "scope": "mockFormOrPracticePart", "minRatio": 0.88, "maxRatio": 1.15 },
+      "practiceSetKeyBalance": { "fourOptionMaxShare": 0.40, "threeOptionMaxShare": 0.45, "maxConsecutive": 3 }
+    },
+    "mocks": {
+      "v1Forms": 3,
+      "questionsPerForm": 200,
+      "partCounts": { "1": 6, "2": 25, "3": 39, "4": 30, "5": 30, "6": 16, "7": 54 },
+      "minColdMockCoverageAcrossForms": 1,
+      "keyBalance": {
+        "scope": "mockForm",
+        "fourOption": { "min": 0.21, "max": 0.29, "maxConsecutive": 3 },
+        "threeOption": { "min": 0.28, "max": 0.39, "maxConsecutive": 3 },
+        "part1ExactRange": { "min": 1, "max": 2 }
+      },
+      "mockStructureQuotas": {
+        "1": { "onePerson": [2, 3], "group": [1, 2], "zeroPerson": [1, 2] },
+        "2": { "statements": [3, 5], "indirectResponseRate": [0.32, 0.44] },
+        "3": { "groups": 13, "threeSpeakerGroups": [2, 3], "graphicGroups": [2, 3], "intentionGroups": [2, 3] },
+        "4": { "groups": 10, "graphicGroups": [2, 3], "intentionGroups": [2, 3] },
+        "6": { "groups": 4, "sentenceInsertionPerGroup": 1 },
+        "7": { "singlePassages": 10, "singleQuestions": 29, "minChatChains": 1, "minSentenceInsertions": 2, "doublePassages": 2, "doubleQuestions": 10, "triplePassages": 3, "tripleQuestions": 15 }
+      }
+    }
+  },
+  "japaneseL1Traps": [
+    { "id": "l1.katakana-false-friend", "parts": [2, 3, 4, 5, 6, 7], "minPractice": 12, "examples": ["claim", "consent", "handle", "naive", "smart", "resume", "table(v)", "address(v)", "minutes"] },
+    { "id": "l1.acoustic-lr-bv-nonrhotic-flap", "parts": [1, 2, 3, 4], "minPractice": 18, "examples": ["glass/grass", "coffee/copy", "walk/work", "park/pack", "can/can't", "been/being", "US T-flap"] },
+    { "id": "l1.numbers-dates-teenty", "parts": [2, 3, 4, 7], "minPractice": 8, "examples": ["15/50", "13/30", "DD/MM vs MM/DD", "fortnight", "quarter past/to"] },
+    { "id": "l1.uncountable-business-nouns", "parts": [1, 5, 6], "minPractice": 6, "examples": ["equipment", "furniture", "luggage", "information", "merchandise", "feedback", "research", "access"] },
+    { "id": "l1.teiru-state-vs-action", "parts": [1, 5, 6], "minPractice": 9, "examples": ["wearing/putting on", "seated/taking a seat", "arranged/being arranged", "be located"] },
+    { "id": "l1.intransitive-overpassivization", "parts": [5, 6], "minPractice": 4, "examples": ["occur", "happen", "consist of", "take place", "arrive", "remain", "sell well"] },
+    { "id": "l1.polarity-reversal-seminegative", "parts": [2, 3, 4, 5, 7], "minPractice": 12, "examples": ["Haven't you...?", "Would you mind...?", "hardly/scarcely", "few/little", "unless/without"] },
+    { "id": "l1.prep-ditransitive-mismatch", "parts": [5, 6], "minPractice": 8, "examples": ["by/until/within", "explain/suggest + to", "discuss/attend/contact/reach/enter without prep"] }
+  ],
+  "parts": {
+    "1": {
+      "name": "Photographs",
+      "jaName": "写真描写問題",
+      "patterns": [
+        { "id": "p1.1person-active-action", "label": "1-person active hand/tool action vs associated-object trap", "jaLabel": "1人物の具体的動作 vs 連想道具トラップ", "minPractice": 3, "waves": ["clear tool in hand", "idle nearby tool distractor", "subtle secondary action"] },
+        { "id": "p1.1person-attire-holding", "label": "Attire, holding & action-phase state (wearing vs putting on, holding vs picking up)", "jaLabel": "着用・保持・動作段階状態 (wearing vs putting on)", "minPractice": 3, "waves": ["wearing vs putting on", "holding vs picking up or removing", "seated attire + gaze combination"] },
+        { "id": "p1.1person-posture-gaze", "label": "Posture, leaning, kneeling & gaze orientation reversal", "jaLabel": "姿勢・体の向き・視線反転", "minPractice": 3, "waves": ["facing vs facing away", "leaning/kneeling/reaching", "looking at object vs looking at person"] },
+        { "id": "p1.group-shared-action", "label": "Group shared focus vs partial-person distortion (all vs one)", "jaLabel": "複数人の共通動作 vs 全員/一部の歪曲", "minPractice": 3, "waves": ["seated/standing mix", "all vs some quantifier trap", "shared gaze at screen/document"] },
+        { "id": "p1.group-interaction-transfer", "label": "2-person transaction, handing or pointing vs missing-agent trap", "jaLabel": "2人物の受け渡し・指差し vs 不在人物トラップ", "minPractice": 3, "waves": ["handing item across counter", "pointing at display/plan", "two people side-by-side not interacting"] },
+        { "id": "p1.0person-indoor-passive-state", "label": "0-person indoor scene: resultative passive, mounted/stacked/unoccupied state vs being trap", "jaLabel": "無人室内: 状態受動態・設置・空き状態 vs being罠", "minPractice": 3, "waves": ["chairs have been arranged vs are being arranged", "mounted on wall / propped against / draped over", "unoccupied room with subtle open/closed state"] },
+        { "id": "p1.0person-outdoor-spatial", "label": "0-person outdoor/street spatial prepositions & ergative verbs (along, overlooking, spans)", "jaLabel": "無人屋外: 空間前置詞・無生物主語動詞 (along, overlooking, spans)", "minPractice": 3, "waves": ["lined up along walkway", "overlooking water / spanning river", "shaded / extending over / casting shadows"] },
+        { "id": "p1.vehicle-transit-loading", "label": "Vehicles, transit boarding/exiting, cargo loading & street traffic", "jaLabel": "車両・乗降・荷積み・街路の移動シーン", "minPractice": 3, "waves": ["parked/lined up vehicles", "loading/unloading cargo or boarding", "pedestrians/cyclists + background transit detail"] },
+        { "id": "p1.hypernym-umbrella", "label": "Umbrella category nouns (merchandise, produce, equipment, vehicles, refreshments)", "jaLabel": "上位語・まとめ語 (merchandise, equipment, produce)", "minPractice": 3, "waves": ["single clear hypernym", "hypernym paired with passive state", "abstract hypernym (refreshments, footwear, supplies)"] },
+        { "id": "p1.background-minor-key", "label": "900+ minor background detail key while foreground choices fail", "jaLabel": "900+定番: 背景の細かい事実が正解", "minPractice": 3, "waves": ["wall poster/signage behind person", "background railing/lighting fixture", "distant vehicle/building detail in B&W"] }
+      ],
+      "distractorEngines": [
+        { "id": "trap.p1.being-vs-been", "label": "Progressive passive (are being + p.p.) vs resultant state (have been + p.p.) & acoustic been/being trap", "minPractice": 9 },
+        { "id": "trap.p1.action-phase-boundary", "label": "Completed vs in-progress vs about-to mismatch (seated/taking a seat, wearing/putting on)", "minPractice": 9 },
+        { "id": "trap.p1.sound-alike-l1", "label": "Near-homophone & L1 phonetic trap (stairs/stares, coffee/copy, rack/rug, glass/grass, walk/work, park/pack)", "minPractice": 9 },
+        { "id": "trap.p1.associated-object-fabrication", "label": "Plausible associated object or action absent from photo", "minPractice": 12 },
+        { "id": "trap.p1.partial-truth-swap", "label": "Right subject + wrong object/location or quantifier inflation (all vs one)", "minPractice": 12 },
+        { "id": "trap.p1.missing-agent", "label": "Human agent stated on 0-person or solo scene", "minPractice": 6 }
+      ],
+      "bannedRules": [
+        "Zero chromatic hue words in statements or distractors (ETS booklets are printed in grayscale)",
+        "Zero cartoon SVGs",
+        "Every option verified pixel-by-pixel against the rendered photograph in both color and grayscale"
+      ]
+    },
+    "2": {
+      "name": "Question-Response",
+      "jaName": "応答問題",
+      "patterns": [
+        { "id": "p2.wh-who", "label": "Who question (name, role, department, or indirect handoff)", "jaLabel": "Who疑問文 (氏名・役職・部署・担当者案内)", "minPractice": 4 },
+        { "id": "p2.wh-when", "label": "When question (clock/date, event anchor, or Not until)", "jaLabel": "When疑問文 (日時・出来事基準・Not until)", "minPractice": 4 },
+        { "id": "p2.wh-where", "label": "Where question (location, spatial clue, or indirect ask-someone)", "jaLabel": "Where疑問文 (場所・間接確認)", "minPractice": 4 },
+        { "id": "p2.wh-why", "label": "Why / How come / What...for question (reason without because)", "jaLabel": "Why疑問文 (becauseなしの理由・背景説明)", "minPractice": 4 },
+        { "id": "p2.wh-how-method", "label": "How question (method, transport, process, or evaluation)", "jaLabel": "How疑問文 (手段・方法・感想)", "minPractice": 4 },
+        { "id": "p2.wh-how-measure", "label": "How long / How often / How much / How many", "jaLabel": "How long/often/much/many (期間・頻度・数量)", "minPractice": 4 },
+        { "id": "p2.wh-which-what-whose", "label": "Which / What / Whose question (incl. Whose vs Who's acoustic trap)", "jaLabel": "Which/What/Whose疑問文 (Whose/Who's音罠含む)", "minPractice": 5 },
+        { "id": "p2.yesno-implicit", "label": "Yes/No question answered naturally WITHOUT saying yes or no", "jaLabel": "Yes/Noなしの間接肯定・否定応答", "minPractice": 5 },
+        { "id": "p2.negative-polarity", "label": "Negative question (Haven't/Isn't/Didn't) testing English fact polarity", "jaLabel": "否定疑問文 (日本語はい/いいえ逆転トラップ)", "minPractice": 5 },
+        { "id": "p2.tag-question", "label": "Tag question (..., didn't she? / ..., right?) confirmation or correction", "jaLabel": "付加疑問文 (確認・丁寧な訂正)", "minPractice": 4 },
+        { "id": "p2.alternative-ab", "label": "Alternative A-or-B question (hybrid, neither, whichever, rejecting Yes/No)", "jaLabel": "選択疑問文 A or B (折衷・どちらも・Yes/No除外)", "minPractice": 5 },
+        { "id": "p2.embedded-indirect", "label": "Embedded question (Do you know where...? / Could you tell me if...?)", "jaLabel": "間接疑問文 (Do you know where...?)", "minPractice": 4 },
+        { "id": "p2.offer-request", "label": "Offer or Request (incl. Would you mind -ing...? where Not at all = YES)", "jaLabel": "申し出・依頼 (Would you mindの極性罠含む)", "minPractice": 5 },
+        { "id": "p2.suggestion", "label": "Suggestion (Why don't we...? / How about...?) agreement or counter-proposal", "jaLabel": "提案 (Why don't we...? 賛成・代替案)", "minPractice": 4 },
+        { "id": "p2.declarative-statement", "label": "Declarative workplace statement (problem -> fix, news -> follow-up)", "jaLabel": "平叙文 (課題提示・報告への自然なリアクション)", "minPractice": 8 },
+        { "id": "p2.elliptical-casual-opener", "label": "Elliptical spoken question (Got a minute? / Any word on...? / Need a hand?)", "jaLabel": "省略形・口語表現の疑問文 (Got a minute? / Any word on...?)", "minPractice": 3 }
+      ],
+      "responseStrategies": [
+        { "id": "resp.p2.premise-correction", "label": "900+ premise correction rejecting the question's assumption", "jaLabel": "900+定番: 質問の前提を訂正する応答", "minPractice": 6 },
+        { "id": "resp.p2.deferral-uncertainty", "label": "Knowledge gap, pending decision, or not-yet-finalized deferral", "jaLabel": "未確定・確認中・保留の応答", "minPractice": 6 },
+        { "id": "resp.p2.delegate-artifact-redirect", "label": "Redirecting to another person, department, document, or portal", "jaLabel": "他担当者・資料・イントラへの案内", "minPractice": 6 },
+        { "id": "resp.p2.question-with-question", "label": "900+ question answered with a clarifying or deflecting question", "jaLabel": "900+定番: 質問に質問で返す応答", "minPractice": 5 },
+        { "id": "resp.p2.implied-refusal-constraint", "label": "Polite refusal via schedule/resource constraint without saying no", "jaLabel": "Noを使わない制約提示型の丁寧な断り", "minPractice": 5 },
+        { "id": "resp.p2.conditional-qualification", "label": "Conditional answer (Only if..., Depending on..., Provided that...)", "jaLabel": "条件付きの応答 (Only if / Depends on)", "minPractice": 4 }
+      ],
+      "distractorEngines": [
+        { "id": "trap.p2.word-echo", "label": "Exact word or morphological root repeat (print/printer)", "minPractice": 14 },
+        { "id": "trap.p2.semantic-association", "label": "Associative semantic-field drift (flight -> pilot/luggage without answering WH)", "minPractice": 14 },
+        { "id": "trap.p2.polysemy-false-friend", "label": "Polysemy & Japanese false-friend trap (claim, charge, terminal, book, board, plant, bill, minutes)", "minPractice": 12 },
+        { "id": "trap.p2.near-homophone-l1", "label": "Near-homophone, WH-opener & L1 accent trap (auditors/auditorium, Whose/Who's, Where/Were, can/can't, UK/AU non-rhotic)", "minPractice": 14 },
+        { "id": "trap.p2.tense-pronoun-wh-mismatch", "label": "Tense, pronoun, or WH-category mismatch (Who -> location, past -> tomorrow)", "minPractice": 14 },
+        { "id": "trap.p2.yesno-on-wh-or-ab", "label": "Yes/No distractor applied to WH or A-or-B question", "minPractice": 8 }
+      ]
+    },
+    "3": {
+      "name": "Conversations",
+      "jaName": "会話問題",
+      "domains": [
+        "office-operations",
+        "hr-hiring-training",
+        "it-tech-support",
+        "travel-hotel-transit",
+        "retail-customer-service",
+        "events-conferences",
+        "shipping-manufacturing",
+        "finance-billing-purchasing",
+        "facilities-real-estate",
+        "dining-catering",
+        "healthcare-clinic",
+        "marketing-media-design"
+      ],
+      "groupQuotas": {
+        "totalGroups": 24,
+        "domainMinGroups": 2,
+        "threeSpeakerGroups": 6,
+        "graphicGroups": { "minGroups": 6, "exactItemsPerGroup": 1, "subtypes": { "table-exclusion": 2, "map-floorplan": 2, "chart-quantitative": 2 } },
+        "intentionQuoteGroups": { "minGroups": 6, "exactItemsPerGroup": 1 },
+        "mixedAccentGroups": 12,
+        "rapidTurnExchangeGroups": 6
+      },
+      "patterns": [
+        { "id": "p3.main-purpose-topic", "label": "Main reason for conversation or call", "jaLabel": "会話の主旨・目的", "minPractice": 6 },
+        { "id": "p3.speaker-role-location", "label": "Inferred speaker profession, department, or workplace setting", "jaLabel": "話者の職業・部署・場所の推測", "minPractice": 4 },
+        { "id": "p3.detail-cause-paraphrase", "label": "Specific cause, benefit, or detail expressed via high-level paraphrase", "jaLabel": "原因・詳細の高度パラフレーズ", "minPractice": 8 },
+        { "id": "p3.problem-constraint", "label": "Workplace problem, delay, shortage, or policy restriction", "jaLabel": "問題点・制約・トラブルの特定", "minPractice": 6 },
+        { "id": "p3.midtalk-revision", "label": "900+ mid-dialogue revision overriding an earlier date, room, or plan", "jaLabel": "900+定番: 会話途中の予定・条件変更トラップ", "minPractice": 6 },
+        { "id": "p3.speaker-attribution-next", "label": "Next action, offer, or request attributed strictly to the asked speaker", "jaLabel": "話者別の次の行動・依頼の正確な帰属", "minPractice": 7 },
+        { "id": "p3.three-speaker-tracking", "label": "Post-2016 3-speaker conversation tracking distinct voices and assignments", "jaLabel": "3人会話での役割・担当者の追跡", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p3.implied-intention-quote", "label": "Post-2016 speaker intention quote (What does X mean when saying ...?)", "jaLabel": "話者の意図問題 (発言の真意の推測)", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p3.graphic-crossref", "label": "Post-2016 graphic integration (schedule, floorplan, map, invoice, chart)", "jaLabel": "図表連動問題 (音声条件＋図表照合)", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p3.rejected-suggestion-resolution", "label": "Proposal rejected due to constraint; agreed compromise or resolution", "jaLabel": "却下された提案と最終合意・解決策", "minPractice": 5 },
+        { "id": "p3.attribute-what-is-said", "label": "Qualifying attribute or policy stated about a named entity or event", "jaLabel": "特定の対象・制度に関する言及内容", "minPractice": 4 },
+        { "id": "p3.cross-turn-synthesis", "label": "900+ split-cue synthesis across turns & completed-vs-future action tense trap", "jaLabel": "900+定番: 複数ターン統合・完了済vs今後の時制罠", "minPractice": 3 }
+      ]
+    },
+    "4": {
+      "name": "Short Talks",
+      "jaName": "説明文問題",
+      "genres": [
+        { "id": "p4.genre.voicemail", "label": "Telephone message / voicemail", "minGroups": 3 },
+        { "id": "p4.genre.announcement", "label": "Public or workplace announcement", "minGroups": 3 },
+        { "id": "p4.genre.broadcast", "label": "Radio/podcast broadcast, news, traffic or weather", "minGroups": 3 },
+        { "id": "p4.genre.advertisement", "label": "Commercial advertisement or promotion", "minGroups": 3 },
+        { "id": "p4.genre.tour-guide", "label": "Tour guide / museum / facility walkthrough", "minGroups": 3 },
+        { "id": "p4.genre.meeting-excerpt", "label": "Excerpt from a meeting or staff briefing", "minGroups": 3 },
+        { "id": "p4.genre.speech-intro", "label": "Speech, award presentation, or speaker introduction", "minGroups": 3 },
+        { "id": "p4.genre.recorded-instructions", "label": "Recorded instructions, automated menu, or training guide", "minGroups": 3 }
+      ],
+      "groupQuotas": {
+        "totalGroups": 24,
+        "graphicGroups": { "minGroups": 6, "exactItemsPerGroup": 1, "subtypes": { "coupon-table": 2, "schedule-itinerary": 2, "map-chart": 2 } },
+        "intentionQuoteGroups": { "minGroups": 6, "exactItemsPerGroup": 1 },
+        "accentCounts": { "US": 6, "UK": 6, "CA": 6, "AU": 6 }
+      },
+      "patterns": [
+        { "id": "p4.purpose-audience-speaker", "label": "Speaker role, intended audience, or main purpose", "jaLabel": "話し手・聞き手・主旨の特定", "minPractice": 8 },
+        { "id": "p4.detail-paraphrase", "label": "Specific paraphrased detail, feature, or reason", "jaLabel": "詳細・特徴のパラフレーズ", "minPractice": 10 },
+        { "id": "p4.midtalk-revision", "label": "Mid-talk schedule, gate, venue, or price revision", "jaLabel": "トーク途中の変更・訂正トラップ", "minPractice": 6 },
+        { "id": "p4.conditional-exception", "label": "Conditional rule, deadline, or exception (unless, prior to, except)", "jaLabel": "条件・期限・例外ルール", "minPractice": 6 },
+        { "id": "p4.listener-action", "label": "What listeners are asked to do next or how to respond", "jaLabel": "聞き手に求められる次の行動", "minPractice": 7 },
+        { "id": "p4.implied-intention-quote", "label": "Post-2016 speaker intention quote inside monologue", "jaLabel": "話し手の意図問題", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p4.graphic-crossref", "label": "Post-2016 graphic integration (coupon, table, map, chart, itinerary)", "jaLabel": "図表連動問題 (クーポン・表・地図照合)", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p4.problem-apology-compensation", "label": "Disruption, apology, outage, or customer compensation", "jaLabel": "トラブル・謝罪・補償対応の特定", "minPractice": 5 },
+        { "id": "p4.speaker-next-sequence", "label": "What the speaker will do next or what happens next (vs listener-action swap)", "jaLabel": "話し手の次の行動・後続プログラム (聞き手行動との混同罠)", "minPractice": 5 },
+        { "id": "p4.unquoted-inference", "label": "Unquoted implication about speaker, organization, or event", "jaLabel": "引用なしの間接推測 (implied/suggested)", "minPractice": 4 },
+        { "id": "p4.offer-feature-benefit", "label": "Promotional benefit, discount rule, or eligibility detail", "jaLabel": "特典・割引条件・製品特徴の特定", "minPractice": 4 }
+      ]
+    },
+    "5": {
+      "name": "Incomplete Sentences",
+      "jaName": "短文穴埋め問題",
+      "patterns": [
+        { "id": "p5.pos-noun-slot", "label": "Word form: noun slot after determiner/preposition/adjective", "jaLabel": "品詞: 名詞スロット", "minPractice": 3 },
+        { "id": "p5.pos-adj-slot", "label": "Word form: adjective modifying noun or predicate complement", "jaLabel": "品詞: 形容詞スロット", "minPractice": 3 },
+        { "id": "p5.pos-adv-verb", "label": "Word form: adverb modifying verb (including across direct object)", "jaLabel": "品詞: 動詞修飾の副詞", "minPractice": 3 },
+        { "id": "p5.pos-adv-adj-participle", "label": "Word form: degree adverb modifying predicate adjective or participle", "jaLabel": "品詞: 形容詞・分詞を修飾する程度副詞", "minPractice": 3 },
+        { "id": "p5.compound-noun", "label": "Compound business noun modifier (maintenance records, safety rules)", "jaLabel": "複合名詞 (名詞による名詞修飾)", "minPractice": 4 },
+        { "id": "p5.sv-agreement-long", "label": "Long-distance subject-verb agreement across distracting modifiers", "jaLabel": "長距離の主語と動詞の数の一致", "minPractice": 4 },
+        { "id": "p5.active-vs-passive", "label": "Active vs passive voice via transitive object presence test", "jaLabel": "能動態 vs 受動態 (目的語の有無判定)", "minPractice": 4 },
+        { "id": "p5.finite-vs-nonfinite-clause", "label": "Clause structure: missing main finite verb vs non-finite participle/infinitive/gerund trap", "jaLabel": "文構造: 述語動詞 vs 準動詞(分詞・不定詞)の識別", "minPractice": 4 },
+        { "id": "p5.tense-time-clause", "label": "Present tense in future time/condition clauses (until, once, before)", "jaLabel": "時・条件の副詞節における現在形ルール", "minPractice": 4 },
+        { "id": "p5.tense-perfect-aspect", "label": "Present/past/future perfect anchored by since, over the past, by next", "jaLabel": "完了時制のタイムライン判定", "minPractice": 4 },
+        { "id": "p5.modals-perfect-deduction", "label": "Modals of deduction/regret (must/should/could have + p.p.) & semi-modals (scheduled/due/supposed to)", "jaLabel": "助動詞＋完了形・準助動詞表現", "minPractice": 3 },
+        { "id": "p5.participle-adj-ing-ed", "label": "Participial adjective (-ing cause vs -ed receiver/completed state)", "jaLabel": "分詞形容詞 (-ing vs -ed の主客判定)", "minPractice": 4 },
+        { "id": "p5.reduced-relative-clause", "label": "Post-modifying participial / reduced relative clause (nouns)", "jaLabel": "後置修飾の分詞句・関係詞省略", "minPractice": 4 },
+        { "id": "p5.svoc-causative-complement", "label": "SVOC adjective complement (make/keep/find + O + adj vs -ly trap) & causatives (have/get + O + p.p.)", "jaLabel": "第5文型SVOC補語(形容詞vs副詞罠)・使役動詞", "minPractice": 4 },
+        { "id": "p5.prep-vs-conj", "label": "Preposition (despite, because of, during) vs conjunction (although, while)", "jaLabel": "前置詞 vs 接続詞の識別", "minPractice": 6 },
+        { "id": "p5.participle-prep-conj", "label": "Participle-origin prepositions & conjunctions (regarding, pending, following, given/provided that, notwithstanding)", "jaLabel": "分詞由来の前置詞・接続詞 (given/provided/pending等)", "minPractice": 4 },
+        { "id": "p5.conjunctive-adverb", "label": "Conjunctive adverbs (however, therefore, nevertheless, otherwise)", "jaLabel": "接続副詞 (セミコロン・文脈つなぎ)", "minPractice": 5 },
+        { "id": "p5.correlative-paired", "label": "Correlative & paired connectors (both...and, not only...but also, rather than)", "jaLabel": "相関接続詞・ペア表現", "minPractice": 4 },
+        { "id": "p5.pronoun-case-reflexive", "label": "Pronoun case, independent possessive, and emphatic vs reflexive -self", "jaLabel": "代名詞の格・再帰代名詞 (強調用法含む)", "minPractice": 4 },
+        { "id": "p5.demonstrative-those", "label": "Demonstrative pronoun reference (those who, that of)", "jaLabel": "指示代名詞 those / that of", "minPractice": 3 },
+        { "id": "p5.relative-whose-inwhich", "label": "Relative clauses (whose + noun, in which/where, non-restrictive which)", "jaLabel": "関係詞 (whose / 前置詞+which / 継続用法)", "minPractice": 5 },
+        { "id": "p5.noun-clause-what-whether", "label": "Noun clauses (what, whether vs if, whoever/whichever)", "jaLabel": "名詞節 (what / whether / 複合関係詞)", "minPractice": 4 },
+        { "id": "p5.mandative-subjunctive", "label": "Mandative subjunctive (recommend/insist/essential that S + base verb)", "jaLabel": "要求・提案 that節の動詞原形 (仮定法現在)", "minPractice": 3 },
+        { "id": "p5.inverted-conditional", "label": "900+ inverted conditionals (Should you..., Had the team..., Were we...)", "jaLabel": "900+定番: 仮定法倒置 (Should/Had/Were)", "minPractice": 4 },
+        { "id": "p5.negative-inversion-cleft", "label": "900+ negative/restrictive inversion (Not only did..., Rarely have..., Only after... did...) & so/such...that", "jaLabel": "900+定番: 否定・限定語句の倒置とso/such構文", "minPractice": 3 },
+        { "id": "p5.comparative-superlative", "label": "Comparatives, intensifiers (far/even/much), and parallel the more...", "jaLabel": "比較級強調・最上級・比例構文", "minPractice": 4 },
+        { "id": "p5.quantifier-determiner", "label": "Quantifiers & determiners (each/every, several, little/much, another/other)", "jaLabel": "数量表現・限定詞の単複/可算不可算", "minPractice": 4 },
+        { "id": "p5.uncountable-ergative-l1", "label": "Japanese L1 traps: uncountable nouns (equipment/information/merchandise), a/the number of, & anti-passive (occur/consist of)", "jaLabel": "日本語L1罠: 不可算ビジネス名詞・a/the number of・自動詞受動態禁止", "minPractice": 4 },
+        { "id": "p5.transitive-intransitive", "label": "Transitive vs intransitive verb preposition traps (discuss vs comply with)", "jaLabel": "他動詞 vs 自動詞＋前置詞トラップ", "minPractice": 5 },
+        { "id": "p5.gerund-vs-infinitive", "label": "Gerund vs infinitive complements (avoid/dedicated to -ing vs afford to)", "jaLabel": "動名詞 vs 不定詞の目的語・to -ing罠", "minPractice": 4 },
+        { "id": "p5.confusable-adv-adj", "label": "900+ confusable pairs (high/highly, close/closely, late/lately, economic/economical)", "jaLabel": "900+定番: 形態類似語 (high/highly, close/closely等)", "minPractice": 4 },
+        { "id": "p5.false-friends-confusables", "label": "Katakana false friends & business confusables (claim, consent, sensible/sensitive, ensure/insure/assure, explain/suggest + to)", "jaLabel": "カタカナ偽友・紛らわしいビジネス語彙とto必須動詞", "minPractice": 4 },
+        { "id": "p5.focus-polarity-adverbs", "label": "900+ adverb polarity & scope (even/still/yet/anymore, hardly/scarcely, almost vs most, multi-function as, appositive that)", "jaLabel": "900+定番: 副詞の焦点・準否定・almost/most・同格that", "minPractice": 4 },
+        { "id": "p5.deadline-time-preps", "label": "Deadline & duration prepositions (by vs until vs within vs throughout)", "jaLabel": "期限・期間の前置詞 (by/until/within の日本語まで罠)", "minPractice": 5 },
+        { "id": "p5.spatial-abstract-preps", "label": "Workplace abstract prepositions (among, across, prior to, in accordance with)", "jaLabel": "ビジネス抽象前置詞・群前置詞", "minPractice": 4 },
+        { "id": "p5.vocab-business-verb", "label": "High-frequency workplace verbs (implement, expedite, allocate, waive)", "jaLabel": "頻出ビジネス動詞語彙", "minPractice": 6 },
+        { "id": "p5.vocab-business-noun", "label": "High-frequency workplace nouns (reimbursement, compliance, itinerary)", "jaLabel": "頻出ビジネス名詞語彙", "minPractice": 6 },
+        { "id": "p5.vocab-business-adj", "label": "High-frequency workplace adjectives (mandatory, eligible, tentative, adjacent)", "jaLabel": "頻出ビジネス形容詞語彙", "minPractice": 6 },
+        { "id": "p5.vocab-business-adv", "label": "High-frequency lexical -ly adverbs (promptly, substantially, tentatively, exclusively, consecutively, unanimously)", "jaLabel": "頻出ビジネス副詞の語彙選択", "minPractice": 6 },
+        { "id": "p5.phrasal-prepositional-verb", "label": "Workplace phrasal & prepositional verbs (carry out, phase out, adhere to, refrain from, account for, stem from)", "jaLabel": "ビジネス句動詞・群動詞", "minPractice": 4 },
+        { "id": "p5.vocab-collocation", "label": "Fixed workplace collocations (meet a deadline, issue a refund, conduct an audit)", "jaLabel": "ビジネス頻出コロケーション", "minPractice": 5 },
+        { "id": "p5.parallelism-ellipsis", "label": "Parallel structure & reduced adverbial clauses (While reviewing..., Once approved...)", "jaLabel": "並列構造・接続詞＋分詞の省略構文", "minPractice": 4 }
+      ]
+    },
+    "6": {
+      "name": "Text Completion",
+      "jaName": "長文穴埋め問題",
+      "genres": [
+        { "id": "p6.genre.email", "label": "E-mail", "minGroups": 2 },
+        { "id": "p6.genre.memo", "label": "Memo", "minGroups": 2 },
+        { "id": "p6.genre.notice", "label": "Notice", "minGroups": 2 },
+        { "id": "p6.genre.letter", "label": "Letter", "minGroups": 2 },
+        { "id": "p6.genre.article", "label": "Article", "minGroups": 2 },
+        { "id": "p6.genre.advertisement", "label": "Advertisement", "minGroups": 2 },
+        { "id": "p6.genre.webpage-faq", "label": "Web page / FAQ", "minGroups": 2 },
+        { "id": "p6.genre.press-release-newsletter", "label": "Press release / Newsletter", "minGroups": 2 },
+        { "id": "p6.genre.instructions", "label": "Instructions / Policy", "minGroups": 2 }
+      ],
+      "patterns": [
+        { "id": "p6.sentence-insertion", "label": "Post-2016 bidirectional full-sentence insertion", "jaLabel": "前後文脈で解く一文挿入 (各文書に1問厳守)", "exactPerGroup": 1, "minPractice": 18, "positionQuotas": { "opening": 4, "middle": 9, "closing": 5 } },
+        { "id": "p6.cross-sentence-tense", "label": "Verb tense or voice determined by surrounding sentences", "jaLabel": "文脈全体の時制・態の整合性", "minPractice": 11 },
+        { "id": "p6.discourse-cohesion", "label": "Cross-sentence transition & logical connector", "jaLabel": "文間の論理接続・つなぎ語", "minPractice": 11 },
+        { "id": "p6.anaphoric-reference", "label": "Cross-sentence pronoun, demonstrative, or summary-noun cohesion (this/such/these/the former/one)", "jaLabel": "文をまたぐ指示語・代名詞・要約名詞の照応", "minPractice": 7 },
+        { "id": "p6.context-vocabulary", "label": "Workplace vocabulary locked by broader passage context", "jaLabel": "段落文脈で決まる語彙選択", "minPractice": 12 },
+        { "id": "p6.word-form-grammar", "label": "Clause-level word form, preposition, or grammar structure inside passage", "jaLabel": "文書内の品詞・前置詞・文法穴埋め", "minPractice": 9 }
+      ]
+    },
+    "7": {
+      "name": "Reading Comprehension",
+      "jaName": "読解問題",
+      "genres": [
+        { "id": "p7.genre.email", "label": "E-mail", "minDocuments": 2 },
+        { "id": "p7.genre.memo", "label": "Memo", "minDocuments": 2 },
+        { "id": "p7.genre.notice", "label": "Notice / Advisory", "minDocuments": 2 },
+        { "id": "p7.genre.advertisement", "label": "Advertisement", "minDocuments": 2 },
+        { "id": "p7.genre.article", "label": "Article", "minDocuments": 2 },
+        { "id": "p7.genre.webpage", "label": "Web page", "minDocuments": 2 },
+        { "id": "p7.genre.form-invoice", "label": "Online form / Invoice", "minDocuments": 2 },
+        { "id": "p7.genre.schedule-table", "label": "Schedule / Rate table", "minDocuments": 2 },
+        { "id": "p7.genre.review", "label": "Customer review", "minDocuments": 2 },
+        { "id": "p7.genre.text-chain", "label": "Text-message / Instant-chat chain", "minDocuments": 2 },
+        { "id": "p7.genre.letter", "label": "Business letter", "minDocuments": 2 },
+        { "id": "p7.genre.job-posting", "label": "Job posting", "minDocuments": 2 },
+        { "id": "p7.genre.press-release-newsletter", "label": "Press release / Newsletter", "minDocuments": 2 },
+        { "id": "p7.genre.brochure-coupon", "label": "Brochure / Coupon", "minDocuments": 2 },
+        { "id": "p7.genre.order-shipping-confirmation", "label": "Order / Shipping confirmation", "minDocuments": 2 },
+        { "id": "p7.genre.faq-policy-instructions", "label": "FAQ / Policy / Instructions", "minDocuments": 2 }
+      ],
+      "patterns": [
+        { "id": "p7.main-purpose-audience", "label": "Main purpose, topic, or target audience", "jaLabel": "文書の主旨・目的・対象読者", "minPractice": 8 },
+        { "id": "p7.paraphrased-detail", "label": "Specific fact tested via abstract paraphrase", "jaLabel": "詳細情報の言い換え照合", "minPractice": 14 },
+        { "id": "p7.not-except-elimination", "label": "NOT / EXCEPT rapid elimination without overgeneralization", "jaLabel": "NOT/EXCEPT消去問題", "minPractice": 8 },
+        { "id": "p7.inference-implied", "label": "Implied / suggested / indicated inference", "jaLabel": "推測・暗示問題 (implied/suggested)", "minPractice": 9 },
+        { "id": "p7.role-relationship-inference", "label": "Inferred writer/recipient job role, company type, or venue from domain & header clues", "jaLabel": "差出人・宛先の役職・業種・掲載場所の推測", "minPractice": 5 },
+        { "id": "p7.required-action-next", "label": "Required reader/applicant action or conditional instruction", "jaLabel": "読者に求められる次の行動・手続き条件", "minPractice": 6 },
+        { "id": "p7.vocab-in-context", "label": "Polysemous vocabulary synonym in context (run, cover, issue, draw, position, address, observe)", "jaLabel": "文脈同義語問題 (多義語)", "minPractice": 6 },
+        { "id": "p7.sentence-insertion", "label": "Post-2016 [1]-[4] sentence insertion placement", "jaLabel": "[1]-[4] 一文挿入位置問題", "minPractice": 6, "maxPerGroup": 1 },
+        { "id": "p7.chat-writer-intent", "label": "Post-2016 timestamped text-message chain writer intention quote (incl. >=2 multi-participant group chats)", "jaLabel": "チャット文書の書き手意図問題 (3-4人グループ含む)", "minPractice": 4, "maxPerGroup": 1, "minMultiParticipantChats": 2 },
+        { "id": "p7.quantitative-date-math", "label": "900+ pricing, discount, shipping threshold, capacity, or calendar/deadline calculation", "jaLabel": "900+定番: 割引・送料・期日・営業日の数値計算照合", "minPractice": 6 },
+        { "id": "p7.fine-print-metadata", "label": "900+ header metadata, attachment filename, asterisk footnote, or P.S. extraction", "jaLabel": "900+定番: 件名・CC・添付ファイル名・注釈(*)・追伸の見落とし罠", "minPractice": 5 },
+        { "id": "p7.revision-override-conflict", "label": "900+ later document silently overriding earlier schedule, price, stock, or policy", "jaLabel": "900+定番: 後続文書による予定・条件・在庫の上書き修正", "minPractice": 6 },
+        { "id": "p7.crossref-2doc", "label": "Two-document cross-reference across double or triple passages", "jaLabel": "2文書クロスリファレンス照合 (ダブル・トリプル共通)", "minPractice": 10 },
+        { "id": "p7.crossref-3doc", "label": "Post-2016 true 3-document synthesis across all three passages", "jaLabel": "トリプル文書3文書完全統合", "minPractice": 6, "minPerTripleGroup": 1 }
+      ],
+      "distractorEngines": [
+        { "id": "trap.p7.quantifier-inflation", "label": "Scope/quantifier inflation (some -> all, discounted -> free, occasionally -> always)", "minPractice": 12 },
+        { "id": "trap.p7.entity-role-swap", "label": "Fact true of Person/Product/Location B attributed to A", "minPractice": 12 },
+        { "id": "trap.p7.timeframe-shift", "label": "Past/future/expired-date timeframe confusion", "minPractice": 10 },
+        { "id": "trap.p7.lexical-match-wrong-clause", "label": "Exact phrase lifted from text into a falsified causal/logical relationship", "minPractice": 14 },
+        { "id": "trap.p7.unverified-extrapolation", "label": "Plausible real-world assumption unsupported by the text", "minPractice": 10 }
+      ]
+    }
+  }
+}

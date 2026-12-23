@@ -165,8 +165,8 @@ export const TOEIC_LISTENING_MODULES: readonly ToeicPartModule[] = [
               ja: '米国英語に近い明瞭な R に加え、about の母音がわずかに引き締まって聞こえます。',
             },
             noteMarksEn: [
+              ['crisp R', 'cue'],
               ['about', 'answer'],
-              ['clear R', 'cue'],
             ],
             noteMarksJa: [['about', 'answer']],
           },
@@ -555,6 +555,7 @@ export const TOEIC_LISTENING_MODULES: readonly ToeicPartModule[] = [
         ],
         reasonMarksJa: [
           ['Ask Kenji', 'answer'],
+          ['projector', 'cue'],
           ['project', 'trap'],
           ['conference', 'trap'],
         ],

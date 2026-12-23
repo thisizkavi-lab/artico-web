@@ -117,15 +117,25 @@ for (const relDir of ALLOWED_PUBLIC_DIRS) {
   copyTree(path.join(PUBLIC_DIR, relDir), path.join(DIST_DIR, relDir))
 }
 
-// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) & Part 1 Study specimen photos ONLY
+// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) + Diagnostic 30 photos & audio ONLY
 const FREE_TOEIC_FILES = [
   'assets/toeic/office-conversation.svg',
   'assets/toeic/part1/p1-study-01.jpg',
-  'assets/toeic/part1/p1-study-02.svg',
+  'assets/toeic/part1/p1-study-02.jpg',
   'assets/toeic/part1/p1-study-02-hall.jpg',
   'assets/toeic/part1/p1-study-group.jpg',
-  'audio/toeic/study/study-p1-lab-dial.m4a',
-  'audio/toeic/study/study-p1-empty-hall.m4a',
+  'assets/toeic/part1/photos/p1-diag-01.jpg',
+  'assets/toeic/part1/photos/p1-diag-02.jpg',
+  'audio/toeic/study/study-p1-lab-dial.mp3',
+  'audio/toeic/study/study-p1-empty-hall.mp3',
+  'audio/toeic/diag30/diag-p1-q01.mp3',
+  'audio/toeic/diag30/diag-p1-q02.mp3',
+  'audio/toeic/diag30/diag-p2-q03.mp3',
+  'audio/toeic/diag30/diag-p2-q04.mp3',
+  'audio/toeic/diag30/diag-p2-q05.mp3',
+  'audio/toeic/diag30/diag-p2-q06.mp3',
+  'audio/toeic/diag30/diag-p3-01.mp3',
+  'audio/toeic/diag30/diag-p4-01.mp3',
 ]
 for (const rel of FREE_TOEIC_FILES) {
   const src = path.join(PUBLIC_DIR, rel)
@@ -214,7 +224,19 @@ const MUST_EXIST = [
   'audio/artico-course/v1/index/vocab-04.json',
   'assets/toeic/office-conversation.svg',
   'assets/toeic/part1/p1-study-01.jpg',
-  'audio/toeic/study/study-p1-lab-dial.m4a',
+  'assets/toeic/part1/p1-study-02.jpg',
+  'assets/toeic/part1/photos/p1-diag-01.jpg',
+  'assets/toeic/part1/photos/p1-diag-02.jpg',
+  'audio/toeic/study/study-p1-lab-dial.mp3',
+  'audio/toeic/study/study-p1-empty-hall.mp3',
+  'audio/toeic/diag30/diag-p1-q01.mp3',
+  'audio/toeic/diag30/diag-p1-q02.mp3',
+  'audio/toeic/diag30/diag-p2-q03.mp3',
+  'audio/toeic/diag30/diag-p2-q04.mp3',
+  'audio/toeic/diag30/diag-p2-q05.mp3',
+  'audio/toeic/diag30/diag-p2-q06.mp3',
+  'audio/toeic/diag30/diag-p3-01.mp3',
+  'audio/toeic/diag30/diag-p4-01.mp3',
   'assets/reading/stories/lion-and-mouse/p01.png',
   'assets/reading/stories/lion-and-mouse/p10.png',
   'models/rehearsal/hana.glb',
@@ -252,7 +274,11 @@ const MUST_NOT_EXIST = [
   'audio/interviews',
   'typst-assets',
   'audio/toeic/mocks',
+  'audio/toeic/mock01',
+  'audio/toeic/mock02',
+  'audio/toeic/mock03',
   'audio/toeic/practice',
+  'audio/toeic/study/study-p2-deflection.mp3',
   'audio/toeic/study/study-p2-deflection.m4a',
   'audio/artico-course/v1/index/lesson-002.json',
   'audio/artico-course/v1/index/vocab-05.json',
@@ -260,6 +286,11 @@ const MUST_NOT_EXIST = [
   'assets/reading/stories/omusubi-kororin/p02.png',
   'assets/reading/stories/three-little-pigs/p02.png',
   'assets/toeic/part1/p1-study-03.svg',
+  'assets/toeic/part1/p1-study-03.jpg',
+  'assets/toeic/part1/p1-prac-01.jpg',
+  'assets/toeic/part1/p1-mock-01.jpg',
+  'assets/toeic/part1/photos/p1-f02-01.jpg',
+  'assets/toeic/part1/photos/p1-f03-01.jpg',
   'models/studio',
   'models/ielts-studio',
   'little-prince',
@@ -273,10 +304,12 @@ for (const rel of MUST_NOT_EXIST) {
   }
 }
 
-// Verify ZERO paid IELTS simulated test chunks (t04..t25), IELTS SpeakingStudio3D, or TOEIC bank chunks were bundled
+// Verify ZERO paid IELTS simulated test chunks (t04..t25), IELTS SpeakingStudio3D, or paid TOEIC bank chunks were bundled
+// (diagnostic30 is free and explicitly allowed)
 const assetFiles = fs.readdirSync(path.join(DIST_DIR, 'assets'))
 for (const fn of assetFiles) {
-  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|mockForm|diagnosticForm|form0[1-3])/i.test(fn)) {
+  if (/^diagnostic30/i.test(fn)) continue
+  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|pilotPractice|mockForm|diagnosticForm|form0[1-3]|expandedListeningStudy|expandedReadingStudy|flagshipReadingStudy|practice\/part|practice[-_]?part|part[1-7]-[A-Za-z0-9_-]+\.js)/i.test(fn)) {
     throw new Error(`SECURITY LEAK DETECTED: locked exam/bank chunk dist/assets/${fn} was bundled!`)
   }
 }
@@ -285,9 +318,14 @@ for (const fn of assetFiles) {
 const FORBIDDEN_SNIPPETS = [
   'The Economics of Repair', // sim-04 academic reading passage
   'Westside Pottery', // paid IELTS listening transcript
-  'study-p2-deflection.m4a', // paid TOEIC Part 2 study audio
-  'study-p3-harbor-hotel.m4a', // paid TOEIC Part 3 study audio
+  'study-p2-deflection.mp3', // paid TOEIC Part 2 study audio
+  'study-p3-harbor-hotel.mp3', // paid TOEIC Part 3 study audio
   'mock-form-01-q', // paid TOEIC mock item ids
+  'p1-prac-', // paid TOEIC practice photos
+  'p1-f02-', // paid TOEIC mock form 02 photos
+  'p1-f03-', // paid TOEIC mock form 03 photos
+  'audio/toeic/mock02', // paid TOEIC mock form 02 audio
+  'audio/toeic/mock03', // paid TOEIC mock form 03 audio
 ]
 for (const fn of assetFiles) {
   if (!fn.endsWith('.js')) continue

@@ -27,7 +27,7 @@ function j(value) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. IELTS — metadata-only unified bank & empty legacy banks
+// 1. IELTS - metadata-only unified bank & empty legacy banks
 // ---------------------------------------------------------------------------
 {
   const ielts = await import('../src/web/ielts/ref/data/refUnifiedBank.js')
@@ -133,11 +133,11 @@ export const getRefAudioTrack = () => null
 }
 
 // ---------------------------------------------------------------------------
-// 2. TOEIC — Free Part 1 Lesson 1 + metadata-only catalog + 2-clip timings
+// 2. TOEIC - Free Part 1 Lesson 1 + metadata-only catalog + 2-clip timings
 // ---------------------------------------------------------------------------
 {
-  const toeicStudy = await import('../src/web/toeic/study/index.js')
-  const toeicLoader = await import('../src/web/toeic/bankLoader.js')
+  const toeicStudy = await import('../src/web/toeic/study/index.ts')
+  const toeicLoader = await import('../src/web/toeic/bankLoader.ts')
   const FREE_TOEIC_LESSON_ID = 'l1-photo-aspect'
 
   const stripToeicLesson = (l) =>
@@ -175,7 +175,11 @@ export function getStudyLessonById(id) {
 
   const mockCatalog = toeicLoader.getAllMockCatalog().map((m) => ({
     id: m.id,
+    formId: m.formId,
+    parentFormId: m.parentFormId,
     mode: m.mode,
+    badge: m.badge,
+    jaBadge: m.jaBadge,
     title: m.title,
     jaTitle: m.jaTitle,
     summary: m.summary,
@@ -188,12 +192,13 @@ export function getStudyLessonById(id) {
     part: p.part,
     title: p.title,
     jaTitle: p.jaTitle,
+    itemCount: p.itemCount,
     draft: toeicLoader.isDraftPractice(p.id),
   }))
 
   writeStub(
     'toeic-bank-loader.js',
-    `// Auto-generated metadata-only TOEIC bank loader stub (zero practice/mock questions)
+    `// Auto-generated metadata-only TOEIC bank loader stub (zero paid practice/mock questions; Diagnostic 30 free)
 const MOCK_CATALOG = ${j(mockCatalog)}
 const PRACTICE_CATALOG = ${j(practiceCatalog)}
 const DRAFT_MOCK_IDS = new Set(MOCK_CATALOG.filter((m) => m.draft).map((m) => m.id))
@@ -206,7 +211,25 @@ export const getAllPracticeCatalog = (section = null, part = null) =>
   )
 export const isDraftMock = (id) => DRAFT_MOCK_IDS.has(id)
 export const isDraftPractice = (id) => DRAFT_PRAC_IDS.has(id)
-export const loadMockLauncherPayload = async () => null
+export const loadMockLauncherPayload = async (launcherId) => {
+  if (launcherId !== 'diagnostic-30') return null
+  const item = MOCK_CATALOG.find((m) => m.id === 'diagnostic-30')
+  if (!item || item.draft) return null
+  const mod = await import('../src/web/toeic/banks/diagnostic30.ts')
+  return {
+    id: item.id,
+    formId: item.formId || 'diagnostic-30',
+    parentFormId: item.parentFormId || 'diagnostic-30',
+    mode: 'diagnostic',
+    badge: item.badge,
+    jaBadge: item.jaBadge,
+    title: item.title,
+    jaTitle: item.jaTitle,
+    summary: item.summary,
+    jaSummary: item.jaSummary,
+    form: mod.FORM,
+  }
+}
 export const loadPracticeTaskPayload = async () => null
 export const stripSolutionsForAttempt = (x) => x
 `,
@@ -221,13 +244,21 @@ export const getMockLauncherById = () => null
 `,
   )
 
-  // Only timings for the 2 free Part 1 Lesson 1 clips
+  // Only timings for the 2 free Part 1 Lesson 1 clips and the 8 free Diagnostic 30 tracks
   const rawTimings = JSON.parse(
     fs.readFileSync(path.join(REPO_ROOT, 'src/web/toeic/audioTimings.generated.json'), 'utf8'),
   )
   const FREE_TOEIC_AUDIO = new Set([
-    'audio/toeic/study/study-p1-lab-dial.m4a',
-    'audio/toeic/study/study-p1-empty-hall.m4a',
+    'audio/toeic/study/study-p1-lab-dial.mp3',
+    'audio/toeic/study/study-p1-empty-hall.mp3',
+    'audio/toeic/diag30/diag-p1-q01.mp3',
+    'audio/toeic/diag30/diag-p1-q02.mp3',
+    'audio/toeic/diag30/diag-p2-q03.mp3',
+    'audio/toeic/diag30/diag-p2-q04.mp3',
+    'audio/toeic/diag30/diag-p2-q05.mp3',
+    'audio/toeic/diag30/diag-p2-q06.mp3',
+    'audio/toeic/diag30/diag-p3-01.mp3',
+    'audio/toeic/diag30/diag-p4-01.mp3',
   ])
   const filteredTimings = Object.fromEntries(
     Object.entries(rawTimings).filter(([, rec]) => rec && FREE_TOEIC_AUDIO.has(rec.out)),
@@ -236,7 +267,7 @@ export const getMockLauncherById = () => null
 }
 
 // ---------------------------------------------------------------------------
-// 3. Reading — Full Free Story 1 (lion-and-mouse) + metadata-only shelves
+// 3. Reading - Full Free Story 1 (lion-and-mouse) + metadata-only shelves
 // ---------------------------------------------------------------------------
 {
   const elem = await import('../src/web/reading/data/elementaryIndex.js')
@@ -319,7 +350,7 @@ export const ADVANCED_BY_ID = Object.fromEntries(ADVANCED_WORKS.map((w) => [w.id
 }
 
 // ---------------------------------------------------------------------------
-// 4. Jobs & Interviews — Full Lesson 01 + metadata-only Lessons 02..24
+// 4. Jobs & Interviews - Full Lesson 01 + metadata-only Lessons 02..24
 // ---------------------------------------------------------------------------
 {
   const jobs = await import('../src/web/jobs/curriculum/index.js')
@@ -352,7 +383,7 @@ export const getStageLessons = (stageId) => JOBS_LESSONS.filter((l) => l.stageId
 }
 
 // ---------------------------------------------------------------------------
-// 5. Presentations — Full Lesson 01 + metadata-only Lessons 02..20
+// 5. Presentations - Full Lesson 01 + metadata-only Lessons 02..20
 // ---------------------------------------------------------------------------
 {
   const pres = await import('../src/web/presentations/curriculum/index.js')
@@ -386,7 +417,7 @@ export const getModuleLessons = (moduleId) => PRESENTATION_LESSONS.filter((l) =>
 }
 
 // ---------------------------------------------------------------------------
-// 6. Academic & Research Writing — Full Lesson 01 + metadata-only Lessons 02..32
+// 6. Academic & Research Writing - Full Lesson 01 + metadata-only Lessons 02..32
 // ---------------------------------------------------------------------------
 {
   const acad = await import('../src/web/academic/curriculum/index.js')
@@ -428,7 +459,7 @@ export const getPartLessons = (partId) => ACADEMIC_LESSONS.filter((l) => l.partI
 }
 
 // ---------------------------------------------------------------------------
-// 7. Writing Studio — Full Expression Lesson 01 + metadata-only Hubs/Prompts
+// 7. Writing Studio - Full Expression Lesson 01 + metadata-only Hubs/Prompts
 // ---------------------------------------------------------------------------
 {
   const expr = await import('../src/web/writing/expression/expressionData.js')
@@ -516,7 +547,7 @@ export const getPromptsByBatch = () => []
 }
 
 // ---------------------------------------------------------------------------
-// 8. Ideas & Expression — Full Lesson 01 + metadata-only Lessons 02..30
+// 8. Ideas & Expression - Full Lesson 01 + metadata-only Lessons 02..30
 // ---------------------------------------------------------------------------
 {
   const ideas = await import('../src/web/ideas/curriculum/index.js')

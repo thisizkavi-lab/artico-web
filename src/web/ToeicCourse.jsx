@@ -313,8 +313,22 @@ function MocksHubView({
   const liveMocks = catalog.filter((launcher) => !isDraftMock(launcher.id))
   const upcomingMocks = catalog.filter((launcher) => isDraftMock(launcher.id))
 
+  const shortMockLabel = (launcher) => {
+    if (launcher.mode === 'listening') return ja ? 'リスニング模試' : 'Listening Mock'
+    if (launcher.mode === 'reading') return ja ? 'リーディング模試' : 'Reading Mock'
+    if (launcher.mode === 'diagnostic') return ja ? '30問診断チェック' : '30-Q Diagnostic'
+    return ja ? 'フル模試 (200問)' : 'Full Mock (200 Qs)'
+  }
+
+  const shortMockTag = (launcher) => {
+    if (launcher.id.includes('form-03')) return 'Form 03'
+    if (launcher.id.includes('form-02')) return 'Form 02'
+    if (launcher.mode === 'diagnostic') return '30 Qs'
+    return 'Form 01'
+  }
+
   return (
-    <section className="tc-index-page tc-mocks-hub" aria-label="TOEIC Mock Tests">
+    <section className="tc-index-page tcc-mocks-page" aria-label="TOEIC Mock Tests">
       <div className="split">
         <div>
           <h1 className="tc-mocks-h1">{ja ? '模擬試験' : 'Mock tests'}</h1>
@@ -338,35 +352,45 @@ function MocksHubView({
         </a>
       )}
 
-      <div className="tc-part-list tc-mocks-list">
-        <a href={toeicHash('mocks', { form: 'guided-walkthrough' })} className="tc-part-item">
-          <div className="tc-part-copy">
-            <strong>{ja ? 'ガイド付き模試' : 'Guided test'}</strong>
-            <p>
-              {ja
-                ? '全7パートを自分のペースで体験します。音声の一時停止・聞き直し、ヒントと根拠解説付き。'
-                : 'Work through all 7 parts at your own pace with replayable audio, coaching hints and annotated evidence.'}
-            </p>
-          </div>
-          <small className="tc-mock-meta">{ja ? '全7パート · ガイド付き' : 'Full exam · Guided'}</small>
-          <ToeicIcon name="chevron-right" className="tc-part-chev" />
-        </a>
-
-        {liveMocks.map((launcher) => (
-          <a
-            key={launcher.id}
-            href={toeicHash('mocks', { form: launcher.id })}
-            className="tc-part-item"
-          >
-            <div className="tc-part-copy">
-              <strong>{ja ? launcher.jaTitle : launcher.title}</strong>
-              <p>{ja ? launcher.jaSummary : launcher.summary}</p>
-            </div>
-            <small className="tc-mock-meta">{ja ? launcher.jaBadge : launcher.badge}</small>
-            <ToeicIcon name="chevron-right" className="tc-part-chev" />
+      <section className="tcc-card tcc-card-handoff">
+        <div className="tcc-head">
+          <h2 className="tcc-title">{ja ? 'ガイド付き模試' : 'Guided test'}</h2>
+          <p className="tcc-lead">
+            {ja
+              ? '全7パートを自分のペースで体験します。音声の一時停止・聞き直し、ヒントと根拠解説付き。'
+              : 'Work through all 7 parts at your own pace with replayable audio, coaching hints and annotated evidence.'}
+          </p>
+        </div>
+        <div className="tcc-handoff-actions">
+          <a href={toeicHash('mocks', { form: 'guided-walkthrough' })} className="action">
+            <span>{ja ? 'ガイド付き模試を始める' : 'Start guided test'}</span>
+            <ToeicIcon name="arrow-right" />
           </a>
-        ))}
+        </div>
+      </section>
+
+      <div className="tcc-section-bar">
+        <h2>{ja ? '本番形式の模試' : 'Practice & simulated tests'}</h2>
+        <span>{ja ? '全200問 / セクション別100問' : 'Full 200-Q or 100-Q by section'}</span>
       </div>
+
+      <ul className="tcc-test-grid" aria-label={ja ? '模擬試験一覧' : 'Simulated tests'}>
+        {liveMocks.map((launcher) => (
+          <li key={launcher.id}>
+            <a
+              href={toeicHash('mocks', { form: launcher.id })}
+              className="tcc-test-card"
+            >
+              <div className="tcc-test-card-top">
+                <span className="tcc-test-badge">{shortMockTag(launcher)}</span>
+                <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+              </div>
+              <strong>{shortMockLabel(launcher)}</strong>
+              <span>{ja ? launcher.jaBadge : launcher.badge}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
 
       {upcomingMocks.length > 0 && (
         <details className="fold tc-upcoming-mocks">
@@ -378,22 +402,23 @@ function MocksHubView({
             </span>
             <ToeicIcon name="chevron-down" />
           </summary>
-          <div className="tc-part-list">
+          <ul className="tcc-test-grid tcc-upcoming-grid">
             {upcomingMocks.map((launcher) => (
-              <a
-                key={launcher.id}
-                href={toeicHash('mocks', { form: launcher.id })}
-                className="tc-part-item is-upcoming"
-              >
-                <div className="tc-part-copy">
-                  <strong>{ja ? launcher.jaTitle : launcher.title}</strong>
-                  <p>{ja ? launcher.jaSummary : launcher.summary}</p>
-                </div>
-                <small className="tc-mock-meta">{ja ? '準備中' : 'Coming soon'}</small>
-                <ToeicIcon name="chevron-right" className="tc-part-chev" />
-              </a>
+              <li key={launcher.id}>
+                <a
+                  href={toeicHash('mocks', { form: launcher.id })}
+                  className="tcc-test-card is-upcoming"
+                >
+                  <div className="tcc-test-card-top">
+                    <span className="tcc-test-badge">{shortMockTag(launcher)}</span>
+                    <span className="tcc-upcoming-pill">{ja ? '準備中' : 'Soon'}</span>
+                  </div>
+                  <strong>{shortMockLabel(launcher)}</strong>
+                  <span>{ja ? launcher.jaBadge : launcher.badge}</span>
+                </a>
+              </li>
             ))}
-          </div>
+          </ul>
         </details>
       )}
 

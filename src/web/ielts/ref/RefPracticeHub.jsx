@@ -13,15 +13,18 @@ import { REF_ART_SVG } from './refArtSvg.js'
 import { getSkillMeta } from './data/refGuideData.js'
 import {
   getUnifiedListeningSets,
+  getUnifiedMockTests,
   getUnifiedReadingSets,
   getUnifiedSpeakingSets,
   getUnifiedWritingSets,
 } from './data/refUnifiedBank.js'
 import { refSkillHref } from './refRoutes.js'
 import {
+  IconArrowRight,
   IconBookOpen,
   IconCheck,
   IconChevronDown,
+  IconChevronLeft,
   IconChevronRight,
   IconClipboardCheck,
   IconCompass,
@@ -248,12 +251,60 @@ function ExerciseCategoryCard({ icon: IconComp, label, desc, sets, skill, track,
   )
 }
 
-export function RefPracticeHub({ skill, track }) {
+const SKILL_FULL_TEST_META = {
+  listening: { spec: '40 Qs · 30 min', label: 'Listening' },
+  reading: { spec: '40 Qs · 60 min', label: 'Reading' },
+  writing: { spec: '2 tasks · 60 min', label: 'Writing' },
+  speaking: { spec: '3 parts · 11-14 min', label: 'Speaking' },
+}
+
+function buildSkillFullTestHref(skill, testId, track) {
+  const params = new URLSearchParams()
+  params.set('set', testId)
+  params.set('tab', skill)
+  if (track === 'gt') params.set('track', 'gt')
+  return `#/application/tests/ielts/simulation/practice?${params.toString()}`
+}
+
+function SkillFullTestsGrid({ skill, track, limit = null }) {
+  const isGt = track === 'gt'
+  const allTests = useMemo(() => getUnifiedMockTests(isGt), [isGt])
+  const visible = limit ? allTests.slice(0, limit) : allTests
+  const info = SKILL_FULL_TEST_META[skill] || SKILL_FULL_TEST_META.listening
+
+  return (
+    <ul className="iec-test-grid" aria-label={`Full ${info.label} practice tests`}>
+      {visible.map((test) => (
+        <li key={test.id}>
+          <a
+            className="iec-test-card"
+            href={buildSkillFullTestHref(skill, test.id, track)}
+          >
+            <div className="iec-test-card-top">
+              <span className="iec-test-num">{String(test.number).padStart(2, '0')}</span>
+              <IconArrowRight size={16} className="iec-card-arrow" />
+            </div>
+            <strong>Test {test.number}</strong>
+            <span>{info.spec}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+export function RefPracticeHub({ skill, track, initialTab = null }) {
   const isGt = track === 'gt'
   const meta = getSkillMeta(skill, isGt)
-  const [viewMode, setViewMode] = useState(
-    skill === 'reading' ? 'types' : skill === 'listening' ? 'parts' : 'default'
-  )
+  const defaultMode =
+    initialTab === 'tests'
+      ? 'tests'
+      : skill === 'reading'
+        ? 'types'
+        : skill === 'listening'
+          ? 'parts'
+          : 'default'
+  const [viewMode, setViewMode] = useState(defaultMode)
   const [writingTask, setWritingTask] = useState(1)
 
   const allSets = useMemo(() => {
@@ -281,9 +332,18 @@ export function RefPracticeHub({ skill, track }) {
           : IconMic
 
   const { name, unit, parts, imageKey } = meta
+  const testMeta = SKILL_FULL_TEST_META[skill] || SKILL_FULL_TEST_META.listening
 
   return (
     <div className="index-page cdi-practice-hub">
+      <div className="iec-sticky-bar is-about">
+        <a className="iec-back-btn" href={refSkillHref(skill, 'study', { track })}>
+          <IconChevronLeft size={17} />
+          <span>{name}</span>
+        </a>
+        <div className="iec-bar-right" />
+      </div>
+
       <div className={`skill-title ${skill}`}>
         <div>
           <h1>{name} Practice</h1>
@@ -293,62 +353,122 @@ export function RefPracticeHub({ skill, track }) {
 
       <div className="cdi-hub-intro-row">
         <p className="cdi-hub-sub">
-          {skill === 'reading'
-            ? 'Drill one question type at a time in the exact computer-delivered exam layout, or switch to full mini-passages.'
-            : skill === 'listening'
-              ? 'Practice by exam part (Parts 1-4) with authentic question sheets, or filter directly by question format.'
-              : skill === 'writing'
-                ? 'Choose a Task 1 or Task 2 prompt type, write in the exam split-screen editor, and self-assess against IELTS Band Descriptors.'
-                : 'Choose Part 1, 2, or 3, speak facing the 3D examiner, and self-assess your recordings against Band Descriptors.'}
+          {viewMode === 'tests'
+            ? `25 full computer-delivered ${name.toLowerCase()} tests (${testMeta.spec}). Pick any test in mock or training mode.`
+            : skill === 'reading'
+              ? 'Drill one question type at a time in the exact computer-delivered exam layout, or take a full Reading test.'
+              : skill === 'listening'
+                ? 'Practice by exam part (Parts 1-4), filter by question format, or take a full 40-question Listening test.'
+                : skill === 'writing'
+                  ? 'Practice individual Task 1 or Task 2 prompts, or sit a full 60-minute two-task Writing test.'
+                  : 'Practice Part 1, 2, or 3 with the 3D examiner, or sit a full three-part Speaking test.'}
         </p>
 
-        {(skill === 'reading' || skill === 'listening') && (
-          <div className="cdi-hub-toggle" role="tablist" aria-label="Practice organization">
-            {skill === 'reading' ? (
-              <>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={viewMode === 'types'}
-                  onClick={() => setViewMode('types')}
-                >
-                  By question type
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={viewMode === 'parts'}
-                  onClick={() => setViewMode('parts')}
-                >
-                  By {unit.toLowerCase()} (1-3)
-                </button>
-              </>
-            ) : (
-              <>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={viewMode === 'parts'}
-                  onClick={() => setViewMode('parts')}
-                >
-                  By part (1-4)
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={viewMode === 'types'}
-                  onClick={() => setViewMode('types')}
-                >
-                  By question type
-                </button>
-              </>
-            )}
-          </div>
-        )}
+        <div className="cdi-hub-toggle" role="tablist" aria-label="Practice organization">
+          {skill === 'reading' && (
+            <>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'types'}
+                onClick={() => setViewMode('types')}
+              >
+                By question type
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'parts'}
+                onClick={() => setViewMode('parts')}
+              >
+                By {unit.toLowerCase()} (1-3)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'tests'}
+                onClick={() => setViewMode('tests')}
+              >
+                Full tests (25)
+              </button>
+            </>
+          )}
+          {skill === 'listening' && (
+            <>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'parts'}
+                onClick={() => setViewMode('parts')}
+              >
+                By part (1-4)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'types'}
+                onClick={() => setViewMode('types')}
+              >
+                By question type
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'tests'}
+                onClick={() => setViewMode('tests')}
+              >
+                Full tests (25)
+              </button>
+            </>
+          )}
+          {skill === 'writing' && (
+            <>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode !== 'tests'}
+                onClick={() => setViewMode('default')}
+              >
+                By prompt type
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'tests'}
+                onClick={() => setViewMode('tests')}
+              >
+                Full tests (25)
+              </button>
+            </>
+          )}
+          {skill === 'speaking' && (
+            <>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode !== 'tests'}
+                onClick={() => setViewMode('default')}
+              >
+                By part (1-3)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={viewMode === 'tests'}
+                onClick={() => setViewMode('tests')}
+              >
+                Full tests (25)
+              </button>
+            </>
+          )}
+        </div>
       </div>
 
+      {/* FULL INDIVIDUAL-SKILL PRACTICE TESTS (25 compact cards) */}
+      {viewMode === 'tests' && <SkillFullTestsGrid skill={skill} track={track} />}
+
       {/* WRITING: Task 1 | Task 2 British Council-style segmented switcher */}
-      {skill === 'writing' && (
+      {skill === 'writing' && viewMode !== 'tests' && (
         <>
           <div className="cdi-fb-pill-switch is-hub" role="tablist" aria-label="Choose writing task">
             <button
@@ -395,7 +515,7 @@ export function RefPracticeHub({ skill, track }) {
       )}
 
       {/* SPEAKING: Part 1 / Part 2 / Part 3 British Council exercise rows */}
-      {skill === 'speaking' && (
+      {skill === 'speaking' && viewMode !== 'tests' && (
         <div className="cdi-ex-list">
           {SPEAKING_PART_META.map((item, idx) => {
             const matched = allSets.filter((s) => s.part === item.part)
@@ -478,44 +598,61 @@ export function RefPartPracticePicker({ skill, part, track, sets = [] }) {
   const partTitle = partEntry ? partEntry[0] : `${meta.unit} ${part}`
   const partSummary = partEntry ? partEntry[1] : ''
   const showTypeLink = skill === 'listening' || skill === 'reading'
+  const testMeta = SKILL_FULL_TEST_META[skill] || SKILL_FULL_TEST_META.listening
 
   return (
     <section className={`cdi-part-picker ${skill}`} aria-label={`${meta.unit} ${part} practice sets`}>
       <header className="cdi-part-picker-head">
-        <p className="eyebrow">
-          {meta.unit} {part} · {sets.length} {sets.length === 1 ? 'practice set' : 'practice sets'}
+        <h1 className="iec-part-heading">{meta.unit} {part} · {partTitle}</h1>
+        <p className="cdi-part-picker-sub">
+          {sets.length} {sets.length === 1 ? 'practice set' : 'practice sets'}
+          {partSummary ? ` · ${partSummary}` : ''}
         </p>
-        <h1>{partTitle}</h1>
-        {partSummary && <p className="cdi-part-picker-sub">{partSummary}</p>}
       </header>
 
-      <div className="cdi-part-picker-list">
+      <ul className="iec-set-grid">
         {sets.map((s, idx) => {
-          const metaLine =
+          const countMeta =
             skill === 'listening'
-              ? `${s.items?.length || 10} questions · ${s.category}`
+              ? `${s.items?.length || 10} questions`
               : skill === 'reading'
-                ? `${s.items?.length || 13} questions · ${s.category}`
+                ? `${s.items?.length || 13} questions`
                 : skill === 'writing'
-                  ? `${s.category} · ${s.minWords || (part === 2 ? 250 : 150)}+ words · ${s.minutes || (part === 2 ? 40 : 20)} min`
-                  : `${s.category}`
+                  ? `${s.minWords || (part === 2 ? 250 : 150)}+ words · ${s.minutes || (part === 2 ? 40 : 20)} min`
+                  : `Part ${part}`
+          const subLine = s.category || ''
           return (
-            <a
-              key={s.id}
-              className="cdi-ex-set-row is-part-row"
-              href={buildPracticeSetHref(skill, part, s.id, track)}
-            >
-              <span className="cdi-part-set-num">{String(idx + 1).padStart(2, '0')}</span>
-              <div>
+            <li key={s.id}>
+              <a
+                className="iec-set-card"
+                href={buildPracticeSetHref(skill, part, s.id, track)}
+              >
+                <div className="iec-test-card-top">
+                  <span className="iec-set-pill">Set {idx + 1}</span>
+                  <IconArrowRight size={16} className="iec-card-arrow" />
+                </div>
                 <strong>{s.title || s.category}</strong>
-                <span>{metaLine}</span>
-              </div>
-              <span className="cdi-ex-launch">
-                Start <IconChevronRight size={15} />
-              </span>
-            </a>
+                <div className="iec-set-card-meta">
+                  {subLine && <span>{subLine}</span>}
+                  {countMeta && <span>{countMeta}</span>}
+                </div>
+              </a>
+            </li>
           )
         })}
+      </ul>
+
+      <div className="iec-full-tests-block">
+        <div className="iec-section-bar">
+          <h2>Full {meta.name.toLowerCase()} tests</h2>
+          <a className="iec-inline-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })}>
+            All 25 tests <IconArrowRight size={15} />
+          </a>
+        </div>
+        <p className="iec-section-sub">
+          Complete {testMeta.spec} {meta.name.toLowerCase()} papers in mock or training mode.
+        </p>
+        <SkillFullTestsGrid skill={skill} track={track} limit={4} />
       </div>
 
       {showTypeLink && (

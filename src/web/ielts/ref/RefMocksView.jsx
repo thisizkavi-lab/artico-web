@@ -127,40 +127,50 @@ export function RefMocksHub({ track }) {
   const tests = useMemo(() => getUnifiedMockTests(isGt), [isGt])
 
   return (
-    <section className="index-page mocks" aria-label="CD-IELTS Mock Tests">
-      <h1>Mock tests</h1>
-      <p>{isGt ? 'General Training' : 'Academic'} · All four skills</p>
+    <section className="iec-mocks-page" aria-label="CD-IELTS Mock Tests">
+      <header className="iec-mocks-head">
+        <h1>Mock tests</h1>
+        <p>{isGt ? 'General Training' : 'Academic'} · All four skills</p>
+      </header>
 
-      <div className="part-list">
-        <a href={refGuidedHref(track)}>
-          <div>
-            <strong>Guided test</strong>
-            <p>
-              Work through a complete four-skill exam at your own pace with live pauses, hints and
-              annotated evidence.
-            </p>
-          </div>
-          <small>Full exam · Guided</small>
-          <IconChevronRight size={20} />
-        </a>
+      <section className="iec-card iec-card-handoff">
+        <h2>Guided test</h2>
+        <p>
+          Work through a complete four-skill exam at your own pace with live pauses, hints and annotated evidence.
+        </p>
+        <div className="iec-handoff-actions">
+          <a className="iec-btn-primary" href={refGuidedHref(track)}>
+            Start guided test
+            <IconArrowRight size={16} />
+          </a>
+        </div>
+      </section>
 
+      <div className="iec-section-bar">
+        <h2>Simulated tests</h2>
+        <span>{tests.length} full exams · ~2 h 42 min each</span>
+      </div>
+
+      <ul className="iec-test-grid" aria-label="Simulated tests">
         {tests.map((test) => {
           const href =
             test.number === 1
               ? refSimulationHref(track)
               : `#/application/tests/ielts/simulation/practice?set=${test.id}${isGt ? '&track=gt' : ''}`
           return (
-            <a key={test.id} href={href}>
-              <div>
-                <strong>{test.title}</strong>
-                <p>{test.subtitle}</p>
-              </div>
-              <small>{test.durationLabel}</small>
-              <IconChevronRight size={20} />
-            </a>
+            <li key={test.id}>
+              <a className="iec-test-card" href={href}>
+                <div className="iec-test-card-top">
+                  <span className="iec-test-num">{String(test.number).padStart(2, '0')}</span>
+                  <IconArrowRight size={16} className="iec-card-arrow" />
+                </div>
+                <strong>Test {test.number}</strong>
+                <span>All 4 skills</span>
+              </a>
+            </li>
           )
         })}
-      </div>
+      </ul>
     </section>
   )
 }

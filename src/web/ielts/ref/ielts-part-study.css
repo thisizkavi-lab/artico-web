@@ -1,10 +1,19 @@
 .ie2-ref .part-study { min-width: 0; overflow-wrap: anywhere; }
-.ie2-ref .part-study-heading { margin: 16px 0 24px; }
-.ie2-ref .part-study-heading .eyebrow { color: var(--dark); }
-.ie2-ref .part-study-heading h1 { margin: 5px 0 10px; }
-.ie2-ref .part-study-heading > p:last-child { max-width: 77ch; color: var(--muted); font-size: 17px; }
-.ie2-ref .part-worked { border-top: 1px solid var(--line); padding-top: 15px; }
-.ie2-ref .part-worked .part-worked-label { color: var(--dark); margin-bottom: 7px; }
+.ie2-ref .part-study-heading { margin: 8px 0 24px; }
+.ie2-ref .part-study-heading h1 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3vw, 36px);
+  letter-spacing: -0.032em;
+}
+.ie2-ref .part-study-heading > p:last-child { max-width: 74ch; color: var(--muted); font-size: 16.5px; }
+.ie2-ref .part-worked { border-top: 1px solid var(--line); padding-top: 18px; }
+.ie2-ref .part-worked .part-worked-heading {
+  font-size: clamp(19px, 2vw, 22px);
+  font-weight: 720;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
 .ie2-ref .part-worked .lesson-intro { margin-bottom: 16px; }
 .ie2-ref .part-worked .lesson-intro h2 { font-size: clamp(22px, 2.7vw, 30px); }
 
@@ -217,12 +226,11 @@
   border-left: 1px solid var(--line);
   background: transparent;
 }
-.ie2-ref .part-example-reason .eyebrow {
-  margin: 0 0 6px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+.ie2-ref .part-example-reason-label {
+  display: block;
+  margin: 0 0 5px;
+  font-size: 12px;
+  font-weight: 660;
   color: var(--muted);
 }
 .ie2-ref .part-example-reason strong {

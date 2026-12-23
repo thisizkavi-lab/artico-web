@@ -421,35 +421,6 @@ export default function ToeicOverview({ language = 'en' }) {
           </article>
         </div>
       </section>
-
-      <details className="fold tc-ov-sources">
-        <summary>
-          <span>{ja ? '出典・クレジット・最新規約の確認' : 'Sources, credits & current rules'}</span>
-          <ToeicIcon name="chevron-down" />
-        </summary>
-        <div className="credits">
-          <p>
-            {ja
-              ? '本人確認書類・デジタル公式認定証・受験規約などの最新情報は、受験前に必ず IIBC 公式サイトをご確認ください。'
-              : 'Always verify current ID, digital certificate, and sitting rules on iibc-global.org before exam day.'}
-          </p>
-          <p>
-            Question formats follow the{' '}
-            <a href="https://www.iibc-global.org/english/toeic/test/lr/about/format.html" target="_blank" rel="noopener noreferrer">
-              IIBC test format guide
-            </a>{' '}
-            and{' '}
-            <a href="https://www.ets.org/pdfs/toeic/toeic-listening-reading-sample-test.pdf" target="_blank" rel="noopener noreferrer">
-              ETS sample test
-            </a>
-            . All directions, passages, recordings, and questions in Artico are original and contain no official ETS test items. Icons by{' '}
-            <a href="https://lucide.dev/license" target="_blank" rel="noopener noreferrer">
-              Lucide
-            </a>
-            .
-          </p>
-        </div>
-      </details>
     </div>
   )
 }

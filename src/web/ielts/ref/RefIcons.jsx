@@ -33,6 +33,10 @@ export function IconArrowLeft(p) {
   return <Svg {...p}><path d="m12 19-7-7 7-7" /><path d="M19 12H5" /></Svg>
 }
 
+export function IconChevronLeft(p) {
+  return <Svg {...p}><path d="m15 18-6-6 6-6" /></Svg>
+}
+
 export function IconChevronRight(p) {
   return <Svg {...p}><path d="m9 18 6-6-6-6" /></Svg>
 }

@@ -218,7 +218,7 @@ export function ToeicChapterShell({
             className="tcc-practice-sets"
             aria-label={ja ? `Part ${activeModule.part} 実践セット` : `Part ${activeModule.part} practice sets`}
           >
-            <ul className="tcc-set-list">
+            <ul className="tcc-set-grid">
               {partPracticeSets.map((task, idx) => {
                 const record = practiceHistory[task.id]
                 const done = Boolean(record && (record.attempts ?? 0) > 0)
@@ -228,25 +228,72 @@ export function ToeicChapterShell({
                   <li key={task.id}>
                     <a
                       href={toeicHash(section, { mode: 'practice', part: activeModule.part, task: task.id })}
-                      className={`tcc-set-row${done ? ' is-done' : ''}`}
+                      className={`tcc-set-card${done ? ' is-done' : ''}`}
                     >
-                      <span className="tcc-set-pill">{ja ? `セット ${idx + 1}` : `Set ${idx + 1}`}</span>
-                      <span className="tcc-set-copy">
-                        <strong>{topic}</strong>
-                      </span>
-                      {done && record && record.total ? (
-                        <span className="tcc-set-score">
-                          {record.bestCorrect ?? 0}/{record.total}
-                        </span>
-                      ) : qCount ? (
-                        <span className="tcc-set-meta">{ja ? `${qCount}問` : `${qCount} Qs`}</span>
-                      ) : null}
-                      <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+                      <div className="tcc-test-card-top">
+                        <span className="tcc-set-pill">{ja ? `セット ${idx + 1}` : `Set ${idx + 1}`}</span>
+                        <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+                      </div>
+                      <strong>{topic}</strong>
+                      <div className="tcc-set-card-foot">
+                        {done && record && record.total ? (
+                          <span className="tcc-set-score">
+                            {record.bestCorrect ?? 0}/{record.total}
+                          </span>
+                        ) : qCount ? (
+                          <span className="tcc-set-meta">{ja ? `${qCount}問` : `${qCount} questions`}</span>
+                        ) : null}
+                      </div>
                     </a>
                   </li>
                 )
               })}
             </ul>
+
+            <div className="tcc-full-tests-block">
+              <div className="tcc-section-bar">
+                <h2>{ja ? `${sectionMeta.jaTitle} 本番形式テスト` : `Full ${sectionMeta.title.toLowerCase()} tests`}</h2>
+                <a className="tcc-inline-link" href={toeicHash('mocks')}>
+                  <span>{ja ? 'すべての模試' : 'All mock tests'}</span>
+                  <ToeicIcon name="arrow-right" />
+                </a>
+              </div>
+              <ul className="tcc-test-grid" aria-label={ja ? 'セクション別模試' : 'Full section practice tests'}>
+                <li>
+                  <a
+                    href={toeicHash('mocks', { form: section === 'listening' ? 'mock-form-01-listening' : 'mock-form-01-reading' })}
+                    className="tcc-test-card"
+                  >
+                    <div className="tcc-test-card-top">
+                      <span className="tcc-test-badge">Form 01</span>
+                      <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+                    </div>
+                    <strong>{ja ? `${sectionMeta.jaTitle}模試` : `${sectionMeta.title} Test 1`}</strong>
+                    <span>{section === 'listening' ? (ja ? 'Part 1-4 · 100問 · 約45分' : 'Parts 1-4 · 100 Qs · ~45m') : (ja ? 'Part 5-7 · 100問 · 75分' : 'Parts 5-7 · 100 Qs · 75m')}</span>
+                  </a>
+                </li>
+                <li>
+                  <a href={toeicHash('mocks', { form: 'mock-form-01' })} className="tcc-test-card">
+                    <div className="tcc-test-card-top">
+                      <span className="tcc-test-badge">Form 01</span>
+                      <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+                    </div>
+                    <strong>{ja ? 'フル模試 (200問)' : 'Full Mock Test 1'}</strong>
+                    <span>{ja ? '全7パート · 約120分' : '200 Qs · ~120 min'}</span>
+                  </a>
+                </li>
+                <li>
+                  <a href={toeicHash('mocks', { form: 'guided-walkthrough' })} className="tcc-test-card">
+                    <div className="tcc-test-card-top">
+                      <span className="tcc-test-badge">{ja ? 'ガイド' : 'Guided'}</span>
+                      <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
+                    </div>
+                    <strong>{ja ? 'ガイド付き模試' : 'Guided Test'}</strong>
+                    <span>{ja ? 'ヒント・解説付き' : 'Parts 1-7 · Self-paced'}</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
           </section>
         )}
 
@@ -320,6 +367,16 @@ export function ToeicChapterShell({
           )
         })}
       </ul>
+
+      <nav className="tcc-entrance-foot" aria-label={ja ? 'セクション模試' : 'Full practice tests'}>
+        <a
+          className="tcc-inline-link"
+          href={toeicHash('mocks', { form: section === 'listening' ? 'mock-form-01-listening' : 'mock-form-01-reading' })}
+        >
+          <span>{ja ? `${sectionMeta.jaTitle}本番模試 (100問)` : `Full ${sectionMeta.title.toLowerCase()} test`}</span>
+          <ToeicIcon name="arrow-right" />
+        </a>
+      </nav>
     </div>
   )
 }

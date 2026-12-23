@@ -1,14 +1,19 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import ja from './locales/ja'
 import supportNavigation from './locales/supportNavigation'
 import {
   DEFAULT_LANGUAGE,
   DEFAULT_SUPPORT_LANGUAGE,
+  GEO_LANGUAGE_KEY,
   LANGUAGE_KEY,
   SUPPORT_LANGUAGE_KEY,
+  detectGeoLanguage,
   getSupportLanguageOption,
+  hasSavedLanguageChoice,
   isLanguage,
   isSupportLanguage,
+  languageFromBrowserLanguages,
+  readCachedGeoLanguage,
   readLanguage,
   readSupportLanguage,
   supportLanguages,
@@ -31,17 +36,43 @@ function safeStorage() {
   return { getItem: (key) => window.localStorage.getItem(key) }
 }
 
+function detectClientInitialLanguages() {
+  if (typeof window === 'undefined') {
+    return { active: DEFAULT_LANGUAGE, support: DEFAULT_SUPPORT_LANGUAGE }
+  }
+  let timeZone = ''
+  try {
+    timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''
+  } catch {
+    timeZone = ''
+  }
+  const browserLanguages =
+    (Array.isArray(navigator?.languages) && navigator.languages.length
+      ? navigator.languages
+      : navigator?.language
+        ? [navigator.language]
+        : [])
+  const active = detectGeoLanguage({ timeZone, browserLanguages })
+  const support = isSupportLanguage(active)
+    ? active
+    : (languageFromBrowserLanguages(browserLanguages, { supportOnly: true }) ?? DEFAULT_SUPPORT_LANGUAGE)
+  return { active, support }
+}
+
 export function LanguageProvider({ children }) {
+  const initialHints = useMemo(() => detectClientInitialLanguages(), [])
+  const manualChoiceRef = useRef(false)
   const [supportLanguage, setSupportLanguageState] = useState(() =>
-    readSupportLanguage(safeStorage()),
+    readSupportLanguage(safeStorage(), initialHints.support),
   )
   const [activeLanguage, setActiveLanguageState] = useState(() =>
-    readLanguage(safeStorage()),
+    readLanguage(safeStorage(), initialHints.active),
   )
   const [persistent, setPersistent] = useState(true)
 
   const chooseLanguage = useCallback((value) => {
     if (!isLanguage(value)) return
+    manualChoiceRef.current = true
     setActiveLanguageState(value)
     if (isSupportLanguage(value)) {
       setSupportLanguageState(value)
@@ -59,6 +90,7 @@ export function LanguageProvider({ children }) {
 
   const chooseSupportLanguage = useCallback((value) => {
     if (!isSupportLanguage(value)) return
+    manualChoiceRef.current = true
     setSupportLanguageState(value)
     setActiveLanguageState(value)
     try {
@@ -67,6 +99,58 @@ export function LanguageProvider({ children }) {
       setPersistent(true)
     } catch {
       setPersistent(false)
+    }
+  }, [])
+
+  // First-visit Vercel IP geo-detection: resolves exact country (JP -> ja, NP -> ne,
+  // KR -> ko, TW/HK/MO/CN -> zh, others -> browser match or en) when the user has not
+  // manually picked a language yet. Cached in localStorage so subsequent loads are 0ms.
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined
+    if (import.meta.env?.MODE === 'ios') return undefined
+    if (manualChoiceRef.current) return undefined
+    const storage = safeStorage()
+    if (hasSavedLanguageChoice(storage) || readCachedGeoLanguage(storage)) return undefined
+
+    let cancelled = false
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null
+    const timer = window.setTimeout(() => controller?.abort(), 2500)
+
+    fetch('/api/artico/geo', {
+      method: 'GET',
+      credentials: 'same-origin',
+      signal: controller?.signal,
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (cancelled || manualChoiceRef.current || !data) return
+        if (hasSavedLanguageChoice(safeStorage())) return
+        const nextLang = isLanguage(data.language) ? data.language : null
+        const nextSupport = isSupportLanguage(data.supportLanguage)
+          ? data.supportLanguage
+          : isSupportLanguage(nextLang)
+            ? nextLang
+            : null
+        if (!nextLang) return
+        try {
+          window.localStorage.setItem(GEO_LANGUAGE_KEY, nextLang)
+        } catch {
+          /* ignore blocked storage */
+        }
+        setActiveLanguageState(nextLang)
+        if (nextSupport) setSupportLanguageState(nextSupport)
+      })
+      .catch(() => {
+        /* local dev or offline: keep synchronous timezone/browser fallback */
+      })
+      .finally(() => {
+        window.clearTimeout(timer)
+      })
+
+    return () => {
+      cancelled = true
+      window.clearTimeout(timer)
+      controller?.abort()
     }
   }, [])
 
@@ -90,10 +174,10 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = activeLanguage
     const sync = (event) => {
       if (event.key === SUPPORT_LANGUAGE_KEY || event.key === null) {
-        setSupportLanguageState(readSupportLanguage(safeStorage()))
+        setSupportLanguageState(readSupportLanguage(safeStorage(), initialHints.support))
       }
       if (event.key === LANGUAGE_KEY || event.key === null) {
-        const next = readLanguage(safeStorage())
+        const next = readLanguage(safeStorage(), initialHints.active)
         setActiveLanguageState(next)
         if (isSupportLanguage(next)) {
           setSupportLanguageState(next)
@@ -102,7 +186,7 @@ export function LanguageProvider({ children }) {
     }
     window.addEventListener('storage', sync)
     return () => window.removeEventListener('storage', sync)
-  }, [activeLanguage])
+  }, [activeLanguage, initialHints.active, initialHints.support])
 
   // Some older course screens still use the English/Japanese content pair.
   const language = activeLanguage === 'ja' ? 'ja' : 'en'

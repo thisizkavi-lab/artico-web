@@ -1,10 +1,24 @@
-import React, { useEffect, useId, useRef, useState } from 'react'
+import React, { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { getOrientationKey, getSkillMeta, REF_PART_INTROS } from './data/refGuideData.js'
 import { useRefAudioClip } from './RefAudioPlayer.jsx'
-import { IconChevronDown, IconPause, IconVolume2 } from './RefIcons.jsx'
+import {
+  refMocksHubHref,
+  refPartIntroHref,
+  refPartPracticeHref,
+  refSkillHref,
+} from './refRoutes.js'
+import { IconArrowRight, IconChevronDown, IconPause, IconVolume2 } from './RefIcons.jsx'
+import { IeltsFocusTheater } from './IeltsFocusTheater.tsx'
 import './ielts-part-study.css'
 
 const KEY_ORDER = ['rejected', 'cue', 'answer']
+
+const NEXT_SKILL_MAP = {
+  listening: { label: 'Reading', skill: 'reading' },
+  reading: { label: 'Writing', skill: 'writing' },
+  writing: { label: 'Speaking', skill: 'speaking' },
+  speaking: { label: 'Mock tests', skill: 'mock' },
+}
 
 function getMarkLabels(skill) {
   if (skill === 'writing' || skill === 'speaking') {
@@ -70,11 +84,11 @@ function ExampleRecording({ range: [audioId, first, last] }) {
   )
 }
 
-function ExampleCard({ example, skill, showMarks }) {
+function ExampleCard({ example, skill }) {
   const [label, prompt, quote, answer, explanation, audioRange, meta] = example
   const reasonLabel = skill === 'speaking' ? 'Why it works' : skill === 'writing' ? 'Key move' : 'Answer'
   return (
-    <article className="part-example-card" aria-label={label}>
+    <article className="iec-card part-example-card" aria-label={label}>
       <div className="part-example-source">
         <div className="part-example-top">
           <span className="part-example-tag">{label}</span>
@@ -82,11 +96,11 @@ function ExampleCard({ example, skill, showMarks }) {
         </div>
         <p className="part-example-prompt"><PromptLine text={prompt} /></p>
         <blockquote>
-          <AnnotatedQuote text={quote} marks={showMarks ? meta?.marks : null} />
+          <AnnotatedQuote text={quote} marks={meta?.marks} />
         </blockquote>
       </div>
       <div className="part-example-reason">
-        <p className="eyebrow">{reasonLabel}</p>
+        <span className="part-example-reason-label">{reasonLabel}</span>
         <strong>{answer}</strong>
         <p>{explanation}</p>
       </div>
@@ -94,42 +108,98 @@ function ExampleCard({ example, skill, showMarks }) {
   )
 }
 
-function AnnotationToolbar({ kinds, showMarks, onToggle, skill }) {
+function AnnotationLegend({ kinds, skill }) {
   if (!kinds.length) return null
   const labels = getMarkLabels(skill)
   return (
-    <div className="part-marks-bar">
-      <div className={'part-marks-key' + (showMarks ? '' : ' is-muted')} aria-label="Annotation key">
-        {kinds.map((kind) => (
-          <span key={kind} className="part-key-item">
-            <span className={`part-key-swatch ink-${kind}`} aria-hidden="true" />
-            {labels[kind]}
-          </span>
-        ))}
-      </div>
-      <button
-        type="button"
-        className="part-marks-toggle"
-        aria-pressed={showMarks}
-        onClick={onToggle}
-      >
-        <span className="slider-dot" aria-hidden="true" />
-        Annotations
-      </button>
+    <div className="part-marks-key" aria-label="Highlight key">
+      {kinds.map((kind) => (
+        <span key={kind} className="part-key-item">
+          <span className={`part-key-swatch ink-${kind}`} aria-hidden="true" />
+          {labels[kind]}
+        </span>
+      ))}
     </div>
+  )
+}
+
+function PartBriefCard({ lead, examples, usedKinds, skill }) {
+  const tags = examples.map((item) => item[0]).filter(Boolean)
+  return (
+    <section className="iec-card iec-brief-card">
+      <p className="iec-brief-lead">{lead}</p>
+      {tags.length > 0 && (
+        <div className="iec-fact-pills">
+          {tags.map((tag) => (
+            <span key={tag} className="iec-fact-pill">
+              {tag}
+            </span>
+          ))}
+        </div>
+      )}
+      {usedKinds.length > 0 && (
+        <div className="iec-brief-foot">
+          <AnnotationLegend kinds={usedKinds} skill={skill} />
+        </div>
+      )}
+    </section>
+  )
+}
+
+function PartHandoffCard({ skill, meta, part, track, onCloseFocus }) {
+  const nextSkill = NEXT_SKILL_MAP[skill]
+  const nextHref =
+    part < meta.parts.length
+      ? refPartIntroHref(skill, part + 1, track)
+      : nextSkill?.skill === 'mock'
+        ? refMocksHubHref(track)
+        : refSkillHref(nextSkill?.skill || 'reading', 'study', { track })
+  const nextLabel =
+    part < meta.parts.length
+      ? `Next: ${meta.unit} ${part + 1}`
+      : `Next: ${nextSkill?.label || 'Reading'}`
+
+  return (
+    <section className="iec-card iec-card-handoff">
+      <h2>Ready to practice {meta.unit} {part}?</h2>
+      <p>
+        Apply what you studied in timed exam sets for {meta.unit} {part}, or move on to the next section.
+      </p>
+      <div className="iec-handoff-actions">
+        <a
+          className="iec-btn-primary"
+          href={refPartPracticeHref(skill, part, track)}
+          onClick={onCloseFocus}
+        >
+          Practice {meta.unit} {part}
+          <IconArrowRight size={16} />
+        </a>
+        <a
+          className="iec-btn-secondary"
+          href={nextHref}
+          onClick={onCloseFocus}
+        >
+          {nextLabel}
+        </a>
+        {onCloseFocus ? (
+          <button type="button" className="iec-btn-ghost" onClick={onCloseFocus}>
+            Back to scroll
+          </button>
+        ) : (
+          <a className="iec-btn-ghost" href={refSkillHref(skill, 'study', { track })}>
+            All {meta.name.toLowerCase()}
+          </a>
+        )}
+      </div>
+    </section>
   )
 }
 
 function PartExamples({ examples, skill, title, main = false, action }) {
   const labelId = useId()
-  const [showMarks, setShowMarks] = useState(true)
   const formatItems = examples.filter((item) => item[6]?.group !== 'skill')
   const skillItems = examples.filter((item) => item[6]?.group === 'skill')
   const hasListeningSplit = skill === 'listening' && formatItems.length > 0 && skillItems.length > 0
-
-  const usedKinds = KEY_ORDER.filter((kind) =>
-    examples.some((item) => item[6]?.marks?.some(([, k]) => k === kind))
-  )
 
   const sections = hasListeningSplit
     ? [
@@ -141,41 +211,22 @@ function PartExamples({ examples, skill, title, main = false, action }) {
   const sectionTitle = main ? title : skill === 'writing' ? 'Task types' : 'Question formats'
 
   return (
-    <section className={'part-short-examples' + (main ? ' is-main-example' : '')} aria-labelledby={labelId}>
-      <header className="part-examples-head">
-        <div className="part-example-title">
-          <h2 id={labelId}>{sectionTitle}</h2>
-          {action || (
-            <AnnotationToolbar
-              kinds={usedKinds}
-              showMarks={showMarks}
-              onToggle={() => setShowMarks((v) => !v)}
-              skill={skill}
-            />
-          )}
-        </div>
-        {action && usedKinds.length > 0 && (
-          <div className="part-examples-subbar">
-            <AnnotationToolbar
-              kinds={usedKinds}
-              showMarks={showMarks}
-              onToggle={() => setShowMarks((v) => !v)}
-              skill={skill}
-            />
-          </div>
-        )}
+    <section className="iec-example-section" aria-labelledby={labelId}>
+      <header className="iec-group-header">
+        <h2 id={labelId}>{sectionTitle}</h2>
+        {action}
       </header>
-      <div className="part-example-groups">
+      <div className="iec-scroll-stack">
         {sections.map((group) => (
           <div key={group.id} className="part-example-group" aria-label={group.label || undefined}>
             {group.showHeading && (
-              <div className="part-example-group-head">
+              <div className="iec-group-header is-sub">
                 <h3>{group.label}</h3>
               </div>
             )}
-            <div className="part-example-stack">
+            <div className="iec-scroll-stack">
               {group.items.map((example) => (
-                <ExampleCard key={example[0]} example={example} skill={skill} showMarks={showMarks} />
+                <ExampleCard key={example[0]} example={example} skill={skill} />
               ))}
             </div>
           </div>
@@ -197,63 +248,175 @@ function PartSpeakingStudy({ Body, part, track, initiallyOpen, examples }) {
     region.current.focus({ preventScroll: true })
     region.current.scrollIntoView({ block: 'start' })
   }, [open])
-  const action = (
-    <button ref={button} type="button" className="secondary part-open-room"
-      aria-expanded={open} aria-controls={regionId} onClick={() => { focusOnOpen.current = !open; setOpen(!open) }}>
-      {open ? 'Close speaking room' : 'Open speaking room'} <IconChevronDown size={17} />
-    </button>
-  )
+
   return (
     <>
-      <PartExamples examples={examples} skill="speaking" title="Worked example" main action={action} />
-      <section id={regionId} className="part-room" tabIndex={-1} hidden={!open} ref={region}
-        aria-label="Interview room">
-        {open && <>
-          <div className="part-room-intro">
-            <div>
-              <h2>Speaking room</h2>
-              <p>Watch the interview and compare two candidates. To take a turn yourself, switch to Practice.</p>
-            </div>
-            <button type="button" className="text-link" onClick={() => {
-              setOpen(false)
-              button.current?.focus()
-            }}>Return to the example</button>
+      <PartExamples examples={examples} skill="speaking" title="Worked example" main />
+      <section id={regionId} className="iec-card iec-room-card" tabIndex={-1} ref={region} aria-label="Interview room">
+        <div className="iec-room-bar">
+          <div>
+            <h2>Speaking room</h2>
+            <p>Watch the 3D interview and compare two candidates. Switch to Practice to take a turn yourself.</p>
           </div>
-          <div className="part-room-content"><Body part={part} track={track} /></div>
-        </>}
+          <button
+            ref={button}
+            type="button"
+            className="iec-btn-secondary part-open-room"
+            aria-expanded={open}
+            aria-controls={regionId}
+            onClick={() => { focusOnOpen.current = !open; setOpen(!open) }}
+          >
+            {open ? 'Close speaking room' : 'Open speaking room'}
+            <IconChevronDown size={16} />
+          </button>
+        </div>
+        {open && (
+          <div className="part-room-content">
+            <Body part={part} track={track} />
+          </div>
+        )}
       </section>
     </>
   )
 }
 
-export default function RefPartStudy({ skill, part, track, isIntro, Body }) {
+export default function RefPartStudy({
+  skill,
+  part,
+  track,
+  isIntro,
+  Body,
+  focusOpen = false,
+  onCloseFocus,
+}) {
   const isGt = track === 'gt'
   const meta = getSkillMeta(skill, isGt)
   const bank = REF_PART_INTROS[getOrientationKey(skill, isGt)] || REF_PART_INTROS[skill]
   const entry = bank?.[part - 1] || REF_PART_INTROS[skill]?.[part - 1]
-  if (!entry || !meta) return null
 
-  const [lead, examples] = entry
+  const lead = entry?.[0] || ''
+  const examples = entry?.[1] || []
   const isSpeaking = skill === 'speaking'
-  const title = meta.parts[part - 1]?.[0] || `${meta.unit} ${part}`
-  return (
-    <div className={`part-study ${skill}`} data-study-part={skill}>
-      <header className="part-study-heading">
-        <p className="eyebrow">{meta.name} · {meta.unit} {part}</p>
-        <h1>{title}</h1>
-        <p>{lead}</p>
-      </header>
-      {isSpeaking ? (
-        <PartSpeakingStudy key={String(isIntro)} Body={Body} part={part} track={track}
-          initiallyOpen={!isIntro} examples={examples} />
-      ) : (
-        <>
-          <section className="part-worked" aria-label="Worked example">
-            <p className="eyebrow part-worked-label">Worked example</p>
+  const title = meta?.parts[part - 1]?.[0] || `${meta?.unit || 'Part'} ${part}`
+
+  const usedKinds = useMemo(
+    () =>
+      KEY_ORDER.filter((kind) =>
+        examples.some((item) => item[6]?.marks?.some(([, k]) => k === kind))
+      ),
+    [examples]
+  )
+
+  const focusSlides = useMemo(() => {
+    if (!focusOpen || !meta || !entry) return []
+    const slides = [
+      {
+        id: 'brief',
+        content: (
+          <PartBriefCard
+            lead={lead}
+            examples={examples}
+            usedKinds={usedKinds}
+            skill={skill}
+          />
+        ),
+      },
+    ]
+    if (!isSpeaking) {
+      slides.push({
+        id: 'worked-example',
+        content: (
+          <section className="iec-card iec-worked-card" aria-label="Worked example">
+            <div className="iec-card-top">
+              <h2>Worked example</h2>
+            </div>
             <Body part={part} track={track} />
           </section>
-          <PartExamples examples={examples} skill={skill} title="Question formats" />
-        </>
+        ),
+      })
+    }
+    examples.forEach((example, idx) => {
+      slides.push({
+        id: `example-${idx}`,
+        content: <ExampleCard example={example} skill={skill} />,
+      })
+    })
+    if (isSpeaking) {
+      slides.push({
+        id: 'speaking-room',
+        content: (
+          <section className="iec-card iec-worked-card" aria-label="Speaking room">
+            <Body part={part} track={track} />
+          </section>
+        ),
+      })
+    }
+    slides.push({
+      id: 'handoff',
+      content: (
+        <PartHandoffCard
+          skill={skill}
+          meta={meta}
+          part={part}
+          track={track}
+          onCloseFocus={onCloseFocus}
+        />
+      ),
+    })
+    return slides
+  }, [Body, entry, examples, focusOpen, isSpeaking, lead, meta, onCloseFocus, part, skill, track, usedKinds])
+
+  if (!entry || !meta) return null
+
+  return (
+    <div className={`part-study ${skill}`} data-study-part={skill}>
+      <h1 className="iec-part-heading">
+        {meta.unit} {part} · {title}
+      </h1>
+
+      <div className="iec-scroll-stack">
+        <PartBriefCard
+          lead={lead}
+          examples={examples}
+          usedKinds={usedKinds}
+          skill={skill}
+        />
+
+        {isSpeaking ? (
+          <PartSpeakingStudy
+            key={String(isIntro)}
+            Body={Body}
+            part={part}
+            track={track}
+            initiallyOpen={!isIntro}
+            examples={examples}
+          />
+        ) : (
+          <>
+            <section className="iec-card iec-worked-card" aria-label="Worked example">
+              <div className="iec-card-top">
+                <h2>Worked example</h2>
+              </div>
+              <Body part={part} track={track} />
+            </section>
+            <PartExamples examples={examples} skill={skill} title="Question formats" />
+          </>
+        )}
+
+        <PartHandoffCard
+          skill={skill}
+          meta={meta}
+          part={part}
+          track={track}
+        />
+      </div>
+
+      {focusOpen && onCloseFocus && (
+        <IeltsFocusTheater
+          title={`${meta.unit} ${part} · ${title}`}
+          slides={focusSlides}
+          onClose={onCloseFocus}
+        />
       )}
     </div>
   )

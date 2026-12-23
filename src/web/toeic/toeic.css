@@ -2960,14 +2960,10 @@
   border-top: 1px solid var(--ui-rule, var(--line));
 }
 .tc-page .tc-ov-family-item {
-  border: 1px solid var(--ui-rule, var(--line));
-  border-radius: 12px;
-  padding: 14px 16px;
-  background: var(--ui-raised, #f7f9fc);
-}
-.tc-page .tc-ov-family-item.is-primary {
-  background: var(--ui-selected, var(--ice));
-  border-color: color-mix(in srgb, var(--ui-link, var(--blue)) 28%, var(--ui-rule, var(--line)));
+  border: 1px solid color-mix(in srgb, var(--ui-rule, var(--line)) 70%, transparent);
+  border-radius: 14px;
+  padding: 15px 17px;
+  background: color-mix(in srgb, var(--ui-canvas, #f2f4f8) 82%, var(--ui-sheet, #ffffff));
 }
 .tc-page .tc-ov-tag {
   display: inline-block;
@@ -2975,20 +2971,53 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--ui-link, var(--blue));
-  margin-bottom: 4px;
+  color: color-mix(in srgb, var(--ui-muted, #64748b) 72%, transparent);
+  margin-bottom: 6px;
 }
 .tc-page .tc-ov-family-item strong {
   display: block;
   font-size: 14.5px;
   line-height: 1.35;
-  color: var(--ui-copy, var(--ink));
+  color: color-mix(in srgb, var(--ui-copy, var(--ink)) 56%, transparent);
 }
 .tc-page .tc-ov-family-item p {
   margin: 6px 0 0;
   font-size: 13.5px;
   line-height: 1.5;
-  color: var(--ui-muted, var(--dim));
+  color: color-mix(in srgb, var(--ui-muted, var(--dim)) 66%, transparent);
+}
+.tc-page .tc-ov-family-item.is-primary {
+  background: linear-gradient(180deg, #ffffff 0%, #ecfaf3 100%);
+  border: 1.5px solid #28a378;
+  box-shadow: 0 10px 24px -14px rgba(15, 122, 90, 0.34), 0 1px 3px rgba(15, 122, 90, 0.08);
+}
+.tc-page .tc-ov-family-item.is-primary .tc-ov-tag {
+  background: #0f7a5a;
+  color: #ffffff;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.tc-page .tc-ov-family-item.is-primary strong {
+  color: #0d2b22;
+}
+.tc-page .tc-ov-family-item.is-primary p {
+  color: #24463b;
+}
+.aw-app[data-theme="ink"] .tc-page .tc-ov-family-item.is-primary {
+  background: linear-gradient(180deg, #1b342c 0%, #142620 100%);
+  border-color: #38be8e;
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.55);
+}
+.aw-app[data-theme="ink"] .tc-page .tc-ov-family-item.is-primary .tc-ov-tag {
+  background: #2cb584;
+  color: #081c15;
+}
+.aw-app[data-theme="ink"] .tc-page .tc-ov-family-item.is-primary strong {
+  color: #f0fbf6;
+}
+.aw-app[data-theme="ink"] .tc-page .tc-ov-family-item.is-primary p {
+  color: #c6e4d6;
 }
 
 .tc-page .tc-ov-compare {

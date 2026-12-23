@@ -3,6 +3,7 @@ import { useFoundationLanguage } from './useFoundationLanguage'
 import PathArtwork from './PathArtwork'
 import Glyph from './Glyph'
 import OrientationAccentMap, { WORLD_ACCENTS } from './OrientationAccentMap'
+import OrientationPaceCalculator from './OrientationPaceCalculator'
 import { FrictionVisual, LoopMiniArt } from './OrientationArtwork'
 import { triggerIOSHaptic } from './iosCourseHost'
 import { prefersReducedMotion } from './completionFeedback'
@@ -41,6 +42,8 @@ const ORIENTATION_COPY = {
     compareLeftBody: 'Streaks, points, and picking answers off a screen. Feels smooth, fades fast in real conversation.',
     compareRightTitle: 'Productive friction',
     compareRightBody: 'Searching your memory, speaking aloud, hearing yourself, and trying again until the line feels natural.',
+    paceTitle: 'How long fluency actually takes',
+    paceLead: 'Most apps promise fluency in ten minutes a day. Memory research tells a quieter, more honest story: your brain needs daily recall, sleep to lock new phrases in, and time in real conversation. Move the slider to see what your daily time realistically looks like across Social Fluency and Vocabulary.',
     b4Title: 'There is no single English',
     b4P1: 'English belongs to no single country, and there is no single "standard" accent. People speak it naturally in dozens of distinct voices across the world, and none is better or worse than another.',
     accentHint: 'Tap anywhere on the map to hear how the same everyday line shifts across the world.',
@@ -80,6 +83,8 @@ const ORIENTATION_COPY = {
     compareLeftBody: '連続記録やポイント、選択肢を選ぶだけの練習。手応えは軽くても、実際の会話では残りにくい。',
     compareRightTitle: '意味のある負荷',
     compareRightBody: '記憶から思い出し、声に出し、自分の音を確かめながら何度も言い直す。ここで初めて自分の言葉になる。',
+    paceTitle: '流暢になるまで、実際どれくらいかかるか',
+    paceLead: '1日10分で話せるようになる、という約束は記憶の仕組みと合いません。脳が言葉を定着させるには、毎日の思い出す練習、定着のための睡眠、そして実際の会話時間が必要です。スライダーを動かして、あなたの1日の学習時間で日常会話と語彙がどう進むか確かめてみてください。',
     b4Title: '英語に「唯一の正解の訛り」はない',
     b4P1: '英語は特定のひとつの国だけのものではなく、たった一つの「標準アクセント」も存在しません。世界中でさまざまな響きの英語が自然に話されており、どれが上でどれが下ということもありません。',
     accentHint: '地図上のピンをタップすると、同じ日常の一文が地域によってどう響くか聴き比べられます。',
@@ -119,6 +124,8 @@ const ORIENTATION_COPY = {
     compareLeftBody: '打卡、积分、只靠屏幕选择。当下顺手，到了真实对话很快消失。',
     compareRightTitle: '有效的阻力',
     compareRightBody: '主动回忆、开口朗读、听见自己、反复修正，直到句子自然脱口而出。',
+    paceTitle: '流利交流实际需要多久',
+    paceLead: '很多应用承诺每天十分钟就能流利说英语，但记忆研究给出的答案更安静也更诚实：大脑需要每天主动回忆、靠睡眠把新表达巩固下来，并投入真实对话。拖动滑块，看看你的每日时间在日常会话与词汇课程中会如何展开。',
     b4Title: '英语没有唯一标准的口音',
     b4P1: '英语不属于某一个国家，也不存在唯一“标准”的口音。世界各地的人们用各自自然的声音说英语，彼此没有高低之分。',
     accentHint: '点击地图上的任意位置，听听同一句日常英语在世界各地的声音变化。',
@@ -158,6 +165,8 @@ const ORIENTATION_COPY = {
     compareLeftBody: '연속 기록, 점수, 보기 고르기. 당장은 편하지만 실제 대화에서는 금세 사라집니다.',
     compareRightTitle: '의미 있는 마찰',
     compareRightBody: '기억에서 꺼내고, 소리 내어 말하고, 내 발음을 확인하며 자연스러워질 때까지 반복합니다.',
+    paceTitle: '유창해지는 데 실제로 걸리는 시간',
+    paceLead: '하루 10분이면 유창해진다는 약속은 기억의 원리와 맞지 않습니다. 뇌가 표현을 굳히려면 매일 기억에서 꺼내는 연습, 장기 기억으로 옮기는 수면, 그리고 실제 대화 시간이 필요합니다. 슬라이더를 움직여 하루 투자 시간에 따라 일상 회화와 어휘 과정이 어떻게 흘러가는지 확인해 보세요.',
     b4Title: '영어에는 단 하나의 표준 억양이 없습니다',
     b4P1: '영어는 어느 한 나라만의 언어가 아니며, 단 하나의 "표준" 억양도 없습니다. 세계 곳곳에서 각자의 자연스러운 목소리로 영어를 말하고, 어느 쪽이 더 낫거나 못하지 않습니다.',
     accentHint: '지도 위의 핀을 눌러 같은 일상 문장이 지역마다 어떻게 달라지는지 들어 보세요.',
@@ -197,6 +206,8 @@ const ORIENTATION_COPY = {
     compareLeftBody: 'स्ट्रिक, अंक र विकल्प छान्ने अभ्यास। गर्न सजिलो लाग्छ, वास्तविक संवादमा टिक्दैन।',
     compareRightTitle: 'सार्थक प्रयास',
     compareRightBody: 'सम्झेर निकाल्नु, स्वरमा बोल्नु, आफ्नै आवाज सुन्नु र स्वाभाविक नभएसम्म दोहोर्‍याउनु।',
+    paceTitle: 'सहज अंग्रेजी बोल्न वास्तवमा कति समय लाग्छ',
+    paceLead: 'धेरै एपले दिनको दस मिनेटमै धाराप्रवाह बोल्ने वाचा गर्छन्, तर स्मृति अनुसन्धानले अलि शान्त र इमानदार यथार्थ देखाउँछ: दिमागलाई दैनिक सम्झिने अभ्यास, नयाँ वाक्यांश स्थिर पार्ने निद्रा र वास्तविक कुराकानीको समय चाहिन्छ। स्लाइडर चलाएर तपाईंको दैनिक समयले दैनिक कुराकानी र शब्दावलीमा कस्तो गति दिन्छ हेर्नुहोस्।',
     b4Title: 'अंग्रेजीको एउटै मात्र लवज हुँदैन',
     b4P1: 'अंग्रेजी कुनै एउटै देशको भाषा होइन, न त यसको एउटै मात्र "मानक" लवज छ। संसारभर मानिसहरू आफ्नै स्वाभाविक स्वरमा अंग्रेजी बोल्छन्, र कोही अरूभन्दा श्रेष्ठ वा कमजोर हुँदैन।',
     accentHint: 'नक्साको कुनै पनि स्थानमा ट्याप गरेर एउटै दैनिक वाक्य संसारभर कसरी फरक सुनिन्छ सुन्नुहोस्।',
@@ -348,10 +359,22 @@ export default function OrientationGuide({ completion }) {
         </div>
       </section>
 
-      {/* 04 · There is no single English + Interactive World Accent Map */}
-      <section className="og-beat" id="orientation-accents">
+      {/* 04 · How long fluency actually takes + Interactive Pace Calculator */}
+      <section className="og-beat" id="orientation-pace">
         <div className="og-beat-head">
           <span className="og-num" aria-hidden="true">04</span>
+          <h2>{copy.paceTitle}</h2>
+        </div>
+        <div className="og-body">
+          <p>{copy.paceLead}</p>
+          <OrientationPaceCalculator language={language} />
+        </div>
+      </section>
+
+      {/* 05 · There is no single English + Interactive World Accent Map */}
+      <section className="og-beat" id="orientation-accents">
+        <div className="og-beat-head">
+          <span className="og-num" aria-hidden="true">05</span>
           <h2>{copy.b4Title}</h2>
         </div>
         <div className="og-body">
@@ -372,10 +395,10 @@ export default function OrientationGuide({ completion }) {
         </div>
       </section>
 
-      {/* 05 · How artico works + Choose where to begin */}
+      {/* 06 · How artico works + Choose where to begin */}
       <section className="og-beat og-beat--how" id="orientation-how">
         <div className="og-beat-head">
-          <span className="og-num" aria-hidden="true">05</span>
+          <span className="og-num" aria-hidden="true">06</span>
           <h2>{copy.b5Title}</h2>
         </div>
         <div className="og-body">

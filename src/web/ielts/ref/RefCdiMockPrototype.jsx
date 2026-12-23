@@ -113,7 +113,18 @@ function renderParagraphWithMarks(para, userHighlights, proofSpan) {
 /* ==========================================================================
    1. Pre-Test Launcher (Mode: Mock vs Training · Scope: Full or Single Skill)
    ========================================================================== */
-function CdiLauncher({ isGt, track, testTitle, testSubtitle, mode, setMode, scope, setScope, onStart }) {
+function CdiLauncher({
+  isGt,
+  track,
+  testTitle,
+  testSubtitle,
+  initialScope = 'full',
+  mode,
+  setMode,
+  scope,
+  setScope,
+  onStart,
+}) {
   const soundCheck = useRefAudioClip('guided')
   const scopes = [
     { id: 'full', title: 'Full exam', meta: 'All 4 skills' },
@@ -122,12 +133,24 @@ function CdiLauncher({ isGt, track, testTitle, testSubtitle, mode, setMode, scop
     { id: 'writing', title: 'Writing', meta: '2 tasks · 60m' },
     { id: 'speaking', title: 'Speaking', meta: '3 parts · 11-14m' },
   ]
+  const backHref =
+    initialScope && initialScope !== 'full'
+      ? refSkillHref(initialScope, 'practice', { tab: 'tests', track })
+      : refMocksHubHref(track)
+  const backText =
+    initialScope && initialScope !== 'full'
+      ? `Back to ${SKILL_LABELS[initialScope]}`
+      : 'Back to Mock tests'
+  const headingTitle =
+    initialScope && initialScope !== 'full' && testTitle
+      ? `${SKILL_LABELS[initialScope]} · ${testTitle}`
+      : testTitle || 'Simulated Test 1'
 
   return (
     <div className="cdi-shell">
       <section className="cdi-launcher" aria-label="Computer-Delivered IELTS Exam">
         <div className="cdi-launcher-head">
-          <h1>{testTitle || 'Simulated Test 1'}</h1>
+          <h1>{headingTitle}</h1>
           <p>
             {testSubtitle ||
               'Official computer-delivered layout with exam sheets, interactive highlighting, notes, popout Writing visual, mic-checked 3D Speaking, and self-assessment feedback.'}
@@ -193,8 +216,8 @@ function CdiLauncher({ isGt, track, testTitle, testSubtitle, mode, setMode, scop
 
         <div className="cdi-launch-foot">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <a href={refMocksHubHref(track)} className="cdi-btn">
-              <IconArrowLeft size={15} /> Back to Mock tests
+            <a href={backHref} className="cdi-btn">
+              <IconArrowLeft size={15} /> {backText}
             </a>
             <button
               type="button"
@@ -1670,6 +1693,7 @@ function CdiExamEngine({
   track,
   testSpec,
   practiceConfig = null,
+  initialScope = 'full',
 }) {
   const isGt = track === 'gt'
   const isPractice = Boolean(practiceConfig)
@@ -1683,7 +1707,7 @@ function CdiExamEngine({
   const speakingPracticeSet = practiceConfig?.speakingSet || null
 
   const [mode, setMode] = useState(isPractice ? 'training' : 'mock')
-  const [scope, setScope] = useState(isPractice ? practiceConfig.skill : 'full')
+  const [scope, setScope] = useState(isPractice ? practiceConfig.skill : initialScope || 'full')
   const [stage, setStage] = useState(isPractice ? 'active' : 'launch')
   const [skillIdx, setSkillIdx] = useState(0)
   const [partIdx, setPartIdx] = useState(0)
@@ -1894,10 +1918,14 @@ function CdiExamEngine({
 
   const exitHref = isPractice
     ? practiceConfig.backHref || refSkillHref(practiceConfig.skill, 'practice', { track })
-    : refMocksHubHref(track)
+    : initialScope && initialScope !== 'full'
+      ? refSkillHref(initialScope, 'practice', { tab: 'tests', track })
+      : refMocksHubHref(track)
   const exitLabel = isPractice
     ? practiceConfig.backLabel || `Back to ${SKILL_LABELS[practiceConfig.skill]} practice`
-    : 'Back to Mock tests'
+    : initialScope && initialScope !== 'full'
+      ? `Back to ${SKILL_LABELS[initialScope]}`
+      : 'Back to Mock tests'
   const sessionTitle = isPractice
     ? practiceConfig.title || `${SKILL_LABELS[practiceConfig.skill]} Practice`
     : testSpec?.title || 'Simulated Test 1'
@@ -1909,6 +1937,7 @@ function CdiExamEngine({
         track={track}
         testTitle={sessionTitle}
         testSubtitle={testSpec?.subtitle}
+        initialScope={initialScope}
         mode={mode}
         setMode={setMode}
         scope={scope}
@@ -2760,7 +2789,7 @@ function CdiExamEngine({
 /* ==========================================================================
    6. Public Entry Points: Simulated Tests (All 50) & Single Practice Sets
    ========================================================================== */
-export default function RefCdiMockPrototype({ track, setId }) {
+export default function RefCdiMockPrototype({ track, setId, initialScope = 'full' }) {
   const isGt = track === 'gt'
   const requestedId = setId && setId !== 'cdi-prototype' ? setId : 'sim-1'
   const syncFallback = useMemo(() => {
@@ -2800,7 +2829,14 @@ export default function RefCdiMockPrototype({ track, setId }) {
     )
   }
 
-  return <CdiExamEngine key={`${resolvedSpec.id}-${track}`} track={track} testSpec={resolvedSpec} />
+  return (
+    <CdiExamEngine
+      key={`${resolvedSpec.id}-${track}-${initialScope}`}
+      track={track}
+      testSpec={resolvedSpec}
+      initialScope={initialScope}
+    />
+  )
 }
 
 export function RefCdiPracticeSession({ skill, set, part, track, backHref, backLabel }) {

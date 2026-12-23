@@ -18,6 +18,7 @@ import { RefOverviewView } from './ref/RefOverviewView.jsx'
 import {
   RefLessonFoot,
   RefLessonNav,
+  RefSkillAboutView,
   RefSkillEntrance,
 } from './ref/RefSkillGuide.jsx'
 import RefPartStudy from './ref/RefPartStudy.jsx'
@@ -48,6 +49,7 @@ import './ielts.css'
 import './ielts-vd.css'
 import './ref/ielts-ref.css'
 import './ref/ielts-cdi-mock.css'
+import './ref/ielts-cards.css'
 
 const LegacyIeltsRoutes = lazy(() => import('./LegacyIeltsRoutes.jsx'))
 
@@ -113,6 +115,7 @@ const SKILL_CONTENT_VIEW = {
 
 export default function IeltsCourseV2({ route }) {
   const { store, update } = useIeltsV2Store()
+  const [partFocusOpen, setPartFocusOpen] = useState(false)
   const track = route.track || store.track || 'academic'
   const isGt = track === 'gt'
 
@@ -214,14 +217,23 @@ export default function IeltsCourseV2({ route }) {
     )
   } else if (isSkill && skillMeta) {
     const isPractice = route.view === 'practice' || Boolean(route.task)
+    const isAbout = !clampedPart && !isPractice && route.tab === 'about'
     pageTitle = clampedPart
       ? `${skillMeta.name} · ${skillMeta.unit} ${clampedPart}${isPractice ? ' practice' : ''}`
-      : skillMeta.name
+      : isAbout
+        ? `About ${skillMeta.name}`
+        : skillMeta.name
     crumbNode =
       clampedPart || route.unit || route.lesson || route.task ? (
         <a href={refSkillHref(area, 'study', { track })}>
           {skillMeta.name}
         </a>
+      ) : isAbout ? (
+        <>
+          <a href={refSkillHref(area, 'study', { track })}>{skillMeta.name}</a>
+          <IconChevronRight size={15} />
+          <strong>About</strong>
+        </>
       ) : isPractice ? (
         <>
           <a href={refSkillHref(area, 'study', { track })}>{skillMeta.name}</a>
@@ -249,6 +261,7 @@ export default function IeltsCourseV2({ route }) {
   }
 
   useEffect(() => {
+    setPartFocusOpen(false)
     const vp = typeof document !== 'undefined' ? document.getElementById('aw-content') : null
     if (vp) vp.scrollTop = 0
     else if (typeof window !== 'undefined') window.scrollTo(0, 0)
@@ -306,7 +319,15 @@ export default function IeltsCourseV2({ route }) {
 
     if (area === 'simulation') {
       if (route.form || route.attempt) return renderLegacy()
-      return <RefCdiMockPrototype track={track} setId={route.set} />
+      const validScopes = ['listening', 'reading', 'writing', 'speaking']
+      const initialScope = validScopes.includes(route.tab) ? route.tab : 'full'
+      return (
+        <RefCdiMockPrototype
+          track={track}
+          setId={route.set}
+          initialScope={initialScope}
+        />
+      )
     }
 
     if (isSkill) {
@@ -316,7 +337,10 @@ export default function IeltsCourseV2({ route }) {
 
       if (!clampedPart) {
         if (route.view === 'practice') {
-          return <RefPracticeHub skill={area} track={track} />
+          return <RefPracticeHub skill={area} track={track} initialTab={route.tab} />
+        }
+        if (route.tab === 'about') {
+          return <RefSkillAboutView skill={area} track={track} />
         }
         return (
           <RefSkillEntrance
@@ -356,7 +380,7 @@ export default function IeltsCourseV2({ route }) {
           )
         }
         return (
-          <>
+          <div className="iec-part-shell">
             <RefLessonNav
               skill={area}
               mode="practice"
@@ -377,33 +401,44 @@ export default function IeltsCourseV2({ route }) {
               track={track}
               isShortDrill={false}
             />
-          </>
+          </div>
         )
       }
 
       return (
-        <>
+        <div className="iec-part-shell">
           <RefLessonNav
             skill={area}
             mode={isPractice ? 'practice' : 'study'}
             part={clampedPart}
             track={track}
             isIntro={isIntro}
+            onOpenFocus={!isPractice ? () => setPartFocusOpen(true) : undefined}
           />
           {!isPractice ? (
-            <RefPartStudy key={`${area}-${clampedPart}-${track}`} skill={area} part={clampedPart}
-              track={track} isIntro={isIntro} Body={SkillBody} />
+            <RefPartStudy
+              key={`${area}-${clampedPart}-${track}`}
+              skill={area}
+              part={clampedPart}
+              track={track}
+              isIntro={isIntro}
+              Body={SkillBody}
+              focusOpen={partFocusOpen}
+              onCloseFocus={() => setPartFocusOpen(false)}
+            />
           ) : (
-            <SkillBody part={clampedPart} practice track={track} />
+            <>
+              <SkillBody part={clampedPart} practice track={track} />
+              <RefLessonFoot
+                skill={area}
+                mode="practice"
+                part={clampedPart}
+                track={track}
+                isShortDrill={isShortDrill}
+              />
+            </>
           )}
-          <RefLessonFoot
-            skill={area}
-            mode={isPractice ? 'practice' : 'study'}
-            part={clampedPart}
-            track={track}
-            isShortDrill={isShortDrill}
-          />
-        </>
+        </div>
       )
     }
 

@@ -53,7 +53,8 @@ export function RefLineChart({ practice = false, step = 0 }) {
           <g key={tick}>
             <path
               d={`M42 ${yPos(tick)} H437`}
-              stroke={tick === 0 ? '#b0bdce' : '#e3e9ef'}
+              stroke={tick === 0 ? 'var(--ui-muted, #b0bdce)' : 'var(--ui-rule, #e3e9ef)'}
+              strokeOpacity={tick === 0 ? 0.55 : 0.85}
             />
             <text x={29} y={yPos(tick) + 5} textAnchor="end">
               {tick}
@@ -69,7 +70,7 @@ export function RefLineChart({ practice = false, step = 0 }) {
                 width="26"
                 y="16"
                 height="210"
-                fill="#edf3ff"
+                fill="var(--ui-selected, #edf3ff)"
                 rx="5"
               />
             )}
@@ -96,11 +97,11 @@ export function RefLineChart({ practice = false, step = 0 }) {
               return (
                 <g key={idx} transform={`translate(${xPos(idx)} ${yPos(val)})`}>
                   {highlighted && <circle r="12" opacity=".15" />}
-                  <circle r={highlighted ? 5.5 : 3.7} strokeWidth="2.3" fill="white" />
+                  <circle r={highlighted ? 5.5 : 3.7} strokeWidth="2.3" fill="var(--ui-sheet, #ffffff)" />
                   {(highlighted || practice) && (
                     <text
                       className="writing-label"
-                      stroke="white"
+                      stroke="var(--ui-sheet, #ffffff)"
                       strokeWidth="6"
                       paintOrder="stroke"
                       textAnchor="middle"

@@ -1,21 +1,16 @@
 /**
- * Shared Skill Entrance, Part Introduction, Track/Mode Switches,
- * Lesson Sub-Navigation, and Continue Footer for Artico IELTS.
- * Track switch lives only on Home and Overview step 2 (not repeated on Reading/Writing).
+ * Shared Skill Entrance (compact square Part cards + About Skill row),
+ * About Skill orientation view with centered Focus Mode, stationary 3-zone
+ * Lesson Sub-Navigation (< Skill | Study/Practice | Focus), Track/Mode
+ * Switches, and Continue Footer for Artico IELTS.
  */
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useMemo, useState } from 'react'
 import { REF_ART_SVG } from './refArtSvg.js'
 import {
   getOrientationKey,
   getSkillMeta,
   REF_ORIENTATION,
 } from './data/refGuideData.js'
-import {
-  getUnifiedListeningSets,
-  getUnifiedReadingSets,
-  getUnifiedSpeakingSets,
-  getUnifiedWritingSets,
-} from './data/refUnifiedBank.js'
 import {
   refMocksHubHref,
   refPartIntroHref,
@@ -27,12 +22,28 @@ import {
   IconArrowLeft,
   IconArrowRight,
   IconBookOpen,
-  IconCheck,
-  IconChevronDown,
-  IconChevronRight,
+  IconChevronLeft,
   IconPenLine,
-  SKILL_ICON_MAP,
 } from './RefIcons.jsx'
+import { AboutIeltsEmblem, IeltsPartArtwork } from './IeltsPartArt.tsx'
+import { IeltsFocusIcon, IeltsFocusTheater } from './IeltsFocusTheater.tsx'
+
+const PART_TONES = {
+  listening: ['sky', 'peach', 'lavender', 'butter'],
+  reading: ['mint', 'sky', 'peach'],
+  writing: ['sky', 'lavender'],
+  writingGt: ['mint', 'lavender'],
+  speaking: ['sky', 'butter', 'peach'],
+}
+
+const ABOUT_TIPS = {
+  listening: 'Each recording plays once. Read the questions ahead in the pauses and check every word limit before writing.',
+  reading: 'There is no extra transfer time. Copy exact words from the passage and never change a singular or plural form to fit.',
+  general: 'Move briskly through Section 1 and Section 2 so you keep at least 25 minutes for the longer Section 3 article.',
+  writing: 'Task 2 carries double the marks of Task 1. Protect 40 minutes for your essay and lead Task 1 with a clear overview.',
+  letter: 'Match your greeting, tone, and closing to the reader, cover all three prompt bullets, and protect 40 minutes for Task 2.',
+  speaking: 'Examiners score the whole interview together. Answer directly, add one concrete detail, and keep your rhythm natural.',
+}
 
 export function RefTrackSwitch({ isGt, onChange }) {
   return (
@@ -56,7 +67,11 @@ export function RefTrackSwitch({ isGt, onChange }) {
 
 export function RefModeSwitch({ skill, practice, part, track, studyIntro = false }) {
   return (
-    <nav className="switch modes" aria-label="Learning mode">
+    <nav
+      className="switch modes"
+      aria-label="Learning mode"
+      data-mode={practice ? 'practice' : 'study'}
+    >
       {['study', 'practice'].map((mode) => {
         const isStudy = mode === 'study'
         const IconComp = isStudy ? IconBookOpen : IconPenLine
@@ -77,53 +92,17 @@ export function RefModeSwitch({ skill, practice, part, track, studyIntro = false
   )
 }
 
-function SkillOrientationBlock({ skill, isGt }) {
-  const details = REF_ORIENTATION[getOrientationKey(skill, isGt)]
-  if (!details) return null
-  return (
-    <section className="orientation">
-      <div>
-        {details.slice(0, 3).map((fact) => (
-          <span key={fact}>{fact}</span>
-        ))}
-      </div>
-      <p>{details[3]}</p>
-      <details>
-        <summary>
-          How {skill === 'speaking' || skill === 'writing' ? 'examiners assess you' : 'the test is marked'}
-        </summary>
-        <p>{details[4]}</p>
-      </details>
-    </section>
-  )
-}
-
-function describePracticePart(skill, partNum, isGt) {
-  if (skill === 'listening') {
-    const sets = getUnifiedListeningSets(partNum)
-    const cats = [...new Set(sets.map((s) => s.category))]
-    return `${sets.length} sets · 10 questions each · ${cats.join(', ')}`
-  }
-  if (skill === 'reading') {
-    const sets = getUnifiedReadingSets(partNum, isGt)
-    const cats = [...new Set(sets.map((s) => s.category))]
-    return `${sets.length} sets · ${partNum === 3 ? 14 : 13} questions each · ${cats.join(', ')}`
-  }
-  if (skill === 'writing') {
-    const sets = getUnifiedWritingSets(partNum, isGt)
-    const cats = [...new Set(sets.map((s) => s.category))]
-    return `${sets.length} prompts · ${cats.join(', ')}`
-  }
-  const sets = getUnifiedSpeakingSets(partNum)
-  return `${sets.length} topic sets · ${sets.slice(0, 4).map((s) => s.category).join(', ')}${sets.length > 4 ? ' & more' : ''}`
-}
-
 export function RefSkillEntrance({ skill, practice, track }) {
   const isGt = track === 'gt'
   const meta = getSkillMeta(skill, isGt)
   if (!meta) return null
 
   const { name, unit, parts, imageKey } = meta
+  const countClass = parts.length >= 4 ? 'is-four' : parts.length === 3 ? 'is-three' : 'is-two'
+  const tones =
+    skill === 'writing' && isGt
+      ? PART_TONES.writingGt
+      : PART_TONES[skill] || ['sky', 'peach', 'lavender', 'butter']
 
   const practiceHubLabel =
     skill === 'listening' || skill === 'reading'
@@ -131,51 +110,59 @@ export function RefSkillEntrance({ skill, practice, track }) {
       : 'All practice exercises'
 
   return (
-    <div className="index-page">
-      <div className={`skill-title ${skill}`}>
-        <div>
-          <h1>{name}</h1>
-        </div>
+    <div className={`iec-section-home ${countClass}`}>
+      <div className="iec-clean-header">
+        <h1>{name}</h1>
         <img src={REF_ART_SVG[imageKey]} alt="" />
       </div>
 
-      {practice ? (
-        <p style={{ marginBottom: 24, color: 'var(--muted)' }}>
-          {skill === 'listening'
-            ? 'Choose a part, then pick a set by category. Answer ten questions and replay the exact evidence.'
-            : skill === 'reading'
-              ? `Choose a ${unit.toLowerCase()} and pick a full exam-length set. Check your answers against exact passage evidence.`
-              : skill === 'writing'
-                ? 'Choose a task category, write a full response on this device, and review it against a complete Band 8 model.'
-                : "Take the candidate's seat facing the examiner. Choose a topic category, prepare your ideas, and record or time your response."}
-        </p>
-      ) : (
-        <SkillOrientationBlock skill={skill} isGt={isGt} />
+      {!practice && (
+        <a
+          className="iec-about-row"
+          href={refSkillHref(skill, 'study', { tab: 'about', track })}
+        >
+          <span className="iec-about-chip" aria-hidden="true">
+            <AboutIeltsEmblem skill={skill} />
+          </span>
+          <strong>About {name}</strong>
+          <IconArrowRight size={18} className="iec-card-arrow" />
+        </a>
       )}
 
-      <div className="part-list">
-        {parts.map(([title, summary], idx) => {
+      <ul className={`iec-part-grid ${countClass}`} aria-label={`${name} parts`}>
+        {parts.map(([title], idx) => {
           const partNum = idx + 1
+          const tone = tones[idx % tones.length]
           const href = practice
             ? refPartPracticeHref(skill, partNum, track)
             : refPartIntroHref(skill, partNum, track)
           return (
-            <a key={partNum} href={href}>
-              <span>
-                {unit} {partNum}
-              </span>
-              <div>
-                <strong>{title}</strong>
-                <p>{practice ? describePracticePart(skill, partNum, isGt) : summary}</p>
-              </div>
-              <IconChevronRight size={21} />
-            </a>
+            <li key={partNum}>
+              <a className={`iec-part-card is-tone-${tone}`} href={href}>
+                <div className="iec-part-plate" aria-hidden="true">
+                  <IeltsPartArtwork skill={skill} part={partNum} isGt={isGt} />
+                </div>
+                <div className="iec-part-foot">
+                  <div className="iec-part-labels">
+                    <span className="iec-part-tag">
+                      {unit} {partNum}
+                    </span>
+                    <span className="iec-part-name">{title}</span>
+                  </div>
+                  <IconArrowRight size={16} className="iec-card-arrow" />
+                </div>
+              </a>
+            </li>
           )
         })}
-      </div>
+      </ul>
 
       {!practice && (
-        <nav className="lesson-foot skill-practice-foot" aria-label="Practice exercises">
+        <nav className="lesson-foot skill-practice-foot iec-entrance-links" aria-label="Practice exercises">
+          <a className="text-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })}>
+            Full {name.toLowerCase()} tests
+            <IconArrowRight size={17} />
+          </a>
           <a className="text-link" href={refSkillHref(skill, 'practice', { track })}>
             {practiceHubLabel}
             <IconArrowRight size={17} />
@@ -186,75 +173,135 @@ export function RefSkillEntrance({ skill, practice, track }) {
   )
 }
 
-export function RefLessonNav({ skill, mode, part, track, isIntro }) {
+export function RefSkillAboutView({ skill, track }) {
   const isGt = track === 'gt'
   const meta = getSkillMeta(skill, isGt)
-  const triggerRef = useRef(null)
-  const [open, setOpen] = useState(false)
+  const orientationKey = getOrientationKey(skill, isGt)
+  const details = REF_ORIENTATION[orientationKey]
+  const [focusOpen, setFocusOpen] = useState(false)
 
-  useEffect(() => {
-    if (!open) return undefined
-    const closeOutside = (e) => {
-      if (!triggerRef.current?.parentElement?.contains(e.target)) setOpen(false)
-    }
-    document.addEventListener('pointerdown', closeOutside)
-    return () => document.removeEventListener('pointerdown', closeOutside)
-  }, [open])
+  const practiceHubLabel =
+    skill === 'listening' || skill === 'reading'
+      ? 'Practice by question type'
+      : 'All practice exercises'
 
+  const assessmentHeading =
+    skill === 'speaking' || skill === 'writing'
+      ? 'How examiners assess you'
+      : 'How the test is marked'
+
+  const tip = ABOUT_TIPS[orientationKey] || ABOUT_TIPS[skill]
+
+  const cards = useMemo(() => {
+    if (!meta || !details) return []
+    const facts = details.slice(0, 3)
+    const firstPartHref = refPartIntroHref(skill, 1, track)
+    const practiceHubHref = refSkillHref(skill, 'practice', { track })
+    return [
+      {
+        id: 'overview',
+        content: (
+          <section className="iec-card">
+            <h2>How {meta.name} works</h2>
+            <div className="iec-fact-pills">
+              {facts.map((fact) => (
+                <span key={fact} className="iec-fact-pill">
+                  {fact}
+                </span>
+              ))}
+            </div>
+            <p>{details[3]}</p>
+          </section>
+        ),
+      },
+      {
+        id: 'marking',
+        content: (
+          <section className="iec-card">
+            <h2>{assessmentHeading}</h2>
+            <p>{details[4]}</p>
+            {tip && (
+              <div className="iec-margin-note">
+                <strong>Key habit:</strong> {tip}
+              </div>
+            )}
+          </section>
+        ),
+      },
+      {
+        id: 'handoff',
+        content: (
+          <section className="iec-card iec-card-handoff">
+            <h2>Ready for {meta.unit} 1?</h2>
+            <p>
+              Start with {meta.unit} 1 ({meta.parts[0]?.[0]}) to walk through a real worked example before trying timed practice sets.
+            </p>
+            <div className="iec-handoff-actions">
+              <a className="iec-btn-primary" href={firstPartHref}>
+                Start {meta.unit} 1
+                <IconArrowRight size={16} />
+              </a>
+              <a className="iec-btn-secondary" href={practiceHubHref}>
+                {practiceHubLabel}
+              </a>
+            </div>
+          </section>
+        ),
+      },
+    ]
+  }, [assessmentHeading, details, meta, practiceHubLabel, skill, tip, track])
+
+  if (!meta || !details) return null
+
+  return (
+    <div className="iec-about-page">
+      <div className="iec-sticky-bar is-about">
+        <a className="iec-back-btn" href={refSkillHref(skill, 'study', { track })}>
+          <IconChevronLeft size={17} />
+          <span>{meta.name}</span>
+        </a>
+        <div className="iec-bar-right">
+          <button
+            type="button"
+            className="iec-focus-btn"
+            onClick={() => setFocusOpen(true)}
+          >
+            <IeltsFocusIcon />
+            <span>Focus</span>
+          </button>
+        </div>
+      </div>
+
+      <h1 className="iec-about-heading">About {meta.name}</h1>
+
+      {cards.map((card) => (
+        <React.Fragment key={card.id}>{card.content}</React.Fragment>
+      ))}
+
+      {focusOpen && (
+        <IeltsFocusTheater
+          title={`About ${meta.name}`}
+          slides={cards}
+          onClose={() => setFocusOpen(false)}
+        />
+      )}
+    </div>
+  )
+}
+
+export function RefLessonNav({ skill, mode, part, track, isIntro, onOpenFocus }) {
+  const isGt = track === 'gt'
+  const meta = getSkillMeta(skill, isGt)
   if (!meta) return null
-  const IconComp = SKILL_ICON_MAP[skill] || IconBookOpen
+
   const practice = mode === 'practice'
 
   return (
-    <div className="lesson-nav">
-      <div
-        className="jump"
-        onBlur={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false)
-        }}
-        onKeyDown={(e) => {
-          if (e.key === 'Escape') {
-            setOpen(false)
-            triggerRef.current?.focus()
-          }
-        }}
-      >
-        <button
-          type="button"
-          ref={triggerRef}
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-        >
-          <IconComp size={20} />
-          {meta.unit} {part}
-          <IconChevronDown size={16} />
-        </button>
-
-        {open && (
-          <nav className="drop" aria-label="Change section">
-            {meta.parts.map(([partLabel], idx) => {
-              const num = idx + 1
-              const href = practice
-                ? refPartPracticeHref(skill, num, track)
-                : refPartIntroHref(skill, num, track)
-              return (
-                <a
-                  key={num}
-                  href={href}
-                  onClick={() => setOpen(false)}
-                  aria-current={part === num ? 'page' : undefined}
-                >
-                  <b>
-                    {meta.unit} {num}
-                  </b>
-                  {partLabel}
-                  {part === num && <IconCheck size={16} />}
-                </a>
-              )
-            })}
-          </nav>
-        )}
-      </div>
+    <div className="iec-sticky-bar">
+      <a className="iec-back-btn" href={refSkillHref(skill, 'study', { track })}>
+        <IconChevronLeft size={17} />
+        <span>{meta.name}</span>
+      </a>
 
       <RefModeSwitch
         skill={skill}
@@ -263,6 +310,19 @@ export function RefLessonNav({ skill, mode, part, track, isIntro }) {
         track={track}
         studyIntro={practice || isIntro}
       />
+
+      <div className="iec-bar-right">
+        {!practice && onOpenFocus && (
+          <button
+            type="button"
+            className="iec-focus-btn"
+            onClick={onOpenFocus}
+          >
+            <IeltsFocusIcon />
+            <span>Focus</span>
+          </button>
+        )}
+      </div>
     </div>
   )
 }

@@ -13,6 +13,12 @@ import { buildProxyResponse } from './_lib/proxy.js'
 import { applyLessonNuanceOverlay } from './_lib/nuanceOverlay.js'
 import { INK_TIMING_FALLBACK } from './_lib/inkTimingFallback.js'
 import {
+  DEFAULT_SUPPORT_LANGUAGE,
+  detectGeoLanguage,
+  isSupportLanguage,
+  languageFromBrowserLanguages,
+} from '../src/web/locale.js'
+import {
   buildGoogleAuthorizeUrl,
   canUseDirectGoogleOAuth,
   createOAuthNoncePair,
@@ -86,6 +92,29 @@ function buildEdgeHeaders(env, accessToken, extra = {}) {
 
 async function handleRequest(request) {
   try {
+    const subpath = resolveSubpath(request)
+    const method = request.method.toUpperCase()
+    const url = new URL(request.url)
+
+    // 0. Instant GeoIP default language detection (Vercel x-vercel-ip-country, zero DB calls)
+    if (method === 'GET' && subpath === '/geo') {
+      const rawCountry =
+        request.headers.get('x-vercel-ip-country') ||
+        request.headers.get('cf-ipcountry') ||
+        ''
+      const country = /^[A-Za-z]{2}$/.test(rawCountry.trim()) ? rawCountry.trim().toUpperCase() : ''
+      const acceptLanguage = request.headers.get('accept-language') || ''
+      const language = detectGeoLanguage({ country, browserLanguages: acceptLanguage })
+      const supportLanguage = isSupportLanguage(language)
+        ? language
+        : (languageFromBrowserLanguages(acceptLanguage, { supportOnly: true }) ?? DEFAULT_SUPPORT_LANGUAGE)
+      return jsonResponse(
+        200,
+        { country: country || null, language, supportLanguage },
+        new Headers({ Vary: 'x-vercel-ip-country, accept-language' }),
+      )
+    }
+
     const env = getEnv()
     if (!env.ARTICO_SUPABASE_URL || !env.ARTICO_SUPABASE_PUBLISHABLE_KEY || !env.ARTICO_SESSION_SECRET) {
       return jsonResponse(503, { error: 'accounts_not_configured' })
@@ -93,9 +122,6 @@ async function handleRequest(request) {
 
     const secure = isSecureOrigin(request)
     const origin = resolveOrigin(request)
-    const subpath = resolveSubpath(request)
-    const method = request.method.toUpperCase()
-    const url = new URL(request.url)
 
     // 1. Health check
     if (method === 'GET' && subpath === '/health') {

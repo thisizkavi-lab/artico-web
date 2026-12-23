@@ -15,19 +15,38 @@ import { useAccount } from './account/AccountContext'
 import { learnerStorage } from './account/learnerStorage'
 import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } from './account/accessPolicy'
 import CourseAccessGate from './CourseAccessGate'
-import EnglishTestsDirectory from './EnglishTestsDirectory'
-import LegalPage from './LegalPage'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
 import {
   loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadLibrary, loadOtherHalf,
   loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
 } from './screenLoaders'
-import { selfAssessmentCopy } from './selfAssessmentModel'
-import { getGuideCopy } from './guide/guideCopy'
 import './english-shell.css'
+
+const SELF_ASSESSMENT_TITLES = {
+  en: 'Self-assessment',
+  ja: '自己チェック',
+  ne: 'आत्म-मूल्याङ्कन',
+  zh: '自我评估',
+  ko: '자가 점검',
+}
+
+const GUIDE_TITLES = {
+  en: 'Visual Guide',
+  ja: 'ビジュアルガイド',
+  zh: '可视化指南',
+  ko: '비주얼 가이드',
+  ne: 'दृश्य गाइड',
+}
 import { getLearningStage } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
-import { isArticoIOS, nativeNavigation, subscribeIOSAppReturn, triggerIOSHaptic } from './iosCourseHost'
+import {
+  isArticoIOS,
+  isIOSPadSidebar,
+  nativeNavigation,
+  subscribeIOSAppReturn,
+  subscribeIOSLayout,
+  triggerIOSHaptic,
+} from './iosCourseHost'
 import { useLearnerStore } from './social-fluency/lib/store'
 import { duePhrases, readReviews } from './planner/schedule'
 import { localDayKey, prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
@@ -56,6 +75,8 @@ const MemoryFocusReview = lazy(() =>
   import('./planner/MemoryFocusReview').then((m) => ({ default: m.MemoryFocusReview }))
 )
 const FloatingClock = lazy(() => import('./floating-clock/FloatingClock'))
+const EnglishTestsDirectory = lazy(() => import('./EnglishTestsDirectory'))
+const LegalPage = lazy(() => import('./LegalPage'))
 
 function prefetchHash(href) {
   if (!href || typeof window === 'undefined') return
@@ -132,7 +153,7 @@ const RELOAD_MARKER = 'artico.stale-assets-reload-at'
 const SIDEBAR_COLLAPSED_KEY = 'artico.sidebar-collapsed.v1'
 
 function readInitialSidebarCollapsed() {
-  if (typeof window === 'undefined' || isArticoIOS) return false
+  if (typeof window === 'undefined') return false
   if (window.__ARTICO_DEMO_SANDBOX__) return false
   try {
     const saved = window.localStorage.getItem(SIDEBAR_COLLAPSED_KEY)
@@ -181,7 +202,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Connect = webScreens?.Connect, Guide = webScreens?.Guide, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
+  const { enabled: accountsEnabled, loading: accountLoading, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
   const directoryPositions = useRef({})
   const route = useRoute((outgoing) => {
@@ -204,8 +225,16 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const [learning, update] = useState(readLearning)
   const [storageAvailable, setStorageAvailable] = useState(true)
   const [modal, setModal] = useState(false)
+  const [iosPadSidebar, setIosPadSidebar] = useState(isIOSPadSidebar)
+  useEffect(() => {
+    if (!isArticoIOS) return undefined
+    setIosPadSidebar(isIOSPadSidebar())
+    return subscribeIOSLayout((padSidebar) => setIosPadSidebar(Boolean(padSidebar)))
+  }, [])
+  const hasSidebar = !isArticoIOS || iosPadSidebar
   const [sidebarCollapsed, setSidebarCollapsed] = useState(readInitialSidebarCollapsed)
   const toggleSidebar = useCallback(() => {
+    if (isArticoIOS) triggerIOSHaptic('selection')
     setSidebarCollapsed((previous) => {
       const next = !previous
       try {
@@ -217,7 +246,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     })
   }, [])
   useEffect(() => {
-    if (isArticoIOS) return undefined
+    if (!hasSidebar) return undefined
     const onKeyDown = (event) => {
       if (!(event.metaKey || event.ctrlKey) || event.altKey || event.shiftKey) return
       if (String(event.key).toLowerCase() !== 'b') return
@@ -229,7 +258,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [toggleSidebar])
+  }, [hasSidebar, toggleSidebar])
   const [onboardingPreview, setOnboardingPreview] = useState(() =>
     typeof window !== 'undefined' &&
     Boolean(window.location?.search) &&
@@ -513,11 +542,11 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       return
     }
     if (route.page === 'self-assessment') {
-      document.title = `${selfAssessmentCopy(activeLanguage).pageTitle} · artico`
+      document.title = `${SELF_ASSESSMENT_TITLES[activeLanguage] ?? SELF_ASSESSMENT_TITLES.en} · artico`
       return
     }
     if (route.page === 'guide') {
-      document.title = `${getGuideCopy(activeLanguage).pageTitle} · artico`
+      document.title = `${GUIDE_TITLES[activeLanguage] ?? GUIDE_TITLES.en} · artico`
       return
     }
     const foundation = foundationSteps.find((step) => step.id === route.id)
@@ -590,7 +619,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
   else if (route.page === 'vocabulary') {
     const topicNum = route.topic ? Number(route.topic) : null
-    if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && !canStudySocial) {
+    if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && accountLoading) {
+      screen = <div className="aw-page" role="status">{t('Loading the chapter…')}</div>
+    } else if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && !canStudySocial) {
       const topicTitle = vocabularyTopicTitle(topicNum, activeLanguage) || `Vocabulary Topic ${route.topic}`
       screen = (
         <CourseAccessGate
@@ -634,7 +665,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   else if (route.page === 'foundation')
     screen = <Foundation key={route.path} route={route} learning={learning} update={update} />
   else if (route.page === 'lesson') {
-    if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && !canStudySocial) {
+    if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && accountLoading) {
+      screen = <div className="aw-page" role="status">{t('Loading the chapter…')}</div>
+    } else if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && !canStudySocial) {
       const chapTitle = socialChapterTitle(route.lessonNumber, activeLanguage || language) || `Chapter ${route.id}`
       screen = (
         <CourseAccessGate
@@ -669,13 +702,13 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       className={
         'aw-app is-english-pilot' +
         (isArticoIOS ? ' is-artico-ios' : '') +
-        (!isArticoIOS && sidebarCollapsed ? ' is-sidebar-collapsed' : '')
+        (hasSidebar && sidebarCollapsed ? ' is-sidebar-collapsed' : '')
       }
       data-language={language}
       data-support-lang={activeLanguage}
       data-theme={preferences.theme}
       data-motion={preferences.reduceMotion ? 'reduced' : 'system'}
-      data-sidebar={!isArticoIOS ? (sidebarCollapsed ? 'collapsed' : 'expanded') : undefined}
+      data-sidebar={hasSidebar ? (sidebarCollapsed ? 'collapsed' : 'expanded') : undefined}
     >
       <a
         className="aw-skip"
@@ -790,7 +823,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       </aside>
       <div className="aw-main">
         <header className="aw-topbar">
-          {!isArticoIOS && (
+          {hasSidebar && (
             <button
               type="button"
               className={`aw-sidebar-toggle${sidebarCollapsed ? ' is-collapsed' : ''}`}
@@ -829,7 +862,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           )}
           <Breadcrumbs route={route} language={language} activeLanguage={activeLanguage} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
-          {!isArticoIOS && route.page !== 'account' && <button type="button" className={
+          {hasSidebar && route.page !== 'account' && <button type="button" className={
             'aw-icon-button aw-account-opener' +
             (hasTopPortrait ? ' has-portrait' : accountPortrait.initials ? ' ap-initials' : '')
           }

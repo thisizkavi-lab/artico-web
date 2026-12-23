@@ -1,25 +1,31 @@
 import { lazy } from 'react'
 import ArticoWeb from './ArticoWeb'
-import Home from './Home'
-import Progress from './Progress'
-import SelfAssessment from './SelfAssessment'
-import { Courses, PracticeLibrary, Saved } from './Library'
-import { loadConnect } from './screenLoaders'
-import { loadRecordingGroup, socialRecordingGroup } from './recordedCourseAudio'
-import { loadLessonData } from './social-fluency/lib/data'
+import { parseRoute } from './learning'
+import { prepareFirstScreen, prepareLesson } from './prepareRoute'
+import {
+  loadConnect,
+  loadHome,
+  loadLibrary,
+  loadProgress,
+  loadSelfAssessment,
+} from './screenLoaders'
 
-const Connect = lazy(loadConnect)
-const screens = { Home, Connect, Courses, Progress, SelfAssessment, PracticeLibrary, Saved }
+// Warm only the active initial route in parallel with shell startup so iOS does
+// not parse Home, Library, Progress, and Self-Assessment synchronously on boot.
+if (typeof window !== 'undefined') {
+  prepareFirstScreen(parseRoute(window.location.hash))
+}
 
-function prepareRoute(route) {
-  if (route.page !== 'lesson') return
-  const lesson = Number(route.id)
-  void loadLessonData(lesson).catch(() => {
-    // The lesson screen owns error handling and retry.
-  })
-  void loadRecordingGroup(socialRecordingGroup(lesson))
+const screens = {
+  Home: lazy(loadHome),
+  Connect: lazy(loadConnect),
+  Courses: lazy(() => loadLibrary().then((mod) => ({ default: mod.Courses }))),
+  Progress: lazy(loadProgress),
+  SelfAssessment: lazy(loadSelfAssessment),
+  PracticeLibrary: lazy(() => loadLibrary().then((mod) => ({ default: mod.PracticeLibrary }))),
+  Saved: lazy(() => loadLibrary().then((mod) => ({ default: mod.Saved }))),
 }
 
 export default function ArticoIOSEntry() {
-  return <ArticoWeb screens={screens} prepareRoute={prepareRoute} />
+  return <ArticoWeb screens={screens} prepareRoute={prepareLesson} />
 }

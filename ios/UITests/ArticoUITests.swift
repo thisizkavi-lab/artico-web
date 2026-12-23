@@ -48,11 +48,62 @@ final class ArticoUITests: XCTestCase {
         XCTAssertTrue(item.exists && item.isHittable, "Could not reach \(item)")
     }
 
+    private func tapHomeNav() {
+        let nativeTab = app.buttons["artico-tab-home"]
+        if nativeTab.exists && nativeTab.isHittable {
+            nativeTab.tap()
+            return
+        }
+        let sidebarHome = course.links.matching(NSPredicate(format: "label == %@", "Home")).firstMatch
+        XCTAssertTrue(sidebarHome.waitForExistence(timeout: 6))
+        sidebarHome.tap()
+    }
+
+    private func tapLearnNav() {
+        let nativeTab = app.buttons["artico-tab-courses"]
+        if nativeTab.exists && nativeTab.isHittable {
+            nativeTab.tap()
+            return
+        }
+        let sidebarLearn = course.links.matching(NSPredicate(format: "label == %@", "Learn")).firstMatch
+        XCTAssertTrue(sidebarLearn.waitForExistence(timeout: 6))
+        sidebarLearn.tap()
+    }
+
+    private func tapAccountNav() {
+        let nativeTab = app.buttons["artico-tab-account"]
+        if nativeTab.exists && nativeTab.isHittable {
+            nativeTab.tap()
+            return
+        }
+        let accountButton = course.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == %@", "Account"))
+            .firstMatch
+        XCTAssertTrue(accountButton.waitForExistence(timeout: 6))
+        accountButton.tap()
+    }
+
     func testOriginalHomeArticleAndNativeTabs() {
         launch()
         let orientation = labeled(course.links, "Orientation")
         XCTAssertTrue(orientation.waitForExistence(timeout: 10))
         capture("Artico Home")
+        let collapseSidebar = course.buttons["Collapse sidebar"]
+        let expandSidebar = course.buttons["Expand sidebar"]
+        if collapseSidebar.exists && collapseSidebar.isHittable {
+            collapseSidebar.tap()
+            XCTAssertTrue(expandSidebar.waitForExistence(timeout: 4))
+            capture("Artico iPad Sidebar Collapsed")
+            expandSidebar.tap()
+            XCTAssertTrue(collapseSidebar.waitForExistence(timeout: 4))
+            capture("Artico iPad Sidebar Expanded")
+        } else if expandSidebar.exists && expandSidebar.isHittable {
+            expandSidebar.tap()
+            XCTAssertTrue(collapseSidebar.waitForExistence(timeout: 4))
+            capture("Artico iPad Sidebar Expanded")
+            collapseSidebar.tap()
+            XCTAssertTrue(expandSidebar.waitForExistence(timeout: 4))
+        }
         orientation.tap()
         XCTAssertTrue(text("Before you begin").waitForExistence(timeout: 10))
         let frictionHead = text("Why friction matters")
@@ -65,21 +116,28 @@ final class ArticoUITests: XCTestCase {
         capture("Artico Orientation World Map")
         let howHead = text("How artico works")
         reveal(howHead, swipes: 6)
+        XCTAssertTrue(text("Where everything lives").waitForExistence(timeout: 8))
         course.swipeUp()
-        course.swipeUp()
+        // Wait briefly for the live sandboxed demo iframe to render its Home screen
+        _ = text("Welcome to artico.").waitForExistence(timeout: 8)
+        capture("Artico Orientation Visual Guide")
+        let practicePill = labeled(course.buttons, "Practice")
+        if practicePill.exists && practicePill.isHittable {
+            practicePill.tap()
+            usleep(1_200_000)
+            capture("Artico Orientation Practice Guide")
+        }
         let markComplete = labeled(course.buttons, "Mark as complete")
+        reveal(markComplete, swipes: 18)
         XCTAssertTrue(markComplete.waitForExistence(timeout: 6))
         capture("Artico Orientation End")
-        let learn = app.buttons["artico-tab-courses"]
-        learn.tap()
+        tapLearnNav()
         let social = labeled(course.links, "Social Fluency")
         XCTAssertTrue(social.waitForExistence(timeout: 8))
         social.tap()
         XCTAssertTrue(labeled(course.links, "Greetings").waitForExistence(timeout: 8))
         capture("Artico Course Map")
-        let account = app.buttons["artico-tab-account"]
-        XCTAssertTrue(account.exists)
-        account.tap()
+        tapAccountNav()
         XCTAssertTrue(text("Explanation language").waitForExistence(timeout: 8))
         capture("Artico Account Tab")
     }
@@ -90,10 +148,10 @@ final class ArticoUITests: XCTestCase {
         let ink = labeled(course.otherElements, "Ink")
         reveal(ink, swipes: 4)
         ink.tap()
-        app.buttons["artico-tab-home"].tap()
+        tapHomeNav()
         XCTAssertTrue(labeled(course.links, "Orientation").waitForExistence(timeout: 8))
         capture("Artico Ink Dark Mode")
-        app.buttons["artico-tab-account"].tap()
+        tapAccountNav()
         let paper = labeled(course.otherElements, "Paper")
         reveal(paper, swipes: 4)
         paper.tap()
@@ -109,7 +167,7 @@ final class ArticoUITests: XCTestCase {
             ("नेपाली", "सुरु गर्नुअघि"),
         ]
         for (language, heading) in selections {
-            app.buttons["artico-tab-account"].tap()
+            tapAccountNav()
             let option = text(language)
             XCTAssertTrue(option.waitForExistence(timeout: 6), course.debugDescription)
             option.tap()

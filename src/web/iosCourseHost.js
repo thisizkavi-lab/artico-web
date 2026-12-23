@@ -2,6 +2,7 @@
 export const isArticoIOS = import.meta.env?.MODE === 'ios'
 
 export function nativeNavigation() {
+  if (typeof window !== 'undefined' && window.__ARTICO_DEMO_SANDBOX__) return undefined
   return isArticoIOS ? window.webkit?.messageHandlers?.articoNavigation : undefined
 }
 
@@ -78,4 +79,20 @@ export function subscribeIOSAppReturn(handler) {
   }
   window.addEventListener('artico:app-return', listener)
   return () => window.removeEventListener('artico:app-return', listener)
+}
+
+export function isIOSPadSidebar() {
+  return isArticoIOS && typeof document !== 'undefined' && document.documentElement.dataset.iosSidebar === '1'
+}
+
+export function subscribeIOSLayout(handler) {
+  if (!isArticoIOS || typeof window === 'undefined') return () => {}
+  const listener = (event) => {
+    const padSidebar = typeof event?.detail?.padSidebar === 'boolean'
+      ? event.detail.padSidebar
+      : isIOSPadSidebar()
+    handler(padSidebar)
+  }
+  window.addEventListener('artico:ios-layout', listener)
+  return () => window.removeEventListener('artico:ios-layout', listener)
 }

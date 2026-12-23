@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import Glyph from './Glyph'
 import { savedApplicationCourse } from './breadcrumbPaths'
@@ -20,9 +20,12 @@ import PlanEditor from './planner/PlanEditor'
 import Week from './planner/Week'
 import Recall from './planner/Recall'
 import { MemoryForecastCard } from './planner/MemoryForecastCard'
-import { MemoryFocusReview } from './planner/MemoryFocusReview'
 import { prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
 import './progress.css'
+
+const MemoryFocusReview = lazy(() =>
+  import('./planner/MemoryFocusReview').then((m) => ({ default: m.MemoryFocusReview })),
+)
 
 function Reflection({learning,update,plan,today,w,lang}) {
   const {task,challenge} = scenarios[plan.target]
@@ -203,13 +206,15 @@ export default function Progress({learning,update,reviewDue}) {
   return <div className="pl-page" lang={lang}>
     {round ? (
       round.ids?.length ? (
-        <MemoryFocusReview
-          phraseIds={round.ids}
-          reviewDay={round.reviewDay || today}
-          previewMode={Boolean(round.previewMode)}
-          lang={lang}
-          onClose={()=>{setRound(null);top()}}
-        />
+        <Suspense fallback={null}>
+          <MemoryFocusReview
+            phraseIds={round.ids}
+            reviewDay={round.reviewDay || today}
+            previewMode={Boolean(round.previewMode)}
+            lang={lang}
+            onClose={()=>{setRound(null);top()}}
+          />
+        </Suspense>
       ) : (
         <Recall {...{...round,w,t,lang,today}} finish={()=>{setRound(null);top()}}/>
       )

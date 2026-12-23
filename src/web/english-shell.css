@@ -23,7 +23,7 @@ html[data-artico-boot] body {
   color-scheme: inherit;
 }
 .aw-app.is-english-pilot.al-loading { display: grid; place-items: center; text-align: center; }
-.aw-app.is-artico-ios > .aw-sidebar { display: none; }
+html:not([data-ios-sidebar="1"]) .aw-app.is-artico-ios > .aw-sidebar { display: none; }
 .is-artico-ios {
   -webkit-tap-highlight-color: transparent;
 }
@@ -39,6 +39,21 @@ html[data-artico-boot] body {
 }
 .is-artico-ios .aw-viewport > div {
   padding-bottom: 104px;
+}
+html[data-ios-sidebar="1"] .is-artico-ios .aw-viewport {
+  scroll-padding-bottom: calc(28px + env(safe-area-inset-bottom));
+}
+html[data-ios-sidebar="1"] .is-artico-ios .aw-viewport > div {
+  padding-bottom: calc(28px + env(safe-area-inset-bottom));
+}
+html[data-artico-demo="1"] .is-artico-ios .aw-viewport {
+  scroll-padding-bottom: 24px;
+}
+html[data-artico-demo="1"] .is-artico-ios .aw-viewport > div {
+  padding-bottom: 24px;
+}
+html[data-artico-demo="1"] .is-artico-ios .aw-mobile-nav {
+  margin: 0 12px 10px;
 }
 .aw-icon .aw-icon-fill,
 .aw-icon .aw-icon-ribbon {
@@ -182,9 +197,15 @@ html[data-artico-boot] body {
   border: 1px solid var(--line);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
 }
-.is-english-pilot.is-sidebar-collapsed .aw-destinations a:is(:hover, :focus-visible)::after {
+.is-english-pilot.is-sidebar-collapsed .aw-destinations a:focus-visible::after {
   opacity: 1;
   transform: translateY(-50%) translateX(0);
+}
+@media (hover: hover) and (pointer: fine) {
+  .is-english-pilot.is-sidebar-collapsed .aw-destinations a:hover::after {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
 }
 .is-english-pilot .aw-sidebar-secondary {
   display: flex;

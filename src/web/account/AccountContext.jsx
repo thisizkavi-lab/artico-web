@@ -9,28 +9,34 @@ const IDENTITY_SYNC_KEY = 'artico.account.sync.v1'
 const BOOT_CACHE_KEY = 'artico.account.boot.v1'
 
 function readBootCache() {
-  try {
-    const raw = window.sessionStorage.getItem(BOOT_CACHE_KEY)
-    if (!raw) return null
-    const parsed = JSON.parse(raw)
-    if (!parsed || typeof parsed !== 'object' || !parsed.data) return null
-    if (Date.now() - Number(parsed.at || 0) > 10 * 60 * 1000) return null
-    return parsed.data
-  } catch {
-    return null
+  for (const store of [
+    (() => { try { return window.sessionStorage } catch { return null } })(),
+    (() => { try { return window.localStorage } catch { return null } })(),
+  ]) {
+    if (!store) continue
+    try {
+      const raw = store.getItem(BOOT_CACHE_KEY)
+      if (!raw) continue
+      const parsed = JSON.parse(raw)
+      if (!parsed || typeof parsed !== 'object' || !parsed.data) continue
+      if (Date.now() - Number(parsed.at || 0) > 15 * 60 * 1000) continue
+      return parsed.data
+    } catch {
+      // Ignore corrupt or blocked storage
+    }
   }
+  return null
 }
 
 function writeBootCache(data) {
-  try {
-    window.sessionStorage.setItem(BOOT_CACHE_KEY, JSON.stringify({ at: Date.now(), data }))
-  } catch { /* private mode */ }
+  const payload = JSON.stringify({ at: Date.now(), data })
+  try { window.sessionStorage.setItem(BOOT_CACHE_KEY, payload) } catch { /* private mode */ }
+  try { window.localStorage.setItem(BOOT_CACHE_KEY, payload) } catch { /* private mode */ }
 }
 
 function clearBootCache() {
-  try {
-    window.sessionStorage.removeItem(BOOT_CACHE_KEY)
-  } catch { /* private mode */ }
+  try { window.sessionStorage.removeItem(BOOT_CACHE_KEY) } catch { /* private mode */ }
+  try { window.localStorage.removeItem(BOOT_CACHE_KEY) } catch { /* private mode */ }
 }
 
 const NOTICES = {
@@ -139,7 +145,7 @@ function notifyOtherTabs() {
   } catch { /* private mode */ }
 }
 
-export async function initializeAccount() {
+export function getInitialAccountSnapshot() {
   if (!isProtectedMode()) return null
 
   const current = new URL(window.location.href)
@@ -163,38 +169,13 @@ export async function initializeAccount() {
   let storage = null
   try { storage = window.localStorage } catch { /* private mode */ }
 
-  // Fast-boot path: if we already verified /me in this browser session and no
-  // OAuth/checkout redirect flag is pending, paint immediately from cache and
-  // revalidate silently in the background.
   const cached = !signinFlag && !checkoutFlag ? readBootCache() : null
-  if (cached) {
-    if (typeof document !== 'undefined') {
-      const ents = Array.isArray(cached.entitlements) ? cached.entitlements : []
-      document.documentElement.dataset.articoSocialAccess =
-        Boolean(cached.user) && ents.includes('social-fluency') ? 'open' : 'locked'
-    }
-    selectLearner(cached.user?.id || null, storage)
-    reloadLearnerState()
-    return { data: cached, noticeKey: null, fromCache: true }
-  }
-
-  let data = {
+  const data = cached || {
     user: null,
     entitlements: [],
     socialFluencyStatus: 'signed_out',
     applicationStatus: 'signed_out',
     offer: DEFAULT_ACCOUNT.offer,
-  }
-  try {
-    data = await apiFetch('/me')
-    writeBootCache(data)
-  } catch {
-    data = { ...data, socialFluencyStatus: 'error' }
-  }
-
-  if (signinFlag === 'success') {
-    if (data.user) notifyOtherTabs()
-    else noticeKey = 'signin_error'
   }
 
   if (typeof document !== 'undefined') {
@@ -204,13 +185,18 @@ export async function initializeAccount() {
   }
   selectLearner(data.user?.id || null, storage)
   reloadLearnerState()
-  // Hydrate cloud progress asynchronously without blocking First Contentful Paint.
-  if (data.user?.id && storage) {
-    void hydrateCloudProgress(data.user.id, storage)
-      .then(() => reloadLearnerState())
-      .catch(() => {})
+
+  return {
+    data,
+    noticeKey,
+    signinFlag,
+    fromCache: Boolean(cached),
+    needsInitialFetch: true,
   }
-  return { data, noticeKey, fromCache: false }
+}
+
+export async function initializeAccount() {
+  return getInitialAccountSnapshot()
 }
 
 export function AccountProvider({ initial, children }) {
@@ -221,19 +207,35 @@ export function AccountProvider({ initial, children }) {
 function ConnectedAccountProvider({ initial, children }) {
   const { activeLanguage } = useLanguage()
   const [state, setState] = useState(initial.data)
+  const [loading, setLoading] = useState(!initial.fromCache)
   const [noticeKey, setNoticeKey] = useState(initial.noticeKey)
   const [busy, setBusy] = useState(false)
   const [modal, setModal] = useState(null) // null | { returnTo, showTour }
   const userIdRef = useRef(initial.data.user?.id || null)
+  const fromCacheRef = useRef(Boolean(initial.fromCache))
   const versionRef = useRef(0)
 
-  const refresh = useCallback(async () => {
+  const refresh = useCallback(async ({ isInitial = false } = {}) => {
     const seq = ++versionRef.current
     try {
       const next = await apiFetch('/me')
       if (versionRef.current !== seq) return next
       writeBootCache(next)
       const nextUid = next.user?.id || null
+      if (isInitial && !fromCacheRef.current) {
+        let storage = null
+        try { storage = window.localStorage } catch { /* private mode */ }
+        userIdRef.current = nextUid
+        selectLearner(nextUid, storage)
+        reloadLearnerState()
+        if (initial.signinFlag === 'success') {
+          if (next.user) notifyOtherTabs()
+          else setNoticeKey('signin_error')
+        }
+        setState(next)
+        setLoading(false)
+        return next
+      }
       if (nextUid !== userIdRef.current) {
         clearBootCache()
         // Account switched in another tab -> reload cleanly so per-account progress swaps safely
@@ -241,15 +243,17 @@ function ConnectedAccountProvider({ initial, children }) {
         return next
       }
       setState(next)
+      setLoading(false)
       return next
     } catch {
+      if (isInitial) setLoading(false)
       return null
     }
-  }, [])
+  }, [initial.signinFlag])
 
   useEffect(() => {
-    if (initial.fromCache) {
-      void refresh().then((fresh) => {
+    if (initial.needsInitialFetch || initial.fromCache) {
+      void refresh({ isInitial: true }).then((fresh) => {
         try {
           if (fresh?.user?.id && window.localStorage) {
             void hydrateCloudProgress(fresh.user.id, window.localStorage)
@@ -419,7 +423,7 @@ function ConnectedAccountProvider({ initial, children }) {
 
   const value = {
     enabled: true,
-    loading: false,
+    loading,
     busy,
     user: state.user || null,
     accountBadge: state.user?.badge || state.accountBadge || null,

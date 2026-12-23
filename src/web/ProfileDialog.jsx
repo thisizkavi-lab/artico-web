@@ -1,11 +1,15 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useId, useRef, useState } from 'react'
 import { Icon } from './components'
 import Glyph from './Glyph'
 import { getLearnerVoiceGender } from './voicePreference'
 import { LanguageSelector, useLanguage } from './Language'
-import { FloatingClockSettings } from './floating-clock/FloatingClock'
 import { isArticoIOS, triggerIOSHaptic } from './iosCourseHost'
 import { PersonAvatar } from './social-fluency/components/PersonAvatar'
+
+const FloatingClockSettings =
+  import.meta.env.MODE === 'ios'
+    ? null
+    : lazy(() => import('./floating-clock/FloatingClock').then((m) => ({ default: m.FloatingClockSettings })))
 import {
   avatarOptions,
   learningProfiles,
@@ -787,7 +791,11 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
       <Profile preferences={preferences} orientationAnswers={orientationAnswers} onClose={onClose} />
       {storageAvailable === false && <small role="status">{t('Storage is unavailable. Progress may be lost when you close this tab.')}</small>}
       <Preferences {...preferences} />
-      {!isArticoIOS && <FloatingClockSettings />}
+      {!isArticoIOS && FloatingClockSettings && (
+        <Suspense fallback={null}>
+          <FloatingClockSettings />
+        </Suspense>
+      )}
       {!preferences.persistent && <small role="status">{t('Settings are saved for this visit only.')}</small>}
       <div className="ap-shortcuts">
         <a href="#/connect" onClick={onClose}>

@@ -77,12 +77,23 @@
   color: var(--ui-link, #2255cc);
 }
 
+.la-stage.is-phone {
+  width: 100%;
+  max-width: 404px;
+  margin-inline: auto;
+  border-radius: 26px;
+}
+
 .la-viewport {
   position: relative;
   width: 100%;
   aspect-ratio: 1160 / 700;
   overflow: hidden;
   background: var(--ui-canvas, #f6f4ef);
+}
+
+.la-viewport.is-phone {
+  aspect-ratio: 390 / 620;
 }
 
 .la-camera {
@@ -111,6 +122,11 @@
   background: var(--ui-canvas, #f6f4ef);
   opacity: 0;
   transition: opacity 220ms ease;
+}
+
+.la-iframe.is-phone {
+  width: 390px;
+  height: 620px;
 }
 
 .la-iframe.is-native {
@@ -233,6 +249,37 @@
 
 .la-cursor.is-pressing svg {
   transform: scale(0.84);
+}
+
+/* Soft fingertip touch indicator for phone / iOS stages */
+.la-touch-dot {
+  position: absolute;
+  left: -15px;
+  top: -15px;
+  z-index: 40;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+  transform-origin: 15px 15px;
+  will-change: transform;
+}
+
+.la-touch-core {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ui-action, #2255cc) 28%, rgba(255, 255, 255, 0.72));
+  border: 2.5px solid #ffffff;
+  box-shadow:
+    0 0 0 1.5px color-mix(in srgb, var(--ui-action, #2255cc) 55%, transparent),
+    0 6px 16px rgba(14, 20, 32, 0.24);
+  transition: transform 130ms cubic-bezier(0.22, 1, 0.36, 1), background-color 130ms ease;
+}
+
+.la-touch-dot.is-pressing .la-touch-core {
+  transform: scale(0.78);
+  background: color-mix(in srgb, var(--ui-action, #2255cc) 48%, rgba(255, 255, 255, 0.5));
 }
 
 /* Bottom control dock */

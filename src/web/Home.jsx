@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLanguage } from './Language'
 import { emptyLearning, isGuidePath, parseRoute } from './learning'
 import { prepareFirstScreen } from './prepareRoute'
@@ -10,8 +10,11 @@ import { resumePath } from './social-fluency/lib/resume.js'
 import { asDate, duePhrases, endOfPlan, PLAN_KEY, readPlan, readReviews } from './planner/schedule'
 import { prioritizeDueCards, shiftDayKey, summarizeMemory } from './planner/fsrs'
 import { MemoryForecastCard } from './planner/MemoryForecastCard'
-import { MemoryFocusReview } from './planner/MemoryFocusReview'
 import { words } from './planner/words'
+
+const MemoryFocusReview = lazy(() =>
+  import('./planner/MemoryFocusReview').then((m) => ({ default: m.MemoryFocusReview })),
+)
 import { lessonTitle, prettyDate, spanTime } from './planner/shared'
 import { activityKey, currentHomePlan, homeCopy, homeStudyAction, previouslyOpened, vocabularyHref } from './homeOverview'
 import { homeClock, homeGreeting, readGreetingClock, saveGreetingDay } from './homeGreeting'
@@ -207,13 +210,15 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   return (
     <div className="aw-page aw-library-page ah-page ah-home" lang={lang}>
       {memoryReview && (
-        <MemoryFocusReview
-          phraseIds={memoryReview.phraseIds}
-          reviewDay={memoryReview.reviewDay}
-          previewMode={memoryReview.previewMode}
-          lang={lang}
-          onClose={() => setMemoryReview(null)}
-        />
+        <Suspense fallback={null}>
+          <MemoryFocusReview
+            phraseIds={memoryReview.phraseIds}
+            reviewDay={memoryReview.reviewDay}
+            previewMode={memoryReview.previewMode}
+            lang={lang}
+            onClose={() => setMemoryReview(null)}
+          />
+        </Suspense>
       )}
       <header className="path-heading"><h1>
         {greeting.before}{greeting.name && <bdi dir="auto">{greeting.name}</bdi>}{greeting.after}

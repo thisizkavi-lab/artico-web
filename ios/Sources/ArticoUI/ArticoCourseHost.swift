@@ -10,11 +10,11 @@ import ArticoCore
 public struct ArticoCourseHost: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @State private var navigation: CourseNavigation
     @State private var presentation: CoursePresentation?
     @State private var keyboardVisible = false
     @State private var splashDone = false
-    @State private var mountWebView = false
     @State private var wasBackgrounded = false
     private let launch: CourseLaunch
 
@@ -27,118 +27,127 @@ public struct ArticoCourseHost: View {
     public var body: some View {
         let theme = navigation.theme
         let showSplash = !navigation.isReady || !splashDone
-        let showTabBar = !showSplash && !keyboardVisible && !navigation.chromeHidden
-        Group {
-            if let root = CourseResources.webRoot() {
-                ZStack {
-                    if mountWebView {
-                        CourseWebView(root: root, launch: launch, navigation: navigation) { page in
+        GeometryReader { proxy in
+            let usePadSidebar = UIDevice.current.userInterfaceIdiom == .pad
+                && horizontalSizeClass == .regular
+                && proxy.size.width > 760
+            let showTabBar = !usePadSidebar && !showSplash && !keyboardVisible && !navigation.chromeHidden
+            Group {
+                if let root = CourseResources.webRoot() {
+                    ZStack {
+                        CourseWebView(
+                            root: root,
+                            launch: launch,
+                            navigation: navigation,
+                            initialPadSidebar: usePadSidebar
+                        ) { page in
                             presentation = page
                         }
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .ignoresSafeArea(edges: usePadSidebar ? .bottom : [])
                         .accessibilityHidden(showSplash)
+
+                        if showTabBar {
+                            VStack(spacing: 0) {
+                                Spacer(minLength: 0)
+                                ZStack(alignment: .bottom) {
+                                    LinearGradient(
+                                        stops: [
+                                            .init(color: theme.paper.opacity(0), location: 0.0),
+                                            .init(color: theme.paper.opacity(0.84), location: 0.55),
+                                            .init(color: theme.paper, location: 1.0),
+                                        ],
+                                        startPoint: .top,
+                                        endPoint: .bottom
+                                    )
+                                    .frame(maxWidth: .infinity)
+                                    .frame(height: 112)
+                                    .ignoresSafeArea(edges: .bottom)
+                                    .allowsHitTesting(false)
+
+                                    CourseTabBar(navigation: navigation, theme: theme)
+                                }
+                            }
+                            .transition(reduceMotion ? .opacity : .move(edge: .bottom).combined(with: .opacity))
+                        }
+
+                        if showSplash {
+                            ArticoLaunchSplash(theme: theme, reduceMotion: reduceMotion) {
+                                splashDone = true
+                            }
+                            .transition(reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 1.025)))
+                            .zIndex(10)
+                        }
                     }
-
-                    if showTabBar {
-                        VStack(spacing: 0) {
-                            Spacer(minLength: 0)
-                            ZStack(alignment: .bottom) {
-                                LinearGradient(
-                                    stops: [
-                                        .init(color: theme.paper.opacity(0), location: 0.0),
-                                        .init(color: theme.paper.opacity(0.84), location: 0.55),
-                                        .init(color: theme.paper, location: 1.0),
-                                    ],
-                                    startPoint: .top,
-                                    endPoint: .bottom
-                                )
-                                .frame(maxWidth: .infinity)
-                                .frame(height: 112)
-                                .ignoresSafeArea(edges: .bottom)
-                                .allowsHitTesting(false)
-
-                                CourseTabBar(navigation: navigation, theme: theme)
+                    .animation(reduceMotion ? nil : .easeOut(duration: 0.16), value: showSplash)
+                    .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: theme)
+                    .animation(reduceMotion ? nil : .spring(response: 0.30, dampingFraction: 0.86), value: showTabBar)
+                    .onAppear {
+                        navigation.syncPadSidebar(usePadSidebar)
+                        CourseAudioBridge.configurePlaybackSession()
+                        CourseMediaRemote.shared.attach { command in
+                            navigation.dispatchMediaCommand(command)
+                        }
+                    }
+                    .onChange(of: usePadSidebar) { _, enabled in
+                        navigation.syncPadSidebar(enabled)
+                    }
+                    .onChange(of: scenePhase) { _, phase in
+                        if phase == .background {
+                            wasBackgrounded = true
+                            CourseMediaRemote.shared.clearIdleLock()
+                        } else if phase == .active {
+                            CourseAudioBridge.reactivateIfNeeded()
+                            if wasBackgrounded {
+                                wasBackgrounded = false
+                                if navigation.isReady {
+                                    navigation.dispatchAppReturn()
+                                }
+                            }
+                            if let pending = CourseShortcutRouter.shared.consumePendingRoute() {
+                                navigation.navigate(to: pending)
                             }
                         }
-                        .transition(reduceMotion ? .opacity : .move(edge: .bottom).combined(with: .opacity))
                     }
-
-                    if showSplash {
-                        ArticoLaunchSplash(theme: theme, reduceMotion: reduceMotion) {
-                            splashDone = true
-                        }
-                        .transition(reduceMotion ? .opacity : .opacity.combined(with: .scale(scale: 1.025)))
-                        .zIndex(10)
-                    }
-                }
-                .animation(reduceMotion ? nil : .easeOut(duration: 0.22), value: showSplash)
-                .animation(reduceMotion ? nil : .easeInOut(duration: 0.2), value: theme)
-                .animation(reduceMotion ? nil : .spring(response: 0.30, dampingFraction: 0.86), value: showTabBar)
-                .task {
-                    // Defer WKWebView process spin-up by one frame so Metal/CoreAnimation
-                    // starts the splash choreography at 120fps with zero main-thread hitch.
-                    if !mountWebView {
-                        try? await Task.sleep(for: .milliseconds(reduceMotion ? 0 : 40))
-                        mountWebView = true
-                    }
-                }
-                .onAppear {
-                    CourseAudioBridge.configurePlaybackSession()
-                    CourseMediaRemote.shared.attach { command in
-                        navigation.dispatchMediaCommand(command)
-                    }
-                }
-                .onChange(of: scenePhase) { _, phase in
-                    if phase == .background {
-                        wasBackgrounded = true
-                        CourseMediaRemote.shared.clearIdleLock()
-                    } else if phase == .active {
-                        CourseAudioBridge.reactivateIfNeeded()
-                        if wasBackgrounded {
-                            wasBackgrounded = false
-                            if navigation.isReady {
-                                navigation.dispatchAppReturn()
+                    .onChange(of: navigation.isReady) { _, ready in
+                        if ready {
+                            navigation.syncPadSidebar(usePadSidebar)
+                            if let pending = CourseShortcutRouter.shared.consumePendingRoute() {
+                                navigation.navigate(to: pending)
                             }
                         }
-                        if let pending = CourseShortcutRouter.shared.consumePendingRoute() {
-                            navigation.navigate(to: pending)
+                    }
+                    .onReceive(NotificationCenter.default.publisher(for: .articoNavigateToRoute)) { note in
+                        if let route = note.object as? String {
+                            _ = CourseShortcutRouter.shared.consumePendingRoute()
+                            navigation.navigate(to: route)
                         }
                     }
-                }
-                .onChange(of: navigation.isReady) { _, ready in
-                    if ready, let pending = CourseShortcutRouter.shared.consumePendingRoute() {
-                        navigation.navigate(to: pending)
+                    .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillShowNotification)) { _ in
+                        keyboardVisible = true
                     }
-                }
-                .onReceive(NotificationCenter.default.publisher(for: .articoNavigateToRoute)) { note in
-                    if let route = note.object as? String {
-                        _ = CourseShortcutRouter.shared.consumePendingRoute()
-                        navigation.navigate(to: route)
+                    .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillHideNotification)) { _ in
+                        keyboardVisible = false
                     }
-                }
-                .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillShowNotification)) { _ in
-                    keyboardVisible = true
-                }
-                .onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillHideNotification)) { _ in
-                    keyboardVisible = false
-                }
-                .onReceive(NotificationCenter.default.publisher(for: AVAudioSession.routeChangeNotification)) { note in
-                    guard let reasonRaw = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt,
-                          reasonRaw == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue else { return }
-                    navigation.pauseMedia()
-                }
-                .onReceive(NotificationCenter.default.publisher(for: AVAudioSession.interruptionNotification)) { note in
-                    guard let typeRaw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
-                          let type = AVAudioSession.InterruptionType(rawValue: typeRaw) else { return }
-                    if type == .began {
+                    .onReceive(NotificationCenter.default.publisher(for: AVAudioSession.routeChangeNotification)) { note in
+                        guard let reasonRaw = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt,
+                              reasonRaw == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue else { return }
                         navigation.pauseMedia()
-                    } else if type == .ended {
-                        CourseAudioBridge.reactivateIfNeeded()
                     }
+                    .onReceive(NotificationCenter.default.publisher(for: AVAudioSession.interruptionNotification)) { note in
+                        guard let typeRaw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+                              let type = AVAudioSession.InterruptionType(rawValue: typeRaw) else { return }
+                        if type == .began {
+                            navigation.pauseMedia()
+                        } else if type == .ended {
+                            CourseAudioBridge.reactivateIfNeeded()
+                        }
+                    }
+                } else {
+                    ContentUnavailableView("artico course bundle is missing", systemImage: "book.closed")
                 }
-            } else {
-                ContentUnavailableView("artico course bundle is missing", systemImage: "book.closed")
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .background {
             ZStack {
@@ -196,7 +205,11 @@ private struct ExternalCoursePage: UIViewControllerRepresentable {
 private struct CourseFileShareSheet: UIViewControllerRepresentable {
     let url: URL
     func makeUIViewController(context: Context) -> UIActivityViewController {
-        UIActivityViewController(activityItems: [url], applicationActivities: nil)
+        let controller = UIActivityViewController(activityItems: [url], applicationActivities: nil)
+        if let popover = controller.popoverPresentationController {
+            popover.permittedArrowDirections = []
+        }
+        return controller
     }
     func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
 }
@@ -264,7 +277,16 @@ private struct CoursePDFPreview: View {
         let controller = UIPrintInteractionController.shared
         controller.printInfo = printInfo
         controller.printingItem = url
-        controller.present(animated: true)
+        if UIDevice.current.userInterfaceIdiom == .pad,
+           let scene = UIApplication.shared.connectedScenes
+               .compactMap({ $0 as? UIWindowScene })
+               .first(where: { $0.activationState == .foregroundActive }),
+           let window = scene.windows.first(where: \.isKeyWindow) ?? scene.windows.first {
+            let anchor = CGRect(x: max(16, window.bounds.width - 112), y: 56, width: 44, height: 44)
+            controller.present(from: anchor, in: window, animated: true)
+        } else {
+            controller.present(animated: true)
+        }
     }
 }
 
@@ -289,6 +311,10 @@ private struct ArticoLaunchSplash: View {
     private let restLetters = ["r", "t", "i", "c", "o"]
 
     var body: some View {
+        let isPad = UIDevice.current.userInterfaceIdiom == .pad
+        let wordSize: CGFloat = isPad ? 62 : 52
+        let dotSize: CGFloat = isPad ? 13.5 : 11.5
+        let collapsedOffset: CGFloat = isPad ? 76 : 64
         let wordColor = theme.wordmarkInk
         let dotColor = theme.wordmarkDot
 
@@ -297,7 +323,7 @@ private struct ArticoLaunchSplash: View {
 
             HStack(alignment: .firstTextBaseline, spacing: -1.6) {
                 Text("a")
-                    .font(.custom("Georgia-Bold", size: 52))
+                    .font(.custom("Georgia-Bold", size: wordSize))
                     .foregroundStyle(wordColor)
                     .opacity((aShown || reduceMotion) ? 1 : 0)
                     .scaleEffect((aShown || reduceMotion) ? 1.0 : 0.72, anchor: .bottom)
@@ -305,7 +331,7 @@ private struct ArticoLaunchSplash: View {
                 ForEach(Array(restLetters.enumerated()), id: \.offset) { index, letter in
                     let shown = reduceMotion || index < revealedCount
                     Text(letter)
-                        .font(.custom("Georgia-Bold", size: 52))
+                        .font(.custom("Georgia-Bold", size: wordSize))
                         .foregroundStyle(wordColor)
                         .opacity(shown ? 1 : 0)
                         .offset(x: shown ? 0 : -8, y: shown ? 0 : 6)
@@ -315,12 +341,12 @@ private struct ArticoLaunchSplash: View {
                 if reduceMotion {
                     Circle()
                         .fill(dotColor)
-                        .frame(width: 11.5, height: 11.5)
+                        .frame(width: dotSize, height: dotSize)
                         .padding(.leading, 3.5)
                 } else {
                     Circle()
                         .fill(dotColor)
-                        .frame(width: 11.5, height: 11.5)
+                        .frame(width: dotSize, height: dotSize)
                         .padding(.leading, 3.5)
                         .keyframeAnimator(
                             initialValue: SplashDotKeyframe(
@@ -337,40 +363,40 @@ private struct ArticoLaunchSplash: View {
                                 .opacity(value.opacity)
                         } keyframes: { _ in
                             KeyframeTrack(\.y) {
-                                CubicKeyframe(-82, duration: 0.02)
-                                CubicKeyframe(0, duration: 0.19)
-                                CubicKeyframe(-22, duration: 0.12)
-                                CubicKeyframe(0, duration: 0.11)
-                                CubicKeyframe(-5.5, duration: 0.07)
-                                CubicKeyframe(0, duration: 0.06)
+                                CubicKeyframe(-82, duration: 0.015)
+                                CubicKeyframe(0, duration: 0.15)
+                                CubicKeyframe(-19, duration: 0.09)
+                                CubicKeyframe(0, duration: 0.085)
+                                CubicKeyframe(-4.5, duration: 0.05)
+                                CubicKeyframe(0, duration: 0.045)
                                 LinearKeyframe(0, duration: 1.20)
                             }
                             KeyframeTrack(\.scaleX) {
-                                LinearKeyframe(0.88, duration: 0.15)
-                                LinearKeyframe(1.30, duration: 0.06)
-                                LinearKeyframe(0.90, duration: 0.12)
-                                LinearKeyframe(1.12, duration: 0.11)
-                                LinearKeyframe(0.97, duration: 0.07)
-                                LinearKeyframe(1.00, duration: 0.06)
+                                LinearKeyframe(0.88, duration: 0.12)
+                                LinearKeyframe(1.28, duration: 0.045)
+                                LinearKeyframe(0.91, duration: 0.09)
+                                LinearKeyframe(1.11, duration: 0.085)
+                                LinearKeyframe(0.98, duration: 0.05)
+                                LinearKeyframe(1.00, duration: 0.045)
                                 LinearKeyframe(1.00, duration: 1.20)
                             }
                             KeyframeTrack(\.scaleY) {
-                                LinearKeyframe(1.14, duration: 0.15)
-                                LinearKeyframe(0.70, duration: 0.06)
-                                LinearKeyframe(1.12, duration: 0.12)
-                                LinearKeyframe(0.88, duration: 0.11)
-                                LinearKeyframe(1.03, duration: 0.07)
-                                LinearKeyframe(1.00, duration: 0.06)
+                                LinearKeyframe(1.14, duration: 0.12)
+                                LinearKeyframe(0.72, duration: 0.045)
+                                LinearKeyframe(1.10, duration: 0.09)
+                                LinearKeyframe(0.89, duration: 0.085)
+                                LinearKeyframe(1.02, duration: 0.05)
+                                LinearKeyframe(1.00, duration: 0.045)
                                 LinearKeyframe(1.00, duration: 1.20)
                             }
                             KeyframeTrack(\.opacity) {
-                                LinearKeyframe(1.0, duration: 0.05)
-                                LinearKeyframe(1.0, duration: 1.72)
+                                LinearKeyframe(1.0, duration: 0.04)
+                                LinearKeyframe(1.0, duration: 1.60)
                             }
                         }
                 }
             }
-            .offset(x: (expanded || reduceMotion) ? 0 : 64)
+            .offset(x: (expanded || reduceMotion) ? 0 : collapsedOffset)
             .accessibilityLabel("Opening artico")
         }
         .ignoresSafeArea()
@@ -380,30 +406,30 @@ private struct ArticoLaunchSplash: View {
                 return
             }
             // Beat 1 (0ms): 'a' springs immediately into center in the user's exact active theme
-            withAnimation(.spring(response: 0.24, dampingFraction: 0.70)) {
+            withAnimation(.spring(response: 0.20, dampingFraction: 0.72)) {
                 aShown = true
             }
-            // Beat 2 (150ms, overlapping seamlessly): 'a' glides left while 'r t i c o' unfurl
-            try? await Task.sleep(for: .milliseconds(150))
-            withAnimation(.spring(response: 0.34, dampingFraction: 0.82)) {
+            // Beat 2 (90ms, overlapping seamlessly): 'a' glides left while 'r t i c o' unfurl
+            try? await Task.sleep(for: .milliseconds(90))
+            withAnimation(.spring(response: 0.28, dampingFraction: 0.82)) {
                 expanded = true
             }
             for step in 1...restLetters.count {
-                try? await Task.sleep(for: .milliseconds(36))
-                withAnimation(.spring(response: 0.28, dampingFraction: 0.76)) {
+                try? await Task.sleep(for: .milliseconds(24))
+                withAnimation(.spring(response: 0.24, dampingFraction: 0.78)) {
                     revealedCount = step
                 }
             }
             // Beat 3 (overlapping right as 'o' lands): coral dot drops from above & bounces twice
-            try? await Task.sleep(for: .milliseconds(55))
+            try? await Task.sleep(for: .milliseconds(25))
             dotTrigger.toggle()
             // Tactile light Taptic click synced with first baseline landing
-            try? await Task.sleep(for: .milliseconds(210))
+            try? await Task.sleep(for: .milliseconds(165))
             CourseHaptics.trigger("light")
-            // Set settled resting state well inside the 1.2s hold, then dissolve cleanly into live screen
-            try? await Task.sleep(for: .milliseconds(360))
+            // Finish crisp bounce and dissolve cleanly into live screen (~640ms total)
+            try? await Task.sleep(for: .milliseconds(210))
             dotSettled = true
-            try? await Task.sleep(for: .milliseconds(110))
+            try? await Task.sleep(for: .milliseconds(30))
             onComplete()
         }
     }
@@ -770,6 +796,7 @@ private final class CourseNavigation {
     var chromeHidden = false
     var chromeScrim = false
     var isReady = false
+    @ObservationIgnored var padSidebarEnabled = false
     @ObservationIgnored weak var webView: WKWebView?
 
     init(initialRoute: String = "/home") {
@@ -867,6 +894,14 @@ private final class CourseNavigation {
         webView?.evaluateJavaScript(
             "window.dispatchEvent(new CustomEvent('artico:app-return', { detail: { kind: 'foreground' } }));"
         )
+    }
+
+    func syncPadSidebar(_ enabled: Bool) {
+        padSidebarEnabled = enabled
+        let js = enabled
+            ? "document.documentElement.dataset.iosSidebar = '1'; window.dispatchEvent(new CustomEvent('artico:ios-layout', { detail: { padSidebar: true } }));"
+            : "delete document.documentElement.dataset.iosSidebar; window.dispatchEvent(new CustomEvent('artico:ios-layout', { detail: { padSidebar: false } }));"
+        webView?.evaluateJavaScript(js)
     }
 }
 
@@ -1007,10 +1042,17 @@ private struct CourseWebView: UIViewRepresentable {
     let root: URL
     let launch: CourseLaunch
     let navigation: CourseNavigation
+    let initialPadSidebar: Bool
     let onPresent: (CoursePresentation) -> Void
 
     func makeCoordinator() -> Coordinator {
-        Coordinator(root: root, launch: launch, navigation: navigation, present: onPresent)
+        Coordinator(
+            root: root,
+            launch: launch,
+            navigation: navigation,
+            initialPadSidebar: initialPadSidebar,
+            present: onPresent
+        )
     }
 
     func makeUIView(context: Context) -> WKWebView {
@@ -1055,13 +1097,21 @@ private struct CourseWebView: UIViewRepresentable {
         let root: URL
         let launch: CourseLaunch
         weak var navigation: CourseNavigation?
+        let initialPadSidebar: Bool
         var present: (CoursePresentation) -> Void
         private var lastRoute: String
 
-        init(root: URL, launch: CourseLaunch, navigation: CourseNavigation, present: @escaping (CoursePresentation) -> Void) {
+        init(
+            root: URL,
+            launch: CourseLaunch,
+            navigation: CourseNavigation,
+            initialPadSidebar: Bool,
+            present: @escaping (CoursePresentation) -> Void
+        ) {
             self.root = root
             self.launch = launch
             self.navigation = navigation
+            self.initialPadSidebar = initialPadSidebar
             self.present = present
             self.lastRoute = launch.route
         }
@@ -1087,6 +1137,9 @@ private struct CourseWebView: UIViewRepresentable {
 
         func initialPreferences() -> String {
             var scripts: [String] = []
+            if initialPadSidebar {
+                scripts.append("document.documentElement.dataset.iosSidebar = '1';")
+            }
             if let language = launch.language, ["en", "ja", "zh", "ko", "ne"].contains(language) {
                 scripts.append("try { localStorage.setItem('artico.explanation-language.v1', '\(language)'); } catch {}")
             }
@@ -1118,11 +1171,17 @@ private struct CourseWebView: UIViewRepresentable {
                 } catch {}
                 """)
             }
-            if !scripts.isEmpty {
-                return scripts.joined(separator: "\n")
+            if !launch.isTest && launch.host == "app.artico.local" {
+                let migration = CourseProgressMigration.script()
+                if !migration.isEmpty { scripts.append(migration) }
             }
-            guard launch.host == "app.artico.local" else { return "" }
-            return CourseProgressMigration.script()
+            return scripts.joined(separator: "\n")
+        }
+
+        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+            if let nav = self.navigation {
+                nav.syncPadSidebar(nav.padSidebarEnabled)
+            }
         }
 
         func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {

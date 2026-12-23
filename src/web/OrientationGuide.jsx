@@ -4,12 +4,11 @@ import PathArtwork from './PathArtwork'
 import Glyph from './Glyph'
 import OrientationAccentMap, { WORLD_ACCENTS } from './OrientationAccentMap'
 import { FrictionVisual, LoopMiniArt } from './OrientationArtwork'
-import { isArticoIOS, triggerIOSHaptic } from './iosCourseHost'
+import { triggerIOSHaptic } from './iosCourseHost'
 import { prefersReducedMotion } from './completionFeedback'
 import './orientation-guide.css'
 
-const GuideWalkthrough =
-  import.meta.env.MODE === 'ios' ? null : lazy(() => import('./guide/GuideWalkthrough'))
+const GuideWalkthrough = lazy(() => import('./guide/GuideWalkthrough'))
 
 export { WORLD_ACCENTS }
 
@@ -382,37 +381,23 @@ export default function OrientationGuide({ completion }) {
         <div className="og-body">
           <p>{copy.b5Lead}</p>
 
-          {!isArticoIOS && GuideWalkthrough ? (
-            <Suspense
-              fallback={
-                <div className="og-loop-grid">
-                  {copy.loop.map((step) => (
-                    <div key={step.kind} className="og-loop-item">
-                      <div className="og-loop-art">
-                        <LoopMiniArt kind={step.kind} />
-                      </div>
-                      <h3>{step.title}</h3>
-                      <p>{step.body}</p>
+          <Suspense
+            fallback={
+              <div className="og-loop-grid">
+                {copy.loop.map((step) => (
+                  <div key={step.kind} className="og-loop-item">
+                    <div className="og-loop-art">
+                      <LoopMiniArt kind={step.kind} />
                     </div>
-                  ))}
-                </div>
-              }
-            >
-              <GuideWalkthrough />
-            </Suspense>
-          ) : (
-            <div className="og-loop-grid">
-              {copy.loop.map((step) => (
-                <div key={step.kind} className="og-loop-item">
-                  <div className="og-loop-art">
-                    <LoopMiniArt kind={step.kind} />
+                    <h3>{step.title}</h3>
+                    <p>{step.body}</p>
                   </div>
-                  <h3>{step.title}</h3>
-                  <p>{step.body}</p>
-                </div>
-              ))}
-            </div>
-          )}
+                ))}
+              </div>
+            }
+          >
+            <GuideWalkthrough />
+          </Suspense>
 
           <div className="og-paths-block">
             <h3 className="og-paths-heading">{copy.pathsHeading}</h3>

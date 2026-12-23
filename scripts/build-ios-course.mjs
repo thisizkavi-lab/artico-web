@@ -83,31 +83,40 @@ function compactFontWeights(stylesheet) {
 async function bundleFonts() {
   const index = join(course, 'index.html')
   const html = await readFile(index, 'utf8')
-  // All supported scripts must work offline. Latin fonts and language labels
-  // are already in public/fonts, together with licenses for all families.
-  const sheets = await Promise.all(Object.values(languageFonts).map(download))
-  const stylesheetText = sheets.map(sheet => sheet.toString('utf8')).join('\n')
-  const urls = /url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g
-  const files = new Map()
-  const css = stylesheetText.replace(urls, (_, address) => {
-    const pathname = new URL(address).pathname
-    const extMatch = /\.([a-z0-9]{2,6})$/i.exec(pathname)
-    const extension = extMatch ? extMatch[1].toLowerCase() : 'woff2'
-    const name = createHash('sha256').update(address).digest('hex').slice(0, 20) + '.' + extension
-    files.set(address, name)
-    return 'url("./' + name + '")'
-  })
-  if (!files.size) throw new Error('No font files were returned by the typography stylesheet.')
+  // All supported scripts must work offline. Write one compact local CSS file
+  // per script so LanguageProvider loads only the active language asynchronously
+  // after first paint (avoiding a 293 KB render-blocking stylesheet on startup).
   const folder = join(course, 'assets/fonts')
   await mkdir(folder, { recursive: true })
+  const urls = /url\((https:\/\/fonts\.gstatic\.com\/[^)]+)\)/g
+  const files = new Map()
+  const langEntries = Object.entries(languageFonts)
+  const sheets = await Promise.all(langEntries.map(([, href]) => download(href)))
+
+  for (let i = 0; i < langEntries.length; i += 1) {
+    const [lang] = langEntries[i]
+    const stylesheetText = sheets[i].toString('utf8')
+    const css = stylesheetText.replace(urls, (_, address) => {
+      const pathname = new URL(address).pathname
+      const extMatch = /\.([a-z0-9]{2,6})$/i.exec(pathname)
+      const extension = extMatch ? extMatch[1].toLowerCase() : 'woff2'
+      const name = createHash('sha256').update(address).digest('hex').slice(0, 20) + '.' + extension
+      files.set(address, name)
+      return 'url("./' + name + '")'
+    })
+    await writeFile(join(folder, `${lang}.css`), compactFontWeights(css))
+  }
+
+  if (!files.size) throw new Error('No font files were returned by the typography stylesheet.')
   const entries = [...files]
   for (let start = 0; start < entries.length; start += 18) {
     await Promise.all(entries.slice(start, start + 18).map(async ([source, name]) =>
       writeFile(join(folder, name), await download(source))))
   }
-  await writeFile(join(folder, 'artico.css'), compactFontWeights(css))
-  await writeFile(index, html.replace('</head>', '<link rel="stylesheet" href="./assets/fonts/artico.css">\n  </head>')
-    .replace(/^\s*<link rel="preconnect" href="https:\/\/fonts\.(?:googleapis|gstatic)\.com"[^>]*\/>\s*$/gm, ''))
+  await writeFile(
+    index,
+    html.replace(/^\s*<link rel="preconnect" href="https:\/\/fonts\.(?:googleapis|gstatic)\.com"[^>]*\/>\s*$/gm, ''),
+  )
 }
 
 try {

@@ -101,13 +101,43 @@
           window.__ARTICO_DEMO_MUTED__ = true
           document.documentElement.dataset.articoDemo = '1'
           document.documentElement.dataset.articoBoot = demoTheme
+          if (params.get('device') === 'desktop' || (!params.get('device') && window.innerWidth > 760)) {
+            document.documentElement.dataset.iosSidebar = '1'
+          }
 
-          // Mute audio & speech synthesis during automated choreography; interactive mode unmutes cleanly.
+          const demoAudioGains = []
+          window.__ARTICO_SET_DEMO_MUTED__ = function (muted) {
+            window.__ARTICO_DEMO_MUTED__ = Boolean(muted)
+            for (const g of demoAudioGains) {
+              try { g.gain.value = window.__ARTICO_DEMO_MUTED__ ? 0 : 1 } catch {}
+            }
+          }
+
+          // Mute HTMLMediaElement, SpeechSynthesis, and Web Audio during automated choreography;
+          // interactive ("Try it live") mode unmutes cleanly without freezing AudioContext clocks.
           try {
             const origPlay = HTMLMediaElement.prototype.play
             HTMLMediaElement.prototype.play = function (...args) {
               if (window.__ARTICO_DEMO_MUTED__) return Promise.resolve()
               return origPlay.apply(this, args)
+            }
+          } catch {}
+          try {
+            const destGainMap = new WeakMap()
+            const origConnect = AudioNode.prototype.connect
+            AudioNode.prototype.connect = function (dest, ...rest) {
+              if (dest && this.context && dest === this.context.destination) {
+                let gate = destGainMap.get(this.context)
+                if (!gate) {
+                  gate = this.context.createGain()
+                  gate.gain.value = window.__ARTICO_DEMO_MUTED__ ? 0 : 1
+                  origConnect.call(gate, dest)
+                  destGainMap.set(this.context, gate)
+                  demoAudioGains.push(gate)
+                }
+                return origConnect.call(this, gate, ...rest)
+              }
+              return origConnect.call(this, dest, ...rest)
             }
           } catch {}
           try {

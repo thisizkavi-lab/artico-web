@@ -71,12 +71,17 @@ export function LanguageProvider({ children }) {
   }, [])
 
   // The language picker and English typefaces are already local. Load only
-  // the active explanation script, after the initial render.
+  // the active explanation script, after the initial render (from bundled
+  // local stylesheets on iOS or Google Fonts on web).
   useEffect(() => {
-    if (import.meta.env?.MODE === 'ios' || !languageFonts[activeLanguage]) return
+    if (!languageFonts[activeLanguage]) return undefined
+    const href =
+      import.meta.env?.MODE === 'ios'
+        ? `./assets/fonts/${activeLanguage}.css`
+        : languageFonts[activeLanguage]
     const link = document.createElement('link')
     link.rel = 'stylesheet'
-    link.href = languageFonts[activeLanguage]
+    link.href = href
     document.head.append(link)
     return () => link.remove()
   }, [activeLanguage])

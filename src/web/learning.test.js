@@ -424,7 +424,7 @@ test('Application tracks use valid routes; Jobs has its own full course', () => 
   const app=readFileSync(new URL('./Application.jsx', import.meta.url),'utf8')
   assert.match(app, /route\.id === 'presentations'.*PresentationCourse/)
   const jobs=readFileSync(new URL('./Application.jsx', import.meta.url),'utf8')
-  assert.match(jobs, /route\.id === 'interviews'.*JobsCourse/)
+  assert.match(jobs, /route\.id === 'interviews'.*InterviewsCourse/)
 })
 
 test('Application exercises use learner notes, not fake scores or unlocks',()=>{

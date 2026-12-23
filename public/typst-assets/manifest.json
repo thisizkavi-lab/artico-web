@@ -1,0 +1,229 @@
+{
+  "packages": [
+    {
+      "name": "@myriaddreamin/typst-ts-web-compiler",
+      "version": "0.7.0",
+      "tarball": "https://registry.npmjs.org/@myriaddreamin/typst-ts-web-compiler/-/typst-ts-web-compiler-0.7.0.tgz",
+      "integrity": "sha512-nMwMcfOBy5pABPDuVM7/u8425SxhPUM+OJe6daqqgVOT3+neCTz4JKwx2L8XasfEHTNvd0cUI07LR9q5ADo7Gw==",
+      "metadata": "https://registry.npmjs.org/@myriaddreamin/typst-ts-web-compiler/0.7.0",
+      "role": "Official release of third-party web/WASM compiler integrating Typst; not maintained by Typst GmbH"
+    },
+    {
+      "name": "@myriaddreamin/typst.ts",
+      "version": "0.7.0",
+      "tarball": "https://registry.npmjs.org/@myriaddreamin/typst.ts/-/typst.ts-0.7.0.tgz",
+      "integrity": "sha512-JtO5Td/1QesH1IBKAZtbayFNK8u2sl3iz18Y67uYqBEdcXiu3z+wpZcDDKlmVJvAcCgSjHTnuk6ZLfkYclrGGQ==",
+      "metadata": "https://registry.npmjs.org/@myriaddreamin/typst.ts/0.7.0",
+      "role": "License file for the same upstream project, unmodified; the high-level JS runtime is not shipped."
+    },
+    {
+      "name": "pdfjs-dist",
+      "version": "6.5.438",
+      "tarball": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.5.438.tgz",
+      "integrity": "sha512-vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA==",
+      "metadata": "https://registry.npmjs.org/pdfjs-dist/6.5.438",
+      "role": "Mozilla PDF.js text extraction and page rendering; only main and worker browser builds"
+    }
+  ],
+  "files": [
+    {
+      "file": "typst-bindgen.mjs",
+      "source": "@myriaddreamin/typst-ts-web-compiler@0.7.0:pkg/typst_ts_web_compiler.mjs",
+      "upstreamSHA256": "96735c6da3dd220255ba368e34c695227fc67e0b4104e7a8e039dd9bc2fc5312",
+      "modifications": "licenses/CSP-ADAPTATION.md",
+      "bytes": 60790,
+      "sha256": "15981b7f260f66b0114b0a45ea45118af9664244653f4d1b3541fdf428108210"
+    },
+    {
+      "file": "compiler.wasm",
+      "source": "@myriaddreamin/typst-ts-web-compiler@0.7.0:pkg/typst_ts_web_compiler_bg.wasm",
+      "bytes": 28325178,
+      "sha256": "1fc968438a672366dfec39c96c842c26ed29caff4eb1bcaab19a6c60867de5fd"
+    },
+    {
+      "file": "licenses/typst-ts-LICENSE.txt",
+      "source": "@myriaddreamin/typst.ts@0.7.0:LICENSE",
+      "bytes": 11348,
+      "sha256": "06292ffcdd7d313747999255a8411e14933df33e24427a46d169cc5ff845227c"
+    },
+    {
+      "file": "pdf.mjs",
+      "source": "pdfjs-dist@6.5.438:build/pdf.min.mjs",
+      "bytes": 474284,
+      "sha256": "3a88402882cfa3e7e72c2c9b5149f52f0f88baf1c5b62aa11a41abdbc2072440"
+    },
+    {
+      "file": "pdf.worker.mjs",
+      "source": "pdfjs-dist@6.5.438:build/pdf.worker.min.mjs",
+      "bytes": 1271915,
+      "sha256": "1e64c8240e54735ec5913b37acd5134747799cb8c6bb3777c70adbc01232d2aa"
+    },
+    {
+      "file": "licenses/pdfjs-LICENSE.txt",
+      "source": "pdfjs-dist@6.5.438:LICENSE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "file": "fonts/LibertinusSerif-Regular.otf",
+      "source": "https://raw.githubusercontent.com/typst/typst-assets/ad8080d46d42fca909562572cfa14a86f00eb945/files/fonts/LibertinusSerif-Regular.otf",
+      "gitBlob": "508f3c0fd3dc262eaff3d470241a37f8451f3ecb",
+      "bytes": 337132,
+      "sha256": "fcf06307a77367394fcb0ccb241e59eea70dba3d732be309647611224679c733"
+    },
+    {
+      "file": "fonts/LibertinusSerif-Bold.otf",
+      "source": "https://raw.githubusercontent.com/typst/typst-assets/ad8080d46d42fca909562572cfa14a86f00eb945/files/fonts/LibertinusSerif-Bold.otf",
+      "gitBlob": "37fbe05403ee745b29a039bdf782a7237be227e5",
+      "bytes": 293908,
+      "sha256": "0264914210ed51b3231ebc92ce529e9f2e166ba9eebf0cd4a579558690a27b64"
+    },
+    {
+      "file": "fonts/LibertinusSerif-Italic.otf",
+      "source": "https://raw.githubusercontent.com/typst/typst-assets/ad8080d46d42fca909562572cfa14a86f00eb945/files/fonts/LibertinusSerif-Italic.otf",
+      "gitBlob": "cd3118d8df23111357ee6976c28c1ee56a376811",
+      "bytes": 332312,
+      "sha256": "9a393d63d6e05f620d3dc0190dfd35a8ede58c0808cf0fc9de7fcb9c723e4c24"
+    },
+    {
+      "file": "fonts/LibertinusSerif-BoldItalic.otf",
+      "source": "https://raw.githubusercontent.com/typst/typst-assets/ad8080d46d42fca909562572cfa14a86f00eb945/files/fonts/LibertinusSerif-BoldItalic.otf",
+      "gitBlob": "eb34c4e01f57a25d948f42b44569bb29bb0666b8",
+      "bytes": 259176,
+      "sha256": "47a665259f09f554f5d133d7718cdad43ff462c6a6b2328f38023465e62d57ce"
+    },
+    {
+      "file": "fonts/SourceSans3-Regular.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/6ff242b93a9b863cbe55a27630e0d2d26bcc11de/OTF/SourceSans3-Regular.otf",
+      "gitBlob": "7a261d93d6bd4046f5e51a865b6957849b8e14b5",
+      "bytes": 334924,
+      "sha256": "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6"
+    },
+    {
+      "file": "fonts/SourceSans3-Bold.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/6ff242b93a9b863cbe55a27630e0d2d26bcc11de/OTF/SourceSans3-Bold.otf",
+      "gitBlob": "d2129396eab406f5d268806c7598b78eb7bfdafb",
+      "bytes": 343596,
+      "sha256": "7776ddb9f3eb58683e59f28d558d8896b768c2d0c80799fb3f1c56c54dfd98c9"
+    },
+    {
+      "file": "fonts/SourceSans3-It.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/6ff242b93a9b863cbe55a27630e0d2d26bcc11de/OTF/SourceSans3-It.otf",
+      "gitBlob": "00dbccb862f999428863c678881d42b6357a6eb7",
+      "bytes": 239048,
+      "sha256": "430b9f0eb1170be0981706d14b6cf87122efba9d86c373bbdf69daf276421462"
+    },
+    {
+      "file": "fonts/SourceSans3-BoldIt.otf",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/6ff242b93a9b863cbe55a27630e0d2d26bcc11de/OTF/SourceSans3-BoldIt.otf",
+      "gitBlob": "c6029d09aeb50a3ca5b659f78fd5121bc618b02f",
+      "bytes": 243664,
+      "sha256": "05e97d9adc01059607e97b167a68afb25680db904db7aba831dc2510f14b6515"
+    },
+    {
+      "file": "fonts/NotoSansCJKjp-Regular.otf",
+      "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf",
+      "gitBlob": "f56224957fb13a81b4c14bac34f2f058a017f9fb",
+      "bytes": 16467736,
+      "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5"
+    },
+    {
+      "file": "licenses/typst-assets-NOTICE.txt",
+      "source": "https://raw.githubusercontent.com/typst/typst-assets/ad8080d46d42fca909562572cfa14a86f00eb945/NOTICE",
+      "gitBlob": "722468eea596a9299b5c909ac6f7cc869828b77e",
+      "bytes": 22100,
+      "sha256": "e33cd2ec7ac4730aff2497293c4012cfeb2560099563cc2fafc30ff120433d06"
+    },
+    {
+      "file": "licenses/Source-Sans-3-OFL.md",
+      "source": "https://raw.githubusercontent.com/adobe-fonts/source-sans/6ff242b93a9b863cbe55a27630e0d2d26bcc11de/LICENSE.md",
+      "gitBlob": "22c601b82f29fc6bb801445098c9f23ffdca4f94",
+      "bytes": 4486,
+      "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328"
+    },
+    {
+      "file": "licenses/Noto-Sans-CJK-OFL.txt",
+      "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+      "gitBlob": "d952d62c065f3f35fb83a173496e90b21525aef3",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "file": "fonts/NotoSansDevanagari.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/2bc5d431b584d89e646214bf6cfa75494e76ceea/ofl/notosansdevanagari/NotoSansDevanagari%5Bwdth%2Cwght%5D.ttf",
+      "gitBlob": "163f04bddc5a96fc523e4080466cac5c588f6594",
+      "bytes": 641944,
+      "sha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e"
+    },
+    {
+      "file": "licenses/Noto-Sans-Devanagari-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/2bc5d431b584d89e646214bf6cfa75494e76ceea/ofl/notosansdevanagari/OFL.txt",
+      "gitBlob": "cd2cc5c94b4151933eba6ee508e3975274d6fa07",
+      "bytes": 4386,
+      "sha256": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331"
+    },
+    {
+      "file": "compiler.mjs",
+      "source": "Artico authored",
+      "bytes": 2109,
+      "sha256": "56bea8b593d22c846b62681b49ebf95266c45569e6c7e34762269761615f0ba3"
+    },
+    {
+      "file": "licenses/CSP-ADAPTATION.md",
+      "source": "Artico authored",
+      "bytes": 1238,
+      "sha256": "ba2f7b03768cf9d8e4f5dd7133d8916e54945b943e8d7c757c6063ed0188f3d1"
+    }
+  ],
+  "fontFamilies": {
+    "Libertinus Serif": {
+      "license": "licenses/typst-assets-NOTICE.txt",
+      "fonts": [
+        "fonts/LibertinusSerif-Regular.otf",
+        "fonts/LibertinusSerif-Bold.otf",
+        "fonts/LibertinusSerif-Italic.otf",
+        "fonts/LibertinusSerif-BoldItalic.otf"
+      ]
+    },
+    "Source Sans 3": {
+      "license": "licenses/Source-Sans-3-OFL.md",
+      "fonts": [
+        "fonts/SourceSans3-Regular.otf",
+        "fonts/SourceSans3-Bold.otf",
+        "fonts/SourceSans3-It.otf",
+        "fonts/SourceSans3-BoldIt.otf"
+      ]
+    },
+    "Noto Sans CJK JP": {
+      "license": "licenses/Noto-Sans-CJK-OFL.txt",
+      "fonts": [
+        "fonts/NotoSansCJKjp-Regular.otf"
+      ],
+      "loading": "opt-in for CJK; Japanese regional glyph forms, not universal Unicode coverage"
+    },
+    "Noto Sans Devanagari": {
+      "license": "licenses/Noto-Sans-Devanagari-OFL.txt",
+      "fonts": [
+        "fonts/NotoSansDevanagari.ttf"
+      ],
+      "loading": "opt-in for Devanagari"
+    }
+  },
+  "runtimeNetwork": "Source stays in the browser/compiler. Bundled runtime GETs same-origin static assets only. No remote font, logo, package or third-party asset lookup.",
+  "licenses": {
+    "typst.ts web compiler": "licenses/typst-ts-LICENSE.txt",
+    "Mozilla PDF.js": "licenses/pdfjs-LICENSE.txt"
+  },
+  "fontFiles": [
+    "fonts/LibertinusSerif-Regular.otf",
+    "fonts/LibertinusSerif-Bold.otf",
+    "fonts/LibertinusSerif-Italic.otf",
+    "fonts/LibertinusSerif-BoldItalic.otf",
+    "fonts/SourceSans3-Regular.otf",
+    "fonts/SourceSans3-Bold.otf",
+    "fonts/SourceSans3-It.otf",
+    "fonts/SourceSans3-BoldIt.otf",
+    "fonts/NotoSansCJKjp-Regular.otf",
+    "fonts/NotoSansDevanagari.ttf"
+  ]
+}

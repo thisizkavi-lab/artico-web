@@ -83,6 +83,7 @@ const ALLOWED_PUBLIC_DIRS = [
   'assets/figma',
   'assets/greetings',
   'assets/illustrations',
+  'assets/interviews',
   'assets/landing',
   'assets/vocabulary',
   // Level Zero free audio & first-time onboarding voice previews
@@ -246,6 +247,8 @@ const MUST_NOT_EXIST = [
   'social-fluency-prototype',
   'audio/everyday',
   'audio/ielts',
+  'audio/interviews',
+  'typst-assets',
   'audio/toeic/mocks',
   'audio/toeic/practice',
   'audio/toeic/study/study-p2-deflection.m4a',

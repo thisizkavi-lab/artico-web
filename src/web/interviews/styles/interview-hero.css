@@ -1,0 +1,89 @@
+/* This card alone: maintain the native hero footprint, type, paper and rounded corners. */
+.iar-page.ac-home .ac-intro.aih-hero[data-track=interviews]{
+  --aih-ease:cubic-bezier(.2,.72,.24,1);box-sizing:border-box;position:relative;
+  isolation:isolate;overflow:hidden;display:grid;
+  grid-template:"title art" auto/minmax(0,1.03fr) minmax(0,.97fr);
+  column-gap:clamp(12px,2.4cqi,28px);align-items:center;
+  min-block-size:clamp(220px,calc(9px + 32.4cqi),324px);
+  padding:clamp(23px,3.7cqi,42px);border-radius:var(--path-radius,24px);
+  background:var(--path-peach,#fcece1);
+}
+.iar-page .aih-hero .aih-copy{z-index:1;min-width:0;grid-area:title;}
+.iar-page .ac-intro.aih-hero .aih-copy .aih-deck{
+  margin-block:clamp(10px,1.35cqi,14px) 0;max-inline-size:35ch;
+  font-size:clamp(16px,1.9cqi,18px);line-height:1.5;text-wrap:pretty;
+}
+.iar-page .aih-deck span{display:block;}
+.iar-page .aih-hero .aih-deck:lang(ja){line-break:strict;word-break:normal;}
+/* Pinned art does not inflate height after the poster/video is decoded. */
+.iar-page .aih-stage{
+  position:absolute;inset:6% 4% 6% 51%;display:grid;place-items:center;
+  min-width:0;min-height:0;pointer-events:none;
+}
+.iar-page .aih-art,.iar-page .aih-inline-art,.iar-page .aih-inline-vector{
+  width:100%;height:100%;min-width:0;min-height:0;line-height:0;display:grid;place-items:center;
+}
+.iar-page .aih-art>svg,.iar-page .aih-inline-art>svg,.iar-page .aih-inline-vector>svg{
+  display:block;width:100%;height:100%;
+}
+.iar-page .aih-poster{position:relative;display:block;width:100%;height:100%;}
+.iar-page .aih-poster img,.iar-page .aih-film{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 50%;}
+.iar-page .aih-overlay,.iar-page .aih-film{position:absolute;inset:0;}
+.iar-page .aih-film{visibility:hidden;}
+.iar-page .aih-art:is([data-film=playing],[data-film=held]) .aih-film{visibility:visible;}
+.iar-page .aih-art:is([data-film=playing],[data-film=held]) .aih-base{visibility:hidden;}
+.iar-page .aih-hero[data-medium=bleed] .aih-stage{inset:0 0 -1% 51%;}
+.iar-page .aih-hero[data-medium=bleed] .aih-poster{mask-image:linear-gradient(to right,transparent,#000 11%,#000);}
+.iar-page .aih-hero[data-medium=bleed] .aih-poster :is(img,video){object-position:right bottom;}
+.iar-page button.aih-replay{
+  position:absolute;z-index:2;right:clamp(12px,1.7cqi,20px);bottom:clamp(10px,1.6cqi,17px);
+  width:44px;height:44px;display:grid;place-items:center;border:0;padding:0;
+  border-radius:50%;cursor:pointer;background:transparent;color:var(--ink,#212d3d);
+  -webkit-tap-highlight-color:transparent;isolation:isolate;
+}
+.iar-page .aih-replay::before{
+  content:"";position:absolute;inset:4px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);
+  border-radius:inherit;background:var(--surface,#fff);z-index:-1;transition:box-shadow .18s ease,border-color .18s ease;
+}
+.iar-page .aih-replay:focus-visible{outline:2px solid var(--brand,#2856b7);outline-offset:1px;}
+@media(hover:hover){.iar-page .aih-replay:hover::before{border-color:color-mix(in srgb,currentColor 40%,transparent);box-shadow:0 2px 5px #32281510;}}
+@media(prefers-reduced-motion:no-preference){
+  .aw-app:not([data-motion=reduced]) .aih-art[data-playing=true] .aih-overlay[data-role=exchange]{animation:aih-exchange .84s var(--aih-ease) .2s backwards;}
+  .aw-app:not([data-motion=reduced]) .aih-art[data-playing=true] .aih-overlay[data-role=detail]{animation:aih-detail .62s var(--aih-ease) .92s backwards;}
+}
+@keyframes aih-exchange{from{opacity:0;transform:translate(3px,2px)}to{opacity:1;transform:translate(0)}}
+@keyframes aih-detail{from{opacity:0}to{opacity:1}}
+.iar-page .aih-art:not([data-running=true]) *{animation-play-state:paused!important;}
+@media(prefers-reduced-motion:reduce){
+  .iar-page .aih-art *,.iar-page .aih-replay::before{animation:none!important;transition:none!important;}
+  .iar-page button.aih-replay,.iar-page .aih-film{display:none;}
+  .iar-page .aih-art .aih-base{visibility:visible!important;}
+}
+.aw-app[data-motion=reduced] .aih-art *{animation:none!important;transition:none!important;}
+.aw-app[data-motion=reduced] .aih-art .aih-base{visibility:visible!important;}
+.aw-app[data-motion=reduced] .aih-hero :is(.aih-replay,.aih-film),.iar-page .aih-hero[data-film-failed=true] .aih-replay{display:none;}
+@container(max-width:520px){
+  .iar-page.ac-home .ac-intro.aih-hero[data-track=interviews]{grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);min-block-size:202px;padding:20px;column-gap:12px;}
+  .iar-page .ac-intro.aih-hero .aih-copy .aih-deck{font-size:15px;line-height:1.42;margin-top:8px;}
+  .iar-page .aih-replay::before{inset:6px;}
+  .iar-page button.aih-replay{right:6px;bottom:5px;}
+}
+/* At phone widths keep the spoken opener a sentence, not five tiny lines.
+   The drawing and title share the upper half; the two lines of copy get a full measure. */
+@container(max-width:410px){
+  .iar-page.ac-home .ac-intro.aih-hero[data-track=interviews]{grid-template-columns:1fr;grid-template-areas:"title";align-items:stretch;padding:18px 19px;min-block-size:196px;}
+  .iar-page .ac-intro.aih-hero[data-track=interviews]>.ac-title.aih-copy{
+    display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;min-block-size:0;
+  }
+  .iar-page .ac-intro.aih-hero .aih-copy h1{margin:0;}
+  .iar-page .ac-intro.aih-hero .aih-copy .ac-original-title{margin:2px 0 0;}
+  .iar-page .ac-intro.aih-hero .aih-copy .aih-deck{max-inline-size:100%;margin:auto 0 0;line-height:1.45;font-size:14px;}
+  .iar-page .aih-hero .aih-stage{inset:3% 8% 39% 46%;}
+  .iar-page .aih-hero[data-medium=bleed] .aih-stage{inset:4% 8% 42% 48%;}
+  .iar-page button.aih-replay{top:2px;right:0;bottom:auto;}
+  .iar-page .aih-replay::before{inset:8px;}
+}
+@container(max-width:330px){
+  .iar-page.ac-home .ac-intro.aih-hero[data-track=interviews]{min-block-size:186px;padding:16px 15px;}
+  .iar-page .aih-hero .aih-stage{inset:1% 8% 41% 46%;}
+}

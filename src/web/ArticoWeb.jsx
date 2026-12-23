@@ -2,6 +2,8 @@ import { breadcrumbItems, savedApplicationCourse } from './breadcrumbPaths'
 import Breadcrumbs from './Breadcrumbs.jsx'
 import { LanguageSelector, useLanguage } from './Language'
 import { Component, lazy, startTransition, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
+import { runInterviewsRouteTransition } from './interviews/interviewsNavigation'
 import { Button, Icon } from './components'
 import ProfileDialog, { Account, ProfilePortrait, usePreferences } from './ProfileDialog'
 import { ORIENTATION_RESPONSE_KEY } from './orientationProfile'
@@ -136,9 +138,16 @@ function useRoute(beforeChange) {
     const change = () => {
       const next = parseRef.current(window.location.hash)
       if (next.path === currentRoute.current.path) return
-      beforeChangeRef.current(currentRoute.current)
+      const previous = currentRoute.current
+      beforeChangeRef.current(previous)
       currentRoute.current = next
-      startTransition(() => setRoute(next))
+      runInterviewsRouteTransition(
+        previous,
+        next,
+        () => flushSync(() => setRoute(next)),
+        () => startTransition(() => setRoute(next)),
+        () => currentRoute.current.path === next.path,
+      )
     }
     window.addEventListener('hashchange', change)
     window.addEventListener('popstate', change)

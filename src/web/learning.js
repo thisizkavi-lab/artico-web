@@ -389,10 +389,48 @@ export function parseRoute(hash) {
       return { path: '/application/storytelling/' + view + '/' + scene, page:'application', id:'storytelling', lesson:view, mode:scene }
     if (id === 'interviews') {
       const section = view ?? 'home'
+      const input = new URLSearchParams(path.split('?')[1] ?? '')
+      if (section === 'home' && segments.length === 2) {
+        const panel = input.get('panel')
+        if (/^(?:jobs|academia|about)$/.test(panel ?? '')) {
+          return {
+            path: `/application/interviews?panel=${panel}`,
+            page: 'application',
+            id: 'interviews',
+            section: 'home',
+            panel,
+          }
+        }
+      }
+      if (segments.length === 3 && ['questions', 'space', 'practice', 'studio'].includes(section)) {
+        const rawPanel = input.get('panel')
+        const panel =
+          (section === 'space' && /^(?:answers|phrases|materials|cv|letter|evidence|rehearse|builder|sop)$/.test(rawPanel ?? '')) ||
+          (section === 'practice' && rawPanel === 'builder')
+            ? rawPanel
+            : null
+        const rawFamily = input.get('family')
+        const rawPathway = input.get('pathway')
+        const pathway = /^(?:research|job|phd|award)$/.test(rawPathway ?? '') ? rawPathway : null
+        const validFamily = /^[0-9]$/.test(rawFamily ?? '') || (pathway === 'research' && rawFamily === '5-overlap')
+        const family = ['practice', 'studio'].includes(section) && validFamily ? rawFamily : null
+        const query = new URLSearchParams()
+        if (pathway) query.set('pathway', pathway)
+        if (family) query.set('family', family)
+        if (panel) query.set('panel', panel)
+        return {
+          path: `/application/interviews/${section}${query.size ? `?${query}` : ''}`,
+          page: 'application',
+          id: 'interviews',
+          section,
+          ...(family ? { family } : {}),
+          ...(pathway ? { pathway } : {}),
+          ...(panel ? { panel } : {}),
+        }
+      }
       if (segments.length > 3 || !/^(?:home|curriculum|resume|cover-letter|stories|mock)$/.test(section)) {
         return { path: '/application/interviews', page: 'application', id: 'interviews', section: 'home' }
       }
-      const input = new URLSearchParams(path.split('?')[1] ?? '')
       const query = new URLSearchParams()
       const mode = input.get('mode')
       if (section === 'curriculum' && (mode === 'study' || mode === 'practice')) {

@@ -1,0 +1,306 @@
+/* Artico's private application-document workbench. Global chrome is untouched. */
+.iar-page .adoc{display:grid;gap:clamp(18px,3cqi,28px);max-width:780px;width:100%;min-width:0;color:var(--ink,#233044);font-family:var(--ac-text,var(--j-font,sans-serif))}
+.adoc :is(h2,h3,p){margin:0}
+.adoc .adoc-purpose{max-width:63ch;font-size:clamp(16px,2.1cqi,19px);line-height:1.5;text-wrap:pretty}
+.adoc .adoc-template{display:grid;gap:7px;background:#f1f5ef;border:1px solid #dbe5da;border-radius:17px;padding:clamp(15px,2.5cqi,23px)}
+.adoc[data-document=letter] .adoc-template{background:#fbf2e3;border-color:#ece2d3}
+.adoc[data-document=sop] .adoc-template{background:#f2eef8;border-color:#e3dcec}
+.adoc .adoc-template-controls{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.adoc .adoc-template-controls label{font-size:16px;font-weight:710;line-height:1.35}
+.adoc select,.adoc input,.adoc textarea{box-sizing:border-box;max-width:100%;min-width:0;border:1px solid var(--path-hairline,#cbd0d4);background:var(--surface,#fff);border-radius:11px;color:var(--ink,#233044);font:inherit;line-height:1.5}
+.adoc select{font-weight:620;min-height:43px;padding:7px 11px;background-color:white}
+.adoc textarea,.adoc input{width:100%;padding:11px 13px;font-size:16px}
+.adoc textarea{resize:vertical;display:block}
+.adoc :is(textarea,input)::placeholder{color:#657384;opacity:1}
+.adoc .adoc-template p,.adoc .adoc-intro,.adoc .adoc-output>p,.adoc .adoc-to-interview p,.adoc .adoc-legacy p{font-size:15px;color:var(--muted,#536171);line-height:1.5;max-width:68ch}
+.adoc .adoc-template small,.adoc .adoc-field>small{font-size:13px;line-height:1.4;color:var(--muted,#536171)}
+.adoc .adoc-target{max-width:48ch}
+.adoc .adoc-field{display:grid;gap:7px}
+.adoc label{font-weight:690;line-height:1.4}
+.adoc .adoc-target label small{margin-inline-start:8px;font-size:12px;font-weight:510;color:var(--muted,#536171)}
+.adoc h2{font-size:clamp(20px,3cqi,25px);font-weight:720;line-height:1.23;letter-spacing:-.035em}
+.adoc .adoc-prompt-group,.adoc .adoc-output{display:grid;gap:10px;min-width:0}
+.adoc .adoc-prompt-group .adoc-field{margin-top:12px}
+.adoc .adoc-field-head,.adoc .adoc-output-head{display:flex;align-items:baseline;gap:9px}
+.adoc .adoc-field-head>span{font:600 12px/1.25 ui-monospace,monospace;color:#647287;font-variant-numeric:tabular-nums}
+.adoc .adoc-field p{color:var(--muted,#536171);line-height:1.45;font-size:14px}
+.adoc .adoc-output-head{justify-content:space-between}
+.adoc .adoc-counter{font-size:12px;font-weight:640;color:var(--muted,#536171)}
+.adoc .adoc-paper,.adoc .adoc-preview{padding:clamp(21px,4.1cqi,38px);border-radius:5px;border:1px solid #d8dcdf;background:white;min-height:135px;box-shadow:0 4px 12px rgba(38,45,49,.045)}
+.adoc .adoc-paper{display:grid;align-content:start;gap:17px;overflow-wrap:anywhere}
+.adoc .adoc-paper p{font:400 16px/1.58 Georgia,serif;color:#26333c;white-space:pre-wrap;margin:0;overflow-wrap:anywhere}
+.adoc .adoc-paper h3{font-size:15px;line-height:1.35;letter-spacing:.01em;margin:0 0 5px;color:#273d4f}
+.adoc .adoc-paper .adoc-paper-empty{font:inherit;font-size:15px;line-height:1.5;color:var(--muted,#536171)}
+.adoc .adoc-paper .adoc-contact-lines::first-line,.adoc-print-sheet .adoc-contact-lines::first-line{font-weight:700;font-size:1.2em}
+.adoc .adoc-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.adoc :is(.adoc-copy,.adoc-download,.adoc-text-button){min-height:42px;color:var(--path-link,#305caf);font:650 14px/1.3 var(--ac-text,var(--j-font,sans-serif));border-radius:10px;cursor:pointer}
+.adoc .adoc-copy,.adoc .adoc-download{padding:9px 14px;border:1px solid #d6dce1;background:white}
+.adoc .adoc-download{background:var(--path-link,#2857ab);color:white;border-color:transparent}
+.adoc .adoc-text-button{border:0;background:none;padding:3px 0;text-decoration:underline;text-decoration-color:#bdc9df;text-underline-offset:4px}
+.adoc button:disabled{opacity:.48;cursor:default}
+.adoc .adoc-status:not(:empty){font-size:14px;line-height:1.45;color:var(--muted,#536171)}
+.adoc .adoc-status:empty{display:none}
+.adoc .adoc-to-interview{display:grid;gap:4px;justify-items:start;border-top:1px solid var(--path-hairline,#d7dadd);padding-top:18px}
+.adoc .adoc-to-interview a,.adoc .adoc-legacy summary{color:var(--path-link,#2857ab);font-weight:650;font-size:14px;line-height:1.5}
+.adoc .adoc-to-interview a{display:inline-flex;align-items:center;min-height:40px}
+.adoc .adoc-legacy summary{cursor:pointer;padding:8px 0;width:fit-content}
+.adoc .adoc-legacy[open] :is(p,textarea){margin-top:7px}
+.adoc .adoc-warning{font-size:14px;line-height:1.5;color:#8a3f16}
+.adoc :is(input,textarea,button,select,a,summary):focus-visible{outline:3px solid #3067bc;outline-offset:3px}
+@media(max-width:540px){.adoc .adoc-template-controls{display:grid;gap:5px}.adoc select{width:100%}.adoc .adoc-actions{gap:6px}.adoc .adoc-copy,.adoc .adoc-download{padding:9px 11px}}
+.adoc-print-sheet{display:none}
+@media print{
+  body:has(>.adoc-print-sheet),html:has(body>.adoc-print-sheet){background:white!important;height:auto!important;overflow:visible!important;display:block!important;color:#111!important;min-width:0!important}
+  body:has(>.adoc-print-sheet)>:not(.adoc-print-sheet){display:none!important}
+  body>.adoc-print-sheet{display:block!important;color:black;font:11pt/1.52 Georgia,serif;padding:0 3mm;margin:0;overflow:visible}
+  .adoc-print-sheet section{margin:0 0 11pt}
+  .adoc-print-sheet h2{font:700 11pt/1.25 Arial,sans-serif;margin:0 0 4pt;color:#13283a;break-after:avoid}
+  .adoc-print-sheet p{white-space:pre-wrap;overflow-wrap:anywhere;orphans:3;widows:3;margin:0}
+}
+
+/* Document content and typesetting remain independent. The editor and the
+   rendered paper use the same existing stored text, never a template preset. */
+.iar-page .adoc{max-width:1100px;container:adoc-workspace/inline-size}
+.adoc .adoc-brief{border:1px solid var(--path-hairline,#dedfdc);border-radius:15px;padding:12px 16px;background:var(--surface,#fff)}
+.adoc .adoc-brief summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--path-link,#2857ab);padding:4px 0}
+.adoc .adoc-brief[open]>:not(summary){display:block;margin-top:10px}
+.adoc .adoc-brief p,.adoc .adoc-brief small{font-size:13px;line-height:1.55;color:var(--muted,#536171)}
+.adoc .adoc-brief select{width:100%;max-width:340px}
+.adoc .adoc-requirement-warning{border:1px solid #e7d4a9;background:#fff5dc;color:#644823;padding:12px 15px;border-radius:12px;font-size:14px;line-height:1.5}
+.adoc .adoc-style-box{display:grid;gap:11px;min-width:0}
+.adoc .adoc-style-label{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.adoc .adoc-style-label small{font-size:13px;color:var(--muted,#536171)}
+.adoc .adoc-style-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.adoc .adoc-style-card{display:grid;align-content:start;justify-items:center;gap:7px;text-align:center;padding:12px 8px;border:1px solid var(--path-hairline,#d8dcdf);background:var(--surface,#fff);color:var(--ink,#233044);border-radius:14px;min-width:0;cursor:pointer;transition:border-color .16s,background .16s}
+.adoc .adoc-style-card[aria-pressed=true]{border:2px solid var(--path-link,#2857ab);padding:11px 7px;background:color-mix(in srgb,var(--surface,#fff) 92%,#dfe9fc)}
+.adoc .adoc-style-card strong{font-size:14px;font-weight:730;line-height:1.4}
+.adoc .adoc-style-card small{font-size:11px;line-height:1.4;color:var(--muted,#536171)}
+.adoc .adoc-style-sheet{display:grid;align-content:start;gap:4px;width:clamp(58px,9cqi,92px);aspect-ratio:.76;background:white;border:1px solid #d6dadc;box-shadow:0 3px 9px #2431420a;padding:12px 10px;margin:0 auto;border-radius:3px}
+.adoc .adoc-style-sheet i,.adoc .adoc-style-sheet b{display:block;border-radius:2px;background:#cbd0d3;height:2px;width:100%}
+.adoc .adoc-style-sheet i:first-child{height:4px;width:65%;background:#31445a;margin-bottom:4px}
+.adoc .adoc-style-sheet b{height:3px;background:#687b89;width:43%;margin-top:3px}
+.adoc .adoc-style-sheet[data-style=modern] b{height:2px;background:#274d69;width:100%}
+.adoc .adoc-style-sheet[data-style=compact]{gap:3px;padding:8px}
+.adoc .adoc-style-sheet[data-style=compact] b{margin-top:1px}
+.adoc .adoc-workbench{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:start;min-width:0}
+.adoc .adoc-edit-column{display:grid;min-width:0;gap:19px}
+.adoc .adoc-editor-nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.adoc .adoc-editor-nav>span{font-size:12px;color:var(--muted,#536171);font-weight:680}
+.adoc .adoc-jump-preview,.adoc .adoc-jump-edit{display:inline-flex;align-items:center;gap:7px;min-height:37px;border:1px solid var(--path-hairline,#d8dcdf);background:var(--surface,#fff);color:var(--path-link,#2857ab);padding:8px 10px;border-radius:9px;font:650 13px/1.25 var(--ac-text,var(--j-font,sans-serif));cursor:pointer;justify-self:start}
+.adoc .adoc-prompt-group h2,.adoc .adoc-output h2{scroll-margin-top:104px}
+.adoc .adoc-target{max-width:100%}
+.adoc .adoc-output{padding:16px;border:1px solid var(--path-hairline,#dedfdc);border-radius:17px;background:color-mix(in srgb,var(--surface,#fff) 68%,#e8e8e1)}
+.adoc .adoc-paper{padding:clamp(20px,3.4cqi,38px);min-height:240px;gap:17px}
+.adoc .adoc-paper[data-doc-style=modern],.adoc .adoc-paper[data-doc-style=compact]{font-family:Arial,sans-serif}
+.adoc .adoc-paper[data-doc-style=modern] p,.adoc .adoc-paper[data-doc-style=compact] p{font-family:Arial,sans-serif;color:#253342}
+.adoc .adoc-paper[data-doc-style=modern] h3{padding-bottom:5px;border-bottom:1px solid #bfccd6;color:#274d69}
+.adoc .adoc-paper[data-doc-style=compact]{gap:11px;padding:21px 24px}
+.adoc .adoc-paper[data-doc-style=compact] p{font-size:14px;line-height:1.5}
+.adoc .adoc-paper[data-doc-style=compact] h3{font-size:14px;margin:0 0 3px}
+.adoc .adoc-preview[data-doc-style=modern],.adoc .adoc-preview[data-doc-style=compact]{font-family:Arial,sans-serif}
+.adoc .adoc-mode button{min-height:40px}
+.adoc .adoc-counter{background:#e3eee6;color:#2f6752;white-space:nowrap;padding:4px 8px;border-radius:6px}
+@container adoc-workspace (min-width:700px){
+ .adoc .adoc-workbench{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px}
+ .adoc .adoc-output{position:sticky;top:81px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;overscroll-behavior:contain}
+ .adoc .adoc-jump-preview,.adoc .adoc-jump-edit{display:none}
+ .adoc .adoc-editor-nav{display:none}
+}
+@container adoc-workspace (max-width:420px){.adoc .adoc-style-card small{display:none}.adoc .adoc-output{padding:12px}.adoc .adoc-style-card{padding:9px 5px}.adoc .adoc-style-card[aria-pressed=true]{padding:8px 4px}.adoc .adoc-style-grid{gap:6px}}
+@media(prefers-reduced-motion:reduce){.adoc .adoc-style-card{transition:none}}
+.aw-app[data-motion=reduced] .adoc-style-card{transition:none}
+@media print{
+ body>.adoc-print-sheet[data-doc-style=modern],body>.adoc-print-sheet[data-doc-style=compact]{font-family:Arial,sans-serif}
+ .adoc-print-sheet[data-doc-style=modern] h2{border-bottom:0.7pt solid #bfccd6;padding-bottom:3pt;color:#274d69}
+ body>.adoc-print-sheet[data-doc-style=compact]{font:10pt/1.45 Arial,sans-serif}
+ .adoc-print-sheet[data-doc-style=compact] section{margin-bottom:7pt}
+ .adoc-print-sheet[data-doc-style=compact] h2{font-size:10pt;margin-bottom:3pt}
+}
+.adoc .adoc-source-links{display:grid!important;gap:5px;margin-top:10px;padding-top:10px;border-top:1px solid var(--path-hairline,#dedfdc)}
+.adoc .adoc-source-links a{color:var(--path-link,#2857ab);font-size:12px;line-height:1.45;text-decoration:underline;text-underline-offset:2px}
+/* The style switch belongs beside the document, so the change is visible
+   immediately rather than above a long form. */
+.adoc .adoc-output .adoc-style-box{gap:6px;padding:0 0 4px}
+.adoc .adoc-output .adoc-style-label h2{font-size:14px;letter-spacing:0}
+.adoc .adoc-output .adoc-style-label small{font-size:11px}
+.adoc .adoc-output .adoc-style-grid{gap:6px}
+.adoc .adoc-output .adoc-style-card{grid-template-columns:22px minmax(0,1fr);align-content:center;align-items:center;justify-items:start;gap:7px;padding:7px 6px;min-height:46px;text-align:left}
+.adoc .adoc-output .adoc-style-card[aria-pressed=true]{padding:6px 5px}
+.adoc .adoc-output .adoc-style-card strong{font-size:12px;line-height:1.25;overflow-wrap:anywhere}
+.adoc .adoc-output .adoc-style-card small{display:none}
+.adoc .adoc-output .adoc-style-sheet{width:21px;aspect-ratio:.76;padding:3px;gap:1px;margin:0;box-shadow:none}
+.adoc .adoc-output .adoc-style-sheet i,.adoc .adoc-output .adoc-style-sheet b{height:1px;margin:0}
+.adoc .adoc-output .adoc-style-sheet i:first-child{height:2px;margin-bottom:1px}
+.adoc .adoc-output .adoc-style-sheet[data-style=compact]{padding:2px;gap:1px}
+.adoc .adoc-order{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.adoc .adoc-order label{font-size:13px;font-weight:650}
+.adoc .adoc-order select{min-height:34px;font-size:13px;padding:4px 9px;max-width:65%}
+
+/* Adjustable split layout. Use the *content* width, not the total browser
+   width. Narrow desktop panes keep the paper readable and next to the draft. */
+.adoc .adoc-split-handle{display:none}
+.adoc .adoc-layout-tools{border:1px solid var(--path-hairline,#d8dcdf);border-radius:10px;background:var(--surface,#fff);min-width:0;padding:0 10px}
+.adoc .adoc-layout-tools>summary{min-height:40px;display:flex;align-items:center;gap:8px;justify-content:space-between;cursor:pointer;list-style:none;font-size:13px;color:var(--muted,#536171)}
+.adoc .adoc-layout-tools>summary::-webkit-details-marker{display:none}
+.adoc .adoc-layout-tools>summary::after{content:"⌄";font-size:15px;color:var(--path-link,#2857ab)}
+.adoc .adoc-layout-tools[open]>summary::after{content:"⌃"}
+.adoc .adoc-layout-tools>summary strong{margin-left:auto;color:var(--path-link,#2857ab);font-weight:660}
+.adoc .adoc-layout-tools[open]{padding-bottom:10px}
+.adoc .adoc-layout-tools[open]>.adoc-order{margin-bottom:9px;padding-top:6px;border-top:1px solid var(--path-hairline,#dedfdc)}
+.adoc .adoc-layout-tools .adoc-style-label h2{font-size:13px}
+.adoc .adoc-layout-tools .adoc-style-label small{display:none}
+.adoc .adoc-layout-tools .adoc-style-card{display:flex;justify-content:center;text-align:center}
+.adoc .adoc-layout-tools .adoc-style-sheet{display:none}
+.adoc .adoc-layout-tools .adoc-style-card strong{font-size:12px}
+.adoc .adoc-layout-tools .adoc-order select{max-width:100%}
+@container adoc-workspace (min-width:460px){
+ .adoc .adoc-workbench{grid-template-columns:minmax(0,clamp(204px,var(--adoc-split,46%),calc(100% - 230px))) 14px minmax(0,1fr);gap:0;align-items:start}
+ .adoc .adoc-edit-column{padding-inline-end:2px}
+ .adoc .adoc-output{min-width:0;position:sticky;top:81px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;overscroll-behavior:contain}
+ .adoc .adoc-split-handle{display:flex;align-items:center;justify-content:center;position:sticky;top:calc(50vh - 38px);height:76px;align-self:start;cursor:col-resize;touch-action:none;z-index:2;border-radius:8px}
+ .adoc .adoc-split-handle::before{content:"";position:absolute;top:-30px;bottom:-30px;left:calc(50% - .5px);width:1px;background:var(--path-hairline,#d5d8d6)}
+ .adoc .adoc-split-grip{z-index:1;display:grid;gap:3px;place-items:center;width:12px;height:34px;background:var(--surface,#fff);border:1px solid var(--path-hairline,#d5d8d6);border-radius:7px}
+ .adoc .adoc-split-grip i{width:3px;height:3px;background:#72818e;border-radius:50%}
+ .adoc .adoc-split-handle:is(:hover,:focus-visible) .adoc-split-grip,.adoc .adoc-workbench[data-resizing=true] .adoc-split-grip{border-color:var(--path-link,#2857ab);background:#e4edfd}
+ .adoc .adoc-split-handle:focus-visible{outline:2px solid var(--path-link,#2857ab);outline-offset:1px}
+ .adoc .adoc-workbench[data-resizing=true]{user-select:none}
+ .adoc .adoc-jump-preview,.adoc .adoc-jump-edit,.adoc .adoc-editor-nav{display:none}
+}
+@container adoc-workspace (min-width:460px) and (max-width:699px){
+ .adoc .adoc-edit-column{gap:14px}
+ .adoc .adoc-output{padding:10px;border-radius:13px;gap:8px}
+ .adoc .adoc-output-head{align-items:center;gap:4px;flex-wrap:wrap}
+ .adoc .adoc-output-head h2,.adoc .adoc-prompt-group h2{font-size:18px}
+ .adoc .adoc-counter{font-size:10px;padding:3px 5px}
+ .adoc .adoc-output>p,.adoc .adoc-intro,.adoc .adoc-field p{font-size:12px;line-height:1.5}
+ .adoc .adoc-field label{font-size:14px}
+ .adoc .adoc-layout-tools{padding-inline:7px}
+ .adoc .adoc-layout-tools>summary{min-height:34px;font-size:12px}
+ .adoc .adoc-layout-tools .adoc-style-grid{gap:3px}
+ .adoc .adoc-layout-tools .adoc-style-card{padding:6px 3px;min-height:38px}
+ .adoc .adoc-layout-tools .adoc-style-card[aria-pressed=true]{padding:5px 2px}
+ .adoc .adoc-layout-tools .adoc-style-card strong{font-size:10px}
+ .adoc .adoc-order{align-items:start;gap:4px}
+ .adoc .adoc-order select{width:100%;font-size:12px}
+ .adoc .adoc-paper,.adoc .adoc-paper[data-doc-style=compact],.adoc .adoc-preview{padding:14px;min-height:220px;gap:14px}
+ .adoc .adoc-paper p{font-size:14px;line-height:1.48}
+ .adoc .adoc-paper[data-doc-style=compact] p{font-size:13px}
+ .adoc .adoc-paper h3{font-size:13px}
+ .adoc .adoc-actions{gap:4px}
+ .adoc .adoc-actions button{font-size:12px;min-height:39px;padding:7px 8px}
+}
+
+/* A quiet writing desk — no permanent teaching cards, form grid or redundant
+   toolbar. All instructional material remains opt-in and all data stays local. */
+.iar-page .adoc{gap:12px}
+.adoc .adoc-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.adoc .adoc-tool-rail{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:4px 0 15px;border-bottom:1px solid var(--path-hairline,#dedfdc)}
+.adoc .adoc-kind{flex:0 1 auto;min-width:0;max-width:100%}
+.adoc .adoc-kind select{min-height:42px;max-width:100%;font-weight:660}
+.adoc .adoc-rail-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.adoc .adoc-rail-actions button{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;background:transparent;color:var(--muted,#536171);font:600 13px/1.3 var(--ac-text,var(--j-font,sans-serif));border-radius:10px;padding:9px 11px;min-height:40px;cursor:pointer;transition:background .14s,border-color .14s}
+.adoc .adoc-rail-actions button:hover,.adoc .adoc-rail-actions button[aria-expanded=true]{background:var(--surface,#fff);color:var(--path-link,#2857ab);border-color:var(--path-hairline,#d8ded8)}
+.adoc .adoc-rail-actions button span{font-size:14px}
+.adoc .adoc-context-panels{display:grid;gap:10px}
+.adoc .adoc-context-panels>.adex-root:not([open]),.adoc .adoc-context-panels>.adoc-optional-panel:not([open]){display:none}
+.adoc .adoc-context-panels:not(:has(>details[open],>.adoc-legacy)){display:none}
+.adoc .adoc-context-panels>.adex-root[open]{border:1px solid var(--path-hairline,#dedfdc);border-radius:14px;padding:8px 16px;background:var(--surface,#fff)}
+.adoc .adoc-workbench{margin-top:4px}
+.adoc .adoc-edit-column{gap:7px;min-width:0}
+.adoc .adoc-prompt-group{gap:0;min-width:0}
+.adoc .adoc-pane-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:39px;padding:0 3px 10px}
+.adoc .adoc-pane-heading h2,.adoc .adoc-output-head h2{font-size:19px;font-weight:700;letter-spacing:-.028em}
+.adoc .adoc-save-tag{font-size:11px;font-weight:550;color:var(--muted,#536171)}
+.adoc .adoc-edit-section{border-top:1px solid var(--path-hairline,#dedfdc);min-width:0}
+.adoc .adoc-edit-section:last-child{border-bottom:1px solid var(--path-hairline,#dedfdc)}
+.adoc .adoc-edit-section>summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto 12px;align-items:center;gap:9px;cursor:pointer;padding:14px 6px;min-height:49px;font-size:14px;line-height:1.4;font-weight:650;color:var(--ink,#233044);border-radius:8px}
+.adoc .adoc-edit-section>summary::-webkit-details-marker{display:none}
+.adoc .adoc-edit-section[open]>summary{color:var(--path-link,#2857ab)}
+.adoc .adoc-edit-section>summary:hover{background:color-mix(in srgb,var(--surface,#fff) 70%,#ebefeb)}
+.adoc .adoc-field-state{font-size:11px;font-weight:550;color:var(--muted,#536171);white-space:nowrap}
+.adoc .adoc-field-chevron{color:var(--muted,#536171);font-size:16px;transition:transform .15s}
+.adoc .adoc-edit-section[open] .adoc-field-chevron{transform:rotate(180deg)}
+.adoc .adoc-field-body{display:grid;gap:8px;padding:0 5px 15px;min-width:0}
+.adoc .adoc-field-body textarea{resize:vertical;width:100%;min-height:124px;border-radius:11px;padding:12px;font-size:15px;line-height:1.55;background:var(--surface,#fff);border:1px solid var(--path-hairline,#d6dcd8)}
+.adoc .adoc-field-tools{display:flex;gap:5px 10px;align-items:flex-start;flex-wrap:wrap}
+.adoc .adoc-field-tools>details{min-width:0;max-width:100%}
+.adoc .adoc-field-tools>details[open]{flex-basis:100%}
+.adoc .adoc-field-tools>details>summary{cursor:pointer;list-style:none;font-size:12px;font-weight:650;color:var(--path-link,#2857ab);padding:5px 8px;border-radius:8px;background:color-mix(in srgb,var(--surface,#fff) 78%,#e5ece8);min-height:32px;display:flex;align-items:center;gap:5px}
+.adoc .adoc-field-tools>details>summary::-webkit-details-marker{display:none}
+.adoc .adoc-field-tools>details>summary::after{content:"+";font-weight:700}
+.adoc .adoc-field-tools>details[open]>summary::after{content:"−"}
+.adoc .adoc-writing-tip p,.adoc .adoc-lex-caption{font-size:13px;line-height:1.55;color:var(--muted,#536171);padding:9px 3px 3px}
+.adoc .adoc-lex-list{display:grid;gap:4px;max-height:270px;overflow:auto;border:1px solid var(--path-hairline,#dedfdc);background:var(--surface,#fff);border-radius:11px;padding:5px;margin-top:6px}
+.adoc .adoc-lex-item{display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:8px;align-items:start;padding:8px 5px;border-bottom:1px solid var(--path-hairline,#e0e3df)}
+.adoc .adoc-lex-item:last-child{border-bottom:none}
+.adoc .adoc-lex-item strong{display:block;font-size:13px;line-height:1.4;font-weight:650;color:var(--ink,#233044);overflow-wrap:anywhere}
+.adoc .adoc-lex-item small{display:block;font-size:11px;line-height:1.4;color:var(--muted,#536171);margin-top:3px}
+.adoc .adoc-lex-insert{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--path-hairline,#d5ddd7);background:var(--surface,#fff);border-radius:8px;color:var(--path-link,#2857ab);cursor:pointer;font-size:17px;font-weight:650;line-height:1}
+.adoc .adoc-lex-insert:hover{background:#e9f1fc}
+.adoc .adoc-output{border:none;background:none;padding:0 0 0 4px;gap:9px;min-width:0;overflow-x:hidden}
+.adoc .adoc-output-head{min-height:33px;display:flex;justify-content:space-between;align-items:center}
+.adoc .adoc-output-head h2{font-size:19px}
+.adoc .adoc-layout-tools{background:var(--surface,#fff);border-radius:12px;padding-inline:12px}
+.adoc .adoc-layout-tools>summary{min-height:35px}
+.adoc .adoc-copy-note{font-size:13px;line-height:1.4;color:#7a5221}
+.adoc .adoc-paper{padding:clamp(23px,4.2cqi,46px);border-radius:3px;min-height:340px;box-shadow:0 4px 20px #2531420c;border-color:#dddeda;gap:19px;background:#fff}
+.adoc .adoc-paper p{font:400 15px/1.52 "Latin Modern Roman","STIX Two Text",STIXGeneral,Charter,Georgia,serif;color:#252927}
+.adoc .adoc-paper h3{font:650 14px/1.4 "Latin Modern Roman","STIX Two Text",STIXGeneral,Charter,Georgia,serif;color:#252927;letter-spacing:.012em;padding-bottom:4px;border-bottom:1px solid #c7ccca;margin:0 0 7px}
+.adoc .adoc-paper[data-doc-kind=cv][data-doc-style=classic] .adoc-contact-lines{text-align:center;line-height:1.5}
+.adoc .adoc-paper[data-doc-style=classic] .adoc-contact-lines::first-line{font-size:23px;font-weight:700}
+.adoc .adoc-paper[data-doc-kind=letter] p,.adoc .adoc-paper[data-doc-kind=sop] p{line-height:1.63}
+.adoc .adoc-paper[data-doc-style=modern] h3,.adoc .adoc-paper[data-doc-style=compact] h3{font-family:Arial,sans-serif}
+.adoc .adoc-paper .adoc-paper-empty{font:400 14px/1.45 var(--ac-text,var(--j-font,sans-serif));color:#78817e}
+.adoc .adoc-bottom-rail{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 1px}
+.adoc .adoc-bottom-rail>.adoc-text-button{font-size:12px;text-decoration:none;color:var(--muted,#536171);padding:0 4px}
+.adoc .adoc-export-menu{position:relative;flex-shrink:0}
+.adoc .adoc-export-menu>summary{display:flex;align-items:center;gap:10px;min-height:36px;padding:7px 12px;border-radius:10px;border:1px solid transparent;background:var(--path-link,#2857ab);color:white;cursor:pointer;list-style:none;font-size:13px;font-weight:650}
+.adoc .adoc-export-menu>summary::-webkit-details-marker{display:none}
+.adoc .adoc-export-actions{position:absolute;bottom:calc(100% + 5px);right:0;z-index:8;display:grid;min-width:153px;max-width:260px;padding:5px;border:1px solid var(--path-hairline,#dedfdc);border-radius:13px;background:var(--surface,#fff);box-shadow:0 8px 22px #24313f1e;animation:adoc-menu-in .14s ease}
+.adoc .adoc-export-actions button{font:600 13px/1.3 var(--ac-text,var(--j-font,sans-serif));border:0;background:none;border-radius:8px;text-align:left;color:var(--ink,#233044);padding:10px;cursor:pointer}
+.adoc .adoc-export-actions button:not(:disabled):hover{background:#e7effc;color:var(--path-link,#2857ab)}
+@keyframes adoc-menu-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@container adoc-workspace (min-width:460px) and (max-width:699px){
+ .adoc .adoc-output{padding:0 0 0 3px}
+ .adoc .adoc-paper,.adoc .adoc-paper[data-doc-style=compact]{padding:17px;min-height:290px;gap:17px}
+ .adoc .adoc-paper p{font-size:14px}
+ .adoc .adoc-paper[data-doc-style=classic] .adoc-contact-lines::first-line{font-size:20px}
+ .adoc .adoc-edit-section>summary{font-size:13px;min-height:47px;padding:12px 3px;gap:6px}
+ .adoc .adoc-field-state{font-size:10px}
+ .adoc .adoc-pane-heading h2,.adoc .adoc-output-head h2{font-size:18px}
+}
+@container adoc-workspace (max-width:460px){
+ .adoc .adoc-tool-rail{gap:6px}.adoc .adoc-kind{width:100%}.adoc .adoc-kind select{width:100%}
+ .adoc .adoc-output{padding:0}.adoc .adoc-paper{padding:21px;min-height:290px}
+}
+@media(prefers-reduced-motion:reduce){.adoc .adoc-export-actions{animation:none}.adoc .adoc-rail-actions button,.adoc .adoc-field-chevron{transition:none}}
+.aw-app[data-motion=reduced] .adoc .adoc-export-actions{animation:none}
+@media print{
+ body>.adoc-print-sheet[data-doc-style=classic]{font:11pt/1.38 "Latin Modern Roman","STIX Two Text",STIXGeneral,Charter,Georgia,serif}
+ .adoc-print-sheet[data-doc-style=classic] h2{font:650 11pt/1.3 "Latin Modern Roman","STIX Two Text",STIXGeneral,Charter,Georgia,serif;color:#252927;border-bottom:.55pt solid #9ea8a3;padding-bottom:3pt}
+ .adoc-print-sheet[data-doc-style=classic][data-doc-kind=cv] .adoc-contact-lines{text-align:center}
+ .adoc-print-sheet[data-doc-style=classic][data-doc-kind=cv] .adoc-contact-lines::first-line{font-size:20pt;font-weight:700}
+ .adoc-print-sheet[data-doc-kind=letter] p,.adoc-print-sheet[data-doc-kind=sop] p{line-height:1.55}
+ .adoc-print-sheet h2{break-after:avoid}
+}
+.adoc .adoc-editor-nav{justify-content:flex-end}
+.adoc .adoc-export-menu[data-empty=true]>summary{background:#e5e8e5;color:#7e8a83;border-color:#dce2dd;cursor:default}
+
+/* Typeset role | organisation | date lines and hanging bullets. Both the
+   preview and the exported sheet use these same non-destructive text rows. */
+.adoc-document-lines{white-space:normal!important}
+.adoc-document-lines .adoc-doc-row{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+.adoc-document-lines .adoc-row-bullet{padding-inline-start:.9em;text-indent:-.9em}
+.adoc-document-lines .adoc-row-entry{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;column-gap:.4em;row-gap:0;margin-top:.22em}
+.adoc-document-lines .adoc-entry-main{flex:1 1 12em;min-width:0}
+.adoc-document-lines .adoc-entry-main strong{font-weight:700}
+.adoc-document-lines .adoc-entry-date{font-size:.87em;color:#56615d;white-space:normal;margin-inline-start:auto}
+.adoc-document-lines .adoc-empty-line{min-height:.7em}
+@media print{
+ .adoc-print-sheet .adoc-document-lines .adoc-entry-date{color:#48534e}
+ .adoc-print-sheet .adoc-document-lines .adoc-row-entry{break-after:avoid}
+}
+/* Keep the export control near the page-size selector, even for multi-page PDFs. */
+.adoc .adoc-output .adoc-export-actions{top:calc(100% + 5px);bottom:auto;z-index:12;animation-name:adoc-menu-in-down}
+.adoc .adoc-output .adoc-export-actions button:disabled{opacity:.45;cursor:default}
+@keyframes adoc-menu-in-down{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}

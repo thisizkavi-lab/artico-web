@@ -30,3 +30,7 @@ export const OhOriginalRefDetailView = NullView
 export const OhSlangDictionaryView = NullView
 export const OhSourceArchiveHubView = NullView
 export const OhStartHereView = NullView
+
+// Interviews locked views (Hub + The big picture stay open)
+export const NotesLibrary = NullView
+export const spaceText = (_ja, value) => value

@@ -16,7 +16,7 @@ const IeltsCourse = lazy(loadIeltsCourse)
 const ToeicCourse = lazy(loadToeicCourse)
 const ReadingCourse = lazy(() => import('./ReadingCourse'))
 const IdeasCourse = lazy(() => import('./IdeasCourse'))
-const JobsCourse = lazy(() => import('./JobsCourse'))
+const InterviewsCourse = lazy(() => import('./interviews/InterviewsCourse'))
 const PresentationCourse = lazy(() => import('./PresentationCourse'))
 const AcademicCourse = lazy(() => import('./AcademicCourse'))
 const WritingStudio = lazy(() => import('./WritingStudio'))
@@ -163,7 +163,7 @@ export default function Application({ route, learning, update }) {
   if (route.id === 'ideas') return <Suspense fallback={<div className="aw-page" role="status">Loading Ideas &amp; Expression…</div>}><IdeasCourse route={route}/></Suspense>
   if (route.id === 'reading') return <Suspense fallback={<div className="aw-page ap-page" role="status">Opening reading library…</div>}><ReadingCourse route={route}/></Suspense>
   if (route.id === 'writing') return <Suspense fallback={<div className="aw-page" role="status">Loading Writing Studio...</div>}><WritingStudio route={route} /></Suspense>
-  if (route.id === 'interviews') return <Suspense fallback={<div className="aw-page" role="status">Loading Jobs &amp; Interviews…</div>}><JobsCourse route={route} learning={learning} update={update} /></Suspense>
+  if (route.id === 'interviews') return <Suspense fallback={<div className="aw-page" role="status">Loading Interviews…</div>}><InterviewsCourse route={route} learning={learning} update={update} /></Suspense>
   if (route.id === 'academic') return <Suspense fallback={<div className="aw-page" role="status">Loading Academic &amp; Research Writing...</div>}><AcademicCourse route={route} learning={learning} update={update} /></Suspense>
   if (route.id === 'presentations') return <Suspense fallback={<div className="aw-page" role="status">Loading Presentations…</div>}><PresentationCourse route={route} learning={learning} update={update} /></Suspense>
   const track = applicationTrack(route.id)

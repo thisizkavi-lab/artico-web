@@ -1,0 +1,42 @@
+/* Same paper/ink vocabulary as the hero: artwork fills the available
+   frame but never crops; original clickable cards remain the controls. */
+.iar-page .aic-card-art{position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;min-width:0}
+.iar-page .aic-card-art .aih-art{position:absolute;inset:0;display:block;min-width:0;min-height:0;height:auto;width:auto;pointer-events:none}
+.iar-page .aic-card-art .aih-poster{width:100%;height:100%;display:block;position:relative}
+.iar-page .aic-card-art :is(.aih-base,.aih-film){object-fit:contain;object-position:center;width:100%;height:100%;display:block;position:absolute;inset:0}
+.iar-page .artico-nav-card .aic-card-art[data-art=jobs]{background:#f6dfc9}
+.iar-page .artico-nav-card .aic-card-art[data-art=academia]{background:#e9e1f2}
+.iar-page .artico-nav-card .aic-card-art .aih-art{inset:5% 7%}
+.iar-page .uc-art .aic-card-art{background:transparent}
+.iar-page .uc-art .aic-card-art .aih-art{inset:0}
+.iar-page .asw .asw-file-art{width:clamp(128px,24cqi,235px);aspect-ratio:1.35}
+.iar-page .asw .asw-file-art .aic-card-art{width:100%;height:100%}
+.iar-page .asw .asw-tool:has(.aic-card-art){padding:13px;min-height:0}
+.iar-page .asw .asw-tool .asw-tool-content:has(.aic-card-art){display:grid;grid-template-rows:auto 1fr;gap:11px;align-items:start;justify-items:stretch}
+.iar-page .asw .asw-tool .aic-card-art{width:100%;aspect-ratio:1.75;border-radius:12px;background:#e9eef7}
+.iar-page .asw .asw-tool[data-tool=letter] .aic-card-art{background:#f9edcf}
+.iar-page .asw .asw-tool[data-tool=sop] .aic-card-art{background:#ece4f3}
+.iar-page .asw .asw-tool .aic-card-art .aih-art{inset:4% 10%}
+.iar-page .asw .asw-tool:has(.aic-card-art) strong{margin:0 28px 0 2px;min-width:0}
+.iar-page .asw .asw-studio-art{width:clamp(83px,13cqi,130px);height:75px}
+.iar-page .asw .asw-studio-art .aic-card-art{width:100%;height:100%}
+.iar-page .asw .asw-studio{min-height:96px}
+@media(min-width:481px){.iar-page .asw .asw-tool:has(.aic-card-art) .asw-tool-arrow{top:auto;bottom:12px;right:12px}}
+@media(max-width:560px){.iar-page .artico-nav-card .aic-card-art .aih-art{inset:2% 4%}}
+@media(max-width:480px){
+ .iar-page .asw .asw-file-art{width:105px}
+ .iar-page .asw .asw-tool:has(.aic-card-art){min-height:72px;padding:8px 12px;grid-template-columns:minmax(0,1fr) auto}
+ .iar-page .asw .asw-tool .asw-tool-content:has(.aic-card-art){display:flex;align-items:center;gap:10px}
+ .iar-page .asw .asw-tool .aic-card-art{width:74px;aspect-ratio:1.4;flex:none}
+ .iar-page .asw .asw-tool:has(.aic-card-art) strong{margin:0}
+ .iar-page .asw .asw-studio-art{width:70px;height:60px}
+ .iar-page .asw .asw-studio{min-height:81px}
+}
+@media(max-width:355px){.iar-page .asw .asw-file-art{display:none}}
+/* Keep equal-course cards aligned when one description wraps, and pin the
+   compact studio frame's grid tracks rather than using intrinsic media height. */
+@media(min-width:561px){
+ .iar-page .artico-nav-card .artico-nav-caption{align-self:start}
+}
+.iar-page .asw .asw-studio-art{grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.iar-page .asw .asw-studio-art .aic-card-art{min-height:0;max-height:100%}

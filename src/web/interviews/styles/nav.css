@@ -1,0 +1,168 @@
+/* Review: keep the existing Artico tokens, illustrations and easing. */
+.iar-page .artico-nav-tabs {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%;
+}
+.iar-page .artico-nav-tabs a {min-width:0; width:100%; justify-content:center}
+.iar-page .artico-nav-index {display:grid;gap:clamp(20px,3.5vw,34px)}
+.iar-page .artico-nav-about,.iar-page .artico-nav-track,.iar-page .artico-nav-endlinks a {
+  color:var(--ink,#253146);text-decoration:none; box-sizing:border-box;
+  background:var(--surface,#fff);border:1px solid var(--path-hairline,#e0dfd9);
+  transition:background-color .16s ease, border-color .16s ease;
+}
+.iar-page .artico-nav-about {
+  display:flex;align-items:center;gap:14px;min-height:78px;padding:13px clamp(12px,2.1vw,22px);
+  border-radius:17px;width:100%;font-size:1rem;
+}
+.iar-page .artico-nav-chip {
+  display:grid;place-items:center;flex-shrink:0;border-radius:12px;width:44px;height:44px;
+  color:#364e73;background:#edf2f6;
+}
+.iar-page .artico-nav-about strong {font-weight:720;flex:1}
+.iar-page .artico-nav-row-note {margin-left:auto;font-size:.82rem;color:var(--muted,#535d65)}
+.iar-page .artico-nav-about>svg,.iar-page .artico-nav-track>svg,.iar-page .artico-nav-endlinks svg {color:var(--path-link,#2857ab);flex-shrink:0}
+.iar-page .artico-nav-heading {font-size:clamp(1.3rem,2.5vw,1.65rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px}
+.iar-page .artico-nav-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.7vw,18px)}
+.iar-page .artico-nav-card {align-content:start;grid-template-rows:auto 1fr;row-gap:11px;padding:7px 7px 13px}
+.iar-page .artico-nav-card .iar-illustration {aspect-ratio:1.96}
+.iar-page .artico-nav-caption {display:grid;align-content:start;gap:3px;min-width:0}
+.iar-page .artico-nav-card .artico-nav-caption {padding-left:6px}
+.iar-page .artico-nav-caption strong {font-size:clamp(17px,2.1vw,21px);line-height:1.18;letter-spacing:-.024em;font-weight:735}
+.iar-page .artico-nav-caption small {font-weight:450;color:var(--muted,#535d65);font-size:.875rem;line-height:1.35}
+.iar-page .artico-nav-inset {display:grid;gap:13px}
+.iar-page .artico-nav-back {display:inline-flex;justify-self:start;align-items:center;gap:6px;color:var(--path-link,#2857ab);text-decoration:none;min-height:40px;font-size:.9rem}
+.iar-page .artico-nav-inset .artico-nav-heading {margin:0}
+.iar-page .artico-nav-tracks {display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.iar-page .artico-nav-track {display:grid;grid-template-columns:85px 1fr auto;align-items:center;gap:16px;border-radius:18px;padding:8px 15px 8px 8px}
+.iar-page .artico-nav-track .iar-illustration {width:100%;aspect-ratio:1.5;background:var(--iar-stock);border-radius:11px}
+.iar-page .artico-nav-track .iar-illustration svg {width:96%;height:96%}
+.iar-page .artico-nav-reading {justify-items:start;gap:19px}
+.iar-page .artico-nav-reading p {max-width:63ch;line-height:1.55;margin:0}
+.iar-page .artico-nav-lede {font-size:1.1rem;color:var(--ink,#253146)}
+.iar-page .artico-nav-paragraph h3 {font-size:1rem;margin:0 0 4px}
+.iar-page .artico-nav-endlinks {display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.iar-page .artico-nav-endlinks a {display:inline-flex;align-items:center;gap:12px;padding:10px 13px;border-radius:13px;font-weight:650;min-height:44px}
+.iar-page :is(.artico-nav-about,.artico-nav-track,.artico-nav-endlinks a):is(:hover,:focus-visible) {border-color:var(--brand,#345fac);background:var(--surface-subtle,#f7f9fb)}
+.iar-page :is(.artico-nav-about,.artico-nav-card,.artico-nav-track,.artico-nav-back,.artico-nav-endlinks a):focus-visible {outline:2px solid var(--brand,#345fac);outline-offset:3px}
+@media(max-width:510px){
+  .iar-page .artico-nav-card {column-gap:3px;row-gap:9px}
+  .iar-page .artico-nav-card .iar-illustration {aspect-ratio:1.5}
+  .iar-page .artico-nav-card>.artico-nav-caption small{font-size:.75rem}
+  .iar-page .artico-nav-card>svg{width:16px;margin-inline-end:0}
+  .iar-page .artico-nav-row-note{display:none}
+  .iar-page .artico-nav-about>svg{margin-left:auto}
+  .iar-page .artico-nav-track{grid-template-columns:64px 1fr auto;gap:10px}
+}
+@media(max-width:340px){.iar-page .artico-nav-grid{grid-template-columns:1fr}.iar-page .artico-nav-card .iar-illustration{aspect-ratio:2}}
+@media(prefers-reduced-motion:reduce){.iar-page :is(.artico-nav-about,.artico-nav-card,.artico-nav-back,.artico-nav-track,.artico-nav-endlinks a){transition:none}}
+
+/* At phone widths use two full-width row cards. Long labels should not break
+   into a narrow vertical column alongside their original illustrations. */
+@media(max-width:560px){
+  .iar-page .iar-gallery.artico-nav-grid {grid-template-columns:minmax(0,1fr)}
+  .iar-page .artico-nav-card {grid-template-columns:82px minmax(0,1fr) auto;padding:10px 12px;column-gap:13px;grid-template-rows:auto;align-items:center;min-height:82px}
+  .iar-page .artico-nav-card .iar-illustration {aspect-ratio:1.5}
+  .iar-page .artico-nav-card .artico-nav-caption {padding-left:0}
+  .iar-page .artico-nav-card>.artico-nav-caption small {font-size:.875rem}
+}
+
+/* The selected segment is a real, independent element. When the existing
+   React route updates, browser-native shared transitions move the rail,
+   indicator and labels together rather than flashing two unrelated screens. */
+.iar-page .artico-nav-tabs {position:relative;isolation:isolate;overflow:visible}
+.iar-page .artico-nav-slider {
+  pointer-events:none;position:absolute;z-index:0;inset-block:5px;inset-inline-start:5px;
+  width:calc((100% - 14px)/2);border-radius:13px;background:var(--surface,#fff);
+  box-shadow:0 1px 3px #1d2e4015,0 3px 8px #1d2e4005;
+  transform:translateX(0);transition:transform 240ms cubic-bezier(.22,.75,.23,1);
+}
+.iar-page .artico-nav-tabs[data-active=space] .artico-nav-slider {transform:translateX(calc(100% + 4px))}
+.iar-page .artico-nav-tabs a {z-index:1;position:relative;transition:color 140ms ease}
+.iar-page .artico-nav-tabs a[aria-current=page] {background:transparent;box-shadow:none}
+html.artico-tab-motion .artico-nav-tabs {view-transition-name:artico-interview-rail}
+html.artico-tab-motion .artico-nav-slider {view-transition-name:artico-interview-pill;transition:none}
+html.artico-tab-motion .artico-nav-tabs a[data-nav-target=courses] {view-transition-name:artico-interview-courses;transition:none}
+html.artico-tab-motion .artico-nav-tabs a[data-nav-target=space] {view-transition-name:artico-interview-space;transition:none}
+
+html.artico-tab-motion::view-transition {pointer-events:none}
+html.artico-tab-motion::view-transition-group(root) {animation-duration:210ms;animation-timing-function:ease-out}
+html.artico-tab-motion::view-transition-old(root) {animation-duration:140ms}
+html.artico-tab-motion::view-transition-new(root) {animation-duration:210ms}
+html.artico-tab-motion::view-transition-group(artico-interview-rail),
+html.artico-tab-motion::view-transition-group(artico-interview-pill),
+html.artico-tab-motion::view-transition-group(artico-interview-courses),
+html.artico-tab-motion::view-transition-group(artico-interview-space) {
+  animation-duration:320ms;
+  animation-timing-function:cubic-bezier(.22,.72,.2,1);
+}
+html.artico-tab-motion::view-transition-group(artico-interview-rail) {z-index:1}
+html.artico-tab-motion::view-transition-group(artico-interview-pill) {z-index:2}
+html.artico-tab-motion::view-transition-group(artico-interview-courses),
+html.artico-tab-motion::view-transition-group(artico-interview-space) {z-index:3}
+html.artico-tab-motion::view-transition-old(artico-interview-pill) {animation:none;opacity:1;mix-blend-mode:normal}
+html.artico-tab-motion::view-transition-new(artico-interview-pill) {animation:none;opacity:0}
+@media(prefers-reduced-motion:reduce) {
+  .iar-page .artico-nav-slider,.iar-page .artico-nav-tabs a {transition:none}
+}
+.aw-app[data-motion=reduced] .artico-nav-slider,.aw-app[data-motion=reduced] .artico-nav-tabs a {transition:none}
+
+/* The overview is deliberately a short reading experience, not a lesson grid. */
+.iar-page .artico-big-picture{gap:clamp(15px,2.2cqi,22px)}
+.iar-page .artico-big-picture .artico-nav-heading{font-size:clamp(1.75rem,4.25cqi,2.5rem);letter-spacing:-.035em}
+.iar-page .artico-big-picture p{max-width:66ch;line-height:1.65;font-size:clamp(15px,1.9cqi,17px);text-wrap:pretty}
+.iar-page .artico-big-picture p.artico-nav-lede{font-size:clamp(17px,2.2cqi,20px);line-height:1.55;color:var(--ink,#253146)}
+.iar-page .artico-big-picture .artico-nav-endlinks{margin-top:8px}
+
+/* A short illustrated essay: preserve the approved paragraphs and continuous
+   reading order. A couple of margin illustrations carry the changes of thought. */
+.iar-page .aov-lesson{display:grid;justify-items:stretch;gap:0;max-width:860px;container:overview / inline-size;min-width:0}
+.iar-page .aov-lesson>.artico-nav-back{margin-bottom:12px;justify-self:start}
+.iar-page .aov-lesson>.artico-nav-heading{font-size:clamp(30px,4.6cqi,42px);line-height:1.16;letter-spacing:-.037em;margin-bottom:20px}
+.iar-page .aov-lesson p{max-width:65ch;font-size:clamp(16px,2.2cqi,18px);line-height:1.72;text-wrap:pretty;overflow-wrap:normal}
+.iar-page .aov-lesson:lang(ja) p{line-height:1.82;max-width:38em;line-break:strict;word-break:normal}
+.iar-page .aov-opening,.iar-page .aov-practice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);gap:clamp(15px,3.3cqi,30px);align-items:center;min-width:0}
+.iar-page .aov-lesson .aov-opening .artico-nav-lede{font-size:clamp(19px,2.65cqi,23px);line-height:1.58;max-width:42ch;margin:0}
+.iar-page .aov-lesson:lang(ja) .aov-opening .artico-nav-lede{line-height:1.78}
+.iar-page .aov-emphasis{font-weight:650;color:inherit;background-image:linear-gradient(transparent 69%,#ead6a8 69%,#ead6a8 97%,transparent 97%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.iar-page .aov-figure{position:relative;margin:0;min-width:0;align-self:center;display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);aspect-ratio:1.35;pointer-events:none}
+.iar-page .aov-figure:not(:has(.aic-card-art)){display:none}
+.iar-page .aov-figure .aic-card-art{width:100%;height:100%;min-height:0;max-height:100%;background:none}
+.iar-page .aov-figure .aih-art{inset:0}
+.iar-page .aov-middle{margin-top:clamp(28px,4cqi,38px);display:grid;gap:16px}
+.iar-page .aov-lesson .aov-pivot{margin-top:clamp(25px,4cqi,34px)}
+.iar-page .aov-practice{margin-top:clamp(30px,4cqi,38px);border-top:1px solid var(--path-hairline,#e0dfd9);padding-top:clamp(22px,3.5cqi,33px);grid-template-columns:minmax(0,1fr) minmax(0,32%)}
+.iar-page .aov-practice-copy{display:grid;gap:16px;min-width:0}
+.iar-page .aov-practice .aov-figure{aspect-ratio:1.25}
+.iar-page .aov-practice .aov-last{color:var(--ink,#253146)}
+.iar-page .aov-lesson .artico-nav-endlinks{padding-top:26px;margin:0;gap:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.iar-page .aov-lesson .artico-nav-endlinks a{justify-content:space-between;min-height:48px;line-height:1.35}
+@container overview (max-width:560px){
+ .iar-page .aov-lesson>.artico-nav-heading{font-size:30px;margin-bottom:16px}
+ .iar-page .aov-opening,.iar-page .aov-practice{grid-template-columns:minmax(0,1fr);gap:12px}
+ .iar-page .aov-lesson .aov-opening .artico-nav-lede{font-size:19px;max-width:100%;line-height:1.65}
+ .iar-page .aov-figure,.iar-page .aov-practice .aov-figure{width:min(100%,240px);height:128px;aspect-ratio:auto;justify-self:center}
+ .iar-page .aov-lesson p{font-size:16px;line-height:1.7;max-width:100%}
+ .iar-page .aov-middle{margin-top:24px;gap:14px}
+ .iar-page .aov-lesson .aov-pivot{margin-top:26px}
+ .iar-page .aov-practice{margin-top:26px;padding-top:22px}
+ .iar-page .aov-lesson .artico-nav-endlinks{grid-template-columns:1fr;padding-top:20px}
+}
+.iar-page .aov-lesson{width:min(100%,780px);margin-inline:auto}
+.aw-app[data-theme=ink] .aov-emphasis{background-image:linear-gradient(transparent 69%,#725a2f 69%,#725a2f 97%,transparent 97%)}
+.iar-page .aov-lesson .aov-opening .artico-nav-lede{text-wrap:balance}
+/* The two new plates are wide, so match their native proportion rather than
+   letting invisible vertical padding create a second, oversized hero. */
+.iar-page .aov-figure,.iar-page .aov-practice .aov-figure{aspect-ratio:16/9}
+.iar-page .aov-opening .aov-emphasis{white-space:nowrap}
+.iar-page .aov-opening:not(:has(.aic-card-art)),.iar-page .aov-practice:not(:has(.aic-card-art)){grid-template-columns:1fr}
+@container overview (max-width:560px){
+ .iar-page .aov-figure,.iar-page .aov-practice .aov-figure{aspect-ratio:auto}
+ .iar-page .aov-opening .aov-emphasis{white-space:normal}
+}
+/* Quiet replay: a reachable target without a toolbar or prominent motion UI. */
+.iar-page .aov-figure .aov-replay{position:absolute;right:0;bottom:-3px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:transparent;color:var(--muted,#536270);border-radius:50%;cursor:pointer;pointer-events:auto}
+.iar-page .aov-figure .aov-replay::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid var(--path-hairline,#d6d4cf);background:var(--surface,#fff);z-index:-1}
+.iar-page .aov-figure .aov-replay:focus-visible{outline:2px solid var(--path-link,#2857ab);outline-offset:2px;color:var(--path-link,#2857ab)}
+.iar-page .aov-figure .aov-replay:hover{color:var(--path-link,#2857ab)}
+.aw-app[data-motion=reduced] .aov-replay,.aov-figure:has(.aic-card-art[data-film-failed=true]) .aov-replay{display:none}
+@media(prefers-reduced-motion:reduce){.iar-page .aov-replay{display:none}}
+.iar-page .aov-figure .aov-replay{isolation:isolate}

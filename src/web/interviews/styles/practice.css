@@ -1,0 +1,12 @@
+/* The draft is the work surface. Optional prompts stay visually secondary. */
+.iar-page .iar-editor-back{justify-self:start;display:inline-flex;align-items:center;min-height:40px;max-width:100%;color:var(--path-link,#2456ac);font-weight:650;font-size:.91rem;text-decoration:none}
+.iar-page .iar-editor-back:hover{text-decoration:underline;text-underline-offset:3px}
+.iar-page .iar-editor-back:focus-visible{outline:3px solid var(--path-link,#2456ac);outline-offset:3px;border-radius:4px}
+.iar-page .iar-editor{row-gap:12px}
+.iar-page .iar-editor>.jc2-field{margin:2px 0 4px;gap:8px}
+.iar-page .iar-editor>.jc2-field>label{font-size:1rem;line-height:1.4;color:var(--ink,#25323b)}
+.iar-page .iar-editor textarea#iar-draft{box-sizing:border-box;padding:.875rem 1rem;line-height:1.6;border-radius:12px;max-width:100%;font-size:1rem}
+.iar-page .iar-editor>.iar-language{padding-block:2px}
+.iar-page .iar-editor>.iar-language summary{box-sizing:border-box;min-height:44px;padding-block:11px;cursor:pointer}
+.iar-page .iar-editor>.iar-language[open]{padding-bottom:12px}
+.iar-page .iar-editor>.jc2-btn-wrap{margin-top:4px}

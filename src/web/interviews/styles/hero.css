@@ -1,0 +1,129 @@
+/* Interview course only. The original three conversational beats and the actual
+   replay control remain in the DOM; the art is never replaced with a flat icon. */
+.iar-page.ac-home .ac-intro[data-track="interviews"] {
+  --ih-ease: cubic-bezier(.22,.72,.23,1);
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  grid-template: "title art" auto / minmax(0,1.1fr) minmax(0,.9fr);
+  align-items: center;
+  column-gap: clamp(12px,2.7cqi,32px);
+  min-height: clamp(220px,31.5cqi,304px);
+  padding: clamp(23px,3.7cqi,42px);
+  /* Re-use Artico's paper colour rather than introducing a separate palette. */
+  background-color: var(--path-peach,#f9edde);
+  overflow: visible;
+}
+.iar-page .ac-intro[data-track="interviews"] > .ac-title {
+  grid-area: title;
+  min-width: 0;
+  display: block;
+}
+.iar-page .ac-intro[data-track="interviews"] .ac-title h1 {
+  font-size: clamp(32px,5.15cqi,53px);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+.iar-page .ac-intro[data-track="interviews"] .ac-title h1:lang(ja) {letter-spacing: -.035em;}
+.iar-page .ac-intro[data-track="interviews"] .ac-deck {
+  max-inline-size: 31ch;
+  line-height: 1.48;
+  text-wrap: balance;
+  margin-top: 12px;
+}
+.iar-page .ac-intro[data-track="interviews"] > .iar-hero-art {
+  grid-area: art;
+  justify-self: stretch;
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+  padding: 0 0 12px;
+  overflow: visible;
+}
+.iar-page .ac-intro[data-track="interviews"] .iar-hero-art > svg[data-iar-scene="hero"] {
+  width: 100%;
+  height: auto;
+  max-width: 392px;
+  max-height: none;
+  aspect-ratio: 164 / 100;
+}
+.iar-page .ac-intro[data-track="interviews"] .iar-replay {
+  right: -4px;
+  bottom: -10px;
+  width: 44px;
+  height: 44px;
+  color: var(--ink,#29374a);
+  background: var(--surface,#fff);
+  border-color: color-mix(in srgb,var(--ink,#29374a) 30%,transparent);
+}
+.iar-page .ac-intro[data-track="interviews"] .iar-replay:focus-visible {
+  outline: 3px solid var(--brand,#2856b7);
+  outline-offset: 3px;
+}
+@container (max-width: 520px) {
+  .iar-page.ac-home .ac-intro[data-track="interviews"] {
+    min-height: 202px;
+    padding: 22px 20px;
+    grid-template-columns: minmax(0,1fr) minmax(0,.88fr);
+    gap: 12px;
+  }
+  .iar-page .ac-intro[data-track="interviews"] .ac-title h1 {font-size:clamp(27px,7.2cqi,36px);}
+  .iar-page .ac-intro[data-track="interviews"] .ac-deck {font-size: 15px; margin-top: 9px;}
+  .iar-page .ac-intro[data-track="interviews"] .iar-replay {bottom: -16px;}
+}
+@container (max-width: 330px) {
+  .iar-page.ac-home .ac-intro[data-track="interviews"] {
+    min-height: 186px;
+    padding-inline: 15px;
+    grid-template-columns: minmax(0,1.12fr) minmax(0,.88fr);
+    gap: 7px;
+  }
+  .iar-page .ac-intro[data-track="interviews"] .ac-title h1 {font-size: 25px;}
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Finite opening beat: the question emerges, the connecting line finds its
+     partner, then a reply and a follow-up land. Nothing loops behind reading. */
+  .aw-app:not([data-motion="reduced"]) .iar-hero-art svg[data-playing="true"] .iar-hero-question {
+    transform-box: fill-box;
+    transform-origin: 20% 95%;
+    animation: ih-speak-in .62s var(--ih-ease) .08s both;
+  }
+  .aw-app:not([data-motion="reduced"]) .iar-hero-art svg[data-playing="true"] .iar-hero-thread {
+    stroke-dasharray: 1;
+    animation: ih-pass .78s var(--ih-ease) .48s both;
+  }
+  .aw-app:not([data-motion="reduced"]) .iar-hero-art svg[data-playing="true"] .iar-hero-reply {
+    transform-box: fill-box;
+    transform-origin: 85% 95%;
+    animation: ih-answer-in .67s var(--ih-ease) .83s both;
+  }
+  .aw-app:not([data-motion="reduced"]) .iar-hero-art svg[data-playing="true"] .iar-hero-followup {
+    transform-box: fill-box;
+    transform-origin: 65% 96%;
+    animation: ih-speak-in .55s var(--ih-ease) 1.6s both;
+  }
+  .aw-app:not([data-motion="reduced"]) .iar-hero-art svg[data-playing="true"] .iar-hero-reply > path:last-child {
+    animation: ih-ink .24s ease-out 1.11s both;
+  }
+}
+@keyframes ih-speak-in {
+  0% {opacity:0;transform:translateY(3px) scale(.82);}
+  67% {opacity:1;transform:translateY(-.4px) scale(1.035);}
+  100% {opacity:1;transform:none;}
+}
+@keyframes ih-answer-in {
+  0% {opacity:0;transform:translate(2.8px,2px) scale(.9);}
+  65% {opacity:1;transform:translate(-.35px,-.4px) scale(1.025);}
+  100% {opacity:1;transform:none;}
+}
+@keyframes ih-pass {
+  0% {opacity:0;stroke-dashoffset:1;}
+  18% {opacity:.54;}
+  100% {opacity:.54;stroke-dashoffset:0;}
+}
+@keyframes ih-ink {from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce) {
+  .iar-hero-art svg * {animation: none !important;transition:none !important;}
+  .iar-page .ac-intro[data-track="interviews"] .iar-replay {display: none;}
+}
+.aw-app[data-motion="reduced"] .iar-page .ac-intro[data-track="interviews"] .iar-replay {display:none;}

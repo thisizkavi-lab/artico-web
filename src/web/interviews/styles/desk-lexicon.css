@@ -1,0 +1,48 @@
+/* Small, bounded reference notebook; no overlay across the writing surface. */
+.desk-lexicon{--dl-ink:#223534;--dl-green:#286659;--dl-rule:#dfdfd3;box-sizing:border-box;align-self:start;min-width:0;width:100%;max-width:22rem;margin:0;color:var(--dl-ink);background:#fffef8;border:1px solid #d7d9c9;border-radius:16px;box-shadow:0 3px 10px #463d2010;font:inherit;text-align:start;overflow:hidden}
+.desk-lexicon *{box-sizing:border-box}
+.desk-lexicon :is(h4,p,ul,form){margin:0}
+.desk-lexicon ul{list-style:none;padding:0}
+.desk-lexicon button{font:inherit;cursor:pointer;appearance:none;box-shadow:none;color:inherit;border:0;background:transparent}
+.desk-lexicon .dl-head{display:flex;min-width:0;align-items:center;gap:5px;padding:4px 9px;background:#eef2e7;border-bottom:1px solid var(--dl-rule)}
+.desk-lexicon .dl-toggle{display:inline-flex;flex:1;align-items:center;gap:8px;min-width:0;min-height:40px;padding:4px 5px;font-size:1rem;font-weight:700;text-align:start}
+.dl-toggle svg{color:#3e6657;flex:none}
+.dl-toggle svg:last-child{margin-left:auto}
+.desk-lexicon .dl-icon{flex:none;display:grid;place-items:center;width:36px;height:36px;padding:0;border-radius:8px;color:#5b7069}
+.desk-lexicon[data-mode=closed]{width:fit-content;max-width:100%;justify-self:end;box-shadow:none}
+.desk-lexicon[data-mode=closed] .dl-head{padding:0 8px;border:0}
+.desk-lexicon[data-mode=closed] .dl-toggle{gap:8px}
+.desk-lexicon [hidden]{display:none!important}
+.dl-body{padding:14px 15px 15px;max-height:min(65vh,36rem);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.desk-lexicon[data-mode=expanded]{max-width:26rem}
+.desk-lexicon[data-mode=expanded] .dl-body{max-height:min(75vh,44rem);padding:17px 18px}
+.desk-lexicon .dl-hint,.desk-lexicon .dl-empty{font-size:.8125rem;line-height:1.45;color:#56665e}
+.desk-lexicon .dl-group{margin-top:15px}
+.desk-lexicon .dl-group h4,.desk-lexicon .dl-form label{display:flex;align-items:baseline;gap:6px;font-size:.8125rem;line-height:1.4;font-weight:690;letter-spacing:0;color:#34473e}
+.desk-lexicon .dl-count{font-variant-numeric:tabular-nums;font-weight:500;color:#53665d}
+.desk-lexicon .dl-empty{margin-top:5px}
+.dl-group ul{padding-top:3px}
+.dl-row{display:flex;align-items:center;gap:3px;min-width:0;border-bottom:1px solid var(--dl-rule)}
+.desk-lexicon .dl-insert{display:flex;align-items:center;justify-content:space-between;gap:5px;flex:1;min-width:0;min-height:39px;text-align:start;padding:6px 2px;line-height:1.4;font-size:.9rem;border-radius:4px}
+.dl-insert span:first-child{overflow-wrap:anywhere}
+.dl-insertmark{font-size:.72rem;color:var(--dl-green);opacity:0}
+.desk-lexicon .dl-bookmark[data-saved=true] svg{fill:var(--dl-green);color:var(--dl-green)}
+.desk-lexicon .dl-more summary{width:fit-content;min-height:36px;padding:8px 0;color:var(--dl-green);font-size:.8125rem;font-weight:620;cursor:pointer}
+.desk-lexicon .dl-form{margin-top:18px}
+.dl-field{display:flex;gap:2px;align-items:center;padding:2px 3px 2px 9px;margin-top:5px;border:1px solid #b9c5b9;border-radius:9px;background:#fff}
+.desk-lexicon .dl-field input{flex:1;min-width:0;width:100%;border:0;border-radius:0;background:transparent;padding:7px 0;box-shadow:none;font:inherit;font-size:.875rem;color:var(--dl-ink)}
+.desk-lexicon .dl-field input:focus{outline:none}
+.dl-field:focus-within{outline:2px solid var(--dl-green);outline-offset:2px}
+.desk-lexicon .dl-field button{display:grid;place-items:center;width:34px;height:34px;border-radius:6px;color:var(--dl-green)}
+.desk-lexicon :is(button,summary):focus-visible{outline:2px solid var(--dl-green);outline-offset:-2px}
+.dl-insert:focus-visible .dl-insertmark{opacity:1}
+@media(hover:hover){.desk-lexicon :is(.dl-icon,.dl-field button,.dl-insert):hover{background:#edf1e7;color:var(--dl-green)}.dl-insert:hover .dl-insertmark{opacity:1}}
+@media(pointer:coarse){.desk-lexicon .dl-insert,.desk-lexicon .dl-toggle,.desk-lexicon .dl-more summary{min-height:44px}.desk-lexicon .dl-icon,.desk-lexicon .dl-field button{width:44px;height:44px}.desk-lexicon .dl-field input{font-size:1rem}}
+@media(max-width:800px){.desk-lexicon:not([data-mode=closed]){max-width:100%}.dl-body{max-height:min(53vh,24rem)}.desk-lexicon[data-mode=expanded] .dl-body{max-height:min(64vh,32rem)}}
+.desk-lexicon .dl-context h3{display:flex;gap:6px;align-items:baseline;font-size:.875rem;line-height:1.4;margin:14px 0 5px;color:#334d40;font-weight:730}
+.desk-lexicon .dl-context .dl-group{margin-top:14px}
+.desk-lexicon .dl-context .dl-group h4{font-size:.78rem;letter-spacing:.01em;color:#526b5c}
+/* Keep the learner's own note entry reachable even when a large contextual bank scrolls. */
+.desk-lexicon .dl-body{max-height:min(51vh,28rem)}
+.desk-lexicon[data-mode=expanded] .dl-body{max-height:min(64vh,36rem)}
+.desk-lexicon .dl-foot{padding:11px 14px 14px;margin:0;background:#fafbf5;border-top:1px solid var(--dl-rule)}

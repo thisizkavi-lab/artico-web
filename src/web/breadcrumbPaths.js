@@ -47,6 +47,10 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
       }
     } else if (route.id === 'interviews' && route.section && route.section !== 'home') {
       const sectionLabels = {
+        questions: ja ? '面接の質問' : 'Interview questions',
+        space: ja ? 'マイスペース' : 'My Space',
+        practice: ja ? '面接練習' : 'Interview practice',
+        studio: ja ? 'リハーサルスタジオ' : 'Rehearsal Studio',
         curriculum: ja ? 'カリキュラム' : 'Curriculum',
         resume: ja ? 'レジュメ・CVスタジオ' : 'Resume & CV Studio',
         'cover-letter': ja ? 'カバーレタースタジオ' : 'Cover Letter Studio',

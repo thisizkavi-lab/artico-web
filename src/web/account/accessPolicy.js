@@ -82,7 +82,7 @@ export const APPLICATION_COURSE_LINKS = {
   },
   interviews: {
     outlineHref: '#/application/interviews',
-    freeHref: '#/application/interviews/curriculum?lesson=01-how-hiring-works&mode=study',
+    freeHref: '#/application/interviews?panel=about',
   },
   presentations: {
     outlineHref: '#/application/presentations',
@@ -240,23 +240,37 @@ export function classifyApplicationRoute(route, outlines) {
     return { kind: 'locked', outline, ...links, lessonTitle: 'TOEIC lesson' }
   }
 
-  // --- Jobs & Interviews ---
+  // --- Interviews ---
   if (courseId === 'interviews') {
     const section = route.section || basePath.split('/')[3] || 'home'
+    const panel = route.panel || q.get('panel') || ''
     const lesson = route.lesson || q.get('lesson') || null
-    if (section === 'home') return { kind: 'outline', outline, ...links }
-    if (section === 'curriculum' && lesson === '01-how-hiring-works') {
-      return { kind: 'free', outline, ...links }
+    if (section === 'home') {
+      if (!panel) return { kind: 'outline', outline, ...links }
+      if (panel === 'about') return { kind: 'free', outline, ...links }
+      const panelTitles = {
+        jobs: 'Job Interviews',
+        academia: 'Admissions & Scholarships',
+      }
+      return {
+        kind: 'locked',
+        outline,
+        ...links,
+        lessonTitle: panelTitles[panel] || formatSlugTitle(panel) || 'Interviews course',
+      }
     }
-    if (section === 'curriculum' && !lesson) {
-      return { kind: 'outline', outline, ...links }
+    const sectionTitles = {
+      space: 'My Space',
+      practice: 'Answer Builder',
+      studio: 'Rehearsal Studio',
+      questions: 'Interview Questions',
     }
-    const slug = lesson || section
+    const slug = lesson || panel || section
     return {
       kind: 'locked',
       outline,
       ...links,
-      lessonTitle: findItemTitle(outline, slug) || formatSlugTitle(slug) || 'Interviews lesson',
+      lessonTitle: sectionTitles[section] || findItemTitle(outline, slug) || formatSlugTitle(slug) || 'Interviews lesson',
     }
   }
 

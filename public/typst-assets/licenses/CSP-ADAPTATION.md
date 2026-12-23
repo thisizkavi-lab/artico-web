@@ -1,0 +1,6 @@
+# Local CSP adaptations
+The generated JS glue in typst-bindgen.mjs comes from the 0.7.0 web compiler package by Myriad-Dreamin (Apache-2.0). This local copy is modified: the two WebAssembly host bindings which would dynamically construct JavaScript functions now implement a finite allowlist using ordinary JS functions. Four fixed zero-argument helpers (“return 0”, “return true”, missing-access-model error, missing-package-registry error) and one fixed identity helper (“path” → “return path”) support the source-only offline compiler. Any other requested dynamic helper is rejected rather than evaluated. No document text is executed as JavaScript. The upstream Rust/WASM binary was not changed.
+
+compiler.mjs is an original local browser adapter using only the pinned WASM, dummy filesystem, and explicitly bundled fonts. It does not install a filesystem reader, URL-based package registry, or remote font fallback. User-authored prose must still go into an escaped Typst string or data binding, not into interpolated Typst markup.
+
+The original npm names, registry integrity, source and delivered asset checksums are recorded in ../manifest.json. No build tools are required to run this distribution on localhost.

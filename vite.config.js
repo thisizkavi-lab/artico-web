@@ -78,7 +78,14 @@ const PROTECTED_MODULE_ALIASES = {
   'reading/IntermediateReader': NULL_VIEW,
   'reading/AdvancedReader': NULL_VIEW,
 
-  // Jobs & Interviews — keep Hub + Free Lesson 01
+  // Interviews — keep Hub + Free "The big picture" overview; strip paid courses, desks, Typst PDF & 3D Studio
+  'interviews/UnifiedCourseView': NULL_VIEW,
+  'interviews/UnifiedQuestionBank': NULL_VIEW,
+  'interviews/MySpaceWorkspace': NULL_VIEW,
+  'interviews/AnswerBuilderHub': NULL_VIEW,
+  'interviews/WritingDesk': NULL_VIEW,
+  'interviews/documents/DocumentWorkspace': NULL_VIEW,
+  'interviews/studio/RehearsalStudio': NULL_VIEW,
   'jobs/curriculum/index': path.join(STUBS_DIR, 'jobs-curriculum.js'),
   'jobs/curriculum': path.join(STUBS_DIR, 'jobs-curriculum.js'),
   'jobs/ResumeCvStudio': NULL_VIEW,
@@ -133,7 +140,7 @@ function stripLockedApplicationData() {
         : path.resolve(path.dirname(importer), source)
       const rel = path.relative(WEB_ROOT, resolved).replace(/\\/g, '/')
       if (rel.startsWith('..')) return null
-      const key = rel.replace(/\.(?:jsx?|json)$/, '')
+      const key = rel.replace(/\.(?:[jt]sx?|json)$/, '')
       if (Object.prototype.hasOwnProperty.call(PROTECTED_MODULE_ALIASES, key)) {
         return PROTECTED_MODULE_ALIASES[key]
       }

@@ -23,7 +23,7 @@ const LEGAL_COPY = {
         },
         {
           heading: '4. No ad tracking',
-          body: 'artico does not sell personal data, show third-party advertising, or run cross-site ad trackers. Essential cookies are used strictly to keep you signed in securely.',
+          body: 'artico does not sell personal data, show third-party advertising, or run cross-site ad trackers. Essential cookies are used strictly to keep you signed in securely. On the web, we use privacy-focused, cookieless Vercel Web Analytics to understand aggregate visits by country and page without identifying individual learners.',
         },
         {
           heading: '5. Deleting your account & data',
@@ -53,7 +53,7 @@ const LEGAL_COPY = {
         },
         {
           heading: '4. 広告トラッキングを行いません',
-          body: 'artico は個人データの販売、第三者広告の表示、クロスサイト追跡を行いません。Cookie は安全なログイン状態の維持のみに使用します。',
+          body: 'artico は個人データの販売、第三者広告の表示、クロスサイト追跡を行いません。Cookie は安全なログイン状態の維持のみに使用します。Web版では、個人を特定せず国やページごとの全体のアクセス傾向を把握するために、Cookie を使用しないプライバシー重視の Vercel Web Analytics を利用しています。',
         },
         {
           heading: '5. アカウントとデータの削除',

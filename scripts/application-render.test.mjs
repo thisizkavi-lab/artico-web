@@ -486,7 +486,7 @@ test('Application directories preserve course access with minimal navigation', {
       createElement(ApplicationDirectory, { locked:true })))
     assert.match(locked, /Coming soon/)
     assert.match(locked, /href="#\/application\/tests"/)
-    assert.doesNotMatch(locked, /href="#\/application\/(?:interviews|presentations|academic|writing|reading|ideas)"/)
+    assert.doesNotMatch(locked, /href="#\/application\/(?:interviews|presentations|academic|business|writing|reading|ideas)"/)
     for (const track of applicationTracks) {
       const href = 'href="#/application/' + track.id + '"'
       assert.equal(learn.split(href).length, 2, track.id + ' has a single entry')

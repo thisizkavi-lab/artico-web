@@ -49,6 +49,15 @@ const pictures = {
       <path d="m39 23 5-5" stroke="white" strokeWidth="2.8"/>
     </g>
   </>,
+  business: <>
+    <rect x="11" y="13" width="38" height="24" rx="2.5" fill="#52668e"/>
+    <rect x="14" y="16" width="32" height="18" rx="1" fill={white}/>
+    <path d="M18 22h14m-14 5h20" strokeWidth="1.5"/>
+    <path d="M7 37h46l3 7H4Z" fill={blue}/>
+    <path d="M40 16l19-8-6 15-5-4Z" fill={coral}/>
+    <path d="M40 16l19-8-11 11-1 5-2-6Z" fill={white}/>
+    <path d="M35 24q6-6 12-8" stroke={coral} strokeWidth="1.5" strokeDasharray="2 2.5"/>
+  </>,
   writing: <>
     <path d="M9 12h36v34H9Z" fill={white}/>
     <path d="M15 20h20m-20 6h13m-13 7h8m-8 7h9" stroke="#8394af"/>

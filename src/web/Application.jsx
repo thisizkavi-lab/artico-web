@@ -123,8 +123,129 @@ function ApplicationBetaNotice({ classified, ja }) {
   )
 }
 
+function BusinessEnglishPreview({ activeLanguage }) {
+  const copy = {
+    en: {
+      back: 'All application tracks',
+      badge: 'In development',
+      title: 'Business English',
+      lead: 'Write crisp workplace messages, lead meetings calmly, and navigate negotiations across international teams.',
+      items: [
+        { code: '01', title: 'Clear emails & async updates', detail: 'Subject lines, executive summaries, follow-ups, and polite nudges that get replies.' },
+        { code: '02', title: 'Meetings & alignment', detail: 'Opening agendas, interrupting politely, summarizing decisions, and assigning next steps.' },
+        { code: '03', title: 'Proposals, feedback & negotiation', detail: 'Pushing back constructively, framing trade-offs, and agreeing on timelines.' },
+        { code: '04', title: 'Cross-cultural workplace register', detail: 'Adjusting directness, small talk before business, and sounding natural with global colleagues.' },
+      ],
+      ctaPrimary: 'Practice Presentations',
+      ctaSecondary: 'Explore TOEIC L&R',
+    },
+    ja: {
+      back: '実践コース一覧に戻る',
+      badge: '準備中',
+      title: 'ビジネス英語',
+      lead: '伝わるメール作成、落ち着いた会議の進行、国際チームでの調整や交渉を実践的に身につけます。',
+      items: [
+        { code: '01', title: '伝わるメール・チャット連絡', detail: '要点がすぐ伝わる件名、結論ファーストの報告、丁寧なリマインド表現。' },
+        { code: '02', title: '会議の進行と合意づくり', detail: '議題の切り出し、丁寧な割り込み、決定事項の整理とネクストアクション確認。' },
+        { code: '03', title: '提案・フィードバック・交渉', detail: '角を立てない異議の伝え方、条件のすり合わせ、スケジュール合意の表現。' },
+        { code: '04', title: 'グローバル職場のトーン調整', detail: '相手に応じた直接さの調整、本題前のスモールトーク、自然な敬意の伝え方。' },
+      ],
+      ctaPrimary: 'プレゼンを練習する',
+      ctaSecondary: 'TOEIC L&R を見る',
+    },
+    ne: {
+      back: 'सबै व्यावहारिक पाठ्यक्रम',
+      badge: 'तयारी हुँदैछ',
+      title: 'व्यावसायिक अंग्रेजी',
+      lead: 'स्पष्ट इमेल लेख्ने, बैठक सञ्चालन गर्ने र अन्तर्राष्ट्रिय टोलीसँग आत्मविश्वासका साथ संवाद गर्ने सीप।',
+      items: [
+        { code: '01', title: 'स्पष्ट इमेल र कार्यस्थल सन्देश', detail: 'संक्षिप्त विषय, मुख्य सारांश, फलो-अप र विनम्र रिमाइन्डर लेख्ने तरिका।' },
+        { code: '02', title: 'बैठक र साझा सहमति', detail: 'एजेन्डा सुरु गर्ने, विनम्रतापूर्वक बीचमा बोल्ने र निर्णयहरू संक्षेपमा राख्ने।' },
+        { code: '03', title: 'प्रस्ताव, सुझाव र वार्ता', detail: 'सकारात्मक असहमति राख्ने, विकल्प प्रस्तुत गर्ने र समयसीमामा सहमति जुटाउने।' },
+        { code: '04', title: 'अन्तर्राष्ट्रिय कार्यस्थलको शैली', detail: 'सहकर्मीअनुसार विनम्रता र प्रत्यक्षपना मिलाउने र स्वाभाविक रूपमा बोल्ने।' },
+      ],
+      ctaPrimary: 'प्रस्तुति अभ्यास गर्नुहोस्',
+      ctaSecondary: 'TOEIC L&R हेर्नुहोस्',
+    },
+    zh: {
+      back: '返回全部实际应用',
+      badge: '开发中',
+      title: '商务英语',
+      lead: '写出清晰高效的职场邮件，从容主持会议，在跨国团队协作与谈判中自信表达。',
+      items: [
+        { code: '01', title: '清晰邮件与异步沟通', detail: '精准标题、结论先行摘要、礼貌跟进与催办回复。' },
+        { code: '02', title: '会议主持与共识对齐', detail: '开场议程、礼貌插话、总结决策并明确下一步行动。' },
+        { code: '03', title: '提案、反馈与商务谈判', detail: '建设性表达异议、权衡方案利弊、高效敲定时间表。' },
+        { code: '04', title: '跨文化职场语气拿捏', detail: '根据对象调整直接程度、会前寒暄与自然得体的专业表达。' },
+      ],
+      ctaPrimary: '去练演讲与报告',
+      ctaSecondary: '查看 TOEIC L&R',
+    },
+    ko: {
+      back: '전체 실전 활용으로 돌아가기',
+      badge: '준비 중',
+      title: '비즈니스 영어',
+      lead: '명확한 업무 이메일 작성, 차분한 회의 진행, 글로벌 팀과의 협업 및 협상을 실전처럼 익혀요.',
+      items: [
+        { code: '01', title: '명확한 이메일과 업무 메시지', detail: '핵심이 보이는 제목, 두괄식 요약, 정중한 팔로업과 리마인드 표현.' },
+        { code: '02', title: '회의 진행과 의견 조율', detail: '안건 열기, 정중하게 끼어들기, 결정 사항 요약과 다음 단계 정리.' },
+        { code: '03', title: '제안, 피드백 및 협상', detail: '건설적인 반대 의견 전달, 조건 조율, 일정 합의 표현.' },
+        { code: '04', title: '글로벌 업무 톤과 문화 감각', detail: '상대에 맞는 직설성 조절, 본론 전 스몰토크, 자연스러운 프로페셔널 어조.' },
+      ],
+      ctaPrimary: '발표 코스 보러 가기',
+      ctaSecondary: 'TOEIC L&R 살펴보기',
+    },
+  }[activeLanguage] || null
+
+  const c = copy || {
+    back: 'All application tracks',
+    badge: 'In development',
+    title: 'Business English',
+    lead: 'Write crisp workplace messages, lead meetings calmly, and navigate negotiations across international teams.',
+    items: [],
+    ctaPrimary: 'Practice Presentations',
+    ctaSecondary: 'Explore TOEIC L&R',
+  }
+
+  return (
+    <div className="aw-page ap-page ap-biz-page" lang={activeLanguage}>
+      <a className="ap-back" href="#/courses?application">
+        <Glyph name="back" size={14} />
+        <span>{c.back}</span>
+      </a>
+      <section className="ap-biz-card" aria-label={c.title}>
+        <header className="ap-biz-head">
+          <span className="ap-biz-badge">{c.badge}</span>
+          <h1>{c.title}</h1>
+          <p>{c.lead}</p>
+        </header>
+        <div className="ap-biz-list" role="list">
+          {c.items.map((item) => (
+            <div key={item.code} role="listitem" className="ap-biz-row">
+              <span className="ap-biz-code">{item.code}</span>
+              <div className="ap-biz-row-copy">
+                <strong>{item.title}</strong>
+                <small>{item.detail}</small>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className="ap-biz-actions">
+          <a className="ap-biz-primary" href="#/application/presentations">
+            <span>{c.ctaPrimary}</span>
+            <Glyph name="arrow" size={16} />
+          </a>
+          <a className="ap-biz-secondary" href="#/application/tests/toeic/home">
+            <span>{c.ctaSecondary}</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  )
+}
+
 export default function Application({ route, learning, update }) {
-  const { language } = useLanguage()
+  const { language, activeLanguage } = useLanguage()
   const { canStudyApplication } = useAccount()
 
   if (isProtectedMode()) {
@@ -165,6 +286,7 @@ export default function Application({ route, learning, update }) {
   if (route.id === 'writing') return <Suspense fallback={<div className="aw-page" role="status">Loading Writing Studio...</div>}><WritingStudio route={route} /></Suspense>
   if (route.id === 'interviews') return <Suspense fallback={<div className="aw-page" role="status">Loading Interviews…</div>}><InterviewsCourse route={route} learning={learning} update={update} /></Suspense>
   if (route.id === 'academic') return <Suspense fallback={<div className="aw-page" role="status">Loading Academic &amp; Research Writing...</div>}><AcademicCourse route={route} learning={learning} update={update} /></Suspense>
+  if (route.id === 'business') return <BusinessEnglishPreview activeLanguage={activeLanguage} />
   if (route.id === 'presentations') return <Suspense fallback={<div className="aw-page" role="status">Loading Presentations…</div>}><PresentationCourse route={route} learning={learning} update={update} /></Suspense>
   const track = applicationTrack(route.id)
   if (!track) return null

@@ -41,6 +41,12 @@ export const applicationTracks = [
     tasks:[], // Routed to the dedicated 10-part, 32-lesson AcademicCourse writing laboratory.
   },
   {
+    id:'business', group:'work', icon:'briefcase', en:'Business English', ja:'ビジネス英語',
+    enSummary:'Write clear emails, lead meetings, and navigate workplace discussions with confidence.',
+    jaSummary:'伝わるメールの作成、会議の進行、職場でのやりとりを自信を持ってこなします。',
+    tasks:[], // Dedicated Business English course preview while full curriculum is built.
+  },
+  {
     id:'writing', group:'expression', icon:'pencil', en:'Writing', ja:'ライティング',
     enSummary:'Explore a prompt, develop a story, or revise your own draft.',
     jaSummary:'テーマを選んで書き、物語を練り、自分の文章を推敲します。',

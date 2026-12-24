@@ -1,0 +1,1003 @@
+{
+  "id": "09",
+  "domainId": "03",
+  "title": "Buying, Suppliers & Inventory",
+  "subtitle": "Placing orders, backorders, bulk quantities, and vendor supply chains.",
+  "cards": [
+    {
+      "id": "backorder-discontinued",
+      "number": 1,
+      "patternTag": "Availability state",
+      "termA": {
+        "text": "back order",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "discontinued",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The model RX-2 printer is currently on back order.",
+        "question": "Can we still get this printer later?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, once stock arrives",
+            "isCorrect": true,
+            "feedback": "Correct. Back order means the item is temporarily out of stock but more are coming."
+          },
+          {
+            "id": "no",
+            "label": "No, it is gone forever",
+            "isCorrect": false,
+            "feedback": "Incorrect. That would be discontinued. Back-ordered items are still being produced."
+          }
+        ]
+      },
+      "explain": "An item on back order is temporarily unavailable but will be shipped once new stock arrives. A discontinued item is permanently out of production.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The model RX-2 printer is currently on"
+            },
+            {
+              "text": "back order",
+              "tone": "a",
+              "arrow": "delayed but coming",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "until next month."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "That old scanner model was"
+            },
+            {
+              "text": "discontinued",
+              "tone": "b",
+              "arrow": "permanently stopped",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "last year."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. In Stock",
+            "sub": "Ready to ship",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Out of Stock",
+            "sub": "No units left",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Back Order",
+            "sub": "Delayed but coming",
+            "tone": "a"
+          },
+          {
+            "label": "4. Discontinued",
+            "sub": "Stopped permanently",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a TOEIC passage mentions a"
+          },
+          {
+            "text": "back order",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", look for a delivery delay. If it is"
+          },
+          {
+            "text": "discontinued",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", look for an alternative model."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Is the industrial drill still on"
+            },
+            {
+              "text": "back order",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, that entire line was"
+            },
+            {
+              "text": "discontinued",
+              "tone": "b"
+            },
+            {
+              "text": ", so we must select another brand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supplier-customer",
+      "number": 2,
+      "patternTag": "Role contrast",
+      "termA": {
+        "text": "supplier",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "customer",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "AU",
+        "line": "The supplier requested a copy of our tax exemption certificate.",
+        "question": "Who is providing the goods?",
+        "choices": [
+          {
+            "id": "other-company",
+            "label": "The other company",
+            "isCorrect": true,
+            "feedback": "Correct. The supplier is the external vendor providing the goods to us."
+          },
+          {
+            "id": "our-company",
+            "label": "Our own company",
+            "isCorrect": false,
+            "feedback": "Incorrect. We are the customer in this transaction; the supplier is the seller."
+          }
+        ]
+      },
+      "explain": "A supplier (or vendor) sells raw materials or goods to businesses. A customer (or buyer) purchases those goods or services.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our primary"
+            },
+            {
+              "text": "supplier",
+              "tone": "a",
+              "arrow": "sells us materials",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "increased their shipping rates this morning."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We must focus on"
+            },
+            {
+              "text": "customer",
+              "tone": "b",
+              "arrow": "buys our products",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "satisfaction this quarter."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Supply Chain Roles & Directions",
+        "headers": [
+          "Role",
+          "Primary Action",
+          "TOEIC Context"
+        ],
+        "rows": [
+          {
+            "word": "Supplier",
+            "senseA": "Provides raw goods (v)",
+            "senseB": "B2B vendor relationship"
+          },
+          {
+            "word": "Distributor",
+            "senseA": "Transports products (v)",
+            "senseB": "Logistics intermediary"
+          },
+          {
+            "word": "Customer",
+            "senseA": "Buys finished goods (v)",
+            "senseB": "End consumer or client"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Keep track of"
+          },
+          {
+            "text": "who is paying whom",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ". In procurement letters, your company is usually the"
+          },
+          {
+            "text": "customer",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "dealing with an external supplier."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Procurement Department",
+        "subject": "New Supplier Agreements",
+        "parts": [
+          {
+            "text": "To ensure better service for our end"
+          },
+          {
+            "text": "customer",
+            "tone": "b"
+          },
+          {
+            "text": "base, we have signed a contract with a new paper"
+          },
+          {
+            "text": "supplier",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bulkorder-sample",
+      "number": 3,
+      "patternTag": "Quantity contrast",
+      "termA": {
+        "text": "bulk order",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "sample",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "We requested a sample of the fabric before placing a bulk order.",
+        "question": "Did the company buy a large quantity yet?",
+        "choices": [
+          {
+            "id": "no-test",
+            "label": "No, just a test piece",
+            "isCorrect": true,
+            "feedback": "Correct. A sample is a single free or cheap item used to evaluate quality before buying in bulk."
+          },
+          {
+            "id": "yes-large",
+            "label": "Yes, a full shipment",
+            "isCorrect": false,
+            "feedback": "Incorrect. The bulk order is the large shipment, which they have not placed yet."
+          }
+        ]
+      },
+      "explain": "A sample is a small specimen of a product provided for testing. A bulk order is a purchase of a very large quantity, usually at a discounted rate.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We placed a"
+            },
+            {
+              "text": "bulk order",
+              "tone": "a",
+              "arrow": "large quantity purchase",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "to get the discount."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please inspect the"
+            },
+            {
+              "text": "sample",
+              "tone": "b",
+              "arrow": "small test piece",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "before we buy more."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Request Sample",
+            "sub": "Test quality first",
+            "tone": "b"
+          },
+          {
+            "label": "2. Evaluate",
+            "sub": "Check specifications",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Quote Price",
+            "sub": "Negotiate discount",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Bulk Order",
+            "sub": "Buy large quantity",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look for"
+          },
+          {
+            "text": "minimum order requirements",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "when placing a bulk order. Suppliers often send a"
+          },
+          {
+            "text": "free sample",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "to win your business."
+          }
+        ]
+      }
+    },
+    {
+      "id": "placeorder-confirmation",
+      "number": 4,
+      "patternTag": "Action vs Document",
+      "termA": {
+        "text": "place an order",
+        "pos": "phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "order confirmation",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "You must place an order online to receive the discount.",
+        "question": "Has the order been processed and confirmed yet?",
+        "choices": [
+          {
+            "id": "not-yet",
+            "label": "No, it is only requested",
+            "isCorrect": true,
+            "feedback": "Correct. Placing an order is the act of submitting the request. Confirmation comes afterward."
+          },
+          {
+            "id": "yes-confirmed",
+            "label": "Yes, it is fully confirmed",
+            "isCorrect": false,
+            "feedback": "Incorrect. Placing the order is just the first step; the confirmation is the receipt sent back by the seller."
+          }
+        ]
+      },
+      "explain": "To place an order is the action of requesting goods. An order confirmation is the receipt or document sent by the seller verifying the transaction details.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Clients can"
+            },
+            {
+              "text": "place an order",
+              "tone": "a",
+              "arrow": "request the goods",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "through our website."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Check your email for the"
+            },
+            {
+              "text": "order confirmation",
+              "tone": "b",
+              "arrow": "official receipt",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "receipt."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Place an order",
+            "sub": "Buyer submits request",
+            "tone": "a",
+            "marker": "Step 1",
+            "splitPct": 40,
+            "okSide": "left",
+            "okLabel": "Submitted",
+            "blockedLabel": "Pending"
+          },
+          {
+            "label": "Order confirmation",
+            "sub": "Seller verifies receipt",
+            "tone": "b",
+            "marker": "Step 2",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Confirmed",
+            "blockedLabel": "Incomplete"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC listening, a speaker might say they"
+          },
+          {
+            "text": "placed an order",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "but are still waiting for the"
+          },
+          {
+            "text": "order confirmation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "email to verify the price."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Did you"
+            },
+            {
+              "text": "place an order",
+              "tone": "a"
+            },
+            {
+              "text": "for the new office chairs?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Yes, and I just received the"
+            },
+            {
+              "text": "order confirmation",
+              "tone": "b"
+            },
+            {
+              "text": "in my inbox."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compatible-accessory",
+      "number": 5,
+      "patternTag": "Relationship contrast",
+      "termA": {
+        "text": "compatible",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "accessory",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "This power cable is compatible with all major laptop brands.",
+        "question": "Does this cable work with different brands?",
+        "choices": [
+          {
+            "id": "yes-works",
+            "label": "Yes, it works with them",
+            "isCorrect": true,
+            "feedback": "Correct. Compatible means able to function together without issues."
+          },
+          {
+            "id": "no-brand",
+            "label": "No, only one specific brand",
+            "isCorrect": false,
+            "feedback": "Incorrect. Compatible with all major brands means it is designed to work with many different systems."
+          }
+        ]
+      },
+      "explain": "Compatible describes items that can work together. An accessory is an extra, optional item that can be added to a main product.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "These cartridges are"
+            },
+            {
+              "text": "compatible",
+              "tone": "a",
+              "arrow": "works with system",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "with our office printers."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The tripod is a useful"
+            },
+            {
+              "text": "accessory",
+              "tone": "b",
+              "arrow": "extra add-on item",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "for the camera."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Product Relationship Terms",
+        "headers": [
+          "Term",
+          "Definition",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "compatible",
+            "senseA": "Able to work together (adj)",
+            "senseB": "Software working on Mac and PC"
+          },
+          {
+            "word": "accessory",
+            "senseA": "Extra add-on item (n)",
+            "senseB": "A protective case for a phone"
+          },
+          {
+            "word": "substitute",
+            "senseA": "Replacement item (n)",
+            "senseB": "Using paper cups instead of plastic"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful: an"
+          },
+          {
+            "text": "accessory",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "is usually sold separately, even if it is"
+          },
+          {
+            "text": "compatible",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "with the main device."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Procurement Desk · Harbor Logistics",
+    "date": "October 14",
+    "subject": "Revised Ordering & Inventory Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "To all procurement staff, when you"
+        },
+        {
+          "text": "place an order",
+          "entryId": "placeAnOrder"
+        },
+        {
+          "text": "for warehouse equipment, please verify if the"
+        },
+        {
+          "text": "merchandise",
+          "entryId": "merchandise"
+        },
+        {
+          "text": "is currently"
+        },
+        {
+          "text": "out of stock",
+          "entryId": "outOfStock"
+        },
+        {
+          "text": ". If a critical item is on"
+        },
+        {
+          "text": "back order",
+          "entryId": "backOrder"
+        },
+        {
+          "text": ", do not cancel the request immediately."
+        }
+      ],
+      [
+        {
+          "text": "Instead, check if the manufacturer has a"
+        },
+        {
+          "text": "discontinued",
+          "entryId": "discontinued"
+        },
+        {
+          "text": "model or if they can supply a suitable"
+        },
+        {
+          "text": "alternative",
+          "entryId": "alternative"
+        },
+        {
+          "text": ". For any"
+        },
+        {
+          "text": "bulk order",
+          "entryId": "bulkOrder"
+        },
+        {
+          "text": ", contact the department lead before finalizing the"
+        },
+        {
+          "text": "purchase",
+          "entryId": "purchase"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "placeAnOrder": {
+        "id": "placeAnOrder",
+        "term": "place an order",
+        "pos": "phrase",
+        "meaning": "request goods from a seller",
+        "commonUse": "place an order with a vendor",
+        "watchFor": "Placing the order is the request, not the final delivery.",
+        "spokenText": "Please place an order for more safety vests."
+      },
+      "merchandise": {
+        "id": "merchandise",
+        "term": "merchandise",
+        "pos": "n",
+        "meaning": "physical goods offered for sale",
+        "commonUse": "display merchandise",
+        "watchFor": "Usually uncountable; do not say merchandises.",
+        "spokenText": "The new merchandise arrived at the warehouse."
+      },
+      "outOfStock": {
+        "id": "outOfStock",
+        "term": "out of stock",
+        "pos": "phrase",
+        "meaning": "none currently available in inventory",
+        "commonUse": "temporarily out of stock",
+        "watchFor": "Out of stock is temporary, unlike discontinued.",
+        "spokenText": "The replacement tires are out of stock."
+      },
+      "backOrder": {
+        "id": "backOrder",
+        "term": "back order",
+        "pos": "n",
+        "meaning": "order accepted for later supply when goods are unavailable",
+        "commonUse": "on back order",
+        "watchFor": "A back-ordered item is delayed, not canceled.",
+        "spokenText": "The steel beams are on back order."
+      },
+      "discontinued": {
+        "id": "discontinued",
+        "term": "discontinued",
+        "pos": "adj",
+        "meaning": "no longer made or offered by the manufacturer",
+        "commonUse": "discontinued model",
+        "watchFor": "Do not confuse with discounted (sold at a lower price).",
+        "spokenText": "This specific monitor has been discontinued."
+      },
+      "alternative": {
+        "id": "alternative",
+        "term": "alternative",
+        "pos": "n",
+        "meaning": "another possible choice or replacement option",
+        "commonUse": "offer an alternative",
+        "watchFor": "An alternative might have different specifications.",
+        "spokenText": "We must find a suitable alternative supplier."
+      },
+      "bulkOrder": {
+        "id": "bulkOrder",
+        "term": "bulk order",
+        "pos": "n",
+        "meaning": "order for a large quantity of items",
+        "commonUse": "place a bulk order",
+        "watchFor": "Bulk orders usually qualify for wholesale discounts.",
+        "spokenText": "We saved ten percent by placing a bulk order."
+      },
+      "purchase": {
+        "id": "purchase",
+        "term": "purchase",
+        "pos": "v",
+        "meaning": "buy or acquire something",
+        "commonUse": "purchase equipment",
+        "watchFor": "Can be a verb (to buy) or a noun (the thing bought).",
+        "spokenText": "We need to purchase new software licenses."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "Since the desk is currently on",
+        "options": [
+          "back order",
+          "discontinued"
+        ],
+        "correct": "back order",
+        "after": ", we must wait three weeks for delivery.",
+        "why": "The sentence mentions waiting for delivery, meaning the item is still coming (back order), not permanently gone (discontinued)."
+      },
+      {
+        "id": "sl-2",
+        "before": "The external",
+        "options": [
+          "supplier",
+          "customer"
+        ],
+        "correct": "supplier",
+        "after": "shipped the wrong parts to our factory.",
+        "why": "The entity shipping parts to our factory is the supplier, not the customer."
+      },
+      {
+        "id": "sl-3",
+        "before": "We ordered a",
+        "options": [
+          "sample",
+          "bulk order"
+        ],
+        "correct": "bulk order",
+        "after": "of fifty laptops for the new department.",
+        "why": "Fifty laptops represents a large quantity (bulk order), whereas a sample would be a single test unit."
+      },
+      {
+        "id": "sl-4",
+        "before": "Please check if this battery is",
+        "options": [
+          "compatible",
+          "accessory"
+        ],
+        "correct": "compatible",
+        "after": "with our older laptops.",
+        "why": "Compatible is an adjective describing whether the battery works with the laptops. Accessory is a noun."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "Can we order more of these chairs?",
+        "options": [
+          "No, they are no longer made.",
+          "Yes, but they are delayed."
+        ],
+        "correct": "No, they are no longer made.",
+        "transcript": [
+          {
+            "text": "The manufacturer has"
+          },
+          {
+            "text": "discontinued",
+            "tone": "b"
+          },
+          {
+            "text": "this model of office chair."
+          }
+        ],
+        "why": "Discontinued means the product is permanently out of production, so no more can be ordered."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "Has the order already been sent?",
+        "options": [
+          "No, they are waiting for approval.",
+          "Yes, the order is confirmed."
+        ],
+        "correct": "No, they are waiting for approval.",
+        "transcript": [
+          {
+            "text": "We will"
+          },
+          {
+            "text": "place an order",
+            "tone": "a"
+          },
+          {
+            "text": "as soon as the budget is approved."
+          }
+        ],
+        "why": "The speaker uses the future tense 'will place an order' conditional on budget approval, meaning it hasn't happened yet."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The manufacturer has",
+      "options": [
+        "discontinued",
+        "discounted"
+      ],
+      "correct": "discontinued",
+      "promptAfter": "the old model, so it is no longer available.",
+      "contrastNote": "You saw discontinued (no longer produced) in the notice. Discounted means sold at a reduced price, but still available."
+    }
+  },
+  "recap": [
+    {
+      "lead": "back order vs discontinued",
+      "summary": "Back order means temporarily delayed; discontinued means permanently out of production."
+    },
+    {
+      "lead": "supplier vs customer",
+      "summary": "The supplier provides the goods; the customer buys and receives them."
+    },
+    {
+      "lead": "bulk order vs sample",
+      "summary": "A bulk order is a large quantity purchase; a sample is a single item for testing."
+    },
+    {
+      "lead": "place an order vs order confirmation",
+      "summary": "Placing an order is the initial request; the confirmation is the receipt verifying it."
+    },
+    {
+      "lead": "compatible vs accessory",
+      "summary": "Compatible means items work together; an accessory is an optional add-on."
+    }
+  ]
+}

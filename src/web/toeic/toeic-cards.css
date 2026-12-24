@@ -1859,11 +1859,227 @@
   cursor: default;
 }
 
-/* --- Card-Grid Practice Sets & Full Section / Mock Tests --- */
+/* --- Card-Grid Practice Sets & Clean Mock Tests Hub --- */
 .tc-page .tcc-mocks-page {
-  max-width: 820px;
+  max-width: 860px;
   display: grid;
-  gap: 18px;
+  gap: 20px;
+}
+
+.tc-page .tcc-mocks-head {
+  align-items: flex-end;
+}
+
+.tc-page .tcc-mock-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.tc-page .tcc-mock-feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px;
+  border-radius: 20px;
+  border: 1px solid var(--ui-rule, var(--line, #e1e6ef));
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  color: var(--ui-copy, var(--ink, #172133));
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--ui-copy, #141c2f) 4%, transparent);
+}
+
+.tc-page .tcc-mock-feature-card.is-highlight {
+  background: color-mix(in srgb, var(--ui-selected, #eef3fc) 44%, var(--ui-sheet, #ffffff));
+  border-color: color-mix(in srgb, var(--brand, #2554c7) 26%, var(--ui-rule, #e1e6ef));
+}
+
+.tc-page .tcc-mock-feature-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tc-page .tcc-mock-feature-card h2 {
+  margin: 2px 0 0;
+  font-size: 20px;
+  font-weight: 740;
+  letter-spacing: -0.024em;
+  line-height: 1.25;
+  color: var(--ui-copy, var(--ink, #172133));
+}
+
+.tc-page .tcc-mock-feature-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ui-muted, #55647a);
+}
+
+.tc-page .tcc-mock-feature-card .tcc-handoff-actions {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.tc-page .tcc-test-badge.is-quiet {
+  background: var(--ui-track, #eef1f6);
+  color: var(--ui-muted, #4f5f76);
+}
+
+.tc-page .tcc-mock-done-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ui-good, #1f7a56) 13%, var(--ui-sheet, #ffffff));
+  color: var(--ui-good, #1f7a56);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.tc-page .tcc-mock-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-rule, #d8dfe9);
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-copy, var(--ink, #172133));
+  font-size: 14px;
+  font-weight: 660;
+  text-decoration: none;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.tc-page .tcc-mock-secondary-btn:hover {
+  border-color: color-mix(in srgb, var(--brand, #2554c7) 48%, transparent);
+  background: color-mix(in srgb, var(--ui-selected, #eef3fc) 45%, var(--ui-sheet, #ffffff));
+  color: var(--brand, #2554c7);
+}
+
+.tc-page .tcc-mock-exam-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.tc-page .tcc-mock-exam-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid var(--ui-rule, var(--line, #e1e6ef));
+  background: var(--ui-sheet, var(--surface, #ffffff));
+  color: var(--ui-copy, var(--ink, #172133));
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--ui-copy, #141c2f) 4%, transparent);
+  transition: border-color 180ms ease, box-shadow 220ms ease;
+}
+
+.tc-page .tcc-mock-exam-card:hover {
+  border-color: color-mix(in srgb, var(--brand, #2554c7) 36%, var(--ui-rule, #e1e6ef));
+  box-shadow: 0 10px 24px -16px color-mix(in srgb, var(--ui-copy, #141c2f) 18%, transparent);
+}
+
+.tc-page .tcc-mock-exam-info {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.tc-page .tcc-mock-exam-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.tc-page .tcc-mock-exam-title-row h3 {
+  margin: 0;
+  font-size: 17.5px;
+  font-weight: 730;
+  letter-spacing: -0.02em;
+  color: var(--ui-copy, var(--ink, #172133));
+}
+
+.tc-page .tcc-mock-exam-meta {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ui-muted, #55647a);
+}
+
+.tc-page .tcc-mock-exam-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tc-page .tcc-mock-pill-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--brand, #2554c7);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 680;
+  text-decoration: none;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.tc-page .tcc-mock-pill-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.tc-page .tcc-mock-pill-sub {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--ui-rule, #dce2ec);
+  background: var(--ui-sheet, #ffffff);
+  color: var(--ui-copy, var(--ink, #172133));
+  font-size: 13px;
+  font-weight: 640;
+  text-decoration: none;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.tc-page .tcc-mock-pill-sub small {
+  font-size: 11.5px;
+  font-weight: 560;
+  color: var(--ui-muted, #5d6c82);
+}
+
+.tc-page .tcc-mock-pill-sub:hover {
+  border-color: color-mix(in srgb, var(--brand, #2554c7) 48%, transparent);
+  background: color-mix(in srgb, var(--ui-selected, #eef3fc) 50%, var(--ui-sheet, #ffffff));
+  color: var(--brand, #2554c7);
+}
+
+.tc-page .tcc-mock-pill-sub:hover small {
+  color: inherit;
+}
+
+@media (max-width: 680px) {
+  .tc-page .tcc-mock-featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tc-page .tcc-mock-exam-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 .tc-page .tcc-card-handoff {

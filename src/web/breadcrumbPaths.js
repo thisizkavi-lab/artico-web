@@ -194,8 +194,63 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
       items.push({ label: ja ? `原文 ${num}` : `Reference ${num}`, href: `#/other-half?view=${route.section}` })
     }
   } else if (route.page === 'vocabulary') {
-    items = [learn, { label:t('Vocabulary'), href:'#/lesson/146/study' }]
+    if (route.from === 'ielts' || route.from === 'toeic') {
+      const isIelts = route.from === 'ielts'
+      const examLabel = isIelts ? 'IELTS' : 'TOEIC'
+      const examHref = isIelts ? '#/application/tests/ielts/home/study' : '#/application/tests/toeic/home'
+      items = [
+        learn,
+        application,
+        { label: ja ? '英語試験' : 'English Tests', href: '#/application/tests' },
+        { label: examLabel, href: examHref },
+        { label: t('Vocabulary'), href: `#/lesson/146/study?from=${route.from}` },
+      ]
+      if (route.tab === 'core' || route.topic) {
+        items.push({ label: 'Core Vocabulary', href: `#/lesson/146/study?from=${route.from}&tab=core` })
+      } else if (route.tab === 'lexicon') {
+        items.push({ label: isIelts ? 'IELTS Lexicon' : 'TOEIC Lexicon', href: `#/lesson/146/study?from=${route.from}&tab=lexicon` })
+      }
+    } else {
+      items = [learn, { label:t('Vocabulary'), href:'#/lesson/146/study' }]
+    }
     if (route.topic) items.push({ label:route.topic, href:'#' + route.path })
+  } else if (route.page === 'grammar') {
+    const gLang = ['ja', 'ne', 'zh', 'ko'].includes(activeLanguage) ? activeLanguage : 'en'
+    const gNames = {
+      en: { grammar: 'Grammar', essential: 'Essential Grammar', chapter: (id) => `Chapter ${id}`, exam: (ex) => `${ex} Grammar` },
+      ja: { grammar: '文法', essential: '基礎からわかる英文法', chapter: (id) => `チャプター ${id}`, exam: (ex) => `${ex} 文法` },
+      ne: { grammar: 'व्याकरण', essential: 'आधारभूत व्याकरण', chapter: (id) => `अध्याय ${id}`, exam: (ex) => `${ex} व्याकरण` },
+      zh: { grammar: '语法', essential: '核心英语语法', chapter: (id) => `第 ${id} 课`, exam: (ex) => `${ex} 语法` },
+      ko: { grammar: '문법', essential: '핵심 영문법', chapter: (id) => `챕터 ${id}`, exam: (ex) => `${ex} 문법` },
+    }[gLang]
+    if (route.from === 'social') {
+      items = [
+        learn,
+        { label: t('Social Fluency'), href: '#/courses?social' },
+        { label: gNames.essential, href: '#/grammar?from=social' },
+      ]
+    } else if (route.from === 'ielts' || route.from === 'toeic') {
+      const isIelts = route.from === 'ielts'
+      const examLabel = isIelts ? 'IELTS' : 'TOEIC'
+      const examHref = isIelts ? '#/application/tests/ielts/home/study' : '#/application/tests/toeic/home'
+      items = [
+        learn,
+        application,
+        { label: ja ? '英語試験' : 'English Tests', href: '#/application/tests' },
+        { label: examLabel, href: examHref },
+        { label: gNames.grammar, href: `#/grammar?from=${route.from}` },
+      ]
+      if (route.tab === 'essential' || route.lesson) {
+        items.push({ label: gNames.essential, href: `#/grammar?from=${route.from}&tab=essential` })
+      } else if (route.tab === 'exam') {
+        items.push({ label: gNames.exam(examLabel), href: `#/grammar?from=${route.from}&tab=exam` })
+      }
+    } else {
+      items = [learn, { label: gNames.essential, href: '#/grammar' }]
+    }
+    if (route.lesson) {
+      items.push({ label: gNames.chapter(route.lesson), href: '#' + route.path })
+    }
   } else if (route.page === 'foundation') {
     const orientation = ['orientation', 'how-it-works'].includes(route.id)
     items = [orientation ? { label:t('Home'), href:'#/home' } : learn]

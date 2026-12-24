@@ -7,6 +7,7 @@ const VocabularyCountriesLesson = lazy(() => import('./VocabularyCountriesLesson
 const VocabularyNumbersLesson = lazy(() => import('./VocabularyNumbersLesson'))
 const VocabularyTopicLesson = lazy(() => import('./VocabularyTopicLesson'))
 const VocabularyPractice = lazy(() => import('./VocabularyPractice'))
+const ToeicLexiconPrototype = lazy(() => import('./toeic/lexicon/ToeicLexiconPrototype'))
 import Glyph from './Glyph'
 import VocabularyTopicStamp from './VocabularyTopicStamp'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
@@ -30,16 +31,70 @@ function loadVocabularySearch() {
 }
 
 const vocabularyIndex = '#/lesson/146/study'
-const topicHref = (number) => `${vocabularyIndex}/${String(number).padStart(2, '0')}`
+const vocabularyIndexHref = (from, tab) => {
+  const qs = new URLSearchParams()
+  if (from) qs.set('from', from)
+  if (from && tab) qs.set('tab', tab)
+  const suffix = qs.toString() ? `?${qs.toString()}` : ''
+  return `${vocabularyIndex}${suffix}`
+}
+const topicHref = (number, from) =>
+  `${vocabularyIndex}/${String(number).padStart(2, '0')}${from ? `?from=${from}` : ''}`
 
-function LessonLink({ topic, japanese, lang }) {
+function VocabChooserArt({ kind }) {
+  if (kind === 'core') {
+    return (
+      <svg className="vl-choice-art" viewBox="0 0 96 96" width="84" height="84" fill="none" aria-hidden="true">
+        <path d="M48 26v48" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+        <path d="M16 68a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4h18a14 14 0 0 1 14 14 14 14 0 0 1 14-14h18a4 4 0 0 1 4 4v40a4 4 0 0 1-4 4H60a12 12 0 0 0-12 10 12 12 0 0 0-12-10H16Z" fill="currentColor" fillOpacity="0.11" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" />
+        <path d="M24 34h12M24 44h10M60 34h12M60 44h10" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" />
+      </svg>
+    )
+  }
+  return (
+    <svg className="vl-choice-art" viewBox="0 0 96 96" width="84" height="84" fill="none" aria-hidden="true">
+      <rect x="16" y="18" width="44" height="58" rx="10" fill="currentColor" fillOpacity="0.11" stroke="currentColor" strokeWidth="2.4" />
+      <rect x="36" y="26" width="44" height="54" rx="10" fill="#ffffff" fillOpacity="0.88" stroke="currentColor" strokeWidth="2.4" />
+      <path d="M46 42h24M46 53h18M46 64h22" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+const VOCAB_ORIGIN_META = {
+  ielts: {
+    label: 'IELTS',
+    href: '#/application/tests/ielts/home/study',
+    lexiconTab: 'IELTS Academic Lexicon',
+    subtitle: 'Academic Word List collocations, Task 1 trend verbs, and Task 2 topic packs built on top of Core Vocabulary.',
+    packs: [
+      { code: '01', title: 'Task 1 trends and data verbs', detail: 'surge, plateau, fluctuate, overtake, account for, proportion' },
+      { code: '02', title: 'Academic Word List collocations', detail: 'pose a threat, allocate funding, address inequality, empirical evidence' },
+      { code: '03', title: 'Task 2 essay topic packs', detail: 'environment, urban planning, public health, education, technology' },
+      { code: '04', title: 'Reading and Listening paraphrases', detail: 'high-frequency synonym families tested across IELTS passages' },
+    ],
+  },
+  toeic: {
+    label: 'TOEIC',
+    href: '#/application/tests/toeic/home',
+    lexiconTab: 'TOEIC Business Lexicon',
+    subtitle: 'Workplace domain packs and ETS paraphrase pairs built directly on top of Core Vocabulary.',
+    packs: [
+      { code: '01', title: 'Shipping, inventory, and orders', detail: 'invoice, consignment, backorder, dispatch, customs clearance' },
+      { code: '02', title: 'HR, hiring, and workplace policy', detail: 'onboarding, appraisal, reimbursement, stipend, compliance' },
+      { code: '03', title: 'Facilities, travel, and itineraries', detail: 'renovation, shuttle, layover, complimentary, voucher' },
+      { code: '04', title: 'ETS listening and reading paraphrases', detail: 'reschedule <-> move to a later date, complimentary <-> free of charge' },
+    ],
+  },
+}
+
+function LessonLink({ topic, japanese, lang, from }) {
   const { enabled: accountsEnabled, canStudySocial } = useAccount()
   const localized=vocabularyTopicTitle(topic.sourceLesson,lang)
   const visible=localized || topic.topic
   const locked = accountsEnabled && !canStudySocial && !isFreeVocabularyTopic(topic.sourceLesson)
   return (
     <li className="vl-lesson-item">
-      <a className="vl-lesson-link" href={topicHref(topic.sourceLesson)}
+      <a className="vl-lesson-link" href={topicHref(topic.sourceLesson, from)}
         aria-label={vocabularyLessonNumber(topic.sourceLesson, lang) + ': ' + visible}>
         <VocabularyTopicStamp number={topic.sourceLesson} />
         <span className="vl-lesson-titles">
@@ -87,10 +142,11 @@ function quickFilterTopics(query,lang) {
   })
 }
 
-function VocabularyIndex({ japanese }) {
+function VocabularyIndex({ japanese, from, tab }) {
   const { activeLanguage: lang, t } = useLanguage()
   const { enabled: accountsEnabled, canStudySocial } = useAccount()
   const copy = vocabularyDirectoryCopy(lang)
+  const origin = from ? VOCAB_ORIGIN_META[from] : null
   const [query, setQuery] = useState('')
   const [searchMod, setSearchMod] = useState(null)
   const [loadingSearch, setLoadingSearch] = useState(false)
@@ -147,13 +203,103 @@ function VocabularyIndex({ japanese }) {
   const countLabel = !trimmed ? labelTopics(topics.length) : loadingSearch ? copy.loading
     : count(wordResults.total, copy.word, copy.words) + ' · ' + labelTopics(matchingTopics.length)
 
+  // Two-card entrance chooser for IELTS and TOEIC (mirrors TOEIC Listening / Reading tiles)
+  if (origin && !tab) {
+    return (
+      <div className="aw-page vl-page vl-catalog vl-chooser-page" lang={lang}>
+        <a className="vl-back" href={origin.href}>
+          <Glyph name="back" size={17} />{origin.label}
+        </a>
+
+        <div className="vl-chooser-head">
+          <h1>{t('Vocabulary')}</h1>
+          <span className="vl-chooser-sub">{origin.label}</span>
+        </div>
+
+        <div className="vl-choice-grid" aria-label={`${origin.label} vocabulary tracks`}>
+          <a
+            className="vl-choice-tile is-primary"
+            href={vocabularyIndexHref(from, 'core')}
+          >
+            <div className="vl-choice-copy">
+              <h2>Core Vocabulary</h2>
+              <p className="vl-choice-meta">78 topics · Recorded audio</p>
+              <svg className="vl-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </div>
+            <VocabChooserArt kind="core" />
+          </a>
+
+          <a
+            className="vl-choice-tile is-exam"
+            href={vocabularyIndexHref(from, 'lexicon')}
+          >
+            <div className="vl-choice-copy">
+              <h2>{origin.lexiconTab}</h2>
+              <p className="vl-choice-meta">
+                {from === 'toeic' ? 'Decision cards · Prototype' : 'Academic packs · Coming soon'}
+              </p>
+              <svg className="vl-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </div>
+            <VocabChooserArt kind="lexicon" />
+          </a>
+        </div>
+      </div>
+    )
+  }
+
+  // Exam-specific Lexicon view (?from=ielts|toeic&tab=lexicon)
+  if (origin && tab === 'lexicon') {
+    if (from === 'toeic') {
+      return (
+        <Suspense fallback={<div className="aw-page vl-page" aria-busy="true" />}>
+          <ToeicLexiconPrototype backHref={vocabularyIndexHref(from)} />
+        </Suspense>
+      )
+    }
+    return (
+      <div className="aw-page vl-page vl-catalog" lang={lang}>
+        <a className="vl-back" href={vocabularyIndexHref(from)}>
+          <Glyph name="back" size={17} />{t('Vocabulary')}
+        </a>
+
+        <section className="vl-exam-panel" aria-label={origin.lexiconTab}>
+          <div className="vl-exam-head">
+            <span className="vl-exam-badge">In development</span>
+            <h1>{origin.lexiconTab}</h1>
+            <p>{origin.subtitle}</p>
+          </div>
+          <ol className="vl-exam-pack-list">
+            {origin.packs.map((pack) => (
+              <li key={pack.code} className="vl-exam-pack">
+                <span className="vl-exam-code">{pack.code}</span>
+                <div>
+                  <strong>{pack.title}</strong>
+                  <small>{pack.detail}</small>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <div>
+            <a className="vl-exam-cta" href={vocabularyIndexHref(from, 'core')}>
+              Open Core Vocabulary →
+            </a>
+          </div>
+        </section>
+      </div>
+    )
+  }
+
   return (
     <div className="aw-page vl-page vl-catalog" lang={lang}>
-      <a className="vl-back" href="#/courses?social">
-        <Glyph name="back" size={17} />{copy.back}
+      <a className="vl-back" href={origin ? vocabularyIndexHref(from) : '#/courses?social'}>
+        <Glyph name="back" size={17} />{origin ? t('Vocabulary') : copy.back}
       </a>
       <header className="vl-heading">
-        <h1>{t('Vocabulary')}</h1>
+        <h1>{origin ? 'Core Vocabulary' : t('Vocabulary')}</h1>
         <p>{copy.prompt}</p>
       </header>
 
@@ -208,7 +354,7 @@ function VocabularyIndex({ japanese }) {
 
         {!trimmed ? (
           <ol className="vl-lesson-list">
-            {topics.map((topic) => <LessonLink key={topic.sourceLesson} topic={topic} japanese={japanese} lang={lang} />)}
+            {topics.map((topic) => <LessonLink key={topic.sourceLesson} topic={topic} japanese={japanese} lang={lang} from={from} />)}
           </ol>
         ) : (
           <div className="vl-search-results">
@@ -219,7 +365,7 @@ function VocabularyIndex({ japanese }) {
                   <span>{matchingTopics.length}</span>
                 </div>
                 <ol className="vl-lesson-list">
-                  {matchingTopics.map((topic) => <LessonLink key={topic.sourceLesson} topic={topic} japanese={japanese} lang={lang} />)}
+                  {matchingTopics.map((topic) => <LessonLink key={topic.sourceLesson} topic={topic} japanese={japanese} lang={lang} from={from} />)}
                 </ol>
               </div>
             )}
@@ -237,7 +383,7 @@ function VocabularyIndex({ japanese }) {
                     const hitLocked = accountsEnabled && !canStudySocial && !isFreeVocabularyTopic(hit.lesson)
                     return (
                       <li key={hit.id} className="vl-word-hit">
-                        <a className="vl-word-hit-link" href={topicHref(hit.lesson)}>
+                        <a className="vl-word-hit-link" href={topicHref(hit.lesson, from)}>
                           <span className="vl-word-hit-main">
                             <strong lang="en"><HighlightMatch text={hit.term} query={trimmed} /></strong>
                             {gloss && <span className="vl-word-hit-ja" lang={lang==='en'?'ja':lang}><HighlightMatch text={gloss} query={trimmed} /></span>}
@@ -287,20 +433,23 @@ function VocabularyIndex({ japanese }) {
           </div>
         )}
       </section>
-      <nav className="vl-bottom-nav" aria-label={copy.navigation}>
-        <a href="#/lesson/145/study">← {vocabularyLessonNumber(145, lang)}</a>
-        <a href="#/progress">{t('Your progress')} →</a>
-      </nav>
+      {!origin && (
+        <nav className="vl-bottom-nav" aria-label={copy.navigation}>
+          <a href="#/lesson/145/study">← {vocabularyLessonNumber(145, lang)}</a>
+          <a href="#/progress">{t('Your progress')} →</a>
+        </nav>
+      )}
     </div>
   )
 }
 
-function VocabularyLessonHeader({ topic, lang, copy, japanese, localized }) {
+function VocabularyLessonHeader({ topic, lang, copy, japanese, localized, from }) {
   const header = useRef(null)
   const [localBack,setLocalBack]=useState(false)
+  const indexHref = vocabularyIndexHref(from, from ? 'core' : undefined)
   useLayoutEffect(()=>{
     const app=header.current?.closest('.aw-app')
-    const trail=app?.querySelector('.aw-breadcrumbs a[href="#/lesson/146/study"]')
+    const trail=app?.querySelector(`.aw-breadcrumbs a[href="${indexHref}"]`)
     const measure=()=>{
       const rect=trail?.getBoundingClientRect()
       setLocalBack(!rect || rect.width<1 || rect.height<1 || getComputedStyle(trail).visibility==='hidden')
@@ -313,12 +462,12 @@ function VocabularyLessonHeader({ topic, lang, copy, japanese, localized }) {
       observer?.disconnect()
       window.removeEventListener('resize',measure)
     }
-  },[])
+  },[indexHref])
   const stamp=<VocabularyTopicStamp number={topic.sourceLesson} />
   const ui=UI_STRINGS[lang]||UI_STRINGS.en
   return <header ref={header} className="vl-heading vl-detail-heading vl-lesson-masthead">
     {localBack
-      ? <a className="vl-lesson-stampbox has-return" href={vocabularyIndex} aria-label={copy.indexLink}>
+      ? <a className="vl-lesson-stampbox has-return" href={indexHref} aria-label={copy.indexLink}>
           {stamp}<span className="vl-lesson-stamp-return" aria-hidden="true"><Glyph name="back" size={13} /></span>
         </a>
       : <span className="vl-lesson-stampbox">{stamp}</span>}
@@ -334,7 +483,7 @@ function VocabularyLessonHeader({ topic, lang, copy, japanese, localized }) {
   </header>
 }
 
-function VocabularyLesson({ topic, japanese, topicMode, topicPhase, topicWord, learning, save }) {
+function VocabularyLesson({ topic, japanese, topicMode, topicPhase, topicWord, learning, save, from }) {
   const {activeLanguage} = useLanguage()
   const ui=UI_STRINGS[activeLanguage] || UI_STRINGS.en
   const copy=vocabularyDirectoryCopy(activeLanguage)
@@ -342,15 +491,16 @@ function VocabularyLesson({ topic, japanese, topicMode, topicPhase, topicWord, l
   const practice=topicMode==='practice'
   const previous = topics[topic.sourceLesson - 2]
   const next = topics[topic.sourceLesson]
+  const withFrom = (href) => (from ? `${href}${href.includes('?') ? '&' : '?'}from=${from}` : href)
 
   return (
     <div className="aw-page vl-page vl-detail-page">
-      <VocabularyLessonHeader topic={topic} lang={activeLanguage} copy={copy} japanese={japanese} localized={localized} />
+      <VocabularyLessonHeader topic={topic} lang={activeLanguage} copy={copy} japanese={japanese} localized={localized} from={from} />
 
       <div className="vl-mode-bar">
         <LessonModeSwitch className="vl-vocabulary-modes" mode={practice ? 'practice' : 'study'}
-          studyHref={vocabularyModeHref(topic.sourceLesson)}
-          practiceHref={vocabularyModeHref(topic.sourceLesson, 'practice', practice ? topicPhase : null, practice ? topicWord : null)}
+          studyHref={withFrom(vocabularyModeHref(topic.sourceLesson))}
+          practiceHref={withFrom(vocabularyModeHref(topic.sourceLesson, 'practice', practice ? topicPhase : null, practice ? topicWord : null))}
           study={ui.study} practice={ui.practice}
           label={lessonModeLabel(activeLanguage)} />
       </div>
@@ -366,7 +516,7 @@ function VocabularyLesson({ topic, japanese, topicMode, topicPhase, topicWord, l
 
       <nav className="vl-lesson-navigation vl-lesson-pager" aria-label={copy.lessonNav}>
         {[[previous,'previous'],[next,'next']].map(([target,direction])=>target && (
-          <a key={direction} className="vl-pager-link" data-direction={direction} href={topicHref(target.sourceLesson)}
+          <a key={direction} className="vl-pager-link" data-direction={direction} href={withFrom(topicHref(target.sourceLesson))}
             rel={direction==='previous'?'prev':'next'}>
             <span className="vl-pager-icon" aria-hidden="true"><Glyph name="back" size={17} /></span>
             <span className="vl-pager-copy">
@@ -388,7 +538,7 @@ export default function Vocabulary({ route, learning, save }) {
   return (
     <VocabularyAudioScope topic={selected?.sourceLesson}>
       {selected ? <VocabularyLesson topic={selected} japanese={japanese} topicMode={route.topicMode} topicPhase={route.topicPhase}
-          topicWord={route.topicWord} learning={learning} save={save} /> : <VocabularyIndex japanese={japanese} />}
+          topicWord={route.topicWord} learning={learning} save={save} from={route.from} /> : <VocabularyIndex japanese={japanese} from={route.from} tab={route.tab} />}
     </VocabularyAudioScope>
   )
 }

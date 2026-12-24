@@ -124,9 +124,6 @@ export default function Part1PhotoStudio({
             <div className="tc-photo-frame">
               <img src={photo.src} alt={photo.alt} loading="lazy" />
             </div>
-            {photo.credit && (
-              <figcaption className="tc-photo-credit">{photo.credit}</figcaption>
-            )}
           </figure>
           {showCues && mode === 'study' && photo?.focusChecklist && photo.focusChecklist.length > 0 && (
             <div className="tc-coach" style={{ marginTop: 10 }}>

@@ -265,21 +265,21 @@ export function ToeicChapterShell({
                     className="tcc-test-card"
                   >
                     <div className="tcc-test-card-top">
-                      <span className="tcc-test-badge">Form 01</span>
+                      <span className="tcc-test-badge">{ja ? '模試 1' : 'Test 1'}</span>
                       <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
                     </div>
-                    <strong>{ja ? `${sectionMeta.jaTitle}模試` : `${sectionMeta.title} Test 1`}</strong>
-                    <span>{section === 'listening' ? (ja ? 'Part 1-4 · 100問 · 約45分' : 'Parts 1-4 · 100 Qs · ~45m') : (ja ? 'Part 5-7 · 100問 · 75分' : 'Parts 5-7 · 100 Qs · 75m')}</span>
+                    <strong>{ja ? `${sectionMeta.jaTitle}模試 1` : `${sectionMeta.title} Test 1`}</strong>
+                    <span>{section === 'listening' ? (ja ? 'Part 1-4 · 約45分' : 'Parts 1-4 · ~45m') : (ja ? 'Part 5-7 · 75分' : 'Parts 5-7 · 75m')}</span>
                   </a>
                 </li>
                 <li>
                   <a href={toeicHash('mocks', { form: 'mock-form-01' })} className="tcc-test-card">
                     <div className="tcc-test-card-top">
-                      <span className="tcc-test-badge">Form 01</span>
+                      <span className="tcc-test-badge">{ja ? '模試 1' : 'Test 1'}</span>
                       <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
                     </div>
-                    <strong>{ja ? 'フル模試 (200問)' : 'Full Mock Test 1'}</strong>
-                    <span>{ja ? '全7パート · 約120分' : '200 Qs · ~120 min'}</span>
+                    <strong>{ja ? '本番模試 1 (200問)' : 'Mock Test 1'}</strong>
+                    <span>{ja ? '全7パート · 約2時間' : '200 questions · ~2 hr'}</span>
                   </a>
                 </li>
                 <li>

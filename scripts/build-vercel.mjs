@@ -81,6 +81,7 @@ const ALLOWED_PUBLIC_DIRS = [
   'assets/application',
   'assets/course',
   'assets/figma',
+  'assets/grammar',
   'assets/greetings',
   'assets/illustrations',
   'assets/interviews',
@@ -88,6 +89,7 @@ const ALLOWED_PUBLIC_DIRS = [
   'assets/vocabulary',
   // Level Zero free audio & first-time onboarding voice previews
   'audio/alphabet',
+  'audio/grammar',
   'audio/ipa-words-ga',
   'audio/onboarding',
   'audio/orientation',

@@ -507,7 +507,6 @@ export default function ToeicPracticeRunner({
                     <b className="ets-p1-num">{it.number}.</b>
                     <div>
                       {it.photo && <img className="ets-p1-photo" src={it.photo.src} alt={it.photo.alt} />}
-                      {it.photo?.credit && <p className="ets-p1-credit">{it.photo.credit}</p>}
                     </div>
                   </div>
                 ))}

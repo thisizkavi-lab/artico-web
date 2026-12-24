@@ -2017,6 +2017,43 @@
   padding-top: 6px;
 }
 
+.tc-page .tc-foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.tc-page .tc-hub-row.tc-foundation-card {
+  margin-top: 0;
+  padding: 19px 22px;
+  gap: 14px;
+}
+
+.tc-page .tc-foundation-copy {
+  display: grid;
+  gap: 2px;
+  margin-right: auto;
+}
+
+.tc-page .tc-foundation-copy strong {
+  font-size: 17px;
+  font-weight: 680;
+}
+
+.tc-page .tc-foundation-copy span {
+  font-size: 13px;
+  color: var(--ui-muted, var(--mute));
+  margin: 0;
+}
+
+@media (max-width: 670px) {
+  .tc-page .tc-foundation-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
 .tc-page .tc-home-title {
   display: flex;
   align-items: baseline;
@@ -4549,6 +4586,11 @@
   grid-template-columns: 28px minmax(0, 1fr);
   gap: 10px;
   align-items: start;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 .tc-page .ets-p1-num {
   font-weight: 700;
@@ -5428,8 +5470,10 @@
 }
 
 .tc-page .ets-group-block {
-  padding-top: 4px;
-  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .tc-page .ets-group-block + .ets-group-block {
@@ -5439,10 +5483,9 @@
 
 .tc-page .ets-group-block.is-active-group,
 .tc-page .ets-p1-item.is-active-group {
-  background: rgba(52, 92, 201, 0.05);
-  box-shadow: inset 3px 0 0 var(--blue);
-  padding-left: 12px;
-  border-radius: 4px;
+  background: rgba(20, 21, 23, 0.03);
+  border-color: rgba(20, 21, 23, 0.09);
+  border-radius: 10px;
 }
 
 .tc-page .tablePhoto.is-exam-bw {
@@ -5775,6 +5818,12 @@
 
 .aw-app[data-theme="ink"] .tc-page .ets-p2-row.is-active {
   background: var(--ui-selected, #273957);
+}
+
+.aw-app[data-theme="ink"] .tc-page .ets-group-block.is-active-group,
+.aw-app[data-theme="ink"] .tc-page .ets-p1-item.is-active-group {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
 }
 
 .aw-app[data-theme="ink"] .tc-page .ets-set-rule {

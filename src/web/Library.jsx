@@ -41,6 +41,22 @@ const VOCABULARY_HINT = {
   ko: '녹음이 있는 78개 주제를 둘러보세요.',
 }
 
+const GRAMMAR_LABEL = {
+  en: 'Grammar',
+  ja: '文法',
+  ne: 'व्याकरण',
+  zh: '语法',
+  ko: '문법',
+}
+
+const GRAMMAR_HINT = {
+  en: '175 visual chapters from zero to advanced.',
+  ja: 'ゼロから上級までの175のビジュアル文法章。',
+  ne: 'शून्यदेखि उच्च स्तरसम्मका १७५ दृश्य व्याकरण पाठ।',
+  zh: '从零基础到进阶的 175 个图解语法章节。',
+  ko: '기초부터 고급까지 175개의 시각 문법 챕터.',
+}
+
 const GUIDE_HINT = {
   en: 'Hear how tone, slang and context change what someone means.',
   ja: '声の調子やスラング、場面から、言葉の裏にある意味を読み取ろう。',
@@ -195,6 +211,10 @@ function CourseMap({ learning, course, onBrowseSocial }) {
     chapterNumberQuery === Number(VOCABULARY_CHAPTER_ID) ||
     ['vocabulary', '語彙', vocabularyTitle].some(label => matchesSmartQuery(label.toLowerCase(), query))
   )
+  const grammarTitle = GRAMMAR_LABEL[activeLanguage || language] ?? GRAMMAR_LABEL.en
+  const grammarMatches = Boolean(query) && (
+    ['grammar', 'essential grammar', '文法', '语法', '문법', grammarTitle].some(label => matchesSmartQuery(label.toLowerCase(), query))
+  )
 
   const visibleUnits = query ? socialUnits.map((unit) => {
     const unitSearchable = [
@@ -286,6 +306,11 @@ function CourseMap({ learning, course, onBrowseSocial }) {
               <CurriculumIcon name="book" size={17} />
               {vocabularyTitle}
             </a>
+            <a className={'rl-social-vocabulary' + (grammarMatches ? ' is-match' : '')}
+              href="#/grammar?from=social" title={GRAMMAR_HINT[socialLang] ?? GRAMMAR_HINT.en}>
+              <CurriculumIcon name="notebook" size={17} />
+              {grammarTitle}
+            </a>
           </div>
         )}
       </div>
@@ -315,7 +340,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
                     {lessonRows(unit.subunits.flatMap(group => group.lessons), true)}
                   </section>
                 ))}
-                {!visibleUnits.length && !vocabularyMatches && !showOtherHalf && (
+                {!visibleUnits.length && !vocabularyMatches && !grammarMatches && !showOtherHalf && (
                   <p className="rl-vertical-empty" role="status">{t('No chapters match. Try a shorter search.')}</p>
                 )}
               </div>

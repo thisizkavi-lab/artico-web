@@ -172,17 +172,33 @@ export function parseRoute(hash) {
       ? String(Number(requestedTopic)).padStart(2, '0')
       : null
     const query = new URLSearchParams(path.split('?')[1] ?? '')
+    const rawFrom = query.get('from')
+    const from = rawFrom === 'ielts' || rawFrom === 'toeic' ? rawFrom : null
+    const rawTab = query.get('tab')
+    const tab = !topic && from && (rawTab === 'core' || rawTab === 'lexicon') ? rawTab : null
     const practiceMode = topic && query.get('mode') === 'practice'
     const topicPhase = practiceMode && query.get('phase') === 'review' ? 'review' : null
     const topicWord = topicPhase ? vocabularyPracticeWordToken(query.get('word')) : null
+    const baseTopicPath = topic
+      ? vocabularyModeHref(topic, practiceMode ? 'practice' : 'study', topicPhase, topicWord).slice(1)
+      : '/lesson/146/study'
+    const extra = new URLSearchParams()
+    if (from) extra.set('from', from)
+    if (tab) extra.set('tab', tab)
+    const extraQs = extra.toString()
+    const cleanPath = extraQs
+      ? `${baseTopicPath}${baseTopicPath.includes('?') ? '&' : '?'}${extraQs}`
+      : baseTopicPath
     return {
-      path: topic ? vocabularyModeHref(topic, practiceMode ? 'practice' : 'study', topicPhase, topicWord).slice(1) : '/lesson/146/study',
+      path: cleanPath,
       page: 'vocabulary',
       id: '146',
       ...(topic ? { topic } : {}),
       ...(practiceMode ? { topicMode: 'practice' } : {}),
       ...(topicPhase ? { topicPhase } : {}),
       ...(topicWord ? { topicWord } : {}),
+      ...(from ? { from } : {}),
+      ...(tab ? { tab } : {}),
     }
   }
   if (page === 'principles' || page === 'conversation-principles') {
@@ -600,7 +616,7 @@ export function parseRoute(hash) {
       return { path: '/application/writing', page: 'application', id: 'writing', section: 'home' }
     }
     if (!id) return { path:'/courses?application', page:'courses' }
-    if (/^(?:tests|presentations|storytelling|reading|ideas)$/.test(id) && !view)
+    if (/^(?:tests|business|presentations|storytelling|reading|ideas)$/.test(id) && !view)
       return { path:'/application/' + id, page:'application', id }
     return { path:'/courses?application', page:'courses' }
   }
@@ -624,6 +640,36 @@ export function parseRoute(hash) {
   if (page === 'privacy') return { path: '/privacy', page: 'privacy' }
   if (page === 'terms') return { path: '/terms', page: 'terms' }
   if (page === 'self-assessment') return { path: '/self-assessment', page: 'self-assessment' }
+  if (page === 'grammar') {
+    const legacy = { '1-04': '005', '2-03': '042', '2-25': '071', '4-37': '172' }
+    let lesson = null
+    if (id && legacy[id]) {
+      lesson = legacy[id]
+    } else if (id && /^\d{1,3}$/.test(id) && Number(id) >= 1 && Number(id) <= 175) {
+      lesson = String(Number(id)).padStart(3, '0')
+    }
+    const input = new URLSearchParams(path.split('?')[1] ?? '')
+    const mode = lesson && input.get('mode') === 'practice' ? 'practice' : 'study'
+    const rawFrom = input.get('from')
+    const from = ['social', 'ielts', 'toeic'].includes(rawFrom ?? '') ? rawFrom : null
+    const rawTab = input.get('tab')
+    const tab = !lesson && (from === 'ielts' || from === 'toeic') && (rawTab === 'essential' || rawTab === 'exam')
+      ? rawTab
+      : null
+    const out = new URLSearchParams()
+    if (lesson && mode === 'practice') out.set('mode', 'practice')
+    if (from) out.set('from', from)
+    if (tab) out.set('tab', tab)
+    const qs = out.toString()
+    const cleanPath = `${lesson ? `/grammar/${lesson}` : '/grammar'}${qs ? `?${qs}` : ''}`
+    return {
+      path: cleanPath,
+      page: 'grammar',
+      ...(lesson ? { lesson, mode } : {}),
+      ...(from ? { from } : {}),
+      ...(tab ? { tab } : {}),
+    }
+  }
   if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
   if (
     page === 'lesson' &&

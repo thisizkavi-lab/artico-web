@@ -256,6 +256,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
             {!firstVisit && <DeskLink href={guide ? '#' + learning.last : orientationHref} art="orientation"
               title={t('Orientation')} detail={guide ? t('Continue the tour') : t('How artico works')} />}
             {showVocabulary && <DeskLink href={vocabularyHref} art="words" title={t('Vocabulary')} detail={copy.topics} />}
+            <DeskLink href="#/grammar" icon="book" title="Essential Grammar" detail="175 visual chapters · Notes & worksheets" />
             {learning.saved.length > 0 && <DeskLink href="#/saved" art="saved"
               title={t('Saved phrases')} count={learning.saved.length} />}
             {!isArticoIOS && <DeskLink href="#/connect" art="connect"

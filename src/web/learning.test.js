@@ -395,7 +395,7 @@ test('Learn keeps Foundations and 145-lesson Social Fluency and links to the App
 })
 
 test('Application tracks use valid routes; Jobs has its own full course', () => {
-  const ids = ['tests','interviews','presentations','academic','writing','reading','ideas']
+  const ids = ['tests','interviews','presentations','academic','business','writing','reading','ideas']
   assert.deepEqual(applicationTracks.map(track=>track.id), ids)
   assert.deepEqual(parseRoute('#/application'), { path:'/courses?application', page:'courses' })
   assert.deepEqual(parseRoute('#/application/'), parseRoute('#/courses?application'))
@@ -408,7 +408,7 @@ test('Application tracks use valid routes; Jobs has its own full course', () => 
   for(const track of applicationTracks) {
     assert.equal(parseRoute('#/application/'+track.id).id, track.id)
     assert.ok(track.icon && track.en && track.ja && track.enSummary && track.jaSummary)
-    assert.equal(track.tasks.length, ['interviews','presentations','academic','writing','reading','ideas'].includes(track.id) ? 0 : 2)
+    assert.equal(track.tasks.length, ['interviews','presentations','academic','business','writing','reading','ideas'].includes(track.id) ? 0 : 2)
     track.tasks.forEach((task,i) => {
       assert.ok(['speaking','reading','writing'].includes(task.kind))
       for(const key of ['en','ja','promptEn','promptJa','example']) assert.ok(task[key])

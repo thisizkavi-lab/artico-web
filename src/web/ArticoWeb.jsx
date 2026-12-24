@@ -79,6 +79,7 @@ const MemoryFocusReview = lazy(() =>
 const FloatingClock = lazy(() => import('./floating-clock/FloatingClock'))
 const EnglishTestsDirectory = lazy(() => import('./EnglishTestsDirectory'))
 const LegalPage = lazy(() => import('./LegalPage'))
+const GrammarCourse = lazy(() => import('./grammar/GrammarCourse'))
 
 function prefetchHash(href) {
   if (!href || typeof window === 'undefined') return
@@ -566,6 +567,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       privacy: language === 'ja' ? 'プライバシーポリシー' : 'Privacy Policy',
       terms: language === 'ja' ? '利用規約' : 'Terms of Service',
       courses: 'Learn',
+      grammar: 'Essential Grammar',
       practice: 'Practice',
       progress: 'Your progress',
       saved: 'Saved phrases',
@@ -663,6 +665,12 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           <Application route={route} learning={learning} update={update} />
         </Suspense>
       )
+  else if (route.page === 'grammar')
+    screen = (
+      <Suspense fallback={<div className="aw-page" role="status">{t('Loading your lesson…')}</div>}>
+        <GrammarCourse route={route} />
+      </Suspense>
+    )
   else if (route.page === 'practice') screen = <PracticeLibrary learning={learning} />
   else if (route.page === 'progress') screen = <Progress key={route.path} learning={learning} update={update} reviewDue={route.path === '/progress?review'} />
   else if (route.page === 'connect' && Connect) screen = <Connect />
@@ -891,7 +899,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           id="aw-content"
           tabIndex={-1}
           className="aw-viewport"
-          data-study-sheet={['foundation', 'lesson', 'vocabulary', 'application', 'other-half'].includes(route.page) ? '' : undefined}
+          data-study-sheet={['foundation', 'lesson', 'vocabulary', 'application', 'other-half', 'grammar'].includes(route.page) ? '' : undefined}
           onScroll={recordScroll}
         >
           <div ref={contentRef}>

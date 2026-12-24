@@ -57,6 +57,7 @@ export default {
   "Settings are saved for this visit only.": "設定は今回の利用時のみ保存されます。",
   "Application": "実践",
   "Work & study": "仕事と学び",
+  "Business English": "ビジネス英語",
   "Reading & expression": "読書と表現",
   "What would you like to do in English?": "英語で何をしてみたいですか？",
   "These courses are available on the web.": "これらのコースはウェブ版で利用できます。",

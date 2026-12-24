@@ -40,6 +40,56 @@ function Research() {
   )
 }
 
+function Business() {
+  return (
+    <>
+      <path d="M38 179q128 4 274-2m-164 8 84-1" strokeWidth="2.5" />
+      {/* Gold memo folio tucked behind the laptop for depth. */}
+      <g transform="rotate(-7 132 76)">
+        <path d="M84 36q42-2 86 1l4 88-88 2Z" fill={gold} />
+        <path d="M90 29q40 1 82 0l3 86-84 1Z" fill={paper} />
+        <path d="M102 45h44m-44 9h34" stroke={green} strokeWidth="3.4" />
+      </g>
+      {/* Warm desk mug on the left with gentle curling steam. */}
+      <g className="ag-steam" strokeWidth="2.2" opacity=".7">
+        <path d="M58 119q-5-8 2-15m12 13q-5-8 2-16" />
+      </g>
+      <path d="M49 144q-12 0-12 11t12 11" strokeWidth="3.2" />
+      <path d="M48 131q18-3 36 0l-3 46q-15 3-30 0Z" fill={red} />
+      <path d="M49 147q17 2 34 0l-1 13q-16 2-32 0Z" fill={paper} />
+      <ellipse cx="66" cy="131" rx="18" ry="4.2" fill={ink} />
+      {/* Open workplace laptop with composed message and sent check. */}
+      <path d="M108 62q70-3 136 0l4 88-144 1Z" fill={ink} />
+      <path d="M117 70q60-2 118 0l3 72-123 1Z" fill={paper} />
+      <path d="M117 70q60-2 118 0l1 14-119 1Z" fill={coat} />
+      <circle cx="127" cy="77" r="2.3" fill={paper} stroke="none" />
+      <circle cx="135" cy="77" r="2.3" fill={gold} stroke="none" />
+      <circle cx="143" cy="77" r="2.3" fill={red} stroke="none" />
+      <path d="M128 97h48" stroke={green} strokeWidth="4.2" />
+      <path d="M128 109h72m-72 9h58m-58 9h44" strokeWidth="2.4" />
+      <circle cx="215" cy="124" r="11.5" fill={green} />
+      <path className="ag-mail-check" pathLength="1" d="M209 124.5l4.2 4.2 8-8.5" stroke={paper} strokeWidth="3" />
+      <path d="M96 151q82-2 162-1l11 22q-92 5-184 0Z" fill={paper} />
+      <path d="M116 159h120m-114 6h108" strokeWidth="2" opacity=".6" />
+      <path d="M85 172q92 5 184 0v6q-92 5-184 0Z" fill={coat} />
+      {/* Upright correspondence envelope on the right. */}
+      <g transform="rotate(6 282 146)">
+        <path d="M258 115l50 1-1 58-50-1Z" fill={gold} />
+        <path d="M253 111l50 1-1 57-50-1Z" fill={paper} />
+        <path d="M254 112l24 21 24-20" strokeWidth="2.4" />
+        <circle cx="278" cy="134" r="6" fill={coat} />
+      </g>
+      {/* Animated sent-message arc and origami paper plane. */}
+      <path className="ag-trail" pathLength="1" d="M204 89q32-34 64-44" stroke={red} strokeWidth="2.8" />
+      <g className="ag-send">
+        <path d="M267 43l51-20-16 40-16-12Z" fill={red} />
+        <path d="M267 43l51-20-32 28-2 13-6-15Z" fill={paper} />
+        <path d="M286 51l10 7-12 6Z" fill={ink} />
+      </g>
+    </>
+  )
+}
+
 function Reader() {
   return (
     <>
@@ -99,6 +149,7 @@ const scenes = {
   interviews: <Interview/>,
   presentations: <Talk/>,
   academic: <Research/>,
+  business: <Business/>,
   writing: <><Writing/><Pen/></>,
   reading: <Reader/>,
   ideas: <Idea/>,

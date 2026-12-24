@@ -79,15 +79,7 @@
     .page {
       width: min(100%, 748px);
       margin: 0 auto;
-      padding: clamp(40px, 7vw, 84px) clamp(18px, 4.5vw, 38px) 120px;
-    }
-
-    .brand {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      color: var(--pine);
-      margin: 0 0 16px;
+      padding: clamp(28px, 5vw, 56px) clamp(18px, 4.5vw, 38px) 48px;
     }
 
     h1 {
@@ -116,8 +108,8 @@
     .quiet { font-size: 15px; color: var(--muted); line-height: 1.6; }
 
     .beat {
-      margin-top: clamp(64px, 9vw, 96px);
-      padding-top: clamp(40px, 6vw, 56px);
+      margin-top: clamp(44px, 6vw, 64px);
+      padding-top: clamp(32px, 4.5vw, 44px);
       border-top: 1px solid var(--line);
     }
 
@@ -125,9 +117,9 @@
     .reveal {
       opacity: 1;
       transform: translateY(0);
-      transition: opacity 0.6s ease, transform 0.6s var(--spring);
+      transition: opacity 0.45s ease, transform 0.45s var(--spring);
     }
-    .js-ready .reveal { opacity: 0; transform: translateY(18px); }
+    .js-ready .reveal:not(.beat) { opacity: 0; transform: translateY(14px); }
     .js-ready .reveal.is-in { opacity: 1; transform: translateY(0); }
 
     /* Highlighter sweep */
@@ -923,20 +915,6 @@
       color: var(--ink);
     }
 
-    .closing {
-      margin-top: 76px;
-      padding-top: 30px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .closing a { color: var(--pine); text-decoration: none; font-weight: 600; }
-
     @media (prefers-reduced-motion: reduce) {
       .js-ready .reveal { opacity: 1; transform: none; transition: none; }
       .js-ready .reveal .hl { background-size: 100% 82%; transition: none; }
@@ -956,7 +934,6 @@
   <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
 
   <main class="page" id="top">
-    <p class="brand">Artico</p>
     <h1>The Other Half of English</h1>
     <p class="lead">
       You already know how to read a room, soften a refusal, or feel when a text sounds cold in your own language. English just uses different cues for the exact same human instincts.
@@ -1336,11 +1313,6 @@
         AAVE follows systematic grammar rules of its own (habitual <em>be</em>: &ldquo;She be working late&rdquo; = regularly, vs. &ldquo;She working late&rdquo; = tonight; stressed <em>BIN</em>: &ldquo;I BIN knew that&rdquo;). US and UK English also flip everyday words (US <code>pants</code> = UK <code>trousers</code>; US <code>table an idea</code> = postpone, UK = bring it up now), and words drift constantly (<code>nice</code> once meant foolish; <code>No problem!</code> now carries the same warmth as <code>You're welcome</code>).
       </p>
     </section>
-
-    <footer class="closing">
-      <span>Artico · The Other Half of English</span>
-      <a href="#top">Back to top &uarr;</a>
-    </footer>
   </main>
 
   <script>
@@ -1399,25 +1371,53 @@
       window.addEventListener('scroll', updateProgress, { passive: true });
       updateProgress();
 
-      // 2. Scroll reveal observer
+      // 2. Scroll reveal observer (with parent scroller sync for embedded Safari/WebKit)
       let imsgHasAutoPlayed = false;
-      const targets = document.querySelectorAll('.reveal');
+      const targets = Array.from(document.querySelectorAll('.reveal'));
+      const revealElement = (el) => {
+        if (!el || el.classList.contains('is-in')) return;
+        el.classList.add('is-in');
+        if (el.id === 'imsgStage' && !imsgHasAutoPlayed) {
+          imsgHasAutoPlayed = true;
+          playImsgSequence(false);
+        }
+      };
+
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
-              entry.target.classList.add('is-in');
-              if (entry.target.id === 'imsgStage' && !imsgHasAutoPlayed) {
-                imsgHasAutoPlayed = true;
-                playImsgSequence(false);
-              }
+              revealElement(entry.target);
               io.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        }, { threshold: 0, rootMargin: '120px 0px 120px 0px' });
         targets.forEach((el) => io.observe(el));
       } else {
-        targets.forEach((el) => el.classList.add('is-in'));
+        targets.forEach(revealElement);
+      }
+
+      if (window.parent !== window) {
+        try {
+          const parentScroller = window.parent.document.getElementById('aw-content');
+          const syncVisibleFromParent = () => {
+            if (!parentScroller) return;
+            const visibleBottom = parentScroller.scrollTop + parentScroller.clientHeight + 160;
+            targets.forEach((el) => {
+              if (!el.classList.contains('is-in') && el.getBoundingClientRect().top <= visibleBottom) {
+                revealElement(el);
+              }
+            });
+          };
+          if (parentScroller) {
+            parentScroller.addEventListener('scroll', syncVisibleFromParent, { passive: true });
+            window.addEventListener('load', syncVisibleFromParent);
+            window.addEventListener('pagehide', () => {
+              parentScroller.removeEventListener('scroll', syncVisibleFromParent);
+            }, { once: true });
+            syncVisibleFromParent();
+          }
+        } catch (_) {}
       }
 
       // 3. Web Audio API synthesized authentic iMessage-style sounds
@@ -1968,23 +1968,25 @@
     (function () {
       if (window.parent === window) return;
       document.documentElement.style.overflowY = 'hidden';
+      const page = document.querySelector('main.page');
       let lastH = 0;
       const sendHeight = () => {
-        const h = Math.max(
-          document.body.scrollHeight,
-          document.documentElement.scrollHeight
-        );
-        if (h && Math.abs(h - lastH) > 2) {
+        const h = page
+          ? Math.ceil(page.offsetTop + page.offsetHeight)
+          : Math.ceil(document.body.offsetHeight);
+        if (h > 200 && Math.abs(h - lastH) > 1) {
           lastH = h;
           window.parent.postMessage({ type: 'artico-other-half-height', height: h }, '*');
         }
       };
       window.addEventListener('load', sendHeight);
       window.addEventListener('resize', sendHeight);
-      if (typeof ResizeObserver !== 'undefined') {
-        new ResizeObserver(sendHeight).observe(document.body);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(sendHeight).catch(() => {});
       }
-      setInterval(sendHeight, 600);
+      if (typeof ResizeObserver !== 'undefined' && page) {
+        new ResizeObserver(sendHeight).observe(page);
+      }
       sendHeight();
     })();
   </script>

@@ -217,7 +217,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Connect = webScreens?.Connect, Guide = webScreens?.Guide, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, loading: accountLoading, user, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
+  const { enabled: accountsEnabled, loading: accountLoading, user, isAdmin, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
   const mainRef = useRef(null)
   const directoryPositions = useRef({})
   const route = useRoute((outgoing) => {
@@ -621,7 +621,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const chapterId = learning.last?.match(/^\/lesson\/(\d+)/)?.[1]
   const lastChapter = findSocialLessonMeta(chapterId)
   const lastStage = getLearningStage(learning.last)
-  const savedCourse = learning.last && isApplicationTrackReleased(parseRoute('#' + learning.last).id)
+  const savedCourse = learning.last && (isAdmin || isApplicationTrackReleased(parseRoute('#' + learning.last).id))
     ? savedApplicationCourse(learning.last, { language, t })
     : null
   const lastFoundation = foundationSteps.find((step) =>

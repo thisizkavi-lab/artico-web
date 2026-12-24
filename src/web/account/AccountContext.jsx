@@ -93,6 +93,8 @@ const DEFAULT_ACCOUNT = {
   busy: false,
   user: null,
   accountBadge: null,
+  isAdmin: false,
+  isBeta: false,
   entitlements: [],
   socialFluencyStatus: 'paid',
   applicationStatus: 'beta',
@@ -410,8 +412,11 @@ function ConnectedAccountProvider({ initial, children }) {
   }, [busy, refresh])
 
   const ents = Array.isArray(state.entitlements) ? state.entitlements : []
-  const canStudySocial = Boolean(state.user) && ents.includes('social-fluency')
-  const canStudyApplication = Boolean(state.user) && ents.includes('application')
+  const accountBadge = state.user?.badge || state.accountBadge || null
+  const isAdmin = Boolean(state.user) && accountBadge === 'admin'
+  const isBeta = Boolean(state.user) && accountBadge === 'beta'
+  const canStudySocial = Boolean(state.user) && (isAdmin || ents.includes('social-fluency'))
+  const canStudyApplication = Boolean(state.user) && (isAdmin || ents.includes('application'))
 
   useEffect(() => {
     if (typeof document !== 'undefined') {
@@ -426,7 +431,9 @@ function ConnectedAccountProvider({ initial, children }) {
     loading,
     busy,
     user: state.user || null,
-    accountBadge: state.user?.badge || state.accountBadge || null,
+    accountBadge,
+    isAdmin,
+    isBeta,
     entitlements: ents,
     socialFluencyStatus: state.socialFluencyStatus || 'signed_out',
     applicationStatus: state.applicationStatus || 'signed_out',

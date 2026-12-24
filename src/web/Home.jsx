@@ -4,6 +4,7 @@ import { emptyLearning, isGuidePath, parseRoute } from './learning'
 import { prepareFirstScreen } from './prepareRoute'
 import { savedApplicationCourse } from './breadcrumbPaths'
 import { isApplicationTrackReleased } from './applicationTracks'
+import { useAccount } from './account/AccountContext'
 import { foundationSteps } from './content'
 import { isArticoIOS } from './iosCourseHost'
 import { useLearnerStore } from './social-fluency/lib/store'
@@ -40,7 +41,7 @@ const courseShortcuts = [
   ['application', 'Application'],
 ]
 
-function lastActivity(path, lang, language, t) {
+function lastActivity(path, lang, language, t, isAdmin = false) {
   if (!path || isGuidePath(path)) return null
   const route = parseRoute('#' + path)
   const mode = t(['practice', 'chunks', 'whole'].includes(route.view) ? 'Practice' : 'Study')
@@ -60,7 +61,7 @@ function lastActivity(path, lang, language, t) {
       return isArticoIOS ? null : { ...activity, art: 'social', title: t('The Other Half of English'),
         detail: [t('Social Fluency'), route.chapter, mode] }
     case 'application': {
-      const course = isApplicationTrackReleased(route.id) ? savedApplicationCourse(path, {t, language}) : null
+      const course = (isAdmin || isApplicationTrackReleased(route.id)) ? savedApplicationCourse(path, {t, language}) : null
       return course ? { ...activity, art: 'application', title: course.title, detail: [t('Application'), course.detail] } : null
     }
     default: return null
@@ -146,6 +147,7 @@ function Explore({ copy, t }) {
 
 export default function Home({ learning = emptyLearning, name = '' }) {
   const { t, language, activeLanguage: lang } = useLanguage()
+  const { isAdmin } = useAccount()
   const w = words(lang)
   const copy = homeCopy(lang)
   const practice = useLearnerStore()
@@ -182,7 +184,7 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   const plan = readPlan(learning.responses?.[PLAN_KEY])
   const planOverview = currentHomePlan(plan, today)
   const assessment = parseSelfAssessment(learning.responses?.[SELF_ASSESSMENT_KEY])
-  const describe = (path) => lastActivity(path, lang, language, t)
+  const describe = (path) => lastActivity(path, lang, language, t, isAdmin)
   const last = describe(learning.last)
   const guide = isGuidePath(learning.last)
   const todayAction = homeStudyAction({ due, plan: planOverview, featured: last, practicedLesson: practice.lastLesson })

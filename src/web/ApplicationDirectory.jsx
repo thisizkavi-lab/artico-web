@@ -24,8 +24,9 @@ function replayArtwork(event) {
   }
 }
 
-function CourseCover({ track, title, supportTitle, locked = true, soonLabel = 'Coming soon' }) {
-  const canOpen = !locked || isApplicationTrackReleased(track.id)
+function CourseCover({ track, title, supportTitle, locked = true, adminPreview = false, soonLabel = 'Coming soon' }) {
+  const released = isApplicationTrackReleased(track.id)
+  const canOpen = !locked || released
   const onHover = (event) => {
     replayArtwork(event)
     if (canOpen) void loadApplication().catch(() => {})
@@ -53,13 +54,14 @@ function CourseCover({ track, title, supportTitle, locked = true, soonLabel = 'C
       <div className="ag-cover-title-wrap">
         <h3 lang="en">{title}</h3>
         {supportTitle && <span className="ag-support">{supportTitle}</span>}
+        {adminPreview && !released && <span className="ag-soon">{soonLabel} · Admin</span>}
       </div>
       <Glyph name="arrow" size={21} />
     </a>
   )
 }
 
-export default function ApplicationDirectory({ locked = true, embedded = false }) {
+export default function ApplicationDirectory({ locked = true, embedded = false, adminPreview = false }) {
   const { language, activeLanguage, t } = useLanguage()
   const gallery = embedded
   const soonLabel = t('Coming soon')
@@ -92,7 +94,7 @@ export default function ApplicationDirectory({ locked = true, embedded = false }
                 const Row = canOpen ? 'a' : 'div'
                 return (
                   <li key={track.id}>
-                    {gallery ? <CourseCover track={track} title={track.en} supportTitle={supportTitle} locked={locked} soonLabel={soonLabel} /> : (
+                    {gallery ? <CourseCover track={track} title={track.en} supportTitle={supportTitle} locked={locked} adminPreview={adminPreview} soonLabel={soonLabel} /> : (
                       <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={canOpen ? '#/application/' + track.id : undefined}>
                         <TrackArtwork name={track.id} />
                         <span className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>

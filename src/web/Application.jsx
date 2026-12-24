@@ -322,35 +322,39 @@ function ApplicationComingSoon({ track, activeLanguage, language, t }) {
 
 export default function Application({ route, learning, update }) {
   const { language, activeLanguage, t } = useLanguage()
-  const { canStudyApplication } = useAccount()
+  const { canStudyApplication, isAdmin, loading: accountLoading } = useAccount()
 
   const track = applicationTrack(route.id)
-  if (track && !isApplicationTrackReleased(track.id)) {
+  if (track && !isApplicationTrackReleased(track.id) && !isAdmin) {
+    if (isProtectedMode() && accountLoading) {
+      return <div className="aw-page" role="status">Loading…</div>
+    }
     return <ApplicationComingSoon track={track} activeLanguage={activeLanguage} language={language} t={t} />
   }
 
   if (isProtectedMode()) {
     const gate = getApplicationGate(route, outlines)
     if (gate) {
-      if (canStudyApplication) {
-        return <ApplicationBetaNotice classified={gate} ja={language === 'ja'} />
+      if (accountLoading) {
+        return <div className="aw-page" role="status">Loading…</div>
       }
-      return (
-        <CourseAccessGate
-          courseId="application"
-          eyebrow={`${gate.outline.title} · Application Layer`}
-          title={gate.lessonTitle || gate.outline.title}
-          returnTo={'#' + (route.path || '')}
-          outlineHref={gate.outlineHref}
-          freeHref={gate.freeHref}
-        />
-      )
+      if (!canStudyApplication && !isAdmin) {
+        return (
+          <CourseAccessGate
+            courseId="application"
+            eyebrow={`${gate.outline.title} · Application Layer`}
+            title={gate.lessonTitle || gate.outline.title}
+            returnTo={'#' + (route.path || '')}
+            outlineHref={gate.outlineHref}
+            freeHref={gate.freeHref}
+          />
+        )
+      }
     }
   }
 
   if (route.id === 'other-half') {
-    // On protected preview, map legacy /introduction directly onto the canonical OtherHalfEssay
-    const safeRoute = isProtectedMode() && route.chapter === 'introduction'
+    const safeRoute = isProtectedMode() && !canStudyApplication && !isAdmin && route.chapter === 'introduction'
       ? { ...route, chapter: null }
       : route
     return (

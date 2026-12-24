@@ -174,7 +174,7 @@ export function Courses({ route, ...props }) {
 
 function CourseMap({ learning, course, onBrowseSocial }) {
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, canStudySocial } = useAccount()
+  const { enabled: accountsEnabled, canStudySocial, isAdmin } = useAccount()
   const application = course.id === 'application'
   const social = course.id === 'social'
 
@@ -316,7 +316,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
       </div>
 
       <div id="rl-course-content">
-        {application ? <ApplicationDirectory embedded locked /> : !social ? (
+        {application ? <ApplicationDirectory embedded locked={!isAdmin} adminPreview={isAdmin} /> : !social ? (
           <div className="rl-vertical-foundation">
             {foundation.lessonIds.map((id, i) => {
               const lesson = foundationSteps.find(item => item.id === id)

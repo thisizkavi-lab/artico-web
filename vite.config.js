@@ -170,13 +170,10 @@ export default defineConfig({
       : process.env.NODE_ENV === 'production'
         ? '/artico-web/'
         : '/',
-  plugins: [
-    ...(isVercelProtected ? [stripLockedApplicationData()] : []),
-    react(),
-  ],
+  plugins: [react()],
   build: {
-    // Protected Vercel builds selectively copy ONLY free public assets in build-vercel.mjs
-    // so paid lessons, answers, timings, and audio NEVER enter dist/.
+    // Protected Vercel builds selectively copy whitelisted public assets in build-vercel.mjs
+    // so paid Social Fluency lessons, timings, and audio stay strictly server-gated in Supabase.
     copyPublicDir: !isVercelProtected,
   },
 })

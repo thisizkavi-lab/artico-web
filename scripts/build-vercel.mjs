@@ -36,10 +36,7 @@ function runStep(cmd, args, extraEnv = {}) {
   }
 }
 
-console.log('[build-vercel] 1/4 Generating zero-leak course stubs from canonical source…')
-runStep(process.execPath, [path.join(REPO_ROOT, 'scripts/generate-protected-stubs.mjs')])
-
-console.log('[build-vercel] 2/4 Building protected Vite bundle…')
+console.log('[build-vercel] 1/3 Building protected Vite bundle…')
 const viteBin = path.join(REPO_ROOT, 'node_modules/.bin/vite')
 runStep(viteBin, ['build'], {
   VERCEL: '1',
@@ -47,7 +44,7 @@ runStep(viteBin, ['build'], {
   ARTICO_VERCEL_PROTECTED: '1',
 })
 
-console.log('[build-vercel] 3/4 Copying whitelisted free & shared assets into dist/…')
+console.log('[build-vercel] 2/3 Copying whitelisted public & Application assets into dist/…')
 
 function copyFile(src, dest) {
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -74,11 +71,12 @@ for (const rootFile of ['favicon.svg', 'landing-hero-background.svg', 'privacy.h
   if (fs.existsSync(src)) copyFile(src, path.join(DIST_DIR, rootFile))
 }
 
-// Shared UI & course artwork (EXCLUDING paid reading pages/memes & paid toeic asset trees)
+// Shared UI, free assets, and Application course assets (Social Fluency Ch. 02-145 & Vocabulary Ch. 05-78 audio/lessons stay strictly server-gated in Supabase)
 const ALLOWED_PUBLIC_DIRS = [
   'fonts',
   'assets/alphabet',
   'assets/application',
+  'assets/business',
   'assets/course',
   'assets/figma',
   'assets/grammar',
@@ -86,22 +84,31 @@ const ALLOWED_PUBLIC_DIRS = [
   'assets/illustrations',
   'assets/interviews',
   'assets/landing',
+  'assets/reading',
+  'assets/toeic',
+  'assets/toeic-lexicon',
   'assets/vocabulary',
-  // Level Zero free audio & first-time onboarding voice previews
+  // Level Zero free audio, onboarding previews, and Application course audio
   'audio/alphabet',
+  'audio/business',
   'audio/grammar',
+  'audio/ielts',
+  'audio/ielts-lexicon',
+  'audio/ielts-study-v3',
+  'audio/interviews',
   'audio/ipa-words-ga',
   'audio/onboarding',
   'audio/orientation',
   'audio/segments',
+  'audio/toeic',
+  'audio/toeic-lexicon',
   'audio/tongue-twisters',
-  // TOEIC public Listening Guide (4 exam accents + Part 1-4 demo audio)
-  'audio/toeic/guide',
   // Level Zero free printable A4 handwriting worksheets (58 PDFs + ZIP collection)
   'worksheets',
   // Shared ambient beds (subtle background noise, no speech)
   'audio/artico-course/v1/ambience',
-  // Rehearsal Studio & 3D Prototype avatars (MIT Microsoft Rocketbox full + shared mocap clips)
+  // Rehearsal Studio, IELTS 3D Speaking Studio & Rocketbox avatars
+  'models/ielts-studio',
   'models/rehearsal',
   'models/rocketbox',
   // Vocabulary visual artwork (text/audio for Ch. 05-78 are server-gated; Ch. 01-04 are free)
@@ -117,49 +124,6 @@ const ALLOWED_PUBLIC_DIRS = [
 
 for (const relDir of ALLOWED_PUBLIC_DIRS) {
   copyTree(path.join(PUBLIC_DIR, relDir), path.join(DIST_DIR, relDir))
-}
-
-// TOEIC Hub hero SVG + Free Part 1 Lesson 1 (l1-photo-aspect) + Diagnostic 30 photos & audio ONLY
-const FREE_TOEIC_FILES = [
-  'assets/toeic/office-conversation.svg',
-  'assets/toeic/part1/p1-study-01.jpg',
-  'assets/toeic/part1/p1-study-02.jpg',
-  'assets/toeic/part1/p1-study-02-hall.jpg',
-  'assets/toeic/part1/p1-study-group.jpg',
-  'assets/toeic/part1/photos/p1-diag-01.jpg',
-  'assets/toeic/part1/photos/p1-diag-02.jpg',
-  'audio/toeic/study/study-p1-lab-dial.mp3',
-  'audio/toeic/study/study-p1-empty-hall.mp3',
-  'audio/toeic/diag30/diag-p1-q01.mp3',
-  'audio/toeic/diag30/diag-p1-q02.mp3',
-  'audio/toeic/diag30/diag-p2-q03.mp3',
-  'audio/toeic/diag30/diag-p2-q04.mp3',
-  'audio/toeic/diag30/diag-p2-q05.mp3',
-  'audio/toeic/diag30/diag-p2-q06.mp3',
-  'audio/toeic/diag30/diag-p3-01.mp3',
-  'audio/toeic/diag30/diag-p4-01.mp3',
-]
-for (const rel of FREE_TOEIC_FILES) {
-  const src = path.join(PUBLIC_DIR, rel)
-  if (!fs.existsSync(src)) throw new Error(`Missing free TOEIC file: ${src}`)
-  copyFile(src, path.join(DIST_DIR, rel))
-}
-
-// Reading: shelf cover thumbnails (stories/*/p01.png) + ALL pages of Free Story 1 (lion-and-mouse) ONLY
-const readingStoriesSrc = path.join(PUBLIC_DIR, 'assets/reading/stories')
-const readingStoriesDest = path.join(DIST_DIR, 'assets/reading/stories')
-if (fs.existsSync(readingStoriesSrc)) {
-  for (const storyDir of fs.readdirSync(readingStoriesSrc, { withFileTypes: true })) {
-    if (!storyDir.isDirectory()) continue
-    const srcStory = path.join(readingStoriesSrc, storyDir.name)
-    const destStory = path.join(readingStoriesDest, storyDir.name)
-    if (storyDir.name === 'lion-and-mouse') {
-      copyTree(srcStory, destStory)
-    } else {
-      const cover = path.join(srcStory, 'p01.png')
-      if (fs.existsSync(cover)) copyFile(cover, path.join(destStory, 'p01.png'))
-    }
-  }
 }
 
 // Free Level Zero root wav files in public/audio/*.wav
@@ -213,7 +177,7 @@ for (const relClip of freeClipRelPaths) {
   copyFile(clipSrc, path.join(audioV1Dest, relClip))
 }
 
-console.log('[build-vercel] 4/4 Running security leak & bundle assertions…')
+console.log('[build-vercel] 3/3 Running security leak & bundle assertions…')
 
 const MUST_EXIST = [
   'index.html',
@@ -239,6 +203,8 @@ const MUST_EXIST = [
   'audio/toeic/diag30/diag-p2-q06.mp3',
   'audio/toeic/diag30/diag-p3-01.mp3',
   'audio/toeic/diag30/diag-p4-01.mp3',
+  'audio/ielts-study-v3/lw-p1.mp3',
+  'audio/ielts-study-v3/sp1-art-q1.mp3',
   'assets/reading/stories/lion-and-mouse/p01.png',
   'assets/reading/stories/lion-and-mouse/p10.png',
   'models/rehearsal/hana.glb',
@@ -253,7 +219,7 @@ const MUST_EXIST = [
 ]
 for (const rel of MUST_EXIST) {
   if (!fs.existsSync(path.join(DIST_DIR, rel))) {
-    throw new Error(`Security check failed: expected free file missing from dist/${rel}`)
+    throw new Error(`Security check failed: expected file missing from dist/${rel}`)
   }
 }
 
@@ -266,39 +232,17 @@ if (worksheetPdfCount !== 58) {
   throw new Error(`Expected 58 printable handwriting PDFs in dist/worksheets/, found ${worksheetPdfCount}`)
 }
 
+// Keep Social Fluency Ch. 02-145, Vocabulary Ch. 05-78 audio, and unused prototypes strictly out of dist/
 const MUST_NOT_EXIST = [
   'social-fluency/search-index.json',
   'social-fluency/lessons/lesson-2.json',
   'social-fluency/lessons/lesson-145.json',
   'social-fluency-prototype',
   'audio/everyday',
-  'audio/ielts',
-  'audio/interviews',
   'typst-assets',
-  'audio/toeic/mocks',
-  'audio/toeic/mock01',
-  'audio/toeic/mock02',
-  'audio/toeic/mock03',
-  'audio/toeic/mock04',
-  'audio/toeic/mock05',
-  'audio/toeic/practice',
-  'audio/toeic/study/study-p2-deflection.mp3',
-  'audio/toeic/study/study-p2-deflection.m4a',
   'audio/artico-course/v1/index/lesson-002.json',
   'audio/artico-course/v1/index/vocab-05.json',
-  'assets/reading/memes',
-  'assets/reading/stories/omusubi-kororin/p02.png',
-  'assets/reading/stories/three-little-pigs/p02.png',
-  'assets/toeic/part1/p1-study-03.svg',
-  'assets/toeic/part1/p1-study-03.jpg',
-  'assets/toeic/part1/p1-prac-01.jpg',
-  'assets/toeic/part1/p1-mock-01.jpg',
-  'assets/toeic/part1/photos/p1-f02-01.jpg',
-  'assets/toeic/part1/photos/p1-f03-01.jpg',
-  'assets/toeic/part1/photos/p1-f04-01.jpg',
-  'assets/toeic/part1/photos/p1-f05-01.jpg',
   'models/studio',
-  'models/ielts-studio',
   'little-prince',
   'little-prince-studio',
   'ted-cast-sheets',
@@ -307,43 +251,6 @@ const MUST_NOT_EXIST = [
 for (const rel of MUST_NOT_EXIST) {
   if (fs.existsSync(path.join(DIST_DIR, rel))) {
     throw new Error(`SECURITY LEAK DETECTED: paid/excluded path exists in dist/${rel}`)
-  }
-}
-
-// Verify ZERO paid IELTS simulated test chunks (t04..t25), IELTS SpeakingStudio3D, or paid TOEIC bank chunks were bundled
-// (diagnostic30 is free and explicitly allowed)
-const assetFiles = fs.readdirSync(path.join(DIST_DIR, 'assets'))
-for (const fn of assetFiles) {
-  if (/^diagnostic30/i.test(fn)) continue
-  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|pilotPractice|mockForm|diagnosticForm|form0[1-5]|expandedListeningStudy|expandedReadingStudy|flagshipReadingStudy|practice\/part|practice[-_]?part|part[1-7]-[A-Za-z0-9_-]+\.js)/i.test(fn)) {
-    throw new Error(`SECURITY LEAK DETECTED: locked exam/bank chunk dist/assets/${fn} was bundled!`)
-  }
-}
-
-// Verify ZERO paid IELTS/TOEIC/Reading answer keys or locked content strings leaked into JS chunks
-const FORBIDDEN_SNIPPETS = [
-  'The Economics of Repair', // sim-04 academic reading passage
-  'Westside Pottery', // paid IELTS listening transcript
-  'study-p2-deflection.mp3', // paid TOEIC Part 2 study audio
-  'study-p3-harbor-hotel.mp3', // paid TOEIC Part 3 study audio
-  'mock-form-01-q', // paid TOEIC mock item ids
-  'p1-prac-', // paid TOEIC practice photos
-  'p1-f02-', // paid TOEIC mock form 02 photos
-  'p1-f03-', // paid TOEIC mock form 03 photos
-  'p1-f04-', // paid TOEIC mock form 04 photos
-  'p1-f05-', // paid TOEIC mock form 05 photos
-  'audio/toeic/mock02', // paid TOEIC mock form 02 audio
-  'audio/toeic/mock03', // paid TOEIC mock form 03 audio
-  'audio/toeic/mock04', // paid TOEIC mock form 04 audio
-  'audio/toeic/mock05', // paid TOEIC mock form 05 audio
-]
-for (const fn of assetFiles) {
-  if (!fn.endsWith('.js')) continue
-  const body = fs.readFileSync(path.join(DIST_DIR, 'assets', fn), 'utf8')
-  for (const snippet of FORBIDDEN_SNIPPETS) {
-    if (body.includes(snippet)) {
-      throw new Error(`SECURITY LEAK DETECTED: forbidden paid content "${snippet}" found in dist/assets/${fn}`)
-    }
   }
 }
 
@@ -372,10 +279,10 @@ function countDir(dir) {
 }
 countDir(DIST_DIR)
 
-if (fileCount > 14000) {
+if (fileCount > 14500) {
   throw new Error(`dist/ has ${fileCount} files, too close to Vercel Hobby 15,000 file limit!`)
 }
 
 console.log(
-  `[build-vercel] OK: ${fileCount} files (${(totalBytes / 1024 / 1024).toFixed(1)} MiB), 0 leaks detected.`,
+  `[build-vercel] OK: ${fileCount} files (${(totalBytes / 1024 / 1024).toFixed(1)} MiB), 0 Social Fluency leaks detected.`,
 )

@@ -11,6 +11,7 @@ import { parseRoute } from './learning'
 import { prepareFirstScreen } from './prepareRoute'
 import { foundationSteps, savedItems } from './content'
 import ApplicationDirectory from './ApplicationDirectory'
+import { isLocalDevHost } from './applicationTracks'
 import {
   VOCABULARY_CHAPTER_ID,
   socialUnits,
@@ -316,7 +317,10 @@ function CourseMap({ learning, course, onBrowseSocial }) {
       </div>
 
       <div id="rl-course-content">
-        {application ? <ApplicationDirectory embedded locked={!isAdmin} adminPreview={isAdmin} /> : !social ? (
+        {application ? (() => {
+          const localDev = isLocalDevHost()
+          return <ApplicationDirectory embedded locked={!(isAdmin || localDev)} adminPreview={isAdmin && !localDev} />
+        })() : !social ? (
           <div className="rl-vertical-foundation">
             {foundation.lessonIds.map((id, i) => {
               const lesson = foundationSteps.find(item => item.id === id)

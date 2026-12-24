@@ -3,7 +3,7 @@ import { useLanguage } from './Language'
 import { emptyLearning, isGuidePath, parseRoute } from './learning'
 import { prepareFirstScreen } from './prepareRoute'
 import { savedApplicationCourse } from './breadcrumbPaths'
-import { isApplicationTrackReleased } from './applicationTracks'
+import { canOpenApplicationTrack } from './applicationTracks'
 import { useAccount } from './account/AccountContext'
 import { foundationSteps } from './content'
 import { isArticoIOS } from './iosCourseHost'
@@ -61,7 +61,7 @@ function lastActivity(path, lang, language, t, isAdmin = false) {
       return isArticoIOS ? null : { ...activity, art: 'social', title: t('The Other Half of English'),
         detail: [t('Social Fluency'), route.chapter, mode] }
     case 'application': {
-      const course = (isAdmin || isApplicationTrackReleased(route.id)) ? savedApplicationCourse(path, {t, language}) : null
+      const course = canOpenApplicationTrack(route.id, { isAdmin }) ? savedApplicationCourse(path, {t, language}) : null
       return course ? { ...activity, art: 'application', title: course.title, detail: [t('Application'), course.detail] } : null
     }
     default: return null

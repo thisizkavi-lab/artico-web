@@ -1,6 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from './Language'
-import { applicationTrack, applicationResponseKey, isApplicationTrackReleased } from './applicationTracks'
+import { applicationTrack, applicationResponseKey, canOpenApplicationTrack } from './applicationTracks'
 import EnglishTestsDirectory from './EnglishTestsDirectory'
 import CourseAccessGate from './CourseAccessGate'
 import Glyph from './Glyph'
@@ -325,7 +325,7 @@ export default function Application({ route, learning, update }) {
   const { canStudyApplication, isAdmin, loading: accountLoading } = useAccount()
 
   const track = applicationTrack(route.id)
-  if (track && !isApplicationTrackReleased(track.id) && !isAdmin) {
+  if (track && !canOpenApplicationTrack(track.id, { isAdmin })) {
     if (isProtectedMode() && accountLoading) {
       return <div className="aw-page" role="status">Loading…</div>
     }

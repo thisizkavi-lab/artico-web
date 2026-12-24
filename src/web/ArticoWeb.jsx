@@ -18,7 +18,7 @@ import { learnerStorage } from './account/learnerStorage'
 import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } from './account/accessPolicy'
 import CourseAccessGate from './CourseAccessGate'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
-import { isApplicationTrackReleased } from './applicationTracks'
+import { canOpenApplicationTrack, isApplicationTrackReleased } from './applicationTracks'
 import {
   loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadIeltsCourse, loadLibrary, loadOtherHalf,
   loadProgress, loadSelfAssessment, loadSocialFluency, loadToeicCourse, loadVocabulary,
@@ -621,7 +621,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const chapterId = learning.last?.match(/^\/lesson\/(\d+)/)?.[1]
   const lastChapter = findSocialLessonMeta(chapterId)
   const lastStage = getLearningStage(learning.last)
-  const savedCourse = learning.last && (isAdmin || isApplicationTrackReleased(parseRoute('#' + learning.last).id))
+  const savedCourse = learning.last && canOpenApplicationTrack(parseRoute('#' + learning.last).id, { isAdmin })
     ? savedApplicationCourse(learning.last, { language, t })
     : null
   const lastFoundation = foundationSteps.find((step) =>

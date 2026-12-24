@@ -69,6 +69,14 @@ export const applicationTracks = [
 export const applicationIds=applicationTracks.map(track=>track.id)
 export const releasedApplicationIds = ['tests']
 export function isApplicationTrackReleased(id){return id === 'tests'}
+export function isLocalDevHost(loc = typeof window !== 'undefined' ? window.location : null) {
+  if (import.meta.env?.MODE === 'ios') return false
+  const host = String(loc?.hostname || '').toLowerCase()
+  return host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '::1' || host.endsWith('.local')
+}
+export function canOpenApplicationTrack(id, { isAdmin = false } = {}) {
+  return isApplicationTrackReleased(id) || Boolean(isAdmin) || isLocalDevHost()
+}
 export const applicationArtworkPath = id => 'assets/application/' + id + '.webp'
 export function applicationTrack(id){return applicationTracks.find(track=>track.id===id)??null}
 export const applicationResponseKey=(trackId, taskIndex)=>'application-'+trackId+'-'+taskIndex

@@ -500,8 +500,25 @@ test('Application directories preserve course access with minimal navigation', {
     for (const id of ['business', 'interviews', 'academic', 'presentations', 'reading', 'writing', 'ideas']) {
       const comingSoonHtml = renderToStaticMarkup(createElement(LanguageProvider, null,
         createElement(Application, { route: parseRoute('#/application/' + id), learning: { responses: {} }, update: () => {} })))
-      assert.match(comingSoonHtml, /Coming soon/, id + ' direct route renders Coming soon')
+      assert.match(comingSoonHtml, /Coming soon/, id + ' direct route renders Coming soon on public host')
       assert.match(comingSoonHtml, /href="#\/application\/tests"/, id + ' points to English Tests')
+    }
+    // On a local dev machine (127.0.0.1 / localhost), all Application tracks stay unlocked for active development.
+    globalThis.window.location = { hostname: '127.0.0.1' }
+    try {
+      const localLearn = renderToStaticMarkup(createElement(LanguageProvider, null,
+        createElement(Courses, { route: entry, learning: { last: null } })))
+      assert.doesNotMatch(localLearn, /Coming soon/, 'local dev host unlocks all Application cards')
+      for (const track of applicationTracks) {
+        assert.ok(localLearn.includes('href="#/application/' + track.id + '"'), 'local dev host links ' + track.id)
+      }
+      for (const id of ['business', 'interviews', 'academic', 'presentations', 'reading', 'writing', 'ideas']) {
+        const localCourseHtml = renderToStaticMarkup(createElement(LanguageProvider, null,
+          createElement(Application, { route: parseRoute('#/application/' + id), learning: { responses: {} }, update: () => {} })))
+        assert.doesNotMatch(localCourseHtml, /Coming soon/, 'local dev host opens ' + id + ' directly')
+      }
+    } finally {
+      delete globalThis.window.location
     }
     const overview = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:parseRoute('#/courses'), learning:{ last:null } })))

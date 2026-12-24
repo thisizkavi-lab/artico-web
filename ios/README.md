@@ -9,7 +9,7 @@ Universal iPhone and iPad app (**artico**, with Light, Dark, and Tinted iOS 18+ 
 - **Native 6-theme chrome:** Paper, Mist, Sage, **Ink (dark mode)**, Sand, and Lilac sync live between Account settings and the native SwiftUI status bar, launch screen, and bottom tab bar (persisted across launches with zero white flash).
 - **Social Fluency (145 chapters, 290 scenes):** Full Ink Stage illustrated conversations with synchronized word-by-word highlight timings, ambient beds, Option C whole-sentence Nuance pop-ups, Focus Mode, Practice Shadowing with native microphone recording, 3D Rehearsal Studio, and Situational Quizzes.
 - **Vocabulary (78 topics, 3,950 illustrated cards):** Unified crisp animated SVG artwork across Lessons 03–78, 3D flip-back cards with conversational spoken sentences in all 5 languages, and 7,900 dual-voice Female/Male studio sentence MP3s.
-- **Application:** Visible and locked in the course directory. Direct Application routes stay locked on iOS.
+- **Application:** **English Tests (IELTS & TOEIC Listening & Reading)** are fully released offline with studio audio, visual method decks, practice sets, and mock exams; the remaining Application tracks (Business English, Interviews, Academic & Research Writing, Presentations & Public Speaking, Reading & Understanding, Writing, and Ideas & Expression) remain visible in Coming soon.
 - **Offline bundle:** Course text, local fonts, Ink Stage art/timings, Rehearsal 3D models, 58 handwriting worksheets, and **39,068** studio recordings are bundled once and shared locally.
 
 ## Build in Xcode

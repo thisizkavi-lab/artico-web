@@ -67,6 +67,8 @@ export const applicationTracks = [
   },
 ]
 export const applicationIds=applicationTracks.map(track=>track.id)
+export const releasedApplicationIds = ['tests']
+export function isApplicationTrackReleased(id){return id === 'tests'}
 export const applicationArtworkPath = id => 'assets/application/' + id + '.webp'
 export function applicationTrack(id){return applicationTracks.find(track=>track.id===id)??null}
 export const applicationResponseKey=(trackId, taskIndex)=>'application-'+trackId+'-'+taskIndex

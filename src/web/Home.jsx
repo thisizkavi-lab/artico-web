@@ -3,6 +3,7 @@ import { useLanguage } from './Language'
 import { emptyLearning, isGuidePath, parseRoute } from './learning'
 import { prepareFirstScreen } from './prepareRoute'
 import { savedApplicationCourse } from './breadcrumbPaths'
+import { isApplicationTrackReleased } from './applicationTracks'
 import { foundationSteps } from './content'
 import { isArticoIOS } from './iosCourseHost'
 import { useLearnerStore } from './social-fluency/lib/store'
@@ -56,11 +57,11 @@ function lastActivity(path, lang, language, t) {
     case 'vocabulary':
       return { ...activity, art: 'social', title: t('Vocabulary'), detail: [t('Social Fluency'), route.topic] }
     case 'other-half':
-      return !isArticoIOS && { ...activity, art: 'social', title: t('The Other Half of English'),
+      return isArticoIOS ? null : { ...activity, art: 'social', title: t('The Other Half of English'),
         detail: [t('Social Fluency'), route.chapter, mode] }
     case 'application': {
-      const course = !isArticoIOS && savedApplicationCourse(path, {t, language})
-      return course && { ...activity, art: 'application', title: course.title, detail: [t('Application'), course.detail] }
+      const course = isApplicationTrackReleased(route.id) ? savedApplicationCourse(path, {t, language}) : null
+      return course ? { ...activity, art: 'application', title: course.title, detail: [t('Application'), course.detail] } : null
     }
     default: return null
   }
@@ -131,7 +132,7 @@ function Explore({ copy, t }) {
   return <section className="ah-explore" aria-labelledby="ah-explore-title">
     <div className="ah-section-head"><h2 id="ah-explore-title">{copy.explore}</h2></div>
     <ul className="ah-course-links">
-      {courseShortcuts.filter(([id]) => id !== 'application' || !isArticoIOS).map(([id, title]) =>
+      {courseShortcuts.map(([id, title]) =>
         <li key={id}><a
           href={'#/courses?' + id}
           onMouseEnter={() => prefetchHref('#/courses?' + id)}

@@ -739,7 +739,10 @@ test('Home and Learn keep distinct illustrations for the guide, courses and exam
   assert.match(lockedExams, /<h2 lang="en">TOEIC Listening &amp; Reading<\/h2>/)
   assert.match(lockedExams, /Coming soon/)
   assert.doesNotMatch(lockedExams, /<a\b/)
-  assert.equal((application.match(/class="ag-cover"/g) ?? []).length, applicationTracks.length)
+  assert.equal((application.match(/class="ag-cover(?:\s|")/g) ?? []).length, applicationTracks.length)
+  assert.match(application, /href="#\/application\/tests"/)
+  assert.doesNotMatch(application, /href="#\/application\/(?!tests")/)
+  assert.match(application, /Coming soon/)
   assert.equal((application.match(/<h3\b/g) ?? []).length, applicationTracks.length)
 
   // Before hydration every animated picture must already have a complete still.
@@ -748,14 +751,10 @@ test('Home and Learn keep distinct illustrations for the guide, courses and exam
   }
 
   // Compare the artwork inside each usable link. Ignore the small arrow glyph.
-  function illustration(markup, href) {
-    const matches = [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
-      .filter(([, url]) => url === href)
-    assert.equal(matches.length, 1, href)
-    const body = matches[0][2]
-    assert.ok(body.replace(/<[^>]+>/g, '').trim(), href + ' needs a text label')
+  function extractSvg(body, label) {
+    assert.ok(body.replace(/<[^>]+>/g, '').trim(), label + ' needs a text label')
     const svg = body.match(/<svg\b[^>]*focusable="false"[^>]*>[\s\S]*?<\/svg>/)?.[0]
-    assert.ok(svg, href + ' needs a decorative illustration')
+    assert.ok(svg, label + ' needs a decorative illustration')
     assert.match(svg, /aria-hidden="true"/)
     assert.match(svg, /<path\b/)
     // React gives each globe its own clip ID. Verify its reference before
@@ -768,12 +767,29 @@ test('Home and Learn keep distinct illustrations for the guide, courses and exam
     return svg
   }
 
+  function illustration(markup, href) {
+    const matches = [...markup.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+      .filter(([, url]) => url === href)
+    assert.equal(matches.length, 1, href)
+    return extractSvg(matches[0][2], href)
+  }
+
+  function courseCardIllustration(markup, trackId) {
+    const match = markup.match(new RegExp(`data-course="${trackId}"[^>]*>([\\s\\S]*?)<\\/li>`))
+    assert.ok(match, 'application card ' + trackId)
+    return extractSvg(match[1], trackId)
+  }
+
   const paths = ['#/courses?foundation', '#/courses?social', '#/courses?application']
   assert.doesNotMatch(application, /href="#\/courses\?(?:foundation|social|application)"/)
   const artwork = [
     illustration(home, '#/foundation/orientation/study'),
     ...paths.map(href => illustration(directory, href)),
-    ...applicationTracks.map(track => illustration(application, '#/application/' + track.id)),
+    ...applicationTracks.map(track =>
+      track.id === 'tests'
+        ? illustration(application, '#/application/' + track.id)
+        : courseCardIllustration(application, track.id)
+    ),
     illustration(exams, '#/application/tests/ielts/home/study'),
     illustration(exams, '#/application/tests/toeic/home'),
   ]
@@ -964,7 +980,7 @@ test('Home preserves the exact learning activity while the learner visits guidan
   const { load, render } = await learningRenderer(t)
   const { default: Home } = await load('Home')
   for (const path of ['/lesson/03/practice?line=l3-st-1', '/foundation/letters/study',
-    '/application/presentations/08/practice', '/lesson/146/study/03']) {
+    '/application/tests/ielts/listening/study', '/lesson/146/study/03']) {
     const learned = visit(emptyLearning, path)
     for (const other of ['/home', '/foundation/orientation/study', '/foundation/how-it-works/practice',
       '/progress?review', '/saved', '/courses', '/courses?application', '/account']) {
@@ -979,6 +995,8 @@ test('Home preserves the exact learning activity while the learner visits guidan
     assert.match(home, /class="ah-row" href="#\/foundation\/orientation\/study"/)
     assert.match(home, /<strong>Orientation<\/strong><span>How artico works<\/span>/)
   }
+  const unreleasedHome = render(Home, { learning: visit(emptyLearning, '/application/presentations/08/practice') })
+  assert.doesNotMatch(unreleasedHome, /href="#\/application\/presentations\/08\/practice"/)
   assert.equal(sanitizeLearning({ ...emptyLearning, last: 'https://external.test' }).last, null)
   const fresh = render(Home, { learning: emptyLearning })
   assert.doesNotMatch(fresh, /#\/progress\?review/)

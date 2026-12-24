@@ -107,9 +107,7 @@ export default function CourseDirectory({ learning, route }) {
                   </span>
                 )}
               </div>
-              <p>{isArticoIOS && point.id === 'application'
-                ? (ja ? '準備中' : t('Coming soon'))
-                : (ja ? point.descriptionJa : t(point.description))}</p>
+              <p>{ja ? point.descriptionJa : t(point.description)}</p>
             </div>
             <span className="ah-card-arrow" aria-hidden="true"><Glyph name="arrow" size={22} /></span>
           </a>

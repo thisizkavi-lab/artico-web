@@ -44,7 +44,7 @@ export function prepareFirstScreen(route) {
         route.area === 'language' || route.area === 'attempts' ||
         (route.area === 'guided' && route.set)
       )
-      if (import.meta.env?.MODE !== 'ios' && needsLegacyIelts) void import('./ielts/LegacyIeltsRoutes.jsx').catch(() => {})
+      if (needsLegacyIelts) void import('./ielts/LegacyIeltsRoutes.jsx').catch(() => {})
     }
   }
   prepareLesson(route)

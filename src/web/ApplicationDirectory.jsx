@@ -1,5 +1,5 @@
 import { useLanguage } from './Language'
-import { applicationTracks } from './applicationTracks'
+import { applicationTracks, isApplicationTrackReleased } from './applicationTracks'
 import { loadApplication } from './screenLoaders'
 import TrackArtwork from './TrackArtwork'
 import ApplicationArtwork from './ApplicationArtwork'
@@ -24,11 +24,11 @@ function replayArtwork(event) {
   }
 }
 
-function CourseCover({ track, title, supportTitle, locked = false, soonLabel = 'Coming soon' }) {
-  const canOpen = !locked || track.id === 'tests'
+function CourseCover({ track, title, supportTitle, locked = true, soonLabel = 'Coming soon' }) {
+  const canOpen = !locked || isApplicationTrackReleased(track.id)
   const onHover = (event) => {
     replayArtwork(event)
-    if (!locked) void loadApplication().catch(() => {})
+    if (canOpen) void loadApplication().catch(() => {})
   }
   if (!canOpen) {
     return (
@@ -59,7 +59,7 @@ function CourseCover({ track, title, supportTitle, locked = false, soonLabel = '
   )
 }
 
-export default function ApplicationDirectory({ locked = false, embedded = false }) {
+export default function ApplicationDirectory({ locked = true, embedded = false }) {
   const { language, activeLanguage, t } = useLanguage()
   const gallery = embedded
   const soonLabel = t('Coming soon')
@@ -68,10 +68,10 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
     <div className={embedded ? 'rl-application' : 'aw-page ac-directory'} lang={activeLanguage}>
       {!embedded && <header className="ac-directory-head">
         <h1 lang="en">Application</h1>
-        <p lang="en">{locked ? 'Coming soon' : 'What would you like to do in English?'}</p>
+        <p lang="en">What would you like to do in English?</p>
         {showSupport && (
           <p className="ag-support" lang={activeLanguage}>
-            {locked ? soonLabel : t('What would you like to do in English?')}
+            {t('What would you like to do in English?')}
           </p>
         )}
       </header>}
@@ -88,7 +88,7 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
               {applicationTracks.filter(track => track.group === group.id).map(track => {
                 const localized = language === 'ja' ? track.ja : t(track.en)
                 const supportTitle = showSupport && localized && localized !== track.en ? localized : null
-                const canOpen = !locked || track.id === 'tests'
+                const canOpen = !locked || isApplicationTrackReleased(track.id)
                 const Row = canOpen ? 'a' : 'div'
                 return (
                   <li key={track.id}>

@@ -316,7 +316,7 @@ function CourseMap({ learning, course, onBrowseSocial }) {
       </div>
 
       <div id="rl-course-content">
-        {application ? <ApplicationDirectory embedded locked={isArticoIOS} /> : !social ? (
+        {application ? <ApplicationDirectory embedded locked /> : !social ? (
           <div className="rl-vertical-foundation">
             {foundation.lessonIds.map((id, i) => {
               const lesson = foundationSteps.find(item => item.id === id)

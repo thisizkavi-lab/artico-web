@@ -18,9 +18,10 @@ import { learnerStorage } from './account/learnerStorage'
 import { isFreeSocialChapter, isFreeVocabularyTopic, requiredCourseForRoute } from './account/accessPolicy'
 import CourseAccessGate from './CourseAccessGate'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
+import { isApplicationTrackReleased } from './applicationTracks'
 import {
-  loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadLibrary, loadOtherHalf,
-  loadProgress, loadSelfAssessment, loadSocialFluency, loadVocabulary,
+  loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadIeltsCourse, loadLibrary, loadOtherHalf,
+  loadProgress, loadSelfAssessment, loadSocialFluency, loadToeicCourse, loadVocabulary,
 } from './screenLoaders'
 import './english-shell.css'
 
@@ -68,6 +69,8 @@ const webScreens = import.meta.env.MODE === 'ios' ? null : {
 
 const Foundation = lazy(loadFoundation)
 const Application = import.meta.env.MODE === 'ios' ? null : lazy(loadApplication)
+const IeltsCourse = lazy(loadIeltsCourse)
+const ToeicCourse = lazy(loadToeicCourse)
 const Vocabulary = lazy(loadVocabulary)
 const OtherHalfCourse = import.meta.env.MODE === 'ios' ? null : lazy(loadOtherHalf)
 const SocialFluencyLesson = lazy(loadSocialFluency)
@@ -123,7 +126,7 @@ function learnerRoute(hash) {
   const route = parseRoute(hash)
   if (!isArticoIOS) return route
   if (route.page === 'application') {
-    if (route.id === 'tests') return parseRoute('#/application/tests')
+    if (isApplicationTrackReleased(route.id)) return route
     return parseRoute('#/courses?application')
   }
   if (route.page === 'other-half') return parseRoute('#/courses?social')
@@ -618,7 +621,9 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const chapterId = learning.last?.match(/^\/lesson\/(\d+)/)?.[1]
   const lastChapter = findSocialLessonMeta(chapterId)
   const lastStage = getLearningStage(learning.last)
-  const savedCourse = isArticoIOS ? null : savedApplicationCourse(learning.last, { language, t })
+  const savedCourse = learning.last && isApplicationTrackReleased(parseRoute('#' + learning.last).id)
+    ? savedApplicationCourse(learning.last, { language, t })
+    : null
   const lastFoundation = foundationSteps.find((step) =>
     learning.last?.startsWith(`/foundation/${step.id}/`),
   )
@@ -662,7 +667,15 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     }
   } else if (route.page === 'application')
     screen = isArticoIOS && route.id === 'tests'
-      ? <EnglishTestsDirectory locked />
+      ? (
+        <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
+          {!route.exam
+            ? <EnglishTestsDirectory />
+            : route.exam === 'toeic'
+              ? <ToeicCourse route={route} />
+              : <IeltsCourse route={route} />}
+        </Suspense>
+      )
       : (
         <Suspense fallback={<div className="aw-page" role="status">{t('Loading the chapter…')}</div>}>
           <Application route={route} learning={learning} update={update} />

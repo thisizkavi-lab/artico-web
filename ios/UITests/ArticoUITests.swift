@@ -325,26 +325,33 @@ final class ArticoUITests: XCTestCase {
         XCTAssertTrue(text("Interviews").exists)
         XCTAssertTrue(text("Coming soon").exists)
         XCTAssertFalse(labeled(course.links, "Interviews").exists)
+        XCTAssertFalse(labeled(course.links, "Business English").exists)
         XCTAssertFalse(text("These courses are available on the web.").exists)
         capture("Artico Application Gallery")
 
         englishTests.tap()
-        XCTAssertTrue(text("IELTS").waitForExistence(timeout: 8))
-        XCTAssertTrue(text("TOEIC Listening & Reading").exists)
-        XCTAssertTrue(text("Coming soon").exists)
-        XCTAssertFalse(labeled(course.links, "IELTS").exists)
-        XCTAssertFalse(labeled(course.links, "TOEIC Listening & Reading").exists)
-        capture("Artico English Tests Coming Soon")
+        let ieltsLink = labeled(course.links, "IELTS")
+        let toeicLink = labeled(course.links, "TOEIC Listening & Reading")
+        XCTAssertTrue(ieltsLink.waitForExistence(timeout: 8))
+        XCTAssertTrue(toeicLink.exists)
+        capture("Artico English Tests Released")
+
+        ieltsLink.tap()
+        XCTAssertTrue(text("Everything about IELTS").waitForExistence(timeout: 10))
+        capture("Artico IELTS Hub")
 
         launch("/application/tests/toeic/home")
-        XCTAssertTrue(text("IELTS").waitForExistence(timeout: 10))
-        XCTAssertTrue(text("TOEIC Listening & Reading").exists)
-        XCTAssertFalse(labeled(course.links, "Listening").exists)
-        XCTAssertFalse(labeled(course.links, "TOEIC Listening & Reading").exists)
+        XCTAssertTrue(text("Everything about TOEIC").waitForExistence(timeout: 10))
+        XCTAssertTrue(labeled(course.links, "Listening").exists)
+        capture("Artico TOEIC Hub")
 
         launch("/application/reading")
         XCTAssertTrue(text("Work & study").waitForExistence(timeout: 10))
         XCTAssertFalse(labeled(course.links, "Reading & Understanding").exists)
+
+        launch("/application/interviews")
+        XCTAssertTrue(text("Work & study").waitForExistence(timeout: 10))
+        XCTAssertFalse(labeled(course.links, "Interviews").exists)
     }
 
     func testVocabularyFlipBackAndLanguageSurviveRelaunch() {

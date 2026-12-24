@@ -487,13 +487,29 @@ test('Application directories preserve course access with minimal navigation', {
     assert.match(locked, /Coming soon/)
     assert.match(locked, /href="#\/application\/tests"/)
     assert.doesNotMatch(locked, /href="#\/application\/(?:interviews|presentations|academic|business|writing|reading|ideas)"/)
+    assert.match(learn, /Coming soon/)
+    assert.match(learn, /href="#\/application\/tests"/)
+    assert.doesNotMatch(learn, /href="#\/application\/(?:interviews|presentations|academic|business|writing|reading|ideas)"/)
     for (const track of applicationTracks) {
       const href = 'href="#/application/' + track.id + '"'
-      assert.equal(learn.split(href).length, 2, track.id + ' has a single entry')
-      assert.ok(learn.includes(track.en.replaceAll('&','&amp;')), track.id + ' shows its topic')
+      const label = track.en.replaceAll('&','&amp;')
+      if (track.id === 'tests') {
+        assert.equal(learn.split(href).length, 2, track.id + ' has a single clickable entry')
+        assert.ok(groups[0].includes(href), track.id + ' is clickable in its group')
+      } else {
+        assert.equal(learn.includes(href), false, track.id + ' stays in Coming soon')
+        assert.ok(groups[track.group === 'work' ? 0 : 1].includes(`data-course="${track.id}"`), track.id + ' is in its group')
+      }
+      assert.ok(learn.includes(label), track.id + ' shows its topic')
       assert.ok(!learn.includes(track.enSummary.replaceAll('&','&amp;')), track.id + ' omits its description')
-      assert.ok(groups[track.group === 'work' ? 0 : 1].includes(href), track.id + ' is in its group')
-      assert.ok(locked.includes(track.en.replaceAll('&','&amp;')), track.id + ' is visible in the iPhone preview')
+      assert.ok(locked.includes(label), track.id + ' is visible in the preview')
+    }
+    const { default: Application } = await vite.ssrLoadModule('/src/web/Application.jsx')
+    for (const id of ['business', 'interviews', 'academic', 'presentations', 'reading', 'writing', 'ideas']) {
+      const comingSoonHtml = renderToStaticMarkup(createElement(LanguageProvider, null,
+        createElement(Application, { route: parseRoute('#/application/' + id), learning: { responses: {} }, update: () => {} })))
+      assert.match(comingSoonHtml, /Coming soon/, id + ' direct route renders Coming soon')
+      assert.match(comingSoonHtml, /href="#\/application\/tests"/, id + ' points to English Tests')
     }
     const overview = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:parseRoute('#/courses'), learning:{ last:null } })))
@@ -504,9 +520,12 @@ test('Application directories preserve course access with minimal navigation', {
       assert.ok(localized.includes('<h1 lang="en">Application</h1>'), lang + ' directory keeps English primary heading')
       assert.ok(localized.includes('lang="' + lang + '"'), lang + ' directory renders localized support layer')
       assert.ok(localized.includes(supportPrompt), lang + ' directory localized subtitle')
+      assert.ok(localized.includes('href="#/application/tests"'), lang + ' destination for tests')
       for (const track of applicationTracks) {
         assert.ok(!localized.includes(track.enSummary), lang + ' description for ' + track.id)
-        assert.ok(localized.includes('href="#/application/' + track.id + '"'), lang + ' destination for ' + track.id)
+        if (track.id !== 'tests') {
+          assert.ok(!localized.includes('href="#/application/' + track.id + '"'), lang + ' keeps ' + track.id + ' in Coming soon')
+        }
       }
     }
   } finally {

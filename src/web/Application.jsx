@@ -1,6 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { useLanguage } from './Language'
-import { applicationTrack, applicationResponseKey } from './applicationTracks'
+import { applicationTrack, applicationResponseKey, isApplicationTrackReleased } from './applicationTracks'
 import EnglishTestsDirectory from './EnglishTestsDirectory'
 import CourseAccessGate from './CourseAccessGate'
 import Glyph from './Glyph'
@@ -245,9 +245,89 @@ function BusinessEnglishPreview({ activeLanguage }) {
   )
 }
 
+function ApplicationComingSoon({ track, activeLanguage, language, t }) {
+  const copy = {
+    en: {
+      back: 'All application tracks',
+      badge: 'Coming soon',
+      lead: 'This course is currently in preparation and will open in an upcoming release.',
+      ctaPrimary: 'Explore English Tests',
+      ctaSecondary: 'Back to Application',
+    },
+    ja: {
+      back: '実践コース一覧に戻る',
+      badge: '準備中',
+      lead: 'このコースは現在準備中です。今後のアップデートで公開されます。',
+      ctaPrimary: '英語試験（IELTS・TOEIC）を見る',
+      ctaSecondary: '実践コース一覧へ',
+    },
+    ne: {
+      back: 'सबै व्यावहारिक पाठ्यक्रम',
+      badge: 'चाँडै आउँदैछ',
+      lead: 'यो पाठ्यक्रम हाल तयारी हुँदैछ र आगामी अपडेटमा उपलब्ध हुनेछ।',
+      ctaPrimary: 'अंग्रेजी परीक्षा (IELTS र TOEIC) हेर्नुहोस्',
+      ctaSecondary: 'व्यावहारिक पाठ्यक्रममा फर्कनुहोस्',
+    },
+    zh: {
+      back: '返回全部实际应用',
+      badge: '即将推出',
+      lead: '该课程正在准备中，将在后续更新中开放。',
+      ctaPrimary: '浏览英语考试（IELTS 与 TOEIC）',
+      ctaSecondary: '返回实际应用',
+    },
+    ko: {
+      back: '전체 실전 활용으로 돌아가기',
+      badge: '준비 중',
+      lead: '이 코스는 현재 준비 중이며 곧 공개될 예정입니다.',
+      ctaPrimary: '영어 시험 (IELTS · TOEIC) 살펴보기',
+      ctaSecondary: '실전 활용으로 돌아가기',
+    },
+  }[activeLanguage] || {
+    back: 'All application tracks',
+    badge: 'Coming soon',
+    lead: 'This course is currently in preparation and will open in an upcoming release.',
+    ctaPrimary: 'Explore English Tests',
+    ctaSecondary: 'Back to Application',
+  }
+
+  const localizedTitle = language === 'ja' ? track.ja : t(track.en)
+  const supportTitle = activeLanguage !== 'en' && localizedTitle && localizedTitle !== track.en ? localizedTitle : null
+
+  return (
+    <div className="aw-page ap-page ap-biz-page" lang={activeLanguage}>
+      <a className="ap-back" href="#/courses?application">
+        <Glyph name="back" size={14} />
+        <span>{copy.back}</span>
+      </a>
+      <section className="ap-biz-card" aria-label={track.en}>
+        <header className="ap-biz-head">
+          <span className="ap-biz-badge">{copy.badge}</span>
+          <h1 lang="en">{track.en}</h1>
+          {supportTitle && <p className="ag-support" lang={activeLanguage}>{supportTitle}</p>}
+          <p>{copy.lead}</p>
+        </header>
+        <div className="ap-biz-actions">
+          <a className="ap-biz-primary" href="#/application/tests">
+            <span>{copy.ctaPrimary}</span>
+            <Glyph name="arrow" size={16} />
+          </a>
+          <a className="ap-biz-secondary" href="#/courses?application">
+            <span>{copy.ctaSecondary}</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  )
+}
+
 export default function Application({ route, learning, update }) {
-  const { language, activeLanguage } = useLanguage()
+  const { language, activeLanguage, t } = useLanguage()
   const { canStudyApplication } = useAccount()
+
+  const track = applicationTrack(route.id)
+  if (track && !isApplicationTrackReleased(track.id)) {
+    return <ApplicationComingSoon track={track} activeLanguage={activeLanguage} language={language} t={t} />
+  }
 
   if (isProtectedMode()) {
     const gate = getApplicationGate(route, outlines)
@@ -289,7 +369,6 @@ export default function Application({ route, learning, update }) {
   if (route.id === 'academic') return <Suspense fallback={<div className="aw-page" role="status">Loading Academic &amp; Research Writing...</div>}><AcademicCourse route={route} learning={learning} update={update} /></Suspense>
   if (route.id === 'business') return <Suspense fallback={<div className="aw-page" role="status">Loading Business English...</div>}><BusinessCourse route={route} /></Suspense>
   if (route.id === 'presentations') return <Suspense fallback={<div className="aw-page" role="status">Loading Presentations…</div>}><PresentationCourse route={route} learning={learning} update={update} /></Suspense>
-  const track = applicationTrack(route.id)
   if (!track) return null
   return <TrackExercise key={track.id} track={track} language={language}
     learning={learning} update={update}/>

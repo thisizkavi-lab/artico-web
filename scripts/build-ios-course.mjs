@@ -139,12 +139,12 @@ try {
 
   await Promise.all([
     'favicon.svg', 'fonts', 'social-fluency', 'ink-stage', 'worksheets', 'booklets',
-    'models/rehearsal', 'models/rocketbox',
-    'assets/alphabet', 'assets/course', 'assets/figma', 'assets/grammar', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
+    'models/rehearsal', 'models/rocketbox', 'models/ielts-studio',
+    'assets/alphabet', 'assets/course', 'assets/figma', 'assets/grammar', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/toeic', 'assets/toeic-lexicon', 'assets/vocabulary',
     ...applicationIds.map(applicationArtworkPath),
     audio + '/index',
     audio + '/ambience',
-    'audio/alphabet', 'audio/grammar', 'audio/ipa-words-ga', 'audio/onboarding', 'audio/orientation',
+    'audio/alphabet', 'audio/grammar', 'audio/ielts', 'audio/ielts-lexicon', 'audio/ielts-study-v3', 'audio/ipa-words-ga', 'audio/onboarding', 'audio/orientation', 'audio/toeic', 'audio/toeic-lexicon',
   ].map(copy))
   // Legacy exercises still use these recordings. The authored course MP3s and
   // the current tongue twisters are served from the existing native bundle.

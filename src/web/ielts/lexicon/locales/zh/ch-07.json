@@ -1,0 +1,337 @@
+{
+  "cards": [
+    {
+      "id": "maintain-vs-concede",
+      "patternTag": "Attribution verbs",
+      "question": "哪个动词表示研究人员在勉强承认某项局限性？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "concede",
+          "feedback": "concede 意为在证据面前让步或承认某一点，通常是勉强承认。"
+        },
+        {
+          "id": "opt-b",
+          "label": "maintain",
+          "feedback": "maintain 意为坚定地断言或捍卫某个立场，而不是承认弱点。"
+        }
+      ],
+      "explain": "maintain 意为不顾反对坚定地断言某个立场，而 concede 则意为勉强承认某种反驳或相反事实是成立的。",
+      "heroGlosses": [
+        "尽管有新的发现，作者们依然坚持他们最初的假设。",
+        "他们不得不承认最初的数据中存在微小的错误。"
+      ],
+      "heroArrows": [
+        [
+          "坚定断言"
+        ],
+        [
+          "勉强承认"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "学术写作中的归因动词",
+        "headers": [
+          "动词",
+          "立场",
+          "例句"
+        ],
+        "rows": [
+          {
+            "senseA": "坚定捍卫某项主张",
+            "senseB": "作者们坚持认为，尽管受到批评，数据依然是准确的。"
+          },
+          {
+            "senseA": "勉强承认某一点",
+            "senseB": "他们承认样本量比理想情况要小。"
+          }
+        ]
+      },
+      "note": "在雅思阅读中，寻找 maintain 可以帮助识别作者的核心论点，而寻找 concede 则可以定位作者承认的局限性。",
+      "dialogueGlosses": [
+        "作者们仍然坚持认为初始成本可以忽略不计吗？",
+        "是的，但他们最终承认维护费用会随着时间的推移而增加。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "refute-vs-question",
+      "patternTag": "Disagreement scale",
+      "question": "环保主义者和官方对安全声明的态度有什么区别？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "环保主义者怀疑安全性，而官方未能证明这些怀疑是错误的。",
+          "feedback": "question 意为表达怀疑，而 refute 则需要用证据证明某项主张是错误的。"
+        },
+        {
+          "id": "opt-b",
+          "label": "环保主义者已经证明安全性不成立，而官方仅仅是怀疑。",
+          "feedback": "环保主义者只是 question (怀疑) 安全性，他们自己并没有 refute (驳倒) 它。"
+        }
+      ],
+      "explain": "question 意为表达怀疑或要求澄清，而 refute 则是指使用决定性的证据证明某项主张完全错误。",
+      "heroGlosses": [
+        "科学家们成功用新的实验室证据驳倒了旧理论。",
+        "许多研究人员对自报调查结果的有效性表示怀疑。"
+      ],
+      "heroArrows": [
+        [
+          "证明是错误的"
+        ],
+        [
+          "表达怀疑"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Question",
+            "sub": "对有效性表达怀疑"
+          },
+          {
+            "label": "2. Challenge",
+            "sub": "通过论点进行积极质疑"
+          },
+          {
+            "label": "3. Refute",
+            "sub": "用决定性证据证明其错误"
+          }
+        ]
+      },
+      "note": "在“对、错、未提及”(True/False/Not Given) 题型中要小心：质疑 (question) 一个理论并不等同于驳倒 (refute) 它。",
+      "dialogueGlosses": [],
+      "noticeGloss": "虽然早期的批评者仅仅是质疑 (question) 该项目的可行性，但最近的实证数据已经成功驳倒 (refute) 了整个前提。"
+    },
+    {
+      "id": "cite-vs-endorse",
+      "patternTag": "Reporting vs agreeing",
+      "question": "作者同意2012年那项研究的结论吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不同意，她只是引用了该研究。",
+          "feedback": "cite (引用) 一项研究仅仅是归纳其工作；而 endorse (认可) 则意味着她支持其结论。"
+        },
+        {
+          "id": "opt-b",
+          "label": "同意，她完全支持这些发现。",
+          "feedback": "她明确表示不 endorse (认可) 这些结论，这意味着她不支持它们。"
+        }
+      ],
+      "explain": "cite (引用) 来源仅仅是将某句话归功于该来源，而 endorse (认可) 来源则意味着作者同意并支持该表述。",
+      "heroGlosses": [
+        "学术作者经常引用多个来源来展示辩论的历史。",
+        "委员会不认可初步报告中提出的建议。"
+      ],
+      "heroArrows": [
+        [
+          "提及 / 归因于"
+        ],
+        [
+          "同意 / 支持"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "文献综述中的引用与认可",
+        "rows": [
+          {
+            "why": "引用 (Citing) 史密斯仅仅是归纳其主张，并不意味着作者认可 (endorse) 它。"
+          },
+          {
+            "why": "endorse 这个词明确表达了同意和支持。"
+          }
+        ]
+      },
+      "note": "不要仅仅因为雅思文章作者引用 (cite) 了某个理论就认为其同意该理论。要寻找明确表达认可 (endorsement) 的词汇。",
+      "dialogueGlosses": [
+        "作者认可 (endorse) 2018年关于太阳能效率的研究吗？",
+        "不，他们仅仅是将其作为早期方法论的一个例子来引用 (cite)，并不同意其发现。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "whereas-vs-thereby",
+      "patternTag": "Logical links",
+      "question": "哪个词引入了新旧系统之间的直接对比？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "whereas",
+          "feedback": "whereas 是一个连词，用于对比两个不同的事实或情况。"
+        },
+        {
+          "id": "opt-b",
+          "label": "thereby",
+          "feedback": "thereby 是一个副词，表示行动的结果或方式，而不是对比。"
+        }
+      ],
+      "explain": "whereas 引入两个主体之间的直接对比，而 thereby 则引入由某种行为产生的逻辑结果或机制。",
+      "heroGlosses": [
+        "在线课程提供了灵活性，而传统讲座则需要亲自到场。",
+        "该公司优化了其供应链，从而将运营成本降低了15%。"
+      ],
+      "heroArrows": [
+        [
+          "引入对比"
+        ],
+        [
+          "以此方式 / 从而导致"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "对比与结果连接词",
+        "headers": [
+          "连接词",
+          "功能",
+          "例句"
+        ],
+        "rows": [
+          {
+            "senseA": "引入直接对比",
+            "senseB": "A组有所改善，而B组没有变化。"
+          },
+          {
+            "senseA": "引入逻辑结果",
+            "senseB": "他们降低了价格，从而吸引了更多客户。"
+          }
+        ]
+      },
+      "note": "在写作 Task 2 中，使用 whereas 来构建高分对比句，使用 thereby 来解释因果机制。",
+      "dialogueGlosses": [],
+      "noticeGloss": "自动系统持续监测土壤水分，从而 (thereby) 减少水资源浪费，而 (whereas) 传统方法则依赖人工排程。"
+    },
+    {
+      "id": "outweigh-vs-offset",
+      "patternTag": "Balance of effects",
+      "question": "收益、启动成本和补贴之间是什么关系？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "收益大于成本；补贴部分抵消了成本。",
+          "feedback": "outweigh 意为更大或更重要，而 offset 意为平衡或补偿某事物。"
+        },
+        {
+          "id": "opt-b",
+          "label": "收益与成本持平；补贴大于成本。",
+          "feedback": "outweigh 表示某一方面更大，而不是相等或平衡。"
+        }
+      ],
+      "explain": "offset 意为用等效的积极力量来平衡或抵消消极影响，而 outweigh 则意味着某一方面在重要性或分量上大于另一方。",
+      "heroGlosses": [
+        "新政策的优势远远超过了暂时的缺点。",
+        "出口收入的增加有助于抵消国内的亏损。"
+      ],
+      "heroArrows": [
+        [
+          "在价值上超过"
+        ],
+        [
+          "平衡 / 补偿"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "评估净平衡",
+        "rows": [
+          {
+            "why": "抵消 (Offsetting) 意味着平衡或补偿成本，而不是消除它们。"
+          },
+          {
+            "why": "超过 (Outweighing) 意味着在最终的平衡中，某一方面更占优势或更重要。"
+          }
+        ]
+      },
+      "note": "在雅思写作 Task 2“优势是否大于劣势？”的作文中，确保你明确指出哪一方面更占优势 (outweigh)，而不仅仅是说它们相互抵消 (offset)。",
+      "dialogueGlosses": [
+        "大坝的环保效益能抵消建设成本吗？",
+        "可以抵消，事实上，长期的能源节省完全超过了最初的生态破坏。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在学术评论中",
+    "subject": "自主货运通道",
+    "paragraphGlosses": [
+      "自主货运通道的支持者认为 (argue)，专用车道将彻底改变物流。他们坚持认为 (maintain) 自动驾驶卡车能减少人为失误，尽管批评者主张 (contend) 初始基础设施成本高得令人望而却步。虽然规划者提出了 (propose) 分阶段推广的方案，但怀疑者仍继续质疑 (challenge) 公路无人驾驶系统的安全性。",
+      "为了解决这些担忧，研究人员承认 (acknowledge) 混合交通环境存在风险，但他们主张 (advocate) 建设隔离通道以绕过这一问题。尽管一些物流公司反对高昂的过渡费用，但核心依据 (rationale) 依然强大：长期的燃料节省预计将抵消 (offset) 启动成本。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "提出带有理由的立场",
+        "watchFor": "在学术写作中，'argue' 并不意味着愤怒的争论，而是指有理有据的学术立场。"
+      },
+      "e2": {
+        "meaning": "继续坚定地维护某种观点",
+        "watchFor": "不要与表示保持机器良好运转状态的 'maintain' (维护) 相混淆。"
+      },
+      "e3": {
+        "meaning": "断言某个立场，通常是在存在分歧的情况下",
+        "watchFor": "'contend with' 意为应对困难，这是不同的含义。"
+      },
+      "e4": {
+        "meaning": "建议某项计划、解释或想法",
+        "watchFor": "提议 (proposal) 是一种建议，而不是最终确定或实施的政策。"
+      },
+      "e5": {
+        "meaning": "质疑或反对某种观点",
+        "watchFor": "质疑 (challenging) 某项主张并不意味着它已被成功驳倒。"
+      },
+      "e6": {
+        "meaning": "承认或接受某事物的存在或有效性",
+        "watchFor": "承认 (acknowledging) 某一点并不意味着作者同意整体的相反结论。"
+      },
+      "e7": {
+        "meaning": "积极推荐；支持某项政策或行动",
+        "watchFor": "倡导 (advocating) 某项政策与实际实施该政策是不同的。"
+      },
+      "e8": {
+        "meaning": "决策或提议背后的逻辑依据",
+        "watchFor": "依据 (rationale) 是行动的原因，而不是行动的结果。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Refute 是正确的，因为研究人员正在用证据证明该理论是错误的，而不仅仅是怀疑它。",
+      "Endorse 意为支持或同意，这里与仅仅提及它形成对比。",
+      "Thereby 用于表示升级机器的逻辑结果或后果。",
+      "Concede 是正确的，因为他们是在勉强承认一个消极的事实。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言人对早期调查结果持什么立场？",
+        "options": [
+          "它们绝对是错误的。",
+          "它们令人怀疑，但尚未被驳倒。"
+        ],
+        "transcriptGloss": "我们当然可以质疑 (question) 这些早期调查的可靠性，但在进行更严格的试验之前，我们无法驳倒 (refute) 这些发现。",
+        "why": "发言人区分了质疑 (questioning，即怀疑) 和驳倒 (refuting，即证明是错误的)。"
+      },
+      {
+        "id": "l2",
+        "question": "碳减排与挫折之间是什么关系？",
+        "options": [
+          "挫折更为重大。",
+          "碳减排要重大得多。"
+        ],
+        "transcriptGloss": "虽然在建造过程中会出现一些局部混乱，但长期的碳减排远远超过 (outweigh) 了这些暂时的挫折。",
+        "why": "Outweigh 表示收益 (碳减排) 比挫折更大、更重要。"
+      }
+    ],
+    "confusableNote": "引用 (Citing) 一项研究仅仅是提及它，而认可 (endorsing) 它则意味着你同意其结论。"
+  },
+  "recap": [
+    "Maintain 坚定地断言某项主张，而 concede 则勉强承认某种相反观点是成立的。",
+    "Questioning 表达怀疑，而 refuting 则用证据证明某项主张是错误的。",
+    "Citing 归因于某个来源，而 endorsing 则表达同意和支持。",
+    "Whereas 对比两个主体，而 thereby 引入逻辑结果。",
+    "Offsetting 平衡或补偿成本，而 outweighing 则意味着某一方面在整体上更大。"
+  ]
+}

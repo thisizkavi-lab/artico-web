@@ -1,0 +1,1085 @@
+{
+  "id": "12",
+  "domainId": "03",
+  "title": "Returns, Support & Promotions",
+  "subtitle": "Refunds vs exchanges, warranties, limited stock offers, and ad campaigns.",
+  "cards": [
+    {
+      "id": "return-refund",
+      "number": 1,
+      "patternTag": "Action vs payment",
+      "termA": {
+        "text": "return",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "issue a refund",
+        "pos": "phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "Customers must return the damaged item to our warehouse.",
+        "question": "Does this sentence mean the customer has already received their money back?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they must send the item back first",
+            "isCorrect": true,
+            "feedback": "Correct. Returning is the physical act of sending the product back. The refund happens after inspection."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the money has been repaid",
+            "isCorrect": false,
+            "feedback": "Careful. Returning the item is the customer's action; issuing a refund is the seller's payment."
+          }
+        ]
+      },
+      "explain": "To return is to send the physical goods back to the seller. To issue a refund is the financial action of paying the money back.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "return",
+              "tone": "a",
+              "arrow": "send physical item back",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the unused merchandise within the thirty-day "
+            },
+            {
+              "text": "return window",
+              "tone": "a",
+              "arrow": "allowed time frame",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "issue a refund",
+              "tone": "b",
+              "arrow": "repay the money",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " once our warehouse inspects the package."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Return",
+            "sub": "Customer sends item back",
+            "tone": "a"
+          },
+          {
+            "label": "2. Inspect",
+            "sub": "Warehouse checks condition",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Approve",
+            "sub": "Return policy met",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Issue Refund",
+            "sub": "Money sent to card",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC exam, do not assume a "
+          },
+          {
+            "text": "return",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " automatically triggers an immediate "
+          },
+          {
+            "text": "full refund",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". Some policies only offer store credit or exchanges."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Can I still "
+            },
+            {
+              "text": "return",
+              "tone": "a"
+            },
+            {
+              "text": " this wrong item for a full refund?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Yes, as long as you have the "
+            },
+            {
+              "text": "proof of purchase",
+              "tone": "b"
+            },
+            {
+              "text": " and the box is unopened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exchange-replace",
+      "number": 2,
+      "patternTag": "Customer vs seller",
+      "termA": {
+        "text": "exchange",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "replace",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The customer wants to exchange the damaged tablet for a different model.",
+        "question": "Who is initiating the trade of goods in this scenario?",
+        "choices": [
+          {
+            "id": "customer",
+            "label": "The customer is swapping the item",
+            "isCorrect": true,
+            "feedback": "Exactly. Customers exchange an item they bought. Sellers replace a defective item with a new one."
+          },
+          {
+            "id": "seller",
+            "label": "The manufacturer is recalling the item",
+            "isCorrect": false,
+            "feedback": "Not quite. Exchange is the customer's request to swap, often choosing a different size or model."
+          }
+        ]
+      },
+      "explain": "Customers exchange a purchase to get a different size, color, or model. Sellers replace a defective or damaged product to fulfill a warranty.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "You can "
+            },
+            {
+              "text": "exchange",
+              "tone": "a",
+              "arrow": "swap for another model",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the shirt if the size is "
+            },
+            {
+              "text": "incorrect",
+              "tone": "a",
+              "arrow": "not correct size",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The manufacturer will "
+            },
+            {
+              "text": "replace",
+              "tone": "b",
+              "arrow": "provide new unit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " any defective parts "
+            },
+            {
+              "text": "under warranty",
+              "tone": "b",
+              "arrow": "covered by terms",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Customer Swap vs. Seller Resolution",
+        "headers": [
+          "Action",
+          "Who does it",
+          "Typical Reason"
+        ],
+        "rows": [
+          {
+            "word": "exchange",
+            "senseA": "Customer",
+            "senseB": "Wrong size, color, or preference"
+          },
+          {
+            "word": "replace",
+            "senseA": "Seller / Manufacturer",
+            "senseB": "Item is damaged, faulty, or missing"
+          },
+          {
+            "word": "compensate",
+            "senseA": "Seller",
+            "senseB": "To make up for extreme inconvenience"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a customer receives the "
+          },
+          {
+            "text": "wrong item",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", the support team will usually "
+          },
+          {
+            "text": "replace",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " it at no extra cost and cover return shipping."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Customer Care Team · Apex Electronics",
+        "subject": "Warranty Claim Update",
+        "parts": [
+          {
+            "text": "If your device is still "
+          },
+          {
+            "text": "under warranty",
+            "tone": "b"
+          },
+          {
+            "text": ", we will "
+          },
+          {
+            "text": "replace",
+            "tone": "b"
+          },
+          {
+            "text": " the hardware. You do not need to "
+          },
+          {
+            "text": "exchange",
+            "tone": "a"
+          },
+          {
+            "text": " it at the retail store."
+          }
+        ]
+      }
+    },
+    {
+      "id": "complaint-inquiry",
+      "number": 3,
+      "patternTag": "Problem vs question",
+      "termA": {
+        "text": "complaint",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "inquiry",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "We received an inquiry regarding the promotional pricing.",
+        "question": "Is the customer expressing anger or dissatisfaction?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are just asking for information",
+            "isCorrect": true,
+            "feedback": "Correct. An inquiry is simply a request for information. A complaint is an expression of dissatisfaction."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are reporting a mistake",
+            "isCorrect": false,
+            "feedback": "Incorrect. Do not confuse inquiries with complaints. An inquiry is neutral and seeks details."
+          }
+        ]
+      },
+      "explain": "A complaint reports a problem, error, or poor service. An inquiry is a neutral request for information, details, or clarification.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The manager had to "
+            },
+            {
+              "text": "escalate",
+              "tone": "a",
+              "arrow": "refer to higher team",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the customer's "
+            },
+            {
+              "text": "complaint",
+              "tone": "a",
+              "arrow": "dissatisfaction report",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " about the duplicate charge."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Our helpdesk responds to every "
+            },
+            {
+              "text": "customer inquiry",
+              "tone": "b",
+              "arrow": "question or request",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " within one business day."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Inquiry (Information)",
+            "sub": "Customer asks about warranty terms",
+            "tone": "b",
+            "marker": "Info",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "Answer",
+            "blockedLabel": "No issue"
+          },
+          {
+            "label": "Complaint (Dissatisfaction)",
+            "sub": "Customer reports damaged goods",
+            "tone": "a",
+            "marker": "Problem",
+            "splitPct": 70,
+            "okSide": "left",
+            "okLabel": "Resolve",
+            "blockedLabel": "Escalate"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When responding to a "
+          },
+          {
+            "text": "complaint",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", companies will "
+          },
+          {
+            "text": "apologize",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for the "
+          },
+          {
+            "text": "inconvenience",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " and sometimes offer a partial refund."
+          }
+        ]
+      }
+    },
+    {
+      "id": "advertise-promote",
+      "number": 4,
+      "patternTag": "Media vs campaign",
+      "termA": {
+        "text": "advertise",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "promote",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "We plan to promote our new software by offering a limited-time discount.",
+        "question": "Does promote mean they are only buying ad space in a newspaper?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it refers to the overall campaign strategy",
+            "isCorrect": true,
+            "feedback": "Spot on. Promoting is the broader effort to encourage sales, which can include discounts, events, and advertising."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is limited to paid print ads",
+            "isCorrect": false,
+            "feedback": "Not quite. Advertising is the specific act of placing paid public notices. Promoting is the wider marketing goal."
+          }
+        ]
+      },
+      "explain": "To advertise is to publish paid announcements (ads) in media. To promote is to publicize a product or offer to boost sales, often using discounts or special events.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "advertise",
+              "tone": "a",
+              "arrow": "place paid ads",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " our services on local billboards and social media."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The marketing team designed a "
+            },
+            {
+              "text": "flyer",
+              "tone": "b",
+              "arrow": "single-page ad sheet",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to "
+            },
+            {
+              "text": "promote",
+              "tone": "b",
+              "arrow": "encourage sales",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " the upcoming product launch."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Market Research",
+            "sub": "Identify target market",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Promote",
+            "sub": "Design special offer campaign",
+            "tone": "b"
+          },
+          {
+            "label": "3. Advertise",
+            "sub": "Buy advertising space",
+            "tone": "a"
+          },
+          {
+            "label": "4. Launch",
+            "sub": "Introduce product to public",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember that "
+          },
+          {
+            "text": "promotional materials",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " like a "
+          },
+          {
+            "text": "brochure",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "poster",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " are used to build brand awareness, not just to announce price cuts."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should we "
+            },
+            {
+              "text": "advertise",
+              "tone": "a"
+            },
+            {
+              "text": " the discount in the local paper?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, that is an excellent way to "
+            },
+            {
+              "text": "promote",
+              "tone": "b"
+            },
+            {
+              "text": " our exclusive membership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limited-exclusive",
+      "number": 5,
+      "patternTag": "Time limit vs access",
+      "termA": {
+        "text": "limited-time offer",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "exclusive",
+        "pos": "adj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "This exclusive discount is available only to our newsletter subscribers.",
+        "question": "Can any random website visitor get this discount?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is restricted to subscribers",
+            "isCorrect": true,
+            "feedback": "Correct. Exclusive means restricted to a specific group. A limited-time offer is restricted by a deadline."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, anyone can use it before Friday",
+            "isCorrect": false,
+            "feedback": "Incorrect. Exclusive limits WHO can access the offer, not just WHEN it expires."
+          }
+        ]
+      },
+      "explain": "A limited-time offer is restricted by an expiration date. Exclusive means the offer is restricted to a selected group of customers.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "This "
+            },
+            {
+              "text": "limited-time offer",
+              "tone": "a",
+              "arrow": "expires on Friday",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is designed to publicize our new service."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Members receive "
+            },
+            {
+              "text": "exclusive",
+              "tone": "b",
+              "arrow": "restricted to members",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " access to "
+            },
+            {
+              "text": "special offers",
+              "tone": "b",
+              "arrow": "promotional deals",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Limited-time Offer",
+            "sub": "Time restriction (e.g., June 1 to June 5)",
+            "tone": "a",
+            "marker": "June 5",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Active",
+            "blockedLabel": "Expired"
+          },
+          {
+            "label": "Exclusive Offer",
+            "sub": "Audience restriction (e.g., VIP members only)",
+            "tone": "b",
+            "marker": "VIP",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "VIPs Only",
+            "blockedLabel": "Public"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look closely at the terms in TOEIC ads. An "
+          },
+          {
+            "text": "exclusive",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " deal might require a coupon code, while a "
+          },
+          {
+            "text": "limited-time offer",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " simply has a strict cutoff date."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Customer Relations · Zenith Retail",
+    "date": "October 24",
+    "subject": "Resolving Your Recent Support Inquiry",
+    "paragraphs": [
+      [
+        {
+          "text": "Thank you for contacting Zenith Retail regarding your recent order. We sincerely "
+        },
+        {
+          "text": "apologize",
+          "entryId": "apologize"
+        },
+        {
+          "text": " for the "
+        },
+        {
+          "text": "inconvenience",
+          "entryId": "inconvenience"
+        },
+        {
+          "text": " caused by the "
+        },
+        {
+          "text": "damaged",
+          "entryId": "damaged"
+        },
+        {
+          "text": " shipment. Our goal is always complete customer "
+        },
+        {
+          "text": "satisfaction",
+          "entryId": "satisfaction"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "To resolve this, we have processed a "
+        },
+        {
+          "text": "replace",
+          "entryId": "replace"
+        },
+        {
+          "text": " order for the "
+        },
+        {
+          "text": "missing item",
+          "entryId": "missingItem"
+        },
+        {
+          "text": " at no extra charge. We will also "
+        },
+        {
+          "text": "issue a refund",
+          "entryId": "issueRefund"
+        },
+        {
+          "text": " for your return shipping costs. Please "
+        },
+        {
+          "text": "retain",
+          "entryId": "retain"
+        },
+        {
+          "text": " the receipt for your records."
+        }
+      ]
+    ],
+    "entries": {
+      "apologize": {
+        "id": "apologize",
+        "term": "apologize",
+        "pos": "v",
+        "meaning": "express regret for trouble or a mistake",
+        "commonUse": "apologize for the delay",
+        "watchFor": "Apologize is the verb; apology is the noun.",
+        "spokenText": "We sincerely apologize for the shipping delay."
+      },
+      "inconvenience": {
+        "id": "inconvenience",
+        "term": "inconvenience",
+        "pos": "n",
+        "meaning": "trouble or difficulty caused to someone",
+        "commonUse": "cause inconvenience",
+        "watchFor": "Often paired with apologize in customer service emails.",
+        "spokenText": "We apologize for any inconvenience this may have caused."
+      },
+      "damaged": {
+        "id": "damaged",
+        "term": "damaged",
+        "pos": "adj",
+        "meaning": "harmed, broken, or defective",
+        "commonUse": "damaged goods",
+        "watchFor": "Damaged items are eligible for replacement under warranty.",
+        "spokenText": "The package arrived in a damaged condition."
+      },
+      "satisfaction": {
+        "id": "satisfaction",
+        "term": "satisfaction",
+        "pos": "n",
+        "meaning": "the state of being pleased with a service or product",
+        "commonUse": "customer satisfaction",
+        "watchFor": "Satisfaction is the noun; satisfied is the adjective.",
+        "spokenText": "Our priority is to ensure total customer satisfaction."
+      },
+      "replace": {
+        "id": "replace",
+        "term": "replace",
+        "pos": "v",
+        "meaning": "provide a new item instead of the original one",
+        "commonUse": "replace a defective product",
+        "watchFor": "Do not confuse with refund, which returns money.",
+        "spokenText": "We will replace the broken part immediately."
+      },
+      "missingItem": {
+        "id": "missingItem",
+        "term": "missing item",
+        "pos": "n",
+        "meaning": "an item that was omitted from a delivery",
+        "commonUse": "report a missing item",
+        "watchFor": "Check if the item was shipped separately before complaining.",
+        "spokenText": "Please contact support if there is a missing item in your parcel."
+      },
+      "issueRefund": {
+        "id": "issue a refund",
+        "term": "issue a refund",
+        "pos": "phrase",
+        "meaning": "authorize or provide a repayment of money",
+        "commonUse": "issue a full refund",
+        "watchFor": "Issue here means to officially provide, not a problem.",
+        "spokenText": "The billing department will issue a refund within three days."
+      },
+      "retain": {
+        "id": "retain",
+        "term": "retain",
+        "pos": "v",
+        "meaning": "keep or hold onto something",
+        "commonUse": "retain original receipt",
+        "watchFor": "Retain means keep, whereas return means send back.",
+        "spokenText": "Please retain your receipt as proof of purchase."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "If you are not fully satisfied with your purchase, you can ",
+        "options": [
+          "return",
+          "issue a refund"
+        ],
+        "correct": "return",
+        "after": " the item to any of our retail locations.",
+        "why": "The customer performs the action of returning the item; the store issues the refund."
+      },
+      {
+        "id": "sl-2",
+        "before": "Because the glass screen was cracked, the manufacturer agreed to ",
+        "options": [
+          "exchange",
+          "replace"
+        ],
+        "correct": "replace",
+        "after": " the entire unit under warranty.",
+        "why": "Sellers replace defective merchandise; customers exchange items for different preferences."
+      },
+      {
+        "id": "sl-3",
+        "before": "The support agent answered the customer's ",
+        "options": [
+          "complaint",
+          "inquiry"
+        ],
+        "correct": "inquiry",
+        "after": " regarding store hours during the holidays.",
+        "why": "A question about store hours is a neutral inquiry, not a complaint about bad service."
+      },
+      {
+        "id": "sl-4",
+        "before": "To build brand awareness, the agency decided to ",
+        "options": [
+          "advertise",
+          "promote"
+        ],
+        "correct": "promote",
+        "after": " the new product line through a series of interactive public events.",
+        "why": "Promote is the broader marketing effort, while advertising refers specifically to paid media space."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What will the customer receive?",
+        "options": [
+          "A replacement product.",
+          "A repayment of their money."
+        ],
+        "correct": "A repayment of their money.",
+        "transcript": [
+          {
+            "text": "We cannot replace this model, so we will "
+          },
+          {
+            "text": "issue a refund",
+            "tone": "b"
+          },
+          {
+            "text": " to your credit card instead."
+          }
+        ],
+        "why": "The speaker explicitly states they cannot replace the item, so they will issue a refund (repay the money)."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Who is allowed to use the discount code?",
+        "options": [
+          "Only registered members.",
+          "Any customer who visits this week."
+        ],
+        "correct": "Only registered members.",
+        "transcript": [
+          {
+            "text": "This promo code is "
+          },
+          {
+            "text": "exclusive",
+            "tone": "b"
+          },
+          {
+            "text": " to our registered loyalty members."
+          }
+        ],
+        "why": "Exclusive means access is restricted to a specific group, in this case, registered members."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-12",
+      "promptBefore": "The customer service representative offered a ",
+      "options": [
+        "complimentary",
+        "complimentary-trap"
+      ],
+      "correct": "complimentary",
+      "promptAfter": " gift card as an apology for the shipping error.",
+      "contrastNote": "Complimentary (with an 'i') means free of charge. Do not confuse it with complementary (with an 'e'), which means matching or completing something else."
+    }
+  },
+  "recap": [
+    {
+      "lead": "return vs issue a refund",
+      "summary": "Returning is the physical act of sending goods back; issuing a refund is the financial payback."
+    },
+    {
+      "lead": "exchange vs replace",
+      "summary": "Customers exchange items to swap sizes or models; sellers replace defective items under warranty."
+    },
+    {
+      "lead": "complaint vs inquiry",
+      "summary": "A complaint reports a problem or error; an inquiry is a neutral request for information."
+    },
+    {
+      "lead": "advertise vs promote",
+      "summary": "To advertise is to buy paid media space; to promote is the broader marketing campaign to boost sales."
+    },
+    {
+      "lead": "limited-time vs exclusive",
+      "summary": "Limited-time offers are restricted by a deadline; exclusive offers are restricted to a specific group."
+    }
+  ]
+}

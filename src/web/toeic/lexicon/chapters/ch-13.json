@@ -1,0 +1,1047 @@
+{
+  "id": "13",
+  "domainId": "04",
+  "title": "Flights & Travel Arrangements",
+  "subtitle": "Itineraries, layovers, boarding gates, baggage limits, and rerouting.",
+  "cards": [
+    {
+      "id": "board-disembark",
+      "number": 1,
+      "patternTag": "Travel direction",
+      "termA": {
+        "text": "board",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "disembark",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "Passengers must present their boarding passes to disembark the aircraft.",
+        "question": "Does this statement describe passengers getting off the plane?",
+        "showRightHalfVisual": true,
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, they are exiting the plane",
+            "isCorrect": true,
+            "feedback": "Correct. Disembark means to exit or get off the aircraft at the destination."
+          },
+          {
+            "id": "no",
+            "label": "No, they are getting on",
+            "isCorrect": false,
+            "feedback": "Incorrect. Boarding is getting on; disembarking is getting off."
+          }
+        ]
+      },
+      "explain": "Use board when passengers enter the aircraft. Use disembark when they exit the aircraft after landing.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Passengers may "
+            },
+            {
+              "text": "board",
+              "tone": "a",
+              "arrow": "enter the aircraft",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the plane once their row is called."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please remain seated until you are cleared to "
+            },
+            {
+              "text": "disembark",
+              "tone": "b",
+              "arrow": "exit the aircraft",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/board-disembark.jpg",
+        "alt": "Traveler walking up boarding stairs onto an aircraft versus walking down off the plane",
+        "labelA": "board (get on)",
+        "labelB": "disembark (get off)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1 photos, look at the direction of movement. If travelers are walking",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "into the cabin",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", they are boarding. If they are walking",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "out onto the tarmac",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", they are disembarking."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Are we ready to "
+            },
+            {
+              "text": "board",
+              "tone": "a"
+            },
+            {
+              "text": " Flight 402 yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, the incoming passengers must "
+            },
+            {
+              "text": "disembark",
+              "tone": "b"
+            },
+            {
+              "text": " first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itinerary-boardingpass",
+      "number": 2,
+      "patternTag": "Document type",
+      "termA": {
+        "text": "itinerary",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "boarding pass",
+        "pos": "n phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The travel agent emailed my complete itinerary for the business trip.",
+        "question": "Can the traveler use this emailed document to pass through security?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they need a boarding pass",
+            "isCorrect": true,
+            "feedback": "Correct. An itinerary is just a schedule. You must check in to get a boarding pass for security."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it serves as the ticket",
+            "isCorrect": false,
+            "feedback": "Incorrect. An itinerary lists the schedule but does not grant access to the aircraft."
+          }
+        ]
+      },
+      "explain": "An itinerary is the planned schedule of your trip. A boarding pass is the actual document required to get on the plane.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Review your "
+            },
+            {
+              "text": "itinerary",
+              "tone": "a",
+              "arrow": "planned travel schedule",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to confirm flight times."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Print your "
+            },
+            {
+              "text": "boarding pass",
+              "tone": "b",
+              "arrow": "flight access document",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at the self-service kiosk."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Itinerary",
+            "sub": "Planned schedule",
+            "tone": "a"
+          },
+          {
+            "label": "2. Reservation",
+            "sub": "Secured space",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Check-in",
+            "sub": "Register at counter",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Boarding Pass",
+            "sub": "Access to plane",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, an",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "itinerary",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "is often sent by a travel agent weeks in advance, while a",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "boarding pass",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is issued only within 24 hours of departure."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Corporate Travel Desk",
+        "subject": "Upcoming Business Trip Details",
+        "parts": [
+          {
+            "text": "Your finalized "
+          },
+          {
+            "text": "itinerary",
+            "tone": "a"
+          },
+          {
+            "text": " is attached. Please present your booking reference at the check-in counter to obtain your "
+          },
+          {
+            "text": "boarding pass",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "direct-nonstop",
+      "number": 3,
+      "patternTag": "Flight routing",
+      "termA": {
+        "text": "direct flight",
+        "pos": "n phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "nonstop flight",
+        "pos": "n phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "We booked a direct flight to Tokyo, which stops briefly in Anchorage.",
+        "question": "Will passengers have to change planes in Anchorage?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they stay on the same plane",
+            "isCorrect": true,
+            "feedback": "Correct. A direct flight keeps the same flight number and plane, even if it makes a brief stop."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they must switch aircraft",
+            "isCorrect": false,
+            "feedback": "Incorrect. Switching planes is a connecting flight. A direct flight does not require changing planes."
+          }
+        ]
+      },
+      "explain": "A direct flight has one flight number and keeps you on the same plane, but it may stop. A nonstop flight has zero stops.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Our "
+            },
+            {
+              "text": "direct flight",
+              "tone": "a",
+              "arrow": "stops but no plane change",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to Tokyo stops briefly in Anchorage."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Booking a "
+            },
+            {
+              "text": "nonstop flight",
+              "tone": "b",
+              "arrow": "zero intermediate landings",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " saves us three hours of travel time."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Direct Flight",
+            "sub": "Same plane, may land once",
+            "tone": "a",
+            "marker": "Stopover",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Leg 1",
+            "blockedLabel": "Leg 2"
+          },
+          {
+            "label": "Nonstop Flight",
+            "sub": "No intermediate landings",
+            "tone": "b",
+            "marker": "No Stops",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Continuous",
+            "blockedLabel": "End"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not assume",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "direct",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "means without stops. On TOEIC listening parts, a speaker might complain about a stopover on a",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "direct flight",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "layover-connection",
+      "number": 4,
+      "patternTag": "Transit type",
+      "termA": {
+        "text": "layover",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "connecting flight",
+        "pos": "n phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "We have a three-hour layover in Chicago before our connecting flight.",
+        "question": "What does the three-hour period represent?",
+        "choices": [
+          {
+            "id": "wait",
+            "label": "The waiting time at the airport",
+            "isCorrect": true,
+            "feedback": "Spot on. The layover is the physical wait time spent inside the intermediate airport."
+          },
+          {
+            "id": "flight",
+            "label": "The duration of the second flight",
+            "isCorrect": false,
+            "feedback": "Incorrect. The connecting flight is the actual journey in the air; the layover is the wait between flights."
+          }
+        ]
+      },
+      "explain": "A layover is the waiting time spent at an intermediate airport. A connecting flight is the next plane you board to reach your final destination.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our "
+            },
+            {
+              "text": "layover",
+              "tone": "a",
+              "arrow": "waiting time at airport",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in Chicago is three hours long."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We must hurry to catch our "
+            },
+            {
+              "text": "connecting flight",
+              "tone": "b",
+              "arrow": "next flight leg",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at Gate B12."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Transit Terminology Comparison",
+        "headers": [
+          "Term",
+          "What it measures",
+          "Example scenario"
+        ],
+        "rows": [
+          {
+            "word": "layover",
+            "senseA": "Time spent waiting on the ground",
+            "senseB": "A 2-hour wait in Denver"
+          },
+          {
+            "word": "connecting flight",
+            "senseA": "The second aircraft journey",
+            "senseB": "Flight UA402 from Denver to Seattle"
+          },
+          {
+            "word": "stopover",
+            "senseA": "A longer break (often overnight)",
+            "senseB": "A 24-hour stay in London before flying home"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a flight is delayed, travelers risk missing their",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "connecting flight",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "because their",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "layover",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " time was cut short."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Is our "
+            },
+            {
+              "text": "layover",
+              "tone": "a"
+            },
+            {
+              "text": " long enough to leave the airport?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, it is only forty minutes before our "
+            },
+            {
+              "text": "connecting flight",
+              "tone": "b"
+            },
+            {
+              "text": " boards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allowance-excess",
+      "number": 5,
+      "patternTag": "Baggage limits",
+      "termA": {
+        "text": "baggage allowance",
+        "pos": "n phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "excess baggage",
+        "pos": "n phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "Your ticket includes a complimentary baggage allowance of 23 kilograms.",
+        "question": "Will a passenger with a 20-kilogram bag pay an extra fee?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is within the limit",
+            "isCorrect": true,
+            "feedback": "Correct. The baggage allowance is the permitted weight. Since 20 kg is under 23 kg, there is no extra fee."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, all bags require a fee",
+            "isCorrect": false,
+            "feedback": "Incorrect. The allowance is free of extra charges. Fees only apply to excess baggage."
+          }
+        ]
+      },
+      "explain": "Baggage allowance is the amount of luggage you are permitted to bring for free. Excess baggage is any weight or bag that exceeds this limit and requires a fee.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The standard "
+            },
+            {
+              "text": "baggage allowance",
+              "tone": "a",
+              "arrow": "permitted weight limit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is one checked bag."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Passengers must pay a fee for "
+            },
+            {
+              "text": "excess baggage",
+              "tone": "b",
+              "arrow": "luggage over the limit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at the counter."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Baggage Allowance",
+            "sub": "Up to 23 kg (Included in fare)",
+            "tone": "a",
+            "marker": "23 kg",
+            "splitPct": 70,
+            "okSide": "left",
+            "okLabel": "Free",
+            "blockedLabel": "Limit"
+          },
+          {
+            "label": "Excess Baggage",
+            "sub": "Over 23 kg (Subject to fees)",
+            "tone": "b",
+            "marker": "23 kg",
+            "splitPct": 70,
+            "okSide": "right",
+            "okLabel": "Extra Fee",
+            "blockedLabel": "Allowed"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look out for the word",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "excess",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "on invoice or receipt questions. If a traveler pays an extra charge, it is because they exceeded their",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "allowance",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Travel Operations Desk",
+    "date": "October 14",
+    "subject": "Urgent: Rerouting and Travel Arrangements for Tokyo Summit",
+    "paragraphs": [
+      [
+        {
+          "text": "Due to weather delays, we have revised the "
+        },
+        {
+          "text": "itinerary",
+          "entryId": "itinerary"
+        },
+        {
+          "text": " for your upcoming "
+        },
+        {
+          "text": "business trip",
+          "entryId": "businessTrip"
+        },
+        {
+          "text": ". All "
+        },
+        {
+          "text": "travel arrangements",
+          "entryId": "travelArrangements"
+        },
+        {
+          "text": " have been updated, and your new "
+        },
+        {
+          "text": "reservation",
+          "entryId": "reservation"
+        },
+        {
+          "text": " is now confirmed."
+        }
+      ],
+      [
+        {
+          "text": "Please use the "
+        },
+        {
+          "text": "booking reference",
+          "entryId": "bookingReference"
+        },
+        {
+          "text": " provided below to "
+        },
+        {
+          "text": "confirm",
+          "entryId": "confirm"
+        },
+        {
+          "text": " your seat. Note that the airline has waived the "
+        },
+        {
+          "text": "change fee",
+          "entryId": "changeFee"
+        },
+        {
+          "text": " for this "
+        },
+        {
+          "text": "round trip",
+          "entryId": "roundTrip"
+        },
+        {
+          "text": " ticket."
+        }
+      ]
+    ],
+    "entries": {
+      "itinerary": {
+        "id": "itinerary",
+        "term": "itinerary",
+        "pos": "n",
+        "meaning": "planned route and travel schedule",
+        "commonUse": "send/revise an itinerary",
+        "watchFor": "An itinerary describes the plan; a boarding pass identifies a checked-in flight.",
+        "spokenText": "We have revised the itinerary for your upcoming trip."
+      },
+      "businessTrip": {
+        "id": "businessTrip",
+        "term": "business trip",
+        "pos": "n phrase",
+        "meaning": "journey for work",
+        "commonUse": "go on a business trip",
+        "watchFor": "Trip purpose is professional, distinct from personal holidays.",
+        "spokenText": "The team is preparing for their business trip to Tokyo."
+      },
+      "travelArrangements": {
+        "id": "travelArrangements",
+        "term": "travel arrangements",
+        "pos": "n phrase",
+        "meaning": "plans and bookings for a journey",
+        "commonUse": "make travel arrangements",
+        "watchFor": "Includes flights, hotels, and transport bookings.",
+        "spokenText": "All travel arrangements have been updated."
+      },
+      "reservation": {
+        "id": "reservation",
+        "term": "reservation",
+        "pos": "n",
+        "meaning": "arrangement securing specified space or service",
+        "commonUse": "make/confirm a reservation",
+        "watchFor": "A reservation secures the space but may still require check-in.",
+        "spokenText": "Your new reservation is now confirmed."
+      },
+      "bookingReference": {
+        "id": "bookingReference",
+        "term": "booking reference",
+        "pos": "n phrase",
+        "meaning": "code identifying a booking",
+        "commonUse": "enter/provide a booking reference",
+        "watchFor": "This alphanumeric code is used to retrieve your ticket details.",
+        "spokenText": "Please use the booking reference provided below."
+      },
+      "confirm": {
+        "id": "confirm",
+        "term": "confirm",
+        "pos": "v",
+        "meaning": "verify or make a booking definite",
+        "commonUse": "confirm the arrival time",
+        "watchFor": "Verify details before arriving at the terminal.",
+        "spokenText": "Please confirm your seat selection online."
+      },
+      "changeFee": {
+        "id": "changeFee",
+        "term": "change fee",
+        "pos": "n phrase",
+        "meaning": "amount charged for modifying a booking",
+        "commonUse": "waive a change fee",
+        "watchFor": "A waiver means you do not pay the modification charge.",
+        "spokenText": "The airline has waived the change fee."
+      },
+      "roundTrip": {
+        "id": "roundTrip",
+        "term": "round trip",
+        "pos": "n phrase",
+        "meaning": "travel to a place and back",
+        "commonUse": "book a round trip",
+        "watchFor": "Covers both outbound and return journeys.",
+        "spokenText": "This round trip ticket covers both flights."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The flight attendant announced that we would ",
+        "options": [
+          "board",
+          "disembark"
+        ],
+        "correct": "disembark",
+        "after": " the aircraft as soon as we reached the gate.",
+        "why": "Reaching the gate at the destination means passengers will exit (disembark) the plane."
+      },
+      {
+        "id": "sl-2",
+        "before": "Please show your ",
+        "options": [
+          "itinerary",
+          "boarding pass"
+        ],
+        "correct": "boarding pass",
+        "after": " to the security officer at the gate.",
+        "why": "A boarding pass is the official document required for gate access, not an itinerary."
+      },
+      {
+        "id": "sl-3",
+        "before": "Since we wanted to fly straight to London without any stops, we booked a ",
+        "options": [
+          "direct flight",
+          "nonstop flight"
+        ],
+        "correct": "nonstop flight",
+        "after": " instead.",
+        "why": "A nonstop flight has zero intermediate landings, whereas a direct flight might stop."
+      },
+      {
+        "id": "sl-4",
+        "before": "Because my suitcase exceeded the standard weight limit, I had to pay an ",
+        "options": [
+          "baggage allowance",
+          "excess baggage"
+        ],
+        "correct": "excess baggage",
+        "after": " charge.",
+        "why": "Exceeding the limit results in an excess baggage fee, not an allowance."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the traveler's flight?",
+        "options": [
+          "It will stop briefly in Denver but keep the same plane.",
+          "It will require switching to a different aircraft."
+        ],
+        "correct": "It will stop briefly in Denver but keep the same plane.",
+        "transcript": [
+          {
+            "text": "We are booked on a "
+          },
+          {
+            "text": "direct flight",
+            "tone": "a"
+          },
+          {
+            "text": " to Seattle, which includes a brief stop in Denver."
+          }
+        ],
+        "why": "A direct flight keeps the same aircraft and flight number despite making a stop."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "US",
+        "question": "What is the traveler concerned about?",
+        "options": [
+          "The length of the wait between flights.",
+          "The total cost of the ticket."
+        ],
+        "correct": "The length of the wait between flights.",
+        "transcript": [
+          {
+            "text": "I am worried that our "
+          },
+          {
+            "text": "layover",
+            "tone": "b"
+          },
+          {
+            "text": " in Chicago is too short to catch the connection."
+          }
+        ],
+        "why": "A layover refers to the waiting time between flights at an intermediate airport."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The travel coordinator will help you make your ",
+      "options": [
+        "travel arrangements",
+        "travel companions"
+      ],
+      "correct": "travel arrangements",
+      "promptAfter": " for the conference next month.",
+      "contrastNote": "Travel arrangements refers to bookings and plans. Travel companions refers to the people traveling with you."
+    }
+  },
+  "recap": [
+    {
+      "lead": "board vs disembark",
+      "summary": "Board means entering the aircraft; disembark means exiting it after landing."
+    },
+    {
+      "lead": "itinerary vs boarding pass",
+      "summary": "An itinerary is your planned schedule; a boarding pass is the document that allows you onto the plane."
+    },
+    {
+      "lead": "direct vs nonstop",
+      "summary": "Direct flights keep the same plane but may stop; nonstop flights make zero stops."
+    },
+    {
+      "lead": "layover vs connecting flight",
+      "summary": "A layover is the wait time on the ground; a connecting flight is the next leg of your journey."
+    },
+    {
+      "lead": "baggage allowance vs excess baggage",
+      "summary": "Baggage allowance is the free weight limit; excess baggage is the weight over the limit that incurs fees."
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "id": "02",
+  "domainId": "01",
+  "title": "Deadlines, Caps & Conditions",
+  "subtitle": "Eligibility rules, caps, mandatory vs optional terms, and precision modifiers.",
+  "cards": [
+    {
+      "id": "mandatory-optional",
+      "number": 1,
+      "patternTag": "Rule type",
+      "termA": {
+        "text": "mandatory",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "optional",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "Attendance at the safety briefing is mandatory for all warehouse staff.",
+        "question": "Can a warehouse worker choose to skip this briefing?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they must attend",
+            "isCorrect": true,
+            "feedback": "Correct. Mandatory means required by rule, so attendance is not a choice."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is voluntary",
+            "isCorrect": false,
+            "feedback": "Incorrect. Voluntary or choice-based events are optional, not mandatory."
+          }
+        ]
+      },
+      "explain": "Mandatory means strictly required by policy or law. Optional means it is a matter of choice.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Completing the safety briefing is",
+              "tone": "a"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "mandatory",
+              "tone": "a",
+              "arrow": "strictly required",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for all warehouse staff."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The feedback survey is",
+              "tone": "b"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "optional",
+              "tone": "b",
+              "arrow": "voluntary choice",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", so you may skip it if you wish."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Policy Requirements Comparison",
+        "headers": [
+          "Term",
+          "Requirement Level",
+          "Consequence of Skipping"
+        ],
+        "rows": [
+          {
+            "word": "mandatory",
+            "senseA": "Compulsory / Required",
+            "senseB": "Policy violation or penalty"
+          },
+          {
+            "word": "recommended",
+            "senseA": "Suggested / Advisable",
+            "senseB": "No penalty, but encouraged"
+          },
+          {
+            "word": "optional",
+            "senseA": "Voluntary / Choice",
+            "senseB": "No consequence at all"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, look for words like "
+          },
+          {
+            "text": "required or mandatory",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to identify rules that cannot be skipped, whereas "
+          },
+          {
+            "text": "optional or voluntary",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " items are purely up to the individual."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Is the team dinner tonight "
+            },
+            {
+              "text": "mandatory",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "No, it is completely "
+            },
+            {
+              "text": "optional",
+              "tone": "b"
+            },
+            {
+              "text": ", though attendance is highly recommended."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjectto-exempt",
+      "number": 2,
+      "patternTag": "Condition status",
+      "termA": {
+        "text": "subject to",
+        "pos": "phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "exempt from",
+        "pos": "phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "All international shipments are subject to customs inspection.",
+        "question": "Does this mean every package might be inspected?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, they must follow this rule",
+            "isCorrect": true,
+            "feedback": "Correct. Subject to means dependent on or bound by a condition or rule."
+          },
+          {
+            "id": "no",
+            "label": "No, they are free from inspections",
+            "isCorrect": false,
+            "feedback": "Incorrect. If they were free from it, they would be exempt from inspections."
+          }
+        ]
+      },
+      "explain": "Subject to means dependent on a condition, rule, or approval. Exempt from means free from an obligation or fee.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Room rates are "
+            },
+            {
+              "text": "subject to",
+              "tone": "a",
+              "arrow": "dependent on",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " change "
+            },
+            {
+              "text": "without notice",
+              "tone": "a",
+              "arrow": "possible variation",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Local charities are "
+            },
+            {
+              "text": "exempt from",
+              "tone": "b",
+              "arrow": "excused from paying",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the standard commercial property tax."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Standard Rule",
+            "sub": "Applies to all users",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Subject To",
+            "sub": "Must follow conditions",
+            "tone": "a"
+          },
+          {
+            "label": "3. Special Status",
+            "sub": "Meets waiver criteria",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Exempt From",
+            "sub": "Excused from the rule",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a service is "
+          },
+          {
+            "text": "subject to availability",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", you are not guaranteed to get it. If you are "
+          },
+          {
+            "text": "exempt from fees",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", you do not have to pay them."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Billing Department · City Transit",
+        "subject": "Annual Permit Renewals",
+        "parts": [
+          {
+            "text": "All standard permits are "
+          },
+          {
+            "text": "subject to",
+            "tone": "a"
+          },
+          {
+            "text": " a processing fee, though senior citizens remain "
+          },
+          {
+            "text": "exempt from",
+            "tone": "b"
+          },
+          {
+            "text": " this charge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "exceed-under",
+      "number": 3,
+      "patternTag": "Limit modifier",
+      "termA": {
+        "text": "exceed",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "just under",
+        "pos": "phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The total weight of your luggage must not exceed twenty kilograms.",
+        "question": "Is a bag weighing nineteen kilograms allowed?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it is under the limit",
+            "isCorrect": true,
+            "feedback": "Correct. Nineteen kilograms is just under the limit, so it does not exceed it."
+          },
+          {
+            "id": "no",
+            "label": "No, it is too heavy",
+            "isCorrect": false,
+            "feedback": "Incorrect. Nineteen is less than twenty, meaning it complies with the rule."
+          }
+        ]
+      },
+      "explain": "To exceed is to go over a specific limit. Just under means slightly less than that limit.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Please ensure your expenses do not "
+            },
+            {
+              "text": "exceed",
+              "tone": "a",
+              "arrow": "go beyond",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the daily budget."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The final project cost was "
+            },
+            {
+              "text": "just under",
+              "tone": "b",
+              "arrow": "slightly less than",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " fifty thousand dollars."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Limit: 20kg",
+            "sub": "Do not exceed",
+            "tone": "a",
+            "marker": "20kg",
+            "splitPct": 70,
+            "okSide": "left",
+            "okLabel": "Allowed",
+            "blockedLabel": "Exceeded"
+          },
+          {
+            "label": "Actual: 19.5kg",
+            "sub": "Just under limit",
+            "tone": "b",
+            "marker": "19.5kg",
+            "splitPct": 65,
+            "okSide": "left",
+            "okLabel": "OK",
+            "blockedLabel": "Limit"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC charts, look closely at whether a value is "
+          },
+          {
+            "text": "just under",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " or has "
+          },
+          {
+            "text": "exceeded",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " the target. Even a tiny amount over the limit means it exceeds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "solely-exclusively",
+      "number": 4,
+      "patternTag": "Precision modifier",
+      "termA": {
+        "text": "solely",
+        "pos": "adv",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "exclusively",
+        "pos": "adv",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "The executive lounge is reserved exclusively for gold members.",
+        "question": "Can a regular member enter this lounge?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is restricted to gold members",
+            "isCorrect": true,
+            "feedback": "Correct. Exclusively means only for that specific group, excluding all others."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, anyone can enter",
+            "isCorrect": false,
+            "feedback": "Incorrect. Exclusively means other groups are strictly barred from entry."
+          }
+        ]
+      },
+      "explain": "Solely means only or single-handedly. Exclusively means restricted to a specific group, purpose, or area.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The manager is "
+            },
+            {
+              "text": "solely",
+              "tone": "a",
+              "arrow": "only / entirely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " responsible for approving travel requests."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "These parking spaces are "
+            },
+            {
+              "text": "exclusively",
+              "tone": "b",
+              "arrow": "restricted group only",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " reserved for electric vehicles."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Restriction Modifiers",
+        "headers": [
+          "Modifier",
+          "Focus",
+          "Workplace Context"
+        ],
+        "rows": [
+          {
+            "word": "solely",
+            "senseA": "Single responsibility / cause",
+            "senseB": "Solely responsible for hiring"
+          },
+          {
+            "word": "exclusively",
+            "senseA": "Restricted group access",
+            "senseB": "Exclusively for premium clients"
+          },
+          {
+            "word": "partially",
+            "senseA": "Incomplete / Shared",
+            "senseB": "Partially funded by grants"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Both words signal "
+          },
+          {
+            "text": "strict limits",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ". If a task is "
+          },
+          {
+            "text": "solely",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " yours, no one else shares it. If a room is "
+          },
+          {
+            "text": "exclusively",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for staff, clients cannot enter."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is this training room open to the public?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, it is used "
+            },
+            {
+              "text": "exclusively",
+              "tone": "b"
+            },
+            {
+              "text": " for internal employee workshops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "provided-unless",
+      "number": 5,
+      "patternTag": "Condition gate",
+      "termA": {
+        "text": "provided that",
+        "pos": "phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "unless",
+        "pos": "conj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "You will receive a full refund provided that you cancel forty-eight hours in advance.",
+        "question": "Can you get a refund if you cancel only twelve hours in advance?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, you missed the condition",
+            "isCorrect": true,
+            "feedback": "Correct. Provided that introduces a mandatory condition. Twelve hours is too late."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, any cancellation is fine",
+            "isCorrect": false,
+            "feedback": "Incorrect. The refund is dependent on meeting the forty-eight hour condition."
+          }
+        ]
+      },
+      "explain": "Provided that means on the condition that something happens. Unless introduces the single exception that changes the outcome.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Your application will be approved "
+            },
+            {
+              "text": "provided that",
+              "tone": "a",
+              "arrow": "on condition that",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " you "
+            },
+            {
+              "text": "meet the requirements",
+              "tone": "a",
+              "arrow": "satisfy rules",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The seminar will proceed as planned "
+            },
+            {
+              "text": "unless",
+              "tone": "b",
+              "arrow": "except if",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " weather conditions worsen."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "provided that",
+            "sub": "Action happens ONLY if condition is met",
+            "tone": "a",
+            "marker": "Condition Met",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Approved",
+            "blockedLabel": "Blocked"
+          },
+          {
+            "label": "unless",
+            "sub": "Action happens EXCEPT if exception occurs",
+            "tone": "b",
+            "marker": "Exception",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Proceeds",
+            "blockedLabel": "Canceled"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Treat "
+          },
+          {
+            "text": "provided that",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " as a green light that requires a condition, and "
+          },
+          {
+            "text": "unless",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " as a red light warning that stops the normal plan."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Human Resources · Global Tech",
+    "date": "October 10",
+    "subject": "Tuition Reimbursement Policy Updates",
+    "paragraphs": [
+      [
+        {
+          "text": "Please review the updated guidelines for our tuition assistance program. To "
+        },
+        {
+          "text": "qualify for",
+          "entryId": "qualifyFor"
+        },
+        {
+          "text": " funding, employees must first "
+        },
+        {
+          "text": "meet the requirements",
+          "entryId": "meetRequirements"
+        },
+        {
+          "text": " outlined in Section 3. Submitting your official transcripts is "
+        },
+        {
+          "text": "mandatory",
+          "entryId": "mandatory"
+        },
+        {
+          "text": ", whereas submitting a personal statement is entirely "
+        },
+        {
+          "text": "optional",
+          "entryId": "optional"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "All reimbursement approvals are "
+        },
+        {
+          "text": "subject to",
+          "entryId": "subjectTo"
+        },
+        {
+          "text": " budget "
+        },
+        {
+          "text": "availability",
+          "entryId": "availability"
+        },
+        {
+          "text": ", and funds are distributed on a "
+        },
+        {
+          "text": "first-come, first-served basis",
+          "entryId": "firstCome"
+        },
+        {
+          "text": ". Please note that individual payouts cannot "
+        },
+        {
+          "text": "exceed",
+          "entryId": "exceed"
+        },
+        {
+          "text": " five thousand dollars per calendar year."
+        }
+      ]
+    ],
+    "entries": {
+      "qualifyFor": {
+        "id": "qualifyFor",
+        "term": "qualify for",
+        "pos": "v phrase",
+        "meaning": "meet requirements for a benefit or opportunity",
+        "commonUse": "qualify for reimbursement",
+        "watchFor": "Meeting the rules is necessary but does not guarantee instant payout.",
+        "spokenText": "Employees must work here for six months to qualify for tuition aid."
+      },
+      "meetRequirements": {
+        "id": "meetRequirements",
+        "term": "meet the requirements",
+        "pos": "phrase",
+        "meaning": "satisfy necessary conditions",
+        "commonUse": "meet the requirements of the policy",
+        "watchFor": "Failing even one mandatory requirement disqualifies the applicant.",
+        "spokenText": "Please ensure you meet the requirements before submitting the form."
+      },
+      "mandatory": {
+        "id": "mandatory",
+        "term": "mandatory",
+        "pos": "adj",
+        "meaning": "required and not optional",
+        "commonUse": "mandatory training session",
+        "watchFor": "This is a strict rule, not a recommendation.",
+        "spokenText": "Completing the compliance course is mandatory."
+      },
+      "optional": {
+        "id": "optional",
+        "term": "optional",
+        "pos": "adj",
+        "meaning": "not required; a matter of choice",
+        "commonUse": "optional survey",
+        "watchFor": "You will not be penalized if you choose to skip this.",
+        "spokenText": "The feedback form is optional but appreciated."
+      },
+      "subjectTo": {
+        "id": "subjectTo",
+        "term": "subject to",
+        "pos": "phrase",
+        "meaning": "dependent on a stated condition, rule or approval",
+        "commonUse": "subject to approval",
+        "watchFor": "An application is not finalized until the condition is met.",
+        "spokenText": "All travel plans are subject to manager approval."
+      },
+      "availability": {
+        "id": "availability",
+        "term": "availability",
+        "pos": "n",
+        "meaning": "whether something can be supplied, accessed or booked",
+        "commonUse": "subject to availability",
+        "watchFor": "Even if you qualify, resources might run out.",
+        "spokenText": "Room availability is limited during the peak season."
+      },
+      "firstCome": {
+        "id": "firstCome",
+        "term": "on a first-come, first-served basis",
+        "pos": "phrase",
+        "meaning": "processed in order of arrival",
+        "commonUse": "allocated on a first-come basis",
+        "watchFor": "Late applicants will miss out once the budget is exhausted.",
+        "spokenText": "Tickets are distributed on a first-come, first-served basis."
+      },
+      "exceed": {
+        "id": "exceed",
+        "term": "exceed",
+        "pos": "v",
+        "meaning": "be greater than a stated amount or limit",
+        "commonUse": "exceed the budget limit",
+        "watchFor": "Going even slightly over the limit is not allowed.",
+        "spokenText": "The total cost must not exceed the approved estimate."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "Because the training is ",
+        "options": [
+          "mandatory",
+          "optional"
+        ],
+        "correct": "mandatory",
+        "after": ", all employees must sign the attendance sheet.",
+        "why": "Since everyone must sign, the training is required (mandatory), not optional."
+      },
+      {
+        "id": "sl-2",
+        "before": "The promotional discounts are ",
+        "options": [
+          "subject to",
+          "exempt from"
+        ],
+        "correct": "subject to",
+        "after": " change depending on stock levels.",
+        "why": "Discounts depend on stock levels, meaning they are subject to change."
+      },
+      {
+        "id": "sl-3",
+        "before": "To keep shipping costs low, the package weight must not ",
+        "options": [
+          "exceed",
+          "undergo"
+        ],
+        "correct": "exceed",
+        "after": " ten kilograms.",
+        "why": "Exceed is the correct verb meaning to go over a limit."
+      },
+      {
+        "id": "sl-4",
+        "before": "The executive boardroom is reserved ",
+        "options": [
+          "exclusively",
+          "partially"
+        ],
+        "correct": "exclusively",
+        "after": " for client presentations today.",
+        "why": "Exclusively indicates that the room is restricted solely for client use."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "Are all employees required to attend the workshop?",
+        "options": [
+          "No, attendance is voluntary.",
+          "Yes, attendance is compulsory."
+        ],
+        "correct": "No, attendance is voluntary.",
+        "transcript": [
+          {
+            "text": "Please note that tomorrow's professional development workshop is "
+          },
+          {
+            "text": "optional",
+            "tone": "b"
+          },
+          {
+            "text": " for junior staff."
+          }
+        ],
+        "why": "The word optional indicates that attendance is voluntary rather than mandatory."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "US",
+        "question": "What is the status of the project budget?",
+        "options": [
+          "It is slightly under fifty thousand dollars.",
+          "It has gone over fifty thousand dollars."
+        ],
+        "correct": "It has gone over fifty thousand dollars.",
+        "transcript": [
+          {
+            "text": "The final renovation expenses will "
+          },
+          {
+            "text": "exceed",
+            "tone": "a"
+          },
+          {
+            "text": " fifty thousand dollars."
+          }
+        ],
+        "why": "Exceed means the expenses will go over the fifty thousand dollar limit."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The job posting lists a master's degree as a ",
+      "options": [
+        "preferred",
+        "deferred"
+      ],
+      "correct": "preferred",
+      "promptAfter": " qualification, though candidates with equivalent experience will be considered.",
+      "contrastNote": "Preferred means favored or desired but not strictly mandatory. Deferred means postponed or put off to a later date."
+    }
+  },
+  "recap": [
+    {
+      "lead": "mandatory vs optional",
+      "summary": "Mandatory means strictly required by policy; optional means it is a matter of choice."
+    },
+    {
+      "lead": "subject to vs exempt from",
+      "summary": "Subject to indicates dependency on conditions; exempt from means excused from rules or fees."
+    },
+    {
+      "lead": "exceed vs just under",
+      "summary": "Exceed means to go beyond a limit; just under means slightly below that limit."
+    },
+    {
+      "lead": "solely vs exclusively",
+      "summary": "Solely highlights single responsibility; exclusively highlights restricted group access."
+    },
+    {
+      "lead": "provided that vs unless",
+      "summary": "Provided that introduces a necessary condition; unless introduces an exception that changes the plan."
+    }
+  ]
+}

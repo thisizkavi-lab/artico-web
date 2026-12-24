@@ -1,0 +1,1080 @@
+{
+  "id": "01",
+  "domainId": "01",
+  "track": "shared",
+  "title": "Sound, Spelling & Dictation",
+  "subtitle": "Dictation markers, vowel pairs, homophones, and polarity cues that flip Listening answers.",
+  "cards": [
+    {
+      "id": "oh-zero-vs-double-triple",
+      "number": 1,
+      "patternTag": "Code dictation",
+      "termA": {
+        "text": "oh / zero",
+        "pos": "dictation",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "double / triple",
+        "pos": "dictation",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "My reference number is double seven oh four.",
+        "question": "What is the correct reference number?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "7704",
+            "isCorrect": true,
+            "feedback": "Double seven means 77, and oh means 0, resulting in 7704."
+          },
+          {
+            "id": "opt-b",
+            "label": "2704",
+            "isCorrect": false,
+            "feedback": "Double means the digit is repeated, not multiplied or replaced by 2."
+          }
+        ]
+      },
+      "explain": "Spoken codes use 'oh' for the digit 0 and 'double' or 'triple' to indicate repeated digits in phone numbers, postcodes, or IDs.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The code is "
+            },
+            {
+              "text": "double five oh",
+              "tone": "a",
+              "arrow": "550",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " eight."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "My reference is "
+            },
+            {
+              "text": "triple zero",
+              "tone": "b",
+              "arrow": "000",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " nine."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Spoken Digit Conventions",
+        "headers": [
+          "Spoken Form",
+          "Meaning",
+          "Example Code"
+        ],
+        "rows": [
+          {
+            "word": "oh",
+            "senseA": "Digit 0 in phone numbers, postcodes, or IDs",
+            "senseB": "07704 becomes 0-7-7-0-4"
+          },
+          {
+            "word": "double / triple",
+            "senseA": "Repeated characters or digits",
+            "senseB": "double seven becomes 7-7"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Listen closely for "
+          },
+          {
+            "text": "oh",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " representing zero and "
+          },
+          {
+            "text": "double",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " representing repeated digits."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Could you confirm your postcode, please?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It's "
+            },
+            {
+              "text": "double B",
+              "tone": "a",
+              "arrow": "BB",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " nine, "
+            },
+            {
+              "text": "oh eight",
+              "tone": "b",
+              "arrow": "08",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " Z."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live-vs-leave",
+      "number": 2,
+      "patternTag": "Vowel contrast",
+      "termA": {
+        "text": "live",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "leave",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "Most international students live on campus.",
+        "question": "Which word is spoken in the sentence?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "live",
+            "isCorrect": true,
+            "feedback": "The short vowel sound /ɪ/ indicates the verb live."
+          },
+          {
+            "id": "opt-b",
+            "label": "leave",
+            "isCorrect": false,
+            "feedback": "Leave features a long vowel sound /iː/, which is not heard here."
+          }
+        ]
+      },
+      "explain": "Short /ɪ/ vs long /iː/ vowel sounds can lead to spelling errors in gap-fill tasks if you confuse pairs like live/leave, ship/sheep, or sheet/seat.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Many students "
+            },
+            {
+              "text": "live on campus",
+              "tone": "a",
+              "arrow": "reside there",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " during their first year."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "leave your keys",
+              "tone": "b",
+              "arrow": "depart and leave behind",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at the reception desk."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Short vs Long Vowel Pairs",
+        "headers": [
+          "Short Vowel /ɪ/",
+          "Long Vowel /iː/",
+          "IELTS Context"
+        ],
+        "rows": [
+          {
+            "word": "live vs leave",
+            "senseA": "live /lɪv/ (reside)",
+            "senseB": "leave /liːv/ (depart)"
+          },
+          {
+            "word": "ship vs sheep",
+            "senseA": "ship /ʃɪp/ (vessel)",
+            "senseB": "sheep /ʃiːp/ (animal)"
+          },
+          {
+            "word": "sheet vs seat",
+            "senseA": "sheet /ʃɪt/ (paper/bedding)",
+            "senseB": "seat /siːt/ (chair)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish short vowels like "
+          },
+          {
+            "text": "live",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " from long vowels like "
+          },
+          {
+            "text": "leave",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to avoid spelling errors."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Campus Housing Office",
+        "subject": "End of Term Departure",
+        "parts": [
+          {
+            "text": "Students must "
+          },
+          {
+            "text": "leave their rooms",
+            "tone": "b",
+            "arrow": "vacate",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " by noon. Those who "
+          },
+          {
+            "text": "live in Block B",
+            "tone": "a",
+            "arrow": "reside in Block B",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " have an extra day."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fare-vs-fair",
+      "number": 3,
+      "patternTag": "Homophone trap",
+      "termA": {
+        "text": "fare",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "fair",
+        "pos": "n / adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The bus fare has gone up again.",
+        "question": "Which spelling is correct for this context?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "fare",
+            "isCorrect": true,
+            "feedback": "Fare refers to the price of travel on public transport."
+          },
+          {
+            "id": "opt-b",
+            "label": "fair",
+            "isCorrect": false,
+            "feedback": "Fair refers to an exhibition, carnival, or being just."
+          }
+        ]
+      },
+      "explain": "Identical pronunciations must be distinguished by grammatical function and context, such as bus fare versus a careers fair.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The bus "
+            },
+            {
+              "text": "fare has increased",
+              "tone": "a",
+              "arrow": "ticket price",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to three pounds."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "We are organizing a "
+            },
+            {
+              "text": "careers fair",
+              "tone": "b",
+              "arrow": "exhibition",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " next month."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Common Homophones",
+        "headers": [
+          "Pronunciation",
+          "Spelling A",
+          "Spelling B"
+        ],
+        "rows": [
+          {
+            "word": "/feə(r)/",
+            "senseA": "fare (cost of travel)",
+            "senseB": "fair (just / exhibition)"
+          },
+          {
+            "word": "/əˈlaʊd/",
+            "senseA": "allowed (permitted)",
+            "senseB": "aloud (out loud)"
+          },
+          {
+            "word": "/ˈsteɪʃənri/",
+            "senseA": "stationary (not moving)",
+            "senseB": "stationery (writing materials)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Context determines whether to write "
+          },
+          {
+            "text": "fare",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for travel costs or "
+          },
+          {
+            "text": "fair",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for events."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Is the entry to the local craft "
+            },
+            {
+              "text": "fair",
+              "tone": "b"
+            },
+            {
+              "text": " free?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, but the train "
+            },
+            {
+              "text": "fare",
+              "tone": "a"
+            },
+            {
+              "text": " to get there is quite expensive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principal-vs-principle",
+      "number": 4,
+      "patternTag": "Academic homophone",
+      "termA": {
+        "text": "principal",
+        "pos": "n / adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "principle",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "The principal investigator published the results.",
+        "question": "Which spelling is correct for this context?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "principal",
+            "isCorrect": true,
+            "feedback": "Principal as an adjective means main or primary."
+          },
+          {
+            "id": "opt-b",
+            "label": "principle",
+            "isCorrect": false,
+            "feedback": "Principle is a noun meaning a fundamental rule or law."
+          }
+        ]
+      },
+      "explain": "Academic contexts often feature 'principal' (main, or head of school) and 'principle' (fundamental rule or law).",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "principal reason",
+              "tone": "a",
+              "arrow": "main reason",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the study was to test the theory."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The experiment operates on the "
+            },
+            {
+              "text": "principle of conservation",
+              "tone": "b",
+              "arrow": "fundamental law",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of energy."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Academic Homophones",
+        "headers": [
+          "Pronunciation",
+          "Spelling A (Concrete/Main)",
+          "Spelling B (Abstract Rule)"
+        ],
+        "rows": [
+          {
+            "word": "/ˈprɪnsəpl/",
+            "senseA": "principal (main / school head)",
+            "senseB": "principle (core rule / belief)"
+          },
+          {
+            "word": "/saɪt/",
+            "senseA": "site (location) / sight (vision)",
+            "senseB": "cite (refer to a source)"
+          },
+          {
+            "word": "/kɔːs/",
+            "senseA": "course (program of study)",
+            "senseB": "coarse (rough texture)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "principal",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for primary things or people, and "
+          },
+          {
+            "text": "principle",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for fundamental rules."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Department of Physics",
+        "subject": "Lab Guidelines",
+        "parts": [
+          {
+            "text": "The "
+          },
+          {
+            "text": "principal investigator",
+            "tone": "a",
+            "arrow": "lead researcher",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " insists that everyone understands the "
+          },
+          {
+            "text": "basic principles",
+            "tone": "b",
+            "arrow": "fundamental rules",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " of lab safety."
+          }
+        ]
+      }
+    },
+    {
+      "id": "can-vs-cant",
+      "number": 5,
+      "patternTag": "Polarity & stress",
+      "termA": {
+        "text": "can",
+        "pos": "modal",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "can't",
+        "pos": "modal",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "I'm sorry, but you can't register without an ID.",
+        "question": "Is registration permitted without an ID?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, it is not permitted.",
+            "isCorrect": true,
+            "feedback": "The speaker uses a stressed 'can't', indicating a negative restriction."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, it is permitted.",
+            "isCorrect": false,
+            "feedback": "The speaker says 'can't', not the weak 'can'."
+          }
+        ]
+      },
+      "explain": "In fast native speech, 'can' is often unstressed (/kən/), whereas 'can't' is stressed and may lose its final /t/, flipping the meaning.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "You "
+            },
+            {
+              "text": "can submit",
+              "tone": "a",
+              "arrow": "unstressed /kən/",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the form online."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I'm sorry, but you "
+            },
+            {
+              "text": "can't register",
+              "tone": "b",
+              "arrow": "stressed /kɑːnt/",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " without an ID."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Listening Script Evidence",
+        "rows": [
+          {
+            "source": "We can accept late entries if you pay a fee.",
+            "claim": "Late entries are strictly forbidden.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "The weak 'can' indicates permission is possible with a fee."
+          },
+          {
+            "source": "You can't use calculators during the exam.",
+            "claim": "Calculators are permitted.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "The stressed 'can't' explicitly bans calculator use."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Stressed "
+          },
+          {
+            "text": "can't",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " and unstressed "
+          },
+          {
+            "text": "can",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " can sound very similar in fast speech."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Can we use the library computers after 8 p.m.?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "No, you "
+            },
+            {
+              "text": "can't access",
+              "tone": "b",
+              "arrow": "not permitted",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " them after the main desk closes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a listening transcript",
+    "from": "IELTS Part 1 · Community Course Registration Call",
+    "date": "Part 1 · 1 min",
+    "subject": "Community Course Registration",
+    "paragraphs": [
+      [
+        {
+          "text": "Agent: Welcome to the community center. Let me take your details for the pottery class. What is your "
+        },
+        {
+          "text": "surname",
+          "entryId": "e1"
+        },
+        {
+          "text": ", please?\nCaller: It's Vance. My "
+        },
+        {
+          "text": "given name",
+          "entryId": "e2"
+        },
+        {
+          "text": " is Sarah, and my middle "
+        },
+        {
+          "text": "initial",
+          "entryId": "e3"
+        },
+        {
+          "text": " is J."
+        }
+      ],
+      [
+        {
+          "text": "Agent: Thank you. And your "
+        },
+        {
+          "text": "postcode",
+          "entryId": "e4"
+        },
+        {
+          "text": "?\nCaller: It's CB2 double 4 DH."
+        }
+      ],
+      [
+        {
+          "text": "Agent: Got it. I also need your email address.\nCaller: It's sarah.vance "
+        },
+        {
+          "text": "at",
+          "entryId": "e5"
+        },
+        {
+          "text": " netlink "
+        },
+        {
+          "text": "dot",
+          "entryId": "e6"
+        },
+        {
+          "text": " com."
+        }
+      ],
+      [
+        {
+          "text": "Agent: Perfect. Now, for the class, you will need to bring your own "
+        },
+        {
+          "text": "stationery",
+          "entryId": "e7"
+        },
+        {
+          "text": " for sketching designs, and a "
+        },
+        {
+          "text": "sheet",
+          "entryId": "e8"
+        },
+        {
+          "text": " of plastic to cover your workspace."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "surname",
+        "pos": "n",
+        "meaning": "family name",
+        "commonUse": "Often spelled out letter by letter in Part 1.",
+        "watchFor": "Do not swap surname and given name fields.",
+        "spokenText": "My surname is Vance, spelled V-A-N-C-E."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "given name",
+        "pos": "n phrase",
+        "meaning": "personal name assigned to an individual",
+        "commonUse": "Required in registration forms.",
+        "watchFor": "Field order need not follow the order a person first says their name.",
+        "spokenText": "My given name is Sarah."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "initial",
+        "pos": "n",
+        "meaning": "first letter of a name",
+        "commonUse": "Used to shorten middle or first names.",
+        "watchFor": "A letter alone can be the required answer, not the full name.",
+        "spokenText": "My middle initial is J."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "postcode / zip code",
+        "pos": "n",
+        "meaning": "postal identifier for an area or delivery",
+        "commonUse": "Contains mixed letters and numbers in the UK.",
+        "watchFor": "Write exact alphanumeric combinations as dictated.",
+        "spokenText": "The postcode is CB2 double 4 DH."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "at / at sign",
+        "pos": "dictation",
+        "meaning": "@ in an email address",
+        "commonUse": "Spoken aloud when giving email addresses.",
+        "watchFor": "'At' in an address is different from 'at 5 p.m.' in a timetable.",
+        "spokenText": "My email is sarah.vance at netlink dot com."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "dot",
+        "pos": "dictation",
+        "meaning": "full stop spoken inside an email or web address",
+        "commonUse": "Used to separate domain elements.",
+        "watchFor": "A spoken dot becomes punctuation, not the word dot.",
+        "spokenText": "The website is netlink dot com."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "stationary / stationery",
+        "pos": "homophone",
+        "meaning": "not moving vs writing supplies",
+        "commonUse": "Stationery with an 'e' refers to paper, pens, and envelopes.",
+        "watchFor": "Both are pronounced alike; use context to determine spelling.",
+        "spokenText": "Please bring your own stationery for sketching."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "sheet / seat",
+        "pos": "sound pair",
+        "meaning": "piece of paper/bedding vs chair",
+        "commonUse": "Sheet refers to flat materials or paper.",
+        "watchFor": "The /ʃ/ versus /s/ distinguishes the object; avoid overrelying on the vowel.",
+        "spokenText": "You will need a sheet of plastic to cover your workspace."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The bus ",
+        "options": [
+          "fare",
+          "fair"
+        ],
+        "correct": "fare",
+        "after": " to the museum is three dollars.",
+        "why": "Fare refers to the cost of travel, while fair is an exhibition or carnival."
+      },
+      {
+        "id": "s2",
+        "before": "Please write your answers on the answer ",
+        "options": [
+          "sheet",
+          "seat"
+        ],
+        "correct": "sheet",
+        "after": " provided.",
+        "why": "Sheet refers to a piece of paper, whereas seat refers to a chair."
+      },
+      {
+        "id": "s3",
+        "before": "The ",
+        "options": [
+          "principal",
+          "principle"
+        ],
+        "correct": "principal",
+        "after": " of the local college gave the opening speech.",
+        "why": "Principal refers to a school head or primary person, while principle refers to a rule."
+      },
+      {
+        "id": "s4",
+        "before": "We need to buy some office ",
+        "options": [
+          "stationary",
+          "stationery"
+        ],
+        "correct": "stationery",
+        "after": " like pens and paper.",
+        "why": "Stationery with an 'e' refers to writing materials; stationary with an 'a' means not moving."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the speaker's postcode?",
+        "options": [
+          "M60 2AA",
+          "M60 2A"
+        ],
+        "correct": "M60 2AA",
+        "transcript": [
+          {
+            "text": "The postcode is M sixty, "
+          },
+          {
+            "text": "double A",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The speaker says 'double A', which means two letter A's."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "Are students allowed to use the lab on weekends?",
+        "options": [
+          "Yes, they can.",
+          "No, they can't."
+        ],
+        "correct": "No, they can't.",
+        "transcript": [
+          {
+            "text": "I'm afraid you "
+          },
+          {
+            "text": "can't use",
+            "tone": "b"
+          },
+          {
+            "text": " the lab on Saturdays."
+          }
+        ],
+        "why": "The stressed 'can't' indicates a negative restriction."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The scientific ",
+      "options": [
+        "principal",
+        "principle"
+      ],
+      "correct": "principle",
+      "promptAfter": " behind gravity is well understood.",
+      "contrastNote": "A principle is a fundamental rule or law, while a principal is a school head or main point."
+    }
+  },
+  "recap": [
+    {
+      "lead": "oh / zero vs double / triple",
+      "summary": "Spoken codes use 'oh' for 0 and 'double' or 'triple' for repeating characters."
+    },
+    {
+      "lead": "live vs leave",
+      "summary": "Short /ɪ/ and long /iː/ vowels distinguish verbs like live and leave in gap-fills."
+    },
+    {
+      "lead": "fare vs fair",
+      "summary": "Homophones like fare and fair are identical in sound but differ in spelling and context."
+    },
+    {
+      "lead": "principal vs principle",
+      "summary": "Principal refers to a main item or school head, while principle refers to a core rule."
+    },
+    {
+      "lead": "can vs can't",
+      "summary": "Weak unstressed 'can' and strong stressed 'can't' flip the polarity of listening answers."
+    }
+  ]
+}

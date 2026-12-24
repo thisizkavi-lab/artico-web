@@ -1,0 +1,1084 @@
+{
+  "id": "05",
+  "domainId": "02",
+  "track": "shared",
+  "title": "Scope, Polarity & Quantifiers",
+  "subtitle": "Small quantifiers, partial negation, and the line between contradiction and Not Given.",
+  "cards": [
+    {
+      "id": "few-vs-a-few",
+      "number": 1,
+      "patternTag": "Polarity flip",
+      "termA": {
+        "text": "few",
+        "pos": "det",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "a few",
+        "pos": "det",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The local council noted that few residents objected to the library trial hours.",
+        "question": "Did the majority of residents object to the trial hours?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, almost nobody objected.",
+            "isCorrect": true,
+            "feedback": "Few has a negative meaning, implying almost none."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, a small group objected.",
+            "isCorrect": false,
+            "feedback": "A small group objecting would be described as a few, not few."
+          }
+        ]
+      },
+      "explain": "Few has a negative tone meaning almost none, whereas a few has a positive tone meaning some or a small number.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We have "
+            },
+            {
+              "text": "few",
+              "tone": "a",
+              "arrow": "almost zero",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " options left."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We have "
+            },
+            {
+              "text": "a few",
+              "tone": "b",
+              "arrow": "some",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " options left."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "few",
+            "sub": "almost none (negative)",
+            "tone": "a",
+            "marker": "0-5%",
+            "splitPct": 10,
+            "okSide": "left",
+            "okLabel": "few",
+            "blockedLabel": "many"
+          },
+          {
+            "label": "a few",
+            "sub": "some (positive)",
+            "tone": "b",
+            "marker": "15-30%",
+            "splitPct": 25,
+            "okSide": "right",
+            "okLabel": "a few",
+            "blockedLabel": "none"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS, look out for "
+          },
+          {
+            "text": "few",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " which acts as a negative, compared to the positive "
+          },
+          {
+            "text": "a few",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The survey shows "
+            },
+            {
+              "text": "few",
+              "tone": "a",
+              "arrow": "almost no",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " residents support the new hours."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "That is a shame, but at least "
+            },
+            {
+              "text": "a few",
+              "tone": "b",
+              "arrow": "some",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " people are in favour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "only-vs-mainly",
+      "number": 2,
+      "patternTag": "Scope restrictor",
+      "termA": {
+        "text": "only",
+        "pos": "adv",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "mainly",
+        "pos": "adv",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The library trial is mainly funded by local council grants.",
+        "question": "Is the local council the sole source of funding for the trial?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, there are other minor sources.",
+            "isCorrect": true,
+            "feedback": "Mainly allows for other minor funding sources."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, they are the only source.",
+            "isCorrect": false,
+            "feedback": "If they were the sole source, the text would use only or solely."
+          }
+        ]
+      },
+      "explain": "Only is absolute and excludes all other possibilities. Mainly indicates a majority but explicitly allows for exceptions.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The library is "
+            },
+            {
+              "text": "only",
+              "tone": "a",
+              "arrow": "solely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " open on weekdays."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The library is "
+            },
+            {
+              "text": "mainly",
+              "tone": "b",
+              "arrow": "mostly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " open on weekdays."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Funding Scope Comparison",
+        "rows": [
+          {
+            "source": "The library is mainly funded by local taxes, with minor corporate donations.",
+            "claim": "The library is funded only by local taxes.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "Mainly allows for other minor funding sources like corporate donations."
+          },
+          {
+            "source": "The library is funded solely by local taxes.",
+            "claim": "Local taxes are the only source of funding.",
+            "verdict": "TRUE",
+            "tone": "b",
+            "why": "Solely and only both express absolute exclusion."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch for absolute restrictors like "
+          },
+          {
+            "text": "only",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " versus partial qualifiers like "
+          },
+          {
+            "text": "mainly",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " in True/False questions."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Municipal Library Board",
+        "subject": "Trial Hours Update",
+        "parts": [
+          {
+            "text": "The trial is "
+          },
+          {
+            "text": "mainly",
+            "tone": "b",
+            "arrow": "mostly",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " focused on evening hours, but "
+          },
+          {
+            "text": "only",
+            "tone": "a",
+            "arrow": "exclusively",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " for registered members."
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-necessarily-vs-never",
+      "number": 3,
+      "patternTag": "Partial negation",
+      "termA": {
+        "text": "not necessarily",
+        "pos": "adv phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "never",
+        "pos": "adv",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "A low turnout during the trial does not necessarily mean the project will fail.",
+        "question": "Is failure guaranteed if turnout is low?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, failure is not guaranteed.",
+            "isCorrect": true,
+            "feedback": "Not necessarily leaves room for other outcomes."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, failure is certain.",
+            "isCorrect": false,
+            "feedback": "If failure were certain, the text would say it will never succeed."
+          }
+        ]
+      },
+      "explain": "Not necessarily indicates that something is possible but not guaranteed. Never means there is a 0% chance of it happening.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A low turnout does "
+            },
+            {
+              "text": "not necessarily",
+              "tone": "a",
+              "arrow": "not guaranteed",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " mean failure."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The library will "
+            },
+            {
+              "text": "never",
+              "tone": "b",
+              "arrow": "0% chance",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " close permanently."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "not necessarily",
+            "sub": "not guaranteed (could happen)",
+            "tone": "a",
+            "marker": "50%",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "possible",
+            "blockedLabel": "certain"
+          },
+          {
+            "label": "never",
+            "sub": "0% probability",
+            "tone": "b",
+            "marker": "0%",
+            "splitPct": 5,
+            "okSide": "left",
+            "okLabel": "never",
+            "blockedLabel": "any chance"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Partial negation like "
+          },
+          {
+            "text": "not necessarily",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is often used to qualify claims, whereas "
+          },
+          {
+            "text": "never",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is an absolute negative."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "If we miss the deadline, is our application "
+            },
+            {
+              "text": "never",
+              "tone": "b",
+              "arrow": "absolutely not",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " going to be considered?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Not necessarily",
+              "tone": "a",
+              "arrow": "not guaranteed",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", but it is highly unlikely to be accepted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contradict-vs-not-given",
+      "number": 4,
+      "patternTag": "False vs Not Given",
+      "termA": {
+        "text": "contradict",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "not given",
+        "pos": "reading",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "The text states that the trial hours will run on weekdays, but is silent on the budget.",
+        "question": "What is the verdict for the statement: 'The trial hours will cost 5000 pounds'?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "NOT GIVEN",
+            "isCorrect": true,
+            "feedback": "Since the text is silent on the budget, the information is not given."
+          },
+          {
+            "id": "opt-b",
+            "label": "FALSE",
+            "isCorrect": false,
+            "feedback": "It would only be false if the text contradicted the statement with a different cost."
+          }
+        ]
+      },
+      "explain": "A statement contradicts the text if it asserts the opposite. It is not given if the text is completely silent about the details.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The facts "
+            },
+            {
+              "text": "contradict",
+              "tone": "a",
+              "arrow": "oppose",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the author's claim."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The budget details are "
+            },
+            {
+              "text": "not given",
+              "tone": "b",
+              "arrow": "missing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in the text."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating Reading Claims",
+        "rows": [
+          {
+            "source": "The trial hours will run on weekdays.",
+            "claim": "The trial hours will run on weekends.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "The text states weekdays, which directly contradicts weekend operation."
+          },
+          {
+            "source": "The trial hours will run on weekdays.",
+            "claim": "The trial hours will cost 5000 pounds.",
+            "verdict": "NOT GIVEN",
+            "tone": "b",
+            "why": "The text is completely silent about the cost of the trial."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "To avoid traps, ensure a statement actually "
+          },
+          {
+            "text": "contradicts",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " the text before marking it False; otherwise, it is "
+          },
+          {
+            "text": "not given",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "IELTS Examiner Guidelines",
+        "subject": "Reading Section Scoring",
+        "parts": [
+          {
+            "text": "Do not assume a statement is false unless it "
+          },
+          {
+            "text": "contradicts",
+            "tone": "a",
+            "arrow": "directly opposes",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " the passage. Otherwise, choose "
+          },
+          {
+            "text": "not given",
+            "tone": "b",
+            "arrow": "unmentioned",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "seldom-vs-occasionally",
+      "number": 5,
+      "patternTag": "Frequency scale",
+      "termA": {
+        "text": "seldom",
+        "pos": "adv",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "occasionally",
+        "pos": "adv",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "IE",
+        "line": "The library is seldom open past 8 PM, though they occasionally host special events.",
+        "question": "Does the library frequently stay open past 8 PM?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, it is very rare.",
+            "isCorrect": true,
+            "feedback": "Seldom means rarely, indicating a very low frequency."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, on a regular basis.",
+            "isCorrect": false,
+            "feedback": "Occasionally means now and then, but seldom means almost never."
+          }
+        ]
+      },
+      "explain": "Seldom means rarely, sitting very close to zero frequency. Occasionally means now and then, indicating a low but regular frequency.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The library is "
+            },
+            {
+              "text": "seldom",
+              "tone": "a",
+              "arrow": "rarely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " crowded on Mondays."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We "
+            },
+            {
+              "text": "occasionally",
+              "tone": "b",
+              "arrow": "sometimes",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " host community events."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "seldom",
+            "sub": "rarely / almost never",
+            "tone": "a",
+            "marker": "5%",
+            "splitPct": 10,
+            "okSide": "left",
+            "okLabel": "rare",
+            "blockedLabel": "frequent"
+          },
+          {
+            "label": "occasionally",
+            "sub": "sometimes / now and then",
+            "tone": "b",
+            "marker": "25%",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "occasional",
+            "blockedLabel": "rare"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish between "
+          },
+          {
+            "text": "seldom",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (almost never) and "
+          },
+          {
+            "text": "occasionally",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (sometimes) to accurately match frequency descriptions."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Do you "
+            },
+            {
+              "text": "seldom",
+              "tone": "a",
+              "arrow": "rarely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " study here?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "occasionally",
+              "tone": "b",
+              "arrow": "now and then",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " drop by, but I prefer studying at home."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an exam passage",
+    "from": "IELTS Part 1 · City Library Desk",
+    "date": "Part 1 · 1 min",
+    "subject": "Municipal Library Trial Hours",
+    "paragraphs": [
+      [
+        {
+          "text": "This short "
+        },
+        {
+          "text": "extract",
+          "entryId": "e2"
+        },
+        {
+          "text": " outlines the proposed changes to municipal library trial hours. "
+        },
+        {
+          "text": "According to",
+          "entryId": "e9"
+        },
+        {
+          "text": " the board, the trial aims to assess whether extended evening hours will attract more visitors. The "
+        },
+        {
+          "text": "passage",
+          "entryId": "e1"
+        },
+        {
+          "text": " details the schedule."
+        }
+      ],
+      [
+        {
+          "text": "Some local residents "
+        },
+        {
+          "text": "agree with",
+          "entryId": "e6"
+        },
+        {
+          "text": " the proposal. However, the "
+        },
+        {
+          "text": "statement",
+          "entryId": "e3"
+        },
+        {
+          "text": " that the library will remain open on public holidays is "
+        },
+        {
+          "text": "not given",
+          "entryId": "e8"
+        },
+        {
+          "text": " in the text. In fact, holiday closures would "
+        },
+        {
+          "text": "contradict",
+          "entryId": "e7"
+        },
+        {
+          "text": " the general policy of municipal services."
+        }
+      ],
+      [
+        {
+          "text": "The trial will focus "
+        },
+        {
+          "text": "predominantly",
+          "entryId": "e35"
+        },
+        {
+          "text": " on weekdays, and to a lesser extent, Saturday mornings."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "passage",
+        "pos": "n",
+        "meaning": "a section of continuous written text",
+        "commonUse": "The passage discusses the environmental impact of urban sprawl.",
+        "watchFor": "A statement may be accurate elsewhere but unsupported in the specified passage.",
+        "spokenText": "Make sure you base your answer only on the provided passage."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "extract",
+        "pos": "n",
+        "meaning": "a selected portion of a longer text",
+        "commonUse": "This short extract is taken from a report on municipal planning.",
+        "watchFor": "Do not treat it as containing the entire source argument.",
+        "spokenText": "We will read a brief extract from the journal article."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "statement",
+        "pos": "n",
+        "meaning": "a sentence expressing information or a claim",
+        "commonUse": "Decide if each statement is true, false, or not given.",
+        "watchFor": "Compare the entire proposition, not a matching noun.",
+        "spokenText": "Each statement must be evaluated against the text."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "agree with",
+        "pos": "v phrase",
+        "meaning": "be consistent with, or share an opinion",
+        "commonUse": "The findings agree with previous research in this field.",
+        "watchFor": "A matching topic is not enough; the meaning must agree.",
+        "spokenText": "Does this claim agree with the author's view?"
+      },
+      "e7": {
+        "id": "e7",
+        "term": "contradict",
+        "pos": "v",
+        "meaning": "state or show something incompatible with another assertion",
+        "commonUse": "The new data contradict the initial hypothesis.",
+        "watchFor": "Lack of evidence is not contradiction.",
+        "spokenText": "These two statements directly contradict each other."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "not given",
+        "pos": "reading",
+        "meaning": "neither supported nor contradicted by the specified text",
+        "commonUse": "Mark the answer as not given if there is no evidence.",
+        "watchFor": "Do not use outside facts or transform missing evidence into FALSE/NO.",
+        "spokenText": "If the text doesn't mention the cost, the answer is not given."
+      },
+      "e9": {
+        "id": "e9",
+        "term": "according to",
+        "pos": "prep phrase",
+        "meaning": "as stated by a source",
+        "commonUse": "According to the survey, most residents prefer evening hours.",
+        "watchFor": "The question may ask for the survey's result, not the author's own opinion.",
+        "spokenText": "According to the text, when did the trial begin?"
+      },
+      "e35": {
+        "id": "e35",
+        "term": "predominantly",
+        "pos": "adv",
+        "meaning": "mainly; for the most part",
+        "commonUse": "The local population is predominantly supportive of the changes.",
+        "watchFor": "May contain other soil types or minor exceptions.",
+        "spokenText": "The funding comes predominantly from public grants."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The library has ",
+        "options": [
+          "few",
+          "a few"
+        ],
+        "correct": "few",
+        "after": " books on this rare topic, so you will likely have to search online.",
+        "why": "Few implies almost none, which fits the need to search online."
+      },
+      {
+        "id": "s2",
+        "before": "The funding comes ",
+        "options": [
+          "only",
+          "mainly"
+        ],
+        "correct": "mainly",
+        "after": " from public grants, though a small portion is donated by local businesses.",
+        "why": "Mainly allows for other minor sources like local businesses."
+      },
+      {
+        "id": "s3",
+        "before": "A low score does ",
+        "options": [
+          "never",
+          "not necessarily"
+        ],
+        "correct": "not necessarily",
+        "after": " mean you failed; you might have passed the threshold.",
+        "why": "Not necessarily indicates that failure is possible but not guaranteed."
+      },
+      {
+        "id": "s4",
+        "before": "If the passage does not mention the cost at all, the answer is ",
+        "options": [
+          "contradict",
+          "not given"
+        ],
+        "correct": "not given",
+        "after": ".",
+        "why": "Not given is used when information is completely missing from the text."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "CA",
+        "question": "What is the speaker's view on the library's weekend hours?",
+        "options": [
+          "They are rarely used.",
+          "They are never used."
+        ],
+        "correct": "They are rarely used.",
+        "transcript": [
+          {
+            "text": "We "
+          },
+          {
+            "text": "seldom",
+            "tone": "a"
+          },
+          {
+            "text": " see any visitors on Sunday afternoons."
+          }
+        ],
+        "why": "Seldom means rarely, not never."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "How is the project funded?",
+        "options": [
+          "Exclusively by the council.",
+          "Mostly by the council."
+        ],
+        "correct": "Mostly by the council.",
+        "transcript": [
+          {
+            "text": "The project is "
+          },
+          {
+            "text": "predominantly",
+            "tone": "b"
+          },
+          {
+            "text": " funded by the local council."
+          }
+        ],
+        "why": "Predominantly means mainly or mostly, not exclusively."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The statement is ",
+      "options": [
+        "contradict",
+        "not given"
+      ],
+      "correct": "not given",
+      "promptAfter": " because the passage does not mention the library's opening year.",
+      "contrastNote": "Contradict requires a direct clash of facts, whereas Not Given is used when information is completely missing."
+    }
+  },
+  "recap": [
+    {
+      "lead": "few vs a few",
+      "summary": "Few implies almost none (negative), while a few indicates some (positive)."
+    },
+    {
+      "lead": "only vs mainly",
+      "summary": "Only is absolute and exclusive, while mainly allows for minor exceptions."
+    },
+    {
+      "lead": "not necessarily vs never",
+      "summary": "Not necessarily leaves room for possibility, whereas never means zero probability."
+    },
+    {
+      "lead": "contradict vs not given",
+      "summary": "Contradict requires a direct factual clash, while not given applies when details are missing."
+    },
+    {
+      "lead": "seldom vs occasionally",
+      "summary": "Seldom means rarely (near zero), while occasionally means now and then."
+    }
+  ]
+}

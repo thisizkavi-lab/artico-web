@@ -395,7 +395,7 @@ test('Learn keeps Foundations and 145-lesson Social Fluency and links to the App
 })
 
 test('Application tracks use valid routes; Jobs has its own full course', () => {
-  const ids = ['tests','interviews','presentations','academic','business','writing','reading','ideas']
+  const ids = ['tests','business','interviews','academic','presentations','reading','writing','ideas']
   assert.deepEqual(applicationTracks.map(track=>track.id), ids)
   assert.deepEqual(parseRoute('#/application'), { path:'/courses?application', page:'courses' })
   assert.deepEqual(parseRoute('#/application/'), parseRoute('#/courses?application'))
@@ -740,7 +740,7 @@ test('Home and Learn keep distinct illustrations for the guide, courses and exam
   assert.match(lockedExams, /Coming soon/)
   assert.doesNotMatch(lockedExams, /<a\b/)
   assert.equal((application.match(/class="ag-cover"/g) ?? []).length, applicationTracks.length)
-  assert.equal((application.match(/<h3>/g) ?? []).length, applicationTracks.length)
+  assert.equal((application.match(/<h3\b/g) ?? []).length, applicationTracks.length)
 
   // Before hydration every animated picture must already have a complete still.
   for (const [markup, count] of [[home, 1], [directory, 3], [application, applicationTracks.length], [exams, 2]]) {

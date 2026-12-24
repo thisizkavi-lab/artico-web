@@ -24,7 +24,7 @@ function replayArtwork(event) {
   }
 }
 
-function CourseCover({ track, title, locked = false, soonLabel = 'Coming soon' }) {
+function CourseCover({ track, title, supportTitle, locked = false, soonLabel = 'Coming soon' }) {
   const canOpen = !locked || track.id === 'tests'
   const onHover = (event) => {
     replayArtwork(event)
@@ -37,7 +37,8 @@ function CourseCover({ track, title, locked = false, soonLabel = 'Coming soon' }
           <ApplicationArtwork name={track.id} />
         </div>
         <div className="ag-cover-copy">
-          <h3>{title}</h3>
+          <h3 lang="en">{title}</h3>
+          {supportTitle && <span className="ag-support">{supportTitle}</span>}
           <span className="ag-soon">{soonLabel}</span>
         </div>
       </div>
@@ -49,7 +50,10 @@ function CourseCover({ track, title, locked = false, soonLabel = 'Coming soon' }
       <div className="ag-art">
         <ApplicationArtwork name={track.id} />
       </div>
-      <h3>{title}</h3>
+      <div className="ag-cover-title-wrap">
+        <h3 lang="en">{title}</h3>
+        {supportTitle && <span className="ag-support">{supportTitle}</span>}
+      </div>
       <Glyph name="arrow" size={21} />
     </a>
   )
@@ -59,27 +63,42 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
   const { language, activeLanguage, t } = useLanguage()
   const gallery = embedded
   const soonLabel = t('Coming soon')
+  const showSupport = activeLanguage !== 'en'
   return (
     <div className={embedded ? 'rl-application' : 'aw-page ac-directory'} lang={activeLanguage}>
       {!embedded && <header className="ac-directory-head">
-        <h1>{t('Application')}</h1>
-        <p>{locked ? soonLabel : t('What would you like to do in English?')}</p>
+        <h1 lang="en">Application</h1>
+        <p lang="en">{locked ? 'Coming soon' : 'What would you like to do in English?'}</p>
+        {showSupport && (
+          <p className="ag-support" lang={activeLanguage}>
+            {locked ? soonLabel : t('What would you like to do in English?')}
+          </p>
+        )}
       </header>}
       <div className={gallery ? 'ag-gallery' : 'ac-directory-groups'}>
-        {groups.map(group => (
+        {groups.map(group => {
+          const groupSupport = showSupport && t(group.title) !== group.title ? t(group.title) : null
+          return (
           <section className={gallery ? 'ag-group ag-' + group.id : 'ac-directory-group'} key={group.id} aria-labelledby={'ac-group-' + group.id}>
-            <h2 id={'ac-group-' + group.id}>{t(group.title)}</h2>
+            <h2 id={'ac-group-' + group.id} lang="en">
+              {group.title}
+              {groupSupport && <span className="ag-group-support" lang={activeLanguage}>{groupSupport}</span>}
+            </h2>
             <ul>
               {applicationTracks.filter(track => track.group === group.id).map(track => {
-                const title = language === 'ja' ? track.ja : t(track.en)
+                const localized = language === 'ja' ? track.ja : t(track.en)
+                const supportTitle = showSupport && localized && localized !== track.en ? localized : null
                 const canOpen = !locked || track.id === 'tests'
                 const Row = canOpen ? 'a' : 'div'
                 return (
                   <li key={track.id}>
-                    {gallery ? <CourseCover track={track} title={title} locked={locked} soonLabel={soonLabel} /> : (
+                    {gallery ? <CourseCover track={track} title={track.en} supportTitle={supportTitle} locked={locked} soonLabel={soonLabel} /> : (
                       <Row className={embedded ? 'rl-vertical-lesson' : 'ac-directory-course'} href={canOpen ? '#/application/' + track.id : undefined}>
                         <TrackArtwork name={track.id} />
-                        <strong className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>{title}</strong>
+                        <span className={embedded ? 'rl-vertical-lesson-title' : 'ac-directory-copy'}>
+                          <strong lang="en">{track.en}</strong>
+                          {supportTitle && <span className="ag-support" lang={activeLanguage}>{supportTitle}</span>}
+                        </span>
                         {canOpen ? <span className="ac-chevron" aria-hidden="true" /> : <span className="ag-soon">{soonLabel}</span>}
                       </Row>
                     )}
@@ -88,7 +107,8 @@ export default function ApplicationDirectory({ locked = false, embedded = false 
               })}
             </ul>
           </section>
-        ))}
+          )
+        })}
       </div>
     </div>
   )

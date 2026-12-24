@@ -279,6 +279,8 @@ const MUST_NOT_EXIST = [
   'audio/toeic/mock01',
   'audio/toeic/mock02',
   'audio/toeic/mock03',
+  'audio/toeic/mock04',
+  'audio/toeic/mock05',
   'audio/toeic/practice',
   'audio/toeic/study/study-p2-deflection.mp3',
   'audio/toeic/study/study-p2-deflection.m4a',
@@ -293,6 +295,8 @@ const MUST_NOT_EXIST = [
   'assets/toeic/part1/p1-mock-01.jpg',
   'assets/toeic/part1/photos/p1-f02-01.jpg',
   'assets/toeic/part1/photos/p1-f03-01.jpg',
+  'assets/toeic/part1/photos/p1-f04-01.jpg',
+  'assets/toeic/part1/photos/p1-f05-01.jpg',
   'models/studio',
   'models/ielts-studio',
   'little-prince',
@@ -311,7 +315,7 @@ for (const rel of MUST_NOT_EXIST) {
 const assetFiles = fs.readdirSync(path.join(DIST_DIR, 'assets'))
 for (const fn of assetFiles) {
   if (/^diagnostic30/i.test(fn)) continue
-  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|pilotPractice|mockForm|diagnosticForm|form0[1-3]|expandedListeningStudy|expandedReadingStudy|flagshipReadingStudy|practice\/part|practice[-_]?part|part[1-7]-[A-Za-z0-9_-]+\.js)/i.test(fn)) {
+  if (/^(?:t\d\d-(?:shared|ac|gt)|audioTimingsSim25|SpeakingStudio3D|expansionPractice|pilotPractice|mockForm|diagnosticForm|form0[1-5]|expandedListeningStudy|expandedReadingStudy|flagshipReadingStudy|practice\/part|practice[-_]?part|part[1-7]-[A-Za-z0-9_-]+\.js)/i.test(fn)) {
     throw new Error(`SECURITY LEAK DETECTED: locked exam/bank chunk dist/assets/${fn} was bundled!`)
   }
 }
@@ -326,8 +330,12 @@ const FORBIDDEN_SNIPPETS = [
   'p1-prac-', // paid TOEIC practice photos
   'p1-f02-', // paid TOEIC mock form 02 photos
   'p1-f03-', // paid TOEIC mock form 03 photos
+  'p1-f04-', // paid TOEIC mock form 04 photos
+  'p1-f05-', // paid TOEIC mock form 05 photos
   'audio/toeic/mock02', // paid TOEIC mock form 02 audio
   'audio/toeic/mock03', // paid TOEIC mock form 03 audio
+  'audio/toeic/mock04', // paid TOEIC mock form 04 audio
+  'audio/toeic/mock05', // paid TOEIC mock form 05 audio
 ]
 for (const fn of assetFiles) {
   if (!fn.endsWith('.js')) continue

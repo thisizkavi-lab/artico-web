@@ -140,11 +140,11 @@ try {
   await Promise.all([
     'favicon.svg', 'fonts', 'social-fluency', 'ink-stage', 'worksheets', 'booklets',
     'models/rehearsal', 'models/rocketbox',
-    'assets/alphabet', 'assets/course', 'assets/figma', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
+    'assets/alphabet', 'assets/course', 'assets/figma', 'assets/grammar', 'assets/greetings', 'assets/illustrations', 'assets/landing', 'assets/vocabulary',
     ...applicationIds.map(applicationArtworkPath),
     audio + '/index',
     audio + '/ambience',
-    'audio/alphabet', 'audio/ipa-words-ga', 'audio/onboarding', 'audio/orientation',
+    'audio/alphabet', 'audio/grammar', 'audio/ipa-words-ga', 'audio/onboarding', 'audio/orientation',
   ].map(copy))
   // Legacy exercises still use these recordings. The authored course MP3s and
   // the current tongue twisters are served from the existing native bundle.

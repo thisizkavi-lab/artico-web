@@ -1,0 +1,328 @@
+{
+  "cards": [
+    {
+      "id": "few-vs-a-few",
+      "patternTag": "Polarity flip",
+      "question": "大多数居民反对试行营业时间吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "没有，几乎没有人反对。",
+          "feedback": "`Few` 具有否定含义，意为几乎没有。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，有一小部分人反对。",
+          "feedback": "一小部分人反对应该用 `a few` 来描述，而不是 `few`。"
+        }
+      ],
+      "explain": "`Few` 带有否定语气，表示几乎没有；而 `a few` 带有肯定语气，表示有一些或少数。",
+      "heroGlosses": [
+        "我们几乎没有选择了。",
+        "我们还有几个选择。"
+      ],
+      "heroArrows": [
+        [
+          "几乎为零"
+        ],
+        [
+          "有一些"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "几乎没有 (否定)",
+            "okLabel": "few",
+            "blockedLabel": "many"
+          },
+          {
+            "sub": "有一些 (肯定)",
+            "okLabel": "a few",
+            "blockedLabel": "none"
+          }
+        ]
+      },
+      "note": "在雅思考试中，要注意表示否定含义的 `few`，并将其与表示肯定含义的 `a few` 进行区分。",
+      "dialogueGlosses": [
+        "调查显示，几乎没有居民支持新的营业时间。",
+        "那太遗憾了，但至少还有一些人是支持的。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "only-vs-mainly",
+      "patternTag": "Scope restrictor",
+      "question": "地方议会是该试点项目的唯一资金来源吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不是，还有其他次要来源。",
+          "feedback": "`Mainly` 允许存在其他次要的资金来源。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，他们是唯一的来源。",
+          "feedback": "如果他们是唯一的来源，文本会使用 `only` 或 `solely`。"
+        }
+      ],
+      "explain": "`Only` 是绝对的，排除了所有其他可能性。`Mainly` 表示占大多数，但明确允许例外情况的存在。",
+      "heroGlosses": [
+        "图书馆仅在工作日开放。",
+        "图书馆主要在工作日开放。"
+      ],
+      "heroArrows": [
+        [
+          "唯一地"
+        ],
+        [
+          "主要地"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "资金范围对比",
+        "rows": [
+          {
+            "why": "`Mainly` 允许存在其他次要资金来源，例如企业捐赠。"
+          },
+          {
+            "why": "`Solely` 和 `only` 都表示绝对的排他性。"
+          }
+        ]
+      },
+      "note": "在判断题中，要注意区分像 `only` 这样的绝对限制词与像 `mainly` 这样的部分限定词。",
+      "dialogueGlosses": [],
+      "noticeGloss": "该试点主要集中在晚间时段，但仅针对注册会员。"
+    },
+    {
+      "id": "not-necessarily-vs-never",
+      "patternTag": "Partial negation",
+      "question": "如果参与人数低，就注定会失败吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不，不一定会失败。",
+          "feedback": "`Not necessarily` 为其他结果留出了空间。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，必然会失败。",
+          "feedback": "如果失败是必然的，文本会说它绝不会成功 (will never succeed)。"
+        }
+      ],
+      "explain": "`Not necessarily` 表示某事有可能发生，但并非必然。`Never` 意味着发生的概率为 0%。",
+      "heroGlosses": [
+        "参与人数低并不一定意味着失败。",
+        "该图书馆绝不会永久关闭。"
+      ],
+      "heroArrows": [
+        [
+          "不保证"
+        ],
+        [
+          "0% 概率"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "不保证 (可能会发生)",
+            "okLabel": "possible",
+            "blockedLabel": "certain"
+          },
+          {
+            "sub": "0% 概率",
+            "okLabel": "never",
+            "blockedLabel": "any chance"
+          }
+        ]
+      },
+      "note": "像 `not necessarily` 这样的部分否定常用于限定陈述，而 `never` 则是绝对否定。",
+      "dialogueGlosses": [
+        "如果我们错过了截止日期，我们的申请是不是绝不会被考虑了？",
+        "不一定，但被接受的可能性极小。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "contradict-vs-not-given",
+      "patternTag": "False vs Not Given",
+      "question": "对于“试点营业时间将花费 5000 英镑”这一陈述，结论是什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "NOT GIVEN",
+          "feedback": "由于文本未提及预算，因此该信息为未提及 (not given)。"
+        },
+        {
+          "id": "opt-b",
+          "label": "FALSE",
+          "feedback": "只有当文本给出了不同的费用，从而与该陈述相矛盾时，它才是错误的 (false)。"
+        }
+      ],
+      "explain": "如果一个陈述断言了相反的情况，则它与文本相矛盾 (contradict)。如果文本对相关细节完全未提及，则为未提及 (not given)。",
+      "heroGlosses": [
+        "事实与作者的断言相矛盾。",
+        "文本中未给出预算细节。"
+      ],
+      "heroArrows": [
+        [
+          "反对/矛盾"
+        ],
+        [
+          "缺失/未提及"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "评估阅读题陈述",
+        "rows": [
+          {
+            "why": "文本写的是工作日，这与周末运营直接矛盾。"
+          },
+          {
+            "why": "文本对试点的费用完全未提及。"
+          }
+        ]
+      },
+      "note": "为了避免陷阱，在将陈述标记为 False (错误) 之前，请确保它确实与文本相矛盾；否则，应选择 Not Given (未提及)。",
+      "dialogueGlosses": [],
+      "noticeGloss": "除非陈述与文章相矛盾，否则不要假定它是错误的。否则，请选择 not given。"
+    },
+    {
+      "id": "seldom-vs-occasionally",
+      "patternTag": "Frequency scale",
+      "question": "图书馆经常在晚上 8 点以后开放吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不，非常罕见。",
+          "feedback": "`Seldom` 意为很少/罕见，表示频率极低。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，定期如此。",
+          "feedback": "`Occasionally` 意为偶尔/有时，而 `seldom` 意为几乎从不。"
+        }
+      ],
+      "explain": "`Seldom` 意为很少，其频率非常接近于零。`Occasionally` 意为偶尔，表示频率较低但有规律。",
+      "heroGlosses": [
+        "图书馆在周一很少拥挤。",
+        "我们偶尔会举办社区活动。"
+      ],
+      "heroArrows": [
+        [
+          "很少"
+        ],
+        [
+          "有时"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "很少 / 几乎从不",
+            "okLabel": "rare",
+            "blockedLabel": "frequent"
+          },
+          {
+            "sub": "有时 / 偶尔",
+            "okLabel": "occasional",
+            "blockedLabel": "rare"
+          }
+        ]
+      },
+      "note": "区分 `seldom` (几乎从不) 和 `occasionally` (有时)，以便准确匹配频率描述。",
+      "dialogueGlosses": [
+        "你很少在这里学习吗？",
+        "我偶尔会来，但我更喜欢在家里学习。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在考试文章中",
+    "subject": "市立图书馆试行营业时间",
+    "paragraphGlosses": [
+      "这段简短的摘录概述了市立图书馆试行营业时间的拟议变更。根据委员会的说法，该试点旨在评估延长晚间营业时间是否会吸引更多访客。文章详细列出了时间表。",
+      "一些当地居民同意该提议。然而，“图书馆将在公众假期保持开放”这一陈述在文本中并未提及 (not given)。事实上，假期闭馆将与市政服务的总体政策相矛盾 (contradict)。",
+      "该试点将主要 (predominantly) 集中在工作日，其次是周六上午。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "一段连续的书面文本",
+        "watchFor": "某个陈述在其他地方可能是准确的，但在指定的段落中没有依据。"
+      },
+      "e2": {
+        "meaning": "较长文本中选出的一部分",
+        "watchFor": "不要将其视为包含了源文本的全部论点。"
+      },
+      "e3": {
+        "meaning": "表达信息或断言的句子",
+        "watchFor": "比较整个命题，而不仅仅是匹配的名词。"
+      },
+      "e6": {
+        "meaning": "与...一致，或持有相同观点",
+        "watchFor": "仅主题匹配是不够的，意思必须一致。"
+      },
+      "e7": {
+        "meaning": "陈述或表明与另一断言不相容的情况",
+        "watchFor": "缺乏证据并不等于矛盾。"
+      },
+      "e8": {
+        "meaning": "指定文本既不支持也不反驳",
+        "watchFor": "不要使用外部事实，也不要将缺失的证据转化为 FALSE/NO。"
+      },
+      "e9": {
+        "meaning": "如某一来源所述",
+        "watchFor": "问题问的可能是调查结果，而不是作者本人的观点。"
+      },
+      "e35": {
+        "meaning": "主要地；在很大程度上",
+        "watchFor": "可能包含其他土壤类型或微小的例外情况。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "`Few` 意味着几乎没有，这符合在线搜索的需求。",
+      "`Mainly` 允许存在其他次要来源，例如当地企业。",
+      "`Not necessarily` 表明失败是可能的，但并非必然。",
+      "当文本中完全缺失相关信息时，使用 `not given`。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言人对图书馆周末营业时间持什么看法？",
+        "options": [
+          "它们很少被使用。",
+          "它们从不被使用。"
+        ],
+        "transcriptGloss": "我们在周日下午很少看到有访客。",
+        "why": "`Seldom` 意为很少 (rarely)，而不是从不 (never)。"
+      },
+      {
+        "id": "l2",
+        "question": "该项目是如何获得资金的？",
+        "options": [
+          "完全由议会资助。",
+          "主要由议会资助。"
+        ],
+        "transcriptGloss": "该项目主要由地方议会资助。",
+        "why": "`Predominantly` 意为主要或大部分 (mainly/mostly)，而不是排他性地/完全地 (exclusively)。"
+      }
+    ],
+    "confusableNote": "`Contradict` 需要事实上的直接冲突，而 `Not Given` 则用于信息完全缺失的情况。"
+  },
+  "recap": [
+    "`Few` 意味着几乎没有（否定），而 `a few` 表示有一些（肯定）。",
+    "`Only` 是绝对且排他的，而 `mainly` 允许微小的例外。",
+    "`Not necessarily` 为可能性留出了空间，而 `never` 意味着零概率。",
+    "`Contradict` 需要直接的事实冲突，而 `not given` 适用于细节缺失的情况。",
+    "`Seldom` 意为很少（接近于零），而 `occasionally` 意为偶尔/有时。"
+  ]
+}

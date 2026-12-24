@@ -1,0 +1,1122 @@
+{
+  "id": "22",
+  "domainId": "06",
+  "title": "Repairs, Maintenance & Building Works",
+  "subtitle": "Servicing, installations, spare parts, renovations, and contractor work.",
+  "cards": [
+    {
+      "id": "maintenance-repair",
+      "number": 1,
+      "patternTag": "Work scope",
+      "termA": {
+        "text": "maintenance",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "repair",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The technician is performing routine maintenance on the office copier.",
+        "question": "Is the copier currently broken?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is a routine checkup",
+            "isCorrect": true,
+            "feedback": "Correct. Maintenance is preventative work to keep equipment in good condition, not necessarily fixing a broken machine."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it needs to be fixed",
+            "isCorrect": false,
+            "feedback": "Not necessarily. A repair fixes an active fault, while maintenance prevents faults from happening."
+          }
+        ]
+      },
+      "explain": "Use maintenance for routine, preventative care to keep systems running. Use repair to fix a specific active malfunction or breakdown.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Routine "
+            },
+            {
+              "text": "maintenance",
+              "tone": "a",
+              "arrow": "preventative care",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is scheduled "
+            },
+            {
+              "text": "every three months",
+              "tone": "a",
+              "arrow": "regular schedule",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The emergency "
+            },
+            {
+              "text": "repair",
+              "tone": "b",
+              "arrow": "fixing a breakdown",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " was completed after the pipe burst."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Service Scope Comparison",
+        "headers": [
+          "Service Type",
+          "Primary Goal",
+          "Typical Trigger"
+        ],
+        "rows": [
+          {
+            "word": "maintenance",
+            "senseA": "prevent system failure",
+            "senseB": "calendar schedule"
+          },
+          {
+            "word": "repair",
+            "senseA": "fix active malfunction",
+            "senseB": "unexpected breakdown"
+          },
+          {
+            "word": "renovation",
+            "senseA": "improve or update site",
+            "senseB": "planned modernization"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, if a notice mentions",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "routine servicing",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", look for maintenance. If it mentions a",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "malfunction or leak",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", look for repair."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Is the elevator down for "
+            },
+            {
+              "text": "maintenance",
+              "tone": "a"
+            },
+            {
+              "text": " or is it broken?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "It is just a routine check, not an emergency "
+            },
+            {
+              "text": "repair",
+              "tone": "b"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renovate-construct",
+      "number": 2,
+      "patternTag": "Building works",
+      "termA": {
+        "text": "renovate",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "construct",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The contractor plans to renovate our existing lobby next month.",
+        "question": "Is the contractor building a brand-new facility?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, updating an existing space",
+            "isCorrect": true,
+            "feedback": "Correct. Renovating means updating or repairing an existing structure, not building a new one from scratch."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, building from the ground up",
+            "isCorrect": false,
+            "feedback": "Incorrect. Constructing is building a new structure, while renovating improves what is already there."
+          }
+        ]
+      },
+      "explain": "To renovate is to repair, paint, or update an existing room or building. To construct is to build a brand-new structure from the ground up.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "renovate",
+              "tone": "a",
+              "arrow": "update existing lobby",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the old conference room "
+            },
+            {
+              "text": "with new carpets",
+              "tone": "a",
+              "arrow": "cosmetic improvements",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "They will "
+            },
+            {
+              "text": "construct",
+              "tone": "b",
+              "arrow": "build brand new",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a new warehouse down the road."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Inspect Site",
+            "sub": "Assess current structure",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Renovate",
+            "sub": "Update existing rooms",
+            "tone": "a"
+          },
+          {
+            "label": "3. Construct",
+            "sub": "Build new additions",
+            "tone": "b"
+          },
+          {
+            "label": "4. Complete",
+            "sub": "Hand over keys",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look for clues like",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "old, existing, or repaint",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "for renovation. Look for",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "new site, foundation, or vacant lot",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for construction."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Facilities Management",
+        "subject": "Lobby Renovation Schedule",
+        "parts": [
+          {
+            "text": "We will "
+          },
+          {
+            "text": "renovate",
+            "tone": "a"
+          },
+          {
+            "text": " the main entrance starting Monday. Please use the side doors during this "
+          },
+          {
+            "text": "renovation",
+            "tone": "a"
+          },
+          {
+            "text": " period."
+          }
+        ]
+      }
+    },
+    {
+      "id": "plug-socket",
+      "number": 3,
+      "patternTag": "Part 1 Photo",
+      "termA": {
+        "text": "plug in",
+        "pos": "phrasal v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "socket",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "The technician is plugging the cable into the wall socket.",
+        "question": "What is the technician doing?",
+        "choices": [
+          {
+            "id": "connecting",
+            "label": "Connecting a device to power",
+            "isCorrect": true,
+            "feedback": "Correct. Plugging in is the action of inserting a power cord into an electrical outlet or socket."
+          },
+          {
+            "id": "unplugging",
+            "label": "Removing a power source",
+            "isCorrect": false,
+            "feedback": "Incorrect. To plug in is to connect, while to disconnect or unplug is to remove."
+          }
+        ]
+      },
+      "explain": "Plug in is the action of connecting a power cord. A socket is the physical wall outlet where the plug is inserted.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "plug in",
+              "tone": "a",
+              "arrow": "connect to power",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the server "
+            },
+            {
+              "text": "before testing",
+              "tone": "a",
+              "arrow": "pre-requisite step",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The power cord is "
+            },
+            {
+              "text": "inserted into",
+              "tone": "b",
+              "arrow": "placed inside",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the wall "
+            },
+            {
+              "text": "socket",
+              "tone": "b",
+              "arrow": "electrical outlet",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "plug in (action)",
+            "sub": "inserting the power cord",
+            "tone": "a",
+            "marker": "Action",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Connecting",
+            "blockedLabel": "Disconnected"
+          },
+          {
+            "label": "socket (object)",
+            "sub": "the wall outlet receiver",
+            "tone": "b",
+            "marker": "Target",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Receiving",
+            "blockedLabel": "Empty"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1 photos, look closely at the hands. If they are holding a cord near the wall, the statement often uses",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "plugging in",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "or",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "wall socket",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "restore-resume",
+      "number": 4,
+      "patternTag": "Service status",
+      "termA": {
+        "text": "restore",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "resume",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Power was restored to the building, so we can resume our work.",
+        "question": "What does restored mean in this context?",
+        "choices": [
+          {
+            "id": "returned",
+            "label": "Returned to working order",
+            "isCorrect": true,
+            "feedback": "Correct. To restore service means to bring it back to its normal, functional state."
+          },
+          {
+            "id": "paused",
+            "label": "Temporarily suspended",
+            "isCorrect": false,
+            "feedback": "Incorrect. Restoring brings service back, while suspending or pausing stops it."
+          }
+        ]
+      },
+      "explain": "To restore is to bring a system or service back to working order. To resume is to begin an activity or operation again after an interruption.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Technicians worked quickly to "
+            },
+            {
+              "text": "restore",
+              "tone": "a",
+              "arrow": "bring back power",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " network access."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The factory will "
+            },
+            {
+              "text": "resume",
+              "tone": "b",
+              "arrow": "restart operations",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " production "
+            },
+            {
+              "text": "on Monday",
+              "tone": "b",
+              "arrow": "start date",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "System vs. Activity Recovery",
+        "headers": [
+          "Verb",
+          "Applies To",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "restore",
+            "senseA": "systems, power, service",
+            "senseB": "Restore the database"
+          },
+          {
+            "word": "resume",
+            "senseA": "activities, work, production",
+            "senseB": "Resume the meeting"
+          },
+          {
+            "word": "reboot",
+            "senseA": "hardware, computers",
+            "senseB": "Reboot the server"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "You",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "restore a service",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "(like electricity or internet), but you",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "resume an action",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (like working or manufacturing)."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "When will they "
+            },
+            {
+              "text": "restore",
+              "tone": "a"
+            },
+            {
+              "text": " our internet connection?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "As soon as it is back, we can "
+            },
+            {
+              "text": "resume",
+              "tone": "b"
+            },
+            {
+              "text": " downloading the files."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expired-warranty",
+      "number": 5,
+      "patternTag": "Cost coverage",
+      "termA": {
+        "text": "covered by warranty",
+        "pos": "adj phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "expired",
+        "pos": "adj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "The repair costs are covered by warranty because we bought it last month.",
+        "question": "Does the customer have to pay for the repair?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, the manufacturer pays",
+            "isCorrect": true,
+            "feedback": "Correct. Covered by warranty means the manufacturer pays for the repairs under the service agreement."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they must pay full price",
+            "isCorrect": false,
+            "feedback": "Incorrect. If it is covered, the customer does not pay for the eligible repair work."
+          }
+        ]
+      },
+      "explain": "Covered by warranty means the manufacturer pays for repairs. Expired means the warranty period has ended, so the customer must pay.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The replacement parts are "
+            },
+            {
+              "text": "covered by warranty",
+              "tone": "a",
+              "arrow": "free of charge",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Since the agreement has "
+            },
+            {
+              "text": "expired",
+              "tone": "b",
+              "arrow": "no longer valid",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", we must pay "
+            },
+            {
+              "text": "for the service",
+              "tone": "b",
+              "arrow": "out-of-pocket cost",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "covered by warranty",
+            "sub": "free repairs allowed",
+            "tone": "a",
+            "marker": "Year 1",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Covered",
+            "blockedLabel": "Expired"
+          },
+          {
+            "label": "expired warranty",
+            "sub": "customer pays full price",
+            "tone": "b",
+            "marker": "Year 2",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Out of pocket",
+            "blockedLabel": "Free"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always check the dates in TOEIC letters. If a machine breaks down in Year 2 but the warranty",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "expired in Year 1",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", the repair is",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "not covered",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Facilities Operations · HQ Plaza",
+    "date": "October 14",
+    "subject": "Scheduled Maintenance & Elevator Service",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that our building contractors will perform routine "
+        },
+        {
+          "text": "maintenance",
+          "entryId": "maintenance"
+        },
+        {
+          "text": " on the main elevator shafts this weekend. As a result, the west elevator will be "
+        },
+        {
+          "text": "out of order",
+          "entryId": "outOfOrder"
+        },
+        {
+          "text": " starting Friday evening. A service "
+        },
+        {
+          "text": "technician",
+          "entryId": "technician"
+        },
+        {
+          "text": " will be on-site to resolve a minor mechanical "
+        },
+        {
+          "text": "malfunction",
+          "entryId": "malfunction"
+        },
+        {
+          "text": " detected during yesterday's inspection."
+        }
+      ],
+      [
+        {
+          "text": "We expect to "
+        },
+        {
+          "text": "restore",
+          "entryId": "restore"
+        },
+        {
+          "text": " full elevator service by Monday morning, allowing staff to "
+        },
+        {
+          "text": "resume",
+          "entryId": "resume"
+        },
+        {
+          "text": " normal operations. This work is fully "
+        },
+        {
+          "text": "covered by warranty",
+          "entryId": "coveredByWarranty"
+        },
+        {
+          "text": ", so no additional service fees will be incurred. We apologize for any temporary "
+        },
+        {
+          "text": "downtime",
+          "entryId": "downtime"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "maintenance": {
+        "id": "maintenance",
+        "term": "maintenance",
+        "pos": "n",
+        "meaning": "work keeping equipment or buildings in suitable condition",
+        "commonUse": "routine maintenance",
+        "watchFor": "Maintenance prevents or addresses faults; a repair is specific corrective work.",
+        "spokenText": "Please be advised that our building contractors will perform routine maintenance."
+      },
+      "outOfOrder": {
+        "id": "outOfOrder",
+        "term": "out of order",
+        "pos": "adj phrase",
+        "meaning": "not working or unavailable for use",
+        "commonUse": "be out of order",
+        "watchFor": "Not the same as out of stock; product availability differs from equipment function.",
+        "spokenText": "The west elevator will be out of order starting Friday evening."
+      },
+      "technician": {
+        "id": "technician",
+        "term": "technician",
+        "pos": "n",
+        "meaning": "person skilled in practical technical work",
+        "commonUse": "service technician",
+        "watchFor": "A technician can inspect or repair; appointment alone does not prove work complete.",
+        "spokenText": "A service technician will be on-site."
+      },
+      "malfunction": {
+        "id": "malfunction",
+        "term": "malfunction",
+        "pos": "n",
+        "meaning": "failure to operate correctly",
+        "commonUse": "report a malfunction",
+        "watchFor": "It need not be completely unusable.",
+        "spokenText": "We need to resolve a minor mechanical malfunction."
+      },
+      "restore": {
+        "id": "restore",
+        "term": "restore",
+        "pos": "v",
+        "meaning": "return operation or condition to previous working state",
+        "commonUse": "restore service",
+        "watchFor": "Expect to restore is forecast; not yet restored.",
+        "spokenText": "We expect to restore full elevator service by Monday morning."
+      },
+      "resume": {
+        "id": "resume",
+        "term": "resume",
+        "pos": "v",
+        "meaning": "begin again after interruption",
+        "commonUse": "resume operations",
+        "watchFor": "Resume as verb stresses second syllable; résumé is career document.",
+        "spokenText": "This will allow staff to resume normal operations."
+      },
+      "coveredByWarranty": {
+        "id": "coveredByWarranty",
+        "term": "covered by warranty",
+        "pos": "adj phrase",
+        "meaning": "eligible for remedies under specific warranty terms",
+        "commonUse": "be covered by warranty",
+        "watchFor": "Coverage may exclude labor or shipping.",
+        "spokenText": "This work is fully covered by warranty."
+      },
+      "downtime": {
+        "id": "downtime",
+        "term": "downtime",
+        "pos": "n",
+        "meaning": "period when a system is unavailable or idle",
+        "commonUse": "minimize downtime",
+        "watchFor": "Downtime is duration, not the cost itself.",
+        "spokenText": "We apologize for any temporary downtime."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The building manager scheduled routine ",
+        "options": [
+          "maintenance",
+          "repair"
+        ],
+        "correct": "maintenance",
+        "after": " to clean the air filters before summer starts.",
+        "why": "Cleaning filters before summer is preventative care, which is maintenance."
+      },
+      {
+        "id": "sl-2",
+        "before": "The company decided to ",
+        "options": [
+          "renovate",
+          "construct"
+        ],
+        "correct": "renovate",
+        "after": " the existing breakroom rather than building a new one.",
+        "why": "Renovating applies to updating an existing room, whereas constructing means building a new one."
+      },
+      {
+        "id": "sl-3",
+        "before": "Once the power grid is stable, we can ",
+        "options": [
+          "restore",
+          "resume"
+        ],
+        "correct": "resume",
+        "after": " our manufacturing operations.",
+        "why": "We resume activities or operations, while we restore systems or power."
+      },
+      {
+        "id": "sl-4",
+        "before": "Because the laptop was purchased last week, the screen replacement is ",
+        "options": [
+          "covered by warranty",
+          "expired"
+        ],
+        "correct": "covered by warranty",
+        "after": " and will cost us nothing.",
+        "why": "A recent purchase means the warranty is active and covers the cost, rather than being expired."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the office renovation?",
+        "options": [
+          "They are updating the current office space.",
+          "They are building a brand-new office headquarters."
+        ],
+        "correct": "They are updating the current office space.",
+        "transcript": [
+          {
+            "text": "We plan to "
+          },
+          {
+            "text": "renovate",
+            "tone": "a"
+          },
+          {
+            "text": " our main office space next month."
+          }
+        ],
+        "why": "Renovate means updating the existing space, not constructing a new headquarters."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What must the technician do first?",
+        "options": [
+          "Connect the device to the power outlet.",
+          "Unplug the device from the wall."
+        ],
+        "correct": "Connect the device to the power outlet.",
+        "transcript": [
+          {
+            "text": "Please "
+          },
+          {
+            "text": "plug in",
+            "tone": "b"
+          },
+          {
+            "text": " the diagnostic tool before starting the test."
+          }
+        ],
+        "why": "Plug in means to connect to the power source, which is required before starting."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The building manager hired a licensed ",
+      "options": [
+        "contractor",
+        "contract"
+      ],
+      "correct": "contractor",
+      "promptAfter": " to oversee the lobby renovations.",
+      "contrastNote": "A contractor is the person or company hired to do the work, whereas a contract is the written legal agreement itself."
+    }
+  },
+  "recap": [
+    {
+      "lead": "maintenance vs repair",
+      "summary": "Maintenance is scheduled preventative care; repair fixes an active breakdown."
+    },
+    {
+      "lead": "renovate vs construct",
+      "summary": "Renovate updates an existing structure; construct builds a brand-new one."
+    },
+    {
+      "lead": "plug in vs socket",
+      "summary": "Plug in is the action of connecting power; socket is the wall outlet receiver."
+    },
+    {
+      "lead": "restore vs resume",
+      "summary": "Restore brings back a service or system; resume restarts an activity or work."
+    },
+    {
+      "lead": "covered vs expired",
+      "summary": "Covered by warranty means free repairs; expired means the customer pays."
+    }
+  ]
+}

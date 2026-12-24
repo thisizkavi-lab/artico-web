@@ -27,6 +27,9 @@ import {
   parseSelfAssessment,
   selfAssessmentCopy,
 } from './selfAssessmentModel'
+import { useNotes } from './notes/notesStore'
+import { notesCopy } from './notes/notesStrings'
+import { NotesIcon } from './notes/NotesIcons'
 import './home.css'
 
 const orientationHref = '#/foundation/orientation/study'
@@ -145,6 +148,8 @@ export default function Home({ learning = emptyLearning, name = '' }) {
   const w = words(lang)
   const copy = homeCopy(lang)
   const practice = useLearnerStore()
+  const notes = useNotes()
+  const noteLabels = notesCopy(lang)
   const [clock, setClock] = useState(readGreetingClock)
   const [memoryReview, setMemoryReview] = useState(null)
   const { day: today, period, visit } = clock
@@ -220,9 +225,21 @@ export default function Home({ learning = emptyLearning, name = '' }) {
           />
         </Suspense>
       )}
-      <header className="path-heading"><h1>
-        {greeting.before}{greeting.name && <bdi dir="auto">{greeting.name}</bdi>}{greeting.after}
-      </h1></header>
+      <header className="path-heading ah-home-head">
+        <h1>
+          {greeting.before}{greeting.name && <bdi dir="auto">{greeting.name}</bdi>}{greeting.after}
+        </h1>
+        <a
+          className="ah-notes-btn"
+          href="#/notes"
+          onMouseEnter={() => prefetchHref('#/notes')}
+          onFocus={() => prefetchHref('#/notes')}
+        >
+          <NotesIcon name="notepad" size={16} />
+          <span>{noteLabels.myNotes}</span>
+          {notes.length > 0 && <span className="ah-notes-badge">{notes.length}</span>}
+        </a>
+      </header>
       <div className="ah-dashboard">
         <a
           className={'ah-feature ah-option--' + card.art}

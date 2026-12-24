@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "opposite-vs-adjacent-to",
+      "patternTag": "マップの方向",
+      "question": "学生会館と図書館の位置関係を表す語句はどれですか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "opposite (向かい側)",
+          "feedback": "opposite は、広場や通路、廊下を挟んで向かい合っていることを示します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "adjacent to (隣接して)",
+          "feedback": "adjacent to は共通の境界や壁を共有しているという意味であり、ここでは不適切です。"
+        }
+      ],
+      "explain": "opposite は空間、道路、廊下を挟んで向かい合っていることを意味し、一方 adjacent to はすぐ隣にあることや境界を共有していることを意味します。",
+      "heroGlosses": [
+        "The lecture theatre is opposite the main cafeteria.",
+        "The seminar room is adjacent to the laboratory."
+      ],
+      "heroArrows": [
+        [
+          "向かい側"
+        ],
+        [
+          "すぐ隣"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "IELTSの地図問題における位置関係",
+        "headers": [
+          "関係",
+          "配置",
+          "IELTSマップのキーワード"
+        ],
+        "rows": [
+          {
+            "senseA": "小道や廊下を挟んで向かい合っている",
+            "senseB": "基準となる地点から真向かいを見る"
+          },
+          {
+            "senseA": "壁や境界を共有している",
+            "senseB": "同じ側のすぐ隣"
+          }
+        ]
+      },
+      "note": "opposite と adjacent to を見分けるために、2つの場所の間に小道や廊下があるかどうかを常に確認してください。",
+      "dialogueGlosses": [
+        "Is the cloakroom next to the main entrance?",
+        "No, it is opposite the reception desk, just across the main corridor."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "turn-left-vs-on-your-left",
+      "patternTag": "道案内の視点",
+      "question": "話し手は、歩く方向を変えるように指示していますか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "はい、左に曲がってください",
+          "feedback": "話し手はピクニックエリアが左手にあると言っており、これは静的な位置であり、曲がる指示ではありません。"
+        },
+        {
+          "id": "opt-b",
+          "label": "いいえ、左手にあります",
+          "feedback": "on your left は、曲がることなく、現在の進路に対する目的地の位置を示します。"
+        }
+      ],
+      "explain": "turn left は進行方向を変える必要がある行動ですが、on your left は現在の前進運動に対するランドマークの静的な位置を表します。",
+      "heroGlosses": [
+        "At the junction, you should turn left to find the garden.",
+        "As you walk down the corridor, the office is on your left."
+      ],
+      "heroArrows": [
+        [
+          "方向転換"
+        ],
+        [
+          "左側"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 入って方向を確認",
+            "sub": "進行方向に向く"
+          },
+          {
+            "label": "2. まっすぐ進む",
+            "sub": "道沿いの目印を通り過ぎる"
+          },
+          {
+            "label": "3. 場所を確認",
+            "sub": "左右にあるものを見つける"
+          },
+          {
+            "label": "4. 曲がる（指示された場合）",
+            "sub": "左折の指示がある場合のみ方向を変える"
+          }
+        ]
+      },
+      "note": "左折という動作と、左手にあるという静的な位置を注意して聞き分けましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "Enter through the double doors, carry straight on past the reception, and the seminar room is on your left, just before the courtyard."
+    },
+    {
+      "id": "agree-on-vs-rule-out",
+      "patternTag": "チュートリアルの決定",
+      "question": "学生たちはアンケートを使用することに決めましたか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "はい、意見が一致しました",
+          "feedback": "彼らはそれを除外したため、使用しないことに決めました。"
+        },
+        {
+          "id": "opt-b",
+          "label": "いいえ、除外しました",
+          "feedback": "選択肢を rule out するとは、検討対象から外すことを意味します。"
+        }
+      ],
+      "explain": "agree on は選択肢を受け入れるという相互の決定に達することを意味し、rule out は選択肢を検討から外すことを意味します。",
+      "heroGlosses": [
+        "We managed to agree on the final presentation topic.",
+        "We had to rule out the first option due to a lack of sources."
+      ],
+      "heroArrows": [
+        [
+          "合意に達する"
+        ],
+        [
+          "除外する"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "パート3チュートリアルの決定追跡",
+        "rows": [
+          {
+            "why": "エッセイを優先してプレゼンテーションを除外した。"
+          },
+          {
+            "why": "話し手の双方がこの最終的な選択を受け入れている。"
+          }
+        ]
+      },
+      "note": "パート3では、話し手が複数の選択肢について議論することがよくあります。最終的に何に合意するかを特定する前に、何を除外したかを追跡してください。",
+      "dialogueGlosses": [
+        "Should we use the survey data for our presentation?",
+        "Actually, we should rule that out due to the small sample size, and agree on the case study instead."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "however-vs-moreover",
+      "patternTag": "レクチャーの道しるべ",
+      "question": "2つ目の節は、1つ目の節と対比していますか、それとも支持していますか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "対比している",
+          "feedback": "moreover は対比ではなく、補助的な情報を追加するために使用されます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "支持している",
+          "feedback": "moreover は、前の文を支持する追加的かつ補強的なポイントを示します。"
+        }
+      ],
+      "explain": "however は対比、条件付きの肯定、または反論を示し、一方 moreover は現在のポイントの追加または補強を示します。",
+      "heroGlosses": [
+        "The results were promising; however, more research is required.",
+        "The theory is elegant; moreover, it is supported by empirical data."
+      ],
+      "heroArrows": [
+        [
+          "しかし"
+        ],
+        [
+          "さらに"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "パート4のディスコースマーカー",
+        "headers": [
+          "マーカーの種類",
+          "機能",
+          "IELTSの一般的な例"
+        ],
+        "rows": [
+          {
+            "senseA": "対比や反論を示す",
+            "senseB": "but, on the other hand, yet"
+          },
+          {
+            "senseA": "支持や補強のポイントを加える",
+            "senseB": "furthermore, in addition, besides"
+          }
+        ]
+      },
+      "note": "パート4のレクチャーでは、however は視点の変化に備えさせ、moreover は話し手が同じ議論を拡張していることを示します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "The green belt initiative successfully preserved local biodiversity; however, it restricted housing development. Moreover, infrastructure costs rose significantly."
+    },
+    {
+      "id": "correlated-with-vs-caused-by",
+      "patternTag": "レクチャーの根拠",
+      "question": "その研究は、大気汚染が入院の直接の原因であることを証明していますか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "はい、直接の原因です",
+          "feedback": "相関関係は因果関係と同等ではありません。他の要因が関わっている可能性があります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "いいえ、相関しているだけです",
+          "feedback": "correlated with は統計的なつながりがあることを意味しますが、直接的な因果関係は証明されていません。"
+        }
+      ],
+      "explain": "correlated with は2つの変数間の統計的な関連性や結びつきを示し、一方 caused bｙ は直接的で証明された因果関係を示します。",
+      "heroGlosses": [
+        "The rise in temperature is correlated with increased energy consumption.",
+        "The power outage was caused by a severe lightning strike."
+      ],
+      "heroArrows": [
+        [
+          "関連している"
+        ],
+        [
+          "直接起因する"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "科学的証拠の分析",
+        "rows": [
+          {
+            "why": "相関関係は直接的な因果関係を意味しない。"
+          },
+          {
+            "why": "テキストには直接的な因果関係が明記されている。"
+          }
+        ]
+      },
+      "note": "パート4の多肢選択問題では注意してください。話し手が2つの要因が互いに関連していると述べていても、試験の選択肢では一方が他方によって引き起こされたと誤って主張されている場合があります。",
+      "dialogueGlosses": [
+        "The lecturer said increased screen time is correlated with poor sleep.",
+        "Yes, but she warned that sleep issues aren't necessarily caused by screens alone."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "会場案内にて",
+    "subject": "来場者のルートとプロジェクト計画",
+    "paragraphGlosses": [
+      "植物園へようこそ。正面玄関を抜けると、すぐ目の前に受付がございます。メインの歩道に沿って真っ直ぐ進んでいただくと、右手に温室が見えてきます。この温室は、左手にあるバラ園のちょうど反対側に位置しています。",
+      "フィールドワークでは、2つのメインパスが交差するジャンクションで集合する必要があります。研究室は、メイン展示ホールの隣にある木造パビリオンの中にあります。チュートリアルが始まる前に迷子にならないよう、しっかり確認しましょう。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "人々が会場に入場するポイント、またはゲート",
+        "watchFor": "「main entrance（メインエントランス）」を側面の非常口と混同しないように注意してください。"
+      },
+      "e2": {
+        "meaning": "訪問者が情報を得るための歓迎エリア、または受付デスク",
+        "watchFor": "受付に到着する前と後のどちらで曲がる必要があるかに耳を傾けてください。"
+      },
+      "e3": {
+        "meaning": "移動方向を基準として、聞き手の右手側に位置すること",
+        "watchFor": "これは移動に対する相対的なものであり、固定された方位ではありません。"
+      },
+      "e4": {
+        "meaning": "基準となるポイントの真向かいにある、または挟んだ向かい側にあること",
+        "watchFor": "2つの場所を隔てる廊下や通路があることを確認してください。"
+      },
+      "e5": {
+        "meaning": "曲がらずに同じ方向へ前進し続けること",
+        "watchFor": "「carry straight on（真っ直ぐ進む）」と指示された場合、最初の交差点で曲がらないようにしてください。"
+      },
+      "e6": {
+        "meaning": "共通の壁や境界を共有していること、またはその隣にあること",
+        "watchFor": "「opposite（反対側）」とは異なり、隣接する建物を隔てる通路や廊下はありません。"
+      },
+      "e7": {
+        "meaning": "2つ以上の小道、道路、または廊下が交わる地点",
+        "watchFor": "ジャンクションで左右どちらに曲がるべきかよく聞き取ってください。"
+      },
+      "e8": {
+        "meaning": "車両通行止めとなっている、歩行者専用の指定ルート",
+        "watchFor": "「pedestrian path（歩行者用通路）」とメインの自転車専用レーンを区別してください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "カフェとギフトショップがホールを挟んで向き合っているため、「Opposite」が正解です。",
+      "交差点で方向を変えるために必要な動作動詞句であるため、「Turn left」が正解です。",
+      "最終決定として提案を受け入れたため、「Agree on」が正解です。",
+      "統計的な関連性が観察されているものの、他の要因により直接的な因果関係の証明が妨げられているため、「Correlated with」が正解です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "管理事務所はどこにありますか？",
+        "options": [
+          "メインホールの反対側",
+          "メインホールの隣"
+        ],
+        "transcriptGloss": "管理事務所はメインホールの隣にあり、西側の壁を共有しています。",
+        "why": "壁を共有しているということは、反対側ではなく隣接しているということです。"
+      },
+      {
+        "id": "l2",
+        "question": "学生たちはプレゼンのトピックについてどう決めましたか？",
+        "options": [
+          "海岸侵食のトピックに同意した。",
+          "海岸侵食のトピックを除外した。"
+        ],
+        "transcriptGloss": "初めは海岸侵食を検討しましたが、最近のデータが不足しているため除外せざるを得ませんでした。",
+        "why": "データの制限により、海岸侵食のトピックは見送られました。"
+      }
+    ],
+    "confusableNote": "「Correlation（相関関係）」は統計的な関係を示しますが、「causation（因果関係）」には直接的かつ排他的なメカニズムの証明が必要です。"
+  },
+  "recap": [
+    "「Opposite」は空間を挟んで向き合っていることを意味し、「adjacent to」は共通の境界や壁を共有していることを意味します。",
+    "「Turn left」は方向を変える動作ですが、「on your left」は視点に対する静的な位置を説明しています。",
+    "「Agree on」は選択肢を受け入れることを示し、「rule out」は検討対象から排除することを意味します。",
+    "「However」は対照的なポイントを導入し、「moreover」は議論に補足情報を追加します。",
+    "「Correlated with」は相互関係を示し、「caused by」は直接的な原因と結果のつながりを示します。"
+  ]
+}

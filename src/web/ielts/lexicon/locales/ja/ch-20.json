@@ -1,0 +1,342 @@
+{
+  "cards": [
+    {
+      "id": "smooth-repair",
+      "patternTag": "Smooth repair",
+      "question": "話し手はなぜここで 'what I mean is' を使っているのでしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "言い間違いを修正し、自分の主張をスムーズに明確にするため",
+          "feedback": "流暢さを損なうことなく、自分自身で言い直しをすることができます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "トピックを完全に忘れてしまったことを示すため",
+          "feedback": "話し手は自分の主張を明確にしようとしており、トピックを諦めているわけではありません。"
+        }
+      ],
+      "explain": "言い間違いをしたときに言葉に詰まってしまうのではなく、'what I mean is' や 'more precisely' を使ってアイデアを言い換え、話の流れを維持しましょう。",
+      "heroGlosses": [
+        "The project was a failure... what I mean is, it did not meet its initial targets.",
+        "He decided to freeze up when he forgot the exact word."
+      ],
+      "heroArrows": [
+        [
+          "明確化"
+        ],
+        [
+          "話すのをやめる"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 一時停止",
+            "sub": "短く立ち止まる"
+          },
+          {
+            "label": "2. 修正",
+            "sub": "'what I mean is' を使う"
+          },
+          {
+            "label": "3. 言い換え",
+            "sub": "明確に説明する"
+          }
+        ]
+      },
+      "note": "'what I mean is' を使うことで、スピーキングテスト中に言葉に詰まるのを防ぐことができます。",
+      "dialogueGlosses": [
+        "Do you think people should rely more on public transport?",
+        "Yes, or what I mean is, it is the most sustainable option we have."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "paraphrasing-gaps",
+      "patternTag": "Paraphrasing gaps",
+      "question": "忘れてしまった単語を説明することは、受験者のスコアにどのように影響しますか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "高度な言い換え（パラフレーズ）スキルを示すことができます",
+          "feedback": "言葉に詰まった部分を説明して補うことは、豊かな語彙力を示し、話の流れを維持することにつながります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "正確な単語が出てこなかったため、スコアが下がります",
+          "feedback": "IELTSの評価基準では、特定の単語が出てこなくても、効果的な言い換えができれば評価されます。"
+        }
+      ],
+      "explain": "特定の名詞が思い出せないときは、'a kind of' や 'it's used for' を使ってそれを説明しましょう。これにより、流暢さを高く保ち、諦めずに話し続けることができます。",
+      "heroGlosses": [
+        "It's a kind of device that measures wind speed.",
+        "Instead of giving up, she described the object's purpose."
+      ],
+      "heroArrows": [
+        [
+          "おおよそのカテゴリー"
+        ],
+        [
+          "完全に立ち止まる"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "言い換え vs 諦めること",
+        "rows": [
+          {
+            "why": "未知の用語をスムーズに言い換えることで、流暢さが維持され、対応力の高さを示すことができます。"
+          },
+          {
+            "why": "完全に諦めてしまうと話の流れが止まり、語彙力と流暢さの両方のスコアが下がります。"
+          }
+        ]
+      },
+      "note": "'a kind of' を使うことで、語彙の壁に直面したときに諦めてしまうのを防ぐことができます。",
+      "dialogueGlosses": [],
+      "noticeGloss": "受験者が 'anemometer'（風速計）のような特定の用語を忘れてしまった場合、'a kind of wind-measuring tool'（風を測定する一種の道具）と言うことで、流暢さを保ち、高い語彙力（Lexical Resource）のスコアを確保できます。"
+    },
+    {
+      "id": "polite-clarification",
+      "patternTag": "Polite clarification",
+      "question": "パート3において、なぜ 'What?' よりも 'Could you rephrase that?' の方が好ましいのでしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "フォーマルな言葉遣いを維持し、丁寧なコミュニケーションスキルを示すことができるため",
+          "feedback": "丁寧でフォーマルであり、テストのプロフェッショナルな言葉遣いに適しています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "より短く、試験官にとって理解しやすいため",
+          "feedback": "実際にはこちらの方が長いですが、その丁寧な言葉遣いこそが適切とされる理由です。"
+        }
+      ],
+      "explain": "パート3では、質問が非常に抽象的になることがあります。試験官に丁寧に言い換えを求めることは完全に許容されますが、'What?' と言うのはカジュアルすぎます。",
+      "heroGlosses": [
+        "I'm sorry, Could you rephrase that? I want to make sure I understand.",
+        "Saying What? sounds too informal for this exam."
+      ],
+      "heroArrows": [
+        [
+          "丁寧な依頼"
+        ],
+        [
+          "唐突すぎる"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "聞き返しの言葉遣いの比較",
+        "headers": [
+          "表現",
+          "言葉遣い",
+          "スコアへの影響"
+        ],
+        "rows": [
+          {
+            "senseA": "丁寧 / フォーマル",
+            "senseB": "プロフェッショナルなトーンを維持し、理解のための戦略を示す"
+          },
+          {
+            "senseA": "カジュアル / 唐突",
+            "senseB": "フォーマルな言葉遣いを乱し、ぶっきらぼうに聞こえる可能性がある"
+          }
+        ]
+      },
+      "note": "言葉遣いをフォーマルに保つために、'What?' のような唐突な表現ではなく、'Could you rephrase that?' を好んで使うようにしましょう。",
+      "dialogueGlosses": [
+        "How do you perceive the ramifications of urbanization on local ecosystems?",
+        "Could you rephrase that? I want to ensure I answer accurately."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "noun-verb-stress",
+      "patternTag": "Noun vs verb stress",
+      "question": "どちらの単語が第1音節にストレス（強勢）を置きますか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "名詞の 'REcord'",
+          "feedback": "英語の2音節の名詞の多くは、第1音節にストレスを置きます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "動詞の 'reCORD'",
+          "feedback": "2音節の動詞の多くは、第2音節にストレスを置きます。"
+        }
+      ],
+      "explain": "多くの英単語は、文法的な機能（品詞）によってストレスの位置が変わります。名詞は通常、第1音節が強く発音され、動詞は第2音節が強く発音されます。",
+      "heroGlosses": [
+        "We need to keep a REcord of the data.",
+        "We must reCORD the data."
+      ],
+      "heroArrows": [
+        [
+          "名詞（第1音節）"
+        ],
+        [
+          "動詞（第2音節）"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "名詞と動詞のストレスの移動",
+        "headers": [
+          "基本の単語",
+          "名詞のストレス（第1音節）",
+          "動詞のストレス（第2音節）"
+        ],
+        "rows": [
+          {
+            "senseA": "REcord（例: 記録を残す）",
+            "senseB": "reCORD（例: データを記録する）"
+          },
+          {
+            "senseA": "PREsent（例: プレゼントを贈る）",
+            "senseB": "preSENT（例: 調査結果を発表する）"
+          },
+          {
+            "senseA": "INcrease（例: 大幅な増加）",
+            "senseB": "inCREASE（例: 生産量を増やす）"
+          }
+        ]
+      },
+      "note": "名詞の 'REcord' と動詞の 'reCORD' の対比をマスターすることは、発音のスコア向上につながります。",
+      "dialogueGlosses": [
+        "How do scientists track global temperature changes?",
+        "They keep a detailed REcord, and they reCORD changes every hour."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "repair-vs-emphasis",
+      "patternTag": "Repair vs emphasis",
+      "question": "この文における 'actually' の機能は何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "事実の言い間違いを穏やかに修正するため",
+          "feedback": "'Actually' は、軽微な誤りや誤解を修正するのに最適です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "日付が非常に重要であったことを強調するため",
+          "feedback": "強調を加えるには 'in fact' が使われますが、'actually' は修正のために使われます。"
+        }
+      ],
+      "explain": "言い間違いや誤解を穏やかに修正するには 'actually' を使います。前の発言に基づいて、より強い補強となる詳細を加えるには 'in fact' を使います。",
+      "heroGlosses": [
+        "I thought it was easy, but actually it was quite challenging.",
+        "The test was hard; in fact, it was the hardest I've taken."
+      ],
+      "heroArrows": [
+        [
+          "穏やかな修正"
+        ],
+        [
+          "より強い詳細の追加"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Actually と In Fact",
+        "rows": [
+          {
+            "why": "'Actually' は、前の発言や前提に対する穏やかな修正を示します。"
+          },
+          {
+            "why": "'In fact' は、誤りを修正するのではなく、前の主張を補強し、さらに発展させます。"
+          }
+        ]
+      },
+      "note": "言い間違いの修正には 'actually' を使い、より強い詳細を加えるには 'in fact' を使いましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "'actually' と 'in fact' を混同して使わないようにしましょう。事実の言い間違いを修正する必要があるときは 'actually' を使い、より強い根拠を伴って主張を展開したいときは 'in fact' を使います。"
+    }
+  ],
+  "scene": {
+    "label": "スピーキング・パート3の回答にて",
+    "subject": "Grid Battery Storage",
+    "paragraphGlosses": [
+      "そうですね、系統用蓄電池は再生可能エネルギーにとって極めて重要です。風力発電を見ると、出力が非常に変動しやすいです。簡単に言えば、余剰電力を蓄えるシステムが必要です。それは一種の... 需要がピークに達するまで電気を保持する巨大なバックアップシステムです。より正確に言えば、発電量が急激に低下したときに都市全体の送電網を安定させるものです。",
+      "しかし、これらの施設を建設するには健全な投資が必要です。これについて、ある専門家のアドバイスを読んだことがあります。初期費用は高いものの、経済的なメリットは明らかです。もし投資を怠れば、私たちは都市を停電に対して脆弱なまま放置することに... すみません、言い間違えました... 放置することになるかもしれません。",
+      "実際の機械を見ると、ある部品があります... 正確な単語が思い出せないのですが、それは... 直流を交流に変換するために使われるものです。つまり、インバーターのことです。これがなければ、蓄えられたエネルギーは家電製品には使えません。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "正確な単語が出てこないときに、おおよそのカテゴリーを定義する",
+        "watchFor": "カテゴリーは正確である必要があります。難解な単語を探して沈黙してしまわないようにしましょう。"
+      },
+      "e2": {
+        "meaning": "一般的な表現を正確な意味へと絞り込む",
+        "watchFor": "修正によって場所や意味がより明確になるときに使用します。単に洗練されているように見せるために使うのではありません。"
+      },
+      "e3": {
+        "meaning": "推奨、アドバイス",
+        "watchFor": "名詞の 'advice' は無声音の /s/ で終わり、動詞の 'advise' は有声音の /z/ で終わります。また、'advice' は不可算名詞なので 'an advice' とは言えません。"
+      },
+      "e4": {
+        "meaning": "経済に関連するもの",
+        "watchFor": "'Economic' は経済に関する記述に使い、'economical' は無駄がない（経済的な、節約になる）ことを意味します。これらは混同して使用できません。"
+      },
+      "e5": {
+        "meaning": "直前に言ったことを直接修正する",
+        "watchFor": "重要な事実の誤りは一度だけ修正します。謝罪は必須ではなく、繰り返す必要もありません。"
+      },
+      "e6": {
+        "meaning": "一時的に単語が思い出せないことを認めつつ、話を続ける",
+        "watchFor": "すぐに意味を説明して話を続けましょう。試験官が単語を教えてくれることを期待してはいけません。"
+      },
+      "e7": {
+        "meaning": "伝えたいアイデアを別の方法で説明する",
+        "watchFor": "アイデアを明確に説明しましょう。明確な説明を伴わずに、まったく同じフレーズを繰り返すだけになってはいけません。"
+      },
+      "e8": {
+        "meaning": "目的を通じてアイテムを説明する",
+        "watchFor": "'Used for + 名詞/-ing' は目的を説明します。'it is used to + 動詞' も目的を表しますが、過去の習慣を表す 'I used to + 動詞の原形' とは異なります。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Advice' は不可算名詞であり、'advise' は動詞です。",
+      "'Economic' は経済に関連し、'economical' はコスト削減や節約を意味します。",
+      "イギリス英語では、'practise' が動詞で、'practice' が名詞です。",
+      "動詞の 'reCORD' は、名詞の 'REcord' とは異なり、第2音節にストレスが置かれます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "受験者が 'what I mean is' と言うとき、何をしているのでしょうか？",
+        "options": [
+          "言い間違いをスムーズに修正している",
+          "トピックについて知らないことを認めている"
+        ],
+        "transcriptGloss": "The rate of adoption was slow, or what I mean is, it took longer than expected to gain traction.",
+        "why": "'what I mean is' というフレーズを使うことで、話し手は不自然な間を置くことなく、言い換えて明確にすることができます。"
+      },
+      {
+        "id": "l2",
+        "question": "名詞の 'present' では、どちらの音節にストレスが置かれますか？",
+        "options": [
+          "第1音節",
+          "第2音節"
+        ],
+        "transcriptGloss": "The examiner gave me a PREsent of a book after the interview.",
+        "why": "'present' のような名詞は第1音節にストレスが置かれますが、動詞は第2音節にストレスが置かれます。"
+      }
+    ],
+    "confusableNote": "'Historical' は歴史に関連することを意味し、'historic' は歴史上非常に重要であることを意味します。"
+  },
+  "recap": [
+    "完全に立ち止まってしまうのではなく、修正フレーズを使ってスムーズに言い間違いを直しましょう。",
+    "語彙の壁に直面したときは、言い換え（パラフレーズ）を行うことで、語彙力（Lexical Resource）のスコアを維持しましょう。",
+    "パート3では、フォーマルな言葉遣いを維持するために、丁寧に聞き返しを行いましょう。",
+    "名詞は第1音節に、動詞は第2音節にストレスが移動することを覚えておきましょう。",
+    "言い間違いの修正には 'actually' を使い、より強い詳細を加えて主張を補強するには 'in fact' を使いましょう。"
+  ]
+}

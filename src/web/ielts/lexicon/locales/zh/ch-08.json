@@ -1,0 +1,343 @@
+{
+  "cards": [
+    {
+      "id": "eligible-vs-guaranteed",
+      "patternTag": "资格与名额",
+      "question": "如果你符合停车计划的条件，你一定能拿到许可证吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不，你只是有权申请。",
+          "feedback": "符合条件（Eligibility）意味着你满足申请标准，但由于名额有限，并不保证（guaranteed）一定能获得车位。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，符合条件就确保了会为你保留一个车位。",
+          "feedback": "这是一个常见的陷阱：满足基本要求并不保证最终的分配。"
+        }
+      ],
+      "explain": "符合条件（eligible）意味着你满足申请或被考虑的必要条件，而保证（guaranteed）的结果则意味着你的名额或权益是绝对有保障的。",
+      "heroGlosses": [
+        "所有注册会员都有资格申请停车许可证。",
+        "然而，由于车位有限，并不保证一定能有停车位。"
+      ],
+      "heroArrows": [
+        [
+          "有资格申请"
+        ],
+        [
+          "确保获得名额"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 满足标准",
+            "sub": "获得资格"
+          },
+          {
+            "label": "2. 提交申请",
+            "sub": "审核中"
+          },
+          {
+            "label": "3. 最终分配",
+            "sub": "保证名额"
+          }
+        ]
+      },
+      "note": "在雅思普通培训类（G类）阅读中，要注意那些“符合条件”（eligible）仅是第一步，而只有在正式确认后才能“保证”（guaranteed）获得名额的规则。",
+      "dialogueGlosses": [
+        "我完成了培训，那我有资格获得周末轮班津贴吗？",
+        "你有资格申请，但只有在你实际被排到那些班次时，津贴才是保证能拿到的。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "compulsory-vs-optional",
+      "patternTag": "义务程度",
+      "question": "访客可以自主选择不参加安全引导培训吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不可以，因为这是强制性的。",
+          "feedback": "强制性（Compulsory）意味着这是一项必须遵守的强制性规定。"
+        },
+        {
+          "id": "opt-b",
+          "label": "可以，因为在某些区域这是自选的。",
+          "feedback": "只有办公室马甲的规定是自选的；安全引导培训本身是强制性的。"
+        }
+      ],
+      "explain": "强制性（compulsory）的行为是规则或法律严格要求的，而自选性（optional）的行为则取决于你的个人选择。",
+      "heroGlosses": [
+        "所有现场访客都必须参加早晨的安全简报会。",
+        "下午的社交聚会完全是自愿参加的，但建议参加。"
+      ],
+      "heroArrows": [
+        [
+          "严格要求"
+        ],
+        [
+          "自愿的"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "工作场所要求与偏好",
+        "headers": [
+          "类别",
+          "强制性",
+          "自选性"
+        ],
+        "rows": [
+          {
+            "senseA": "法律要求（钢头工作鞋）",
+            "senseB": "额外舒适用品（缓震鞋垫）"
+          },
+          {
+            "senseA": "年度合规培训模块",
+            "senseB": "职业发展研讨会"
+          }
+        ]
+      },
+      "note": "注意文本中的同义词：compulsory（强制的）通常对应 'mandatory' 或 'required'，而 optional（自选的）则对应 'discretionary' 或 'at your own choice'。",
+      "dialogueGlosses": [
+        "我们必须在周五中午之前提交工时表吗？",
+        "是的，这是强制性的。不过，在任务中添加备注完全是自愿的。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "waive-vs-refund",
+      "patternTag": "费用规则",
+      "question": "如果公司免除（waive）了一笔费用，会发生什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "你一开始就根本不需要支付它。",
+          "feedback": "免除（waive）费用意味着自愿放弃或取消支付该费用的要求。"
+        },
+        {
+          "id": "opt-b",
+          "label": "他们退还你已经支付的钱。",
+          "feedback": "退还已支付的款项是退款（refund），而不是免除（waiver）。"
+        }
+      ],
+      "explain": "免除（waive）费用是指在付款前取消该项收费，而退款（refund）则是指退还已经支付的款项。",
+      "heroGlosses": [
+        "管理部门决定免除学生申请人的注册费。",
+        "只有在活动取消的情况下，他们才会退还你的押金。"
+      ],
+      "heroArrows": [
+        [
+          "取消收费"
+        ],
+        [
+          "退还已付钱款"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "费用调整",
+        "headers": [
+          "操作",
+          "时机",
+          "财务影响"
+        ],
+        "rows": [
+          {
+            "senseA": "付款前",
+            "senseB": "将应付余额降至零"
+          },
+          {
+            "senseA": "付款处理后",
+            "senseB": "将现金退回你的账户"
+          }
+        ]
+      },
+      "note": "注意不可退还的押金：即使无法退款（refund），你有时也可以要求他们免除（waive）未来的预订费。",
+      "dialogueGlosses": [
+        "因为我的航班延误了，酒店会退还我的预订款吗？",
+        "促销价格无法退款，但他们可能会免除你下次入住的改签费。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "prior-notice-vs-effective-immediately",
+      "patternTag": "通知期限",
+      "question": "如果一项安全停职是立即生效的，它什么时候开始？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "立刻开始，没有任何延迟。",
+          "feedback": "立即生效（Effective immediately）意味着没有缓冲期，变更立即适用。"
+        },
+        {
+          "id": "opt-b",
+          "label": "在24小时的宽限期之后。",
+          "feedback": "宽限期或提前警告被称为提前通知（prior notice）。"
+        }
+      ],
+      "explain": "提前通知（prior notice）是在变更发生前给出的提前警告，而立即生效（effective immediately）则意味着规则或决定瞬间适用。",
+      "heroGlosses": [
+        "你在终止合同前必须提前两周通知。",
+        "新的安全协议立即生效，没有宽限期。"
+      ],
+      "heroArrows": [
+        [
+          "提前警告"
+        ],
+        [
+          "立刻开始"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "需要提前48小时",
+            "okLabel": "有效变更",
+            "blockedLabel": "收取费用"
+          },
+          {
+            "sub": "无警告期",
+            "okLabel": "现已生效",
+            "blockedLabel": "不适用"
+          }
+        ]
+      },
+      "note": "在工作场所通知中，寻找与提前通知（prior notice）相关的具体时间框架（例如“书面通知”），并将其与立即生效（effective immediately）的即时行动进行对比。",
+      "dialogueGlosses": [
+        "我可以不提前通知就取消健身房会员资格吗？",
+        "不行，但如果你搬迁，在出示地址证明后，取消将立即生效。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "exempt-from-vs-liable-for",
+      "patternTag": "例外与责任",
+      "question": "注册慈善机构必须缴纳年度税款吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不需要，他们被免除了这项费用。",
+          "feedback": "免除（exempt from）某项费用意味着你在法律上被免去了支付该费用的义务。"
+        },
+        {
+          "id": "opt-b",
+          "label": "是的，他们对此负有法律责任。",
+          "feedback": "他们对处理费负有责任（liable for），但免于缴纳年度税款。"
+        }
+      ],
+      "explain": "免除（exempt from）意味着免除某项规则、义务或付款，而负责（liable for）则意味着对某项成本或损失负有法律责任或解释义务。",
+      "heroGlosses": [
+        "老年人免收标准门票费。",
+        "租户对房屋造成的任何损坏负有赔偿责任。"
+      ],
+      "heroArrows": [
+        [
+          "免除"
+        ],
+        [
+          "负责"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "合同条款分析",
+        "rows": [
+          {
+            "why": "他们免于缴纳税款，但仍需承担更换费用。"
+          },
+          {
+            "why": "文本明确指出他们免于支付这一特定费用。"
+          }
+        ]
+      },
+      "note": "在雅思考试中，要注意细节条款：免除（exempt from）某项费用并不意味着你不需要对其他相关费用承担责任（liable for）。",
+      "dialogueGlosses": [
+        "如果我自己打扫干净，可以免交清洁费吗？",
+        "不行，无论房间状况如何，所有客人都必须承担标准服务费。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在工作场所通知中",
+    "subject": "会员条款与退款政策",
+    "paragraphGlosses": [
+      "为了使用这些设施，所有居民必须申请会员卡。虽然居住在该地区的任何人都有资格（eligible）加入，但持有会员卡并不能保证（guarantee）在高峰时段上课。强烈建议提前预订这些课程以确保名额。",
+      "请注意，年度注册费一经处理，严格不予退还（non-refundable）。然而，中心经理可以决定为提交身份证明的低收入申请人免除（waive）此项费用。所有会员在进入时必须出示会员卡；为了安全审计，这一规定是强制性的（compulsory）。",
+      "每张通行证的有效期（validity）自签发之日起整整十二个日历月。如果您未能在到期日前续期，您将失去（forfeit）任何累积的会员积分，并必须支付重新激活费。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "满足规定的条件以被考虑或接受某物",
+        "watchFor": "符合条件（Eligibility）并不保证一定会被选中或获得付款。"
+      },
+      "e2": {
+        "meaning": "在活动或指定时间之前",
+        "watchFor": "到达前预订与在门口购买不同。"
+      },
+      "e3": {
+        "meaning": "在普通规定条款下不可退还",
+        "watchFor": "可能仅适用于某一项费用，而非付款的每个部分；请阅读例外条款。"
+      },
+      "e4": {
+        "meaning": "放弃一项权利或免除通常的要求",
+        "watchFor": "潜在的免除（waiver）并非自动免除；它需要获得批准。"
+      },
+      "e5": {
+        "meaning": "规则所要求的",
+        "watchFor": "推荐或鼓励并不意味着是强制性的（compulsory）。"
+      },
+      "e6": {
+        "meaning": "官方接受的期限或条件",
+        "watchFor": "有效期（Validity）也可能受到地点或使用者的限制，而不仅仅是时间。"
+      },
+      "e7": {
+        "meaning": "因某种条件而失去权利、金钱或福利",
+        "watchFor": "除非提及其他费用，否则仅失去所说明的福利。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "符合条件（Eligibility）仅意味着你有资格申请；它并不保证你一定会获得资助。",
+      "免除（waive）费用是指在付款前取消它，而退款（refund）则是退还已经支付的钱。",
+      "“立即生效”（Effective immediately）意味着立刻开始，没有任何警告期。",
+      "慈善机构被免除或免于纳税，这被称为“免除”（exempt from）。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "安全研讨会对兼职员工是自选的吗？",
+        "options": [
+          "不是，所有员工都必须参加。",
+          "是的，只有全职员工必须参加。"
+        ],
+        "transcriptGloss": "请注意，无论合同类型如何，安全研讨会对所有人都是强制性的。",
+        "why": "发言者表示该研讨会对所有人都是强制性的，这意味着对兼职员工来说它不是自选的。"
+      },
+      {
+        "id": "l2",
+        "question": "客户拿回钱了吗？",
+        "options": [
+          "是的，他们收到了退款。",
+          "没有，他们下次预订的费用被免除了。"
+        ],
+        "transcriptGloss": "我们无法为这张票办理现金退款，但我们很乐意免除您下次行程的预订费。",
+        "why": "发言者明确拒绝了退款，而是提供了下次预订的费用免除。"
+      }
+    ],
+    "confusableNote": "符合条件（Eligibility）是指满足参与的标准，而保证（guarantee）则是确保一个特定的结果。"
+  },
+  "recap": [
+    "符合条件（Eligibility）意味着你满足申请标准，而保证（guaranteed）则意味着结果是100%确定的。",
+    "强制性（Compulsory）规则必须根据法律或政策遵守，而自选性（optional）行为则完全是自愿的。",
+    "免除（waive）是在付款前取消收费；退款（refund）是在付款后退还钱款。",
+    "提前通知（Prior notice）要求在变更前进行提前警告，而立即生效（effective immediately）意味着立刻开始。",
+    "免除（exempt）免去了你的义务或费用，而负责（liable）则使你在法律上对其承担责任。"
+  ]
+}

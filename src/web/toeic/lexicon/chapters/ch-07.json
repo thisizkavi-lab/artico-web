@@ -1,0 +1,1068 @@
+{
+  "id": "07",
+  "domainId": "02",
+  "title": "Pay, Shifts & Workplace Policies",
+  "subtitle": "Compensation, overtime, leave requests, and policy decisions.",
+  "cards": [
+    {
+      "id": "salary-wage",
+      "number": 1,
+      "patternTag": "Compensation type",
+      "termA": {
+        "text": "salary",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "wage",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The position offers a competitive annual salary of eighty thousand dollars.",
+        "question": "Is this pay calculated by the hour?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is a fixed yearly rate",
+            "isCorrect": true,
+            "feedback": "Correct. Salary refers to a fixed yearly or monthly amount, whereas wage is typically paid by the hour."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is based on hourly shifts",
+            "isCorrect": false,
+            "feedback": "Incorrect. An annual salary is a fixed yearly sum, not an hourly wage rate."
+          }
+        ]
+      },
+      "explain": "Use salary for fixed yearly or monthly compensation. Use wage for pay calculated by the hour or week.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The position offers a competitive annual "
+            },
+            {
+              "text": "salary",
+              "tone": "a",
+              "arrow": "fixed yearly pay",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of eighty thousand dollars."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Warehouse workers earn an hourly "
+            },
+            {
+              "text": "wage",
+              "tone": "b",
+              "arrow": "paid per hour",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of twenty pounds."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Pay structures compared",
+        "headers": [
+          "Pay Type",
+          "Calculation Basis",
+          "Typical Schedule"
+        ],
+        "rows": [
+          {
+            "word": "salary",
+            "senseA": "Fixed annual or monthly sum",
+            "senseB": "Full-time professional roles"
+          },
+          {
+            "word": "wage",
+            "senseA": "Hourly or weekly rate",
+            "senseB": "Shift-based or temporary roles"
+          },
+          {
+            "word": "overtime pay",
+            "senseA": "Extra rate for additional hours",
+            "senseB": "Hourly workers exceeding limit"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, a job description listing an",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "annual salary",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "will not vary based on weekly hours, while an",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "hourly wage",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " depends directly on timesheet records."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Is the new supervisor role paid an hourly "
+            },
+            {
+              "text": "wage",
+              "tone": "b"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, it is a permanent position with a fixed annual "
+            },
+            {
+              "text": "salary",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leave-absence",
+      "number": 2,
+      "patternTag": "Time-off status",
+      "termA": {
+        "text": "leave",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "absence",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "Mr. Vance requested a two-week medical leave of absence.",
+        "question": "Is Mr. Vance leaving the company permanently?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, he is taking authorized time off",
+            "isCorrect": true,
+            "feedback": "Correct. As a noun, leave means authorized time away from work, not resigning or quitting."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, he has resigned from his post",
+            "isCorrect": false,
+            "feedback": "Incorrect. Leave as a noun means approved time off, not permanent departure."
+          }
+        ]
+      },
+      "explain": "Leave is the formal, authorized time off granted by an employer. Absence is the state of being away, which can be planned or unplanned.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "She is taking three weeks of paid "
+            },
+            {
+              "text": "leave",
+              "tone": "a",
+              "arrow": "authorized time off",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to care for her mother."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Any unexcused "
+            },
+            {
+              "text": "absence",
+              "tone": "b",
+              "arrow": "state of being away",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must be reported to HR immediately."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Request Leave",
+            "sub": "Submit formal time-off form",
+            "tone": "a"
+          },
+          {
+            "label": "2. HR Approval",
+            "sub": "Manager authorizes request",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Planned Absence",
+            "sub": "Employee is away from work",
+            "tone": "b"
+          },
+          {
+            "label": "4. Return to Duty",
+            "sub": "Resume regular shift schedule",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse the noun",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "leave",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "(time off) with the verb",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "leave",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (to depart). In office memos, taking leave always refers to approved vacation or sick time."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Human Resources Department",
+        "subject": "Annual Leave Request Procedures",
+        "parts": [
+          {
+            "text": "All requests for annual "
+          },
+          {
+            "text": "leave",
+            "tone": "a"
+          },
+          {
+            "text": " must be submitted via the portal. Any unplanned "
+          },
+          {
+            "text": "absence",
+            "tone": "b"
+          },
+          {
+            "text": " due to illness requires a doctor note."
+          }
+        ]
+      }
+    },
+    {
+      "id": "authorize-approve",
+      "number": 3,
+      "patternTag": "Policy decision",
+      "termA": {
+        "text": "authorize",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "approve",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Only senior management can authorize overtime pay for this shift.",
+        "question": "Does authorize mean to officially give permission?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it means to empower or permit",
+            "isCorrect": true,
+            "feedback": "Correct. To authorize is to grant official power or legal permission for an action."
+          },
+          {
+            "id": "no",
+            "label": "No, it means to request additional funds",
+            "isCorrect": false,
+            "feedback": "Incorrect. Authorizing is the act of giving permission, not requesting it."
+          }
+        ]
+      },
+      "explain": "To authorize is to grant the legal power or official permission to do something. To approve is to formally accept a request as satisfactory.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Only senior management can "
+            },
+            {
+              "text": "authorize",
+              "tone": "a",
+              "arrow": "officially permit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " overtime pay."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The director will "
+            },
+            {
+              "text": "approve",
+              "tone": "b",
+              "arrow": "formally accept",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " your leave request tomorrow."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "approve a request",
+            "sub": "Accept a specific employee form",
+            "tone": "b",
+            "marker": "Form Signed",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Approved",
+            "blockedLabel": "Pending"
+          },
+          {
+            "label": "authorize a policy",
+            "sub": "Grant legal power to a department",
+            "tone": "a",
+            "marker": "Rule Active",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Authorized",
+            "blockedLabel": "Unauthorized"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "While closely related,",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "authorize",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "focuses on the legal power or right to act, whereas",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "approve",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the standard sign-off on individual transactions or requests."
+          }
+        ]
+      }
+    },
+    {
+      "id": "understaffed-overtime",
+      "number": 4,
+      "patternTag": "Workplace strain",
+      "termA": {
+        "text": "understaffed",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "overtime",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Because the clinic is understaffed, employees must work overtime.",
+        "question": "Are there enough workers currently on duty?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they lack sufficient personnel",
+            "isCorrect": true,
+            "feedback": "Correct. Understaffed means having fewer workers than needed, which leads to working overtime (extra hours)."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they have a surplus of staff",
+            "isCorrect": false,
+            "feedback": "Incorrect. Understaffed means they are short-handed, forcing the current team to work extra hours."
+          }
+        ]
+      },
+      "explain": "Understaffed describes a shortage of workers. Overtime refers to the extra hours worked beyond the standard schedule as a result of that shortage.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The nursing home is severely "
+            },
+            {
+              "text": "understaffed",
+              "tone": "a",
+              "arrow": "lacking enough workers",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " this weekend."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Staff members accumulated ten hours of "
+            },
+            {
+              "text": "overtime",
+              "tone": "b",
+              "arrow": "extra hours worked",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " last week."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Workforce shortage dynamics",
+        "headers": [
+          "Condition",
+          "Immediate Result",
+          "Financial Impact"
+        ],
+        "rows": [
+          {
+            "word": "understaffed",
+            "senseA": "Fewer employees than required",
+            "senseB": "Increased workload on current team"
+          },
+          {
+            "word": "overtime",
+            "senseA": "Working past standard hours",
+            "senseB": "Higher hourly rate (time-and-a-half)"
+          },
+          {
+            "word": "short-staffed",
+            "senseA": "Equivalent to understaffed",
+            "senseB": "Requires temporary shift coverage"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC listening passages, being",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "understaffed",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "is the most common reason managers ask employees to work",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "overtime",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " or cover extra shifts."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Why did we have to work so much "
+            },
+            {
+              "text": "overtime",
+              "tone": "b"
+            },
+            {
+              "text": " this month?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The production department was completely "
+            },
+            {
+              "text": "understaffed",
+              "tone": "a"
+            },
+            {
+              "text": " after three people resigned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duty-policy",
+      "number": 5,
+      "patternTag": "Responsibility vs Rule",
+      "termA": {
+        "text": "duty",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "policy",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "It is the duty of the supervisor to enforce the new safety policy.",
+        "question": "Is policy a specific task assigned to one person?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, policy is an overall company rule",
+            "isCorrect": true,
+            "feedback": "Correct. Policy is an established rule or guideline, while duty is a specific task or obligation a person must perform."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, policy and duty mean the same thing",
+            "isCorrect": false,
+            "feedback": "Incorrect. A policy is a broad organizational rule; a duty is an individual's work responsibility."
+          }
+        ]
+      },
+      "explain": "A duty is a specific task or responsibility assigned to an employee. A policy is a general rule or guideline set by the organization.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Her primary "
+            },
+            {
+              "text": "duty",
+              "tone": "a",
+              "arrow": "assigned task",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is to update the daily shift roster."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The company "
+            },
+            {
+              "text": "policy",
+              "tone": "b",
+              "arrow": "organizational rule",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " prohibits working more than twelve hours straight."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Company Policy",
+            "sub": "Establish safety guidelines",
+            "tone": "b"
+          },
+          {
+            "label": "2. Assign Duty",
+            "sub": "Give supervisor inspection task",
+            "tone": "a"
+          },
+          {
+            "label": "3. On Duty",
+            "sub": "Perform the assigned checks",
+            "tone": "a"
+          },
+          {
+            "label": "4. Compliance",
+            "sub": "Policy standards are met",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember that being",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "on duty",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "means actively working, whereas following a",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "policy",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means adhering to company regulations at all times."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Human Resources · Apex Manufacturing",
+    "date": "October 5",
+    "subject": "Updated Compensation & Shift Policies",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that several changes to our shift guidelines are "
+        },
+        {
+          "text": "effective",
+          "entryId": "effective"
+        },
+        {
+          "text": " November 1. Because our assembly line has been "
+        },
+        {
+          "text": "understaffed",
+          "entryId": "understaffed"
+        },
+        {
+          "text": ", we must adjust our scheduling. Employees who cover the "
+        },
+        {
+          "text": "night shift",
+          "entryId": "nightShift"
+        },
+        {
+          "text": " will receive an increased hourly "
+        },
+        {
+          "text": "wage",
+          "entryId": "wage"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "Any request for "
+        },
+        {
+          "text": "annual leave",
+          "entryId": "annualLeave"
+        },
+        {
+          "text": " must be submitted "
+        },
+        {
+          "text": "within",
+          "entryId": "within"
+        },
+        {
+          "text": " five "
+        },
+        {
+          "text": "business days",
+          "entryId": "businessDays"
+        },
+        {
+          "text": " of the desired time off. Please review the attached document and keep it "
+        },
+        {
+          "text": "for your records",
+          "entryId": "forYourRecords"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "effective": {
+        "id": "effective",
+        "term": "effective",
+        "pos": "adj",
+        "meaning": "starting to apply from a specific date",
+        "commonUse": "effective November 1",
+        "watchFor": "Does not mean efficient; old rules apply until this date.",
+        "spokenText": "The changes are effective November 1."
+      },
+      "understaffed": {
+        "id": "understaffed",
+        "term": "understaffed",
+        "pos": "adj",
+        "meaning": "having too few workers",
+        "commonUse": "understaffed department",
+        "watchFor": "Means insufficient staff, not a total absence of workers.",
+        "spokenText": "Our assembly line has been understaffed."
+      },
+      "nightShift": {
+        "id": "nightShift",
+        "term": "night shift",
+        "pos": "n phrase",
+        "meaning": "work shift during the nighttime hours",
+        "commonUse": "work the night shift",
+        "watchFor": "Differs from evening hours; check the exact schedule.",
+        "spokenText": "Employees who cover the night shift receive extra pay."
+      },
+      "wage": {
+        "id": "wage",
+        "term": "wage",
+        "pos": "n",
+        "meaning": "pay calculated by the hour or week",
+        "commonUse": "hourly wage",
+        "watchFor": "A wage rate is not the total salary.",
+        "spokenText": "They will receive an increased hourly wage."
+      },
+      "annualLeave": {
+        "id": "annualLeave",
+        "term": "annual leave",
+        "pos": "n phrase",
+        "meaning": "yearly paid time off allocated to employees",
+        "commonUse": "request annual leave",
+        "watchFor": "Differs from sick leave or unpaid leave.",
+        "spokenText": "Any request for annual leave must be submitted early."
+      },
+      "within": {
+        "id": "within",
+        "term": "within",
+        "pos": "prep",
+        "meaning": "before the end of a stated time window",
+        "commonUse": "within five business days",
+        "watchFor": "No more than five days, not exactly on the fifth day.",
+        "spokenText": "Submit requests within five business days."
+      },
+      "businessDays": {
+        "id": "businessDays",
+        "term": "business days",
+        "pos": "n phrase",
+        "meaning": "regular working days (usually Monday to Friday)",
+        "commonUse": "five business days",
+        "watchFor": "Weekends and public holidays do not count.",
+        "spokenText": "Processing takes five business days."
+      },
+      "forYourRecords": {
+        "id": "forYourRecords",
+        "term": "for your records",
+        "pos": "phrase",
+        "meaning": "to keep as your own copy or proof",
+        "commonUse": "keep this document for your records",
+        "watchFor": "Does not require you to sign or return the document.",
+        "spokenText": "Please keep this document for your records."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The executive board agreed to increase the CEO annual ",
+        "options": [
+          "salary",
+          "wage"
+        ],
+        "correct": "salary",
+        "after": " to three hundred thousand dollars.",
+        "why": "An executive's yearly compensation is referred to as a salary, not an hourly wage."
+      },
+      {
+        "id": "sl-2",
+        "before": "Because we are currently ",
+        "options": [
+          "understaffed",
+          "overtime"
+        ],
+        "correct": "understaffed",
+        "after": ", we are looking to hire three more technicians.",
+        "why": "Understaffed is the adjective describing the shortage of workers; overtime is a noun for extra hours."
+      },
+      {
+        "id": "sl-3",
+        "before": "The department head must ",
+        "options": [
+          "authorize",
+          "duty"
+        ],
+        "correct": "authorize",
+        "after": " any travel reimbursement before payment is issued.",
+        "why": "A verb is needed here; authorize means to officially permit, whereas duty is a noun."
+      },
+      {
+        "id": "sl-4",
+        "before": "She submitted a request for maternity ",
+        "options": [
+          "leave",
+          "absence"
+        ],
+        "correct": "leave",
+        "after": " starting next month.",
+        "why": "Maternity leave is the standard phrase for authorized time off for childbirth."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the speaker's main concern?",
+        "options": [
+          "The team lacks enough workers.",
+          "The team is working too few hours."
+        ],
+        "correct": "The team lacks enough workers.",
+        "transcript": [
+          {
+            "text": "Our department is severely "
+          },
+          {
+            "text": "understaffed",
+            "tone": "a"
+          },
+          {
+            "text": " this quarter."
+          }
+        ],
+        "why": "Understaffed means they do not have enough employees to handle the workload."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What is required to take time off?",
+        "options": [
+          "Prior approval from a manager.",
+          "A written resignation letter."
+        ],
+        "correct": "Prior approval from a manager.",
+        "transcript": [
+          {
+            "text": "You must obtain permission before taking "
+          },
+          {
+            "text": "leave",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "Leave refers to authorized time off, which requires getting permission first."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The new scheduling system is highly ",
+      "options": [
+        "effective",
+        "efficient"
+      ],
+      "correct": "efficient",
+      "promptAfter": " because it reduces planning time by half.",
+      "contrastNote": "You saw effective (starting to apply) in the notice. Efficient means working well without wasting time or effort."
+    }
+  },
+  "recap": [
+    {
+      "lead": "salary vs wage",
+      "summary": "Salary is a fixed yearly or monthly rate; wage is paid by the hour."
+    },
+    {
+      "lead": "leave vs absence",
+      "summary": "Leave is authorized time off; absence is the state of being away."
+    },
+    {
+      "lead": "authorize vs approve",
+      "summary": "Authorize grants legal power or permission; approve accepts a specific request."
+    },
+    {
+      "lead": "understaffed vs overtime",
+      "summary": "Understaffed describes a worker shortage; overtime is the extra hours worked as a result."
+    },
+    {
+      "lead": "duty vs policy",
+      "summary": "A duty is an individual task or obligation; a policy is an overall company rule."
+    }
+  ]
+}

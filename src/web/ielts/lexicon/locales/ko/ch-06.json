@@ -1,0 +1,331 @@
+{
+  "cards": [
+    {
+      "id": "suggest-vs-establish",
+      "patternTag": "Evidence strength",
+      "question": "초기 파일럿 데이터의 잠정적인 성격을 가장 잘 반영하는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "suggests",
+          "feedback": "Suggests는 절대적인 증거를 주장하지 않고 잠정적인 단서를 나타냅니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "establishes",
+          "feedback": "Establishes는 입증되지 않은 초기 파일럿 데이터에 사용하기에는 너무 강한 표현입니다."
+        }
+      ],
+      "explain": "Suggest는 최종적인 증거 없이 가능성을 가리키는 것이고, 반면에 establish는 사실을 아주 명확하게 입증하여 널리 받아들여지도록 하는 것입니다.",
+      "heroGlosses": [
+        "초기 설문조사는 소비자 습관의 미세한 변화를 암시합니다(suggest).",
+        "장기적인 연구는 식습관과 건강 사이의 명확한 연관성을 규명합니다(establish)."
+      ],
+      "heroArrows": [
+        [
+          "잠정적으로 나타내다"
+        ],
+        [
+          "결정적으로 입증하다"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 초기 단서",
+            "sub": "연관성을 암시하다 (suggest)"
+          },
+          {
+            "label": "2. 엄격한 시험",
+            "sub": "데이터 수집"
+          },
+          {
+            "label": "3. 동료 학계의 합의",
+            "sub": "사실을 규명하다 (establish)"
+          }
+        ]
+      },
+      "note": "IELTS Reading에서는 잠정적인 가설을 식별하기 위해 suggest를 찾고, 검증된 과학적 합의를 찾기 위해 establish를 찾으세요.",
+      "dialogueGlosses": [
+        "초기 설문조사 결과는 온라인 학습에 대한 약간의 선호를 보여줍니다(suggest).",
+        "네, 하지만 확실한 원인을 규명하기(establish) 위해 통제된 실험을 진행해야 합니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "assumption-vs-finding",
+      "patternTag": "Research roles",
+      "question": "검증되지 않은 시작 단계의 믿음을 가리키는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "assumption",
+          "feedback": "Assumption은 시작할 때 받아들여지는 검증되지 않은 전제입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "finding",
+          "feedback": "Finding은 실험을 통해 실제로 관찰된 결과입니다."
+        }
+      ],
+      "explain": "Assumption은 연구 시작 시 당연하게 여겨지는 검증되지 않은 믿음인 반면, finding은 연구 중에 관찰된 실증적인 결과입니다.",
+      "heroGlosses": [
+        "그들의 모델은 자원이 무한하다는 가정(assumption)에 의존합니다.",
+        "그 연구의 핵심 결과(finding)는 에너지 사용량이 10% 감소했다는 것이었습니다."
+      ],
+      "heroArrows": [
+        [
+          "검증되지 않은 전제"
+        ],
+        [
+          "관찰된 결과"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "연구 단계 비교",
+        "headers": [
+          "단계",
+          "Assumption (전제)",
+          "Finding (결과)"
+        ],
+        "rows": [
+          {
+            "senseA": "입증되지 않은 시작 단계의 믿음",
+            "senseB": "아직 이용 불가"
+          },
+          {
+            "senseA": "검증되거나 폐기됨",
+            "senseB": "실제 데이터 수집됨"
+          }
+        ]
+      },
+      "note": "IELTS Listening에서 주의하세요. assumption은 종종 뒤따르는 finding에 의해 반박됩니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "토양 안정성에 관한 예비 가정(assumption)은 높은 수분 수치를 보여주는 최근 결과(finding)와 모순되었습니다."
+    },
+    {
+      "id": "apparent-vs-verified",
+      "patternTag": "Surface vs proven",
+      "question": "실제처럼 보였으나 실제로는 오류였던 변화를 묘사하는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "apparent",
+          "feedback": "Apparent는 반드시 그렇지는 않더라도 표면상으로는 사실처럼 보인다는 의미입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "verified",
+          "feedback": "Verified는 엄격한 검증을 통해 사실로 입증되었음을 의미합니다."
+        }
+      ],
+      "explain": "Apparent한 것은 즉각적이고 표면적인 관찰에 근거하여 사실처럼 보이는 반면, verified된 사실은 체계적으로 확인되고 올바른 것으로 입증된 것입니다.",
+      "heroGlosses": [
+        "겉으로 보이는(apparent) 회복은 계절적 급증 때문이었습니다.",
+        "우리는 독립적인 실험실에서 검증된(verified) 데이터만 게시합니다."
+      ],
+      "heroArrows": [
+        [
+          "겉으로만 보이는, 입증되지 않은"
+        ],
+        [
+          "입증된, 확인된"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "누수 주장의 평가",
+        "rows": [
+          {
+            "why": "이것은 겉으로 보이는(apparent) 상태일 뿐, 검증된(verified) 상태가 아닙니다."
+          },
+          {
+            "why": "무결성이 측정을 통해 검증되었습니다(verified)."
+          }
+        ]
+      },
+      "note": "IELTS Reading True/False/Not Given 문제에서는 겉으로만 보이는(apparent) 추세(착각일 수 있음)와 검증된(verified) 사실을 구분하세요.",
+      "dialogueGlosses": [
+        "이번 학기에 학생 참여도가 겉보기에(apparent) 증가한 것 같습니다.",
+        "이것이 검증된(verified) 추세인지 확인하기 위해 로그 파일을 점검해야 합니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "correlate-vs-trigger",
+      "patternTag": "Link vs cause",
+      "question": "한 변수가 다른 변수를 유발하지 않으면서 두 변수가 함께 움직이는 것을 묘사하는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "correlate",
+          "feedback": "Correlate는 통계적 연관성을 공유하지만, 한쪽이 다른 쪽을 유발하지는 않음을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "trigger",
+          "feedback": "Trigger는 직접적인 인과 작용을 암시하므로 여기서는 올바르지 않습니다."
+        }
+      ],
+      "explain": "두 변수가 함께 변할 때 서로 상관관계가 있다(correlate)고 하지만, 한 변수가 반드시 다른 변수를 유발(trigger, 직접적인 원인이 됨)하는 것은 아닙니다.",
+      "heroGlosses": [
+        "높은 시험 점수는 가구 소득과 강한 상관관계가 있습니다(correlate).",
+        "갑작스러운 기온 하락은 자동 난방 시스템을 작동시킬(trigger) 수 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "통계적으로 연관되다"
+        ],
+        [
+          "직접적으로 유발하다"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "아이스크림 판매량과 일광화상",
+        "rows": [
+          {
+            "why": "두 추세는 상관관계가 있으나(correlate) 인과관계는 없습니다."
+          },
+          {
+            "why": "자외선이 피부 반응을 직접 유발합니다(trigger)."
+          }
+        ]
+      },
+      "note": "상관관계와 인과관계를 혼동하지 마세요. 두 요인이 상관관계가 있다(correlate)고 해서 한 요인이 다른 요인을 유발할(trigger) 것이라고 가정해서는 안 됩니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "강한 풍속은 시스템 경고와 상관관계가 있지만(correlate), 직접적인 물리적 충격만이 비상 정지를 유발합니다(trigger)."
+    },
+    {
+      "id": "replicate-vs-revise",
+      "patternTag": "Scientific cycle",
+      "question": "동일한 결과를 얻기 위해 실험을 반복하는 것을 가리키는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "replicate",
+          "feedback": "Replicate는 실험 결과를 검증하기 위해 실험을 복제하거나 반복하는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "revise",
+          "feedback": "Revise는 이론이나 텍스트를 수정하거나 바로잡는 것을 의미합니다."
+        }
+      ],
+      "explain": "연구자들은 결과가 유지되는지 확인하기 위해 새로운 참가자들과 함께 연구를 재현(replicate)하며, 이는 결국 기존 이론을 수정(revise)하게 만들 수 있습니다.",
+      "heroGlosses": [
+        "다른 연구자들은 원래의 실험실 결과를 재현하는(replicate) 데 실패했습니다.",
+        "새로운 실험 이후에 우리는 가설을 수정해야(revise) 했습니다."
+      ],
+      "heroArrows": [
+        [
+          "성공적으로 반복하다"
+        ],
+        [
+          "변경하고 업데이트하다"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 이론 수립",
+            "sub": "초기 모델"
+          },
+          {
+            "label": "2. 실험 재현 (Replicate)",
+            "sub": "여러 표본에 걸친 테스트"
+          },
+          {
+            "label": "3. 모델 수정 (Revise)",
+            "sub": "특이 사항을 바탕으로 업데이트"
+          }
+        ]
+      },
+      "note": "IELTS Task 2에서는 정부가 공공 정책을 수정하기(revise) 전에 사회 연구를 재현할(replicate) 필요성에 대해 논할 수 있습니다.",
+      "dialogueGlosses": [
+        "우리는 동일한 조건에서 이 화학 실험을 재현해야(replicate) 합니다.",
+        "결과가 달라지면 기존 가설을 수정해야(revise) 할 것입니다."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "학술 지문에서",
+    "subject": "도시 가로수 냉각 효과 실험",
+    "paragraphGlosses": [
+      "도시 열섬 현상을 테스트하는 연구원들은 활엽수 캐노피가 지표면 온도를 3도 낮출 것이라는 가설을 세웠습니다. 그들의 잠정적인 모델은 그늘만이 원인임을 암시했습니다(suggest). 그러나 실제 거리 수준의 조건을 관찰하기 시작하자, 데이터는 더 복잡한 상호작용을 드러냈습니다.",
+      "최종 결과(finding)는 단순한 그늘 효과보다는 증산 작용에 의한 냉각 효과와 일치했습니다. 이러한 결과가 도시 임업의 가치를 약화시키는 것은 아니지만, 향후 도시 계획을 위한 더 탄탄한 프레임워크를 요구합니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "테스트할 제안된 설명",
+        "watchFor": "가설(hypothesis)은 입증된 결과가 아닙니다."
+      },
+      "e2": {
+        "meaning": "최종적이거나 완전히 확실하지 않은",
+        "watchFor": "잠정적인(tentative) 결과는 나중에 수정될 수 있습니다."
+      },
+      "e3": {
+        "meaning": "현상을 인지하거나 기록함",
+        "watchFor": "관찰(observation)만으로는 변화의 원인을 규명하지 못할 수 있습니다."
+      },
+      "e4": {
+        "meaning": "연구 또는 조사의 결과",
+        "watchFor": "결과(findings)는 권고사항과 같지 않습니다."
+      },
+      "e5": {
+        "meaning": "다른 증거나 설명과 호환되는",
+        "watchFor": "다른 설명도 들어맞을 수 있으므로, 이것이 인과관계를 독점적으로 입증하는 것은 아닙니다."
+      },
+      "e6": {
+        "meaning": "지지나 신뢰를 약화시킴",
+        "watchFor": "설명을 약화시키는 것이 항상 그것을 반박하는 것은 아닙니다."
+      },
+      "e7": {
+        "meaning": "합리적인 변화나 어려움에 쉽게 영향을 받지 않는",
+        "watchFor": "탄탄하다(robust)는 것이 보편적이거나 의심할 여지 없이 참이라는 뜻은 아닙니다."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "의심의 여지가 없다는 것은 절대적인 증거를 나타내며, 이는 suggest보다는 establish에 부합합니다.",
+      "Assumption은 검증되지 않은 시작 단계의 믿음인 반면, finding은 입증된 결과입니다.",
+      "오해의 소지가 있는 성공은 검증된(verified) 것이 아니라 겉으로만 보이는(apparent) 것이었음을 나타냅니다.",
+      "Trigger는 직접적인 인과 작용을 암시하며, 이는 고장 난 온도 조절기로 인해 방지됩니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "연구원들이 결과를 재현할 수 없었을 때 무엇을 했나요?",
+        "options": [
+          "어쨌든 원래의 결과를 발표했습니다.",
+          "초기 이론을 수정했습니다."
+        ],
+        "transcriptGloss": "우리는 실험을 세 번 재현하려고 시도했으나 결과가 제각각이었습니다. 결과적으로 우리는 초기 이론을 수정해야 했습니다.",
+        "why": "화자는 결과를 재현할 수 없었기 때문에 이론을 수정해야 했다고 말합니다."
+      },
+      {
+        "id": "l2",
+        "question": "화자는 데이터의 현재 상태를 어떻게 설명하나요?",
+        "options": [
+          "데이터가 탄탄하여 발표할 준비가 되었습니다.",
+          "데이터가 잠정적이며 추가 작업이 필요합니다."
+        ],
+        "transcriptGloss": "현 단계에서 우리의 결론은 순전히 잠정적입니다. 발표하기 전에 훨씬 더 탄탄한 데이터 세트가 필요합니다.",
+        "why": "화자는 현재의 결론을 잠정적이라고 명시적으로 설명하고 탄탄한 데이터 세트가 필요하다고 언급합니다."
+      }
+    ],
+    "confusableNote": "Suggest는 가능성을 가리키는 것을 암시하는 반면, establish는 그것을 결정적으로 입증하는 것을 의미합니다."
+  },
+  "recap": [
+    "Suggest는 잠정적인 가능성을 나타내고, establish는 사실을 결정적으로 입증합니다.",
+    "Assumption은 검증되지 않은 시작 단계의 전제인 반면, finding은 실증적인 결과입니다.",
+    "Apparent는 표면상 사실처럼 보이는 것을 묘사하고, verified는 입증된 것을 묘사합니다.",
+    "Correlate는 통계적으로 함께 움직이는 것을 의미하고, trigger는 이벤트를 직접 유발하는 것을 의미합니다.",
+    "Replicate는 결과를 검증하기 위해 연구를 반복하는 것을 의미하고, revise는 모델을 업데이트하는 것을 의미합니다."
+  ]
+}

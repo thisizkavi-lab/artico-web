@@ -408,18 +408,32 @@ export default function ToeicPracticeRunner({
         <div className="solution">
           <b>{it.correctKey}</b> &nbsp; <span lang="en">{correctOpt?.text}</span>
         </div>
-        {primary.text && (
-          <p>
-            <ToeicAnnotatedText text={primary.text} marks={primary.marks} active={showMarks} />
+        {correctOpt?.explain && (
+          <p lang="en">
+            <ToeicAnnotatedText text={correctOpt.explain} marks={correctOpt.explainMarks} active={showMarks} />
+          </p>
+        )}
+        {ja && correctOpt?.jaExplain && (
+          <p className="tc-support-sub" lang="ja">
+            <ToeicAnnotatedText text={correctOpt.jaExplain} marks={correctOpt.jaExplainMarks} active={showMarks} />
           </p>
         )}
 
-        {l1.text && (
+        {(it.l1Trap || (ja && it.jaL1Trap)) && (
           <div className="tc-rev-l1">
-            <strong>{ja ? 'ポイント / L1注意' : 'Key note'}</strong>
-            <span>
-              <ToeicAnnotatedText text={l1.text} marks={l1.marks} active={showMarks} />
-            </span>
+            <strong lang="en">Key note</strong>
+            <div>
+              {it.l1Trap && (
+                <p style={{ margin: 0 }} lang="en">
+                  <ToeicAnnotatedText text={it.l1Trap} marks={it.l1TrapMarks} active={showMarks} />
+                </p>
+              )}
+              {ja && it.jaL1Trap && (
+                <p className="tc-support-sub" style={{ margin: it.l1Trap ? '4px 0 0' : 0 }} lang="ja">
+                  <ToeicAnnotatedText text={it.jaL1Trap} marks={it.jaL1TrapMarks} active={showMarks} />
+                </p>
+              )}
+            </div>
           </div>
         )}
 

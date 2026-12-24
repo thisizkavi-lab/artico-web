@@ -1,0 +1,349 @@
+{
+  "cards": [
+    {
+      "id": "suspended-disruption",
+      "patternTag": "Service status",
+      "question": "急行列車は本日、少しでも運行されますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、一時的に運転を見合わせています",
+          "feedback": "正解です。suspended（運転見合わせ）のサービスは、当面の間、完全に停止または休止している状態を指します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、ただし軽微な遅れが発生しています",
+          "feedback": "不正解です。disruption（運行の乱れ）は遅延や軽微な変更を意味しますが、suspendedは運行していない状態を指します。"
+        }
+      ],
+      "explain": "suspended（運転見合わせ）のサービスは、完全に停止または休止している状態です。一方、service disruption（運行の乱れ）は遅延や軽微な変更が発生しているものの、一部の交通機関はまだ運行している状態を指します。",
+      "heroGlosses": [
+        "鉄道会社は、北部ルートでのsuspended service（運転見合わせ）を発表しました。",
+        "朝のラッシュアワー時間帯には、軽微なservice disruption（運行の乱れ）が予想されます。"
+      ],
+      "heroArrows": [
+        [
+          "完全停止"
+        ],
+        [
+          "遅延あり運行中"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 通常運行 (Normal)",
+            "sub": "ダイヤ通りの運行"
+          },
+          {
+            "label": "2. 運行の乱れ (Disruption)",
+            "sub": "遅延や軽微なルート変更"
+          },
+          {
+            "label": "3. 運転見合わせ (Suspended)",
+            "sub": "すべての列車が停止"
+          },
+          {
+            "label": "4. 代行バス (Replacement)",
+            "sub": "道路を使った代替輸送"
+          }
+        ]
+      },
+      "note": "TOEICの車内アナウンスなどでsuspended service（運転見合わせ）が言及された場合は、replacement bus（代行バス）などの代替輸送手段を探すようにしましょう。",
+      "dialogueGlosses": [
+        "鉄道ラインは軽微なservice disruption（運行の乱れ）に直面しているのですか？",
+        "いいえ、明日の朝まで完全にsuspended service（運転見合わせ）となっています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "detour-reroute",
+      "patternTag": "Path change",
+      "question": "上り（郊外行き）のバスは運休していますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、異なるルートを走行します",
+          "feedback": "正解です。reroute（ルート変更する）は経路や方向を変更することを意味し、サービス自体を中止することではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、すべての上り便が運休しています",
+          "feedback": "不正解です。rerouteは別の経路に迂回させて運行することを意味します。"
+        }
+      ],
+      "explain": "rerouteは交通機関を別の経路に迂回させるという「行為（動詞）」です。detourは障害物を避けるために設定された「迂回路（名詞）」そのものを指します。",
+      "heroGlosses": [
+        "高速道路の工事のため、私たちはdetour（迂回路）を通らなければなりませんでした。",
+        "交通局は、すべての各駅停車を3番線へreroute（ルート変更）する予定です。"
+      ],
+      "heroArrows": [
+        [
+          "代替の道路経路"
+        ],
+        [
+          "運行経路の変更"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "主要分岐点を通る直通ルート",
+            "okLabel": "通常ルート",
+            "blockedLabel": "通行止め"
+          },
+          {
+            "sub": "障害物を避ける代替ルート",
+            "okLabel": "迂回路",
+            "blockedLabel": "通行可能"
+          }
+        ]
+      },
+      "note": "detour（迂回）は移動時間を増加させることが多いため、乗客は遅刻を避けるために改定されたtimetable（時刻表）を確認する必要があります。",
+      "dialogueGlosses": [],
+      "noticeGloss": "今週の土曜日、上り列車をreroute（ルート変更）いたします。掲示されている案内板に従って、中央分岐点周辺の必要なdetour（迂回路）をご利用ください。"
+    },
+    {
+      "id": "toll-fare",
+      "patternTag": "Transit fees",
+      "question": "この支払いは何のためのものですか？",
+      "choices": [
+        {
+          "id": "road-use",
+          "label": "橋を利用するための通行料",
+          "feedback": "正解です。tollは特定の道路、橋、またはトンネルを使用する際に課される通行料を指します。"
+        },
+        {
+          "id": "ticket-diff",
+          "label": "電車に乗り越して乗車した際の追加料金",
+          "feedback": "不正解です。それはfare adjustment（運賃精算）にあたり、電車やバスの切符の差額を解決するものです。"
+        }
+      ],
+      "explain": "tollは道路、橋、トンネルの使用料（通行料）です。fare adjustmentは、乗客が乗車ルートを変更したり、切符の区間を超えて移動したりした際に必要となる運賃の差額精算を指します。",
+      "heroGlosses": [
+        "レンタカーの契約には、高速道路のtoll（通行料）は含まれていません。",
+        "切符売り場（または精算機）に行って、fare adjustment（運賃精算）を行ってください。"
+      ],
+      "heroArrows": [
+        [
+          "道路の使用料金"
+        ],
+        [
+          "切符の運賃差額"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "交通関連費用の比較",
+        "headers": [
+          "料金タイプ",
+          "適用対象",
+          "支払場所"
+        ],
+        "rows": [
+          {
+            "senseA": "道路、橋、トンネル",
+            "senseB": "ETCゲートまたは料金所"
+          },
+          {
+            "senseA": "電車、地下鉄、バス",
+            "senseB": "駅の券売機・精算機または窓口"
+          },
+          {
+            "senseA": "レンタカー、備品",
+            "senseB": "レンタカー会社の受付デスク"
+          }
+        ]
+      },
+      "note": "TOEICにおいて、tollは車の運転手が支払うものであり、fare adjustmentは駅の精算機などで電車や地下鉄の通勤客が支払うものです。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "agreement-period",
+      "patternTag": "Rental rules",
+      "question": "顧客は何に署名していますか？",
+      "choices": [
+        {
+          "id": "contract",
+          "label": "公式の契約書",
+          "feedback": "正解です。rental agreementは、諸条件を定めた書面による賃貸借契約書のことです。"
+        },
+        {
+          "id": "duration",
+          "label": "日付のみが示された書類",
+          "feedback": "不正解です。日付はrental period（レンタル期間）を構成するものですが、agreementは契約書全体を指します。"
+        }
+      ],
+      "explain": "rental agreementは、すべての利用規約、保険の適用範囲、ルールが含まれる法的契約書です。rental periodは、顧客が車両を借りる具体的な期間（時間）を指します。",
+      "heroGlosses": [
+        "追加運転者料金が発生するかどうか、rental agreement（レンタル契約書）を確認してください。",
+        "代理店に電話をすることで、rental period（レンタル期間）を延長することができます。"
+      ],
+      "heroArrows": [
+        [
+          "書面による契約"
+        ],
+        [
+          "レンタル期間"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 車両選択",
+            "sub": "コンパクトカーを選択"
+          },
+          {
+            "label": "2. 契約署名",
+            "sub": "規約と保険への同意"
+          },
+          {
+            "label": "3. レンタル期間",
+            "sub": "実際の利用期間"
+          },
+          {
+            "label": "4. 車両返却",
+            "sub": "指定場所への返却"
+          }
+        ]
+      },
+      "note": "車両を受け取る際に、rental agreementにおいて返金可能な保証金（デポジット）が必要とされているかを常に確認しましょう。",
+      "dialogueGlosses": [
+        "このrental agreement（レンタル契約書）に、追加の運転者を登録することはできますか？",
+        "はい、ただしその方がrental period（レンタル期間）の全日程にわたって登録される場合に限ります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "transmission-types",
+      "patternTag": "Vehicle options",
+      "question": "話し手は、ギアが自動で変わる車を希望していますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、自分でギアを切り替えたいと考えています",
+          "feedback": "正解です。manual transmission（マニュアル車）は、運転手がクラッチとシフトレバーを使って自分でギアを切り替える必要があります。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、車に自動で切り替えてほしいと考えています",
+          "feedback": "不正解です。automatic transmission（オートマ車）はギアが自動的に切り替わりますが、manualは運転手が手動で行う必要があります。"
+        }
+      ],
+      "explain": "automatic transmission（オートマチック車）は、走行中にギアが自動的に切り替わります。manual transmission（マニュアル車）は、運転手がシフトレバーとクラッチペダルを使って手動でギアを切り替える必要があります。",
+      "heroGlosses": [
+        "北米のレンタカーの多くは、automatic transmission（オートマチック）が標準装備されています。",
+        "ヨーロッパでは、manual transmission（マニュアル）の車を借りる方が安く済むことが多いです。"
+      ],
+      "heroArrows": [
+        [
+          "自動でギアチェンジ"
+        ],
+        [
+          "手動でギアチェンジ"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "クラッチペダルなし、車が自動変速",
+            "okLabel": "標準（AT）",
+            "blockedLabel": "なし"
+          },
+          {
+            "sub": "クラッチペダルあり、手動変速",
+            "okLabel": "マニュアル",
+            "blockedLabel": "クラッチ"
+          }
+        ]
+      },
+      "note": "海外でレンタカーを予約する際は、多くの国でmanual transmissionがデフォルト（標準）になっていることがあるため、トランスミッションのタイプを必ず確認してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "運転見合わせとシャトルバスの迂回運行",
+    "paragraphGlosses": [
+      "線路の定期メンテナンスのため、今週末は北行きの鉄道路線でsuspended service（運転見合わせ）が発生しますのでご注意ください。通勤・通学の皆様をサポートするため、中央駅と空港ターミナルの間でreplacement bus（代行バス）を運行いたします。道路のdetour（迂回）により移動時間が15分ほど増える可能性がありますので、乗客の皆様は改定されたtimetable（時刻表）をご確認ください。",
+      "空港で車両をレンタルされる方は、出発前にrental agreement（レンタル契約書）をよく確認することをcar rental agency（レンタカー会社）は推奨しています。急行シャトルレーンを利用する予定がある場合は、valid ticket（有効な乗車券）またはパスを所持していることをご確認ください。このお知らせは、お控えとして保管（for your records）してください。"
+    ],
+    "entries": {
+      "suspendedService": {
+        "meaning": "一時的に停止しているサービス",
+        "watchFor": "単なる遅延ではなく、一時的な完全停止を意味します。"
+      },
+      "replacementBus": {
+        "meaning": "運行が乱れた交通機関の代わりに提供されるバス",
+        "watchFor": "都市全体ではなく、影響を受ける鉄道区間のみを運行します。"
+      },
+      "timetable": {
+        "meaning": "予定されている運行サービスと時間を示す表",
+        "watchFor": "計画された時間を示しますが、運行の乱れが発生した場合は変更されることがあります。"
+      },
+      "detour": {
+        "meaning": "障害物を避けるための代替ルート",
+        "watchFor": "迂回（detour）により、通常は全体の移動時間が増加します。"
+      },
+      "carRentalAgency": {
+        "meaning": "車両を貸し出す会社",
+        "watchFor": "車両を貸し出す代理店であり、修理工場ではありません。"
+      },
+      "rentalAgreement": {
+        "meaning": "レンタルの条件を定める契約書",
+        "watchFor": "保険の適用範囲や燃料に関するポリシーなどの条件が含まれています。"
+      },
+      "validTicket": {
+        "meaning": "適用される乗車条件を満たしている切符",
+        "watchFor": "特定のゾーンやルートに対して有効であり、期限内である必要があります。"
+      },
+      "forYourRecords": {
+        "meaning": "自身の控えや証明として保管すること",
+        "watchFor": "この控えに対して、返信や署名は必要ありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "線路がクリアされるまでの完全な停止は、単なる軽微な乱れではなく、suspended service（運転見合わせ）を指します。",
+      "rerouteは、交通機関を異なる経路に迂回させることを意味する動詞です。",
+      "fare adjustmentは駅の改札口で切符の運賃差額を精算するものであり、tollは道路の使用に対して支払われます。",
+      "日数の延長は、書面による契約書そのものではなく、rental period（レンタル期間・期間の長さ）を指します。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-14-1",
+        "question": "運転手は何を求められていますか？",
+        "options": [
+          "橋の通行料を支払わなければならない。",
+          "駅で運賃精算をしなければならない。"
+        ],
+        "transcriptGloss": "港にかかる橋を渡る運転手は、5ドルの電子通行料（toll）を支払わなければなりませんのでご注意ください。",
+        "why": "tollという言葉は、電車の運賃精算（fare adjustment）ではなく、橋を渡るための道路使用料（通行料）を指しています。"
+      },
+      {
+        "id": "lt-14-2",
+        "question": "顧客はどのようなタイプの車両を予約しましたか？",
+        "options": [
+          "マニュアル仕様の車。",
+          "オートマ仕様の車。"
+        ],
+        "transcriptGloss": "その顧客は、旅行のためにマニュアル仕様（manual transmission）のコンパクトカーを特に希望していました。",
+        "why": "書き起こしの中でmanual transmissionと指定されているため、運転手が手動でギアを切り替える車を求めていることがわかります。"
+      }
+    ],
+    "confusableNote": "validは「法的に受け入れ可能で、旅行に有効な状態」を意味します。valuedは「高く評価されている、尊重されている」という意味であり、交通機関のルールには適合しません。"
+  },
+  "recap": [
+    "suspended serviceは交通機関が完全に停止していることを意味し、disruptionは遅延はあるものの運行は継続していることを意味します。",
+    "rerouteは経路を変更する動詞の行為であり、detourは障害物を避けるための代替ルート（迂回路）を指します。",
+    "tollは道路や橋を使用するための料金であり、fare adjustmentは交通機関の駅で支払う切符の運賃差額です。",
+    "rental agreementは書面による契約書であり、rental periodはレンタルする具体的な期間を指します。",
+    "automatic transmissionは自動でギアが切り替わり、manual transmissionは運転手が手動でギアを切り替える必要があります。"
+  ]
+}

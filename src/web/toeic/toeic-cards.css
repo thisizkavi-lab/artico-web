@@ -2380,3 +2380,66 @@
   transition: none;
   animation: none;
 }
+
+
+/* --- English-Primary + Quiet Support Language Styling (TOEIC Home, Mocks, Study) --- */
+.tc-bilingual-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.tc-support-sub,
+.tc-tile-support,
+.tc-part-support {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--muted, #5c687a);
+}
+
+.tc-tile-support {
+  margin-top: -2px;
+  margin-bottom: 6px;
+}
+
+.tc-part-support {
+  font-size: 12px;
+  margin-top: 1px;
+}
+
+.tc-support-inline {
+  margin-left: 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted, #5c687a);
+}
+
+.tcc-part-heading-wrap {
+  display: grid;
+  gap: 3px;
+  margin-bottom: 18px;
+}
+
+.tcc-part-heading-wrap .tcc-part-heading {
+  margin-bottom: 0;
+}
+
+.tcc-bilingual-block {
+  display: grid;
+  gap: 3px;
+}
+
+.tcc-margin-note-en {
+  margin: 0;
+}
+
+.tcc-margin-note-ja {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.86;
+}

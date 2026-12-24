@@ -40,8 +40,6 @@ export interface IeltsUiCopy {
   correctAnswer: string
   paraphraseBridge: string
   trapDistractor: string
-  l1CoachTitle: string
-  l1CoachNote: string
 }
 
 export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
@@ -84,8 +82,6 @@ export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
     correctAnswer: 'Correct answer:',
     paraphraseBridge: 'Paraphrase bridge:',
     trapDistractor: 'Trap / distractor:',
-    l1CoachTitle: 'Band 7.5+ Focus',
-    l1CoachNote: 'Train paraphrase recognition across Reading & Listening, protect your Task 1 overview, and keep Speaking Part 2 flowing past 1:30.',
   },
   ja: {
     academic: 'アカデミック',
@@ -126,8 +122,6 @@ export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
     correctAnswer: '正解:',
     paraphraseBridge: '言い換え対応:',
     trapDistractor: 'ひっかけ・誤答誘導:',
-    l1CoachTitle: '日本語話者の Band 7+ 突破ポイント',
-    l1CoachNote: 'リスニング穴埋めの複数形 -s と冠詞 (a/the)、イギリス・豪州英語の語末 r 脱落、そして Task 2 で立場をぼかさず明確に示す構成を重点的に意識しましょう。',
   },
   ne: {
     academic: 'एकेडेमिक',
@@ -168,8 +162,6 @@ export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
     correctAnswer: 'सही उत्तर:',
     paraphraseBridge: 'प्याराफ्रेज सम्बन्ध:',
     trapDistractor: 'जाल / भ्रम:',
-    l1CoachTitle: 'नेपाली विद्यार्थीका लागि Band 7+ टिप',
-    l1CoachNote: 'काल परिवर्तन (present perfect continuous), अगणनीय संज्ञा (equipment, information), र रटिएका निबन्ध ढाँचाको सट्टा स्पष्ट प्राकृतिक तर्कमा ध्यान दिनुहोस्।',
   },
   zh: {
     academic: '学术类 (Academic)',
@@ -210,8 +202,6 @@ export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
     correctAnswer: '正确答案:',
     paraphraseBridge: '同义替换桥梁:',
     trapDistractor: '干扰项 / 陷阱:',
-    l1CoachTitle: '中文母语考生 Band 7+ 提分关键',
-    l1CoachNote: '重点避免逗号粘连句 (用 ", which" 替代 ", this")、注意图表过去时态一致性与口语 he/she 切换，并在 Task 2 首段直奔清晰立场。',
   },
   ko: {
     academic: '아카데믹',
@@ -252,7 +242,5 @@ export const IELTS_UI: Record<IeltsLang, IeltsUiCopy> = {
     correctAnswer: '정답:',
     paraphraseBridge: '패러프레이징 연결:',
     trapDistractor: '함정 / 오답 유도:',
-    l1CoachTitle: '한국어 화자 Band 7+ 돌파 포인트',
-    l1CoachNote: 'Task 1 전치사 (from/to/by)와 자동사 수동태 오류 (was happened 금지), 관사 정확도를 다듬고 스피킹에서 강세 리듬을 살려 자연스럽게 이어 말하세요.',
   },
 }

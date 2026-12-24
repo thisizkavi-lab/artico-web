@@ -1,0 +1,333 @@
+{
+  "cards": [
+    {
+      "id": "board-disembark",
+      "patternTag": "Travel direction",
+      "question": "この文は、乗客が飛行機から降りる様子を表していますか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、飛行機から降りています",
+          "feedback": "正解です。disembark は、目的地に到着した後に航空機から降りることを意味します。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、搭乗しています",
+          "feedback": "不正解です。搭乗することは board、降りることは disembark です。"
+        }
+      ],
+      "explain": "乗客が航空機に入るときは board を使い、着陸後に航空機から出るときは disembark を使います。",
+      "heroGlosses": [
+        "乗客は、ご自身の列が呼ばれましたら、飛行機に搭乗（board）いただけます。",
+        "降機（disembark）の許可が出るまで、席に座ったままお待ちください。"
+      ],
+      "heroArrows": [
+        [
+          "機内に入る"
+        ],
+        [
+          "機外に出る"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "board (搭乗する)",
+        "labelB": "disembark (降機する)"
+      },
+      "note": "Part 1の写真問題では、移動の方向に注目しましょう。旅行者が客室の中へと歩いている場合は boarding（搭乗中）です。タラップを通って外へ歩き出している場合は disembarking（降機中）です。",
+      "dialogueGlosses": [
+        "402便への搭乗（board）はもう始まりますか？",
+        "いいえ、到着した乗客が先に降機（disembark）する必要があります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "itinerary-boardingpass",
+      "patternTag": "Document type",
+      "question": "旅行者は、メールで届いたこの書類を使って保安検査場を通過できますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、搭乗券（boarding pass）が必要です",
+          "feedback": "正解です。itinerary は単なる旅程表です。保安検査場を通るには、チェックインを行って搭乗券（boarding pass）を受け取る必要があります。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、これが航空券の代わりになります",
+          "feedback": "不正解です。itinerary はスケジュールを記載したものであり、航空機への搭乗を許可するものではありません。"
+        }
+      ],
+      "explain": "itinerary は旅行の計画されたスケジュール（旅程表）です。boarding pass は、実際に飛行機に乗るために必要な書類（搭乗券）です。",
+      "heroGlosses": [
+        "フライト時刻を確認するために、旅程表（itinerary）を見直してください。",
+        "自動チェックイン機で搭乗券（boarding pass）を印刷してください。"
+      ],
+      "heroArrows": [
+        [
+          "計画された旅程"
+        ],
+        [
+          "搭乗に必要な書類"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 旅程表 (Itinerary)",
+            "sub": "計画されたスケジュール"
+          },
+          {
+            "label": "2. 予約 (Reservation)",
+            "sub": "確保された座席"
+          },
+          {
+            "label": "3. 搭乗手続き (Check-in)",
+            "sub": "カウンター等での登録"
+          },
+          {
+            "label": "4. 搭乗券 (Boarding Pass)",
+            "sub": "機内へのアクセス"
+          }
+        ]
+      },
+      "note": "TOEICでは、itinerary は数週間前に旅行代理店から送られてくることが多く、boarding pass は出発の24時間前以内にのみ発行されます。",
+      "dialogueGlosses": [],
+      "noticeGloss": "確定した旅程表（itinerary）を添付いたします。チェックインカウンターにて予約番号をご提示いただき、搭乗券（boarding pass）をお受け取りください。"
+    },
+    {
+      "id": "direct-nonstop",
+      "patternTag": "Flight routing",
+      "question": "乗客はアンカレッジで飛行機を乗り換える必要がありますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、同じ飛行機に乗ったままです",
+          "feedback": "正解です。direct（経由便）は、途中で一時着陸する場合でも、便名と機体は同じまま維持されます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、別の飛行機に乗り換える必要があります",
+          "feedback": "不正解です。飛行機を乗り換えるのは connecting flight（乗り継ぎ便）です。direct flight では乗り換えは不要です。"
+        }
+      ],
+      "explain": "direct flight（経由便）は便名が1つで、同じ飛行機に乗ったままですが、途中で着陸することがあります。nonstop flight（直行便）は途中の着陸が一切ありません。",
+      "heroGlosses": [
+        "東京行きの経由便（direct flight）は、アンカレッジに短時間着陸します。",
+        "直行便（nonstop flight）を予約すれば、移動時間を3時間節約できます。"
+      ],
+      "heroArrows": [
+        [
+          "着陸するが乗換なし"
+        ],
+        [
+          "途中の着陸なし"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "同じ機体、一時着陸あり",
+            "okLabel": "第1区間",
+            "blockedLabel": "第2区間"
+          },
+          {
+            "sub": "途中の着陸なし",
+            "okLabel": "ノンストップ",
+            "blockedLabel": "到着"
+          }
+        ]
+      },
+      "note": "direct が「途中で止まらない」という意味だと思い込まないようにしましょう。TOEICのリスニングパートでは、スピーカーが direct flight なのに経由地があることについて不満を言う場面があります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "layover-connection",
+      "patternTag": "Transit type",
+      "question": "この3時間の時間は何を表していますか？",
+      "choices": [
+        {
+          "id": "wait",
+          "label": "空港での待ち時間",
+          "feedback": "その通りです。layover は、乗り継ぎのために途中の空港内で過ごす物理的な待ち時間のことです。"
+        },
+        {
+          "id": "flight",
+          "label": "2つ目のフライトの飛行時間",
+          "feedback": "不正解です。connecting flight は実際に空を飛んでいる乗り継ぎ便のことであり、layover はフライト間の待ち時間です。"
+        }
+      ],
+      "explain": "layover は、経由地の空港で過ごす待ち時間のことです。connecting flight は、最終目的地に向かうために次に搭乗する乗り継ぎ便のことです。",
+      "heroGlosses": [
+        "シカゴでの待ち時間（layover）は3時間です。",
+        "B12ゲートで乗り継ぎ便（connecting flight）に搭乗するため、急がなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "空港での待ち時間"
+        ],
+        [
+          "次のフライト区間"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "乗り継ぎ用語の比較",
+        "headers": [
+          "用語",
+          "対象となる時間",
+          "具体例"
+        ],
+        "rows": [
+          {
+            "senseA": "地上での待ち時間",
+            "senseB": "デンバーでの2時間の待ち時間"
+          },
+          {
+            "senseA": "2つ目の航空機での移動",
+            "senseB": "デンバーからシアトルへのUA402便"
+          },
+          {
+            "senseA": "より長い滞在（多くは一晩以上）",
+            "senseB": "帰国前にロンドンで24時間滞在すること"
+          }
+        ]
+      },
+      "note": "フライトが遅延すると、待ち時間（layover）が短縮されてしまい、乗り継ぎ便（connecting flight）に乗り遅れるリスクが生じます。",
+      "dialogueGlosses": [
+        "待ち時間（layover）の間に空港の外に出る時間はありますか？",
+        "いいえ、乗り継ぎ便（connecting flight）の搭乗開始まで40分しかありません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "allowance-excess",
+      "patternTag": "Baggage limits",
+      "question": "20キログラムの荷物を持つ乗客は、追加料金を支払う必要がありますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、制限範囲内です",
+          "feedback": "正解です。baggage allowance は許容される重量のことです。20kgは23kg以下なので、追加料金は発生しません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、すべての荷物に追加料金がかかります",
+          "feedback": "不正解です。許容量（allowance）の範囲内であれば追加料金はかかりません。料金が発生するのは超過手荷物（excess baggage）に対してのみです。"
+        }
+      ],
+      "explain": "baggage allowance は、無料で持ち込みまたは預けることができる手荷物の許容量です。excess baggage は、この制限を超えた重量や個数の手荷物のことで、追加料金が必要になります。",
+      "heroGlosses": [
+        "標準の手荷物許容量（baggage allowance）は、受託手荷物1個です。",
+        "乗客はカウンターで超過手荷物（excess baggage）の料金を支払う必要があります。"
+      ],
+      "heroArrows": [
+        [
+          "許容される重量制限"
+        ],
+        [
+          "制限を超える手荷物"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "23kgまで（運賃に含まれる）",
+            "okLabel": "無料",
+            "blockedLabel": "制限"
+          },
+          {
+            "sub": "23kg超（追加料金の対象）",
+            "okLabel": "追加料金",
+            "blockedLabel": "許容"
+          }
+        ]
+      },
+      "note": "請求書や領収書に関する問題では、excess という単語に注意しましょう。旅行者が追加料金を支払っている場合、それは許容量（allowance）を超過したためです。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "重要：東京サミットに伴うルート変更および出張手配のお知らせ",
+    "paragraphGlosses": [
+      "天候不良による遅延のため、今度の出張（business trip）の旅程（itinerary）を変更いたしました。すべての旅行手配（travel arrangements）が更新され、新しい予約（reservation）が確定しております。",
+      "以下の予約番号（booking reference）を使用して、座席の確認（confirm）を行ってください。なお、今回の往復（round trip）航空券については、航空会社により変更手数料（change fee）が免除されております。"
+    ],
+    "entries": {
+      "itinerary": {
+        "meaning": "計画されたルートや旅行のスケジュール（旅程表）",
+        "watchFor": "itinerary は計画を表すのに対し、boarding pass はチェックイン済みのフライトを特定するものです。"
+      },
+      "businessTrip": {
+        "meaning": "仕事のための旅行（出張）",
+        "watchFor": "旅行の目的が業務目的であり、個人の休暇とは区別されます。"
+      },
+      "travelArrangements": {
+        "meaning": "旅行のための計画や予約（旅行手配）",
+        "watchFor": "フライト、ホテル、移動手段の予約などが含まれます。"
+      },
+      "reservation": {
+        "meaning": "特定のスペースやサービスを確保する手配（予約）",
+        "watchFor": "予約によってスペースは確保されますが、搭乗手続き（チェックイン）は別途必要になる場合があります。"
+      },
+      "bookingReference": {
+        "meaning": "予約を特定するためのコード（予約番号）",
+        "watchFor": "航空券の詳細を呼び出すために使用される、英数字のコードです。"
+      },
+      "confirm": {
+        "meaning": "予約を確認する、または確定させる",
+        "watchFor": "ターミナルに到着する前に、詳細に間違いがないか確認します。"
+      },
+      "changeFee": {
+        "meaning": "予約を変更する際に請求される金額（変更手数料）",
+        "watchFor": "免除（waiver）された場合は、変更手数料を支払う必要はありません。"
+      },
+      "roundTrip": {
+        "meaning": "目的地への往復旅行",
+        "watchFor": "往路と復路の両方の行程をカバーします。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "目的地でゲートに到着したということは、乗客が飛行機から降りる（disembark）ことを意味します。",
+      "ゲートを通るために必要な公式書類は、旅程表（itinerary）ではなく搭乗券（boarding pass）です。",
+      "nonstop flight は途中の着陸がゼロですが、direct flight は途中で着陸することがあります。",
+      "制限を超過した場合は、許容量（allowance）ではなく超過手荷物（excess baggage）の料金が発生します。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "旅行者のフライトの状況はどうなっていますか？",
+        "options": [
+          "デンバーに短時間着陸しますが、同じ飛行機のままです。",
+          "別の飛行機に乗り換える必要があります。"
+        ],
+        "transcriptGloss": "シアトル行きの経由便（direct flight）を予約しています。これにはデンバーでの短い着陸が含まれています。",
+        "why": "direct flight は、途中で着陸する場合でも、同じ機体および便名が維持されます。"
+      },
+      {
+        "id": "lt-2",
+        "question": "旅行者は何について懸念していますか？",
+        "options": [
+          "フライト間の待ち時間の長さ。",
+          "航空券の総額。"
+        ],
+        "transcriptGloss": "シカゴでの待ち時間（layover）が短すぎて、乗り継ぎ便に間に合うか心配です。",
+        "why": "layover は、途中の空港におけるフライト間の待ち時間を指します。"
+      }
+    ],
+    "confusableNote": "travel arrangements は「予約や計画（旅行手配）」を指します。travel companions は「一緒に旅行する人々（同行者）」を指します。"
+  },
+  "recap": [
+    "board は飛行機に乗ることを意味し、disembark は着陸後に飛行機から降りることを意味します。",
+    "itinerary は計画されたスケジュール（旅程表）であり、boarding pass は機内に入るための書類（搭乗券）です。",
+    "direct flight は同じ飛行機のまま移動しますが途中で着陸することがあり、nonstop flight は一度も着陸しません。",
+    "layover は地上での待ち時間であり、connecting flight は旅の次の区間に乗る乗り継ぎ便です。",
+    "baggage allowance は無料の重量制限であり、excess baggage は手数料が発生する制限超過分の重量です。"
+  ]
+}

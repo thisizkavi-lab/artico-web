@@ -75,6 +75,14 @@ export interface GrammarUiCopy {
   pdfAnswerKey: string
   yourTurnMinWords: (min: number) => string
   yourTurnDefaultSuccess: string
+  focusToggleAria: string
+  focusIelts: string
+  focusToeic: string
+  focusLeadIelts: (n: number) => string
+  focusLeadToeic: (n: number) => string
+  focusBadgeIelts: string
+  focusBadgeToeic: string
+  focusResetAll: string
   examRoadmaps: {
     ielts: GrammarExamRoadmapCopy
     toeic: GrammarExamRoadmapCopy
@@ -151,6 +159,14 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
     pdfAnswerKey: 'Answer Key',
     yourTurnMinWords: (min) => `Keep going - write a full natural sentence (at least ${min} words).`,
     yourTurnDefaultSuccess: "Nice! That uses this chapter's pattern naturally.",
+    focusToggleAria: 'Exam grammar focus',
+    focusIelts: 'IELTS focus',
+    focusToeic: 'TOEIC focus',
+    focusLeadIelts: (n) => `${n} high-impact chapters curated from Essential Grammar for IELTS Writing and Reading.`,
+    focusLeadToeic: (n) => `${n} high-impact chapters curated from Essential Grammar for TOEIC Reading and Listening.`,
+    focusBadgeIelts: 'IELTS focus',
+    focusBadgeToeic: 'TOEIC focus',
+    focusResetAll: 'All 175 chapters',
     examRoadmaps: {
       ielts: {
         title: 'IELTS Grammar',
@@ -241,6 +257,14 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
     pdfAnswerKey: 'Answer Key',
     yourTurnMinWords: (min) => `もう少し続けましょう。自然な英文で書いてみてください（${min}語以上）。`,
     yourTurnDefaultSuccess: 'いいですね！このチャプターの型を自然に使えています。',
+    focusToggleAria: '試験別フォーカス',
+    focusIelts: 'IELTS 重点',
+    focusToeic: 'TOEIC 重点',
+    focusLeadIelts: (n) => `基礎からわかる英文法の中から、IELTS のスコアに直結する ${n} チャプターを厳選しました。`,
+    focusLeadToeic: (n) => `基礎からわかる英文法の中から、TOEIC のスコアに直結する ${n} チャプターを厳選しました。`,
+    focusBadgeIelts: 'IELTS 重点',
+    focusBadgeToeic: 'TOEIC 重点',
+    focusResetAll: '全175チャプターを表示',
     examRoadmaps: {
       ielts: {
         title: 'IELTS 文法',
@@ -331,6 +355,14 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
     pdfAnswerKey: 'Answer Key',
     yourTurnMinWords: (min) => `अझै थप्नुहोस् - कम्तीमा ${min} शब्दको पूरा अंग्रेजी वाक्य लेख्नुहोस्।`,
     yourTurnDefaultSuccess: 'स्याबास! यस अध्यायको नियम एकदमै प्राकृतिक रूपमा प्रयोग भयो।',
+    focusToggleAria: 'परीक्षा व्याकरण फोकस',
+    focusIelts: 'IELTS फोकस',
+    focusToeic: 'TOEIC फोकस',
+    focusLeadIelts: (n) => `आधारभूत व्याकरणबाट IELTS का लागि सबैभन्दा उपयोगी ${n} अध्यायहरू छानिएका छन्।`,
+    focusLeadToeic: (n) => `आधारभूत व्याकरणबाट TOEIC का लागि सबैभन्दा उपयोगी ${n} अध्यायहरू छानिएका छन्।`,
+    focusBadgeIelts: 'IELTS फोकस',
+    focusBadgeToeic: 'TOEIC फोकस',
+    focusResetAll: 'सबै १७५ अध्याय हेर्नुहोस्',
     examRoadmaps: {
       ielts: {
         title: 'IELTS व्याकरण',
@@ -421,6 +453,14 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
     pdfAnswerKey: 'Answer Key',
     yourTurnMinWords: (min) => `继续写完一句完整的英文句子（至少 ${min} 个词）。`,
     yourTurnDefaultSuccess: '很棒！这句话非常自然地用上了本课句型。',
+    focusToggleAria: '考试语法聚焦',
+    focusIelts: 'IELTS 重点',
+    focusToeic: 'TOEIC 重点',
+    focusLeadIelts: (n) => `从核心英语语法中精选 ${n} 节最直接影响 IELTS 成绩的重点章节。`,
+    focusLeadToeic: (n) => `从核心英语语法中精选 ${n} 节最直接影响 TOEIC 成绩的重点章节。`,
+    focusBadgeIelts: 'IELTS 重点',
+    focusBadgeToeic: 'TOEIC 重点',
+    focusResetAll: '显示全部 175 节',
     examRoadmaps: {
       ielts: {
         title: 'IELTS 语法',
@@ -511,6 +551,14 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
     pdfAnswerKey: 'Answer Key',
     yourTurnMinWords: (min) => `조금만 더 적어 보세요. 자연스러운 영어 문장(최소 ${min}단어)으로 완성해 주세요.`,
     yourTurnDefaultSuccess: '좋아요! 이번 챕터의 패턴을 아주 자연스럽게 썼어요.',
+    focusToggleAria: '시험별 문법 집중',
+    focusIelts: 'IELTS 집중',
+    focusToeic: 'TOEIC 집중',
+    focusLeadIelts: (n) => `핵심 영문법에서 IELTS 점수에 바로 연결되는 핵심 ${n}개 챕터만 추렸어요.`,
+    focusLeadToeic: (n) => `핵심 영문법에서 TOEIC 점수에 바로 연결되는 핵심 ${n}개 챕터만 추렸어요.`,
+    focusBadgeIelts: 'IELTS 집중',
+    focusBadgeToeic: 'TOEIC 집중',
+    focusResetAll: '전체 175개 챕터 보기',
     examRoadmaps: {
       ielts: {
         title: 'IELTS 문법',

@@ -1,0 +1,1027 @@
+{
+  "id": "12",
+  "domainId": "03",
+  "track": "gt",
+  "title": "Letters: Inquiries, Complaints & Requests",
+  "subtitle": "Salutation and sign-off alignment, firm polite complaints, repairs, and formal closings.",
+  "cards": [
+    {
+      "id": "salutation-alignment",
+      "number": 1,
+      "patternTag": "Openings & sign-offs",
+      "termA": {
+        "text": "Dear Sir or Madam",
+        "pos": "salutation",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "Dear Ms Sato",
+        "pos": "salutation",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "I am writing a letter to a local business manager whose name is not listed in the prompt.",
+        "question": "Which salutation and sign-off combination should I use?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Dear Sir or Madam / Yours faithfully",
+            "isCorrect": true,
+            "feedback": "When the recipient's name is unknown, open with 'Dear Sir or Madam' and close with 'Yours faithfully'."
+          },
+          {
+            "id": "opt-b",
+            "label": "Dear Ms Sato / Yours sincerely",
+            "isCorrect": false,
+            "feedback": "Only use a specific name and 'Yours sincerely' if the name is provided or known."
+          }
+        ]
+      },
+      "explain": "In formal IELTS General Training letters, an unknown recipient requires 'Dear Sir or Madam' and 'Yours faithfully'. A named recipient requires their title and surname with 'Yours sincerely'.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Since the manager was unnamed, I began with "
+            },
+            {
+              "text": "Dear Sir or Madam",
+              "tone": "a",
+              "arrow": "unknown recipient",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " and concluded with Yours faithfully."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "I addressed the letter to "
+            },
+            {
+              "text": "Dear Ms Sato",
+              "tone": "b",
+              "arrow": "named recipient",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " and signed off with Yours sincerely."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Salutation and Sign-off Alignment",
+        "headers": [
+          "Recipient Status",
+          "Salutation",
+          "Sign-off"
+        ],
+        "rows": [
+          {
+            "word": "Unknown",
+            "senseA": "Dear Sir or Madam",
+            "senseB": "Yours faithfully"
+          },
+          {
+            "word": "Named Formal",
+            "senseA": "Dear Ms Sato / Mr Smith",
+            "senseB": "Yours sincerely"
+          },
+          {
+            "word": "Personal / Friend",
+            "senseA": "Dear Ken",
+            "senseB": "Best wishes / Warm regards"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always align your opening salutation with the correct closing: "
+          },
+          {
+            "text": "unknown recipients",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " take Yours faithfully, while "
+          },
+          {
+            "text": "named recipients",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " take Yours sincerely."
+          }
+        ]
+      },
+      "notice": {
+        "from": "IELTS GT Writing Task 1",
+        "subject": "Formal Letter Prompt",
+        "parts": [
+          {
+            "text": "Write a letter to the local council. Start with "
+          },
+          {
+            "text": "Dear Sir or Madam",
+            "tone": "a"
+          },
+          {
+            "text": " if you do not know the officer's name."
+          }
+        ]
+      }
+    },
+    {
+      "id": "polite-firmness",
+      "number": 2,
+      "patternTag": "Polite firmness",
+      "termA": {
+        "text": "I would appreciate",
+        "pos": "phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "I demand",
+        "pos": "phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The apartment's water supply has been cut off, and I need the landlord to fix it immediately.",
+        "question": "Which phrasing maintains a firm, polite, and formal tone?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "I would appreciate it if you could resolve this today.",
+            "isCorrect": true,
+            "feedback": "This is firm, formal, and polite, which scores higher for appropriate register."
+          },
+          {
+            "id": "opt-b",
+            "label": "I demand that you resolve this today.",
+            "isCorrect": false,
+            "feedback": "This sounds overly aggressive and rude, which can lower your score for tone."
+          }
+        ]
+      },
+      "explain": "Formal letters of complaint require polite firmness. Phrases like 'I would appreciate' express urgency without sounding hostile, whereas 'I demand' violates the required polite tone.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "would appreciate",
+              "tone": "a",
+              "arrow": "polite request",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " your prompt attention to this matter."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "Avoid writing I "
+            },
+            {
+              "text": "demand",
+              "tone": "b",
+              "arrow": "aggressive tone",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a refund, as it is too confrontational."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Polite Firmness vs Demands",
+        "headers": [
+          "Tone",
+          "Example Phrasing",
+          "IELTS Impact"
+        ],
+        "rows": [
+          {
+            "word": "Polite Firmness",
+            "senseA": "I would appreciate it if you could...",
+            "senseB": "Scores high on Task Achievement & Tone"
+          },
+          {
+            "word": "Aggressive Demand",
+            "senseA": "I demand that you immediately...",
+            "senseB": "Lowers score due to inappropriate register"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "conditional requests",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to maintain authority without resorting to "
+          },
+          {
+            "text": "rude demands",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "How should I ask for my deposit back?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Write 'I "
+            },
+            {
+              "text": "would appreciate",
+              "tone": "a"
+            },
+            {
+              "text": " the return of my deposit' rather than 'I demand' it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complaint-resolution",
+      "number": 3,
+      "patternTag": "Complaint resolution",
+      "termA": {
+        "text": "rectify",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "compensate",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The landlord agreed to fix the broken lock and pay for my temporary hotel stay.",
+        "question": "Which verb describes fixing the physical issue itself?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "rectify",
+            "isCorrect": true,
+            "feedback": "To rectify means to correct or fix a fault or error."
+          },
+          {
+            "id": "opt-b",
+            "label": "compensate",
+            "isCorrect": false,
+            "feedback": "To compensate means to pay for loss or inconvenience."
+          }
+        ]
+      },
+      "explain": "To 'rectify' means to correct or fix a fault or error. To 'compensate' means to provide financial or other payment to make up for loss or inconvenience.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We will take immediate steps to "
+            },
+            {
+              "text": "rectify",
+              "tone": "a",
+              "arrow": "fix the fault",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the plumbing defect."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The airline agreed to "
+            },
+            {
+              "text": "compensate",
+              "tone": "b",
+              "arrow": "pay for loss",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " us for the delayed baggage."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Report Fault",
+            "sub": "Notify landlord/manager",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Rectify",
+            "sub": "Repair or correct the defect",
+            "tone": "a"
+          },
+          {
+            "label": "3. Compensate",
+            "sub": "Pay for extra losses incurred",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "rectify",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when asking for a physical or administrative fix, and "
+          },
+          {
+            "text": "compensate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when requesting financial reimbursement."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Will the landlord "
+            },
+            {
+              "text": "rectify",
+              "tone": "a"
+            },
+            {
+              "text": " the leak in the ceiling?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, and they must "
+            },
+            {
+              "text": "compensate",
+              "tone": "b"
+            },
+            {
+              "text": " us for the ruined carpet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problem-nouns",
+      "number": 4,
+      "patternTag": "Problem nouns",
+      "termA": {
+        "text": "inconvenience",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "disruption",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "The sudden power outage cancelled all train services, causing major delays.",
+        "question": "Which noun best describes the systemic breakdown of the train schedule?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "disruption",
+            "isCorrect": true,
+            "feedback": "Disruption refers to the systemic interruption of a service or schedule."
+          },
+          {
+            "id": "opt-b",
+            "label": "inconvenience",
+            "isCorrect": false,
+            "feedback": "Inconvenience refers to the personal trouble or annoyance caused to individuals."
+          }
+        ]
+      },
+      "explain": "Use 'disruption' for systemic interruptions to services, schedules, or systems. Use 'inconvenience' for the personal annoyance, trouble, or extra effort caused to individuals.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I apologise for any "
+            },
+            {
+              "text": "inconvenience",
+              "tone": "a",
+              "arrow": "personal trouble",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " this delay may have caused you."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The storm caused severe "
+            },
+            {
+              "text": "disruption",
+              "tone": "b",
+              "arrow": "systemic breakdown",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to the local rail network."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Problem Nouns Contrast",
+        "headers": [
+          "Noun",
+          "Focus",
+          "Typical Context"
+        ],
+        "rows": [
+          {
+            "word": "Inconvenience",
+            "senseA": "Personal trouble or annoyance",
+            "senseB": "Apologising to a customer"
+          },
+          {
+            "word": "Disruption",
+            "senseA": "Systemic or schedule breakdown",
+            "senseB": "Train delays, power outages"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish between the "
+          },
+          {
+            "text": "personal inconvenience",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " felt by a customer and the "
+          },
+          {
+            "text": "systemic disruption",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " affecting the service."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Metro Transit Authority",
+        "subject": "Service Disruption Notice",
+        "parts": [
+          {
+            "text": "We apologise for any "
+          },
+          {
+            "text": "inconvenience",
+            "tone": "a"
+          },
+          {
+            "text": " caused by the current "
+          },
+          {
+            "text": "disruption",
+            "tone": "b"
+          },
+          {
+            "text": " to the northern line."
+          }
+        ]
+      }
+    },
+    {
+      "id": "register-alignment",
+      "number": 5,
+      "patternTag": "Register alignment",
+      "termA": {
+        "text": "at your earliest convenience",
+        "pos": "phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "as soon as possible",
+        "pos": "phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "I am writing a formal letter to a university admissions office requesting my transcripts.",
+        "question": "Which phrase is more appropriate for a highly formal request?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "at your earliest convenience",
+            "isCorrect": true,
+            "feedback": "This is the standard, polite formal request for action."
+          },
+          {
+            "id": "opt-b",
+            "label": "as soon as possible",
+            "isCorrect": false,
+            "feedback": "This can sound overly demanding or informal in professional correspondence."
+          }
+        ]
+      },
+      "explain": "'At your earliest convenience' is the standard, polite formal request for action. 'As soon as possible' (or ASAP) can sound overly demanding or informal in professional correspondence.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please forward the signed contract "
+            },
+            {
+              "text": "at your earliest convenience",
+              "tone": "a",
+              "arrow": "polite formal request",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Let me know if you can help me move house "
+            },
+            {
+              "text": "as soon as possible",
+              "tone": "b",
+              "arrow": "informal / urgent",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Register Alignment",
+        "headers": [
+          "Phrase",
+          "Register",
+          "Best Used In"
+        ],
+        "rows": [
+          {
+            "word": "at your earliest convenience",
+            "senseA": "Highly formal",
+            "senseB": "Letters to officials, landlords, or universities"
+          },
+          {
+            "word": "as soon as possible",
+            "senseA": "Neutral / Urgent",
+            "senseB": "Semi-formal or personal letters to friends"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Match your request urgency to the register: use "
+          },
+          {
+            "text": "at your earliest convenience",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for formal letters, and reserve "
+          },
+          {
+            "text": "as soon as possible",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for personal or informal notes."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should I ask for a reply ASAP?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "No, write '"
+            },
+            {
+              "text": "at your earliest convenience",
+              "tone": "a"
+            },
+            {
+              "text": "' to keep it formal."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a GT letter",
+    "from": "IELTS GT Writing Task 1 · Formal Complaint",
+    "date": "Part 1 · 1 min",
+    "subject": "Heating Fault in Rental Apartment",
+    "paragraphs": [
+      [
+        {
+          "text": "Dear Sir or Madam",
+          "entryId": "e1"
+        },
+        {
+          "text": ", I am writing to "
+        },
+        {
+          "text": "complain about",
+          "entryId": "e2"
+        },
+        {
+          "text": " the heating "
+        },
+        {
+          "text": "arrangement",
+          "entryId": "e3"
+        },
+        {
+          "text": " in my flat."
+        }
+      ],
+      [
+        {
+          "text": "The system broke down on Monday, causing severe "
+        },
+        {
+          "text": "disruption",
+          "entryId": "e4"
+        },
+        {
+          "text": " and leaving me "
+        },
+        {
+          "text": "unable to",
+          "entryId": "e5"
+        },
+        {
+          "text": " heat the living room."
+        }
+      ],
+      [
+        {
+          "text": "I "
+        },
+        {
+          "text": "would appreciate",
+          "entryId": "e6"
+        },
+        {
+          "text": " it if you could "
+        },
+        {
+          "text": "rectify",
+          "entryId": "e7"
+        },
+        {
+          "text": " this fault "
+        },
+        {
+          "text": "at your earliest convenience",
+          "entryId": "e8"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "Dear Sir or Madam",
+        "pos": "greeting",
+        "meaning": "Formal greeting used when the recipient's name is unknown",
+        "commonUse": "Used at the start of highly formal letters to organizations or unnamed managers.",
+        "watchFor": "Always pair this with 'Yours faithfully' at the end of the letter.",
+        "spokenText": "Dear Sir or Madam, I am writing to request a refund for my ticket."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "complain about",
+        "pos": "v phrase",
+        "meaning": "To express dissatisfaction or annoyance about something",
+        "commonUse": "Used to introduce the specific problem in a letter of complaint.",
+        "watchFor": "Avoid saying 'complain for' or 'make a complain'.",
+        "spokenText": "I wish to complain about the poor customer service I received."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "arrangement",
+        "pos": "n",
+        "meaning": "The way in which things are planned or organized",
+        "commonUse": "Often used to refer to housing, scheduling, or service agreements.",
+        "watchFor": "Do not confuse with 'arrange' (verb).",
+        "spokenText": "The current seating arrangement is not suitable for our group."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "disruption",
+        "pos": "n",
+        "meaning": "An interruption to the regular flow or activity of something",
+        "commonUse": "Used to describe service outages, transport delays, or schedule changes.",
+        "watchFor": "Use 'disruption to', not 'disruption of' or 'disruption for'.",
+        "spokenText": "The rail strike caused massive disruption to commuters."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "unable to",
+        "pos": "adj phr",
+        "meaning": "Lacking the ability, means, or opportunity to do something",
+        "commonUse": "A polite, formal alternative to 'cannot'.",
+        "watchFor": "Always follow with a base verb (e.g., 'unable to attend').",
+        "spokenText": "I am unable to attend the meeting due to a prior commitment."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "would appreciate",
+        "pos": "v phrase",
+        "meaning": "Would be grateful for",
+        "commonUse": "Used to make polite, firm requests in formal correspondence.",
+        "watchFor": "Often followed by 'it if you could' or a direct noun.",
+        "spokenText": "I would appreciate your immediate attention to this matter."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "rectify",
+        "pos": "v",
+        "meaning": "To correct, fix, or remedy a problem or mistake",
+        "commonUse": "Highly formal verb used when asking a company to fix a fault.",
+        "watchFor": "Do not use for physical repairs of simple items like 'rectify a chair'; use for situations, errors, or systems.",
+        "spokenText": "The company promised to rectify the billing error immediately."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "at your earliest convenience",
+        "pos": "prep phrase",
+        "meaning": "As soon as it is easy or suitable for you",
+        "commonUse": "A standard polite closing request in formal letters.",
+        "watchFor": "Do not use in informal letters to friends; use 'as soon as you can' instead.",
+        "spokenText": "Please reply to this email at your earliest convenience."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "Because I do not know the manager's name, I will sign off with ",
+        "options": [
+          "Yours faithfully",
+          "Yours sincerely"
+        ],
+        "correct": "Yours faithfully",
+        "after": ".",
+        "why": "Letters starting with 'Dear Sir or Madam' must close with 'Yours faithfully'."
+      },
+      {
+        "id": "s2",
+        "before": "I am writing to ",
+        "options": [
+          "complain about",
+          "complain for"
+        ],
+        "correct": "complain about",
+        "after": " the faulty wiring in the kitchen.",
+        "why": "The correct preposition to use with the verb 'complain' is 'about'."
+      },
+      {
+        "id": "s3",
+        "before": "The landlord promised to ",
+        "options": [
+          "rectify",
+          "compensate"
+        ],
+        "correct": "rectify",
+        "after": " the structural damage to the ceiling.",
+        "why": "'Rectify' means to correct or repair a physical fault, whereas 'compensate' means to pay for loss."
+      },
+      {
+        "id": "s4",
+        "before": "Please send the replacement parts ",
+        "options": [
+          "at your earliest convenience",
+          "as soon as possible"
+        ],
+        "correct": "at your earliest convenience",
+        "after": " to maintain a formal tone.",
+        "why": "'At your earliest convenience' is the preferred formal phrasing over the more urgent/informal 'as soon as possible'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the speaker requesting?",
+        "options": [
+          "A physical repair of the system",
+          "Financial compensation for the trouble"
+        ],
+        "correct": "A physical repair of the system",
+        "transcript": [
+          {
+            "text": "I would appreciate it if you could send someone to "
+          },
+          {
+            "text": "rectify the problem",
+            "tone": "a"
+          },
+          {
+            "text": " with the boiler today."
+          }
+        ],
+        "why": "The speaker uses 'rectify the problem' to ask for a repair, not financial compensation."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "US",
+        "question": "Why is the speaker writing?",
+        "options": [
+          "To report a personal inconvenience",
+          "To report a systemic service disruption"
+        ],
+        "correct": "To report a systemic service disruption",
+        "transcript": [
+          {
+            "text": "The ongoing water works have caused a major "
+          },
+          {
+            "text": "disruption to the supply",
+            "tone": "b"
+          },
+          {
+            "text": " across the entire block."
+          }
+        ],
+        "why": "The speaker highlights a 'disruption to the supply' affecting the block, which is a systemic issue."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The train delay was a minor ",
+      "options": [
+        "inconvenience",
+        "disruption"
+      ],
+      "correct": "inconvenience",
+      "promptAfter": " to my day, but it did not ruin my plans.",
+      "contrastNote": "Use 'inconvenience' for minor personal trouble, and 'disruption' for systemic or widespread interruptions."
+    }
+  },
+  "recap": [
+    {
+      "lead": "Dear Sir or Madam vs Dear Ms Sato",
+      "summary": "Unknown recipients take Yours faithfully; named recipients take Yours sincerely."
+    },
+    {
+      "lead": "I would appreciate vs I demand",
+      "summary": "Polite conditional requests maintain a firm, high-scoring formal tone, unlike aggressive demands."
+    },
+    {
+      "lead": "rectify vs compensate",
+      "summary": "Rectify means to correct or repair a fault; compensate means to pay for loss or trouble."
+    },
+    {
+      "lead": "inconvenience vs disruption",
+      "summary": "Inconvenience refers to personal trouble; disruption refers to systemic service breakdowns."
+    },
+    {
+      "lead": "at your earliest convenience vs as soon as possible",
+      "summary": "At your earliest convenience is the standard formal closing request; as soon as possible is informal."
+    }
+  ]
+}

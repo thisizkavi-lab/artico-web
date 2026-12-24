@@ -1,0 +1,349 @@
+{
+  "cards": [
+    {
+      "id": "urbanisation-vs-sprawl",
+      "patternTag": "도시 성장",
+      "question": "이 저밀도이자 자동차 중심의 확장을 가장 잘 설명하는 용어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Suburban sprawl",
+          "feedback": "Suburban sprawl은 도시가 외곽으로 저밀도 형태로 확산되는 현상을 구체적으로 가리킵니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "Urbanisation",
+          "feedback": "Urbanisation은 인구가 시골에서 도시 지역으로 이동하는 일반적인 과정입니다."
+        }
+      ],
+      "explain": "Urbanisation은 인구를 밀집된 도시 중심지로 집중시키는 반면, suburban sprawl은 이들을 저밀도의 자동차 중심 주거 지역으로 외곽에 퍼뜨립니다.",
+      "heroGlosses": [
+        "빠른 urbanisation으로 인해 인구의 80퍼센트 이상이 주요 대도시 중심지에 집중되었습니다.",
+        "통제되지 않은 suburban sprawl은 거주자들에게 외곽 지역에서 매일 장거리 자동차 출퇴근을 강요했습니다."
+      ],
+      "heroArrows": [
+        [
+          "도시 성장"
+        ],
+        [
+          "자동차 중심의 확장"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "도시 성장 유형학",
+        "headers": [
+          "측정 기준",
+          "Urbanisation",
+          "Suburban Sprawl"
+        ],
+        "rows": [
+          {
+            "senseA": "고밀도, 수직적 성장",
+            "senseB": "저밀도, 수평적 확산"
+          },
+          {
+            "senseA": "대중교통, 도보",
+            "senseB": "자동차 중심, 고속도로 의존"
+          }
+        ]
+      },
+      "note": "IELTS 라이팅에서는 urbanisation의 효율성과 suburban sprawl의 환경적 비용을 대조해 보세요.",
+      "dialogueGlosses": [
+        "빠른 속도의 urbanisation 때문에 매달 수천 명이 우리 도시 중심지로 몰려들고 있어요.",
+        "맞아요, 하지만 그와 동시에 엄청난 suburban sprawl을 유발해서 사람들이 외곽에서 긴 시간 차를 타고 출퇴근하도록 만들고 있죠."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "ageing-population-vs-birth-rate",
+      "patternTag": "인구 통계",
+      "question": "여기서 언급된 중위 연령 상승의 주된 요인은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "A falling birth rate",
+          "feedback": "태어나는 아이가 적어지면 젊은 층의 비율이 직접적으로 낮아져 중위 연령이 올라갑니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "An increase in net migration",
+          "feedback": "이주는 대개 경제 활동 인구를 유입시키므로 중위 연령을 낮추는 요인이 됩니다."
+        }
+      ],
+      "explain": "An ageing population은 기대 수명이 늘어나는 동시에 a falling birth rate가 겹쳐서 생산 연령 인구의 비율이 줄어들 때 발생합니다.",
+      "heroGlosses": [
+        "국가는 헬스케어 서비스를 확대하고 정년을 연장함으로써 ageing population에 적응하고 있습니다.",
+        "A declining birth rate로 인해 농촌 지역의 여러 초등학교가 폐교되었습니다."
+      ],
+      "heroArrows": [
+        [
+          "상승하는 중위 연령"
+        ],
+        [
+          "태어나는 아이들의 감소"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "인구 구조 변화 (2010년 대 2030년)",
+        "takeaway": "A declining birth rate는 ageing population의 성장을 직접적으로 가속화합니다.",
+        "bars": [
+          {
+            "note": "1,000명당"
+          },
+          {
+            "note": "감소 추세"
+          },
+          {
+            "note": "고령화 기준선"
+          },
+          {
+            "note": "상당한 증가"
+          }
+        ]
+      },
+      "note": "인구 통계를 논할 때, birth rate를 ageing population의 부양비와 직접 연결해 보세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "A declining birth rate와 기대 수명 연장으로 인해 국가 직면 과제인 ageing population은 2040년까지 부양비에 큰 부담을 줄 것입니다."
+    },
+    {
+      "id": "infrastructure-vs-amenities",
+      "patternTag": "도시 시스템",
+      "question": "이 설명에 따르면 개발 지역에서 빠져 있는 것은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Amenities",
+          "feedback": "공원, 카페, 커뮤니티 센터는 삶의 질을 높여주는 공간으로 amenities에 해당합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "Infrastructure",
+          "feedback": "도로와 전력망(infrastructure)은 이미 훌륭하다고 설명되어 있습니다."
+        }
+      ],
+      "explain": "Infrastructure는 도시의 필수적인 물리적 기반 시설(도로, 상하수도, 전력)을 뜻하고, amenities는 일상의 삶의 질을 높여주는 서비스 및 공간(공원, 도서관, 수영장)을 의미합니다.",
+      "heroGlosses": [
+        "새 주거 단지가 개장하기 전에 transport infrastructure에 대한 대규모 투자가 필요합니다.",
+        "그 교외 지역은 공원, 현대적인 도서관, 지역 스포츠 시설을 포함한 훌륭한 amenities를 제공합니다."
+      ],
+      "heroArrows": [
+        [
+          "도로와 전력"
+        ],
+        [
+          "공원과 도서관"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "도시 시스템 분류",
+        "headers": [
+          "범주",
+          "주요 목적",
+          "예시"
+        ],
+        "rows": [
+          {
+            "senseA": "필수적인 물리적 기반",
+            "senseB": "하수도, 전력망, 철도"
+          },
+          {
+            "senseA": "삶의 질과 여가",
+            "senseB": "공원, 도서관, 운동장"
+          }
+        ]
+      },
+      "note": "이 두 가지를 혼동하지 마세요. infrastructure는 기능적이고 구조적인 것이며, amenities는 동네를 살기 좋은 곳으로 만들어 줍니다.",
+      "dialogueGlosses": [
+        "시의회에서 수백만 원을 들여 수자원 처리 시설과 철도 노선을 개선했어요.",
+        "그건 필수적인 infrastructure지만, 주민들은 여전히 공원이나 도서관 같은 지역 amenities를 요구하고 있어요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "affordable-housing-vs-cost-of-living",
+      "patternTag": "도시 정책",
+      "question": "식료품, 에너지, 교통비를 포함하여 더 넓은 범위의 재정적 압박을 나타내는 용어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Cost of living",
+          "feedback": "Cost of living은 식료품, 공공요금, 교통비를 포함한 모든 일상생활비를 포괄합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "Affordable housing",
+          "feedback": "Affordable housing은 합리적인 가격의 주거용 부동산을 구체적으로 가리킵니다."
+        }
+      ],
+      "explain": "Affordable housing은 소득 대비 주거 비용과 관련된 특정한 정책 목표인 반면, cost of living은 모든 기본 일상생활비를 아우릅니다.",
+      "heroGlosses": [
+        "시의회는 핵심 근로자들이 해당 지역에서 밀려나는 것을 막기 위해 affordable housing을 지원하고 있습니다.",
+        "솟구치는 cost of living으로 인해 많은 가정이 필수적이지 않은 지출을 줄이고 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "합리적인 가격의 주택"
+        ],
+        [
+          "일상생활비"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "도시 생활비 분석",
+        "rows": [
+          {
+            "why": "임대료와 임금 사이의 격차는 합리적인 가격의 주택 부족을 나타냅니다."
+          },
+          {
+            "why": "이러한 일상 지출은 단순히 주거뿐만 아니라 더 넓은 범위의 cost of living을 나타냅니다."
+          }
+        ]
+      },
+      "note": "도시 계획 해결책을 논할 때는 affordable housing을 사용하고, 가계에 가해지는 거시경제적 압박을 설명할 때는 cost of living을 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "솟구치는 cost of living을 상쇄하기 위해, 시의회는 간호사와 교사들이 직장 근처에서 살 수 있도록 affordable housing 계획을 확대하고 있습니다."
+    },
+    {
+      "id": "sustainable-tourism-vs-overtourism",
+      "patternTag": "관광 압박",
+      "question": "이 압도적인 유입으로 설명되는 현상은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Overtourism",
+          "feedback": "Overtourism은 너무 많은 방문객이 여행지를 압도하여 현지인의 삶을 해칠 때 발생합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "Sustainable tourism",
+          "feedback": "Sustainable tourism은 지역 환경과 공동체를 보호하기 위해 방문객을 관리하는 목표입니다."
+        }
+      ],
+      "explain": "Overtourism은 과도한 방문객 수로 인한 부정적 영향을 나타내며, sustainable tourism은 지역 문화와 생태계를 보존하기 위해 관광을 관리하는 실천 방식을 뜻합니다.",
+      "heroGlosses": [
+        "그 섬은 일일 방문객 수를 제한하고 플라스틱 폐기물을 금지함으로써 sustainable tourism을 장려하고 있습니다.",
+        "인기 있는 유럽 도시들은 overtourism으로 고통받고 있으며, 이로 인해 현지 임대료가 치솟고 주민들이 밀려나고 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "균형 잡힌 방문객 증가"
+        ],
+        [
+          "해로운 방문객 압박"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 규제 없는 성장",
+            "sub": "방문객 수의 급격한 증가"
+          },
+          {
+            "label": "2. Overtourism",
+            "sub": "지역 기반 시설이 한계에 이름"
+          },
+          {
+            "label": "3. 정책 개입",
+            "sub": "인원 제한 및 입장료 도입"
+          },
+          {
+            "label": "4. Sustainable Tourism",
+            "sub": "방문객과 주민의 균형 잡힌 비율"
+          }
+        ]
+      },
+      "note": "IELTS 에세이에서 sustainable tourism을 현대 overtourism 위기에 대한 정책적 해결책으로 제시해 보세요.",
+      "dialogueGlosses": [
+        "베네치아에서는 엄청난 수의 당일치기 여행객에 대응하기 위해 일일 입장료를 도입하고 있어요.",
+        "맞아요, 그들은 파괴적인 overtourism에서 sustainable tourism 모델로 전환하려고 노력하고 있는 거죠."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "도시 계획 브리핑에서",
+    "subject": "중소규모 철도 도시 도시 계획 브리핑",
+    "paragraphGlosses": [
+      "최근 지역 계획 브리핑은 지역 인구 통계의 변화를 강조합니다. 젊은 전문직 종사자들이 대도시 중심지로 이동함에 따라 중소규모 철도 도시는 급격한 인구 고령화를 겪고 있습니다. 이러한 추세는 출생률 감소로 인해 더욱 심화되어 지역 학교의 등록 학생 수가 부족해지고 고용 없는 고령층 서비스 수요가 전례 없는 수준으로 증가하고 있습니다.",
+      "이에 대응하기 위해 공공 정책은 대중교통 중심지 근처의 인구 밀도를 높이는 데 초점을 맞춰야 합니다. 주변 농촌 지역에서의 유입을 장려하면 이 도시 중심부에 활력을 불어넣을 수 있습니다. 그러나 계획가들은 새로운 개발이 고립된 거주지를 만들기보다는 사회적 결속을 증진하도록 보장해야 합니다.",
+      "마지막으로 교통망 전반의 물리적 접근성을 개선하는 것이 중요합니다. 고령 주민들이 기차역과 공원 등을 쉽게 이용할 수 있도록 보장하면 그들이 지역사회 생활에 활발히 참여하는 구성원으로 남을 수 있습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "인구의 통계적 특성",
+        "watchFor": "단순히 총인구수가 아니라 연령, 소득, 배경의 구체적인 세부 구성을 의미해요."
+      },
+      "e2": {
+        "meaning": "인구 중 고령자의 비율 또는 평균 연령의 증가",
+        "watchFor": "단순한 인구 증가와 혼동하지 마세요. 전체 인구는 실제로 줄어들고 있을 수도 있어요."
+      },
+      "e3": {
+        "meaning": "특정 기간 동안 인구 대비 출생 수",
+        "watchFor": "합계출산율은 여성 한 명이 낳는 아이 수를 측정하지만, 출생률은 천 명당 인구 기준으로 계산해요."
+      },
+      "e4": {
+        "meaning": "정부 당국이 채택한 정책 및 행동 방침",
+        "watchFor": "단순히 하나의 법안이 아니라 전반적인 전략과 이행을 뜻해요."
+      },
+      "e5": {
+        "meaning": "단위 면적당 거주하는 사람의 수",
+        "watchFor": "밀도를 총인구와 혼동하지 마세요. 작은 마을도 중심부에는 높은 밀도를 가질 수 있어요."
+      },
+      "e6": {
+        "meaning": "일시적 또는 영구적으로 다른 곳에 살기 위해 이동하는 것",
+        "watchFor": "이주는 국내 이주와 국제 이주 모두 포함될 수 있어요."
+      },
+      "e7": {
+        "meaning": "사회 내의 신뢰, 연대, 연결의 정도",
+        "watchFor": "모든 사람이 동일한 의견을 가진다는 뜻이 아니라, 평화롭게 협력한다는 의미예요."
+      },
+      "e8": {
+        "meaning": "환경, 서비스 또는 정보를 다양한 필요를 가진 사람들이 이용할 수 있는 정도",
+        "watchFor": "물리적인 경사로나 승강기뿐만 아니라 디지털 정보와 소통에도 적용돼요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Urbanisation은 도시 중심부로의 인구 집중을 의미하는 반면, sprawl은 외곽으로의 확산을 의미합니다.",
+      "공원과 도서관은 도로야 같은 핵심 물리적 기반 시설(infrastructure)이 아니라 삶의 질을 높이는 공간(amenities)입니다.",
+      "보조금이 지원되는 아파트 단지는 구체적인 정책 목표인 affordable housing을 직접적으로 다룹니다.",
+      "과도한 방문객으로 인한 심각한 부정적 영향은 overtourism으로 설명됩니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "새로운 주거 단지와 관련하여 화자가 가장 우려하는 점은 무엇인가요?",
+        "options": [
+          "기본 기반 시설의 부족",
+          "지역사회 편의 시설의 부재"
+        ],
+        "transcriptGloss": "도로와 수도관은 다 설치되어 있지만, 갈 곳이 말 그대로 전혀 없습니다. 지역 공원이나 주민 센터 같은 편의 시설이 필요합니다.",
+        "why": "화자는 기반 시설(도로, 수도)은 준비되어 있지만 커뮤니티 공간(amenities)이 부족하다고 한탄하고 있습니다."
+      },
+      {
+        "id": "l2",
+        "question": "지방 의회가 현재 대비하고 있는 추세는 무엇인가요?",
+        "options": [
+          "출생률 증가",
+          "고령화 인구"
+        ],
+        "transcriptGloss": "주민들의 중위 연령이 매년 올라감에 따라, 우리는 고령화 인구를 지원하기 위해 서비스를 조정해야 합니다.",
+        "why": "화자는 상승하는 중위 연령을 언급하고 있으며, 이는 고령화 인구를 직접적으로 나타냅니다."
+      }
+    ],
+    "confusableNote": "Public policy는 당국의 전반적인 행동 방침이나 결정을 의미하며, social welfare는 개인의 복지와 지원 시스템을 구체적으로 목표로 합니다."
+  },
+  "recap": [
+    "도시화(Urbanisation)는 인구를 밀집된 도시 중심부에 집중시키는 반면, 교외 확산(suburban sprawl)은 저밀도의 자동차 중심 외곽으로 분산시킵니다.",
+    "고령화 인구(ageing population)는 주로 출생률 감소와 기대 수명 연장에 의해 상승하는 중위 연령을 특징으로 합니다.",
+    "기반 시설(infrastructure)은 도시의 필수적인 물리적 뼈대인 반면, 편의 시설(amenities)은 일상적인 삶의 질을 향상시키는 서비스입니다.",
+    "합리적인 주거(affordable housing)는 적정한 가격의 주거용 부동산을 목표로 하며, 생활비(cost of living)는 전반적인 일상 지출을 다룹니다.",
+    "지속 가능한 관광(sustainable tourism)은 방문객의 영향을 책임감 있게 관리하는 반면, 오버투어리즘(overtourism)은 과도한 인파가 지역 자원을 압도할 때 발생합니다."
+  ]
+}

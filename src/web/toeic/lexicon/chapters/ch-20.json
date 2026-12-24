@@ -1,0 +1,1006 @@
+{
+  "id": "20",
+  "domainId": "05",
+  "title": "Projects, Reports & IT Systems",
+  "subtitle": "Milestones, survey findings, software outages, and system rollouts.",
+  "cards": [
+    {
+      "id": "milestone-completion",
+      "number": 1,
+      "patternTag": "Project progress",
+      "termA": {
+        "text": "milestone",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "completion",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The development team reached the second project milestone today.",
+        "question": "Is the entire project finished?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is just a checkpoint",
+            "isCorrect": true,
+            "feedback": "Correct. A milestone is a significant checkpoint or stage, not the final completion of the entire project."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the work is fully done",
+            "isCorrect": false,
+            "feedback": "Careful. Reaching a milestone means completing a specific phase, but other phases remain before final completion."
+          }
+        ]
+      },
+      "explain": "Use milestone to describe a major checkpoint or stage along a project timeline. Use completion for the final finishing of all work.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Reaching this "
+            },
+            {
+              "text": "milestone",
+              "tone": "a",
+              "arrow": "major checkpoint",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " keeps our software project "
+            },
+            {
+              "text": "on schedule",
+              "tone": "a",
+              "arrow": "progressing on time",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The contract requires full "
+            },
+            {
+              "text": "completion",
+              "tone": "b",
+              "arrow": "final finishing of work",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of all deliverables by October."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "Phase 1",
+            "sub": "Initial setup",
+            "tone": "mid"
+          },
+          {
+            "label": "Milestone A",
+            "sub": "Checkpoint reached",
+            "tone": "a"
+          },
+          {
+            "label": "Phase 2",
+            "sub": "System testing",
+            "tone": "mid"
+          },
+          {
+            "label": "Completion",
+            "sub": "Final delivery",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, a project can hit several "
+          },
+          {
+            "text": "milestones",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " while still being months away from final "
+          },
+          {
+            "text": "completion",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Has the project lead confirmed the "
+            },
+            {
+              "text": "completion",
+              "tone": "b"
+            },
+            {
+              "text": " of the database migration?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Not yet, but we reached the testing "
+            },
+            {
+              "text": "milestone",
+              "tone": "a"
+            },
+            {
+              "text": " this morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "findings-recommendation",
+      "number": 2,
+      "patternTag": "Report analysis",
+      "termA": {
+        "text": "findings",
+        "pos": "n plural",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "recommendation",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The consultant's report includes several recommendations for our IT infrastructure.",
+        "question": "Are these recommendations mandatory changes?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are suggested actions",
+            "isCorrect": true,
+            "feedback": "Spot on. Recommendations are proposed options or advice, not finalized decisions or mandatory actions."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are finalized decisions",
+            "isCorrect": false,
+            "feedback": "Careful. A recommendation is just a suggested action; the board must still vote to implement it."
+          }
+        ]
+      },
+      "explain": "Findings are the facts, data, or results discovered during research or a survey. A recommendation is the suggested action based on those findings.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Our survey "
+            },
+            {
+              "text": "findings",
+              "tone": "a",
+              "arrow": "discovered facts",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " indicate a low response rate among subscribers."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The primary "
+            },
+            {
+              "text": "recommendation",
+              "tone": "b",
+              "arrow": "suggested action",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is to simplify the "
+            },
+            {
+              "text": "questionnaire",
+              "tone": "b",
+              "arrow": "written questions",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Research Report Structure",
+        "headers": [
+          "Section",
+          "Content Type",
+          "TOEIC Focus"
+        ],
+        "rows": [
+          {
+            "word": "Data & Statistics",
+            "senseA": "Raw numerical figures",
+            "senseB": "Objective measurements"
+          },
+          {
+            "word": "Findings",
+            "senseA": "Discovered facts & trends",
+            "senseB": "Analyzed survey results"
+          },
+          {
+            "word": "Recommendations",
+            "senseA": "Suggested next steps",
+            "senseB": "Advice for management"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "findings",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (what is currently true) with "
+          },
+          {
+            "text": "recommendations",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (what should be done in the future)."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Research Department",
+        "subject": "User Feedback Summary",
+        "parts": [
+          {
+            "text": "Based on our preliminary "
+          },
+          {
+            "text": "findings",
+            "tone": "a"
+          },
+          {
+            "text": ", we have formulated a "
+          },
+          {
+            "text": "recommendation",
+            "tone": "b"
+          },
+          {
+            "text": " to upgrade our mobile device interface."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hardware-device",
+      "number": 3,
+      "patternTag": "IT assets",
+      "termA": {
+        "text": "hardware",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "device",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The IT department needs to upgrade our server hardware this weekend.",
+        "question": "Can the speaker count 'hardware' as individual items?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, hardware is uncountable",
+            "isCorrect": true,
+            "feedback": "Correct. Hardware is an uncountable noun referring to physical components. You cannot say 'a hardware' or 'hardwares'."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they can order three hardwares",
+            "isCorrect": false,
+            "feedback": "Incorrect. To count individual physical units, use countable words like device, machine, or component."
+          }
+        ]
+      },
+      "explain": "Hardware refers generally to physical computer components and is uncountable. A device is a specific, countable piece of equipment like a tablet or phone.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must allocate resources to upgrade our "
+            },
+            {
+              "text": "hardware",
+              "tone": "a",
+              "arrow": "uncountable physical assets",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " next quarter."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Each employee is issued a mobile "
+            },
+            {
+              "text": "device",
+              "tone": "b",
+              "arrow": "countable tool/phone",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for remote work."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Hardware Upgrades",
+            "sub": "General infrastructure (uncountable)",
+            "tone": "a",
+            "marker": "Servers",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Cables",
+            "blockedLabel": "Drives"
+          },
+          {
+            "label": "Device Deployment",
+            "sub": "Individual units (countable)",
+            "tone": "b",
+            "marker": "Unit 102",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Tablets",
+            "blockedLabel": "Phones"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look out for grammar traps. "
+          },
+          {
+            "text": "Hardware",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " takes singular verbs and no 'a', whereas "
+          },
+          {
+            "text": "device",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is fully countable (e.g., three devices)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "implement-feasible",
+      "number": 4,
+      "patternTag": "System rollout",
+      "termA": {
+        "text": "implement",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "feasible",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "The project lead determined that the proposed timeline is feasible.",
+        "question": "Has the timeline been put into action yet?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is only possible to do",
+            "isCorrect": true,
+            "feedback": "Correct. Feasible means possible and practical to achieve, but it does not mean the plan has been implemented yet."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is already active",
+            "isCorrect": false,
+            "feedback": "Careful. Feasible means it can be done. To actually put it into action is to implement it."
+          }
+        ]
+      },
+      "explain": "To implement means to actively put a plan, system, or software into effect. Feasible describes a plan that is possible and practical to carry out.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "implement",
+              "tone": "a",
+              "arrow": "put into effect",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the new security policy next Monday."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A pilot program is necessary to see if the plan is "
+            },
+            {
+              "text": "feasible",
+              "tone": "b",
+              "arrow": "possible/practical",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Proposal",
+            "sub": "Initial idea",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Feasible?",
+            "sub": "Is it practical?",
+            "tone": "b"
+          },
+          {
+            "label": "3. Pilot",
+            "sub": "Small trial",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Implement",
+            "sub": "Full rollout",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A plan must be found "
+          },
+          {
+            "text": "feasible",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " before management will allocate resources to "
+          },
+          {
+            "text": "implement",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " it."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is it "
+            },
+            {
+              "text": "feasible",
+              "tone": "b"
+            },
+            {
+              "text": " to launch the software update by Friday?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "No, we cannot "
+            },
+            {
+              "text": "implement",
+              "tone": "a"
+            },
+            {
+              "text": " it until we resolve the database dependency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fluctuate-trend",
+      "number": 5,
+      "patternTag": "Data analysis",
+      "termA": {
+        "text": "fluctuate",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "trend",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "Our website traffic figures fluctuate throughout the week.",
+        "question": "Is the traffic steadily increasing?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it goes up and down",
+            "isCorrect": true,
+            "feedback": "Correct. To fluctuate means to rise and fall irregularly, rather than moving in a single steady direction."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it shows a steady rise",
+            "isCorrect": false,
+            "feedback": "Incorrect. A steady rise is a clear upward trend. Fluctuation means irregular variation up and down."
+          }
+        ]
+      },
+      "explain": "To fluctuate means to change or vary continually and irregularly up and down. A trend is a clear, sustained direction of change over time.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Subscription rates "
+            },
+            {
+              "text": "fluctuate",
+              "tone": "a",
+              "arrow": "vary up and down",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " depending on seasonal promotions."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The data shows an upward "
+            },
+            {
+              "text": "trend",
+              "tone": "b",
+              "arrow": "sustained direction",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in mobile device usage."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Fluctuation",
+            "sub": "Irregular up and down movement",
+            "tone": "a",
+            "marker": "Varying",
+            "splitPct": 45,
+            "okSide": "left",
+            "okLabel": "Up",
+            "blockedLabel": "Down"
+          },
+          {
+            "label": "Trend",
+            "sub": "Sustained long-term direction",
+            "tone": "b",
+            "marker": "Steady",
+            "splitPct": 75,
+            "okSide": "right",
+            "okLabel": "Growth",
+            "blockedLabel": "Stable"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, short-term "
+          },
+          {
+            "text": "fluctuations",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " do not necessarily disrupt a long-term upward or downward "
+          },
+          {
+            "text": "trend",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "IT Operations Desk · Artico Systems",
+    "date": "October 14",
+    "subject": "System Upgrade & Pilot Program Phase",
+    "paragraphs": [
+      [
+        {
+          "text": "Please note that our new data processing software is "
+        },
+        {
+          "text": "on schedule",
+          "entryId": "onSchedule"
+        },
+        {
+          "text": " for rollout. The legacy platform will be "
+        },
+        {
+          "text": "discontinued",
+          "entryId": "discontinued"
+        },
+        {
+          "text": " starting November 1. To ensure a smooth transition, we will launch a "
+        },
+        {
+          "text": "pilot",
+          "entryId": "pilot"
+        },
+        {
+          "text": " program for selected departments next week."
+        }
+      ],
+      [
+        {
+          "text": "Participants must complete a brief "
+        },
+        {
+          "text": "questionnaire",
+          "entryId": "questionnaire"
+        },
+        {
+          "text": " to help us analyze system "
+        },
+        {
+          "text": "performance",
+          "entryId": "performance"
+        },
+        {
+          "text": ". If you experience a software outage or a license error, please leave a "
+        },
+        {
+          "text": "voicemail",
+          "entryId": "voicemail"
+        },
+        {
+          "text": " at extension 402. Keep this timeline "
+        },
+        {
+          "text": "for your records",
+          "entryId": "forYourRecords"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "onSchedule": {
+        "id": "onSchedule",
+        "term": "on schedule",
+        "pos": "adv phrase",
+        "meaning": "progressing according to expected timing",
+        "commonUse": "remain on schedule",
+        "watchFor": "Being on schedule now does not mean all future milestones are completed.",
+        "spokenText": "The software rollout is on schedule."
+      },
+      "discontinued": {
+        "id": "discontinued",
+        "term": "discontinue",
+        "pos": "v",
+        "meaning": "stop offering or producing something",
+        "commonUse": "discontinue a service",
+        "watchFor": "A discontinued service may still have limited read-only access.",
+        "spokenText": "The legacy platform will be discontinued."
+      },
+      "pilot": {
+        "id": "pilot",
+        "term": "pilot",
+        "pos": "n/adj",
+        "meaning": "small preliminary trial to test before broader implementation",
+        "commonUse": "pilot program",
+        "watchFor": "A pilot program is a test, not the final full-scale rollout.",
+        "spokenText": "We will launch a pilot program next week."
+      },
+      "questionnaire": {
+        "id": "questionnaire",
+        "term": "questionnaire",
+        "pos": "n",
+        "meaning": "set of written questions for information collection",
+        "commonUse": "complete a questionnaire",
+        "watchFor": "The questionnaire is the form itself, not the analyzed data.",
+        "spokenText": "Please complete a brief questionnaire."
+      },
+      "performance": {
+        "id": "performance",
+        "term": "performance",
+        "pos": "n",
+        "meaning": "how well a person, system, or business operates",
+        "commonUse": "system performance",
+        "watchFor": "Performance can also mean a theatrical show; check the context.",
+        "spokenText": "We need to analyze system performance."
+      },
+      "voicemail": {
+        "id": "voicemail",
+        "term": "voicemail",
+        "pos": "n",
+        "meaning": "recorded audio message from an unanswered telephone call",
+        "commonUse": "leave a voicemail",
+        "watchFor": "Voicemail is an audio recording, not an email or text message.",
+        "spokenText": "Please leave a voicemail at extension 402."
+      },
+      "forYourRecords": {
+        "id": "forYourRecords",
+        "term": "for your records",
+        "pos": "phrase",
+        "meaning": "to keep as your own copy or proof",
+        "commonUse": "keep this for your records",
+        "watchFor": "This phrase does not require you to sign or send a reply.",
+        "spokenText": "Keep this timeline for your records."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The project lead announced that we reached a major ",
+        "options": [
+          "milestone",
+          "completion"
+        ],
+        "correct": "milestone",
+        "after": " today, though phase three is still ahead.",
+        "why": "Because phase three is still ahead, the project is not at final completion; it has reached a milestone."
+      },
+      {
+        "id": "sl-2",
+        "before": "We cannot ",
+        "options": [
+          "implement",
+          "feasible"
+        ],
+        "correct": "implement",
+        "after": " the new database system without additional IT resources.",
+        "why": "We need a verb here. Implement means to put into effect, whereas feasible is an adjective."
+      },
+      {
+        "id": "sl-3",
+        "before": "The consultant presented her survey ",
+        "options": [
+          "findings",
+          "recommendations"
+        ],
+        "correct": "findings",
+        "after": " showing that 40 percent of users experienced lag.",
+        "why": "The percentage of users experiencing lag is a discovered fact (finding), not a suggested action (recommendation)."
+      },
+      {
+        "id": "sl-4",
+        "before": "Although daily figures ",
+        "options": [
+          "fluctuate",
+          "trend"
+        ],
+        "correct": "fluctuate",
+        "after": " constantly, the overall monthly direction is positive.",
+        "why": "Constantly changing up and down refers to fluctuation, contrasted with the overall monthly direction (trend)."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the project?",
+        "options": [
+          "It is progressing on time.",
+          "It has been fully completed."
+        ],
+        "correct": "It is progressing on time.",
+        "transcript": [
+          {
+            "text": "The project lead confirmed that the rollout is "
+          },
+          {
+            "text": "on schedule",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "On schedule means progressing on time, not that the entire project is completed."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What is the speaker describing?",
+        "options": [
+          "A physical piece of equipment.",
+          "The general software license."
+        ],
+        "correct": "A physical piece of equipment.",
+        "transcript": [
+          {
+            "text": "Please return your assigned mobile "
+          },
+          {
+            "text": "device",
+            "tone": "b"
+          },
+          {
+            "text": " to the IT desk."
+          }
+        ],
+        "why": "A device is a physical piece of equipment, distinct from software or licenses."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "All participants must fill out the ",
+      "options": [
+        "questionnaire",
+        "concessionaire"
+      ],
+      "correct": "questionnaire",
+      "promptAfter": " before leaving the pilot session.",
+      "contrastNote": "You saw questionnaire (a set of written questions) in the notice. A concessionaire is a person or business that operates a concession (like a food stand)."
+    }
+  },
+  "recap": [
+    {
+      "lead": "milestone vs completion",
+      "summary": "A milestone is an intermediate checkpoint; completion is the final finish line."
+    },
+    {
+      "lead": "findings vs recommendation",
+      "summary": "Findings are the discovered facts and data; recommendations are the suggested actions."
+    },
+    {
+      "lead": "hardware vs device",
+      "summary": "Hardware is uncountable general equipment; a device is a countable individual unit."
+    },
+    {
+      "lead": "implement vs feasible",
+      "summary": "To implement is the action of rolling out; feasible describes a plan that is possible to do."
+    },
+    {
+      "lead": "fluctuate vs trend",
+      "summary": "To fluctuate is to vary up and down irregularly; a trend is a sustained long-term direction."
+    }
+  ]
+}

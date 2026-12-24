@@ -1,0 +1,333 @@
+{
+  "cards": [
+    {
+      "id": "on-balance-vs-to-be-honest",
+      "patternTag": "話し手のスタンス",
+      "question": "結論を出す前に、受験者が両方の側面を慎重に比較検討したことを最もよく示す表現はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "on balance",
+          "feedback": "'on balance' は、肯定的な議論と否定的な議論を比較検討し、合理的な結論に達したことを示します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "to be honest",
+          "feedback": "'to be honest' は、バランスの取れた評価ではなく、率直な個人の意見や告白を導入する際に使われます。"
+        }
+      ],
+      "explain": "公平な結論を導き出すために、対立する要因を比較検討していることを試験官に示したいときは 'on balance' を使用します。率直で直接的な個人の視点を導入したり、自分の知識の限界を認めたりするときは 'to be honest' を使用します。",
+      "heroGlosses": [
+        "総合的に見て（on balance）、リモートワークのメリットはデメリットを上回ると私は考えます。",
+        "そうですね、正直に言うと（to be honest）、そのプレゼンテーションはかなり重複が多いと感じました。"
+      ],
+      "heroArrows": [
+        [
+          "あらゆる点を考慮すると"
+        ],
+        [
+          "率直に言って"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "比較検討 vs. 率直な告白",
+        "headers": [
+          "表現",
+          "機能",
+          "典型的なIELTSの文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "賛否両論を比較検討し、最終的な判断を下す",
+            "senseB": "パート3：政策の成果を評価する"
+          },
+          {
+            "senseA": "直接的、個人的、または少し批判的な見解を示す",
+            "senseB": "パート1または3：個人の限界を認める"
+          }
+        ]
+      },
+      "note": "批判的思考を示すには 'on balance' を使い、個人的な告白には 'to be honest' を残しておきましょう。",
+      "dialogueGlosses": [
+        "都会に住むことは田舎に住むことよりも良いと思いますか？",
+        "そうですね、正直に言うと（to be honest）私は田舎の生活の方が好きなのですが、総合的に見ると（on balance）、都市の方がはるかに優れたキャリアの機会を提供してくれます。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "tend-to-vs-always",
+      "patternTag": "発言のぼかし（ヘッジ）",
+      "question": "不正確で絶対的な一般化を避けている回答はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "They tend to prefer simpler interfaces, though many are highly tech-savvy.",
+          "feedback": "'tend to' は発言を正しく和らげ（ヘッジし）、それが全員に当てはまると主張することなく、一般的なパターンを認めています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "They always struggle with technology because they did not grow up with it.",
+          "feedback": "'always' は簡単に反証されてしまう絶対的な主張であり、パート3においては非学術的に聞こえてしまいます。"
+        }
+      ],
+      "explain": "IELTSスピーキングのパート3では、'always' のような絶対的な言葉を使うと、あなたの主張が反例に対して脆弱になってしまいます。'tend to' を使って主張を和らげることで、学術的な成熟度と正確さを示すことができます。",
+      "heroGlosses": [
+        "上の世代は、若い労働者よりも雇用の安定を重視する傾向があります（tend to）。",
+        "最近の若者は、ニュースを得るために常に（always）ソーシャルメディアを使用しています。"
+      ],
+      "heroArrows": [
+        [
+          "一般的に〜する"
+        ],
+        [
+          "例外なく"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "一般的な傾向（和らげられた表現）",
+            "okLabel": "和らげられた表現",
+            "blockedLabel": "絶対的な表現"
+          },
+          {
+            "sub": "絶対的な主張（和らげられていない表現）",
+            "okLabel": "絶対的な表現",
+            "blockedLabel": "和らげられた表現"
+          }
+        ]
+      },
+      "note": "主張をより強固なものにするために、'always' のような絶対的な表現を 'tend to' のような和らげられた表現に置き換えましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "'always' などの絶対的な表現に頼る受験者よりも、'tend to' を使用する受験者の方が高いスコアを獲得する傾向があります。"
+    },
+    {
+      "id": "trade-off-vs-drawback",
+      "patternTag": "妥協 vs 欠点",
+      "question": "利益と損失のバランスを取るこのような状況を最もよく表している用語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "trade-off",
+          "feedback": "'trade-off' は、別の分野での利益を達成するために、ある分野での損失を受け入れるという妥協を伴います。"
+        },
+        {
+          "id": "opt-b",
+          "label": "drawback",
+          "feedback": "'drawback' は単なるデメリットやマイナス面であり、バランスの取れた妥協という概念はありません。"
+        }
+      ],
+      "explain": "'trade-off' とは、プラスの結果と引き換えにマイナスの結果を受け入れる戦略的な妥協のことです。'drawback' は、単にある状況のマイナス面やデメリットを指します。",
+      "heroGlosses": [
+        "経済成長と環境保全の間には、トレードオフ（trade-off）が存在します。",
+        "郊外に住むことの主な欠点（drawback）は、毎日の通勤時間が長いことです。"
+      ],
+      "heroArrows": [
+        [
+          "バランスの取れた妥協"
+        ],
+        [
+          "デメリット"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "都市計画の決定における評価",
+        "rows": [
+          {
+            "why": "明確な利益（速度）と明確な損失（自然）のバランスを取っています。"
+          },
+          {
+            "why": "騒音自体から直接得られるものは何もないため、騒音は単なる欠点（drawback）です。"
+          }
+        ]
+      },
+      "note": "政策の妥協点について議論するときは 'trade-off' を使い、単純なデメリットを列挙するときは 'drawback' を使いましょう。",
+      "dialogueGlosses": [
+        "新しい有料道路は良いアイデアだと思いますか？",
+        "それはトレードオフ（trade-off）ですね。時間は節約できますが、欠点（drawback）は毎日の費用が高いことです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "shift-away-from-vs-hold-on-to",
+      "patternTag": "社会の変化",
+      "question": "これらの相反する傾向を正確に説明している句動詞の組み合わせはどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Young people shift away from cable, while older people hold on to it.",
+          "feedback": "'shift away from' は行動の移行を説明し、'hold on to' は古い習慣を維持することを説明します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Young people hold on to cable, while older people shift away from it.",
+          "feedback": "これは両方の句動詞の意味を逆にしています。"
+        }
+      ],
+      "explain": "社会的な移行や、伝統的な習慣からの脱却を説明するには 'shift away from' を使用します。伝統的な習慣、価値観、または方法の保存や維持を説明するには 'hold on to' を使用します。",
+      "heroGlosses": [
+        "実店舗からオンラインショッピングへの明確な移行（shift away from）が見られます。",
+        "多くの地域社会が、今でも地元の文化的な祭りを維持しています（hold on to）。"
+      ],
+      "heroArrows": [
+        [
+          "〜からの移行"
+        ],
+        [
+          "維持または保持する"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 伝統的な習慣",
+            "sub": "毎日現金を使用すること"
+          },
+          {
+            "label": "2. 移行",
+            "sub": "紙幣からの移行（shift away from）"
+          },
+          {
+            "label": "3. 維持",
+            "sub": "緊急時のために現金を維持すること（hold on to）"
+          }
+        ]
+      },
+      "note": "現代のトレンドからの移行（shift away from）と、伝統的な価値観を維持したい（hold on to）という願望を対比させましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "若い層が伝統的な小売業から離れる（shift away from）一方で、高齢の世代は実店舗を維持し（hold on to）続けています。"
+    },
+    {
+      "id": "long-run-vs-short-term",
+      "patternTag": "時間的展望",
+      "question": "最終的かつ長期的な金銭的利益を正しく説明している表現はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "in the long run",
+          "feedback": "'in the long run' は、長期にわたる最終的な結果を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "in the short term",
+          "feedback": "'in the short term' は、即座の、一時的な費用や影響を指します。"
+        }
+      ],
+      "explain": "即座の一時的な結果や費用を説明するには 'in the short term' を使用します。長年にわたる政策や決定の最終的で持続的な影響を説明するには 'in the long run' を使用します。",
+      "heroGlosses": [
+        "教育への投資は、長期的には（in the long run）莫大な利益をもたらします。",
+        "その政策は、短期的には（in the short term）多少の混乱を引き起こす可能性があります。"
+      ],
+      "heroArrows": [
+        [
+          "時間の経過とともに"
+        ],
+        [
+          "当初は"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "即座の一時的な費用",
+            "okLabel": "即座の",
+            "blockedLabel": "将来の"
+          },
+          {
+            "sub": "最終的で持続的な利益",
+            "okLabel": "持続的な",
+            "blockedLabel": "即座の"
+          }
+        ]
+      },
+      "note": "短期的（in the short term）に起こることと、長期的（in the long run）な結果を対比させることで、パート3の回答を構成しましょう。",
+      "dialogueGlosses": [
+        "プラスチック包装をすぐに禁止すべきでしょうか？",
+        "短期的には（in the short term）供給の問題が発生するかもしれませんが、長期的には（in the long run）環境のために不可欠です。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "スピーキング・パート3のやり取りにおいて",
+    "subject": "キャッシュレス都市と高齢の住民",
+    "paragraphGlosses": [
+      "試験官：キャッシュレス都市への移行は、高齢の世代にどのような影響を与えると思いますか？\n\n受験者：そうですね、個人的には、すべての高齢者がテクノロジーに苦労していると決めつけることには慎重（wary）になります。しかし、テクノロジーにあまり精通していない人々の視点から見ると、突然の移行は孤立を招く可能性があります。もちろん、一部の高齢者は非常に素早く適応するため、人によって異なります（varies from person to person）。",
+      "大きな問題は、デジタルリテラシーの不足が社会的排除の要因（contributing factor）になっていることです。店舗が現金を拒否した場合、意図しない結果（unintended consequence）として、一部の社会的弱者が日々の取引から完全に締め出されてしまいます。",
+      "I think a sensible compromise would be to keep cash options available at essential services. on balance, while digital payments offer great convenience, we must ensure no one is left behind."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "提案された行動や一般化に対する警戒や慎重さを示す",
+        "watchFor": "'wary'（慎重な）と 'weary'（疲れた）を混同しないようにしてください。"
+      },
+      "e2": {
+        "meaning": "特定のグループの視点を考慮すること",
+        "watchFor": "一般的な概念だけでなく、具体的なグループを後に続けるようにしてください。"
+      },
+      "e3": {
+        "meaning": "個人の好みや状況が異なることを認めること",
+        "watchFor": "どのように、またはなぜ異なるのかの例を必ず続けてください。"
+      },
+      "e4": {
+        "meaning": "結果に影響を与えるいくつかの要素の一つ",
+        "watchFor": "結果につなげるために 'to' または 'in' を使用してください。"
+      },
+      "e5": {
+        "meaning": "行動の計画外の、しばしば否定的な結果",
+        "watchFor": "発音は /ˌʌnɪnˈtendɪd/ です。肯定的である可能性のある 'unexpected outcome'（予期せぬ結果）と混同しないようにしてください。"
+      },
+      "e6": {
+        "meaning": "対立する両者を満足させる実用的な中間解決策",
+        "watchFor": "解決策が実際に議論の両側に対処していることを確認してください。"
+      },
+      "e7": {
+        "meaning": "すべての事実や対立する議論を考慮した上で",
+        "watchFor": "すべての文の冒頭で使用するのではなく、最終的な判断のために残しておいてください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "絶対的な 'always' よりも 'tend to' を使用する方が、より安全で正確な一般化になります。",
+      "野生生物の減少は単なる否定的な副作用（drawback）であり、バランスの取れた妥協ではありません。",
+      "気候目標を達成するには、化石燃料を維持するのではなく、化石燃料から移行する（transitioning away from）必要があります。",
+      "高い初期費用は、最終的かつ長期的な（long-term）金銭的見返りと対比されます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話し手が 'always' よりも 'tend to' を好むのはなぜですか？",
+        "options": [
+          "不正確な一般化を避けるため",
+          "絶対的な確信を表現するため"
+        ],
+        "transcriptGloss": "高齢者は常に（always）テクノロジーを拒絶すると言うと、過剰な一般化として減点されます。彼らは使い慣れたシステムを好む傾向（tend to）がありますが、全員がそうというわけではありません。",
+        "why": "話し手は、絶対的な言葉を使って過剰に一般化することに対して明示的に警告しています。"
+      },
+      {
+        "id": "l2",
+        "question": "新しいデジタルIDシステムに対する話し手の見解は何ですか？",
+        "options": [
+          "メリットのない純粋な欠点（drawback）である",
+          "セキュリティとプライバシーの間のトレードオフ（trade-off）である"
+        ],
+        "transcriptGloss": "セキュリティは向上しますが、プライバシーが一部失われます。これは単なる欠点（drawback）ではなく、典型的なトレードオフ（trade-off）です。",
+        "why": "話し手は、利益（セキュリティ）と損失（プライバシー）のバランスについて説明しています。"
+      }
+    ],
+    "confusableNote": "'Hold on to' は維持または保持することを意味するのに対し、'shift away from' は習慣から移行することを意味します。"
+  },
+  "recap": [
+    "対立する議論を比較検討するには 'on balance' を使い、率直な個人の告白を導入するには 'to be honest' を使いましょう。",
+    "'always' のような絶対的な言葉を使用するという学術的な罠を避けるために、'tend to' を使って大まかな主張を和らげましょう。",
+    "'trade-off' は利益と損失のバランスを取る妥協であり、'drawback' は単なる否定的な特徴です。",
+    "社会的な移行を説明するには 'shift away from' を使い、伝統的な習慣を維持することを説明するには 'hold on to' を使いましょう。",
+    "即座の一時的な影響（'in the short term'）と、最終的で持続的な結果（'in the long run'）を対比させましょう。"
+  ]
+}

@@ -615,8 +615,43 @@ export function parseRoute(hash) {
       }
       return { path: '/application/writing', page: 'application', id: 'writing', section: 'home' }
     }
+    if (id === 'business') {
+      if (!view) {
+        return { path: '/application/business', page: 'application', id: 'business', section: 'home' }
+      }
+      if (view === 'lingo' && segments.length === 3) {
+        return { path: '/application/business/lingo', page: 'application', id: 'business', section: 'lingo' }
+      }
+      if (view === 'lexicon' && segments.length === 3) {
+        const rawTab = new URLSearchParams(path.split('?')[1] ?? '').get('tab')
+        const tab = rawTab === 'traps' ? 'traps' : 'lexicon'
+        return {
+          path: tab === 'traps' ? '/application/business/lexicon?tab=traps' : '/application/business/lexicon',
+          page: 'application',
+          id: 'business',
+          section: 'lexicon',
+          tab,
+        }
+      }
+      if (/^(?:0?[1-9]|[1-3]\d|4[0-4])$/.test(view) && segments.length <= 4) {
+        const lesson = String(Number(view)).padStart(2, '0')
+        const mode = scene === 'practice' ? 'practice' : 'study'
+        if (scene && !['study', 'practice'].includes(scene)) {
+          return { path: '/application/business', page: 'application', id: 'business', section: 'home' }
+        }
+        return {
+          path: `/application/business/${lesson}/${mode}`,
+          page: 'application',
+          id: 'business',
+          section: 'lesson',
+          lesson,
+          mode,
+        }
+      }
+      return { path: '/application/business', page: 'application', id: 'business', section: 'home' }
+    }
     if (!id) return { path:'/courses?application', page:'courses' }
-    if (/^(?:tests|business|presentations|storytelling|reading|ideas)$/.test(id) && !view)
+    if (/^(?:tests|presentations|storytelling|reading|ideas)$/.test(id) && !view)
       return { path:'/application/' + id, page:'application', id }
     return { path:'/courses?application', page:'courses' }
   }
@@ -670,7 +705,7 @@ export function parseRoute(hash) {
       ...(tab ? { tab } : {}),
     }
   }
-  if (['courses', 'practice', 'progress', 'saved'].includes(page)) return { path, page }
+  if (['courses', 'practice', 'progress', 'saved', 'notes'].includes(page)) return { path, page }
   if (
     page === 'lesson' &&
     /^\d{1,3}$/.test(id ?? '') &&

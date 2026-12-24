@@ -1,0 +1,1037 @@
+{
+  "id": "22",
+  "domainId": "06",
+  "track": "shared",
+  "title": "Education, Health & Work",
+  "subtitle": "Academic vs vocational paths, preventive care, lifestyle health, productivity, and reskilling.",
+  "cards": [
+    {
+      "id": "vocational-academic",
+      "number": 1,
+      "patternTag": "Education paths",
+      "termA": {
+        "text": "vocational",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "academic",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "AU",
+        "line": "The government is debating whether to fund practical carpentry courses or theoretical sociology degrees.",
+        "question": "Which term describes the practical carpentry courses?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "vocational",
+            "isCorrect": true,
+            "feedback": "Vocational courses focus on direct, hands-on skills for a specific trade."
+          },
+          {
+            "id": "opt-b",
+            "label": "academic",
+            "isCorrect": false,
+            "feedback": "Academic courses focus on theoretical study and general research."
+          }
+        ]
+      },
+      "explain": "Vocational training prepares students for specific trades and practical careers, whereas academic education focuses on theoretical knowledge and research-based disciplines.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The college expanded its "
+            },
+            {
+              "text": "vocational",
+              "tone": "a",
+              "arrow": "hands-on trade",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " programs to address the shortage of qualified electricians."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "She chose an "
+            },
+            {
+              "text": "academic",
+              "tone": "b",
+              "arrow": "theoretical study",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " pathway, focusing on literature and historical research."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Comparing Educational Pathways",
+        "headers": [
+          "Aspect",
+          "Vocational",
+          "Academic"
+        ],
+        "rows": [
+          {
+            "word": "Focus",
+            "senseA": "Practical trade skills",
+            "senseB": "Theoretical knowledge"
+          },
+          {
+            "word": "Setting",
+            "senseA": "Workshops and apprenticeships",
+            "senseB": "Lecture halls and libraries"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Writing, contrast "
+          },
+          {
+            "text": "vocational",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " training with "
+          },
+          {
+            "text": "academic",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " study when discussing employment readiness."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Do you think we should encourage more high school graduates to pursue "
+            },
+            {
+              "text": "vocational",
+              "tone": "a"
+            },
+            {
+              "text": " training instead of university?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Absolutely, as practical skills are highly valued, though "
+            },
+            {
+              "text": "academic",
+              "tone": "b"
+            },
+            {
+              "text": " paths are still essential for research roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preventive-curative",
+      "number": 2,
+      "patternTag": "Healthcare spectrum",
+      "termA": {
+        "text": "preventive",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "curative",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "Instead of spending millions on heart surgeries, the clinic focuses on daily exercise and diet programs.",
+        "question": "What type of healthcare approach is the clinic focusing on?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "preventive",
+            "isCorrect": true,
+            "feedback": "Preventive measures aim to stop diseases before they occur."
+          },
+          {
+            "id": "opt-b",
+            "label": "curative",
+            "isCorrect": false,
+            "feedback": "Curative measures treat diseases after they have already developed."
+          }
+        ]
+      },
+      "explain": "Preventive healthcare focuses on avoiding disease through lifestyle and screenings, while curative healthcare focuses on treating and curing existing illnesses.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Investing in "
+            },
+            {
+              "text": "preventive",
+              "tone": "a",
+              "arrow": "disease-avoiding",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " medicine reduces the long-term burden on public hospitals."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "While "
+            },
+            {
+              "text": "curative",
+              "tone": "b",
+              "arrow": "illness-treating",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " treatments are vital, they are often more expensive than early intervention."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Preventive Care",
+            "sub": "Screenings and healthy habits",
+            "tone": "a"
+          },
+          {
+            "label": "2. Early Diagnosis",
+            "sub": "Catching issues early",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Curative Treatment",
+            "sub": "Surgeries and medication",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "preventive",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when arguing for health education, and "
+          },
+          {
+            "text": "curative",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when discussing hospital infrastructure."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should the government allocate more funds to "
+            },
+            {
+              "text": "preventive",
+              "tone": "a"
+            },
+            {
+              "text": " measures like public gym facilities?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "Yes, it is far more cost-effective than relying solely on "
+            },
+            {
+              "text": "curative",
+              "tone": "b"
+            },
+            {
+              "text": " hospital care later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sedentary-active",
+      "number": 3,
+      "patternTag": "Public health",
+      "termA": {
+        "text": "sedentary",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "active",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Office workers who remain seated for over eight hours a day face higher risks of cardiovascular issues.",
+        "question": "Which adjective best describes this desk-bound lifestyle?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "sedentary",
+            "isCorrect": true,
+            "feedback": "Sedentary describes a lifestyle with little to no physical activity."
+          },
+          {
+            "id": "opt-b",
+            "label": "active",
+            "isCorrect": false,
+            "feedback": "Active describes a lifestyle characterized by regular physical movement."
+          }
+        ]
+      },
+      "explain": "A sedentary lifestyle involves prolonged sitting and minimal movement, which contrasts with an active lifestyle that incorporates regular physical exercise.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Modern office jobs encourage a "
+            },
+            {
+              "text": "sedentary",
+              "tone": "a",
+              "arrow": "sitting and inactive",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " routine that can lead to chronic health issues."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Promoting an "
+            },
+            {
+              "text": "active",
+              "tone": "b",
+              "arrow": "physically moving",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " lifestyle through cycling lanes can improve urban health."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Activity Levels and Health Outcomes",
+        "headers": [
+          "Lifestyle",
+          "Daily Activity",
+          "Health Risk"
+        ],
+        "rows": [
+          {
+            "word": "Sedentary",
+            "senseA": "Prolonged sitting, desk work",
+            "senseB": "High risk of chronic illness"
+          },
+          {
+            "word": "Active",
+            "senseA": "Regular exercise, movement",
+            "senseB": "Improved cardiovascular health"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Pair "
+          },
+          {
+            "text": "sedentary",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " with words like lifestyle or routine, and contrast it with "
+          },
+          {
+            "text": "active",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " habits in essays on public health."
+          }
+        ]
+      },
+      "notice": {
+        "audioId": "c3-notice",
+        "accent": "IE",
+        "parts": [
+          {
+            "text": "Health Report: Transitioning from a "
+          },
+          {
+            "text": "sedentary",
+            "tone": "a"
+          },
+          {
+            "text": " lifestyle to an "
+          },
+          {
+            "text": "active",
+            "tone": "b"
+          },
+          {
+            "text": " one reduces the risk of cardiovascular disease by thirty percent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "productivity-workload",
+      "number": 4,
+      "patternTag": "Work analysis",
+      "termA": {
+        "text": "productivity",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "workload",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "Our team completed twice as many reports this week because of the new software, despite having the same number of tasks.",
+        "question": "What metric has increased in this scenario?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "productivity",
+            "isCorrect": true,
+            "feedback": "Productivity measures the efficiency of output per unit of time."
+          },
+          {
+            "id": "opt-b",
+            "label": "workload",
+            "isCorrect": false,
+            "feedback": "Workload is the total volume of tasks assigned, which remained the same."
+          }
+        ]
+      },
+      "explain": "Productivity refers to the efficiency of output produced in a given time, whereas workload is the actual amount of work or tasks assigned to be done.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The introduction of automated tools boosted employee "
+            },
+            {
+              "text": "productivity",
+              "tone": "a",
+              "arrow": "output efficiency",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " without requiring longer hours."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Staff complained that an excessive "
+            },
+            {
+              "text": "workload",
+              "tone": "b",
+              "arrow": "assigned tasks volume",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " was causing burnout and high turnover."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Workplace Performance Metrics",
+        "rows": [
+          {
+            "source": "The team completed 50 files in 10 hours instead of the usual 20 hours.",
+            "claim": "The workload increased significantly.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "The total tasks completed rose, which indicates higher productivity, not a larger assigned workload."
+          },
+          {
+            "source": "Management assigned 10 extra cases to each analyst this week.",
+            "claim": "The workload has expanded.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "An increase in assigned tasks directly represents a larger workload."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "productivity",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (efficiency) with "
+          },
+          {
+            "text": "workload",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (quantity of tasks)."
+          }
+        ]
+      },
+      "notice": {
+        "audioId": "c4-notice",
+        "accent": "AU",
+        "parts": [
+          {
+            "text": "Company Memo: To maintain high "
+          },
+          {
+            "text": "productivity",
+            "tone": "a"
+          },
+          {
+            "text": " levels, we must ensure the daily "
+          },
+          {
+            "text": "workload",
+            "tone": "b"
+          },
+          {
+            "text": " remains manageable for all departments."
+          }
+        ]
+      }
+    },
+    {
+      "id": "automation-reskilling",
+      "number": 5,
+      "patternTag": "Labour transition",
+      "termA": {
+        "text": "automation",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "reskilling",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "When the factory introduced robotic arms, the workers were trained to program and maintain them.",
+        "question": "What process did the workers undergo to keep their jobs?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "reskilling",
+            "isCorrect": true,
+            "feedback": "Reskilling is the process of learning new skills to do a different job."
+          },
+          {
+            "id": "opt-b",
+            "label": "automation",
+            "isCorrect": false,
+            "feedback": "Automation is the technology that replaced their original manual tasks."
+          }
+        ]
+      },
+      "explain": "Automation is the use of technology to perform tasks without human intervention, which often necessitates reskilling, the training of workers in new skills.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The rapid rise of "
+            },
+            {
+              "text": "automation",
+              "tone": "a",
+              "arrow": "machine-led tasks",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " has displaced many traditional administrative roles."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Governments must fund "
+            },
+            {
+              "text": "reskilling",
+              "tone": "b",
+              "arrow": "learning new skills",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " initiatives to help displaced workers transition into tech jobs."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Automation",
+            "sub": "Robots replace manual tasks",
+            "tone": "a"
+          },
+          {
+            "label": "2. Skill Gap",
+            "sub": "Workers need new capabilities",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Reskilling",
+            "sub": "Training in digital tools",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In essays on the future of work, present "
+          },
+          {
+            "text": "automation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " as the challenge and "
+          },
+          {
+            "text": "reskilling",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " as the solution."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "Are you worried that "
+            },
+            {
+              "text": "automation",
+              "tone": "a"
+            },
+            {
+              "text": " will make our current job roles obsolete?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It is a risk, but proactive "
+            },
+            {
+              "text": "reskilling",
+              "tone": "b"
+            },
+            {
+              "text": " in data analysis will keep us employable."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an essay excerpt",
+    "from": "IELTS Writing Task 2 · Model Essay",
+    "date": "Task 2 · 40 min",
+    "subject": "Balancing State Budgets: Education and Health",
+    "paragraphs": [
+      [
+        {
+          "text": "Modern governments face a dilemma when allocating funds between different sectors. While some argue that investing in "
+        },
+        {
+          "text": "higher education",
+          "entryId": "e1"
+        },
+        {
+          "text": " is the key to boosting "
+        },
+        {
+          "text": "academic achievement",
+          "entryId": "e2"
+        },
+        {
+          "text": " and national innovation, others advocate for robust "
+        },
+        {
+          "text": "vocational training",
+          "entryId": "e3"
+        },
+        {
+          "text": " to fill immediate trade shortages. However, high "
+        },
+        {
+          "text": "tuition fees",
+          "entryId": "e4"
+        },
+        {
+          "text": " often deter students from pursuing either path, highlighting the need for targeted financial support."
+        }
+      ],
+      [
+        {
+          "text": "Similarly, in the healthcare sector, a shift from reactive treatment to "
+        },
+        {
+          "text": "preventive care",
+          "entryId": "e5"
+        },
+        {
+          "text": " is crucial for long-term "
+        },
+        {
+          "text": "public health",
+          "entryId": "e6"
+        },
+        {
+          "text": " sustainability. Cultivating "
+        },
+        {
+          "text": "learner persistence",
+          "entryId": "e7"
+        },
+        {
+          "text": " in health education programs can empower individuals to make better lifestyle choices, ultimately reducing the burden on hospitals."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "higher education",
+        "pos": "n",
+        "meaning": "study beyond secondary level, especially universities",
+        "commonUse": "Often used when discussing university funding or academic research.",
+        "watchFor": "Do not assume higher education only refers to theoretical science; it includes professional degrees.",
+        "spokenText": "Many students pursue higher education to improve their career prospects."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "academic achievement",
+        "pos": "n",
+        "meaning": "educational attainment or success, typically measured by grades or degrees",
+        "commonUse": "Common in discussions about school performance and standardized testing.",
+        "watchFor": "Do not limit this term to test scores; it can refer to overall educational milestones.",
+        "spokenText": "The school celebrated the high academic achievement of its graduating class."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "vocational training",
+        "pos": "n",
+        "meaning": "training in skills for a particular occupation or trade",
+        "commonUse": "Used when discussing alternative educational pathways to university.",
+        "watchFor": "Do not view vocational training as inferior to academic study; it is highly valued in the workforce.",
+        "spokenText": "Vocational training programs help students gain immediate employment in technical fields."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "tuition fees",
+        "pos": "n",
+        "meaning": "payments charged for instruction or educational courses",
+        "commonUse": "Frequently discussed in essays about student debt and university access.",
+        "watchFor": "Tuition fees do not include living expenses like housing or textbooks.",
+        "spokenText": "Rising tuition fees have made university education less accessible for low-income families."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "preventive care",
+        "pos": "n",
+        "meaning": "services aimed at reducing disease risk or detecting problems early",
+        "commonUse": "Used in public health essays advocating for lifestyle changes and screenings.",
+        "watchFor": "Preventive care does not include active medical treatments for advanced illnesses.",
+        "spokenText": "Regular dental checkups are a simple form of preventive care."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "public health",
+        "pos": "n",
+        "meaning": "protecting and improving the health of populations",
+        "commonUse": "Used when discussing government health policies and sanitation.",
+        "watchFor": "Public health focuses on communities, whereas clinical medicine focuses on individual patients.",
+        "spokenText": "Clean drinking water is one of the greatest achievements of public health."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "learner persistence",
+        "pos": "n",
+        "meaning": "continuing effort and participation despite difficulties",
+        "commonUse": "Used in educational psychology and online learning discussions.",
+        "watchFor": "Persistence is about continuing to try, not just achieving high grades immediately.",
+        "spokenText": "Online courses require a high degree of learner persistence to complete successfully."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The local college offers ",
+        "options": [
+          "vocational",
+          "academic"
+        ],
+        "correct": "vocational",
+        "after": " courses in plumbing and electrical work, which focus on hands-on skills.",
+        "why": "Plumbing and electrical work are practical trades, which fall under vocational training."
+      },
+      {
+        "id": "s2",
+        "before": "Regular health screenings are a form of ",
+        "options": [
+          "preventive",
+          "curative"
+        ],
+        "correct": "preventive",
+        "after": " medicine designed to catch illnesses early.",
+        "why": "Screenings aim to prevent or catch illnesses early, rather than curing an existing advanced disease."
+      },
+      {
+        "id": "s3",
+        "before": "A ",
+        "options": [
+          "sedentary",
+          "active"
+        ],
+        "correct": "sedentary",
+        "after": " lifestyle, characterized by prolonged sitting, is a major risk factor for chronic diseases.",
+        "why": "Prolonged sitting is the defining characteristic of a sedentary lifestyle."
+      },
+      {
+        "id": "s4",
+        "before": "The manager tried to reduce the team's ",
+        "options": [
+          "workload",
+          "productivity"
+        ],
+        "correct": "workload",
+        "after": " by hiring two temporary administrative assistants.",
+        "why": "Hiring assistants helps distribute the volume of tasks, which reduces the workload."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Why are reskilling programs necessary according to the speaker?",
+        "options": [
+          "To adapt to automated systems",
+          "To increase the working hours"
+        ],
+        "correct": "To adapt to automated systems",
+        "transcript": [
+          {
+            "text": "We need to invest in "
+          },
+          {
+            "text": "reskilling",
+            "tone": "a"
+          },
+          {
+            "text": " programs because "
+          },
+          {
+            "text": "automation",
+            "tone": "b"
+          },
+          {
+            "text": " is changing the nature of manufacturing."
+          }
+        ],
+        "why": "The speaker links reskilling directly to the changes brought by automation in manufacturing."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "AU",
+        "question": "What is the primary focus of the clinic?",
+        "options": [
+          "Treating advanced diseases",
+          "Preventing illnesses before they start"
+        ],
+        "correct": "Preventing illnesses before they start",
+        "transcript": [
+          {
+            "text": "Our primary goal is "
+          },
+          {
+            "text": "preventive care",
+            "tone": "a"
+          },
+          {
+            "text": ", though we must maintain "
+          },
+          {
+            "text": "curative",
+            "tone": "b"
+          },
+          {
+            "text": " facilities for emergency cases."
+          }
+        ],
+        "why": "The speaker explicitly states that their primary goal is preventive care."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The factory introduced ",
+      "options": [
+        "automation",
+        "reskilling"
+      ],
+      "correct": "automation",
+      "promptAfter": " to handle repetitive assembly line tasks, which meant the workers had to learn new digital skills.",
+      "contrastNote": "Automation refers to the technology performing tasks, while reskilling is the human process of learning new skills to adapt."
+    }
+  },
+  "recap": [
+    {
+      "lead": "vocational vs academic",
+      "summary": "Vocational education focuses on practical trade skills, while academic education focuses on theoretical study."
+    },
+    {
+      "lead": "preventive vs curative",
+      "summary": "Preventive care aims to avoid illness, whereas curative care treats existing diseases."
+    },
+    {
+      "lead": "sedentary vs active",
+      "summary": "A sedentary lifestyle involves minimal physical movement, while an active lifestyle incorporates regular exercise."
+    },
+    {
+      "lead": "productivity vs workload",
+      "summary": "Productivity measures output efficiency, while workload is the total volume of assigned tasks."
+    },
+    {
+      "lead": "automation vs reskilling",
+      "summary": "Automation is the technological replacement of labor, which drives the need for human reskilling."
+    }
+  ]
+}

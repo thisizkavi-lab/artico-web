@@ -1,0 +1,1035 @@
+{
+  "id": "21",
+  "domainId": "06",
+  "title": "Manufacturing & Quality Control",
+  "subtitle": "Assembly lines, production batches, defects, and quality inspections.",
+  "cards": [
+    {
+      "id": "assemble-inspect",
+      "number": 1,
+      "patternTag": "Production sequence",
+      "termA": {
+        "text": "assemble",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "inspect",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The quality control team will inspect the finished units tomorrow morning.",
+        "question": "Are they putting the parts together tomorrow?",
+        "showRightHalfVisual": true,
+        "choices": [
+          {
+            "id": "no-check",
+            "label": "No, they are checking for defects.",
+            "isCorrect": true,
+            "feedback": "Correct. To inspect is to examine for flaws, whereas to assemble is to put the physical parts together."
+          },
+          {
+            "id": "yes-build",
+            "label": "Yes, they are building the units.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Assembling is the building phase; inspecting is the subsequent checking phase."
+          }
+        ]
+      },
+      "explain": "To assemble means to put components together to build a product. To inspect means to examine the finished product closely for defects.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Operators "
+            },
+            {
+              "text": "assemble",
+              "tone": "a",
+              "arrow": "put parts together",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the electronic components on the main line."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Inspectors must "
+            },
+            {
+              "text": "inspect",
+              "tone": "b",
+              "arrow": "check for defects",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " each batch "
+            },
+            {
+              "text": "before shipment",
+              "tone": "b",
+              "arrow": "final verification",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/assemble-inspect.jpg",
+        "alt": "Technician fitting mechanical parts together versus inspecting a finished device with a magnifier",
+        "labelA": "assemble (put together)",
+        "labelB": "inspect (check for defects)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, "
+          },
+          {
+            "text": "assembling",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is the physical construction stage, while "
+          },
+          {
+            "text": "inspecting",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the quality check that happens afterward."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "How long does it take to "
+            },
+            {
+              "text": "assemble",
+              "tone": "a"
+            },
+            {
+              "text": " one of these motors?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "About ten minutes, but we must "
+            },
+            {
+              "text": "inspect",
+              "tone": "b"
+            },
+            {
+              "text": " it for five minutes after."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defective-faulty",
+      "number": 2,
+      "patternTag": "Product condition",
+      "termA": {
+        "text": "defective",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "operational",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The conveyor belt is now fully operational after the morning repairs.",
+        "question": "Is the conveyor belt still broken?",
+        "choices": [
+          {
+            "id": "no-working",
+            "label": "No, it is working normally.",
+            "isCorrect": true,
+            "feedback": "Correct. Operational means working or ready for normal use, the opposite of defective or broken."
+          },
+          {
+            "id": "yes-broken",
+            "label": "Yes, it is still faulty.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Operational indicates that the repairs were successful and the machine is running."
+          }
+        ]
+      },
+      "explain": "Defective describes a product or part with a manufacturing flaw. Operational describes machinery or systems that are working properly.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We returned the "
+            },
+            {
+              "text": "defective",
+              "tone": "a",
+              "arrow": "has a manufacturing flaw",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " components to the supplier."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The assembly line is "
+            },
+            {
+              "text": "operational",
+              "tone": "b",
+              "arrow": "working normally",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " and running at "
+            },
+            {
+              "text": "full capacity",
+              "tone": "b",
+              "arrow": "maximum output",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Raw Materials",
+            "sub": "Unprocessed input",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Assembly",
+            "sub": "Putting parts together",
+            "tone": "a"
+          },
+          {
+            "label": "3. Defective?",
+            "sub": "Reject faulty units",
+            "tone": "a"
+          },
+          {
+            "label": "4. Operational",
+            "sub": "Ready for delivery",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a TOEIC passage mentions a "
+          },
+          {
+            "text": "defective",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " part, look for synonyms like faulty or flawed. If it is "
+          },
+          {
+            "text": "operational",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", it is functioning as intended."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Plant Manager · Quality Assurance",
+        "subject": "Status of Line 4 Machinery",
+        "parts": [
+          {
+            "text": "The "
+          },
+          {
+            "text": "defective",
+            "tone": "a"
+          },
+          {
+            "text": " sensors have been replaced, and the entire system is now fully "
+          },
+          {
+            "text": "operational",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "oversee-overlook",
+      "number": 3,
+      "patternTag": "Action contrast",
+      "termA": {
+        "text": "oversee",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "overlook",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The inspector did not notice the small crack and overlooked the defect.",
+        "question": "Did the inspector catch the defect?",
+        "choices": [
+          {
+            "id": "no-missed",
+            "label": "No, they missed it.",
+            "isCorrect": true,
+            "feedback": "Spot on. To overlook means to fail to notice or ignore something, whereas to oversee means to supervise."
+          },
+          {
+            "id": "yes-caught",
+            "label": "Yes, they supervised it.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Overlooked means it was missed entirely during the inspection."
+          }
+        ]
+      },
+      "explain": "To oversee means to supervise or monitor a process. To overlook means to fail to notice a mistake or defect.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A supervisor was hired to "
+            },
+            {
+              "text": "oversee",
+              "tone": "a",
+              "arrow": "supervise production",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the daily operations."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We cannot afford to "
+            },
+            {
+              "text": "overlook",
+              "tone": "b",
+              "arrow": "fail to notice",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " any "
+            },
+            {
+              "text": "design flaws",
+              "tone": "b",
+              "arrow": "engineering errors",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " during testing."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Commonly Confused Manufacturing Verbs",
+        "headers": [
+          "Verb",
+          "Workplace Meaning",
+          "Typical Object"
+        ],
+        "rows": [
+          {
+            "word": "oversee",
+            "senseA": "supervise or monitor (v)",
+            "senseB": "production, staff, operations"
+          },
+          {
+            "word": "overlook",
+            "senseA": "fail to notice or ignore (v)",
+            "senseB": "defects, errors, minor flaws"
+          },
+          {
+            "word": "reject",
+            "senseA": "refuse to accept (v)",
+            "senseB": "damaged goods, faulty parts"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with spelling: "
+          },
+          {
+            "text": "oversee",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is positive management, while "
+          },
+          {
+            "text": "overlook",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is a critical error in quality control."
+          }
+        ]
+      }
+    },
+    {
+      "id": "output-capacity",
+      "number": 4,
+      "patternTag": "Production limits",
+      "termA": {
+        "text": "output",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "capacity",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "The plant is currently operating at full capacity to meet the holiday demand.",
+        "question": "Can the factory produce any more goods right now?",
+        "choices": [
+          {
+            "id": "no-max",
+            "label": "No, it is at its absolute limit.",
+            "isCorrect": true,
+            "feedback": "Correct. Full capacity means the maximum possible volume of production has been reached."
+          },
+          {
+            "id": "yes-more",
+            "label": "Yes, it can easily increase production.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Operating at full capacity means there is no extra room or resources to make more."
+          }
+        ]
+      },
+      "explain": "Output is the actual quantity of goods produced. Capacity is the maximum potential volume the facility is capable of producing.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Our weekly "
+            },
+            {
+              "text": "output",
+              "tone": "a",
+              "arrow": "actual amount made",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " increased by fifteen percent."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We need to expand our "
+            },
+            {
+              "text": "capacity",
+              "tone": "b",
+              "arrow": "maximum potential limit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by "
+            },
+            {
+              "text": "installing new machinery",
+              "tone": "b",
+              "arrow": "adding equipment",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Current Output",
+            "sub": "Actual units produced",
+            "tone": "a",
+            "marker": "8,000 units",
+            "splitPct": 65,
+            "okSide": "left",
+            "okLabel": "Active",
+            "blockedLabel": "Unused"
+          },
+          {
+            "label": "Maximum Capacity",
+            "sub": "Total potential limit",
+            "tone": "b",
+            "marker": "12,000 units",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Limit",
+            "blockedLabel": "None"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A factory's "
+          },
+          {
+            "text": "output",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " can change daily, but its "
+          },
+          {
+            "text": "capacity",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is fixed unless they buy more machinery or expand the facility."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Can we double our "
+            },
+            {
+              "text": "output",
+              "tone": "a"
+            },
+            {
+              "text": " for the next order?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, that exceeds our maximum "
+            },
+            {
+              "text": "capacity",
+              "tone": "b"
+            },
+            {
+              "text": " at this facility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consistent-faulty",
+      "number": 5,
+      "patternTag": "Quality standards",
+      "termA": {
+        "text": "consistent",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "faulty",
+        "pos": "adj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The automated system ensures consistent dimensions for every plastic bottle.",
+        "question": "Do the bottles vary in size?",
+        "choices": [
+          {
+            "id": "no-uniform",
+            "label": "No, they are all uniform.",
+            "isCorrect": true,
+            "feedback": "Correct. Consistent means remaining similar and meeting the same standards repeatedly."
+          },
+          {
+            "id": "yes-vary",
+            "label": "Yes, they are different sizes.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Consistent means there is no variation; they are uniform."
+          }
+        ]
+      },
+      "explain": "Consistent describes quality or measurements that remain uniform and reliable. Faulty describes items that are defective or not working properly.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must maintain "
+            },
+            {
+              "text": "consistent",
+              "tone": "a",
+              "arrow": "uniform and reliable",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " standards across all production lines."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The batch was rejected due to "
+            },
+            {
+              "text": "faulty",
+              "tone": "b",
+              "arrow": "defective or broken",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " wiring in the "
+            },
+            {
+              "text": "components",
+              "tone": "b",
+              "arrow": "individual parts",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "Raw Materials",
+            "sub": "Uniform input",
+            "tone": "a"
+          },
+          {
+            "label": "Assembly",
+            "sub": "Consistent process",
+            "tone": "a"
+          },
+          {
+            "label": "Inspection",
+            "sub": "Identify faulty units",
+            "tone": "b"
+          },
+          {
+            "label": "Rejection",
+            "sub": "Discard defects",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "To pass a quality control check, products must show "
+          },
+          {
+            "text": "consistent",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " measurements. Any "
+          },
+          {
+            "text": "faulty",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " items are immediately rejected."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Plant Director · Quality Control Division",
+    "date": "October 24",
+    "subject": "Equipment Upgrade and Inspection Schedule",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that the main "
+        },
+        {
+          "text": "production line",
+          "entryId": "productionLine"
+        },
+        {
+          "text": " will be temporarily shut down on Friday for a scheduled "
+        },
+        {
+          "text": "inspection",
+          "entryId": "inspection"
+        },
+        {
+          "text": ". During this time, technicians will replace several worn "
+        },
+        {
+          "text": "machinery",
+          "entryId": "machinery"
+        },
+        {
+          "text": " parts to prevent any future "
+        },
+        {
+          "text": "defect",
+          "entryId": "defect"
+        },
+        {
+          "text": " in our output."
+        }
+      ],
+      [
+        {
+          "text": "To maintain "
+        },
+        {
+          "text": "consistency",
+          "entryId": "consistency"
+        },
+        {
+          "text": " across our batches, we will perform a random "
+        },
+        {
+          "text": "sampling",
+          "entryId": "sampling"
+        },
+        {
+          "text": " of the remaining "
+        },
+        {
+          "text": "work in progress",
+          "entryId": "workInProgress"
+        },
+        {
+          "text": ". Any unit that shows a minor "
+        },
+        {
+          "text": "flaw",
+          "entryId": "flaw"
+        },
+        {
+          "text": " will be rejected immediately."
+        }
+      ]
+    ],
+    "entries": {
+      "productionLine": {
+        "id": "productionLine",
+        "term": "production line",
+        "pos": "n phrase",
+        "meaning": "sequence of manufacturing stages",
+        "commonUse": "shut down a production line",
+        "watchFor": "Line can mean row, product range or production sequence.",
+        "spokenText": "The main production line will be temporarily shut down."
+      },
+      "inspection": {
+        "id": "inspection",
+        "term": "inspection",
+        "pos": "n",
+        "meaning": "careful examination",
+        "commonUse": "pass an inspection",
+        "watchFor": "Passing inspection is not automatically delivery to the customer.",
+        "spokenText": "The line is shut down for a scheduled inspection."
+      },
+      "machinery": {
+        "id": "machinery",
+        "term": "machinery",
+        "pos": "n (uncountable)",
+        "meaning": "machines considered collectively",
+        "commonUse": "operate machinery",
+        "watchFor": "Machinery is uncountable; machines is countable.",
+        "spokenText": "Technicians will replace several worn machinery parts."
+      },
+      "defect": {
+        "id": "defect",
+        "term": "defect",
+        "pos": "n",
+        "meaning": "fault or flaw that prevents acceptable quality",
+        "commonUse": "manufacturing defect",
+        "watchFor": "Defect differs from damage in transit; cause matters.",
+        "spokenText": "We must prevent any future defect in our output."
+      },
+      "consistency": {
+        "id": "consistency",
+        "term": "consistency",
+        "pos": "n",
+        "meaning": "degree of uniformity or reliability",
+        "commonUse": "improve consistency",
+        "watchFor": "Use consistency after of; consistent modifies quality.",
+        "spokenText": "We want to maintain consistency across our batches."
+      },
+      "sampling": {
+        "id": "sampling",
+        "term": "sampling",
+        "pos": "n",
+        "meaning": "taking selected examples for examination",
+        "commonUse": "random sampling",
+        "watchFor": "Testing a sample does not establish that every unit passed.",
+        "spokenText": "We will perform a random sampling of the units."
+      },
+      "workInProgress": {
+        "id": "workInProgress",
+        "term": "work in progress",
+        "pos": "n phrase",
+        "meaning": "work or goods not yet complete",
+        "commonUse": "label work in progress",
+        "watchFor": "Not ready for delivery merely because work has started.",
+        "spokenText": "We must check the remaining work in progress."
+      },
+      "flaw": {
+        "id": "flaw",
+        "term": "flaw",
+        "pos": "n",
+        "meaning": "imperfection or weakness",
+        "commonUse": "design flaw",
+        "watchFor": "Flaw can be a small imperfection; not every flaw makes an item unusable.",
+        "spokenText": "Any unit that shows a minor flaw will be rejected."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The technicians will ",
+        "options": [
+          "assemble",
+          "inspect"
+        ],
+        "correct": "assemble",
+        "after": " the new components to build the prototype.",
+        "why": "Building the prototype requires putting the parts together (assembling)."
+      },
+      {
+        "id": "sl-2",
+        "before": "We had to halt operations because a ",
+        "options": [
+          "defective",
+          "operational"
+        ],
+        "correct": "defective",
+        "after": " gear damaged the conveyor belt.",
+        "why": "A defective (faulty) gear is what would cause damage and halt operations."
+      },
+      {
+        "id": "sl-3",
+        "before": "The plant manager was hired to ",
+        "options": [
+          "oversee",
+          "overlook"
+        ],
+        "correct": "oversee",
+        "after": " the entire manufacturing process.",
+        "why": "Oversee means to supervise, which is the manager's job."
+      },
+      {
+        "id": "sl-4",
+        "before": "The factory cannot increase its weekly ",
+        "options": [
+          "output",
+          "capacity"
+        ],
+        "correct": "output",
+        "after": " because it is already running at maximum limit.",
+        "why": "Output is the actual production amount, which is capped by the maximum capacity."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the assembly line?",
+        "options": [
+          "It is fully operational.",
+          "It has been shut down due to defects."
+        ],
+        "correct": "It is fully operational.",
+        "transcript": [
+          {
+            "text": "Despite the minor delay, the assembly line is now fully "
+          },
+          {
+            "text": "operational",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "Operational means the line is working normally, despite the previous delay."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What did the supervisor do during the quality check?",
+        "options": [
+          "She supervised the entire shift.",
+          "She missed a critical error."
+        ],
+        "correct": "She missed a critical error.",
+        "transcript": [
+          {
+            "text": "The supervisor unfortunately "
+          },
+          {
+            "text": "overlooked",
+            "tone": "b"
+          },
+          {
+            "text": " a major defect in the first batch."
+          }
+        ],
+        "why": "Overlooked means she failed to notice the defect, which is a critical error."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The quality control team rejected the batch because of a structural ",
+      "options": [
+        "defect",
+        "deficit"
+      ],
+      "correct": "defect",
+      "promptAfter": " in the metal casing.",
+      "contrastNote": "You saw defect (a physical flaw) in the notice. Deficit refers to a shortage of money or resources, not a physical manufacturing flaw."
+    }
+  },
+  "recap": [
+    {
+      "lead": "assemble vs inspect",
+      "summary": "Assemble is the physical act of building; inspect is the subsequent examination for quality."
+    },
+    {
+      "lead": "defective vs operational",
+      "summary": "Defective indicates a product has a flaw; operational means the machinery is working normally."
+    },
+    {
+      "lead": "oversee vs overlook",
+      "summary": "Oversee means to supervise a process; overlook means to fail to notice an error or defect."
+    },
+    {
+      "lead": "output vs capacity",
+      "summary": "Output is the actual quantity produced; capacity is the maximum potential volume possible."
+    },
+    {
+      "lead": "consistent vs faulty",
+      "summary": "Consistent means uniform and reliable; faulty means defective or not functioning correctly."
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "id": "04",
+  "domainId": "01",
+  "track": "shared",
+  "title": "Maps, Venues & Academic Lectures",
+  "subtitle": "Map viewpoints, Part 3 tutorial agreements, and Part 4 lecture signposts and causation.",
+  "cards": [
+    {
+      "id": "opposite-vs-adjacent-to",
+      "number": 1,
+      "patternTag": "Map orientation",
+      "termA": {
+        "text": "opposite",
+        "pos": "prep",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "adjacent to",
+        "pos": "prep phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "CA",
+        "line": "The student union building is located directly across the courtyard from the library, not next door to it.",
+        "question": "Which term describes the relationship of the student union to the library?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "opposite",
+            "isCorrect": true,
+            "feedback": "Opposite indicates facing across an open space, path, or corridor."
+          },
+          {
+            "id": "opt-b",
+            "label": "adjacent to",
+            "isCorrect": false,
+            "feedback": "Adjacent to means sharing a common border or wall, which is incorrect here."
+          }
+        ]
+      },
+      "explain": "Opposite means facing across a space, road, or corridor, whereas adjacent to means directly next to or sharing a boundary.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The lecture theatre is "
+            },
+            {
+              "text": "opposite",
+              "tone": "a",
+              "arrow": "facing across",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the main cafeteria."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The seminar room is "
+            },
+            {
+              "text": "adjacent to",
+              "tone": "b",
+              "arrow": "directly next to",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the laboratory."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Spatial Relationships on IELTS Maps",
+        "headers": [
+          "Relationship",
+          "Spatial Layout",
+          "IELTS Map Cue"
+        ],
+        "rows": [
+          {
+            "word": "opposite",
+            "senseA": "Facing across a path or corridor",
+            "senseB": "Look directly across from your reference point"
+          },
+          {
+            "word": "adjacent to",
+            "senseA": "Sharing a wall or border",
+            "senseB": "Directly next door on the same side"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always check if there is a path or corridor separating the two locations to distinguish "
+          },
+          {
+            "text": "opposite",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " from "
+          },
+          {
+            "text": "adjacent to",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is the cloakroom next to the main entrance?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, it is "
+            },
+            {
+              "text": "opposite",
+              "tone": "a"
+            },
+            {
+              "text": " the reception desk, just across the main corridor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-left-vs-on-your-left",
+      "number": 2,
+      "patternTag": "Route viewpoint",
+      "termA": {
+        "text": "turn left",
+        "pos": "v phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "on your left",
+        "pos": "prep phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "AU",
+        "line": "As you walk past the pond, you will see the picnic area on your left, so there is no need to change your direction of travel.",
+        "question": "Does the speaker instruct you to change your walking direction?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Yes, turn left",
+            "isCorrect": false,
+            "feedback": "The speaker says the picnic area is on your left, which is a static location, not a turn."
+          },
+          {
+            "id": "opt-b",
+            "label": "No, it is on your left",
+            "isCorrect": true,
+            "feedback": "On your left indicates the location of an object relative to your current path without turning."
+          }
+        ]
+      },
+      "explain": "Turn left is an action requiring you to change your direction of travel, while on your left describes the static position of a landmark relative to your current forward movement.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "At the junction, you should "
+            },
+            {
+              "text": "turn left",
+              "tone": "a",
+              "arrow": "change direction",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to find the garden."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "As you walk down the corridor, the office is "
+            },
+            {
+              "text": "on your left",
+              "tone": "b",
+              "arrow": "on your left side",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Enter & Orient",
+            "sub": "Face the direction of travel",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Move Forward",
+            "sub": "Pass landmarks along the path",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Locate Side",
+            "sub": "Identify items on your left/right",
+            "tone": "b"
+          },
+          {
+            "label": "4. Turn (If Told)",
+            "sub": "Only change direction if told to turn left",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Listen carefully to distinguish the action of "
+          },
+          {
+            "text": "turning left",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " from the static location "
+          },
+          {
+            "text": "on your left",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Visitor Guide Map",
+        "subject": "Finding the Seminar Room",
+        "parts": [
+          {
+            "text": "Enter through the double doors, carry straight on past the reception, and the seminar room is "
+          },
+          {
+            "text": "on your left",
+            "tone": "b",
+            "arrow": "your left side",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": ", just before the courtyard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "agree-on-vs-rule-out",
+      "number": 3,
+      "patternTag": "Tutorial decision",
+      "termA": {
+        "text": "agree on",
+        "pos": "v phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "rule out",
+        "pos": "phrasal v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "We initially considered using the questionnaire, but we had to rule that out due to the low response rate.",
+        "question": "Did the students decide to use the questionnaire?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Yes, they agreed on it",
+            "isCorrect": false,
+            "feedback": "They ruled it out, meaning they decided not to use it."
+          },
+          {
+            "id": "opt-b",
+            "label": "No, they ruled it out",
+            "isCorrect": true,
+            "feedback": "Ruling out an option means eliminating it from consideration."
+          }
+        ]
+      },
+      "explain": "Agree on means to reach a mutual decision to accept an option, while rule out means to eliminate an option from consideration.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We managed to "
+            },
+            {
+              "text": "agree on",
+              "tone": "a",
+              "arrow": "reach consensus",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the final presentation topic."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We had to "
+            },
+            {
+              "text": "rule out",
+              "tone": "b",
+              "arrow": "eliminate",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the first option due to a lack of sources."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Part 3 Tutorial Decision Tracking",
+        "rows": [
+          {
+            "source": "We initially thought of doing a presentation, but let's stick to the essay format.",
+            "claim": "They will deliver a presentation.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "They ruled out the presentation in favor of the essay."
+          },
+          {
+            "source": "Let's go with the second option as our final topic.",
+            "claim": "They agree on the second option.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "Both speakers accept this final choice."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 3, speakers often discuss multiple options; track what they "
+          },
+          {
+            "text": "rule out",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " before identifying what they finally "
+          },
+          {
+            "text": "agree on",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should we use the survey data for our presentation?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Actually, we should "
+            },
+            {
+              "text": "rule that out",
+              "tone": "b"
+            },
+            {
+              "text": " due to the small sample size, and "
+            },
+            {
+              "text": "agree on",
+              "tone": "a"
+            },
+            {
+              "text": " the case study instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "however-vs-moreover",
+      "number": 4,
+      "patternTag": "Lecture signposts",
+      "termA": {
+        "text": "however",
+        "pos": "adv",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "moreover",
+        "pos": "adv",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The initial experiment yielded positive results; moreover, the follow-up study confirmed the trend.",
+        "question": "Does the second clause contrast with or support the first clause?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It contrasts with it",
+            "isCorrect": false,
+            "feedback": "Moreover is used to add supporting information, not to contrast."
+          },
+          {
+            "id": "opt-b",
+            "label": "It supports it",
+            "isCorrect": true,
+            "feedback": "Moreover signals an additional, reinforcing point that supports the previous statement."
+          }
+        ]
+      },
+      "explain": "However signals a contrast, qualification, or counter-argument, whereas moreover signals an addition or reinforcement of the current point.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The results were promising; "
+            },
+            {
+              "text": "however",
+              "tone": "a",
+              "arrow": "yet / but",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", more research is required."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The theory is elegant; "
+            },
+            {
+              "text": "moreover",
+              "tone": "b",
+              "arrow": "furthermore",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", it is supported by empirical data."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Part 4 Discourse Markers",
+        "headers": [
+          "Signpost Type",
+          "Function",
+          "Common IELTS Examples"
+        ],
+        "rows": [
+          {
+            "word": "however",
+            "senseA": "Signals a contrast or counter-argument",
+            "senseB": "but, on the other hand, yet"
+          },
+          {
+            "word": "moreover",
+            "senseA": "Adds a supporting or reinforcing point",
+            "senseB": "furthermore, in addition, besides"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 4 lectures, "
+          },
+          {
+            "text": "however",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " prepares you for a shift in perspective, while "
+          },
+          {
+            "text": "moreover",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " indicates the speaker is expanding on the same argument."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Professor's Lecture Slides",
+        "subject": "Urban Planning Challenges",
+        "parts": [
+          {
+            "text": "The green belt initiative successfully preserved local biodiversity; "
+          },
+          {
+            "text": "however",
+            "tone": "a",
+            "arrow": "introduces contrast",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": ", it restricted housing development. "
+          },
+          {
+            "text": "Moreover",
+            "tone": "b",
+            "arrow": "adds supporting point",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": ", infrastructure costs rose significantly."
+          }
+        ]
+      }
+    },
+    {
+      "id": "correlated-with-vs-caused-by",
+      "number": 5,
+      "patternTag": "Lecture evidence",
+      "termA": {
+        "text": "correlated with",
+        "pos": "v phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "caused by",
+        "pos": "v phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The study indicates that high levels of air pollution are correlated with increased respiratory admissions, though we cannot yet prove it is the sole cause.",
+        "question": "Does the study prove that air pollution is the direct cause of the admissions?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Yes, it is the direct cause",
+            "isCorrect": false,
+            "feedback": "Correlation does not equal causation; other factors may be involved."
+          },
+          {
+            "id": "opt-b",
+            "label": "No, it is only correlated",
+            "isCorrect": true,
+            "feedback": "Correlated with means there is a statistical link, but direct causation is not proven."
+          }
+        ]
+      },
+      "explain": "Correlated with indicates a statistical association or link between two variables, whereas caused by indicates a direct, proven cause-and-effect relationship.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The rise in temperature is "
+            },
+            {
+              "text": "correlated with",
+              "tone": "a",
+              "arrow": "linked to",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " increased energy consumption."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The power outage was "
+            },
+            {
+              "text": "caused by",
+              "tone": "b",
+              "arrow": "directly due to",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a severe lightning strike."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Scientific Evidence Analysis",
+        "rows": [
+          {
+            "source": "While high ice cream sales are correlated with increased shark attacks, both are driven by warm weather.",
+            "claim": "Eating ice cream causes shark attacks.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "Correlation does not imply direct causation."
+          },
+          {
+            "source": "The decline in bird populations was directly caused by the introduction of invasive predators.",
+            "claim": "Predators were the direct cause of the decline.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "The text explicitly states a direct causal link."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful in Part 4 multiple-choice questions: speakers often mention that two factors are "
+          },
+          {
+            "text": "correlated with",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " each other, but the exam option might falsely claim one was "
+          },
+          {
+            "text": "caused by",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " the other."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The lecturer said increased screen time is correlated with poor sleep."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Yes, but she warned that sleep issues aren't necessarily "
+            },
+            {
+              "text": "caused by",
+              "tone": "b"
+            },
+            {
+              "text": " screens alone."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a venue guide",
+    "from": "IELTS Part 2 · Botanical Garden Orientation",
+    "date": "Part 2 · 1 min",
+    "subject": "Visitor Route and Project Planning",
+    "paragraphs": [
+      [
+        {
+          "text": "Welcome to the Botanical Gardens. As you pass through the main "
+        },
+        {
+          "text": "entrance",
+          "entryId": "e1"
+        },
+        {
+          "text": ", you will find the "
+        },
+        {
+          "text": "reception",
+          "entryId": "e2"
+        },
+        {
+          "text": " desk directly in front of you. If you "
+        },
+        {
+          "text": "carry straight on",
+          "entryId": "e5"
+        },
+        {
+          "text": " along the main "
+        },
+        {
+          "text": "pedestrian path",
+          "entryId": "e8"
+        },
+        {
+          "text": ", you will see the tropical glasshouse "
+        },
+        {
+          "text": "on your right",
+          "entryId": "e3"
+        },
+        {
+          "text": ". This glasshouse is situated directly "
+        },
+        {
+          "text": "opposite",
+          "entryId": "e4"
+        },
+        {
+          "text": " the rose garden, which lies to your left."
+        }
+      ],
+      [
+        {
+          "text": "For our field project, we need to meet "
+        },
+        {
+          "text": "at the junction",
+          "entryId": "e7"
+        },
+        {
+          "text": " where the two main paths cross. The research lab is located in the wooden pavilion, which is "
+        },
+        {
+          "text": "adjacent to",
+          "entryId": "e6"
+        },
+        {
+          "text": " the main exhibition hall. Let's make sure we don't get lost before the tutorial begins."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "entrance",
+        "pos": "n",
+        "meaning": "the point or gate where people enter a venue",
+        "commonUse": "Used to establish the starting point of a map navigation task.",
+        "watchFor": "Do not confuse the main entrance with side emergency exits.",
+        "spokenText": "Please gather at the main entrance before we begin the guided tour."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "reception",
+        "pos": "n",
+        "meaning": "the welcoming area or desk where visitors get information",
+        "commonUse": "Often the first landmark mentioned after entering a building.",
+        "watchFor": "Listen for whether you need to turn before or after reaching reception.",
+        "spokenText": "You can collect your visitor badges at the reception desk."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "on your right",
+        "pos": "direction",
+        "meaning": "located on the right-hand side of the listener based on their direction of movement",
+        "commonUse": "Used to locate features relative to a walking path.",
+        "watchFor": "This is relative to your movement, not a fixed compass direction.",
+        "spokenText": "As you walk down the hall, the restrooms will be on your right."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "opposite",
+        "pos": "direction",
+        "meaning": "directly facing or across from a reference point",
+        "commonUse": "Used to identify buildings or rooms facing each other across a path or corridor.",
+        "watchFor": "Ensure there is a corridor or path separating the two locations.",
+        "spokenText": "The gift shop is located directly opposite the main cafe."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "carry straight on",
+        "pos": "direction phrase",
+        "meaning": "continue moving forward in the same direction without turning",
+        "commonUse": "Used to guide listeners past intermediate landmarks.",
+        "watchFor": "Do not turn at the first intersection if told to carry straight on.",
+        "spokenText": "Carry straight on past the pond until you reach the exhibition hall."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "adjacent to",
+        "pos": "direction",
+        "meaning": "next to or sharing a common wall or border",
+        "commonUse": "Used to describe rooms or buildings that are side-by-side.",
+        "watchFor": "Unlike opposite, there is no path or corridor separating adjacent buildings.",
+        "spokenText": "The administrative office is adjacent to the seminar room."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "at the junction",
+        "pos": "direction",
+        "meaning": "at the point where two or more paths, roads, or corridors meet",
+        "commonUse": "A key decision point where listeners are told to change direction.",
+        "watchFor": "Listen for whether you should turn left or right at the junction.",
+        "spokenText": "At the junction of the two main paths, you will see a signpost."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "pedestrian path",
+        "pos": "n phrase",
+        "meaning": "a designated walking route for people, closed to vehicles",
+        "commonUse": "Commonly featured on outdoor maps like parks or university campuses.",
+        "watchFor": "Distinguish between the pedestrian path and the main cycle lane.",
+        "spokenText": "Please stay on the pedestrian path to avoid the maintenance vehicles."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "To find the cafe, go through the lobby and you will see it ",
+        "options": [
+          "opposite",
+          "adjacent to"
+        ],
+        "correct": "opposite",
+        "after": " the gift shop, which is directly across the hall.",
+        "why": "Opposite is correct because the cafe and gift shop face each other across the hall."
+      },
+      {
+        "id": "s2",
+        "before": "The map shows that you need to ",
+        "options": [
+          "turn left",
+          "on your left"
+        ],
+        "correct": "turn left",
+        "after": " at the next intersection to reach the library.",
+        "why": "Turn left is an action verb phrase required to change direction at the intersection."
+      },
+      {
+        "id": "s3",
+        "before": "After discussing several options, the committee managed to ",
+        "options": [
+          "agree on",
+          "rule out"
+        ],
+        "correct": "agree on",
+        "after": " the final budget proposal.",
+        "why": "Agree on is correct because they accepted the proposal as their final decision."
+      },
+      {
+        "id": "s4",
+        "before": "The study showed that high stress levels are ",
+        "options": [
+          "correlated with",
+          "caused by"
+        ],
+        "correct": "correlated with",
+        "after": " poor sleep, though other factors also play a role.",
+        "why": "Correlated with is correct because a statistical link is observed, but other factors prevent proving direct causation."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Where is the administration office located?",
+        "options": [
+          "Opposite the main hall",
+          "Adjacent to the main hall"
+        ],
+        "correct": "Adjacent to the main hall",
+        "transcript": [
+          {
+            "text": "The administration office is "
+          },
+          {
+            "text": "adjacent to",
+            "tone": "a"
+          },
+          {
+            "text": " the main hall, sharing its western wall."
+          }
+        ],
+        "why": "Sharing a wall means it is adjacent to, not opposite."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What did the students decide about the presentation topic?",
+        "options": [
+          "They agreed on the coastal erosion topic.",
+          "They ruled out the coastal erosion topic."
+        ],
+        "correct": "They ruled out the coastal erosion topic.",
+        "transcript": [
+          {
+            "text": "We initially considered coastal erosion, but we had to "
+          },
+          {
+            "text": "rule it out",
+            "tone": "b"
+          },
+          {
+            "text": " because of the lack of recent data."
+          }
+        ],
+        "why": "They rejected the coastal erosion topic due to data limitations."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The rise in global temperatures is strongly ",
+      "options": [
+        "correlated with",
+        "caused by"
+      ],
+      "correct": "correlated with",
+      "promptAfter": " increased carbon emissions, but scientists must analyze specific feedback loops to prove direct mechanisms.",
+      "contrastNote": "Correlation indicates a statistical relationship, whereas causation requires proving a direct, exclusive mechanism."
+    }
+  },
+  "recap": [
+    {
+      "lead": "opposite vs adjacent to",
+      "summary": "Opposite means facing across a space, while adjacent to means sharing a common border or wall."
+    },
+    {
+      "lead": "turn left vs on your left",
+      "summary": "Turn left is an action of changing direction, whereas on your left describes a static location relative to your viewpoint."
+    },
+    {
+      "lead": "agree on vs rule out",
+      "summary": "Agree on indicates accepting an option, while rule out means eliminating it from consideration."
+    },
+    {
+      "lead": "however vs moreover",
+      "summary": "However introduces a contrasting point, while moreover adds supporting information to the argument."
+    },
+    {
+      "lead": "correlated with vs caused by",
+      "summary": "Correlated with shows a mutual relationship, whereas caused by denotes a direct cause-and-effect link."
+    }
+  ]
+}

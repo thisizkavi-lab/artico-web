@@ -265,7 +265,7 @@ test('zero em dashes or en dashes in all new reference IELTS JS/JSX files', () =
   }
 })
 
-test('part Study bookmarks open the real example without leaving the page', async t => {
+test('part Study renders clean Study v3 cards without legacy duplicate examples across all 4 skills', async t => {
   const { createServer } = await import('vite')
   const { createElement } = await import('react')
   const { renderToStaticMarkup } = await import('react-dom/server')
@@ -274,34 +274,23 @@ test('part Study bookmarks open the real example without leaving the page', asyn
   const { default: IeltsCourse } = await vite.ssrLoadModule('/src/web/IeltsCourse.jsx')
   const render = href => renderToStaticMarkup(createElement(IeltsCourse, { route: parseRoute(href) }))
 
-  for (const [skill, example] of [
-    ['listening', /Booking a pottery class/],
-    ['reading', /reading-reason/],
-    ['writing', /writing-sample/],
-    ['speaking', /There’s a little park just behind my flat/],
+  for (const [skill, expected] of [
+    ['listening', /Community Astronomy Club: Telescope Loan &amp; Star Party Booking/],
+    ['reading', /How Antarctic Icefish Survive Without Red Blood Cells/],
+    ['writing', /Band 9 Task 1 Models/],
+    ['speaking', /Band 9 Part 1 Library/],
   ]) {
     for (const href of [refPartIntroHref(skill, 1), refPartStudyHref(skill, 1)]) {
       const html = render(href)
       assert.ok(html.includes('data-study-part="' + skill + '"'), href)
-      assert.match(html, /Worked example/, href)
-      assert.match(html, example, href)
-      assert.doesNotMatch(html, /See the worked example|class="intro-link"/, href)
+      assert.match(html, expected, href)
+      assert.doesNotMatch(
+        html,
+        /Booking a pottery class|reading-reason|writing-sample|Open speaking room|class="iec-brief-card"|class="iec-example-section"|class="intro-link"/,
+        `Legacy duplicate study content leaked on ${href}`
+      )
     }
   }
-
-  const listen = render(refPartIntroHref('listening', 1))
-  assert.match(listen, /aria-label="Question format"/)
-  assert.match(listen, /aria-label="Question formats"/)
-  assert.match(listen, /aria-label="Listening skill"/)
-  assert.match(listen, /Form completion/)
-  assert.match(listen, /Multiple choice/)
-  assert.match(listen, /Spelling and numbers/)
-  assert.doesNotMatch(listen, /class="intro-link"/)
-
-  const intro = render(refPartIntroHref('speaking', 1))
-  assert.match(intro, /Open speaking room/)
-  assert.doesNotMatch(intro, /Compare example answers/)
-  assert.match(render(refPartStudyHref('speaking', 1)), /Compare example answers/)
 
   const practicePicker = render(refPartPracticeHref('listening', 1))
   assert.doesNotMatch(practicePicker, /data-study-part=/)

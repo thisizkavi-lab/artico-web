@@ -1,0 +1,346 @@
+{
+  "cards": [
+    {
+      "id": "economic-vs-economical",
+      "patternTag": "双胞胎形容词",
+      "question": "哪一个形容词能正确描述这些国家增长措施？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "economic",
+          "feedback": "Economic 与国家经济、贸易和金融有关。"
+        },
+        {
+          "id": "opt-b",
+          "label": "economical",
+          "feedback": "Economical 意为节省资金或资源，在此处范围过窄。"
+        }
+      ],
+      "explain": "Economic 与国家或系统的经济或金融有关。Economical 意为避免浪费、省钱或谨慎使用资源。",
+      "heroGlosses": [
+        "该国的经济增长已经放缓。",
+        "在城市里开小型混合动力汽车更经济省钱。"
+      ],
+      "heroArrows": [
+        [
+          "与金融相关"
+        ],
+        [
+          "省钱省油"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Economic 与 Economical 的区别",
+        "headers": [
+          "术语",
+          "核心关注点",
+          "典型语境"
+        ],
+        "rows": [
+          {
+            "senseA": "国家金融、贸易和工业",
+            "senseB": "经济政策、经济指标"
+          },
+          {
+            "senseA": "节省资金、燃料或时间",
+            "senseB": "经济型汽车、省钱食谱"
+          }
+        ]
+      },
+      "note": "宏观金融使用 economic，经济实惠的选择使用 economical。",
+      "dialogueGlosses": [
+        "我们必须评估这些环保法规带来的经济影响。",
+        "同意，但我们也需要找到一种经济省钱的方法来实施它们。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "effective-vs-efficient",
+      "patternTag": "目标与损耗",
+      "question": "哪一个词描述了面板减少损耗的能力？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "efficient",
+          "feedback": "Efficient 意为高效工作，且最大程度减少时间、能源或资金的浪费。"
+        },
+        {
+          "id": "opt-b",
+          "label": "effective",
+          "feedback": "Effective 意为达到预期效果，但不侧重于是否浪费。"
+        }
+      ],
+      "explain": "Effective 意为达到预期结果 (起作用)。Efficient 意为以最少的时间、精力或资源浪费来完成任务 (高效率)。",
+      "heroGlosses": [
+        "这种新药在缓解疼痛方面非常有效。",
+        "工厂在升级机械设备后变得更加高效。"
+      ],
+      "heroArrows": [
+        [
+          "产生疗效"
+        ],
+        [
+          "更少浪费和成本"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "目标达成与资源优化",
+        "rows": [
+          {
+            "why": "它很有效 (effective) 因为它治好了疾病，但由于成本极高，所以效率极低 (inefficient)。"
+          },
+          {
+            "why": "它很省油 (efficient) 但没有效果 (ineffective)，因为它无法实现让卡车行驶这一首要目标。"
+          }
+        ]
+      },
+      "note": "Effective 的流程能把事情办成，而 efficient 的流程能在不浪费资源的情况下把事情办好。",
+      "dialogueGlosses": [],
+      "noticeGloss": "注意：为了实现我们的气候目标，我们必须部署既有效 (effective) 又节能高效 (efficient) 的碳捕集系统。"
+    },
+    {
+      "id": "affect-vs-effect",
+      "patternTag": "词性双胞胎",
+      "question": "哪一个词能正确作为动词填入空格？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "affect",
+          "feedback": "Affect 是动词，意为影响或引起改变。"
+        },
+        {
+          "id": "opt-b",
+          "label": "effect",
+          "feedback": "Effect 通常是名词，意为改变的结果。"
+        }
+      ],
+      "explain": "Affect 几乎总是动词，意为影响或产生改变。Effect 几乎总是名词，意为某项行动的结果或后果。",
+      "heroGlosses": [
+        "全球气温上升影响了农作物产量。",
+        "温室效应正在使地球变暖。"
+      ],
+      "heroArrows": [
+        [
+          "动词：影响"
+        ],
+        [
+          "名词：结果"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Affect 与 Effect 的用法",
+        "headers": [
+          "单词",
+          "词性",
+          "典型功能"
+        ],
+        "rows": [
+          {
+            "senseA": "动词",
+            "senseB": "影响：'The noise affects my concentration.'"
+          },
+          {
+            "senseA": "名词",
+            "senseB": "结果：'The noise had a bad effect on me.'"
+          }
+        ]
+      },
+      "note": "记住：Affect 是动作 (Action，动词)；Effect 是最终结果 (End result，名词)。",
+      "dialogueGlosses": [
+        "你认为新的税法会影响我们的研究资金吗？",
+        "是的，直接结果将是明年预算削减百分之十。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "comprise-vs-constitute",
+      "patternTag": "整体与部分",
+      "question": "哪一个动词能正确表示部分组成整体？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "constitute",
+          "feedback": "Constitute 意为部分组成整体。"
+        },
+        {
+          "id": "opt-b",
+          "label": "comprise",
+          "feedback": "Comprise 意为整体由部分组成 (例如：该学部由十个系组成)。"
+        }
+      ],
+      "explain": "整体 comprises 部分 (在主动语态中，comprise 后面不要加 'of')。部分 constitute 整体。或者，整体 is composed of 部分。",
+      "heroGlosses": [
+        "该藏品包含两百多份珍贵手稿。",
+        "这十二章构成了整本教科书。"
+      ],
+      "heroArrows": [
+        [
+          "整体包含部分"
+        ],
+        [
+          "部分构成整体"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "组成方向",
+        "headers": [
+          "主语",
+          "动词",
+          "宾语"
+        ],
+        "rows": [
+          {
+            "senseA": "comprises",
+            "senseB": "部分 (不加 'of')"
+          },
+          {
+            "senseA": "constitute",
+            "senseB": "整体"
+          },
+          {
+            "senseA": "is composed of",
+            "senseB": "部分"
+          }
+        ]
+      },
+      "note": "在正式写作中，避免使用 'comprised of'；应使用 comprises 或 is composed of。",
+      "dialogueGlosses": [],
+      "noticeGloss": "报告摘要：该研究团队由六位资深科学家组成 (comprises)，他们的共同研究成果构成了 (constitute) 我们提案的基础。"
+    },
+    {
+      "id": "prospective-vs-perspective",
+      "patternTag": "形似双胞胎",
+      "question": "哪一个词描述了这些潜在的未来学生？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "prospective",
+          "feedback": "Prospective 意为潜在的或未来的。"
+        },
+        {
+          "id": "opt-b",
+          "label": "perspective",
+          "feedback": "Perspective 是名词，意为观点或视角。"
+        }
+      ],
+      "explain": "Prospective 是形容词，描述预期在未来发生或成为某种角色的人或事物。Perspective 是名词，意为观点、视角或思维方式。",
+      "heroGlosses": [
+        "大学为未来的准学生举办了开放日。",
+        "旅行有助于人们获得更开阔的人生视角。"
+      ],
+      "heroArrows": [
+        [
+          "潜在的未来"
+        ],
+        [
+          "观点视角"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Prospective 与 Perspective 的区别",
+        "headers": [
+          "单词",
+          "词性",
+          "核心含义"
+        ],
+        "rows": [
+          {
+            "senseA": "形容词",
+            "senseB": "潜在的、未来的或预期的"
+          },
+          {
+            "senseA": "名词",
+            "senseB": "观点、视角或角度"
+          }
+        ]
+      },
+      "note": "不要混淆形容词 prospective (未来的) 和名词 perspective (观点)。",
+      "dialogueGlosses": [
+        "我们需要收集潜在买家的反馈。",
+        "这将为我们提供一个宝贵的视角，了解他们到底需要什么功能。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "学术评论中",
+    "subject": "对补贴家用热泵政策的批判",
+    "paragraphGlosses": [
+      "政府最近发起的家用热泵补贴倡议被定性为解决住宅碳排放的可持续方案。然而，独立研究表明，设备的初始成本仍然是低收入家庭面临的主要障碍。",
+      "尽管该政策对城市地区产生了实质性影响，但未能惠及农村社区。因此，采用该技术的人数少于预期，这引发了人们对该计划整体可行性的质疑。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "能够在不造成无法接受的消耗或损害的情况下持续",
+        "watchFor": "环境层面的含义取决于语境；避免将其用作 permanent (永久的) 的同义词。"
+      },
+      "e2": {
+        "meaning": "解决问题的方法",
+        "watchFor": "使用 'solution to'，而不是 'solution of'。"
+      },
+      "e3": {
+        "meaning": "系统的调查研究",
+        "watchFor": "通常为不可数名词：使用 'a study' 或 'studies'，不要使用 'a research'。"
+      },
+      "e4": {
+        "meaning": "特定用途所需的工具或设备",
+        "watchFor": "不可数名词：使用 'pieces of equipment'，绝不能用 'equipments'。"
+      },
+      "e5": {
+        "meaning": "在数量或影响上巨大或重要",
+        "watchFor": "不一定指统计学上的显著；没有固定的数值门槛。"
+      },
+      "e6": {
+        "meaning": "对某事产生的影响",
+        "watchFor": "避免使用 'impact to X'；'impact something' 也可以用作动词。"
+      },
+      "e7": {
+        "meaning": "较少的人数",
+        "watchFor": "对 people 等可数名词使用 'fewer'，对不可数名词使用 'less'。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Economic 与国家经济相关，而 economical 意为省钱。",
+      "Effective 意为达到预期效果 (产生能量)，而 efficient 侧重于最大程度减少浪费。",
+      "Affect 是意为影响的动词，而 effect 是名词。",
+      "整体 (委员会) 包含 (comprises) 部分 (研究人员)。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "哪一个术语用于描述发动机的省油能力？",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "transcriptGloss": "这种新型混合动力发动机运行起来真的那么省油吗？",
+        "why": "说话者问的是节省燃料和资金，这需要使用 'economical'。"
+      },
+      {
+        "id": "l2",
+        "question": "说话者说我们需要获得什么？",
+        "options": [
+          "prospective",
+          "perspective"
+        ],
+        "transcriptGloss": "我们需要获得更广泛的全球贸易视角。",
+        "why": "说话者指的是观点，即 'perspective'。"
+      }
+    ],
+    "confusableNote": "Prospective 意为潜在的或未来的，而 perspective 意为观点或视角。"
+  },
+  "recap": [
+    "Economic 与金融系统相关；economical 意为节省资金或资源。",
+    "Effective 意为达成目标；efficient 意为以最小的浪费达成目标。",
+    "Affect 是动词 (影响)；effect 是名词 (结果)。",
+    "整体包含部分 (comprises)；部分构成整体 (constitute)。",
+    "Prospective 意为潜在的或未来的；perspective 意为观点或视角。"
+  ]
+}

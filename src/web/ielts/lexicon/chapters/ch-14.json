@@ -1,0 +1,1049 @@
+{
+  "id": "14",
+  "domainId": "04",
+  "track": "shared",
+  "title": "Cohesion & Productive Collocations",
+  "subtitle": "Contrast vs concession linkers, conditions, natural verb-noun pairs, and clear referencing.",
+  "cards": [
+    {
+      "id": "conversely-vs-nevertheless",
+      "number": 1,
+      "patternTag": "Contrast vs concession",
+      "termA": {
+        "text": "conversely",
+        "pos": "adv",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "nevertheless",
+        "pos": "adv",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "CA",
+        "line": "Some analysts argue that high interest rates curb inflation: (blank), others assert that they stifle small business growth.",
+        "question": "Which adverb correctly introduces this direct opposite situation?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "conversely",
+            "isCorrect": true,
+            "feedback": "Conversely introduces a situation that is the direct opposite of the one just mentioned."
+          },
+          {
+            "id": "opt-b",
+            "label": "nevertheless",
+            "isCorrect": false,
+            "feedback": "Nevertheless is used for concession, meaning 'despite this obstacle, the main claim remains true'."
+          }
+        ]
+      },
+      "explain": "Conversely signals a complete reversal of circumstances or an opposite perspective. Nevertheless concedes a point but asserts that the main statement remains true regardless.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Northern regions experienced a severe drought: "
+            },
+            {
+              "text": "conversely",
+              "tone": "a",
+              "arrow": "in opposite fashion",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", the south suffered from unprecedented flooding."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The funding was extremely limited: "
+            },
+            {
+              "text": "nevertheless",
+              "tone": "b",
+              "arrow": "despite this fact",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", the researchers completed the study on time."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Contrast vs Concession Linkers",
+        "headers": [
+          "Linker",
+          "Grammatical Function",
+          "Logical Relationship"
+        ],
+        "rows": [
+          {
+            "word": "conversely",
+            "senseA": "Adverb (Sentence Connector)",
+            "senseB": "Introduces a direct opposite situation"
+          },
+          {
+            "word": "nevertheless",
+            "senseA": "Adverb (Sentence Connector)",
+            "senseB": "Concedes a point but asserts a main truth"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "conversely",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when comparing two opposite trends, and "
+          },
+          {
+            "text": "nevertheless",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when showing resilience against an obstacle."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "The data shows that urban schools received increased funding: "
+            },
+            {
+              "text": "conversely",
+              "tone": "a"
+            },
+            {
+              "text": ", rural schools saw their budgets cut."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "That is true, but they "
+            },
+            {
+              "text": "nevertheless",
+              "tone": "b"
+            },
+            {
+              "text": " managed to improve their overall exam pass rates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "provided-that-vs-unless",
+      "number": 2,
+      "patternTag": "Conditions",
+      "termA": {
+        "text": "provided that",
+        "pos": "conj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "unless",
+        "pos": "conj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The university will approve your research grant (blank) you fail to submit the ethics clearance form by Friday.",
+        "question": "Which conjunction introduces the negative exception that would cancel the grant?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "unless",
+            "isCorrect": true,
+            "feedback": "Unless means 'except if', introducing the single condition that invalidates the plan."
+          },
+          {
+            "id": "opt-b",
+            "label": "provided that",
+            "isCorrect": false,
+            "feedback": "Provided that means 'on the condition that', which would imply they must fail to get the grant."
+          }
+        ]
+      },
+      "explain": "Provided that sets a positive condition required for an outcome to happen. Unless introduces a negative exception: a condition that, if met, will prevent the outcome.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "You can join the advanced seminar "
+            },
+            {
+              "text": "provided that",
+              "tone": "a",
+              "arrow": "on the condition that",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " you complete the introductory course."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The project will fail "
+            },
+            {
+              "text": "unless",
+              "tone": "b",
+              "arrow": "except if",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " we secure additional public funding."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "provided that",
+            "sub": "Positive condition",
+            "tone": "a",
+            "marker": "Requirement Met",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Approved",
+            "blockedLabel": "Denied"
+          },
+          {
+            "label": "unless",
+            "sub": "Negative exception",
+            "tone": "b",
+            "marker": "Exception Occurs",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Approved",
+            "blockedLabel": "Cancelled"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Task 2, use "
+          },
+          {
+            "text": "provided that",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to outline necessary policies, and "
+          },
+          {
+            "text": "unless",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to warn of potential failures."
+          }
+        ]
+      },
+      "notice": {
+        "title": "Academic Regulation Extract",
+        "accent": "UK",
+        "parts": [
+          {
+            "text": "Students are eligible for the regional grant "
+          },
+          {
+            "text": "provided that",
+            "tone": "a"
+          },
+          {
+            "text": " they maintain a full-time study load, "
+          },
+          {
+            "text": "unless",
+            "tone": "b"
+          },
+          {
+            "text": " they have received a prior written exemption from the dean."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pose-a-threat-vs-raise-a-concern",
+      "number": 3,
+      "patternTag": "Essay collocations",
+      "termA": {
+        "text": "pose a threat",
+        "pos": "v phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "raise a concern",
+        "pos": "v phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "Rising sea levels (blank) to coastal infrastructure, demanding urgent engineering solutions.",
+        "question": "Which verb-noun collocation is most natural for an active, physical danger?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "pose a threat",
+            "isCorrect": true,
+            "feedback": "Pose a threat is the standard academic collocation for presenting a physical or structural danger."
+          },
+          {
+            "id": "opt-b",
+            "label": "raise a concern",
+            "isCorrect": false,
+            "feedback": "People raise concerns (express worries), whereas inanimate hazards pose threats."
+          }
+        ]
+      },
+      "explain": "Hazards, trends, or actions pose a threat or risk to something. People, reports, or findings raise a concern or question about an issue.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Unregulated industrial emissions "
+            },
+            {
+              "text": "pose a threat",
+              "tone": "a",
+              "arrow": "present a danger",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to local biodiversity."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The sudden drop in student enrollment did "
+            },
+            {
+              "text": "raise a concern",
+              "tone": "b",
+              "arrow": "cause worry",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " among university administrators."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Natural Academic Collocations",
+        "headers": [
+          "Verb",
+          "Natural Noun Collocations",
+          "Avoid Weak Pairs"
+        ],
+        "rows": [
+          {
+            "word": "pose",
+            "senseA": "a threat, a risk, a challenge",
+            "senseB": "pose a bad thing"
+          },
+          {
+            "word": "raise",
+            "senseA": "a concern, a question, an objection",
+            "senseB": "raise a problem"
+          },
+          {
+            "word": "allocate",
+            "senseA": "funding, resources, budget",
+            "senseB": "give money"
+          },
+          {
+            "word": "bridge",
+            "senseA": "a gap, a divide, a difference",
+            "senseB": "close a space"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Using precise verb-noun pairs like "
+          },
+          {
+            "text": "pose a threat",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "raise a concern",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " elevates your Lexical Resource score."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Does the rise of automated manufacturing "
+            },
+            {
+              "text": "pose a threat",
+              "tone": "a"
+            },
+            {
+              "text": " to local employment?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It does "
+            },
+            {
+              "text": "raise a concern",
+              "tone": "b"
+            },
+            {
+              "text": ", but many economists believe it will also create new technical roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "this-trend-vs-this",
+      "number": 4,
+      "patternTag": "Clear referencing",
+      "termA": {
+        "text": "this trend",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "this",
+        "pos": "pron",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "More young people are choosing vocational training over university. (blank) has led to a shift in the labor market.",
+        "question": "Which option provides the clearest cohesion and avoids ambiguity?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "This trend",
+            "isCorrect": true,
+            "feedback": "Pairing 'this' with a summary noun like 'trend' makes the reference clear and precise."
+          },
+          {
+            "id": "opt-b",
+            "label": "This",
+            "isCorrect": false,
+            "feedback": "Using 'this' alone can be grammatically vague, as the reader must guess what 'this' refers to."
+          }
+        ]
+      },
+      "explain": "Using 'this' by itself as a pronoun often creates reference ambiguity. Pairing 'this' with a summary noun (e.g., this trend, this policy, this approach) clarifies the antecedent and boosts Coherence and Cohesion.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Fewer graduates are entering teaching. "
+            },
+            {
+              "text": "This trend",
+              "tone": "a",
+              "arrow": "clear summary noun",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " could result in severe school staffing shortages."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "The council banned plastic bags. "
+            },
+            {
+              "text": "This policy",
+              "tone": "b",
+              "arrow": "clear summary noun",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " immediately reduced local landfill waste."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Cohesion & Referencing Quality",
+        "rows": [
+          {
+            "source": "The government raised taxes. This caused protests.",
+            "claim": "Vague pronoun reference",
+            "verdict": "TRAP",
+            "tone": "b",
+            "why": "What does 'this' refer to? The tax rise, the timing, or the rate?"
+          },
+          {
+            "source": "The government raised taxes. This policy caused protests.",
+            "claim": "Clear summary noun reference",
+            "verdict": "FINAL",
+            "tone": "a",
+            "why": "Adding 'policy' instantly clarifies the antecedent."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "To score Band 7 or higher in Cohesion, replace vague instances of "
+          },
+          {
+            "text": "this",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " with "
+          },
+          {
+            "text": "this trend",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " or similar summary nouns."
+          }
+        ]
+      },
+      "notice": {
+        "title": "Examiner Feedback Report",
+        "accent": "UK",
+        "parts": [
+          {
+            "text": "Candidates often lose marks for weak referencing. Avoid ending a paragraph with a vague sentence like 'This leads to problems.' Instead, write '"
+          },
+          {
+            "text": "This trend",
+            "tone": "a"
+          },
+          {
+            "text": " leads to financial instability' to secure a higher Coherence score."
+          }
+        ]
+      }
+    },
+    {
+      "id": "result-in-vs-stem-from",
+      "number": 5,
+      "patternTag": "Causal direction",
+      "termA": {
+        "text": "result in",
+        "pos": "phrasal v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "stem from",
+        "pos": "phrasal v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "Increased urban green spaces often (blank) improved community mental health.",
+        "question": "Which phrase correctly shows that green spaces are the cause of improved health?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "result in",
+            "isCorrect": true,
+            "feedback": "Result in means 'cause to happen' (Cause results in Effect)."
+          },
+          {
+            "id": "opt-b",
+            "label": "stem from",
+            "isCorrect": false,
+            "feedback": "Stem from means 'originate from' (Effect stems from Cause), which reverses the logical direction here."
+          }
+        ]
+      },
+      "explain": "Result in moves from cause to effect. Stem from moves from effect back to cause. Reversing these verbs completely flips your logical argument.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Poorly planned infrastructure can "
+            },
+            {
+              "text": "result in",
+              "tone": "a",
+              "arrow": "cause (leads to)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " chronic traffic congestion."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Many health issues "
+            },
+            {
+              "text": "stem from",
+              "tone": "b",
+              "arrow": "effect (originates from)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a sedentary lifestyle."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Cause",
+            "sub": "e.g., Heavy rainfall",
+            "tone": "a"
+          },
+          {
+            "label": "2. results in",
+            "sub": "leads directly to",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Effect",
+            "sub": "e.g., Localised flooding",
+            "tone": "b"
+          },
+          {
+            "label": "4. stems from",
+            "sub": "reverses direction",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Ensure your causal direction is correct: "
+          },
+          {
+            "text": "A results in B",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " means A is the cause; "
+          },
+          {
+            "text": "B stems from A",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means A is the cause."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Does poor air quality "
+            },
+            {
+              "text": "result in",
+              "tone": "a"
+            },
+            {
+              "text": " higher hospital admission rates?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Yes, and those respiratory issues often "
+            },
+            {
+              "text": "stem from",
+              "tone": "b"
+            },
+            {
+              "text": " heavy industrial emissions nearby."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a Task 2 paragraph",
+    "from": "IELTS Task 2 · Model Essay Paragraph",
+    "date": "Writing Section · 2 min read",
+    "subject": "Remote Work & Regional Town Economies",
+    "paragraphs": [
+      [
+        {
+          "text": "Many governments now encourage remote work to revitalise rural areas. "
+        },
+        {
+          "text": "While",
+          "entryId": "while"
+        },
+        {
+          "text": " some critics argue that decentralisation weakens city economies, others point out that regional towns "
+        },
+        {
+          "text": "benefit from",
+          "entryId": "benefit-from"
+        },
+        {
+          "text": " the influx of new residents. "
+        },
+        {
+          "text": "This approach",
+          "entryId": "this-approach"
+        },
+        {
+          "text": " not only boosts local businesses but also improves the "
+        },
+        {
+          "text": "working conditions",
+          "entryId": "working-conditions"
+        },
+        {
+          "text": " of employees who no longer endure long commutes."
+        }
+      ],
+      [
+        {
+          "text": "On the other hand",
+          "entryId": "on-the-other-hand"
+        },
+        {
+          "text": ", rural infrastructure must be upgraded to support this shift. "
+        },
+        {
+          "text": "Although",
+          "entryId": "although"
+        },
+        {
+          "text": " high-speed internet is widely available in cities, many remote areas still lack reliable connections. Unless local councils "
+        },
+        {
+          "text": "address an issue",
+          "entryId": "address-an-issue"
+        },
+        {
+          "text": " of digital access, the environmental benefits of reduced urban "
+        },
+        {
+          "text": "traffic congestion",
+          "entryId": "traffic-congestion"
+        },
+        {
+          "text": " will be offset by regional inefficiencies."
+        }
+      ]
+    ],
+    "entries": {
+      "while": {
+        "id": "while",
+        "term": "while",
+        "pos": "conj",
+        "meaning": "introduces a contrasting or simultaneous clause",
+        "commonUse": "Used at the start of a sentence to balance two opposing points.",
+        "watchFor": "Ensure the contrast is clear, as 'while' can also mean 'at the same time'.",
+        "spokenText": "While some students prefer studying alone, others learn better in groups."
+      },
+      "benefit-from": {
+        "id": "benefit-from",
+        "term": "benefit from",
+        "pos": "v phrase",
+        "meaning": "receive an advantage or profit from something",
+        "commonUse": "Followed by a noun or gerund to show who receives the advantage.",
+        "watchFor": "Do not confuse with 'benefit' as a transitive verb (e.g., 'This policy benefits the community').",
+        "spokenText": "Local businesses will benefit from the new tourism campaign."
+      },
+      "this-approach": {
+        "id": "this-approach",
+        "term": "this approach",
+        "pos": "n phrase",
+        "meaning": "refers to the previously stated method or strategy",
+        "commonUse": "Acts as a cohesive summary noun to avoid vague referencing.",
+        "watchFor": "Ensure the specific method has been clearly defined in the preceding sentence.",
+        "spokenText": "This approach ensures that all team members remain informed."
+      },
+      "working-conditions": {
+        "id": "working-conditions",
+        "term": "working conditions",
+        "pos": "n pl",
+        "meaning": "the environment and circumstances of a job",
+        "commonUse": "Refers to safety, hours, physical environment, and treatment at work.",
+        "watchFor": "Always plural when referring to the general state of the workplace.",
+        "spokenText": "The union negotiated for safer working conditions and better pay."
+      },
+      "on-the-other-hand": {
+        "id": "on-the-other-hand",
+        "term": "on the other hand",
+        "pos": "adv phrase",
+        "meaning": "introduces a contrasting point or perspective",
+        "commonUse": "Used to transition to a different side of an argument.",
+        "watchFor": "Do not use without having first established the first side of the argument.",
+        "spokenText": "Laptops are highly portable; on the other hand, desktop computers are usually more powerful."
+      },
+      "although": {
+        "id": "although",
+        "term": "although",
+        "pos": "conj",
+        "meaning": "introduces a concession or contrasting clause",
+        "commonUse": "Used to make the main clause seem surprising or qualified.",
+        "watchFor": "Avoid using 'although' and 'but' in the same sentence to connect the same clauses.",
+        "spokenText": "Although the exam was difficult, most students passed."
+      },
+      "address-an-issue": {
+        "id": "address-an-issue",
+        "term": "address an issue",
+        "pos": "v phrase",
+        "meaning": "deal with or respond to a specific problem",
+        "commonUse": "A formal alternative to 'deal with' or 'look into'.",
+        "watchFor": "Addressing an issue means taking steps toward it, not necessarily solving it completely.",
+        "spokenText": "The government must address the issue of rising housing costs."
+      },
+      "traffic-congestion": {
+        "id": "traffic-congestion",
+        "term": "traffic congestion",
+        "pos": "n phrase",
+        "meaning": "slower or blocked vehicle movement on roads",
+        "commonUse": "Uncountable noun phrase used in essays about urban planning.",
+        "watchFor": "Avoid saying 'traffic congestions' as it is uncountable.",
+        "spokenText": "New cycle lanes have successfully reduced traffic congestion in the city centre."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The company invested heavily in renewable energy; ",
+        "options": [
+          "conversely",
+          "nevertheless"
+        ],
+        "correct": "nevertheless",
+        "after": " they struggled to meet their quarterly profit targets.",
+        "why": "Nevertheless is correct because it shows concession: they struggled despite the heavy investment."
+      },
+      {
+        "id": "s2",
+        "before": "The local council will approve the construction of the new community centre ",
+        "options": [
+          "unless",
+          "provided that"
+        ],
+        "correct": "provided that",
+        "after": " the environmental impact assessment is completed by next month.",
+        "why": "Provided that introduces the positive condition required for the approval to happen."
+      },
+      {
+        "id": "s3",
+        "before": "Introducing a sugar tax could ",
+        "options": [
+          "raise a concern",
+          "result in"
+        ],
+        "correct": "result in",
+        "after": " a significant reduction in childhood obesity rates.",
+        "why": "Result in correctly indicates the causal direction from the policy to the positive effect."
+      },
+      {
+        "id": "s4",
+        "before": "The university decided to shorten the academic semester. ",
+        "options": [
+          "This",
+          "This decision"
+        ],
+        "correct": "This decision",
+        "after": " caused widespread protests among the student body.",
+        "why": "This decision uses a summary noun to avoid reference ambiguity, which is preferred in IELTS writing."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the relationship between the funding and the project's success?",
+        "options": [
+          "The project succeeded because they received extra funding.",
+          "The project succeeded despite receiving no extra funding."
+        ],
+        "correct": "The project succeeded despite receiving no extra funding.",
+        "transcript": [
+          {
+            "text": "We requested additional resources; "
+          },
+          {
+            "text": "nevertheless",
+            "tone": "a"
+          },
+          {
+            "text": ", we managed to complete the project on time with our original budget."
+          }
+        ],
+        "why": "Nevertheless indicates that they completed the project despite not getting the extra resources."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Under what condition will the field trip be cancelled?",
+        "options": [
+          "If it rains heavily on Friday.",
+          "If the permission slips are not returned."
+        ],
+        "correct": "If the permission slips are not returned.",
+        "transcript": [
+          {
+            "text": "The field trip will go ahead as planned "
+          },
+          {
+            "text": "unless",
+            "tone": "b"
+          },
+          {
+            "text": " parents fail to return the signed permission slips by Wednesday."
+          }
+        ],
+        "why": "Unless introduces the negative exception (failure to return slips) that would cancel the trip."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The introduction of automated checkouts did ",
+      "options": [
+        "pose a threat",
+        "raise a concern"
+      ],
+      "correct": "raise a concern",
+      "promptAfter": " among retail workers regarding job security.",
+      "contrastNote": "People and events raise concerns (express worry), whereas physical hazards or direct dangers pose threats."
+    }
+  },
+  "recap": [
+    {
+      "lead": "conversely vs nevertheless",
+      "summary": "Conversely introduces a direct opposite situation; nevertheless concedes a point but asserts a main truth despite an obstacle."
+    },
+    {
+      "lead": "provided that vs unless",
+      "summary": "Provided that sets a positive condition for an outcome; unless introduces a negative exception that invalidates it."
+    },
+    {
+      "lead": "pose a threat vs raise a concern",
+      "summary": "Hazards pose a threat to targets; individuals or findings raise a concern about an issue."
+    },
+    {
+      "lead": "this trend vs this",
+      "summary": "Pairing 'this' with a summary noun (this trend, this policy) removes ambiguity and improves Cohesion scores."
+    },
+    {
+      "lead": "result in vs stem from",
+      "summary": "Result in moves from cause to effect; stem from moves from effect back to cause."
+    }
+  ]
+}

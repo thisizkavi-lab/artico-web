@@ -383,16 +383,24 @@ function ProcessSvg({ spec }) {
           </g>
         )
       })}
-      {cyclic && coords.length > 1 && (
-        <path
-          d={`M ${coords[coords.length - 1].x + boxW / 2} ${coords[coords.length - 1].y + boxH} L ${coords[coords.length - 1].x + boxW / 2} ${H - 14} L ${coords[0].x + boxW / 2} ${H - 14} L ${coords[0].x + boxW / 2} ${coords[0].y + boxH + 5}`}
-          fill="none"
-          stroke="#246b4b"
-          strokeWidth="1.7"
-          strokeDasharray="5 3"
-          markerEnd="url(#ie2-arr-green)"
-        />
-      )}
+      {cyclic && coords.length > 1 && (() => {
+        const first = coords[0]
+        const last = coords[coords.length - 1]
+        const directUp = rows === 2 && last.c === first.c
+        const d = directUp
+          ? `M ${last.x + boxW / 2} ${last.y - 2} L ${first.x + boxW / 2} ${first.y + boxH + 5}`
+          : `M ${last.x + boxW / 2} ${last.y + boxH} L ${last.x + boxW / 2} ${H - 12} L 12 ${H - 12} L 12 ${first.y + boxH / 2} L ${first.x - 5} ${first.y + boxH / 2}`
+        return (
+          <path
+            d={d}
+            fill="none"
+            stroke="#246b4b"
+            strokeWidth="1.7"
+            strokeDasharray="5 3"
+            markerEnd="url(#ie2-arr-green)"
+          />
+        )
+      })()}
     </svg>
   )
 }

@@ -1,0 +1,349 @@
+{
+  "cards": [
+    {
+      "id": "urbanisation-vs-sprawl",
+      "patternTag": "城市增长",
+      "question": "哪个术语最适合描述这种低密度、依赖汽车的扩张？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "郊区扩张 (Suburban sprawl)",
+          "feedback": "Suburban sprawl（郊区扩张）特指城市向外、低密度的蔓延。"
+        },
+        {
+          "id": "opt-b",
+          "label": "城市化 (Urbanisation)",
+          "feedback": "Urbanisation（城市化）是指人口从农村向城市转移的总体过程。"
+        }
+      ],
+      "explain": "Urbanisation（城市化）将人口集中在密集的市中心，而 suburban sprawl（郊区扩张）则将人口向外扩散到低密度、依赖汽车的住宅区。",
+      "heroGlosses": [
+        "快速的城市化已将超过80%的人口集中在主要的大都市中心。",
+        "无节制的郊区扩张迫使居民每天从外围边缘进行长距离的汽车通勤。"
+      ],
+      "heroArrows": [
+        [
+          "城市增长"
+        ],
+        [
+          "依赖汽车的扩张"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "城市增长类型学",
+        "headers": [
+          "指标",
+          "城市化 (Urbanisation)",
+          "郊区扩张 (Suburban Sprawl)"
+        ],
+        "rows": [
+          {
+            "senseA": "高密度，垂直增长",
+            "senseB": "低密度，水平蔓延"
+          },
+          {
+            "senseA": "公共交通，步行",
+            "senseB": "依赖汽车，依赖高速公路"
+          }
+        ]
+      },
+      "note": "在雅思写作中，可将 urbanisation（城市化）的效率与 suburban sprawl（郊区扩张）的环境成本进行对比。",
+      "dialogueGlosses": [
+        "快速的城市化进程每月都吸引数千人涌入我们的市中心。",
+        "确实，但这也引发了大规模的郊区扩张，迫使人们不得不从外围边缘进行长距离的汽车通勤。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "ageing-population-vs-birth-rate",
+      "patternTag": "人口统计",
+      "question": "这里提到的中位数年龄上升的主要驱动因素是什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "出生率下降 (A falling birth rate)",
+          "feedback": "新生儿减少直接降低了年轻人的比例，从而推高了中位数年龄。"
+        },
+        {
+          "id": "opt-b",
+          "label": "净迁移量增加 (An increase in net migration)",
+          "feedback": "人口迁移通常会带来劳动年龄人口，这会降低中位数年龄。"
+        }
+      ],
+      "explain": "当预期寿命延长与 birth rate（出生率）下降相结合时，就会出现 ageing population（人口老龄化），从而减少劳动年龄公民的比例。",
+      "heroGlosses": [
+        "该国正通过扩大医疗服务和提高退休年龄来适应人口老龄化。",
+        "出生率下降导致农村地区的多所小学关闭。"
+      ],
+      "heroArrows": [
+        [
+          "中位数年龄上升"
+        ],
+        [
+          "新生儿减少"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "人口结构转变 (2010 vs 2030)",
+        "takeaway": "出生率下降直接加速了人口老龄化的增长。",
+        "bars": [
+          {
+            "note": "每千人"
+          },
+          {
+            "note": "下降趋势"
+          },
+          {
+            "note": "老龄化基线"
+          },
+          {
+            "note": "显著增加"
+          }
+        ]
+      },
+      "note": "在讨论人口统计时，将 birth rate（出生率）直接与 ageing population（人口老龄化）的抚养比联系起来。",
+      "dialogueGlosses": [],
+      "noticeGloss": "随着 birth rate（出生率）下降和预期寿命延长，该国面临着 ageing population（人口老龄化），这将在2040年前给抚养比带来巨大压力。"
+    },
+    {
+      "id": "infrastructure-vs-amenities",
+      "patternTag": "城市系统",
+      "question": "根据这一描述，该开发项目缺少什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "生活便利设施 (Amenities)",
+          "feedback": "公园、咖啡馆和社区中心是提高生活质量的空间，被归类为 amenities（便利设施）。"
+        },
+        {
+          "id": "opt-b",
+          "label": "基础设施 (Infrastructure)",
+          "feedback": "道路和电网（基础设施）已被描述为非常优秀。"
+        }
+      ],
+      "explain": "Infrastructure（基础设施）代表城市的关键物理支柱（道路、水、电），而 amenities（便利设施）则是提升日常质量的生活服务和空间（公园、图书馆、游泳池）。",
+      "heroGlosses": [
+        "在新的住宅区开放之前，需要对交通基础设施进行大量投资。",
+        "该郊区提供了极佳的便利设施，包括公共公园、现代化的图书馆和当地的体育设施。"
+      ],
+      "heroArrows": [
+        [
+          "道路与电力"
+        ],
+        [
+          "公园与图书馆"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "城市系统分类",
+        "headers": [
+          "类别",
+          "主要目的",
+          "示例"
+        ],
+        "rows": [
+          {
+            "senseA": "必不可少的物理支柱",
+            "senseB": "污水处理、电网、铁路"
+          },
+          {
+            "senseA": "生活质量与休闲",
+            "senseB": "公共公园、图书馆、运动场"
+          }
+        ]
+      },
+      "note": "请勿混淆这两者：infrastructure（基础设施）具有功能性和结构性，而 amenities（便利设施）则使社区更具宜居性。",
+      "dialogueGlosses": [
+        "市政厅花费了数百万美元升级水处理厂和铁路线。",
+        "那是必不可少的基础设施，但居民们仍在争取公园和图书馆等当地的便利设施。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "affordable-housing-vs-cost-of-living",
+      "patternTag": "城市政策",
+      "question": "哪个术语描述了包括食品杂货、能源和交通在内的更广泛的财务压力？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "生活成本 (Cost of living)",
+          "feedback": "生活成本包括所有日常开支，包括食物、公用事业和交通。"
+        },
+        {
+          "id": "opt-b",
+          "label": "经济适用房 (Affordable housing)",
+          "feedback": "经济适用房特指价格合理的住宅物业。"
+        }
+      ],
+      "explain": "Affordable housing（经济适用房）是针对相对于收入的住房成本的特定政策目标，而 cost of living（生活成本）则涵盖所有基本的日常开支。",
+      "heroGlosses": [
+        "市议会正在资助经济适用房，以防止关键岗位员工因高房价而被排挤出该地区。",
+        "飙升的生活成本已迫使许多家庭削减非必要开支。"
+      ],
+      "heroArrows": [
+        [
+          "价格合理的房屋"
+        ],
+        [
+          "日常开支"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "城市生活成本分析",
+        "rows": [
+          {
+            "why": "租金与工资之间的差距表明缺乏价格合理的房屋。"
+          },
+          {
+            "why": "这些日常开支代表了更广泛的生活成本，而不仅仅是住房。"
+          }
+        ]
+      },
+      "note": "在讨论城市规划解决方案时使用 affordable housing（经济适用房），在描述家庭面临的宏观经济压力时使用 cost of living（生活成本）。",
+      "dialogueGlosses": [],
+      "noticeGloss": "为了抵消飙升的 cost of living（生活成本），市议会正在扩大其 affordable housing（经济适用房）计划，以确保护士和教师能够住在工作地点附近。"
+    },
+    {
+      "id": "sustainable-tourism-vs-overtourism",
+      "patternTag": "旅游压力",
+      "question": "这种压倒性的人口涌入描述了什么现象？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "过度旅游 (Overtourism)",
+          "feedback": "过度旅游发生在游客过多、超出目的地承载能力并破坏当地生活的情况下。"
+        },
+        {
+          "id": "opt-b",
+          "label": "可持续旅游 (Sustainable tourism)",
+          "feedback": "可持续旅游的目标是通过管理游客来保护当地环境和社区。"
+        }
+      ],
+      "explain": "Overtourism（过度旅游）代表游客数量过多带来的负面影响，而 sustainable tourism（可持续旅游）则是通过管理旅游业来保护当地文化和生态系统的实践。",
+      "heroGlosses": [
+        "该岛通过限制每日游客人数和禁止塑料垃圾来推广可持续旅游。",
+        "欧洲热门城市正遭受过度旅游的困扰，这推高了当地租金并排挤了居民。"
+      ],
+      "heroArrows": [
+        [
+          "平衡的游客增长"
+        ],
+        [
+          "破坏性的游客压力"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 无监管增长",
+            "sub": "游客数量迅速上升"
+          },
+          {
+            "label": "2. 过度旅游 (Overtourism)",
+            "sub": "当地基础设施不堪重负"
+          },
+          {
+            "label": "3. 政策干预",
+            "sub": "引入人数限制和入场费"
+          },
+          {
+            "label": "4. 可持续旅游 (Sustainable Tourism)",
+            "sub": "平衡的游客与居民比例"
+          }
+        ]
+      },
+      "note": "在雅思写作中，将 sustainable tourism（可持续旅游）作为应对现代 overtourism（过度旅游）危机的政策解决方案。",
+      "dialogueGlosses": [
+        "威尼斯正在引入每日入场费，以应对庞大的单日游客量。",
+        "是的，他们正试图从破坏性的过度旅游过渡到可持续旅游的模式。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在城市规划简报中",
+    "subject": "关于中型铁路城镇的城市规划简报",
+    "paragraphGlosses": [
+      "最新的区域规划简报强调了当地人口结构的变化。随着年轻专业人士流向大都市中心，中型铁路城镇正经历快速的人口老龄化。这一趋势因出生率下降而加剧，导致当地学校招生不足，而老年人服务则面临前所未有的需求。",
+      "为了应对这一问题，公共政策必须专注于提高交通枢纽附近的人口密度。鼓励周边农村地区的人口迁入可以使这些城镇中心恢复活力。然而，规划者必须确保新开发项目能够促进社会凝聚力，而不是制造孤立的排他性社区。",
+      "最后，提高整个交通网络的物理无障碍性至关重要。确保老年居民能够轻松在火车站和公共广场中穿行，将使他们继续成为社区生活的积极参与者。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "人口的统计特征",
+        "watchFor": "这不仅指总人口数，还指年龄、收入和背景的具体构成。"
+      },
+      "e2": {
+        "meaning": "人口中老年人比例或平均年龄的增加",
+        "watchFor": "请勿将其与简单的人口增长混淆；总人口实际上可能正在萎缩。"
+      },
+      "e3": {
+        "meaning": "在特定时期内相对于总人口的出生人数",
+        "watchFor": "生育率（fertility rate）衡量的是每位女性的生育数，而出生率（birth rate）是按每千人计算的。"
+      },
+      "e4": {
+        "meaning": "政府当局采取的决策和行动方针",
+        "watchFor": "它指的是整体战略和实施，而不仅仅是单一的一项立法。"
+      },
+      "e5": {
+        "meaning": "单位面积内居住的人口数",
+        "watchFor": "请勿将密度与总人口混淆；一个小城镇的中心区域也可以有很高的密度。"
+      },
+      "e6": {
+        "meaning": "人们暂时或永久迁移到别处居住的运动",
+        "watchFor": "人口迁移可以是国内的（国家内部），也可以是国际的。"
+      },
+      "e7": {
+        "meaning": "社会内部的信任、团结和联系程度",
+        "watchFor": "这并不意味着每个人都持有相同的观点，而是指他们能够和平合作。"
+      },
+      "e8": {
+        "meaning": "环境、服务或信息可被具有不同需求的人群使用的程度",
+        "watchFor": "它同样适用于数字信息 and 通信，而不仅仅是物理坡道和电梯。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Urbanisation（城市化）是指人口向城市核心区域集中，而 sprawl（扩张）则是指向外扩张。",
+      "公园和图书馆是提高生活质量的空间（便利设施），而不是道路或管道等核心物理公用设施（基础设施）。",
+      "受资助的公寓大楼直接解决了 affordable housing（经济适用房）问题，这是一个特定的政策目标。",
+      "游客过多带来的严重负面影响被称为 overtourism（过度旅游）。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言人对新住宅区的主要担忧是什么？",
+        "options": [
+          "缺乏基本基础设施",
+          "缺少社区便利设施"
+        ],
+        "transcriptGloss": "道路和水管都已就位，但真的无处可去。我们需要像当地公园或社区中心这样的便利设施。",
+        "why": "发言人确认基础设施（道路、水）已准备就位，但对缺乏社区空间（便利设施）表示遗憾。"
+      },
+      {
+        "id": "l2",
+        "question": "当地议会目前正在为哪种趋势做准备？",
+        "options": [
+          "出生率上升",
+          "人口老龄化"
+        ],
+        "transcriptGloss": "随着我们居民的中位数年龄逐年攀升，我们必须调整服务以支持人口老龄化。",
+        "why": "发言人提到了中位数年龄上升，这直接表明了人口老龄化。"
+      }
+    ],
+    "confusableNote": "Public policy（公共政策）是指当局的整体行动方针或决策，而 social welfare（社会福利）则专门针对个人的福祉和支持系统。"
+  },
+  "recap": [
+    "Urbanisation（城市化）将人口集中在密集的市中心，而 suburban sprawl（郊区扩张）则将人口扩散到低密度、依赖汽车的郊区外围。",
+    "Ageing population（人口老龄化）的特征是中位数年龄上升，这主要由 birth rate（出生率）下降和预期寿命延长所驱动。",
+    "Infrastructure（基础设施）是城市必不可少的物理支柱，而 amenities（便利设施）则是改善日常质量的生活服务。",
+    "Affordable housing（经济适用房）针对价格合理的住宅物业，而 cost of living（生活成本）则涵盖整体日常开支。",
+    "Sustainable tourism（可持续旅游）负责任地管理游客影响，而 overtourism（过度旅游）则发生在过多的游客使当地资源不堪重负时。"
+  ]
+}

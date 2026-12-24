@@ -1,0 +1,360 @@
+{
+  "cards": [
+    {
+      "id": "oh-zero-vs-double-triple",
+      "patternTag": "Code dictation",
+      "question": "올바른 참조 번호는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "7704",
+          "feedback": "'Double seven'은 77을 의미하고, 'oh'는 0을 의미하므로 7704가 됩니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "2704",
+          "feedback": "'Double'은 숫자가 반복된다는 뜻이며, 곱하거나 2로 대체하는 것이 아닙니다."
+        }
+      ],
+      "explain": "구어로 코드를 말할 때 전화번호, 우편번호, ID 등에서 숫자 0은 'oh'로 표현하고, 반복되는 숫자는 'double'이나 'triple'을 사용하여 나타냅니다.",
+      "heroGlosses": [
+        "코드는 double five oh eight (5508)입니다.",
+        "제 참조 번호는 triple zero nine (0009)입니다."
+      ],
+      "heroArrows": [
+        [
+          "550"
+        ],
+        [
+          "000"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "숫자 구어 표현 규칙",
+        "headers": [
+          "구어 표현",
+          "의미",
+          "코드 예시"
+        ],
+        "rows": [
+          {
+            "senseA": "전화번호, 우편번호, ID의 숫자 0",
+            "senseB": "07704는 0-7-7-0-4가 됩니다."
+          },
+          {
+            "senseA": "반복되는 문자나 숫자",
+            "senseB": "double seven은 7-7이 됩니다."
+          }
+        ]
+      },
+      "note": "'oh'가 0을 나타내고 'double'이 반복되는 숫자를 나타내는 것에 주의해서 들으세요.",
+      "dialogueGlosses": [
+        "우편번호를 확인해 주시겠어요?",
+        "double B nine, oh eight Z (BB9 08Z)입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "live-vs-leave",
+      "patternTag": "Vowel contrast",
+      "question": "문장에서 들리는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "live",
+          "feedback": "단모음 /ɪ/ 소리는 동사 'live'를 나타냅니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "leave",
+          "feedback": "'Leave'는 장모음 /iː/ 소리가 나는데, 여기서는 들리지 않습니다."
+        }
+      ],
+      "explain": "단모음 /ɪ/와 장모음 /iː/ 소리는 'live'/'leave', 'ship'/'sheep', 'sheet'/'seat' 같은 쌍을 혼동할 경우 빈칸 채우기 문제에서 철자 오류로 이어질 수 있습니다.",
+      "heroGlosses": [
+        "많은 학생들이 1학년 동안 캠퍼스에서 생활합니다 (live).",
+        "열쇠는 안내 데스크에 남겨두고 가세요 (leave)."
+      ],
+      "heroArrows": [
+        [
+          "거주하다"
+        ],
+        [
+          "떠나다, 남겨두다"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "단모음 및 장모음 쌍",
+        "headers": [
+          "단모음 /ɪ/",
+          "장모음 /iː/",
+          "IELTS 맥락"
+        ],
+        "rows": [
+          {
+            "senseA": "live /lɪv/ (거주하다)",
+            "senseB": "leave /liːv/ (떠나다)"
+          },
+          {
+            "senseA": "ship /ʃɪp/ (배)",
+            "senseB": "sheep /ʃiːp/ (양)"
+          },
+          {
+            "senseA": "sheet /ʃɪt/ (종이/침구)",
+            "senseB": "seat /siːt/ (의자)"
+          }
+        ]
+      },
+      "note": "철자 오류를 피하기 위해 'live' 같은 단모음과 'leave' 같은 장모음을 구별하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "학생들은 정오까지 방을 비워야 합니다 (leave). B동에 거주하는 (live) 학생들에게는 하루의 시간이 더 주어집니다."
+    },
+    {
+      "id": "fare-vs-fair",
+      "patternTag": "Homophone trap",
+      "question": "이 맥락에 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "fare",
+          "feedback": "'Fare'는 대중교통 이용 요금을 뜻합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "fair",
+          "feedback": "'Fair'는 박람회, 축제 또는 공평함을 뜻합니다."
+        }
+      ],
+      "explain": "발음이 동일한 단어들은 버스 요금('bus fare')과 채용 박람회('careers fair')처럼 문법적 기능과 맥락을 통해 구별해야 합니다.",
+      "heroGlosses": [
+        "버스 요금(fare)이 3파운드로 인상되었습니다.",
+        "우리는 다음 달에 채용 박람회(fair)를 개최할 예정입니다."
+      ],
+      "heroArrows": [
+        [
+          "표 가격"
+        ],
+        [
+          "박람회"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "자주 쓰이는 동음이의어",
+        "headers": [
+          "발음",
+          "철자 A",
+          "철자 B"
+        ],
+        "rows": [
+          {
+            "senseA": "fare (교통 요금)",
+            "senseB": "fair (공평한 / 박람회)"
+          },
+          {
+            "senseA": "allowed (허용된)",
+            "senseB": "aloud (소리 내어)"
+          },
+          {
+            "senseA": "stationary (움직이지 않는)",
+            "senseB": "stationery (문구류)"
+          }
+        ]
+      },
+      "note": "교통 요금에는 'fare'를 쓰고 행사에는 'fair'를 써야 하는지는 맥락에 따라 결정됩니다.",
+      "dialogueGlosses": [
+        "지역 공예 박람회(fair) 입장은 무료인가요?",
+        "네, 하지만 거기까지 가는 기차 요금(fare)이 꽤 비쌉니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "principal-vs-principle",
+      "patternTag": "Academic homophone",
+      "question": "이 맥락에 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "principal",
+          "feedback": "형용사로서 'Principal'은 주요한 또는 주된이라는 뜻입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "principle",
+          "feedback": "'Principle'은 기본 원칙이나 법칙을 뜻하는 명사입니다."
+        }
+      ],
+      "explain": "학술적 맥락에서는 'principal'(주요한, 또는 교장/학장)과 'principle'(기본 원칙이나 법칙)이 자주 등장합니다.",
+      "heroGlosses": [
+        "그 연구의 주요(principal) 목적은 이론을 검증하는 것이었습니다.",
+        "그 실험은 에너지 보존 법칙(principle)에 따라 작동합니다."
+      ],
+      "heroArrows": [
+        [
+          "주요 원인"
+        ],
+        [
+          "기본 법칙"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "학술용어 동음이의어",
+        "headers": [
+          "발음",
+          "철자 A (구체적/주요한)",
+          "철자 B (추상적 원칙)"
+        ],
+        "rows": [
+          {
+            "senseA": "principal (주요한 / 교장)",
+            "senseB": "principle (핵심 원칙 / 신념)"
+          },
+          {
+            "senseA": "site (위치) / sight (시력)",
+            "senseB": "cite (출처를 인용하다)"
+          },
+          {
+            "senseA": "course (교육 과정)",
+            "senseB": "coarse (거친 질감)"
+          }
+        ]
+      },
+      "note": "주요한 사물이나 사람에게는 'principal'을 사용하고, 기본 원칙에는 'principle'을 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "수석(principal) 연구원은 모든 사람이 실험실 안전의 기본 원칙(principles)을 이해해야 한다고 강조합니다."
+    },
+    {
+      "id": "can-vs-cant",
+      "patternTag": "Polarity & stress",
+      "question": "신분증 없이 등록할 수 있나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "아니요, 허용되지 않습니다.",
+          "feedback": "화자가 강하게 강조된 'can't'를 사용하여 부정적인 제한을 나타냅니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "네, 허용됩니다.",
+          "feedback": "화자는 약하게 발음되는 'can'이 아니라 'can't'라고 말하고 있습니다."
+        }
+      ],
+      "explain": "원어민의 빠른 대화에서 'can'은 종종 약하게 발음되는 반면(/kən/), 'can't'는 강하게 발음되고 끝의 /t/ 발음이 탈락하여 의미가 완전히 반대로 바뀔 수 있습니다.",
+      "heroGlosses": [
+        "온라인으로 양식을 제출하실 수 있습니다 (can).",
+        "죄송하지만, 신분증 없이는 등록하실 수 없습니다 (can't)."
+      ],
+      "heroArrows": [
+        [
+          "약하게 발음되는 /kən/"
+        ],
+        [
+          "강하게 발음되는 /kɑːnt/"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "리스닝 스크립트 단서",
+        "rows": [
+          {
+            "why": "약하게 발음된 'can'은 수수료를 내면 허용된다는 것을 나타냅니다."
+          },
+          {
+            "why": "강하게 발음된 'can't'는 계산기 사용을 명시적으로 금지합니다."
+          }
+        ]
+      },
+      "note": "빠른 대화에서는 강하게 발음되는 'can't'와 약하게 발음되는 'can'이 매우 비슷하게 들릴 수 있습니다.",
+      "dialogueGlosses": [
+        "오후 8시 이후에도 도서관 컴퓨터를 사용할 수 있나요?",
+        "아니요, 안내 데스크가 닫힌 후에는 이용하실 수 없습니다 (can't)."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "리스닝 스크립트에서",
+    "subject": "지역 문화센터 강좌 등록",
+    "paragraphGlosses": [
+      "직원: 문화센터에 오신 것을 환영합니다. 도예 수업 등록을 위해 인적 사항을 확인해 드리겠습니다. 성(surname)이 어떻게 되시나요?\n전화 문의자: Vance입니다. 이름(given name)은 Sarah이고, 중간 이름 이니셜은 J입니다.",
+      "직원: 감사합니다. 우편번호는 어떻게 되시나요?\n전화 문의자: CB2 double 4 DH입니다.",
+      "직원: 확인했습니다. 이메일 주소도 필요합니다.\n전화 문의자: sarah.vance at netlink dot com입니다.",
+      "직원: 좋습니다. 수업을 위해 디자인 스케치용 문구류(stationery)와 작업 공간을 덮을 비닐 한 장(sheet)을 직접 준비해 오셔야 합니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "성(family name)",
+        "watchFor": "성(surname)과 이름(given name) 입력란을 서로 바꾸지 마세요."
+      },
+      "e2": {
+        "meaning": "개인에게 부여된 이름(personal name)",
+        "watchFor": "입력란의 순서가 사람이 이름을 처음 말하는 순서와 일치하지 않을 수도 있습니다."
+      },
+      "e3": {
+        "meaning": "이름의 첫 글자",
+        "watchFor": "전체 이름이 아닌 글자 하나만 정답으로 요구될 수 있습니다."
+      },
+      "e4": {
+        "meaning": "지역 또는 배송을 위한 우편 식별자",
+        "watchFor": "받아적은 대로 정확한 영숫자 조합을 작성하세요."
+      },
+      "e5": {
+        "meaning": "이메일 주소의 @",
+        "watchFor": "주소의 'at'은 시간표의 'at 5 p.m.'(오후 5시에)과 다릅니다."
+      },
+      "e6": {
+        "meaning": "이메일이나 웹 주소에서 말하는 마침표",
+        "watchFor": "말로 하는 'dot'은 단어가 아니라 문장 부호(.)로 작성해야 합니다."
+      },
+      "e7": {
+        "meaning": "움직이지 않는 상태 vs 필기용품",
+        "watchFor": "두 단어의 발음이 같으므로 맥락을 통해 철자를 결정하세요."
+      },
+      "e8": {
+        "meaning": "종이/침구 한 장 vs 의자",
+        "watchFor": "/ʃ/와 /s/ 발음으로 대상을 구별하며, 모음에만 지나치게 의존하지 마세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Fare'는 교통 요금을 뜻하는 반면, 'fair'는 박람회나 축제를 뜻합니다.",
+      "'Sheet'는 종이 한 장을 뜻하는 반면, 'seat'는 의자를 뜻합니다.",
+      "'Principal'은 교장이나 주요한 인물을 뜻하는 반면, 'principle'은 원칙을 뜻합니다.",
+      "'e'가 들어간 'stationery'는 문구류를 뜻하고, 'a'가 들어간 'stationary'는 움직이지 않는 상태를 뜻합니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "화자의 우편번호는 무엇인가요?",
+        "options": [
+          "M60 2AA",
+          "M60 2A"
+        ],
+        "transcriptGloss": "우편번호는 M sixty, double A입니다.",
+        "why": "화자가 'double A'라고 말했으므로 이는 알파벳 A가 두 개임을 의미합니다."
+      },
+      {
+        "id": "l2",
+        "question": "학생들은 주말에 실험실을 사용할 수 있나요?",
+        "options": [
+          "네, 사용할 수 있습니다.",
+          "아니요, 사용할 수 없습니다."
+        ],
+        "transcriptGloss": "죄송하지만 토요일에는 실험실을 사용하실 수 없습니다 (can't).",
+        "why": "강하게 발음된 'can't'는 부정적인 제한을 나타냅니다."
+      }
+    ],
+    "confusableNote": "'Principle'은 기본 원칙이나 법칙을 뜻하고, 'principal'은 교장이나 주요 요점을 뜻합니다."
+  },
+  "recap": [
+    "구어로 코드를 말할 때 0은 'oh'로 표현하고, 반복되는 문자는 'double'이나 'triple'을 사용합니다.",
+    "빈칸 채우기 문제에서는 단모음 /ɪ/와 장모음 /iː/를 통해 'live'와 'leave' 같은 동사를 구별합니다.",
+    "'fare'와 'fair' 같은 동음이의어는 소리는 같지만 철자와 맥락이 다릅니다.",
+    "'Principal'은 주요 항목이나 교장을 뜻하고, 'principle'은 핵심 원칙을 뜻합니다.",
+    "약하게 발음되는 'can'과 강하게 발음되는 'can't'는 리스닝 정답의 긍정/부정 여부를 완전히 바꿉니다."
+  ]
+}

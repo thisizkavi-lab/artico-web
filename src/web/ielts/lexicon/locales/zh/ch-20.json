@@ -1,0 +1,342 @@
+{
+  "cards": [
+    {
+      "id": "smooth-repair",
+      "patternTag": "平滑纠错",
+      "question": "为什么说话者在这里使用 'what I mean is'？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "为了平滑地纠正口误并阐明自己的观点",
+          "feedback": "这使说话者能够在不影响流利度的情况下进行自我纠错。"
+        },
+        {
+          "id": "opt-b",
+          "label": "为了表明他们完全忘记了主题",
+          "feedback": "说话者是在阐明自己的观点，而不是放弃该主题。"
+        }
+      ],
+      "explain": "当出现口误时，不要卡壳，而是使用 'what I mean is' 或 'more precisely' 来重组你的想法，从而保持口语的连贯性。",
+      "heroGlosses": [
+        "这个项目失败了……我的意思是，它没有达到最初的目标。",
+        "当他忘记确切的词时，他决定卡壳。"
+      ],
+      "heroArrows": [
+        [
+          "阐明观点"
+        ],
+        [
+          "停止说话"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 停顿",
+            "sub": "短暂暂停"
+          },
+          {
+            "label": "2. 纠错",
+            "sub": "使用 'what I mean is'"
+          },
+          {
+            "label": "3. 重组",
+            "sub": "清晰解释"
+          }
+        ]
+      },
+      "note": "使用 what I mean is 可以帮助你避免在口语考试中卡壳。",
+      "dialogueGlosses": [
+        "你认为人们应该更多地依赖公共交通吗？",
+        "是的，或者我的意思是，这是我们拥有的最可持续的选择。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "paraphrasing-gaps",
+      "patternTag": "词汇空缺时的同义转述",
+      "question": "描述忘记的单词对考生的分数有什么影响？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "它展示了高水平的同义转述能力",
+          "feedback": "绕过词汇空缺进行解释展现了强大的词汇资源，并能保持表达的连贯性。"
+        },
+        {
+          "id": "opt-b",
+          "label": "它会降低分数，因为遗漏了确切的单词",
+          "feedback": "雅思评分标准鼓励有效的同义转述，即使遗漏了特定的单词。"
+        }
+      ],
+      "explain": "当你记不起某个特定的名词时，使用 'a kind of' 或 'it's used for' 来描述它。这能保持你的高流利度，避免放弃表达。",
+      "heroGlosses": [
+        "这是一种测量风速的设备。",
+        "她没有放弃，而是描述了该物体的用途。"
+      ],
+      "heroArrows": [
+        [
+          "大致类别"
+        ],
+        [
+          "完全停止"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "同义转述 vs 放弃表达",
+        "rows": [
+          {
+            "why": "平滑地转述不熟悉的术语可以保持流利度，并展示应对能力。"
+          },
+          {
+            "why": "完全放弃会中断表达流，并降低词汇和流利度得分。"
+          }
+        ]
+      },
+      "note": "使用 a kind of 可以防止你在遇到词汇空缺时放弃表达。",
+      "dialogueGlosses": [],
+      "noticeGloss": "当考生忘记像 'anemometer' 这样特定的术语时，说 a kind of wind-measuring tool 可以保持流利度，并确保获得较高的词汇多样性得分。"
+    },
+    {
+      "id": "polite-clarification",
+      "patternTag": "礼貌请求澄清",
+      "question": "为什么在第三部分中，'Could you rephrase that?' 比 'What?' 更可取？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "它保持了正式的语体，并展示了礼貌的沟通技巧",
+          "feedback": "它既礼貌又正式，符合考试的专业语体要求。"
+        },
+        {
+          "id": "opt-b",
+          "label": "它更短，考官更容易理解",
+          "feedback": "它实际上更长，但正是其礼貌的语体使其显得得体。"
+        }
+      ],
+      "explain": "在 Part 3 中，问题可能会非常抽象。礼貌地请求考官重新表述是完全可以接受的，而说 'What?' 则过于非正式。",
+      "heroGlosses": [
+        "抱歉，您能重新表述一下吗？我想确保我理解了。",
+        "说 What? 在这场考试中听起来过于非正式。"
+      ],
+      "heroArrows": [
+        [
+          "礼貌请求"
+        ],
+        [
+          "过于唐突"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "澄清语体对比",
+        "headers": [
+          "表达方式",
+          "语体",
+          "对分数的影响"
+        ],
+        "rows": [
+          {
+            "senseA": "礼貌 / 正式",
+            "senseB": "保持专业语气，展示理解策略"
+          },
+          {
+            "senseA": "非正式 / 唐突",
+            "senseB": "破坏正式语体，听起来可能有些轻慢"
+          }
+        ]
+      },
+      "note": "相比于像 What? 这样唐突的选择，更推荐使用 Could you rephrase that? 以保持你的正式语体。",
+      "dialogueGlosses": [
+        "您如何看待城市化对当地生态系统的影响？",
+        "您能重新表述一下吗？我想确保我的回答是准确的。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "noun-verb-stress",
+      "patternTag": "名词与动词的重音对比",
+      "question": "哪个单词的重音在第一个音节上？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "名词 'REcord'",
+          "feedback": "英语中大多数双音节名词的重音都在第一个音节上。"
+        },
+        {
+          "id": "opt-b",
+          "label": "动词 'reCORD'",
+          "feedback": "大多数双音节动词的重音都在第二个音节上。"
+        }
+      ],
+      "explain": "许多英语单词的重音会根据其语法功能而转移。名词通常在第一个音节重读，而动词通常在第二个音节重读。",
+      "heroGlosses": [
+        "我们需要对数据进行记录（REcord）。",
+        "我们必须记录（reCORD）这些数据。"
+      ],
+      "heroArrows": [
+        [
+          "名词（第一音节）"
+        ],
+        [
+          "动词（第二音节）"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "名词与动词重音转移",
+        "headers": [
+          "词根",
+          "名词重音（第一音节）",
+          "动词重音（第二音节）"
+        ],
+        "rows": [
+          {
+            "senseA": "REcord（例如：keep a REcord）",
+            "senseB": "reCORD（例如：to reCORD data）"
+          },
+          {
+            "senseA": "PREsent（例如：give a PREsent）",
+            "senseB": "preSENT（例如：to preSENT findings）"
+          },
+          {
+            "senseA": "INcrease（例如：a huge INcrease）",
+            "senseB": "inCREASE（例如：to inCREASE output）"
+          }
+        ]
+      },
+      "note": "掌握 REcord（名词）和 reCORD（动词）之间的对比可以提高你的发音得分。",
+      "dialogueGlosses": [
+        "科学家如何追踪全球温度变化？",
+        "他们保持详细的记录（REcord），并且每小时记录（reCORD）一次变化。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "repair-vs-emphasis",
+      "patternTag": "纠错与强调",
+      "question": "在这句话中，'actually' 的功能是什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "温和地纠正事实上的口误",
+          "feedback": "Actually 非常适合用来纠正微小的错误或误解。"
+        },
+        {
+          "id": "opt-b",
+          "label": "强调该日期非常重要",
+          "feedback": "In fact 会被用来增加强调，而 actually 则用于纠错。"
+        }
+      ],
+      "explain": "使用 'actually' 来温和地纠正口误或误解。使用 'in fact' 来添加更强、更具确认性的细节，以进一步阐述你之前的观点。",
+      "heroGlosses": [
+        "我以为这很容易，但实际上它相当具有挑战性。",
+        "考试很难；事实上，这是我参加过最难的一次。"
+      ],
+      "heroArrows": [
+        [
+          "温和纠错"
+        ],
+        [
+          "更强的细节"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Actually 与 In Fact 的对比",
+        "rows": [
+          {
+            "why": "Actually 标志着对先前陈述或假设的温和纠正。"
+          },
+          {
+            "why": "In fact 强化并扩展了先前的观点，而不是纠正错误。"
+          }
+        ]
+      },
+      "note": "使用 actually 来纠正口误，使用 in fact 来添加更强的细节。",
+      "dialogueGlosses": [],
+      "noticeGloss": "不要混用 'actually' 和 'in fact'。当你需要纠正事实上的口误时，使用 actually；当你想要用更强的证据来进一步阐述观点时，使用 in fact。"
+    }
+  ],
+  "scene": {
+    "label": "在口语第三部分（Part 3）的发言中",
+    "subject": "电网电池储能",
+    "paragraphGlosses": [
+      "嗯，电网电池储能对可再生能源至关重要。以风能为例，它的波动性很大。简单来说，我们需要一个系统来储存多余的电能。它是一种……大型备用系统，可以将电能储存起来，直到用电高峰期。更准确地说，它能在发电量骤降时稳定整个城市电网。",
+      "然而，建设这些设施需要合理的投资。我曾读过一些关于这方面的专家建议。尽管初始资本成本很高，但其经济效益是显而易见的。如果我们未能投资，我们可能会生活……抱歉，我的意思是……我们可能会让我们的城市容易遭受停电的影响。",
+      "当我们观察实际的机器时，有一个部件……我想不起确切的词了，但它是用来……将直流电转换为交流电的。我的意思是逆变器。没有它，储存的能量对家用电器来说就毫无用处。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "在无法获得确切单词时定义大致类别",
+        "watchFor": "类别应当准确；不要为了寻找生僻词而停滞不前。"
+      },
+      "e2": {
+        "meaning": "将宽泛的表达缩小到确切的含义",
+        "watchFor": "在纠正能改善定位或含义时使用；而不是为了炫耀技巧。"
+      },
+      "e3": {
+        "meaning": "建议",
+        "watchFor": "Advice 以清辅音 /s/ 结尾，advise 以浊辅音 /z/ 结尾；advice 是不可数名词，不能说 'an advice'。"
+      },
+      "e4": {
+        "meaning": "与经济相关的",
+        "watchFor": "Economic 描述经济；economical 意为不浪费（节约的）；两者不可互换。"
+      },
+      "e5": {
+        "meaning": "直接纠正刚刚说过的话",
+        "watchFor": "纠正一次关键的事实错误即可；道歉不是强制性的，也无需重复。"
+      },
+      "e6": {
+        "meaning": "承认暂时存在词汇检索困难并继续表达",
+        "watchFor": "迅速用含义继续表达；不要指望考官为你提供词汇。"
+      },
+      "e7": {
+        "meaning": "用另一种方式解释想要表达的想法",
+        "watchFor": "清晰地解释想法，而不是在没有澄清的情况下重复完全相同的短语。"
+      },
+      "e8": {
+        "meaning": "通过用途描述物品",
+        "watchFor": "Used for + 名词/-ing 描述用途；it is used to + 动词也表示用途，这与 I used to + 动词原形（过去习惯）不同。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Advice 是不可数名词，而 advise 是动词。",
+      "Economic 与经济有关，而 economical 意为省钱或节约。",
+      "在英式英语中，practise 是动词，practice 是名词。",
+      "动词 reCORD 的重音在第二个音节上，这与名词 REcord 不同。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "当考生说 'what I mean is' 时，他们是在做什么？",
+        "options": [
+          "平滑地纠正口误",
+          "承认他们不知道这个主题"
+        ],
+        "transcriptGloss": "采用率很慢，或者我的意思是，它花了比预期更长的时间才产生牵引力。",
+        "why": "短语 'what I mean is' 允许说话者在不尴尬停顿的情况下重新表述和澄清。"
+      },
+      {
+        "id": "l2",
+        "question": "名词 'present' 的哪个音节是重读的？",
+        "options": [
+          "第一个音节",
+          "第二个音节"
+        ],
+        "transcriptGloss": "面试结束后，考官送了我一本书作为礼物（PREsent）。",
+        "why": "像 'present' 这样的名词重音在第一个音节上，而动词的重音在第二个音节上。"
+      }
+    ],
+    "confusableNote": "Historical 意为与历史相关的，而 historic 意为在历史上有重大意义的。"
+  },
+  "recap": [
+    "使用纠错短语来平滑地纠正口误，而不是完全停下来。",
+    "围绕词汇空缺进行同义转述，以保持你的词汇多样性得分。",
+    "礼貌地请求澄清，以在第三部分中保持正式的语体。",
+    "记住，名词的重音转移到第一个音节，而动词的重音在第二个音节。",
+    "使用 actually 来纠正口误，使用 in fact 来通过更强的细节强化观点。"
+  ]
+}

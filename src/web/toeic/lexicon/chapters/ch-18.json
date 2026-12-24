@@ -1,0 +1,974 @@
+{
+  "id": "18",
+  "domainId": "05",
+  "title": "Budgets, Banking & Taxes",
+  "subtitle": "Revenue vs profit, forecasts, balances, loans, and tax exemptions.",
+  "cards": [
+    {
+      "id": "surplus-deficit",
+      "number": 1,
+      "patternTag": "Financial balance",
+      "termA": {
+        "text": "surplus",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "deficit",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The city ended the fiscal year with a budget surplus.",
+        "question": "Did the city spend more than it collected?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they had money left over",
+            "isCorrect": true,
+            "feedback": "Correct. A surplus means revenue exceeded spending, leaving extra funds."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they went over budget",
+            "isCorrect": false,
+            "feedback": "Incorrect. Spending more than you collect is a deficit, not a surplus."
+          }
+        ]
+      },
+      "explain": "Use surplus when income or resources exceed what is spent or required. Use deficit when spending exceeds income.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The city ended the fiscal year with a budget "
+            },
+            {
+              "text": "surplus",
+              "tone": "a",
+              "arrow": "extra money remaining",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Unexpected operating costs caused a "
+            },
+            {
+              "text": "deficit",
+              "tone": "b",
+              "arrow": "shortfall in funds",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of ten thousand dollars."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/surplus-deficit.jpg",
+        "alt": "Bar rising above a baseline versus dipping below the baseline",
+        "labelA": "surplus (above target)",
+        "labelB": "deficit (below target)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In financial reports, a "
+          },
+          {
+            "text": "surplus",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " indicates positive net savings, while a "
+          },
+          {
+            "text": "deficit",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means the organization operated at a loss."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Will the department face a "
+            },
+            {
+              "text": "deficit",
+              "tone": "b"
+            },
+            {
+              "text": " this quarter?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, our cost-cutting measures secured a comfortable "
+            },
+            {
+              "text": "surplus",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revenue-profit",
+      "number": 2,
+      "patternTag": "Earnings contrast",
+      "termA": {
+        "text": "revenue",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "profit",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "Our total revenue increased, but high overheads reduced our net profit.",
+        "question": "Is revenue the same as the final profit?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, profit is what remains after costs",
+            "isCorrect": true,
+            "feedback": "Exactly. Revenue is total incoming money before expenses are deducted."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are identical terms",
+            "isCorrect": false,
+            "feedback": "No. Revenue is gross sales; profit is net earnings after subtracting costs."
+          }
+        ]
+      },
+      "explain": "Revenue is the total income generated before any expenses are subtracted. Profit is the actual financial gain left after all costs are paid.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The new product line generated high "
+            },
+            {
+              "text": "revenue",
+              "tone": "a",
+              "arrow": "total sales income",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "After subtracting operating costs, our net "
+            },
+            {
+              "text": "profit",
+              "tone": "b",
+              "arrow": "money left over",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " was modest."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Revenue",
+            "sub": "Total incoming sales",
+            "tone": "a"
+          },
+          {
+            "label": "2. Deduct Costs",
+            "sub": "Overheads & taxes",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Net Profit",
+            "sub": "Actual money kept",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A company can have massive "
+          },
+          {
+            "text": "revenue",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " but still fail to make a "
+          },
+          {
+            "text": "profit",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " if its operating costs are too high."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Executive Board · Annual Report Summary",
+        "subject": "Fiscal Year Financial Performance",
+        "parts": [
+          {
+            "text": "While our annual "
+          },
+          {
+            "text": "revenue",
+            "tone": "a"
+          },
+          {
+            "text": " reached record levels, rising variable costs limited our overall "
+          },
+          {
+            "text": "profit",
+            "tone": "b"
+          },
+          {
+            "text": " margins."
+          }
+        ]
+      }
+    },
+    {
+      "id": "forecast-target",
+      "number": 3,
+      "patternTag": "Expectation vs Goal",
+      "termA": {
+        "text": "forecast",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "target",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The sales forecast predicts a slow winter, so we must adjust our target.",
+        "question": "Is a forecast a guaranteed performance goal?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is an estimate based on data",
+            "isCorrect": true,
+            "feedback": "Correct. A forecast is a prediction of what will happen, while a target is a desired goal."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is an official quota",
+            "isCorrect": false,
+            "feedback": "No. A forecast is an analytical prediction; a target is the objective you aim to hit."
+          }
+        ]
+      },
+      "explain": "A forecast is a realistic prediction of future figures based on current evidence. A target is a specific, desired performance level or goal.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The latest financial "
+            },
+            {
+              "text": "forecast",
+              "tone": "a",
+              "arrow": "data-based prediction",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " suggests steady growth."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Management set an ambitious sales "
+            },
+            {
+              "text": "target",
+              "tone": "b",
+              "arrow": "desired goal to reach",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the team."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Forecast",
+            "sub": "What data says will happen",
+            "tone": "a",
+            "marker": "Expected",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Likely",
+            "blockedLabel": "Unlikely"
+          },
+          {
+            "label": "Target",
+            "sub": "What we aim to achieve",
+            "tone": "b",
+            "marker": "Goal",
+            "splitPct": 75,
+            "okSide": "right",
+            "okLabel": "Success",
+            "blockedLabel": "Below Goal"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC passages, a "
+          },
+          {
+            "text": "forecast",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " can change as market conditions shift, but the "
+          },
+          {
+            "text": "target",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " remains the official benchmark for success."
+          }
+        ]
+      }
+    },
+    {
+      "id": "deposit-withdraw",
+      "number": 4,
+      "patternTag": "Banking transaction",
+      "termA": {
+        "text": "deposit",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "withdraw",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "You can deposit checks using the mobile application.",
+        "question": "Does this action add money to the account?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it puts money in",
+            "isCorrect": true,
+            "feedback": "Correct. To deposit is to put money into an account, whereas to withdraw is to take it out."
+          },
+          {
+            "id": "no",
+            "label": "No, it takes money out",
+            "isCorrect": false,
+            "feedback": "Incorrect. Taking money out is withdrawing; depositing adds funds."
+          }
+        ]
+      },
+      "explain": "To deposit means to put money into a bank account. To withdraw means to take money out of an account.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "deposit",
+              "tone": "a",
+              "arrow": "put money in",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the cash directly into our corporate account."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The client had to "
+            },
+            {
+              "text": "withdraw",
+              "tone": "b",
+              "arrow": "take money out",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " funds to pay the supplier."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Common Bank Account Transactions",
+        "headers": [
+          "Action",
+          "Direction of Funds",
+          "Impact on Balance"
+        ],
+        "rows": [
+          {
+            "word": "Deposit",
+            "senseA": "Into the account",
+            "senseB": "Increases balance"
+          },
+          {
+            "word": "Withdrawal",
+            "senseA": "Out of the account",
+            "senseB": "Decreases balance"
+          },
+          {
+            "word": "Transfer",
+            "senseA": "Between accounts",
+            "senseB": "Net zero change"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with the noun forms: a "
+          },
+          {
+            "text": "deposit",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " adds to your account balance, while a "
+          },
+          {
+            "text": "withdrawal",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " reduces it."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Did you "
+            },
+            {
+              "text": "withdraw",
+              "tone": "b"
+            },
+            {
+              "text": " enough cash for the conference fees?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, I decided to "
+            },
+            {
+              "text": "deposit",
+              "tone": "a"
+            },
+            {
+              "text": " the check and pay online instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payer-payee",
+      "number": 5,
+      "patternTag": "Transaction roles",
+      "termA": {
+        "text": "payer",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "payee",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "The check must clearly display the name of the payee.",
+        "question": "Is the payee the person who receives the money?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, the recipient",
+            "isCorrect": true,
+            "feedback": "Correct. The payee is the recipient of the funds, while the payer is the one making the payment."
+          },
+          {
+            "id": "no",
+            "label": "No, the person paying",
+            "isCorrect": false,
+            "feedback": "Incorrect. The payer is the person paying; the payee receives the payment."
+          }
+        ]
+      },
+      "explain": "The payer is the person or entity that provides the money. The payee is the person or entity that receives the money.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The bank verified the identity of the "
+            },
+            {
+              "text": "payer",
+              "tone": "a",
+              "arrow": "entity making payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " before clearing the check."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Please write the name of the "
+            },
+            {
+              "text": "payee",
+              "tone": "b",
+              "arrow": "recipient of funds",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " on this line."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Payer",
+            "sub": "Initiates payment",
+            "tone": "a"
+          },
+          {
+            "label": "2. Bank Transfer",
+            "sub": "Processes funds",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Payee",
+            "sub": "Receives funds",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On official invoices and bank transfers, the "
+          },
+          {
+            "text": "payer",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is billed, and the "
+          },
+          {
+            "text": "payee",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is credited."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Finance Department · Apex Holdings",
+    "date": "October 15",
+    "subject": "Quarterly Budget Review & Account Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "Please review the updated "
+        },
+        {
+          "text": "budget",
+          "entryId": "budget"
+        },
+        {
+          "text": " guidelines for the upcoming "
+        },
+        {
+          "text": "fiscal year",
+          "entryId": "fiscalYear"
+        },
+        {
+          "text": ". All departments must operate "
+        },
+        {
+          "text": "within budget",
+          "entryId": "withinBudget"
+        },
+        {
+          "text": " to avoid a projected "
+        },
+        {
+          "text": "deficit",
+          "entryId": "deficit"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "To maintain a healthy "
+        },
+        {
+          "text": "cash flow",
+          "entryId": "cashFlow"
+        },
+        {
+          "text": ", please "
+        },
+        {
+          "text": "deposit",
+          "entryId": "deposit"
+        },
+        {
+          "text": " all client checks immediately. Ensure the "
+        },
+        {
+          "text": "account balance",
+          "entryId": "accountBalance"
+        },
+        {
+          "text": " remains above the required "
+        },
+        {
+          "text": "minimum",
+          "entryId": "minimum"
+        },
+        {
+          "text": " to prevent overdraft fees."
+        }
+      ]
+    ],
+    "entries": {
+      "budget": {
+        "id": "budget",
+        "term": "budget",
+        "pos": "n",
+        "meaning": "planned limit or allocation of money",
+        "commonUse": "within budget; budget for repair",
+        "watchFor": "Budget is a plan, not actual spending.",
+        "spokenText": "Please review the updated budget guidelines."
+      },
+      "fiscalYear": {
+        "id": "fiscalYear",
+        "term": "fiscal year",
+        "pos": "n",
+        "meaning": "year used for accounting and financial reporting",
+        "commonUse": "fiscal-year results",
+        "watchFor": "Does not always align with the calendar year.",
+        "spokenText": "We are preparing for the upcoming fiscal year."
+      },
+      "withinBudget": {
+        "id": "withinBudget",
+        "term": "within budget",
+        "pos": "adj/adv phrase",
+        "meaning": "not exceeding the budget limit",
+        "commonUse": "complete within budget",
+        "watchFor": "Includes the limit itself.",
+        "spokenText": "All departments must operate within budget."
+      },
+      "deficit": {
+        "id": "deficit",
+        "term": "deficit",
+        "pos": "n",
+        "meaning": "shortfall relative to need or excess of spending over income",
+        "commonUse": "budget deficit",
+        "watchFor": "Deficit is the opposite of surplus.",
+        "spokenText": "We must avoid a projected deficit."
+      },
+      "cashFlow": {
+        "id": "cashFlow",
+        "term": "cash flow",
+        "pos": "n",
+        "meaning": "money moving into and out of a business over time",
+        "commonUse": "positive cash flow",
+        "watchFor": "Cash flow is about timing, not just total profit.",
+        "spokenText": "We need to maintain a healthy cash flow."
+      },
+      "deposit": {
+        "id": "deposit",
+        "term": "deposit",
+        "pos": "v",
+        "meaning": "put money into a bank account",
+        "commonUse": "deposit money into an account",
+        "watchFor": "Differs from a security deposit for a rental.",
+        "spokenText": "Please deposit all client checks immediately."
+      },
+      "accountBalance": {
+        "id": "accountBalance",
+        "term": "account balance",
+        "pos": "n",
+        "meaning": "amount recorded in an account at a given time",
+        "commonUse": "check account balance",
+        "watchFor": "May not include pending transactions.",
+        "spokenText": "Ensure the account balance remains high."
+      },
+      "minimum": {
+        "id": "minimum",
+        "term": "minimum",
+        "pos": "n/adj",
+        "meaning": "lowest required amount or level",
+        "commonUse": "minimum balance",
+        "watchFor": "Sets a floor, not a ceiling.",
+        "spokenText": "Keep the balance above the required minimum."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "Due to excellent cost controls, the project ended with a ",
+        "options": [
+          "surplus",
+          "deficit"
+        ],
+        "correct": "surplus",
+        "after": " of five thousand dollars.",
+        "why": "Excellent cost controls lead to extra money left over, which is a surplus."
+      },
+      {
+        "id": "sl-2",
+        "before": "Our total sales ",
+        "options": [
+          "revenue",
+          "profit"
+        ],
+        "correct": "revenue",
+        "after": " was high, but expensive materials reduced our actual earnings.",
+        "why": "Revenue is the total sales before costs are deducted."
+      },
+      {
+        "id": "sl-3",
+        "before": "The marketing team set a high sales ",
+        "options": [
+          "forecast",
+          "target"
+        ],
+        "correct": "target",
+        "after": " for the new campaign.",
+        "why": "A target is a goal you set to achieve, whereas a forecast is a prediction of what will happen."
+      },
+      {
+        "id": "sl-4",
+        "before": "The bank transfer failed because the ",
+        "options": [
+          "payer",
+          "payee"
+        ],
+        "correct": "payer",
+        "after": " did not have sufficient funds.",
+        "why": "The payer is the one who must provide the funds for the transfer."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What did the finance director say about the budget?",
+        "options": [
+          "We have extra funds remaining.",
+          "We spent more than we had."
+        ],
+        "correct": "We spent more than we had.",
+        "transcript": [
+          {
+            "text": "Unfortunately, we are operating under a budget "
+          },
+          {
+            "text": "deficit",
+            "tone": "b"
+          },
+          {
+            "text": " this quarter."
+          }
+        ],
+        "why": "Deficit means a shortfall, indicating they spent more than they had."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What should the clerk do with the cash?",
+        "options": [
+          "Put the cash into the bank account.",
+          "Take the cash out of the bank account."
+        ],
+        "correct": "Put the cash into the bank account.",
+        "transcript": [
+          {
+            "text": "Please "
+          },
+          {
+            "text": "deposit",
+            "tone": "a"
+          },
+          {
+            "text": " the cash before the bank closes."
+          }
+        ],
+        "why": "Deposit means to put money into the account."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The marketing team proposed a ",
+      "options": [
+        "complementary",
+        "complimentary"
+      ],
+      "correct": "complimentary",
+      "promptAfter": " consultation for all new business clients.",
+      "contrastNote": "Complimentary (with an 'i') means free of charge. Complementary (with an 'e') means combining well to form a whole."
+    }
+  },
+  "recap": [
+    {
+      "lead": "surplus vs deficit",
+      "summary": "A surplus is extra money left over; a deficit is a shortfall from spending too much."
+    },
+    {
+      "lead": "revenue vs profit",
+      "summary": "Revenue is total incoming money; profit is what remains after all costs are paid."
+    },
+    {
+      "lead": "forecast vs target",
+      "summary": "A forecast is a data-based prediction; a target is an official goal to reach."
+    },
+    {
+      "lead": "deposit vs withdraw",
+      "summary": "To deposit is to put money into an account; to withdraw is to take money out."
+    },
+    {
+      "lead": "payer vs payee",
+      "summary": "The payer sends the money; the payee receives the money."
+    }
+  ]
+}

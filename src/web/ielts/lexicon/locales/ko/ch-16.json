@@ -1,0 +1,353 @@
+{
+  "cards": [
+    {
+      "id": "accommodation-recommendation",
+      "patternTag": "Double consonants",
+      "question": "제공된 숙소를 나타내는 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "accommodation",
+          "feedback": "정답입니다. 'accommodation'은 두 개의 c와 두 개의 m으로 철자를 씁니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "accomodation",
+          "feedback": "오답입니다. 자주 빠지는 함정으로, 두 번째 'm'이 누락되었습니다."
+        }
+      ],
+      "explain": "'accommodation'은 두 개의 c와 두 개의 m이 필요하지만, 'recommendation'은 c가 하나만 들어가고 m은 두 개가 들어갑니다. 이 단어들은 IELTS 듣기와 쓰기 영역에서 가장 자주 틀리는 철자 중 일부입니다.",
+      "heroGlosses": [
+        "학생회는 유학생들이 캠퍼스 근처에 적절한 숙소를 구할 수 있도록 돕습니다.",
+        "저는 이전 교수님으로부터 받은 강력한 추천서를 제출했습니다."
+      ],
+      "heroArrows": [
+        [
+          "숙소"
+        ],
+        [
+          "추천"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "이중 자음 분석",
+        "headers": [
+          "단어",
+          "자음",
+          "자주 틀리는 함정"
+        ],
+        "rows": [
+          {
+            "senseA": "이중 C, 이중 M",
+            "senseB": "accomodation (m 누락)"
+          },
+          {
+            "senseA": "단일 C, 이중 M",
+            "senseB": "reccomendation (c 추가)"
+          }
+        ]
+      },
+      "note": "'accommodation'에는 c와 m이 각각 두 개씩 들어가는지, 'recommendation'에는 c가 하나만 들어가는지 항상 다시 한번 확인하세요.",
+      "dialogueGlosses": [
+        "다음 학기에 지낼 대학 숙소는 잘 구하셨나요?",
+        "네, 추천해 주신 대로 기숙사 방을 예약했어요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "necessary-questionnaire",
+      "patternTag": "Silent & doubled letters",
+      "question": "설문지 문서를 나타내는 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "questionaire",
+          "feedback": "오답입니다. 이 단어는 접미사 앞에 두 개의 'n'이 필요합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "questionnaire",
+          "feedback": "정답입니다. 'questionnaire'는 두 개의 'n'으로 철자를 씁니다."
+        }
+      ],
+      "explain": "'necessary'는 하나의 'c'와 두 개의 's'를 포함합니다. 'questionnaire'는 'question'에 접미사 '-naire'가 붙어 두 개의 'n'을 포함합니다.",
+      "heroGlosses": [
+        "결론을 내리기 전에 충분한 데이터를 수집하는 것이 필요합니다.",
+        "각 참가자는 에너지 사용에 관한 상세한 설문지를 작성했습니다."
+      ],
+      "heroArrows": [
+        [
+          "필수적인"
+        ],
+        [
+          "설문지"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "묵음 및 이중 자음",
+        "headers": [
+          "대상 단어",
+          "철자 핵심",
+          "IELTS 함정"
+        ],
+        "rows": [
+          {
+            "senseA": "1개의 'c', 2개의 's'",
+            "senseB": "neccessary (c가 두 개)"
+          },
+          {
+            "senseA": "-aire 앞에 두 개의 'n'",
+            "senseB": "questionaire (n이 한 개)"
+          }
+        ]
+      },
+      "note": "'necessary'는 깃이 하나, 소매가 둘(c가 하나, s가 둘)이라고 기억하시고, 'questionnaire'는 n이 두 개 들어간다는 점을 기억하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "높은 어휘력(Lexical Resource) 점수를 받으려면 설문지 등을 통해 수집된 필수적인 세부 정보의 철자가 올바른지 반드시 확인해야 합니다."
+    },
+    {
+      "id": "information-equipment",
+      "patternTag": "Uncountable nouns",
+      "question": "학술적 글쓰기에서 문법적으로 올바른 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "new equipment",
+          "feedback": "정답입니다. 'equipment'는 셀 수 없는 명사이므로 절대 's'를 붙이지 않습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "new equipments",
+          "feedback": "오답입니다. 'equipment'는 's'를 붙여 복수형으로 만들 수 없습니다."
+        }
+      ],
+      "explain": "영어에서 'information'과 'equipment'는 셀 수 없는 명사입니다. 앞에 'a'를 붙이거나 뒤에 '-s'를 붙여 복수형으로 만들 수 없습니다. 개수를 세어야 할 때는 'pieces of'를 사용하세요.",
+      "heroGlosses": [
+        "이 웹사이트는 예비 학생들에게 유용한 정보를 제공합니다.",
+        "연구팀은 현장 조사를 위해 최첨단 장비를 구입했습니다."
+      ],
+      "heroArrows": [
+        [
+          "셀 수 없는 데이터"
+        ],
+        [
+          "셀 수 없는 장비"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "셀 수 없는 학술 명사",
+        "headers": [
+          "명사",
+          "올바른 형태",
+          "잘못된 복수형 함정"
+        ],
+        "rows": [
+          {
+            "senseA": "some information",
+            "senseB": "informations / an information"
+          },
+          {
+            "senseA": "new equipment",
+            "senseB": "equipments / an equipment"
+          }
+        ]
+      },
+      "note": "IELTS 쓰기 시험에서 'information'이나 'equipment'에 절대 -s를 붙이지 마세요.",
+      "dialogueGlosses": [
+        "지역 날씨 패턴에 대한 더 많은 정보가 필요해요.",
+        "동감이에요. 그리고 기상 장비가 제대로 보정되었는지도 확인해야 합니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "practice-practise",
+      "patternTag": "UK / US variants",
+      "question": "영국식 영어에서 동사형으로 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "practice",
+          "feedback": "오답입니다. 영국식 영어에서 'c'가 들어간 'practice'는 명사로만 쓰입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "practise",
+          "feedback": "정답입니다. 영국식 영어에서 동사는 's'로 철자를 씁니다."
+        }
+      ],
+      "explain": "영국, 호주, 캐나다식 영어에서는 'practice'가 명사이고 'practise'가 동사입니다. 미국식 영어에서는 두 형태 모두 'practice'로 사용됩니다.",
+      "heroGlosses": [
+        "악기를 마스터하려면 수년간의 연습이 필요합니다.",
+        "학생들은 세미나 전에 발표 기술을 연습해야 합니다."
+      ],
+      "heroArrows": [
+        [
+          "명사형"
+        ],
+        [
+          "동사형 (영국식)"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "영국식 vs 미국식 명사/동사 철자",
+        "headers": [
+          "지역",
+          "명사형",
+          "동사형"
+        ],
+        "rows": [
+          {
+            "senseA": "practice ('c' 사용)",
+            "senseB": "practise ('s' 사용)"
+          },
+          {
+            "senseA": "practice ('c' 사용)",
+            "senseB": "practice ('c' 사용)"
+          }
+        ]
+      },
+      "note": "철자의 일관성을 유지하세요. 영국식 영어를 사용한다면 명사 'practice'와 동사 'practise'를 구분해서 써야 합니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "'practice'는 명사이고 'practise'는 동사라는 점을 기억하세요. 'licence'와 'license'에도 비슷한 규칙이 적용됩니다."
+    },
+    {
+      "id": "separate-definitely",
+      "patternTag": "Vowel-swap traps",
+      "question": "'확실히'라는 뜻을 가진 부사의 올바른 철자는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "definately",
+          "feedback": "오답입니다. 자주 빠지는 함정으로, 이 단어는 중간에 'i'가 들어갑니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "definitely",
+          "feedback": "정답입니다. 'definitely'는 'definite'에서 유래되었으며 -ly로 끝납니다."
+        }
+      ],
+      "explain": "'separate'는 종종 'seperate'로 잘못 쓰입니다 ('separate' 안에 'rat(쥐)'이 있다고 기억하세요). 'definitely'는 종종 'definately'로 잘못 쓰입니다 ('finite'에서 유래했다고 기억하세요).",
+      "heroGlosses": [
+        "혼선을 피하기 위해 데이터를 별도의 범주로 나누어 분석했습니다.",
+        "새로운 정책은 학생 유지율을 확실히 향상시킬 것입니다."
+      ],
+      "heroArrows": [
+        [
+          "별개의"
+        ],
+        [
+          "확실히"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "모음 혼동 함정",
+        "headers": [
+          "단어",
+          "올바른 모음",
+          "흔한 오타"
+        ],
+        "rows": [
+          {
+            "senseA": "s-e-p-a-r-a-t-e",
+            "senseB": "seperate ('a' 대신 'e' 사용)"
+          },
+          {
+            "senseA": "d-e-f-i-n-i-t-e-l-y",
+            "senseB": "definately ('i' 대신 'a' 사용)"
+          }
+        ]
+      },
+      "note": "모음이 바뀌지 않도록 주의하세요. 'separate'는 중간에 'a'가 들어가고, 'definitely'는 'i'가 들어갑니다.",
+      "dialogueGlosses": [
+        "각 현장별로 보고서를 따로 작성해야 할까요?",
+        "네, 그렇게 하면 데이터를 분석하기가 확실히 더 쉬워질 거예요."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "수정된 초안에서",
+    "subject": "대학 현장 조사 보고서 작성을 위한 지원자 자가 수정 체크리스트",
+    "paragraphGlosses": [
+      "최종 초안을 제출하기 전에 학술적 신뢰성을 확보하기 위해 철저한 교정 과정이 필요합니다. 특히 오류가 가장 눈에 띄기 쉬운 각 섹션의 시작 부분에서 핵심 용어가 올바르게 표기되었는지 확인해야 합니다.",
+      "성공적인 보고서를 작성하려면 환경 영향에 대한 별도의 분석이 필요합니다. 인프라 섹션에 자주 등장하는 'development'와 'maintenance'의 철자를 확실히 확인하겠습니다."
+    ],
+    "entries": {
+      "necessary": {
+        "meaning": "필요한 또는 필수적인",
+        "watchFor": "c를 두 개 쓰는 철자(neccessary)는 틀린 표현입니다. c는 하나, s는 두 개가 들어갑니다."
+      },
+      "occurrence": {
+        "meaning": "발생 또는 사건",
+        "watchFor": "c나 r을 하나만 쓰는 철자(occurence)는 틀린 표현입니다. c와 r 모두 두 개씩 들어갑니다."
+      },
+      "beginning": {
+        "meaning": "시작 또는 초반",
+        "watchFor": "n을 하나만 쓰는 철자(begining)는 틀린 표현입니다. -ing를 붙이기 전에 n을 하나 더 써야 합니다."
+      },
+      "successful": {
+        "meaning": "성공적인",
+        "watchFor": "c나 s를 하나만 쓰는 철자(succesful)는 틀린 표현입니다. c와 s 모두 두 개씩 들어갑니다."
+      },
+      "separate": {
+        "meaning": "별개의 또는 분리된",
+        "watchFor": "중간에 'e'를 쓰는 철자(seperate)는 틀린 표현입니다. 'separate' 안에 'rat(쥐)'이 들어있다고 기억하세요."
+      },
+      "definitely": {
+        "meaning": "의심의 여지 없이, 확실히",
+        "watchFor": "'a'를 쓰는 철자(definately)는 틀린 표현입니다. 이 단어는 'definite'에서 유래되었습니다."
+      },
+      "development": {
+        "meaning": "개발 또는 발전",
+        "watchFor": "'p' 뒤에 'e'를 추가하는 철자(developement)는 틀린 표현입니다."
+      },
+      "maintenance": {
+        "meaning": "유지 관리 또는 보수",
+        "watchFor": "'maintainance'로 쓰는 철자는 틀린 표현입니다. 'ai'가 'e'로 바뀝니다."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Accommodation'은 두 개의 c와 두 개의 m으로 철자를 씁니다.",
+      "'Information'은 셀 수 없는 명사이므로 's'를 붙여 복수형으로 만들 수 없습니다.",
+      "'Maintenance'는 중간에 'tain'이 아니라 'ten'이 들어갑니다.",
+      "'Definitely'는 'definite'에서 유래되었으며 'a'가 들어가지 않습니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "공식적인 질문 세트를 뜻하는 명사의 올바른 철자는 무엇인가요?",
+        "options": [
+          "questionnaire",
+          "questionaire"
+        ],
+        "transcriptGloss": "우리는 참가자들의 피드백을 수집하기 위해 상세한 설문지를 배포했습니다.",
+        "why": "'Questionnaire'는 접미사 앞에 두 개의 'n'이 필요합니다."
+      },
+      {
+        "id": "l2",
+        "question": "영국식 영어에서 동사형으로 올바른 철자는 무엇인가요?",
+        "options": [
+          "practice",
+          "practise"
+        ],
+        "transcriptGloss": "학술적 글쓰기 실력을 향상시키려면 매일 연습해야 합니다.",
+        "why": "영국식 영어에서 's'가 들어간 'practise'가 동사형입니다."
+      }
+    ],
+    "confusableNote": "'programme'은 계획된 일련의 활동을 의미하는 반면, 'occurrence'는 일어난 사건이나 사례를 의미합니다."
+  },
+  "recap": [
+    "'Accommodation'은 두 개의 c와 두 개의 m이 들어가고, 'recommendation'은 하나의 c와 두 개의 m이 들어갑니다.",
+    "'Necessary'는 하나의 c와 두 개의 s가 들어가며, 'questionnaire'는 두 개의 n이 들어갑니다.",
+    "둘 다 셀 수 없는 학술 명사이며 절대 -s를 붙여 복수형으로 만들면 안 됩니다.",
+    "영국식 영어는 명사(practice)와 동사(practise)를 구분하지만, 미국식 영어는 둘 다 'practice'를 사용합니다.",
+    "'Separate'는 중간에 'a'가 들어가고, 'definitely'는 'i'가 들어가며 'a'는 들어가지 않습니다."
+  ]
+}

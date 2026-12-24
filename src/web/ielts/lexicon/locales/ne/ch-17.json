@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "every-now-and-then-vs-hardly-ever",
+      "patternTag": "स्वाभाविक बारम्बारता",
+      "question": "यदि तपाईं अहिले वर्षमा एक वा दुई पटक मात्र खेल्नुहुन्छ भने कुन वाक्यांश सबैभन्दा राम्रोसँग मिल्छ?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "hardly ever",
+          "feedback": "Hardly ever को अर्थ 'almost never' हुन्छ, जुन वर्षमा एक वा दुई पटक हुने बारम्बारतासँग पूर्ण रूपमा मेल खान्छ।"
+        },
+        {
+          "id": "opt-b",
+          "label": "every now and then",
+          "feedback": "Every now and then को अर्थ 'occasionally' हुन्छ, जसले 'almost never' को तुलनामा अलि बढी बारम्बारतालाई बुझाउँछ।"
+        }
+      ],
+      "explain": "'sometimes' वा 'rarely' लाई बारम्बार दोहोर्याउनुको सट्टा प्राकृतिक बारम्बारताका वाक्यांशहरू प्रयोग गर्नाले तपाईंको Speaking Part 1 को अंक तुरुन्तै बढाउँछ।",
+      "heroGlosses": [
+        "I still go back to my hometown every now and then to visit my parents.",
+        "To be honest, I hardly ever watch live television anymore."
+      ],
+      "heroArrows": [
+        [
+          "occasionally"
+        ],
+        [
+          "almost never"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "occasionally",
+            "okLabel": "कालीकती",
+            "blockedLabel": "बारम्बार"
+          },
+          {
+            "sub": "very rarely",
+            "okLabel": "शायद नै",
+            "blockedLabel": "कहिलेकाहीं"
+          }
+        ]
+      },
+      "note": "सकारात्मक कहिलेकाहीं हुने बानीका लागि every now and then र शून्य जस्तै बारम्बारताका लागि hardly ever प्रयोग गरेर 'sometimes' शब्द बारम्बार दोहोर्याउनबाट बच्नुहोस्।",
+      "dialogueGlosses": [
+        "Do you go to the cinema often?",
+        "No, hardly ever now, though I do stream movies at home every now and then."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "commute-vs-work-remotely",
+      "patternTag": "काम र अध्ययन सम्बन्धी शब्दावली",
+      "question": "कुन शब्दले अफिस जाने भौतिक यात्रालाई जनाउँछ?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "commute",
+          "feedback": "Commute ले विशेष गरी घर र काम बीचको यात्रालाई बुझाउँछ।"
+        },
+        {
+          "id": "opt-b",
+          "label": "work remotely",
+          "feedback": "Working remotely को अर्थ घरबाट काम गर्नु हो, यात्रालाई होइन।"
+        }
+      ],
+      "explain": "Commuting मा कार्यस्थलसम्मको भौतिक यात्रा समावेश हुन्छ, जबकि working remotely को अर्थ मुख्य अफिस बाहिर घर वा अन्य कुनै स्थानबाट आफ्नो काम गर्नु हो।",
+      "heroGlosses": [
+        "My daily commute takes about forty-five minutes by train.",
+        "I prefer to work remotely because it saves me hours of travel time."
+      ],
+      "heroArrows": [
+        [
+          "travel to work"
+        ],
+        [
+          "work from home"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "कार्यस्थलको स्थान र शैली",
+        "headers": [
+          "शब्द",
+          "मुख्य सन्दर्भ",
+          "मुख्य फाइदा"
+        ],
+        "rows": [
+          {
+            "senseA": "हरेक दिन भौतिक अफिसमा यात्रा गर्ने",
+            "senseB": "काम र घरको संरचित भिन्नता"
+          },
+          {
+            "senseA": "घर वा क्याफेबाट काम गर्ने",
+            "senseB": "यात्राको समय र लागतको घण्टौ बचत हुन्छ"
+          }
+        ]
+      },
+      "note": "यातायात र यात्राको समयबारे कुरा गर्न commute प्रयोग गर्नुहोस्, र लचिलो काम गर्ने व्यवस्थाबारे कुरा गर्न work remotely प्रयोग गर्नुहोस्।",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "lively-vs-hectic",
+      "patternTag": "वातावरणको भिन्नता",
+      "question": "कुन विशेषणले यो रमाइलो र ऊर्जावान वातावरणलाई वर्णन गर्छ?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "lively",
+          "feedback": "Lively ले ऊर्जावान, जीवन्त र रमाइलो वातावरणलाई वर्णन गर्छ।"
+        },
+        {
+          "id": "opt-b",
+          "label": "hectic",
+          "feedback": "Hectic ले अस्तव्यस्त, हतारो र तनावपूर्ण वातावरणलाई बुझाउँछ।"
+        }
+      ],
+      "explain": "Lively मा ऊर्जा र उत्साहको सकारात्मक अर्थ हुन्छ, जबकि hectic ले तनावपूर्ण, अस्तव्यस्त वा अत्यधिक व्यस्त परिस्थितिलाई जनाउँछ।",
+      "heroGlosses": [
+        "The local cafes have a very lively atmosphere on the weekends.",
+        "My mornings are usually quite hectic as I try to get the kids ready for school."
+      ],
+      "heroArrows": [
+        [
+          "vibrant and fun"
+        ],
+        [
+          "rushed and chaotic"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "वातावरणको भिन्नता",
+        "headers": [
+          "विशेषण",
+          "भावानात्मक टोन",
+          "विशिष्ट परिस्थिति"
+        ],
+        "rows": [
+          {
+            "senseA": "सकारात्मक, जीवन्त, जीवनले भरिपूर्ण",
+            "senseB": "हल्लाखल्ला भएको सप्ताहन्तको बजार वा क्याफे"
+          },
+          {
+            "senseA": "नकारात्मक, अस्तव्यस्त, हतारो",
+            "senseB": "अफिस जाने समयमा भीडभाड भएको रेल स्टेसन"
+          }
+        ]
+      },
+      "note": "जोश देखाउन आफ्ना मनपर्ने स्थानीय ठाउँहरूलाई lively भनी वर्णन गर्नुहोस्, तर तनावपूर्ण दैनिकीको कुरा गर्दा hectic प्रयोग गर्नुहोस्।",
+      "dialogueGlosses": [
+        "How do you find living in the city centre?",
+        "It is incredibly lively with all the restaurants, though the traffic can make it a bit hectic during rush hour."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "get-into-vs-stick-with",
+      "patternTag": "शोखको जीवनचक्र",
+      "question": "कुन वाक्यांश क्रिया (phrasal verb) को अर्थ दीर्घकालीन रूपमा कुनै गतिविधि गरिरहनु हो?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick with",
+          "feedback": "Stick with को अर्थ कुनै बानी वा गतिविधिमा लागिरहनु वा निरन्तरता दिनु हो।"
+        },
+        {
+          "id": "opt-b",
+          "label": "get into",
+          "feedback": "Get into को अर्थ कुनै कुरामा चासो लिन सुरु गर्नु हो।"
+        }
+      ],
+      "explain": "Get into ले रुचि विकास गर्ने प्रारम्भिक चरणलाई वर्णन गर्छ, जबकि stick with ले समयसँगै त्यो बानीलाई निरन्तरता दिने अनुशासनलाई वर्णन गर्छ।",
+      "heroGlosses": [
+        "I managed to get into photography during the lockdown.",
+        "It can be difficult to stick with an exercise routine when you are busy."
+      ],
+      "heroArrows": [
+        [
+          "become interested in"
+        ],
+        [
+          "continue doing"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Take up",
+            "sub": "नयाँ शोख सुरु गर्नुहोस्"
+          },
+          {
+            "label": "2. Get into",
+            "sub": "गहिरো चासो विकास गर्नुहोस्"
+          },
+          {
+            "label": "3. Stick with",
+            "sub": "दीर्घकालीन रूपमा बानी कायम राख्नुहोस्"
+          },
+          {
+            "label": "4. Drift away",
+            "sub": "बिस्तारै रुचि गुमाउनुहोस्"
+          }
+        ]
+      },
+      "note": "नयाँ रुचिको सुरुवातका लागि get into प्रयोग गर्नुहोस्, र कुनै दैनिकीप्रतिको समर्पण देखाउन stick with प्रयोग गर्नुहोस्।",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "not-as-often-as-id-like-vs-never",
+      "patternTag": "इमान्दार Part 1 भिन्नता",
+      "question": "कुन उत्तर बढी प्राकृतिक सुनिनुका साथै तपाईंलाई आफ्नो उत्तर विस्तार गर्न अनुमति दिन्छ?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Not as often as I'd like, because of my studies.",
+          "feedback": "तपाईँको उत्तरलाई लम्ब्याउन र जटिल व्याकरण देखाउन यो एक प्राकृतिक, कुराकानी गर्ने तरिका हो।"
+        },
+        {
+          "id": "opt-b",
+          "label": "No, never.",
+          "feedback": "यो धेरै छोटो र रुखो छ, जसले तपाईंको शब्दावली र प्रवाहको अंकलाई सीमित गर्छ।"
+        }
+      ],
+      "explain": "סप्को 'never' वा 'no' को सट्टा 'not as often as I'd like' जस्ता छनोटकर्ताहरू प्रयोग गर्नाले तपाईंको बोली बगिरहन्छ र उन्नत व्याकरण संरचनाहरू प्रदर्शन गर्दछ।",
+      "heroGlosses": [
+        "I visit the local art gallery, though not as often as I'd like.",
+        "I never skip breakfast, as it is the most important meal of the day."
+      ],
+      "heroArrows": [
+        [
+          "less than desired"
+        ],
+        [
+          "absolutely not at any time"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "IELTS Speaking Part 1 रणनीति",
+        "rows": [
+          {
+            "why": "साधारण नकारात्मक उत्तरहरूले जटिल संरचना वा प्राकृतिक प्रवाह देखाउन असफल हुन्छन्।"
+          },
+          {
+            "why": "यसले मुहावरेदार नियन्त्रण प्रदर्शन गर्छ र थप स्पष्टीकरणको लागि ठाउँ खोल्छ।"
+          }
+        ]
+      },
+      "note": "समतल नकारात्मक उत्तरहरूबाट बच्नुहोस्। साधारण never भन्दा बढी नम्र, प्राकृतिक र धाराप्रवाह सुनिनका लागि not as often as I'd like प्रयोग गर्नुहोस्।",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Speaking Part 1 को एउटा पालोमा",
+    "subject": "हप्ताका दिनहरूको दैनिकी र छिमेक",
+    "paragraphGlosses": [
+      "हप्ताको एक साधारण दिनमा, म आफूलाई व्यवस्थित राख्न एउटा दैनिकी पालना गर्ने प्रयास गर्छु। काममा जानuअघि छोटो दौडका लागि समय निकाल्न म बिहानै उठ्ने बानी बसाल्दैछु।",
+      "मेरो छिमेकमा धेरै चहलपहल भएका क्याफेहरूसँगै एउटा जीवन्त वातावरण छ। म धेरैजसो समय त्यहीं अध्ययन गर्छु, यद्यपि मलाई पूर्ण शान्तिको आवश्यकता पर्दा कहिलेकाहीं घरमै बसेर काम गर्न मन पर्छ।"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "सोमबारदेखि शुक्रबारसम्मको एक साधारण दिन",
+        "watchFor": "यसलाई 'weekend' (सप्ताहांत) का दैनिकीहरूसँग नझुक्याउनुहोस्।"
+      },
+      "e2": {
+        "meaning": "स्थापित बानीहरूको पालना गरिरहनु",
+        "watchFor": "'with' वा 'on' को सट्टा 'to' पूर्वसर्ग (preposition) प्रयोग गर्नुहोस्।"
+      },
+      "e3": {
+        "meaning": "नियमित अभ्यासको विकास गर्नु",
+        "watchFor": "Gerund अघि 'to' को सट्टा 'of' प्रयोग गरिएको सुनिश्चित गर्नुहोस्।"
+      },
+      "e4": {
+        "meaning": "कुनै क्रियाकलाप वा व्यक्तिका लागि समय छुट्याउनु",
+        "watchFor": "यसपछि संज्ञा (noun) आउँदा 'make time to' भन्नबाट बच्नुहोस्।"
+      },
+      "e5": {
+        "meaning": "कुनै ठाउँमा ऊर्जावान्, सक्रिय र रमाइलो महसुस हुनु",
+        "watchFor": "Lively एक विशेषण (adjective) हो, क्रियाविशेषण (adverb) होइन।"
+      },
+      "e6": {
+        "meaning": "चालचहल, मानिसहरू र गतिविधिले भरिपूर्ण",
+        "watchFor": "यसको उच्चारण गर्दा 't' को उच्चारण हुँदैन (buss-ling)।"
+      },
+      "e7": {
+        "meaning": "धेरैजसो अवसरहरूमा; प्रायः",
+        "watchFor": "'most of times' नभन्नुहोस्।"
+      },
+      "e8": {
+        "meaning": "कहिलेकाहीं; कुनै बेला",
+        "watchFor": "'from' शब्द नछोड्नुहोस्।"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "फुर्सद हुँदा जाने सकारात्मक सन्दर्भले लगभग कहिल्यै नजाने भन्दा पनि कहिलेकाहींको बानीलाई जनाउँछ।",
+      "ट्राफिकबाट बच्नु अफिस जाँदाको होइन, घरबाट काम गर्दाको फाइदा हो।",
+      "तनाव र अस्तव्यस्तता जीवन्त (lively) वातावरणसँग होइन, हतारो र व्यस्त (hectic) वातावरणसँग जोडिएका हुन्छन्।",
+      "Get into ले दैनिकीको विकास र थालनी गर्ने प्रारम्भिक चरणलाई जनाउँछ।"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "वक्ता स्थानीय थिएटरमा कति पटक जान्छन्?",
+        "options": [
+          "उनीहरू जान चाहेजत्तिकै पटक।",
+          "उनीहरूले चाहेभन्दा कम पटक।"
+        ],
+        "transcriptGloss": "I love the local theatre, but I go not as often as I'd like because tickets are quite expensive.",
+        "why": "'not as often as I'd like' वाक्यांशको अर्थ वक्ता अझ बढी पटक जान चाहेको इच्छा देखाउँछ।"
+      },
+      {
+        "id": "l2",
+        "question": "व्यस्त दिनपछि आराम गर्न वक्ताले के गर्छन्?",
+        "options": [
+          "उनीहरू तुरुन्तै शोख (hobbies) मा लाग्छन्।",
+          "उनीहरू बिस्तारै आराम गर्न र तनावमुक्त हुन समय लिन्छन्।"
+        ],
+        "transcriptGloss": "After a long day at the office, I need some time to wind down before doing anything else.",
+        "why": "'wind down' को अर्थ काम वा तनावपूर्ण समयपछि बिस्तारै आराम गर्नु हो।"
+      }
+    ],
+    "confusableNote": "'Tend to' ले सामान्य बानी वा झुकावलाई वर्णन गर्छ, जबकि 'be used to' पछि -ing क्रिया प्रयोग गर्नुपर्छ (जस्तै: 'am used to reading') र यसको अर्थ कुनै कुरामा बानी परेको हुनु हो।"
+  },
+  "recap": [
+    "सकारात्मक रूपमा कहिलेकाहीं गरिने बानीका लागि 'every now and then' प्रयोग गर्नुहोस्, र शून्य जस्तै प्रायिकताका लागि 'hardly ever' प्रयोग गर्नुहोस्।",
+    "Commute ले कामको लागि भौतिक यात्रालाई जनाउँछ, जबकि working remotely को अर्थ घरबाट वा अन्य कुनै ठाउँबाट काम गर्नु हो।",
+    "Lively ले सकारात्मक, ऊर्जावान् वातावरणलाई वर्णन गर्छ, जबकि hectic ले तनावपूर्ण, अस्तव्यस्त वातावरणलाई वर्णन गर्छ।",
+    "Get into ले नयाँ रुचिको थालनी गर्नुलाई जनाउँछ, जबकि stick with ले यसलाई दीर्घकालीन रूपमा कायम राखिरहनुलाई जनाउँछ।",
+    "प्रत्यक्ष रूपमा 'never' भन्नुको सट्टा नकारात्मक उत्तरहरूलाई प्राकृतिक रूपमा विस्तार गर्न 'not as often as I'd like' प्रयोग गर्नुहोस्।"
+  ]
+}

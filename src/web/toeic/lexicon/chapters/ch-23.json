@@ -1,0 +1,939 @@
+{
+  "id": "23",
+  "domainId": "06",
+  "title": "Leases, Premises & Utilities",
+  "subtitle": "Tenants vs landlords, commercial leases, facilities, and energy use.",
+  "cards": [
+    {
+      "id": "renovation-relocate",
+      "number": 1,
+      "patternTag": "Premises status",
+      "termA": {
+        "text": "under renovation",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "relocate",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The third-floor office is under renovation until next month.",
+        "question": "Is the company moving to a new building?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are remodeling",
+            "isCorrect": true,
+            "feedback": "Correct. Under renovation means updating the current space, not moving to a new location."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are moving",
+            "isCorrect": false,
+            "feedback": "Incorrect. Relocating means moving to a new site; renovation is just fixing the current one."
+          }
+        ]
+      },
+      "explain": "Under renovation means the current space is being remodeled. Relocate means moving the business to a completely different address.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The third-floor office is "
+            },
+            {
+              "text": "under renovation",
+              "tone": "a",
+              "arrow": "remodeling current space",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " until next month."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "relocate",
+              "tone": "b",
+              "arrow": "move to new site",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " our headquarters to a larger facility downtown."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/renovation-relocate.jpg",
+        "alt": "Office being painted with a stepladder versus movers carrying packed boxes out the door",
+        "labelA": "under renovation (remodeling)",
+        "labelB": "relocate (moving site)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "remodeling a current office",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " with "
+          },
+          {
+            "text": "moving to a new site",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Are we going to "
+            },
+            {
+              "text": "relocate",
+              "tone": "b"
+            },
+            {
+              "text": " to the suburban facility?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, our current headquarters is just "
+            },
+            {
+              "text": "under renovation",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tenant-landlord",
+      "number": 2,
+      "patternTag": "Lease roles",
+      "termA": {
+        "text": "tenant",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "landlord",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The tenant must submit all maintenance requests through the online portal.",
+        "question": "Who is responsible for sending the request?",
+        "choices": [
+          {
+            "id": "renter",
+            "label": "The person renting the space",
+            "isCorrect": true,
+            "feedback": "Correct. The tenant is the renter who occupies the space."
+          },
+          {
+            "id": "owner",
+            "label": "The property owner",
+            "isCorrect": false,
+            "feedback": "Incorrect. The landlord is the owner; the tenant is the renter."
+          }
+        ]
+      },
+      "explain": "The tenant is the renter who occupies the property. The landlord is the owner or entity that leases the property out.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "tenant",
+              "tone": "a",
+              "arrow": "the renter",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " signed a three-year commercial lease yesterday."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our "
+            },
+            {
+              "text": "landlord",
+              "tone": "b",
+              "arrow": "the property owner",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " approved the office expansion project last week."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Lease Agreement Roles",
+        "headers": [
+          "Role",
+          "Action",
+          "Responsibility"
+        ],
+        "rows": [
+          {
+            "word": "Tenant",
+            "senseA": "Pays monthly rent",
+            "senseB": "Occupies the space"
+          },
+          {
+            "word": "Landlord",
+            "senseA": "Collects rent",
+            "senseB": "Maintains building structure"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "The "
+          },
+          {
+            "text": "tenant",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " pays rent to the "
+          },
+          {
+            "text": "landlord",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". Keep these roles clear in reading passages."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Property Management Office",
+        "subject": "Annual Lease Reminders",
+        "parts": [
+          {
+            "text": "Every "
+          },
+          {
+            "text": "tenant",
+            "tone": "a"
+          },
+          {
+            "text": " must notify the "
+          },
+          {
+            "text": "landlord",
+            "tone": "b"
+          },
+          {
+            "text": " before making structural changes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "furnished-unfurnished",
+      "number": 3,
+      "patternTag": "Premises state",
+      "termA": {
+        "text": "furnished",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "unfurnished",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "We decided to lease an unfurnished commercial space downtown.",
+        "question": "Will the office come with desks and chairs?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they must buy furniture",
+            "isCorrect": true,
+            "feedback": "Correct. Unfurnished means it does not come with furniture."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is fully equipped",
+            "isCorrect": false,
+            "feedback": "Incorrect. Furnished means equipped; unfurnished means empty."
+          }
+        ]
+      },
+      "explain": "Furnished spaces come with desks, chairs, and other furniture. Unfurnished spaces are empty, requiring the tenant to supply their own.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The landlord offers fully "
+            },
+            {
+              "text": "furnished",
+              "tone": "a",
+              "arrow": "includes desks and chairs",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " suites for short-term lease."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Renting an "
+            },
+            {
+              "text": "unfurnished",
+              "tone": "b",
+              "arrow": "empty space",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " office allowed us to customize our layout."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Office Rental Options",
+        "headers": [
+          "Option",
+          "Furniture Included",
+          "Cost Level"
+        ],
+        "rows": [
+          {
+            "word": "Furnished",
+            "senseA": "Yes (desks, chairs)",
+            "senseB": "Higher monthly rent"
+          },
+          {
+            "word": "Unfurnished",
+            "senseA": "No (empty rooms)",
+            "senseB": "Lower monthly rent"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Unfurnished",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " offices are cheaper but require extra budget for setup."
+          }
+        ]
+      }
+    },
+    {
+      "id": "utilities-amenities",
+      "number": 4,
+      "patternTag": "Facility costs",
+      "termA": {
+        "text": "utilities",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "amenities",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "The monthly rent covers all shared amenities but excludes utilities.",
+        "question": "Is electricity included in the rent?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, electricity is extra",
+            "isCorrect": true,
+            "feedback": "Correct. Utilities (electricity, water) are excluded, while amenities (gym, lounge) are covered."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, all bills are covered",
+            "isCorrect": false,
+            "feedback": "Incorrect. Utilities are basic services like power and water, which are excluded here."
+          }
+        ]
+      },
+      "explain": "Utilities are essential services like electricity, water, and gas. Amenities are extra features for convenience, like a gym, lounge, or shared kitchen.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our monthly "
+            },
+            {
+              "text": "utility bill",
+              "tone": "a",
+              "arrow": "electricity and water charges",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " increased due to high energy consumption."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The building offers premium "
+            },
+            {
+              "text": "amenities",
+              "tone": "b",
+              "arrow": "extra convenience features",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " like a shared rooftop terrace."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Building Expenses vs Features",
+        "headers": [
+          "Category",
+          "Examples",
+          "Billing Status"
+        ],
+        "rows": [
+          {
+            "word": "Utilities",
+            "senseA": "Electricity, water, gas",
+            "senseB": "Usually billed by usage"
+          },
+          {
+            "word": "Amenities",
+            "senseA": "Gym, lounge, parking",
+            "senseB": "Often included in base rent"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, always check if "
+          },
+          {
+            "text": "utilities",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " are included in the lease price or billed separately."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Are "
+            },
+            {
+              "text": "utilities",
+              "tone": "a"
+            },
+            {
+              "text": " included in our commercial lease?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, we pay for electricity separately, but shared "
+            },
+            {
+              "text": "amenities",
+              "tone": "b"
+            },
+            {
+              "text": " are free."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efficient-renewable",
+      "number": 5,
+      "patternTag": "Energy use",
+      "termA": {
+        "text": "energy-efficient",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "renewable energy",
+        "pos": "n phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "We installed energy-efficient lighting to lower our monthly consumption.",
+        "question": "Does this mean the office now runs on solar power?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it just uses less power",
+            "isCorrect": true,
+            "feedback": "Correct. Energy-efficient means using less power to do the same job, not necessarily using renewable sources."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it uses green power",
+            "isCorrect": false,
+            "feedback": "Incorrect. Renewable energy refers to the source (like solar or wind); efficient refers to low consumption."
+          }
+        ]
+      },
+      "explain": "Energy-efficient means using less electricity or fuel to perform a task. Renewable energy refers to power from naturally replenished sources like solar or wind.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The property management installed "
+            },
+            {
+              "text": "energy-efficient",
+              "tone": "a",
+              "arrow": "uses less power",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " heating systems."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our company committed to sourcing all electricity from "
+            },
+            {
+              "text": "renewable energy",
+              "tone": "b",
+              "arrow": "solar or wind power",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Source",
+            "sub": "Renewable energy (solar)",
+            "tone": "b"
+          },
+          {
+            "label": "2. Deliver",
+            "sub": "Power grid transmission",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Consume",
+            "sub": "Energy-efficient appliances",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A building can use "
+          },
+          {
+            "text": "energy-efficient",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " appliances even if its power comes from traditional fossil fuels."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Property Management Office",
+    "date": "October 14",
+    "subject": "Annual Lease Renewal & Premises Inspection",
+    "paragraphs": [
+      [
+        {
+          "text": "Attention all occupants of the "
+        },
+        {
+          "text": "commercial space",
+          "entryId": "commercialSpace"
+        },
+        {
+          "text": " at 400 Metro Parkway. As we approach the annual "
+        },
+        {
+          "text": "lease renewal",
+          "entryId": "leaseRenewal"
+        },
+        {
+          "text": " period, "
+        },
+        {
+          "text": "property management",
+          "entryId": "propertyManagement"
+        },
+        {
+          "text": " is conducting safety inspections across the entire "
+        },
+        {
+          "text": "premises",
+          "entryId": "premises"
+        },
+        {
+          "text": ". Please report any issues in the "
+        },
+        {
+          "text": "common area",
+          "entryId": "commonArea"
+        },
+        {
+          "text": " directly to the "
+        },
+        {
+          "text": "building manager",
+          "entryId": "buildingManager"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "To submit a "
+        },
+        {
+          "text": "maintenance request",
+          "entryId": "maintenanceRequest"
+        },
+        {
+          "text": ", please use the online portal. Additionally, tenants are reminded that the upcoming "
+        },
+        {
+          "text": "utility bill",
+          "entryId": "utilityBill"
+        },
+        {
+          "text": " will reflect seasonal heating adjustments. Thank you for helping us maintain a safe environment."
+        }
+      ]
+    ],
+    "entries": {
+      "commercialSpace": {
+        "id": "commercialSpace",
+        "term": "commercial space",
+        "pos": "n phrase",
+        "meaning": "area available for business use",
+        "commonUse": "lease commercial space",
+        "watchFor": "Available for viewing doesn't mean rented.",
+        "spokenText": "We are looking to lease a new commercial space."
+      },
+      "leaseRenewal": {
+        "id": "leaseRenewal",
+        "term": "lease renewal",
+        "pos": "n phrase",
+        "meaning": "extension or new term of a rental contract",
+        "commonUse": "negotiate lease renewal",
+        "watchFor": "Under discussion does not mean renewal accepted.",
+        "spokenText": "The lease renewal is scheduled for next month."
+      },
+      "propertyManagement": {
+        "id": "propertyManagement",
+        "term": "property management",
+        "pos": "n phrase",
+        "meaning": "administration of property and associated services",
+        "commonUse": "property management company",
+        "watchFor": "Management of property differs from ownership.",
+        "spokenText": "Please contact property management for key replacements."
+      },
+      "premises": {
+        "id": "premises",
+        "term": "premises",
+        "pos": "n (plural)",
+        "meaning": "building or area used by a business or organization",
+        "commonUse": "leave the premises",
+        "watchFor": "Premises as location is usually plural; premise in logic means assumption.",
+        "spokenText": "No smoking is allowed on the premises."
+      },
+      "commonArea": {
+        "id": "commonArea",
+        "term": "common area",
+        "pos": "n phrase",
+        "meaning": "space shared by occupants",
+        "commonUse": "maintain common areas",
+        "watchFor": "Common here means shared, not frequent.",
+        "spokenText": "The lobby is a shared common area."
+      },
+      "buildingManager": {
+        "id": "buildingManager",
+        "term": "building manager",
+        "pos": "n phrase",
+        "meaning": "person overseeing building arrangements and operations",
+        "commonUse": "notify building manager",
+        "watchFor": "Not necessarily the landlord or company's own manager.",
+        "spokenText": "The building manager resolved the heating issue."
+      },
+      "maintenanceRequest": {
+        "id": "maintenanceRequest",
+        "term": "maintenance request",
+        "pos": "n phrase",
+        "meaning": "request to fix or inspect a facility problem",
+        "commonUse": "submit maintenance request",
+        "watchFor": "Request submitted does not mean service is already performed.",
+        "spokenText": "I submitted a maintenance request for the broken lock."
+      },
+      "utilityBill": {
+        "id": "utilityBill",
+        "term": "utility bill",
+        "pos": "n phrase",
+        "meaning": "statement of charges for basic services",
+        "commonUse": "pay a utility bill",
+        "watchFor": "A bill states an amount due; receipt confirms payment.",
+        "spokenText": "The utility bill is due on the first of the month."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The company decided to ",
+        "options": [
+          "relocate",
+          "under renovation"
+        ],
+        "correct": "relocate",
+        "after": " to a modern facility in Chicago.",
+        "why": "Relocate is the verb meaning to move to a new site."
+      },
+      {
+        "id": "sl-2",
+        "before": "The ",
+        "options": [
+          "landlord",
+          "tenant"
+        ],
+        "correct": "landlord",
+        "after": " owns the building and collects rent on the first of each month.",
+        "why": "The landlord is the owner who collects rent, while the tenant is the renter."
+      },
+      {
+        "id": "sl-3",
+        "before": "Because the office was leased ",
+        "options": [
+          "unfurnished",
+          "furnished"
+        ],
+        "correct": "unfurnished",
+        "after": " we had to purchase desks and filing cabinets.",
+        "why": "Unfurnished means empty, requiring the renter to buy furniture."
+      },
+      {
+        "id": "sl-4",
+        "before": "The new office building offers excellent ",
+        "options": [
+          "amenities",
+          "utilities"
+        ],
+        "correct": "amenities",
+        "after": " such as a fitness center and a rooftop garden.",
+        "why": "Gyms and gardens are amenities (convenience features), not utilities (basic services like water/power)."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What did the landlord agree to do?",
+        "options": [
+          "Delay the contract signing.",
+          "Cancel the rental agreement."
+        ],
+        "correct": "Delay the contract signing.",
+        "transcript": [
+          {
+            "text": "The landlord agreed to "
+          },
+          {
+            "text": "postpone",
+            "tone": "a"
+          },
+          {
+            "text": " the lease renewal until next month."
+          }
+        ],
+        "why": "Postpone means to delay to a later date, not to cancel."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "When is the deadline for the request?",
+        "options": [
+          "By Friday at the latest.",
+          "Starting on Friday morning."
+        ],
+        "correct": "By Friday at the latest.",
+        "transcript": [
+          {
+            "text": "We must submit the maintenance request "
+          },
+          {
+            "text": "no later than",
+            "tone": "b"
+          },
+          {
+            "text": " Friday."
+          }
+        ],
+        "why": "No later than Friday sets Friday as the final cutoff deadline."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "Security officers are authorized to remove unauthorized individuals from the ",
+      "options": [
+        "premises",
+        "promises"
+      ],
+      "correct": "premises",
+      "promptAfter": " immediately.",
+      "contrastNote": "You saw premises (building or land area) in the notice above. Promises are commitments to do something."
+    }
+  },
+  "recap": [
+    {
+      "lead": "under renovation vs relocate",
+      "summary": "Under renovation means remodeling the current space, while relocate means moving the business to a new address."
+    },
+    {
+      "lead": "tenant vs landlord",
+      "summary": "The tenant is the renter who occupies the space; the landlord is the owner who collects the rent."
+    },
+    {
+      "lead": "furnished vs unfurnished",
+      "summary": "Furnished spaces include desks and chairs; unfurnished spaces are empty and require setup."
+    },
+    {
+      "lead": "utilities vs amenities",
+      "summary": "Utilities are essential services like power and water; amenities are extra conveniences like gyms or lounges."
+    },
+    {
+      "lead": "energy-efficient vs renewable energy",
+      "summary": "Energy-efficient means using less power; renewable energy refers to green sources like solar or wind."
+    }
+  ]
+}

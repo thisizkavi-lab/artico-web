@@ -1,0 +1,331 @@
+{
+  "cards": [
+    {
+      "id": "surplus-deficit",
+      "patternTag": "Financial balance",
+      "question": "市は集めた資金よりも多くの支出をしましたか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、資金に余りがありました",
+          "feedback": "正解です。surplus（黒字・余剰）は、歳入が支出を上回り、資金が余ることを意味します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、予算を超過しました",
+          "feedback": "不正解です。集めた資金よりも多く支出することは deficit（赤字・不足）であり、surplus ではありません。"
+        }
+      ],
+      "explain": "収入や資源が、支出や必要量を上回っている場合は surplus を使用します。支出が収入を上回っている場合は deficit を使用します。",
+      "heroGlosses": [
+        "市は予算の黒字（surplus）を出して会計年度を終えました。",
+        "予期せぬ運営費の発生により、1万ドルの赤字（deficit）が生じました。"
+      ],
+      "heroArrows": [
+        [
+          "余剰資金あり"
+        ],
+        [
+          "資金の不足"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "surplus（目標超過）",
+        "labelB": "deficit（目標未満）"
+      },
+      "note": "財務報告書において、surplus はプラスの純貯蓄を示し、deficit は組織が損失を出して運営されたことを意味します。",
+      "dialogueGlosses": [
+        "今四半期、当部門は赤字（deficit）に直面するでしょうか？",
+        "いいえ、経費削減策のおかげで、十分な黒字（surplus）を確保できました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "revenue-profit",
+      "patternTag": "Earnings contrast",
+      "question": "revenue と最終的な profit は同じものですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、profit は経費を差し引いた残りのことです",
+          "feedback": "その通りです。revenue は経費を差し引く前の総収入であり、profit は経費を差し引いた後の純利益です。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、これらは全く同じ意味の用語です",
+          "feedback": "いいえ。revenue は総売上高であり、profit はすべての経費を差し引いた後の純利益です。"
+        }
+      ],
+      "explain": "revenue は経費を差し引く前の総収入です。profit はすべての経費を支払った後に残る実際の財務的利益です。",
+      "heroGlosses": [
+        "その新製品ラインは高い売上（revenue）を上げました。",
+        "運営費を差し引いた結果、当社の純利益（profit）はわずかなものでした。"
+      ],
+      "heroArrows": [
+        [
+          "総売上収入"
+        ],
+        [
+          "手元に残るお金"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Revenue",
+            "sub": "総売上高"
+          },
+          {
+            "label": "2. Deduct Costs",
+            "sub": "諸経費・税金の差し引き"
+          },
+          {
+            "label": "3. Net Profit",
+            "sub": "手元に残る実際の利益"
+          }
+        ]
+      },
+      "note": "運営費が高すぎる場合、企業は莫大な売上（revenue）があっても利益（profit）を出せないことがあります。",
+      "dialogueGlosses": [],
+      "noticeGloss": "当社の年間売上（revenue）は記録的な水準に達したものの、変動費の上昇により、全体的な利益（profit）率は制限されました。"
+    },
+    {
+      "id": "forecast-target",
+      "patternTag": "Expectation vs Goal",
+      "question": "forecast は、達成が保証された業績目標のことですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、データに基づく予測値です",
+          "feedback": "正解です。forecast は将来起こることの予測であり、target は達成したい目標です。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、公式なノルマのことです",
+          "feedback": "いいえ。forecast は分析的な予測であり、target は達成を目指す目標です。"
+        }
+      ],
+      "explain": "forecast は現在の根拠に基づく現実的な将来予測値です。target は具体的な、達成を目指す業績水準や目標です。",
+      "heroGlosses": [
+        "最新の財務予測（forecast）は、着実な成長を示唆しています。",
+        "経営陣はチームに対して野心的な売上目標（target）を設定しました。"
+      ],
+      "heroArrows": [
+        [
+          "データ予測"
+        ],
+        [
+          "目指す目標"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "データが示す予測展開",
+            "okLabel": "可能性高",
+            "blockedLabel": "可能性低"
+          },
+          {
+            "sub": "達成を目指す目標",
+            "okLabel": "目標達成",
+            "blockedLabel": "目標未達"
+          }
+        ]
+      },
+      "note": "TOEICの長文では、市場環境の変化に応じて forecast（予測）が変動することがありますが、target（目標）は公式な基準として維持されます。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "deposit-withdraw",
+      "patternTag": "Banking transaction",
+      "question": "このアクションは口座にお金を増やすものですか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、お金を入れます",
+          "feedback": "正解です。deposit は口座にお金を入れることであり、withdraw は口座からお金を引き出すことです。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、お金を引き出します",
+          "feedback": "不正解です。お金を引き出すことは withdraw であり、deposit は資金を入金することです。"
+        }
+      ],
+      "explain": "deposit は銀行口座にお金を入れることを意味します。withdraw は口座からお金を引き出すことを意味します。",
+      "heroGlosses": [
+        "現金を当社の法人口座に直接入金（deposit）してください。",
+        "クライアントはサプライヤーに支払うために資金を引き出す（withdraw）必要がありました。"
+      ],
+      "heroArrows": [
+        [
+          "お金を入れる"
+        ],
+        [
+          "お金を出す"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "一般的な銀行口座の取引",
+        "headers": [
+          "取引アクション",
+          "資金の移動方向",
+          "残高への影響"
+        ],
+        "rows": [
+          {
+            "senseA": "口座への入金",
+            "senseB": "残高が増加する"
+          },
+          {
+            "senseA": "口座からの出金",
+            "senseB": "残高が減少する"
+          },
+          {
+            "senseA": "口座間の移動",
+            "senseB": "全体の増減なし"
+          }
+        ]
+      },
+      "note": "名詞の形にも注意しましょう。deposit は口座残高を増やし、withdrawal は残高を減らします。",
+      "dialogueGlosses": [
+        "会議の参加費に必要な現金を十分に引き出し（withdraw）ましたか？",
+        "いいえ、小切手を入金（deposit）して、代わりにオンラインで支払うことにしました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "payer-payee",
+      "patternTag": "Transaction roles",
+      "question": "payee はお金を受け取る人のことですか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、受け取り手です",
+          "feedback": "正解です。payee は資金の受け取り手であり、payer は支払いを行う人です。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、支払う人です",
+          "feedback": "不正解です。payer が支払う人であり、payee が支払いを受け取る人です。"
+        }
+      ],
+      "explain": "payer は資金を提供する個人または団体です。payee は資金を受け取る個人または団体です。",
+      "heroGlosses": [
+        "銀行は小切手を決済する前に、支払人（payer）の本人確認を行いました。",
+        "この欄に受取人（payee）の名前を記入してください。"
+      ],
+      "heroArrows": [
+        [
+          "支払う側"
+        ],
+        [
+          "受け取る側"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Payer (支払人)",
+            "sub": "支払いを開始する"
+          },
+          {
+            "label": "2. Bank Transfer (銀行振込)",
+            "sub": "資金を処理する"
+          },
+          {
+            "label": "3. Payee (受取人)",
+            "sub": "資金を受け取る"
+          }
+        ]
+      },
+      "note": "公式な請求書や銀行振込において、payer に請求が行われ、payee に入金されます。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "四半期予算の見直しと口座ガイドライン",
+    "paragraphGlosses": [
+      "来会計年度の更新された予算（budget）ガイドラインをご確認ください。予測される赤字（deficit）を回避するため、すべての部門は予算内（within budget）で運営する必要があります。",
+      "健全なキャッシュフロー（cash flow）を維持するため、クライアントからの小切手はすべて直ちに入金（deposit）してください。当座貸越手数料の発生を防ぐため、口座残高（account balance）が必要最低限（minimum）の額を上回るようにしてください。"
+    ],
+    "entries": {
+      "budget": {
+        "meaning": "計画された資金の制限または配分",
+        "watchFor": "budget は計画であり、実際の支出額ではありません。"
+      },
+      "fiscalYear": {
+        "meaning": "会計および財務報告に使用される1年間",
+        "watchFor": "暦年（1月-12月）と一致しないことがあります。"
+      },
+      "withinBudget": {
+        "meaning": "予算制限を超えないこと",
+        "watchFor": "予算上限ぴったりも含みます。"
+      },
+      "deficit": {
+        "meaning": "必要量に対する不足、または収入に対する支出の超過",
+        "watchFor": "deficit は surplus の対義語です。"
+      },
+      "cashFlow": {
+        "meaning": "一定期間におけるビジネスへの資金の流入と流出",
+        "watchFor": "cash flow はタイミングに関するものであり、総利益だけを指すものではありません。"
+      },
+      "deposit": {
+        "meaning": "銀行口座にお金を入れること",
+        "watchFor": "賃貸契約の敷金（security deposit）とは異なります。"
+      },
+      "accountBalance": {
+        "meaning": "特定の時点で口座に記録されている金額",
+        "watchFor": "未処理の取引が含まれていない場合があります。"
+      },
+      "minimum": {
+        "meaning": "必要とされる最低限の金額または水準",
+        "watchFor": "下限を設定するものであり、上限ではありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "優れたコスト管理により手元に余った資金ができることが、surplus（黒字）です。",
+      "revenue は、経費が差し引かれる前の総売上高のことです。",
+      "target は達成するために設定する目標であるのに対し、forecast は将来何が起こるかの予測です。",
+      "payer は、送金のための資金を提供しなければならない側のことです。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "財務部長は予算について何と言いましたか？",
+        "options": [
+          "余剰資金が残っています。",
+          "手持ち以上の支出をしてしまいました。"
+        ],
+        "transcriptGloss": "残念ながら、今四半期は予算赤字（deficit）の状態で運営しています。",
+        "why": "deficit は不足を意味し、手持ち以上の支出をしたことを示しています。"
+      },
+      {
+        "id": "lt-2",
+        "question": "事務員は現金についてどうすべきですか？",
+        "options": [
+          "現金を銀行口座に入れる。",
+          "現金を銀行口座から引き出す。"
+        ],
+        "transcriptGloss": "銀行が閉まる前に、現金を入金（deposit）してください。",
+        "why": "deposit は口座にお金を入れることを意味します。"
+      }
+    ],
+    "confusableNote": "Complimentary（iが入る）は「無料の」という意味です。Complementary（eが入る）は「お互いを引き立て合う、補完的な」という意味です。"
+  },
+  "recap": [
+    "surplus は余った資金のことであり、deficit は使いすぎによる資金不足のことです。",
+    "revenue は入ってくるお金の総額であり、profit はすべての経費を支払った後に残るお金のことです。",
+    "forecast はデータに基づく予測であり、target は達成すべき公式な目標のことです。",
+    "deposit は口座にお金を入れることであり、withdraw はお金を引き出すことです。",
+    "payer はお金を送る側であり、payee はお金を受け取る側です。"
+  ]
+}

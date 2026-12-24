@@ -1,0 +1,1023 @@
+{
+  "id": "19",
+  "domainId": "05",
+  "title": "Contracts, Insurance & Compliance",
+  "subtitle": "Agreements, renewals, coverage limits, liability, and official rules.",
+  "cards": [
+    {
+      "id": "claim-settlement",
+      "number": 1,
+      "patternTag": "Status chain",
+      "termA": {
+        "text": "claim",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "settlement",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The logistics firm filed a claim for the damaged cargo.",
+        "question": "Has the firm received the payout yet?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is still being reviewed",
+            "isCorrect": true,
+            "feedback": "Correct. Filing a claim is only the initial request. The payout or resolution comes later with the settlement."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the money was paid",
+            "isCorrect": false,
+            "feedback": "Not yet. A claim is just the request; it does not guarantee approval or immediate payment."
+          }
+        ]
+      },
+      "explain": "A claim is the initial request for payment under an insurance policy. A settlement is the final agreement or payment resolving that claim.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The logistics firm filed a "
+            },
+            {
+              "text": "claim",
+              "tone": "a",
+              "arrow": "initial request for payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the damaged cargo."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The insurer offered a "
+            },
+            {
+              "text": "settlement",
+              "tone": "b",
+              "arrow": "final agreed payout",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to resolve the dispute "
+            },
+            {
+              "text": "within ten days",
+              "tone": "b",
+              "arrow": "time window",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Incident",
+            "sub": "Damage occurs",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Claim",
+            "sub": "File request form",
+            "tone": "a"
+          },
+          {
+            "label": "3. Review",
+            "sub": "Insurer assesses",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Settlement",
+            "sub": "Final payout agreed",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC passages, filing a "
+          },
+          {
+            "text": "claim or claim form",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is just the first step. Do not assume the policyholder has received any money until a "
+          },
+          {
+            "text": "settlement",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is officially reached."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Did the insurer approve our "
+            },
+            {
+              "text": "claim",
+              "tone": "a"
+            },
+            {
+              "text": " for the water damage?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Not yet, but they are proposing a "
+            },
+            {
+              "text": "settlement",
+              "tone": "b"
+            },
+            {
+              "text": " by Friday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negotiation-agreement",
+      "number": 2,
+      "patternTag": "Status chain",
+      "termA": {
+        "text": "negotiation",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "contract",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "Contract negotiations with the supplier will continue next week.",
+        "question": "Is there a legally binding deal in place right now?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are still discussing",
+            "isCorrect": true,
+            "feedback": "Exactly. Negotiations mean discussions are ongoing. A binding contract does not exist until both parties sign."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the deal is finalized",
+            "isCorrect": false,
+            "feedback": "Incorrect. Ongoing negotiations mean terms are still being debated and nothing is signed."
+          }
+        ]
+      },
+      "explain": "Negotiation refers to the active discussions and bargaining process. A contract is the final, legally binding written agreement signed by both parties.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Contract "
+            },
+            {
+              "text": "negotiations",
+              "tone": "a",
+              "arrow": "discussions ongoing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " with the supplier will continue next week."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Both parties finally signed the "
+            },
+            {
+              "text": "contract",
+              "tone": "b",
+              "arrow": "binding agreement",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " yesterday afternoon."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Offer",
+            "sub": "Initial proposal",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Negotiation",
+            "sub": "Bargaining terms",
+            "tone": "a"
+          },
+          {
+            "label": "3. Agreement",
+            "sub": "Verbal consensus",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Contract",
+            "sub": "Signed & binding",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch out for timeline traps. If an email mentions "
+          },
+          {
+            "text": "negotiating rates",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", the prices are not set yet. They only become "
+          },
+          {
+            "text": "binding",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " once the contract is signed."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Legal Department · Apex Retail",
+        "subject": "Supplier Agreement Status",
+        "parts": [
+          {
+            "text": "Please note that we are still in "
+          },
+          {
+            "text": "negotiations",
+            "tone": "a"
+          },
+          {
+            "text": " regarding the delivery schedule. Do not order inventory until the final "
+          },
+          {
+            "text": "contract",
+            "tone": "b"
+          },
+          {
+            "text": " has been signed by both parties."
+          }
+        ]
+      }
+    },
+    {
+      "id": "premium-coverage",
+      "number": 3,
+      "patternTag": "Fee vs Benefit",
+      "termA": {
+        "text": "premium",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "coverage",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "Our monthly insurance premium will increase by ten percent.",
+        "question": "Does this increase refer to the amount we pay or the protection we get?",
+        "choices": [
+          {
+            "id": "pay",
+            "label": "The amount we pay",
+            "isCorrect": true,
+            "feedback": "Correct. The premium is the regular fee paid to the insurer to keep the policy active."
+          },
+          {
+            "id": "protection",
+            "label": "The protection we get",
+            "isCorrect": false,
+            "feedback": "No. Coverage refers to the protection or risks included. Premium is the cost of that coverage."
+          }
+        ]
+      },
+      "explain": "The premium is the monetary fee paid to maintain an insurance policy. Coverage is the scope of protection or specific risks the policy covers.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our monthly insurance "
+            },
+            {
+              "text": "premium",
+              "tone": "a",
+              "arrow": "regular fee paid",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " will increase by ten percent."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The policy provides "
+            },
+            {
+              "text": "coverage",
+              "tone": "b",
+              "arrow": "scope of protection",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for water damage but "
+            },
+            {
+              "text": "excludes fire",
+              "tone": "b",
+              "arrow": "policy exclusion",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Insurance Policy Cost vs Protection",
+        "headers": [
+          "Term",
+          "Financial Role",
+          "TOEIC Context"
+        ],
+        "rows": [
+          {
+            "word": "premium",
+            "senseA": "Regular payment (n)",
+            "senseB": "The bill sent to the policyholder monthly or annually"
+          },
+          {
+            "word": "coverage",
+            "senseA": "Scope of protection (n)",
+            "senseB": "What risks (theft, fire, liability) are paid for"
+          },
+          {
+            "word": "deductible",
+            "senseA": "Out-of-pocket cost (n)",
+            "senseB": "The initial amount the insured pays before coverage kicks in"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "premium",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (the cost of the policy) with "
+          },
+          {
+            "text": "coverage",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (the actual protection). A higher premium often buys broader coverage, but they are distinct concepts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fine-fee",
+      "number": 4,
+      "patternTag": "Penalty vs Charge",
+      "termA": {
+        "text": "fine",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "premium",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "The company had to pay a heavy fine for safety violations.",
+        "question": "Was this payment a standard service charge?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it was a penalty",
+            "isCorrect": true,
+            "feedback": "Correct. A fine is a monetary penalty imposed for breaking a rule or law, not a standard fee."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it was a regular fee",
+            "isCorrect": false,
+            "feedback": "Incorrect. Regular fees are standard costs; a fine is specifically a punishment for non-compliance."
+          }
+        ]
+      },
+      "explain": "A fine is a financial penalty imposed for violating a rule, law, or contract clause. A premium is a standard, scheduled payment made to maintain insurance coverage.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The company had to pay a heavy "
+            },
+            {
+              "text": "fine",
+              "tone": "a",
+              "arrow": "penalty for violation",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for safety violations."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We must pay our annual "
+            },
+            {
+              "text": "premium",
+              "tone": "b",
+              "arrow": "standard policy fee",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to keep the policy active."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Types of Corporate Payments",
+        "headers": [
+          "Payment Type",
+          "Trigger",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "fine",
+            "senseA": "Rule violation / penalty",
+            "senseB": "Paying $500 for late filing of compliance forms"
+          },
+          {
+            "word": "premium",
+            "senseA": "Standard service maintenance",
+            "senseB": "Paying $120 monthly for medical insurance"
+          },
+          {
+            "word": "deductible",
+            "senseA": "Claim activation",
+            "senseB": "Paying the first $1,000 of a repair bill"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, a "
+          },
+          {
+            "text": "fine",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " always indicates that a rule or regulation was "
+          },
+          {
+            "text": "violated",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ". Standard business operations involve premiums, fees, and charges, not fines."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Why did we receive this "
+            },
+            {
+              "text": "fine",
+              "tone": "a"
+            },
+            {
+              "text": " from the city?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "It is a penalty because we missed the permit "
+            },
+            {
+              "text": "renewal",
+              "tone": "b"
+            },
+            {
+              "text": " deadline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prohibit-restrict",
+      "number": 5,
+      "patternTag": "Limit & rule",
+      "termA": {
+        "text": "prohibit",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "restrict",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "The new compliance policy restricts internet use during work hours.",
+        "question": "Is internet use completely banned?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is only limited",
+            "isCorrect": true,
+            "feedback": "Correct. Restrict means to limit or put boundaries on something, whereas prohibit means to ban it completely."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is totally forbidden",
+            "isCorrect": false,
+            "feedback": "Incorrect. Restricting means setting limits (e.g., only for work tasks), not a total ban."
+          }
+        ]
+      },
+      "explain": "Prohibit means to forbid an action completely. Restrict means to limit, control, or keep an action within certain bounds.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Safety regulations "
+            },
+            {
+              "text": "prohibit",
+              "tone": "a",
+              "arrow": "completely forbid",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " taking photos inside the laboratory."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The contract "
+            },
+            {
+              "text": "restricts",
+              "tone": "b",
+              "arrow": "limits or controls",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " subcontracting to approved local vendors."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "prohibit (total ban)",
+            "sub": "Zero access allowed",
+            "tone": "a",
+            "marker": "No Entry",
+            "splitPct": 20,
+            "okSide": "right",
+            "okLabel": "None",
+            "blockedLabel": "Forbidden"
+          },
+          {
+            "label": "restrict (limited access)",
+            "sub": "Allowed under conditions",
+            "tone": "b",
+            "marker": "Limit Gate",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Allowed",
+            "blockedLabel": "Restricted"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Pay close attention to "
+          },
+          {
+            "text": "prohibit vs restrict",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " in policy updates. If access is restricted, you can still enter under "
+          },
+          {
+            "text": "certain conditions",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "; if it is prohibited, entry is never allowed."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Compliance Office · SafeGuard Insurance",
+    "date": "October 24",
+    "subject": "Policy Renewal & Compliance Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that your current commercial liability "
+        },
+        {
+          "text": "insurance policy",
+          "entryId": "insurancePolicy"
+        },
+        {
+          "text": " is approaching its "
+        },
+        {
+          "text": "expiration",
+          "entryId": "expiration"
+        },
+        {
+          "text": " date on November 30. To ensure continuous "
+        },
+        {
+          "text": "coverage",
+          "entryId": "coverage"
+        },
+        {
+          "text": ", you must submit your "
+        },
+        {
+          "text": "renewal",
+          "entryId": "renewal"
+        },
+        {
+          "text": " application before that date."
+        }
+      ],
+      [
+        {
+          "text": "Please review the updated contract "
+        },
+        {
+          "text": "clause",
+          "entryId": "clause"
+        },
+        {
+          "text": " regarding policy "
+        },
+        {
+          "text": "exclusions",
+          "entryId": "exclusions"
+        },
+        {
+          "text": ". To remain "
+        },
+        {
+          "text": "compliant",
+          "entryId": "compliant"
+        },
+        {
+          "text": " with regional safety laws, policyholders must fulfill all safety "
+        },
+        {
+          "text": "obligations",
+          "entryId": "obligations"
+        },
+        {
+          "text": " outlined in Section 4."
+        }
+      ]
+    ],
+    "entries": {
+      "insurancePolicy": {
+        "id": "insurancePolicy",
+        "term": "insurance policy",
+        "pos": "n",
+        "meaning": "written insurance agreement describing coverage and terms",
+        "commonUse": "renew an insurance policy",
+        "watchFor": "A policy is the formal contract, not just a temporary quote.",
+        "spokenText": "Your commercial insurance policy will expire next month."
+      },
+      "expiration": {
+        "id": "expiration",
+        "term": "expiration",
+        "pos": "n",
+        "meaning": "end of validity",
+        "commonUse": "expiration date",
+        "watchFor": "Once expiration occurs, coverage is no longer active.",
+        "spokenText": "The expiration of the contract is set for November 30."
+      },
+      "coverage": {
+        "id": "coverage",
+        "term": "coverage",
+        "pos": "n",
+        "meaning": "extent of risks or services included in insurance",
+        "commonUse": "insurance coverage",
+        "watchFor": "Coverage may exclude specific events like natural disasters.",
+        "spokenText": "We need to verify if our coverage includes water damage."
+      },
+      "renewal": {
+        "id": "renewal",
+        "term": "renewal",
+        "pos": "n",
+        "meaning": "continuation of an agreement for a further term",
+        "commonUse": "renewal notice",
+        "watchFor": "Receiving a renewal notice does not mean you have paid or renewed yet.",
+        "spokenText": "The renewal application must be submitted online."
+      },
+      "clause": {
+        "id": "clause",
+        "term": "clause",
+        "pos": "n",
+        "meaning": "specific provision or section in a contract",
+        "commonUse": "cancellation clause",
+        "watchFor": "A clause is a single part of the contract, not the entire document.",
+        "spokenText": "Please read the cancellation clause carefully."
+      },
+      "exclusions": {
+        "id": "exclusions",
+        "term": "exclusions",
+        "pos": "n plural",
+        "meaning": "specific events or items not covered under policy terms",
+        "commonUse": "policy exclusions",
+        "watchFor": "Exclusions mean the insurer will not pay for those specific losses.",
+        "spokenText": "The policy exclusions are listed on page five."
+      },
+      "compliant": {
+        "id": "compliant",
+        "term": "compliant",
+        "pos": "adj",
+        "meaning": "meeting or conforming to a rule, standard, or law",
+        "commonUse": "compliant with regulations",
+        "watchFor": "Compliant is the adjective; compliance is the noun.",
+        "spokenText": "Our facility must remain compliant with safety codes."
+      },
+      "obligations": {
+        "id": "obligations",
+        "term": "obligations",
+        "pos": "n plural",
+        "meaning": "required responsibilities under rules or agreements",
+        "commonUse": "fulfill obligations",
+        "watchFor": "Obligations are mandatory, unlike optional benefits.",
+        "spokenText": "Both parties must fulfill their contractual obligations."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "Because the client requested several changes, the contract is still under ",
+        "options": [
+          "negotiation",
+          "contract"
+        ],
+        "correct": "negotiation",
+        "after": " and has not been signed.",
+        "why": "Since it has not been signed and changes are being requested, it is still in the negotiation phase."
+      },
+      {
+        "id": "sl-2",
+        "before": "The policyholder filed a ",
+        "options": [
+          "claim",
+          "settlement"
+        ],
+        "correct": "claim",
+        "after": " immediately after the storm damaged the warehouse roof.",
+        "why": "A policyholder files a claim (the request) first; the settlement is the final resolution."
+      },
+      {
+        "id": "sl-3",
+        "before": "To keep your medical insurance active, you must pay the monthly ",
+        "options": [
+          "premium",
+          "fine"
+        ],
+        "correct": "premium",
+        "after": " by the first of each month.",
+        "why": "A premium is the regular fee to maintain insurance, whereas a fine is a penalty for a violation."
+      },
+      {
+        "id": "sl-4",
+        "before": "The building safety codes strictly ",
+        "options": [
+          "prohibit",
+          "restrict"
+        ],
+        "correct": "prohibit",
+        "after": " blocking emergency exits under any circumstances.",
+        "why": "Blocking emergency exits is completely forbidden (prohibited), not just limited (restricted)."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the contract?",
+        "options": [
+          "It is currently being negotiated.",
+          "It has been officially signed."
+        ],
+        "correct": "It is currently being negotiated.",
+        "transcript": [
+          {
+            "text": "We are still in contract "
+          },
+          {
+            "text": "negotiations",
+            "tone": "a"
+          },
+          {
+            "text": " with the vendor regarding the pricing clause."
+          }
+        ],
+        "why": "The speaker says they are 'still in contract negotiations,' meaning the contract is not yet signed."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What does the policy cover?",
+        "options": [
+          "It excludes water damage.",
+          "It provides coverage for water damage."
+        ],
+        "correct": "It excludes water damage.",
+        "transcript": [
+          {
+            "text": "Please note that the new policy lists water damage as one of its primary "
+          },
+          {
+            "text": "exclusions",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "An exclusion means that specific risk is not covered by the insurance policy."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The facility manager made sure the building was fully ",
+      "options": [
+        "compliant",
+        "complimentary"
+      ],
+      "correct": "compliant",
+      "promptAfter": " with the latest environmental regulations.",
+      "contrastNote": "Compliant means meeting rules or standards. Complimentary means free of charge or expressing praise."
+    }
+  },
+  "recap": [
+    {
+      "lead": "claim vs settlement",
+      "summary": "A claim is the initial request for payment; a settlement is the final agreed resolution."
+    },
+    {
+      "lead": "negotiation vs contract",
+      "summary": "Negotiations are ongoing discussions; a contract is the final signed, binding agreement."
+    },
+    {
+      "lead": "premium vs coverage",
+      "summary": "A premium is the fee paid to maintain insurance; coverage is the scope of protection provided."
+    },
+    {
+      "lead": "fine vs premium",
+      "summary": "A fine is a financial penalty for a violation; a premium is a standard payment for insurance."
+    },
+    {
+      "lead": "prohibit vs restrict",
+      "summary": "Prohibit means to completely forbid; restrict means to limit or control within boundaries."
+    }
+  ]
+}

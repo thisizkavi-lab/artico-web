@@ -1,0 +1,1081 @@
+{
+  "id": "24",
+  "domainId": "06",
+  "track": "shared",
+  "title": "Technology, Culture, Science & Mind",
+  "subtitle": "Digital access vs privacy, preserving heritage, scientific progress, cognition, and media bias.",
+  "cards": [
+    {
+      "id": "digital-divide-vs-data-privacy",
+      "number": 1,
+      "patternTag": "Tech & society",
+      "termA": {
+        "text": "digital divide",
+        "pos": "n phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "data privacy",
+        "pos": "n phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "CA",
+        "line": "The government wants to provide free tablets to low-income families, but some worry that these pre-installed devices will track user habits without consent.",
+        "question": "Which issue is raised by the worry over tracking user habits?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Data privacy",
+            "isCorrect": true,
+            "feedback": "Tracking user habits without consent directly threatens personal data privacy."
+          },
+          {
+            "id": "opt-b",
+            "label": "Digital divide",
+            "isCorrect": false,
+            "feedback": "Providing free tablets addresses the digital divide, but tracking is a privacy concern."
+          }
+        ]
+      },
+      "explain": "The digital divide refers to the gap between those with access to modern technology and those without, whereas data privacy concerns the protection of personal information from unauthorized access or monitoring.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Providing free community broadband is a practical way to bridge the "
+            },
+            {
+              "text": "digital divide",
+              "tone": "a",
+              "arrow": "access gap",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in rural areas."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Users are becoming increasingly concerned about "
+            },
+            {
+              "text": "data privacy",
+              "tone": "b",
+              "arrow": "info protection",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " when using free social media platforms."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Access vs Protection",
+        "headers": [
+          "Concept",
+          "Primary Focus",
+          "Key Challenge"
+        ],
+        "rows": [
+          {
+            "word": "Digital Divide",
+            "senseA": "Equal access to technology",
+            "senseB": "Infrastructure and digital literacy"
+          },
+          {
+            "word": "Data Privacy",
+            "senseA": "Protection of personal records",
+            "senseB": "Consent and security regulations"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS essays, do not confuse the lack of technology access, known as the "
+          },
+          {
+            "text": "digital divide",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", with the security of personal information, which is "
+          },
+          {
+            "text": "data privacy",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "parts": [
+          {
+            "text": "Notice: Library IT Policy. While we aim to bridge the "
+          },
+          {
+            "text": "digital divide",
+            "tone": "a",
+            "arrow": "access gap",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " by offering free public terminals, users must remain vigilant about "
+          },
+          {
+            "text": "data privacy",
+            "tone": "b",
+            "arrow": "personal info protection",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " by logging out of all personal accounts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "preserve-vs-modernise",
+      "number": 2,
+      "patternTag": "Heritage debates",
+      "termA": {
+        "text": "preserve",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "modernise",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "The city council wants to install solar panels and double-glazed windows on the exterior of the historic 19th-century library.",
+        "question": "What is the council trying to do to the library's infrastructure?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Preserve it",
+            "isCorrect": false,
+            "feedback": "Preserving would mean keeping the original exterior materials unchanged."
+          },
+          {
+            "id": "opt-b",
+            "label": "Modernise it",
+            "isCorrect": true,
+            "feedback": "Adding solar panels and double-glazed windows is an effort to modernise the building's energy systems."
+          }
+        ]
+      },
+      "explain": "To preserve is to keep something in its original state and save it from decay, while to modernise is to adapt it to modern needs, technology, or tastes.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It is vital to "
+            },
+            {
+              "text": "preserve",
+              "tone": "a",
+              "arrow": "keep intact",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the original timber frames of the historic town hall."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The university plans to "
+            },
+            {
+              "text": "modernise",
+              "tone": "b",
+              "arrow": "update systems",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " its campus facilities to improve energy efficiency."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Assess Site",
+            "sub": "Identify historic value",
+            "tone": "a"
+          },
+          {
+            "label": "2. Preserve Character",
+            "sub": "Protect original materials",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Modernise Safely",
+            "sub": "Install modern fire exits",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When discussing heritage, balance the need to "
+          },
+          {
+            "text": "preserve",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " historical integrity with the practical need to "
+          },
+          {
+            "text": "modernise",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for safety and accessibility."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must "
+            },
+            {
+              "text": "preserve",
+              "tone": "a",
+              "arrow": "keep original",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the old railway station rather than tearing it down."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "I agree, but we still need to "
+            },
+            {
+              "text": "modernise",
+              "tone": "b",
+              "arrow": "update features",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the platforms so they are wheelchair accessible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakthrough-vs-incremental",
+      "number": 3,
+      "patternTag": "Scientific progress",
+      "termA": {
+        "text": "breakthrough",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "incremental",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The research team spent five years making tiny adjustments to the solar cell design, slowly increasing its efficiency by 0.1% each month.",
+        "question": "How would you describe the nature of this scientific progress?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Incremental",
+            "isCorrect": true,
+            "feedback": "Slow, steady, step-by-step improvements are described as incremental."
+          },
+          {
+            "id": "opt-b",
+            "label": "A breakthrough",
+            "isCorrect": false,
+            "feedback": "A breakthrough is a sudden, dramatic discovery, not a series of tiny monthly adjustments."
+          }
+        ]
+      },
+      "explain": "A breakthrough is a sudden, dramatic, and important discovery, whereas incremental progress refers to small, steady, step-by-step improvements over time.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The discovery of penicillin was a major medical "
+            },
+            {
+              "text": "breakthrough",
+              "tone": "a",
+              "arrow": "sudden discovery",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " that saved millions of lives."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Most scientific progress is "
+            },
+            {
+              "text": "incremental",
+              "tone": "b",
+              "arrow": "step-by-step",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", built on years of small, quiet experiments."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Scientific Progress Models",
+        "unit": "% contribution",
+        "bars": [
+          {
+            "label": "Incremental Steps",
+            "value": 85,
+            "display": "85%",
+            "tone": "b",
+            "note": "steady daily progress"
+          },
+          {
+            "label": "Sudden Breakthroughs",
+            "value": 15,
+            "display": "15%",
+            "tone": "a",
+            "note": "rare paradigm shifts"
+          }
+        ],
+        "takeaway": "While breakthroughs capture headlines, incremental steps drive the bulk of scientific progress."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Writing Task 2, use "
+          },
+          {
+            "text": "breakthrough",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for revolutionary discoveries, and "
+          },
+          {
+            "text": "incremental",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to describe steady, evolutionary development."
+          }
+        ]
+      },
+      "notice": {
+        "parts": [
+          {
+            "text": "Research Grant Report: While the public celebrates the occasional "
+          },
+          {
+            "text": "breakthrough",
+            "tone": "a",
+            "arrow": "sudden major discovery",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " in battery chemistry, the industry relies on "
+          },
+          {
+            "text": "incremental",
+            "tone": "b",
+            "arrow": "step-by-step",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " improvements in manufacturing efficiency to lower costs year on year."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cognitive-vs-emotional",
+      "number": 4,
+      "patternTag": "Mind & behaviour",
+      "termA": {
+        "text": "cognitive",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "emotional",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The study measured how well participants could recall long sequences of numbers while under high levels of stress.",
+        "question": "What kind of task is the recall of number sequences?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "A cognitive task",
+            "isCorrect": true,
+            "feedback": "Recalling numbers involves memory and mental processing, which are cognitive functions."
+          },
+          {
+            "id": "opt-b",
+            "label": "An emotional task",
+            "isCorrect": false,
+            "feedback": "While stress is emotional, the actual task of recalling numbers is cognitive."
+          }
+        ]
+      },
+      "explain": "Cognitive relates to conscious mental activities, such as thinking, reasoning, and remembering, whereas emotional relates to feelings, moods, and psychological states.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Puzzles and reading can help maintain "
+            },
+            {
+              "text": "cognitive",
+              "tone": "a",
+              "arrow": "mental processing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " function as people age."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Children need "
+            },
+            {
+              "text": "emotional",
+              "tone": "b",
+              "arrow": "feeling-based",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " support from parents to build self-confidence."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Cognitive vs Emotional Domains",
+        "headers": [
+          "Domain",
+          "Mental Processes",
+          "IELTS Context"
+        ],
+        "rows": [
+          {
+            "word": "Cognitive",
+            "senseA": "Memory, logic, and attention",
+            "senseB": "Academic performance and problem solving"
+          },
+          {
+            "word": "Emotional",
+            "senseA": "Feelings, empathy, and mood",
+            "senseB": "Student motivation and workplace stress"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In essays on education or psychology, distinguish between intellectual or "
+          },
+          {
+            "text": "cognitive",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " development and psychological or "
+          },
+          {
+            "text": "emotional",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " well-being."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The new educational software focuses heavily on "
+            },
+            {
+              "text": "cognitive",
+              "tone": "a",
+              "arrow": "thinking skills",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " development, like spatial reasoning."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "That is excellent, but we cannot ignore the "
+            },
+            {
+              "text": "emotional",
+              "tone": "b",
+              "arrow": "feeling-based",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " aspects of learning, such as building resilience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "misinformation-vs-bias",
+      "number": 5,
+      "patternTag": "Media literacy",
+      "termA": {
+        "text": "misinformation",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "bias",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The newspaper report on the election only interviewed candidates from one political party, completely ignoring the other side.",
+        "question": "What does this one-sided reporting primarily demonstrate?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Misinformation",
+            "isCorrect": false,
+            "feedback": "Misinformation refers to false facts. One-sided reporting is a matter of bias, even if the facts presented are true."
+          },
+          {
+            "id": "opt-b",
+            "label": "Bias",
+            "isCorrect": true,
+            "feedback": "Only interviewing one political party shows a clear, one-sided perspective, which is bias."
+          }
+        ]
+      },
+      "explain": "Misinformation is false or inaccurate information spread regardless of intent, while bias is a systematic inclination or prejudice toward one perspective, often leading to unfair representation.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Social media platforms struggle to stop the rapid spread of "
+            },
+            {
+              "text": "misinformation",
+              "tone": "a",
+              "arrow": "false information",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " during public health crises."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The editor was accused of "
+            },
+            {
+              "text": "bias",
+              "tone": "b",
+              "arrow": "one-sided framing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " because the paper consistently supported the ruling party."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating Media Content",
+        "rows": [
+          {
+            "source": "The article claimed the city budget was cut by 90%, which was a typo for 9%.",
+            "claim": "The article is a clear example of political bias.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "A factual error is misinformation, not necessarily intentional bias."
+          },
+          {
+            "source": "The news channel only interviewed opponents of the new transit line.",
+            "claim": "The coverage demonstrates a clear bias.",
+            "verdict": "TRUE",
+            "tone": "b",
+            "why": "One-sided framing of real events represents bias."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In media studies topics, remember that "
+          },
+          {
+            "text": "misinformation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " means the facts are wrong, whereas "
+          },
+          {
+            "text": "bias",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means the presentation of facts is unfair or one-sided."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The article was full of outright "
+            },
+            {
+              "text": "misinformation",
+              "tone": "a",
+              "arrow": "false claims",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", claiming the vaccine contained microchips."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Indeed, but even mainstream reports show a clear "
+            },
+            {
+              "text": "bias",
+              "tone": "b",
+              "arrow": "one-sidedness",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by only interviewing corporate executives."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an academic article",
+    "from": "IELTS Reading Part 3 · Academic Journal",
+    "date": "Part 3 · 2 min read",
+    "subject": "Digital Heritage Archives & Media Literacy",
+    "paragraphs": [
+      [
+        {
+          "text": "The "
+        },
+        {
+          "text": "digital transformation",
+          "entryId": "e1"
+        },
+        {
+          "text": " of historical archives has accelerated rapidly over the past decade. While "
+        },
+        {
+          "text": "digitisation",
+          "entryId": "e2"
+        },
+        {
+          "text": " allows institutions to preserve fragile manuscripts, it also highlights the persistent "
+        },
+        {
+          "text": "digital divide",
+          "entryId": "e3"
+        },
+        {
+          "text": ". Many rural communities lack the high-speed "
+        },
+        {
+          "text": "broadband",
+          "entryId": "e4"
+        },
+        {
+          "text": " infrastructure required to access these digital collections, limiting their engagement with their own "
+        },
+        {
+          "text": "cultural identity",
+          "entryId": "e5"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "Furthermore, the integration of "
+        },
+        {
+          "text": "generative AI",
+          "entryId": "e6"
+        },
+        {
+          "text": " to categorise these archives introduces new challenges. Researchers must develop strong "
+        },
+        {
+          "text": "media literacy",
+          "entryId": "e8"
+        },
+        {
+          "text": " to identify "
+        },
+        {
+          "text": "algorithmic bias",
+          "entryId": "e7"
+        },
+        {
+          "text": ". Without critical evaluation, automated systems may perpetuate historical prejudices, turning a tool of preservation into a source of systematic misinformation."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "digital transformation",
+        "pos": "n",
+        "meaning": "broad changes in processes and activities enabled by digital technology",
+        "commonUse": "Often used to describe organizational or societal shifts toward digital systems.",
+        "watchFor": "Not just buying computers, but changing how things are done.",
+        "spokenText": "The university's digital transformation made all lectures accessible online."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "digitisation",
+        "pos": "n",
+        "meaning": "conversion of information into digital form",
+        "commonUse": "Used when talking about scanning physical documents or photos.",
+        "watchFor": "Do not confuse with digital transformation, which is broader.",
+        "spokenText": "The digitisation of the ancient library took over five years."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "digital divide",
+        "pos": "n",
+        "meaning": "unequal access to and ability to benefit from digital technology",
+        "commonUse": "Discussed in essays about social inequality and education.",
+        "watchFor": "Not limited to whether a household has internet access; skills matter too.",
+        "spokenText": "The digital divide became obvious when students had to study from home."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "broadband",
+        "pos": "n",
+        "meaning": "high-capacity internet connection",
+        "commonUse": "Used in discussions about infrastructure and connectivity.",
+        "watchFor": "Not an exact universal speed classification in every context.",
+        "spokenText": "Without reliable broadband, rural businesses struggle to compete."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "cultural identity",
+        "pos": "n",
+        "meaning": "sense of belonging linked to shared culture or cultural experience",
+        "commonUse": "Used in essays about globalisation, language, and heritage.",
+        "watchFor": "Not necessarily fixed or shared uniformly by everyone in a group.",
+        "spokenText": "Preserving our mother tongue is essential for maintaining our cultural identity."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "generative AI",
+        "pos": "n",
+        "meaning": "AI systems that produce new output such as text or images",
+        "commonUse": "Highly relevant in modern essays about technology and creativity.",
+        "watchFor": "Generated content is not automatically factual.",
+        "spokenText": "Generative AI can write essays, but it often invents facts."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "algorithmic bias",
+        "pos": "n",
+        "meaning": "systematic unfair or distorting patterns in algorithm outputs or operation",
+        "commonUse": "Used in discussions about technology ethics and social justice.",
+        "watchFor": "A single mistake alone does not establish systematic bias.",
+        "spokenText": "The hiring software showed algorithmic bias by favoring male applicants."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "media literacy",
+        "pos": "n",
+        "meaning": "ability to critically understand and use media information",
+        "commonUse": "Used in education and sociology contexts regarding news consumption.",
+        "watchFor": "Not simply frequent use of media, but critical understanding.",
+        "spokenText": "Schools must teach media literacy to help students identify fake news."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The government's new initiative aims to bridge the ",
+        "options": [
+          "digital divide",
+          "data privacy"
+        ],
+        "correct": "digital divide",
+        "after": " by providing free laptops to low-income students.",
+        "why": "Bridging a gap in access refers to the digital divide, not data privacy."
+      },
+      {
+        "id": "s2",
+        "before": "To protect your ",
+        "options": [
+          "data privacy",
+          "digital divide"
+        ],
+        "correct": "data privacy",
+        "after": ", you should never reuse passwords across multiple websites.",
+        "why": "Reusing passwords is a security risk that threatens personal data privacy."
+      },
+      {
+        "id": "s3",
+        "before": "The museum committee voted to ",
+        "options": [
+          "preserve",
+          "modernise"
+        ],
+        "correct": "preserve",
+        "after": " the ancient facade rather than tearing it down for a glass front.",
+        "why": "Keeping the original facade intact is an act of preservation."
+      },
+      {
+        "id": "s4",
+        "before": "We need to ",
+        "options": [
+          "modernise",
+          "preserve"
+        ],
+        "correct": "modernise",
+        "after": " our payment systems to accept contactless cards and mobile wallets.",
+        "why": "Updating systems to use current technology is modernising them."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Does the speaker believe scientific progress is mostly sudden or gradual?",
+        "options": [
+          "Mostly sudden breakthroughs",
+          "Mostly gradual, incremental steps"
+        ],
+        "correct": "Mostly gradual, incremental steps",
+        "transcript": [
+          {
+            "text": "While the media loves a dramatic "
+          },
+          {
+            "text": "breakthrough",
+            "tone": "a"
+          },
+          {
+            "text": ", the reality of scientific progress is that it is overwhelmingly "
+          },
+          {
+            "text": "incremental",
+            "tone": "b"
+          },
+          {
+            "text": ", built on years of small, quiet experiments."
+          }
+        ],
+        "why": "The speaker states that scientific progress is overwhelmingly incremental, despite media focus on breakthroughs."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What is the main issue with the article according to the speaker?",
+        "options": [
+          "It contains factual misinformation",
+          "It displays a systematic bias"
+        ],
+        "correct": "It displays a systematic bias",
+        "transcript": [
+          {
+            "text": "The article did not contain outright "
+          },
+          {
+            "text": "misinformation",
+            "tone": "a"
+          },
+          {
+            "text": ", but its selective choice of sources showed a clear "
+          },
+          {
+            "text": "bias",
+            "tone": "b"
+          },
+          {
+            "text": " against the local council."
+          }
+        ],
+        "why": "The speaker notes the article did not contain misinformation (false facts) but did show bias (one-sided source selection)."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The report contained actual ",
+      "options": [
+        "misinformation",
+        "bias"
+      ],
+      "correct": "misinformation",
+      "promptAfter": " because it stated that the population had doubled, which was mathematically impossible.",
+      "contrastNote": "Misinformation refers to factually incorrect data, whereas bias refers to a one-sided presentation of facts."
+    }
+  },
+  "recap": [
+    {
+      "lead": "digital divide vs data privacy",
+      "summary": "The digital divide is about unequal access to technology, while data privacy is about protecting personal information."
+    },
+    {
+      "lead": "preserve vs modernise",
+      "summary": "To preserve is to keep something in its original state, while to modernise is to update it for current needs."
+    },
+    {
+      "lead": "breakthrough vs incremental",
+      "summary": "A breakthrough is a sudden, major discovery, whereas incremental progress happens through small, steady steps."
+    },
+    {
+      "lead": "cognitive vs emotional",
+      "summary": "Cognitive relates to thinking, memory, and logic, while emotional relates to feelings and psychological states."
+    },
+    {
+      "lead": "misinformation vs bias",
+      "summary": "Misinformation is factually incorrect information, while bias is a one-sided or unfair perspective."
+    }
+  ]
+}

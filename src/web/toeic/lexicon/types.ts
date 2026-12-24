@@ -217,6 +217,7 @@ export interface LexiconChapterMeta {
   titleJa: string
   subtitle: string
   subtitleJa: string
+  wordsPreview?: string
   entryCount: number
   coreCount: number
 }

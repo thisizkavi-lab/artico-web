@@ -1,0 +1,342 @@
+{
+  "cards": [
+    {
+      "id": "replace-vs-convert-into",
+      "patternTag": "地图重建",
+      "question": "哪个动词短语最适合描述这次重建？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "用体育馆代替学校",
+          "feedback": "由于原建筑被拆除，并在原址上新建了建筑，因此 'replace' 是正确的术语。"
+        },
+        {
+          "id": "opt-b",
+          "label": "将学校改建为体育馆",
+          "feedback": "当保留原建筑结构但改变其用途时，我们使用 'convert into'。"
+        }
+      ],
+      "explain": "当现有结构被完全拆除以腾出空间建造新结构时，使用 'replace'。当物理结构保留但其内部功能或布局发生改变时，使用 'convert into'。",
+      "heroGlosses": [
+        "废弃的仓库被一排现代联排别墅所取代。",
+        "这座19世纪的工厂被改建成了豪华阁楼公寓。"
+      ],
+      "heroArrows": [
+        [
+          "拆除并替代"
+        ],
+        [
+          "内部改变用途"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 拆除仓库",
+            "sub": "结构消失"
+          },
+          {
+            "label": "2. 建造公寓",
+            "sub": "替代路径"
+          },
+          {
+            "label": "3. 保留仓库外壳",
+            "sub": "结构保留"
+          },
+          {
+            "label": "4. 重新设计内部",
+            "sub": "改建路径"
+          }
+        ]
+      },
+      "note": "在雅思写作 Task 1 中，仔细观察建筑物的占地面积是否发生变化。完全拆除需要使用 replace，而结构保留则需要使用 convert into。",
+      "dialogueGlosses": [
+        "我应该写他们把旧船厂改建成了购物中心吗？",
+        "不，地图显示船厂首先被完全清理干净了，所以他们实际上是用购物中心替代了它。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "to-the-north-of-vs-in-the-north-of",
+      "patternTag": "外部与内部",
+      "question": "你应该如何描述这个新停车场的位置？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "它建在校园的北面（校园外）。",
+          "feedback": "正确。'To the north of' 表示停车场在校园边界之外。"
+        },
+        {
+          "id": "opt-b",
+          "label": "它建在校园的北部（校园内）。",
+          "feedback": "错误。'In the north of' 意味着停车场位于校园内部的北部区域。"
+        }
+      ],
+      "explain": "'To the north of' 将物体置于另一个区域的边界完全之外。'In the north of' 将物体置于该区域最北部的内部。",
+      "heroGlosses": [
+        "镇子北面（镇外）新建了一个住宅区。",
+        "镇子北部（镇内）新建了一家医疗诊所。"
+      ],
+      "heroArrows": [
+        [
+          "镇边界之外"
+        ],
+        [
+          "北部区域之内"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "空间边界",
+        "headers": [
+          "短语",
+          "相对于边界的位置",
+          "地图特征示例"
+        ],
+        "rows": [
+          {
+            "senseA": "完全在边界之外",
+            "senseB": "在城墙外新建的停车场"
+          },
+          {
+            "senseA": "在北部区域之内",
+            "senseB": "在公园北部区域内新建的游乐场"
+          }
+        ]
+      },
+      "note": "使用错误的介词会完全扭曲地图描述。务必检查新特征是在主边界之外 (to the north of) 还是之内 (in the north of)。",
+      "dialogueGlosses": [],
+      "noticeGloss": "在描写地图变化时，避免使用 'above' 或 'at the top of' 等模糊词汇。相反，应使用精确的罗盘方位词，例如用 to the north of 表示外部特征，用 in the north of 表示内部特征。"
+    },
+    {
+      "id": "adjacent-to-vs-surrounded-by",
+      "patternTag": "边界精确度",
+      "question": "哪种描述在地理上是准确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "学校与池塘相邻。",
+          "feedback": "正确。'Adjacent to' 表示紧邻或在某一边共享边界。"
+        },
+        {
+          "id": "opt-b",
+          "label": "学校被池塘环绕。",
+          "feedback": "错误。'Surrounded by' 表示四周被包围，而这里并非如此。"
+        }
+      ],
+      "explain": "当两个特征相邻或共享公共边界时，使用 'adjacent to'。只有当一个特征四周完全被另一个元素包围时，才使用 'surrounded by'。",
+      "heroGlosses": [
+        "新停车场位于主航站楼旁边。",
+        "这个小岛完全被水包围。"
+      ],
+      "heroArrows": [
+        [
+          "紧邻 / 接壤"
+        ],
+        [
+          "四周包围"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "分析地图边界",
+        "rows": [
+          {
+            "why": "学校仅在两侧与湖相邻，并非四周被包围。"
+          },
+          {
+            "why": "树木将游乐场四周完全包围。"
+          }
+        ]
+      },
+      "note": "注意不要夸大空间关系。如果一座建筑在森林旁边，它是与其相邻 (adjacent to)，而不是被其包围 (surrounded by)。",
+      "dialogueGlosses": [
+        "我可以说住宅区被树木包围吗？",
+        "只有当树木在四周都有时才可以。看地图，树木只在东面，所以它只是与森林相邻。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "evaporate-vs-condense",
+      "patternTag": "过程循环",
+      "question": "这两个阶段的正确术语是什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "先蒸发，后凝结",
+          "feedback": "正确。加热液体使其变为气体是蒸发；冷却气体使其变为液体是凝结。"
+        },
+        {
+          "id": "opt-b",
+          "label": "先凝结，后蒸发",
+          "feedback": "错误。凝结是冷却阶段，而蒸发是加热阶段。"
+        }
+      ],
+      "explain": "'Evaporate' 指液体转化为气体或蒸气的物理过程，通常通过加热实现。'Condense' 指相反的过程，即气体冷却并重新转化为液体。",
+      "heroGlosses": [
+        "混合物被加热，导致水分蒸发，留下固体盐。",
+        "随着管道中的热蒸汽冷却，它开始重新凝结成纯水。"
+      ],
+      "heroArrows": [
+        [
+          "液体转化为蒸气"
+        ],
+        [
+          "蒸气转化为液体"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 对液体加热",
+            "sub": "温度升高"
+          },
+          {
+            "label": "2. 液体转化为气体",
+            "sub": "蒸发"
+          },
+          {
+            "label": "3. 冷却气体",
+            "sub": "温度下降"
+          },
+          {
+            "label": "4. 气体转化为液体",
+            "sub": "凝结"
+          }
+        ]
+      },
+      "note": "在自然或工业过程图中，寻找温度变化。加热导致蒸发，而冷却导致凝结。",
+      "dialogueGlosses": [],
+      "noticeGloss": "在描述水循环或蒸馏时，确保使用主动动词。水不会凭空消失；它蒸发 (evaporates) 到大气中，并最终在那里凝结 (condense) 形成云。"
+    },
+    {
+      "id": "subsequently-vs-simultaneously",
+      "patternTag": "步骤时序",
+      "question": "哪个副词正确描述了这两个分类任务是如何发生的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "同时",
+          "feedback": "正确。'Simultaneously' 意为在完全相同的时间发生。"
+        },
+        {
+          "id": "opt-b",
+          "label": "随后",
+          "feedback": "错误。'Subsequently' 意为随后发生，按顺序进行。"
+        }
+      ],
+      "explain": "使用 'subsequently' 来描述在序列中前一个事件之后发生的动作。使用 'simultaneously' 来描述两个或多个在完全相同的时间发生的动作。",
+      "heroGlosses": [
+        "金属被熔化，随后被倒入模具中冷却。",
+        "液体被加热，同时被机械臂搅拌。"
+      ],
+      "heroArrows": [
+        [
+          "随后 / 下一步"
+        ],
+        [
+          "同时"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "在前一步骤之后发生",
+            "okLabel": "下一阶段",
+            "blockedLabel": "同一时间"
+          },
+          {
+            "sub": "在完全相同的时间发生",
+            "okLabel": "并行",
+            "blockedLabel": "顺序"
+          }
+        ]
+      },
+      "note": "为了在连贯与衔接上获得高分，请丰富你的过渡词。对顺序阶段使用 subsequently，对并行步骤使用 simultaneously。",
+      "dialogueGlosses": [
+        "玻璃的粉碎是在清洗阶段之后 (subsequently) 发生的吗？",
+        "是的，必须先清洗，随后粉碎。它们不是同时进行的。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在 Task 1 报告中",
+    "subject": "报告范文节选",
+    "paragraphGlosses": [
+      "该地图展示了旧工业港口是如何重建的。废弃的码头区被清理干净，为现代码头腾出空间。主运河的北面（运河外）建造了一个新的住宅区，而旧海关大楼则被改建成了海事博物馆。",
+      "在回收过程中，玻璃瓶首先按颜色分类。随后，它们通过粉碎机被破碎成碎玻璃。然后，这种材料在熔炉中加热直至熔化，以便重新塑造成新的玻璃罐。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "被移除以允许建造或放置另一个事物",
+        "watchFor": "确保旧项目是被移除的项目，而新项目紧跟在该短语之后。"
+      },
+      "e2": {
+        "meaning": "建造或竖立某种物理实体",
+        "watchFor": "不要混淆动词 construct 与名词 construction。"
+      },
+      "e3": {
+        "meaning": "位于另一个特征的北面且在其外部",
+        "watchFor": "不要与 'in the north of' 混淆，后者表示在北部区域的内部。"
+      },
+      "e4": {
+        "meaning": "将现有结构的功能或形式改变为另一种",
+        "watchFor": "使用 'convert into'，而不是 'converted as' 或 'converted to be'。"
+      },
+      "e5": {
+        "meaning": "根据共同特征将物品组织成组",
+        "watchFor": "分类 (sorting) 是指归类，而不是清洁或清洗。"
+      },
+      "e6": {
+        "meaning": "在序列中较早的事件之后发生",
+        "watchFor": "标记时间顺序，而不是因果关系。"
+      },
+      "e7": {
+        "meaning": "通过某个设备、阶段或物理空间",
+        "watchFor": "与 'pass into' 区分开，后者表示进入并留在容器中。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "由于原结构被完全拆除，'replaced' 是正确的动词。",
+      "'To the north of' 表示完全在边界之外的位置。",
+      "'Adjacent to' 是正确的，因为学校只是紧邻水域，而不是四周被包围。",
+      "加热液体使其转化为蒸汽是蒸发的过程。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "旧火车站结构将会发生什么变化？",
+        "options": [
+          "它将被拆除并替代。",
+          "它将被保留并改变用途。"
+        ],
+        "transcriptGloss": "在拟议的规划中，旧火车站将被改建为一个社区中心。",
+        "why": "'Convert into' 意味着保留现有结构并改变其功能。"
+      },
+      {
+        "id": "l2",
+        "question": "分类和转移是同时发生的吗？",
+        "options": [
+          "是的，它们同时发生。",
+          "不是，一个在另一个之后发生。"
+        ],
+        "transcriptGloss": "原料分类后，随后被转移到熔化室。",
+        "why": "'Subsequently' 表示顺序关系，意味着一个事件在另一个事件之后发生。"
+      }
+    ],
+    "confusableNote": "当旧结构被完全拆除以腾出空间建造新事物时，使用 'replace'；当保留原结构但改变其功能时，使用 'convert into'。"
+  },
+  "recap": [
+    "Replace 意味着拆除并建造新事物；convert into 意味着保留结构但改变其用途。",
+    "To the north of 意味着在边界之外；in the north of 意味着在边界北部的内部。",
+    "Adjacent to 意味着紧邻或接壤；surrounded by 意味着四周完全被包围。",
+    "Evaporate 是液体通过加热转化为气体；condense 是气体通过冷却转化为液体。",
+    "Subsequently 意味着在序列中随后发生；simultaneously 意味着在完全相同的时间发生。"
+  ]
+}

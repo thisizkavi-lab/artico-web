@@ -1449,3 +1449,24 @@ body:has(.notebook[open]) { overflow:hidden }
 .ie2-ref .demo-body>header { font-size:15px }
 .ie2-ref .exam .mock-actions>button { padding:10px 9px;font-size:14px }
 }
+
+
+/* English-primary headings with quiet support language labels */
+.ie2-bilingual-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.ie2-support-sub,
+.ie2-tile-support {
+  display: block;
+  font-size: 13px;
+  font-weight: 520;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.ie2-tile-support {
+  margin-top: -2px;
+  margin-bottom: 6px;
+}

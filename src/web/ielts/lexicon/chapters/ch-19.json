@@ -1,0 +1,1067 @@
+{
+  "id": "19",
+  "domainId": "05",
+  "track": "shared",
+  "title": "Part 3: Qualifying, Trade-offs & Change",
+  "subtitle": "Spoken hedging, weighing compromises, generational trends, and short vs long-term framing.",
+  "cards": [
+    {
+      "id": "on-balance-vs-to-be-honest",
+      "number": 1,
+      "patternTag": "Spoken stance",
+      "termA": {
+        "text": "on balance",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "to be honest",
+        "pos": "phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "IE",
+        "line": "The candidate wants to summarize their evaluation of urban density after discussing both its pros and cons.",
+        "question": "Which phrase best signals that the candidate has weighed both sides before reaching a conclusion?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "on balance",
+            "isCorrect": true,
+            "feedback": "On balance signals that you have weighed the positive and negative arguments to reach a reasoned conclusion."
+          },
+          {
+            "id": "opt-b",
+            "label": "to be honest",
+            "isCorrect": false,
+            "feedback": "To be honest introduces a candid personal opinion or admission, rather than a balanced evaluation."
+          }
+        ]
+      },
+      "explain": "Use 'on balance' when you want to show the examiner you are weighing competing factors to reach a fair conclusion. Use 'to be honest' to introduce a frank, direct personal perspective or to admit a limitation in your knowledge.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I think, "
+            },
+            {
+              "text": "on balance",
+              "tone": "a",
+              "arrow": "all things considered",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", the benefits of remote work outweigh the drawbacks."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Well, "
+            },
+            {
+              "text": "to be honest",
+              "tone": "b",
+              "arrow": "frankly speaking",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", I found the presentation quite repetitive."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Weighing vs. Candid Admission",
+        "headers": [
+          "Phrase",
+          "Function",
+          "Typical IELTS Context"
+        ],
+        "rows": [
+          {
+            "word": "on balance",
+            "senseA": "Weighs pros and cons to reach a final judgment",
+            "senseB": "Part 3: Evaluating policy outcomes"
+          },
+          {
+            "word": "to be honest",
+            "senseA": "Signals a direct, personal, or slightly critical view",
+            "senseB": "Part 1 or 3: Admitting personal limits"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "on balance",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to demonstrate critical thinking, and reserve "
+          },
+          {
+            "text": "to be honest",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for personal admissions."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Do you think living in cities is better than the countryside?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Well, "
+            },
+            {
+              "text": "to be honest",
+              "tone": "b",
+              "arrow": "frankly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", I prefer rural life, but "
+            },
+            {
+              "text": "on balance",
+              "tone": "a",
+              "arrow": "overall",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", cities offer far better career opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tend-to-vs-always",
+      "number": 2,
+      "patternTag": "Spoken hedging",
+      "termA": {
+        "text": "tend to",
+        "pos": "v phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "always",
+        "pos": "adv",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The candidate is asked if older people struggle with modern smartphones.",
+        "question": "Which response avoids an inaccurate, absolute generalization?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "They tend to prefer simpler interfaces, though many are highly tech-savvy.",
+            "isCorrect": true,
+            "feedback": "Tend to correctly hedges the statement, acknowledging a general pattern without claiming it applies to everyone."
+          },
+          {
+            "id": "opt-b",
+            "label": "They always struggle with technology because they did not grow up with it.",
+            "isCorrect": false,
+            "feedback": "Always is an absolute claim that is easily disproven and sounds unacademic in Part 3."
+          }
+        ]
+      },
+      "explain": "In IELTS Speaking Part 3, absolute words like 'always' make your arguments vulnerable to counterexamples. Softening your claims with 'tend to' shows academic maturity and precision.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Older generations "
+            },
+            {
+              "text": "tend to",
+              "tone": "a",
+              "arrow": "generally do",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " value job stability more than younger workers."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Young people "
+            },
+            {
+              "text": "always",
+              "tone": "b",
+              "arrow": "without exception",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " use social media to get their news these days."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "tend to",
+            "sub": "General trend (hedged)",
+            "tone": "a",
+            "marker": "Most cases",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Hedged",
+            "blockedLabel": "Absolute"
+          },
+          {
+            "label": "always",
+            "sub": "Absolute claim (unhedged)",
+            "tone": "b",
+            "marker": "100% of cases",
+            "splitPct": 100,
+            "okSide": "right",
+            "okLabel": "Absolute",
+            "blockedLabel": "Hedged"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Replace absolute terms like "
+          },
+          {
+            "text": "always",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " with hedged phrases like "
+          },
+          {
+            "text": "tend to",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to make your arguments more robust."
+          }
+        ]
+      },
+      "notice": {
+        "from": "IELTS Examiner Feedback Report",
+        "subject": "Avoiding Overgeneralization in Part 3",
+        "parts": [
+          {
+            "text": "Candidates who use "
+          },
+          {
+            "text": "tend to",
+            "tone": "a",
+            "arrow": "generally do",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " score higher than those who rely on absolute terms like "
+          },
+          {
+            "text": "always",
+            "tone": "b",
+            "arrow": "without exception",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "trade-off-vs-drawback",
+      "number": 3,
+      "patternTag": "Compromise vs flaw",
+      "termA": {
+        "text": "trade-off",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "drawback",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "The candidate is discussing the decision to build high-density housing: it reduces green space but solves the housing shortage.",
+        "question": "Which term best describes this situation of balancing a gain against a loss?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "trade-off",
+            "isCorrect": true,
+            "feedback": "A trade-off involves a compromise where you accept a loss in one area to achieve a gain in another."
+          },
+          {
+            "id": "opt-b",
+            "label": "drawback",
+            "isCorrect": false,
+            "feedback": "A drawback is simply a disadvantage or negative point, without the concept of a balanced compromise."
+          }
+        ]
+      },
+      "explain": "A 'trade-off' is a strategic compromise where you accept a negative outcome in exchange for a positive one. A 'drawback' is simply a negative feature or disadvantage of a situation.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "There is a "
+            },
+            {
+              "text": "trade-off",
+              "tone": "a",
+              "arrow": "balanced compromise",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " between economic growth and environmental preservation."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The main "
+            },
+            {
+              "text": "drawback",
+              "tone": "b",
+              "arrow": "disadvantage",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of living in the suburbs is the long daily commute."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating Urban Planning Decisions",
+        "rows": [
+          {
+            "source": "We got faster commutes but lost green space.",
+            "claim": "This is a classic trade-off.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "It balances a clear gain (speed) against a clear loss (nature)."
+          },
+          {
+            "source": "The new transit system is incredibly noisy.",
+            "claim": "This is a trade-off.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "The noise is simply a drawback, as nothing is gained directly from the noise itself."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "trade-off",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when discussing policy compromises, and "
+          },
+          {
+            "text": "drawback",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when listing simple disadvantages."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Is the new toll road a good idea?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "It's a "
+            },
+            {
+              "text": "trade-off",
+              "tone": "a",
+              "arrow": "balanced compromise",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ". We save time, but the "
+            },
+            {
+              "text": "drawback",
+              "tone": "b",
+              "arrow": "disadvantage",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is the high daily cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shift-away-from-vs-hold-on-to",
+      "number": 4,
+      "patternTag": "Social change",
+      "termA": {
+        "text": "shift away from",
+        "pos": "phrasal v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "hold on to",
+        "pos": "phrasal v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The candidate is describing how younger generations are abandoning traditional cable TV while older generations refuse to give it up.",
+        "question": "Which combination of phrasal verbs accurately describes these opposing trends?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Young people shift away from cable, while older people hold on to it.",
+            "isCorrect": true,
+            "feedback": "Shift away from describes the transition in behavior, while hold on to describes retaining the old habit."
+          },
+          {
+            "id": "opt-b",
+            "label": "Young people hold on to cable, while older people shift away from it.",
+            "isCorrect": false,
+            "feedback": "This reverses the meaning of both phrasal verbs."
+          }
+        ]
+      },
+      "explain": "Use 'shift away from' to describe a societal transition or movement away from a traditional habit. Use 'hold on to' to describe the preservation or retention of traditional customs, values, or methods.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We are seeing a clear "
+            },
+            {
+              "text": "shift away from",
+              "tone": "a",
+              "arrow": "transition from",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " physical retail stores toward online shopping."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Many communities still "
+            },
+            {
+              "text": "hold on to",
+              "tone": "b",
+              "arrow": "keep or retain",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " their local cultural festivals."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Traditional Habit",
+            "sub": "Using physical cash daily",
+            "tone": "b"
+          },
+          {
+            "label": "2. Transition",
+            "sub": "Shift away from paper currency",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Retention",
+            "sub": "Hold on to cash for emergencies",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Contrast a "
+          },
+          {
+            "text": "shift away from",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " modern trends with the desire to "
+          },
+          {
+            "text": "hold on to",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " traditional values."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Sociological Review · Abstract",
+        "subject": "Generational Consumer Habits",
+        "parts": [
+          {
+            "text": "While younger demographics "
+          },
+          {
+            "text": "shift away from",
+            "tone": "a",
+            "arrow": "transition from",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " traditional retail, older generations continue to "
+          },
+          {
+            "text": "hold on to",
+            "tone": "b",
+            "arrow": "keep using",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " physical storefronts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "long-run-vs-short-term",
+      "number": 5,
+      "patternTag": "Time horizon",
+      "termA": {
+        "text": "in the long run",
+        "pos": "phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "in the short term",
+        "pos": "phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The candidate is discussing the economic impact of installing solar panels: they are expensive today but save money over the next twenty years.",
+        "question": "Which phrase correctly describes the ultimate, long-term financial benefit?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "in the long run",
+            "isCorrect": true,
+            "feedback": "In the long run refers to the ultimate outcome over an extended period of time."
+          },
+          {
+            "id": "opt-b",
+            "label": "in the short term",
+            "isCorrect": false,
+            "feedback": "In the short term refers to the immediate, temporary costs or effects."
+          }
+        ]
+      },
+      "explain": "Use 'in the short term' to describe immediate, temporary consequences or costs. Use 'in the long run' to describe the ultimate, lasting impact of a policy or decision over many years.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Investing in education yields massive benefits "
+            },
+            {
+              "text": "in the long run",
+              "tone": "a",
+              "arrow": "over time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The policy might cause some disruption "
+            },
+            {
+              "text": "in the short term",
+              "tone": "b",
+              "arrow": "initially",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "in the short term",
+            "sub": "Immediate, temporary costs",
+            "tone": "b",
+            "marker": "1-2 years",
+            "splitPct": 20,
+            "okSide": "left",
+            "okLabel": "Immediate",
+            "blockedLabel": "Future"
+          },
+          {
+            "label": "in the long run",
+            "sub": "Ultimate, lasting benefits",
+            "tone": "a",
+            "marker": "10+ years",
+            "splitPct": 90,
+            "okSide": "right",
+            "okLabel": "Lasting",
+            "blockedLabel": "Immediate"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Structure your Part 3 answers by contrasting what happens "
+          },
+          {
+            "text": "in the short term",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " with the consequences "
+          },
+          {
+            "text": "in the long run",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Should we ban plastic packaging immediately?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It might cause supply issues "
+            },
+            {
+              "text": "in the short term",
+              "tone": "b",
+              "arrow": "temporarily",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", but "
+            },
+            {
+              "text": "in the long run",
+              "tone": "a",
+              "arrow": "eventually",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", it is essential for the environment."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a Speaking Part 3 exchange",
+    "from": "IELTS Speaking Part 3 · Discussion on Cashless Cities & Older Residents",
+    "date": "Part 3 · 4 mins",
+    "subject": "Cashless Cities & Older Residents",
+    "paragraphs": [
+      [
+        {
+          "text": "Examiner: How do you think the transition to cashless cities affects older generations?\n\nCandidate: Well, "
+        },
+        {
+          "text": "personally, I'd be wary of",
+          "entryId": "e1"
+        },
+        {
+          "text": " assuming that all elderly citizens struggle with technology. However, "
+        },
+        {
+          "text": "from the perspective of",
+          "entryId": "e2"
+        },
+        {
+          "text": " those who are less tech-savvy, a sudden shift can be isolating. Of course, "
+        },
+        {
+          "text": "it varies from person to person",
+          "entryId": "e3"
+        },
+        {
+          "text": ", as some seniors adapt very quickly."
+        }
+      ],
+      [
+        {
+          "text": "A major issue is that a lack of digital literacy is "
+        },
+        {
+          "text": "a contributing factor",
+          "entryId": "e4"
+        },
+        {
+          "text": " to social exclusion. If shops refuse physical currency, "
+        },
+        {
+          "text": "an unintended consequence",
+          "entryId": "e5"
+        },
+        {
+          "text": " is that some vulnerable people are completely locked out of daily transactions."
+        }
+      ],
+      [
+        {
+          "text": "I think "
+        },
+        {
+          "text": "a sensible compromise",
+          "entryId": "e6"
+        },
+        {
+          "text": " would be to keep cash options available at essential services. "
+        },
+        {
+          "text": "on balance",
+          "entryId": "e7"
+        },
+        {
+          "text": ", while digital payments offer great convenience, we must ensure no one is left behind."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "personally, I'd be wary of",
+        "pos": "frame",
+        "meaning": "expresses caution about a proposed action or generalization",
+        "commonUse": "Used to introduce a qualified, cautious disagreement.",
+        "watchFor": "Do not confuse 'wary' (cautious) with 'weary' (tired).",
+        "spokenText": "Personally, I'd be wary of relying entirely on automated systems."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "from the perspective of",
+        "pos": "prep phrase",
+        "meaning": "considering the viewpoint of a specified group",
+        "commonUse": "Used to analyze how a policy impacts a specific demographic.",
+        "watchFor": "Ensure you follow with a specific group, not just a general concept.",
+        "spokenText": "From the perspective of local business owners, the tax increase is disastrous."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "it varies from person to person",
+        "pos": "frame",
+        "meaning": "acknowledges that individual preferences or situations differ",
+        "commonUse": "Used to avoid overgeneralizing when asked about human behavior.",
+        "watchFor": "Always follow up with examples of how or why it varies.",
+        "spokenText": "How people spend their leisure time varies from person to person."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "a contributing factor",
+        "pos": "n phrase",
+        "meaning": "one of several elements that influence an outcome",
+        "commonUse": "Used to discuss causes without claiming a single, simple cause.",
+        "watchFor": "Use 'to' or 'in' to connect to the outcome.",
+        "spokenText": "Poor public transport is a contributing factor to traffic congestion."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "an unintended consequence",
+        "pos": "n phrase",
+        "meaning": "an unplanned, often negative result of an action",
+        "commonUse": "Used to analyze policy failures or complex social issues.",
+        "watchFor": "Pronounced /ˌʌnɪnˈtendɪd/. Do not confuse with 'unexpected outcome' which might be positive.",
+        "spokenText": "The rise in rental prices was an unintended consequence of the new zoning laws."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "a sensible compromise",
+        "pos": "n phrase",
+        "meaning": "a practical middle solution that satisfies opposing sides",
+        "commonUse": "Used when suggesting solutions to complex debates.",
+        "watchFor": "Ensure the solution actually addresses both sides of the argument.",
+        "spokenText": "Allowing hybrid work is a sensible compromise for both employers and staff."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "on balance",
+        "pos": "adv phrase",
+        "meaning": "after considering all the facts or opposing arguments",
+        "commonUse": "Used to signal a final, weighed conclusion in Part 3.",
+        "watchFor": "Do not use at the start of every sentence; reserve it for your final judgment.",
+        "spokenText": "On balance, the new policy has done more harm than good."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "Many older people ",
+        "options": [
+          "tend to",
+          "always"
+        ],
+        "correct": "tend to",
+        "after": " prefer traditional banking, though there are exceptions.",
+        "why": "Using 'tend to' is a safer, more accurate generalization than the absolute 'always'."
+      },
+      {
+        "id": "s2",
+        "before": "The new highway reduced travel times, but the loss of local wildlife was a major ",
+        "options": [
+          "trade-off",
+          "drawback"
+        ],
+        "correct": "drawback",
+        "after": ".",
+        "why": "The loss of wildlife is simply a negative side effect (drawback), not a balanced compromise."
+      },
+      {
+        "id": "s3",
+        "before": "I think we should ",
+        "options": [
+          "shift away from",
+          "hold on to"
+        ],
+        "correct": "shift away from",
+        "after": " fossil fuels if we want to meet our climate targets.",
+        "why": "Meeting climate targets requires transitioning away from fossil fuels, not keeping them."
+      },
+      {
+        "id": "s4",
+        "before": "Investing in renewable energy might be expensive now, but it will pay off ",
+        "options": [
+          "in the short term",
+          "in the long run"
+        ],
+        "correct": "in the long run",
+        "after": ".",
+        "why": "The high initial cost is contrasted with the ultimate, long-term financial payoff."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "Why does the speaker prefer 'tend to' over 'always'?",
+        "options": [
+          "To avoid making an inaccurate generalization",
+          "To express absolute certainty"
+        ],
+        "correct": "To avoid making an inaccurate generalization",
+        "transcript": [
+          {
+            "text": "If you say older people always reject technology, you'll get marked down for overgeneralizing. They "
+          },
+          {
+            "text": "tend to",
+            "tone": "a"
+          },
+          {
+            "text": " prefer familiar systems, but not all of them."
+          }
+        ],
+        "why": "The speaker explicitly warns against overgeneralizing with absolute terms."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "IE",
+        "question": "What is the speaker's view on the new digital ID system?",
+        "options": [
+          "It is a pure drawback with no benefits",
+          "It is a trade-off between security and privacy"
+        ],
+        "correct": "It is a trade-off between security and privacy",
+        "transcript": [
+          {
+            "text": "We gain better security, but we lose some privacy. It's a classic "
+          },
+          {
+            "text": "trade-off",
+            "tone": "a"
+          },
+          {
+            "text": ", not just a simple drawback."
+          }
+        ],
+        "why": "The speaker describes a balance of a gain (security) and a loss (privacy)."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "While some citizens embrace digital banking, others ",
+      "options": [
+        "hold on to",
+        "shift away from"
+      ],
+      "correct": "hold on to",
+      "promptAfter": " their physical cash for security reasons.",
+      "contrastNote": "'Hold on to' means to keep or retain, whereas 'shift away from' means to transition away from a habit."
+    }
+  },
+  "recap": [
+    {
+      "lead": "on balance vs to be honest",
+      "summary": "Use 'on balance' to weigh opposing arguments, and 'to be honest' to introduce a candid personal admission."
+    },
+    {
+      "lead": "tend to vs always",
+      "summary": "Soften broad claims with 'tend to' to avoid the academic trap of using absolute terms like 'always'."
+    },
+    {
+      "lead": "trade-off vs drawback",
+      "summary": "A 'trade-off' is a compromise balancing a gain and a loss, while a 'drawback' is simply a negative feature."
+    },
+    {
+      "lead": "shift away from vs hold on to",
+      "summary": "Use 'shift away from' to describe societal transitions, and 'hold on to' to describe retaining traditional habits."
+    },
+    {
+      "lead": "in the long run vs in the short term",
+      "summary": "Contrast immediate, temporary effects ('in the short term') with ultimate, lasting outcomes ('in the long run')."
+    }
+  ]
+}

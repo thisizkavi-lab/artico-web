@@ -1,0 +1,352 @@
+{
+  "cards": [
+    {
+      "id": "conversely-vs-nevertheless",
+      "patternTag": "Contrast vs concession",
+      "question": "哪一个副词能正确引出这种截然相反的情况？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "conversely",
+          "feedback": "Conversely 用于引出与刚才提到的情况截然相反的情况。"
+        },
+        {
+          "id": "opt-b",
+          "label": "nevertheless",
+          "feedback": "Nevertheless 用于让步，意思是“尽管存在这一障碍，主要论点仍然成立”。"
+        }
+      ],
+      "explain": "Conversely 表示情况的完全逆转或相反的观点。Nevertheless 则表示让步，但强调无论如何主句的陈述依然成立。",
+      "heroGlosses": [
+        "北方地区遭遇了严重干旱：相反地 (conversely)，南方则遭受了前所未有的洪涝灾害。",
+        "资金非常有限：然而 (nevertheless)，研究人员还是按时完成了研究。"
+      ],
+      "heroArrows": [
+        [
+          "以相反的方式"
+        ],
+        [
+          "尽管存在这一事实"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "对比与让步连接词",
+        "headers": [
+          "连接词",
+          "语法功能",
+          "逻辑关系"
+        ],
+        "rows": [
+          {
+            "senseA": "副词 (句子连接词)",
+            "senseB": "引出截然相反的情况"
+          },
+          {
+            "senseA": "副词 (句子连接词)",
+            "senseB": "承认某一点，但坚持主要事实"
+          }
+        ]
+      },
+      "note": "在比较两种相反的趋势时使用 conversely，在表明克服障碍的韧性时使用 nevertheless。",
+      "dialogueGlosses": [
+        "数据表明，城市学校获得的资金有所增加：相反地 (conversely)，农村学校的预算却被削减了。",
+        "确实如此，但他们仍然 (nevertheless) 设法提高了整体考试合格率。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "provided-that-vs-unless",
+      "patternTag": "Conditions",
+      "question": "哪一个连词引出了会取消资助的否定性例外情况？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "unless",
+          "feedback": "Unless 意思是“除非”，引出使计划失效的唯一条件。"
+        },
+        {
+          "id": "opt-b",
+          "label": "provided that",
+          "feedback": "Provided that 意思是“在...条件下”，这会暗示他们必须无法获得资助。"
+        }
+      ],
+      "explain": "Provided that 设定了结果发生所需的积极条件。Unless 则引出一个否定性例外：一个一旦满足就会阻止结果发生的条件。",
+      "heroGlosses": [
+        "只要 (provided that) 你完成了入门课程，就可以参加高级研讨班。",
+        "除非 (unless) 我们获得额外的公共资金，否则该项目将会失败。"
+      ],
+      "heroArrows": [
+        [
+          "在...条件下"
+        ],
+        [
+          "除非"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "积极条件",
+            "okLabel": "批准",
+            "blockedLabel": "拒绝"
+          },
+          {
+            "sub": "否定性例外",
+            "okLabel": "批准",
+            "blockedLabel": "取消"
+          }
+        ]
+      },
+      "note": "在写作 Task 2 中，使用 provided that 来概述必要的政策，使用 unless 来警告潜在的失败。",
+      "dialogueGlosses": [],
+      "noticeGloss": "学生只要 (provided that) 保持全日制学习量，就有资格获得地区资助，除非 (unless) 他们事先获得了院长的书面豁免。"
+    },
+    {
+      "id": "pose-a-threat-vs-raise-a-concern",
+      "patternTag": "Essay collocations",
+      "question": "哪一个动宾搭配最适合用来表达主动的、物理上的危险？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "pose a threat",
+          "feedback": "Pose a threat 是表达物理或结构性危险的标准学术搭配。"
+        },
+        {
+          "id": "opt-b",
+          "label": "raise a concern",
+          "feedback": "人会 raise concerns (表达担忧)，而无生命的危害物则会 pose threats (构成威胁)。"
+        }
+      ],
+      "explain": "危害、趋势或行动会对某事 pose a threat (构成威胁) 或风险。而人、报告或研究结果则会针对某问题 raise a concern (引发担忧) 或疑问。",
+      "heroGlosses": [
+        "未经监管的工业排放对当地的生物多样性构成威胁 (pose a threat)。",
+        "学生入学人数的骤降确实引发了大学管理层的担忧 (raise a concern)。"
+      ],
+      "heroArrows": [
+        [
+          "带来危险"
+        ],
+        [
+          "引发担忧"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "自然学术搭配",
+        "headers": [
+          "动词",
+          "自然名词搭配",
+          "避免不佳搭配"
+        ],
+        "rows": [
+          {
+            "senseA": "a threat (威胁), a risk (风险), a challenge (挑战)",
+            "senseB": "pose a bad thing (不规范搭配)"
+          },
+          {
+            "senseA": "a concern (担忧), a question (疑问), an objection (反对)",
+            "senseB": "raise a problem (不规范搭配)"
+          },
+          {
+            "senseA": "funding (资金), resources (资源), budget (预算)",
+            "senseB": "give money (口语化搭配)"
+          },
+          {
+            "senseA": "a gap (差距), a divide (分歧), a difference (差异)",
+            "senseB": "close a space (不规范搭配)"
+          }
+        ]
+      },
+      "note": "使用像 pose a threat 或 raise a concern 这样精准的动宾搭配可以提升你的词汇丰富度 (Lexical Resource) 成绩。",
+      "dialogueGlosses": [
+        "自动化制造的兴起是否对当地就业构成威胁 (pose a threat)？",
+        "这确实引发了担忧 (raise a concern)，但许多经济学家认为它也会创造新的技术岗位。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "this-trend-vs-this",
+      "patternTag": "Clear referencing",
+      "question": "哪一个选项能提供最清晰的连贯性并避免歧义？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "This trend",
+          "feedback": "将 'this' 与 'trend' 等概括性名词结合使用，可以使指代清晰、精准。"
+        },
+        {
+          "id": "opt-b",
+          "label": "This",
+          "feedback": "单独使用 'this' 在语法上可能会显得模糊，因为读者必须猜测 'this' 具体指代什么。"
+        }
+      ],
+      "explain": "单独将 'this' 用作代词往往会造成指代模糊。将 'this' 与概括性名词 (例如 this trend, this policy, this approach) 结合使用，可以明确前件，从而提高连贯与衔接性 (Coherence and Cohesion)。",
+      "heroGlosses": [
+        "进入教师行业的毕业生越来越少。这一趋势 (This trend) 可能会导致学校师资严重短缺。",
+        "委员会禁用了塑料袋。这一政策 (This policy) 立即减少了当地垃圾填埋场的废弃物。"
+      ],
+      "heroArrows": [
+        [
+          "清晰的概括性名词"
+        ],
+        [
+          "清晰的概括性名词"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "连贯性与指代质量",
+        "rows": [
+          {
+            "why": "'this' 指代什么？是税收上涨、时机还是税率？"
+          },
+          {
+            "why": "加上 'policy' 立即明确了前件指代。"
+          }
+        ]
+      },
+      "note": "要在连贯性 (Cohesion) 方面获得 7 分或更高分数，请将模糊的 this 替换为 this trend 或类似的概括性名词。",
+      "dialogueGlosses": [],
+      "noticeGloss": "考生常因指代不清而失分。避免在段落结尾使用像 'This leads to problems.' 这样模糊的句子。相反，应写成 'This trend leads to financial instability'，以确保获得更高的连贯性 (Coherence) 分数。"
+    },
+    {
+      "id": "result-in-vs-stem-from",
+      "patternTag": "Causal direction",
+      "question": "哪一个短语能正确表明绿地是健康改善的原因？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "result in",
+          "feedback": "Result in 意思是“导致”（原因 result in 结果）。"
+        },
+        {
+          "id": "opt-b",
+          "label": "stem from",
+          "feedback": "Stem from 意思是“源于”（结果 stem from 原因），这会颠倒此处的逻辑方向。"
+        }
+      ],
+      "explain": "Result in 表示从原因到结果。Stem from 表示从结果回到原因。混淆这两个动词会完全颠倒你的逻辑论证。",
+      "heroGlosses": [
+        "规划不合理的城市基础设施可能会导致 (result in) 长期交通拥堵。",
+        "许多健康问题都源于 (stem from) 久坐不动的生活方式。"
+      ],
+      "heroArrows": [
+        [
+          "原因 (导致)"
+        ],
+        [
+          "结果 (源于)"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 原因",
+            "sub": "例如：强降雨"
+          },
+          {
+            "label": "2. 导致 (results in)",
+            "sub": "直接引向"
+          },
+          {
+            "label": "3. 结果",
+            "sub": "例如：局部洪涝"
+          },
+          {
+            "label": "4. 源于 (stems from)",
+            "sub": "反转方向"
+          }
+        ]
+      },
+      "note": "确保因果方向正确：A results in B 意味着 A 是原因；B stems from A 意味着 A 是原因。",
+      "dialogueGlosses": [
+        "空气质量差会导致 (result in) 更高的住院率吗？",
+        "是的，而且那些呼吸系统问题往往源于 (stem from) 附近密集的工业排放。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在写作 Task 2 段落中",
+    "subject": "远程办公与地区城镇经济",
+    "paragraphGlosses": [
+      "许多政府现在鼓励远程办公以振兴农村地区。虽然 (While) 一些批评者认为去中心化会削弱城市经济，但也有人指出，地区城镇能从新居民的涌入中受益 (benefit from)。这一方法 (This approach) 不仅促进了当地商业，还改善了不再需要忍受长途通勤的员工的工作条件 (working conditions)。",
+      "另一方面 (On the other hand)，农村基础设施必须升级以支持这一转变。虽然 (Although) 宽带网络在城市中已广泛普及，但许多偏远地区仍缺乏可靠的连接。除非 (Unless) 地方议会解决 (address an issue) 数字接入问题，否则减少城市交通拥堵 (traffic congestion) 带来的环境效益将被地区效率低下所抵消。"
+    ],
+    "entries": {
+      "while": {
+        "meaning": "引出对比或同时发生的从句",
+        "watchFor": "确保对比清晰，因为 'while' 也可以表示“与此同时”。"
+      },
+      "benefit-from": {
+        "meaning": "从某事中获得好处或收益",
+        "watchFor": "不要与作为及物动词的 'benefit' 混淆 (例如 'This policy benefits the community')。"
+      },
+      "this-approach": {
+        "meaning": "指代前文所述的方法或策略",
+        "watchFor": "确保前一句中已明确定义了具体的方法。"
+      },
+      "working-conditions": {
+        "meaning": "工作的环境和条件",
+        "watchFor": "在指代工作场所的总体状况时，始终使用复数形式。"
+      },
+      "on-the-other-hand": {
+        "meaning": "引出对比的观点或视角",
+        "watchFor": "在没有先确立论点的第一方之前，请勿使用此短语。"
+      },
+      "although": {
+        "meaning": "引出让步或对比从句",
+        "watchFor": "避免在同一个句子中同时使用 'although' 和 'but' 来连接相同的从句。"
+      },
+      "address-an-issue": {
+        "meaning": "应对或处理特定问题",
+        "watchFor": "Addressing an issue 意味着采取步骤去应对，不一定代表完全解决。"
+      },
+      "traffic-congestion": {
+        "meaning": "道路上车辆行驶缓慢或受阻",
+        "watchFor": "避免使用 'traffic congestions'，因为它是不可数名词。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Nevertheless 是正确的，因为它表示让步：尽管投入了巨资，他们依然面临困难。",
+      "Provided that 引出了批准发生所需的积极条件。",
+      "Result in 正确指出了从政策到积极效果的因果方向。",
+      "This decision 使用了概括性名词以避免指代模糊，这在雅思写作中更受推荐。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "资金与项目成功之间是什么关系？",
+        "options": [
+          "项目成功是因为他们获得了额外资金。",
+          "尽管没有获得额外资金，项目依然成功了。"
+        ],
+        "transcriptGloss": "我们申请了额外资源；然而 (nevertheless)，我们还是设法用原预算按时完成了项目。",
+        "why": "Nevertheless 表明，尽管没有获得额外资源，他们依然完成了项目。"
+      },
+      {
+        "id": "l2",
+        "question": "在什么条件下实地考察旅行会被取消？",
+        "options": [
+          "如果周五下大雨。",
+          "如果许可单没有收回。"
+        ],
+        "transcriptGloss": "实地考察旅行将按计划进行，除非 (unless) 家长未能在周三前交回签字的许可单。",
+        "why": "Unless 引出了会取消旅行的否定性例外情况（未能交回许可单）。"
+      }
+    ],
+    "confusableNote": "人和事件会 raise concerns (表达担忧)，而物理危害或直接危险则会 pose threats (构成威胁)。"
+  },
+  "recap": [
+    "Conversely 引出截然相反的情况；nevertheless 表示让步，即尽管存在障碍，主要事实依然成立。",
+    "Provided that 为结果设定积极条件；unless 引出使其失效的否定性例外。",
+    "危害物对目标 pose a threat (构成威胁)；个人或研究结果对问题 raise a concern (引发担忧)。",
+    "将 'this' 与概括性名词 (this trend, this policy) 结合使用可以消除歧义，并提高连贯性 (Cohesion) 分数。",
+    "Result in 表示从原因到结果；stem from 表示从结果回到原因。"
+  ]
+}

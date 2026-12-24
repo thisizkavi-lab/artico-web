@@ -131,6 +131,22 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
           items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
         }
       }
+    } else if (route.id === 'business' && route.section && route.section !== 'home') {
+      if (route.section === 'lesson' && route.lesson) {
+        items.push({
+          label: ja ? `レッスン ${route.lesson}` : `Lesson ${route.lesson}`,
+          href: `#/application/business/${route.lesson}/study`,
+        })
+        if (route.mode) {
+          items.push({ label: route.mode === 'practice' ? (ja ? '実践演習' : 'Practice') : (ja ? '学習' : 'Study'), href: '#' + route.path })
+        }
+      } else {
+        const bizLabels = {
+          lexicon: ja ? 'ビジネス語彙辞典' : 'Corporate Lexicon',
+          lingo: ja ? '職場スラング・本音辞典' : 'Lingo Decoder',
+        }
+        items.push({ label: bizLabels[route.section] || route.section, href: `#/application/business/${route.section}` })
+      }
     } else if (route.id === 'ideas' && (route.section || (route.lesson && route.lesson !== 'home'))) {
       if (route.section) {
         const ideasLabels = {
@@ -238,13 +254,8 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
         application,
         { label: ja ? '英語試験' : 'English Tests', href: '#/application/tests' },
         { label: examLabel, href: examHref },
-        { label: gNames.grammar, href: `#/grammar?from=${route.from}` },
+        { label: gNames.essential, href: `#/grammar?from=${route.from}` },
       ]
-      if (route.tab === 'essential' || route.lesson) {
-        items.push({ label: gNames.essential, href: `#/grammar?from=${route.from}&tab=essential` })
-      } else if (route.tab === 'exam') {
-        items.push({ label: gNames.exam(examLabel), href: `#/grammar?from=${route.from}&tab=exam` })
-      }
     } else {
       items = [learn, { label: gNames.essential, href: '#/grammar' }]
     }
@@ -271,6 +282,11 @@ export function breadcrumbItems(route, { t = value => value, language = 'en', ac
     items = [{ label:t('Home'), href:'#/home' }, { label:getGuideCopy(activeLanguage).pageTitle }]
   else if (route.page === 'self-assessment')
     items = [{ label:t('Home'), href:'#/home' }, { label:selfAssessmentCopy(activeLanguage).pageTitle }]
+  else if (route.page === 'notes')
+    items = [
+      { label:t('Home'), href:'#/home' },
+      { label:({ en:'My Notes', ja:'マイノート', ko:'내 노트', ne:'मेरा नोटहरू', zh:'我的笔记' }[activeLanguage] ?? 'My Notes') },
+    ]
   else if (route.page === 'saved' || route.page === 'progress')
     items = [{ label:t('Home'), href:'#/home' }, { label:t(route.page === 'saved' ? 'Saved phrases' : route.path === '/progress?review' ? 'Review' : 'Progress') }]
   else items = [{ label:t({ home:'Home', courses:'Learn', progress:'Progress', practice:'Practice' }[route.page] || 'Learn'), href:'#' + route.path }]

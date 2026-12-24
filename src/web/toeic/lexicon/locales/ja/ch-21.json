@@ -1,0 +1,344 @@
+{
+  "cards": [
+    {
+      "id": "assemble-inspect",
+      "patternTag": "製造工程の順序",
+      "question": "彼らは明日、部品を組み立てる予定ですか？",
+      "choices": [
+        {
+          "id": "no-check",
+          "label": "いいえ、欠陥がないか検査しています。",
+          "feedback": "正解です。inspect は欠陥がないか検査することを指し、assemble は物理的な部品を組み立てることを意味します。"
+        },
+        {
+          "id": "yes-build",
+          "label": "はい、装置を組み立てています。",
+          "feedback": "不正解です。assembling は組み立て段階を指し、inspecting はその後の検査段階を指します。"
+        }
+      ],
+      "explain": "assemble は部品を組み合わせて製品を組み立てることを意味します。inspect は完成品を細かく検査して欠陥がないか調べることを意味します。",
+      "heroGlosses": [
+        "作業員たちはメインラインで電子部品を組み立てています。",
+        "検査官は出荷前に各バッチを検査しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "部品を組み立てる"
+        ],
+        [
+          "欠陥を検査する",
+          "最終確認"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "assemble (組み立てる)",
+        "labelB": "inspect (検査する)"
+      },
+      "note": "TOEICでは、assembling は物理的な製造段階を指し、inspecting はその後に行われる品質検査を指します。",
+      "dialogueGlosses": [
+        "これらのモーターの1つを組み立てるのにどれくらい時間がかかりますか？",
+        "約10分ですが、その後に5分間検査する必要があります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "defective-faulty",
+      "patternTag": "製品の状態",
+      "question": "ベルトコンベアはまだ壊れていますか？",
+      "choices": [
+        {
+          "id": "no-working",
+          "label": "いいえ、正常に稼働しています。",
+          "feedback": "正解です。operational は正常に稼働している、または使用可能な状態であることを意味し、defective や壊れている状態の対義語です。"
+        },
+        {
+          "id": "yes-broken",
+          "label": "はい、まだ不具合があります。",
+          "feedback": "不正解です。operational は修理が成功し、機械が稼働していることを示します。"
+        }
+      ],
+      "explain": "defective は製造上の欠陥がある製品や部品を指します。operational は機械やシステムが正常に稼働している状態を指します。",
+      "heroGlosses": [
+        "私たちは欠陥のある部品をサプライヤーに返品しました。",
+        "組立ラインは稼働しており、フル稼働しています。"
+      ],
+      "heroArrows": [
+        [
+          "製造上の欠陥あり"
+        ],
+        [
+          "正常に稼働中",
+          "最大出力"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 原材料 (Raw Materials)",
+            "sub": "未加工の投入素材"
+          },
+          {
+            "label": "2. 組み立て (Assembly)",
+            "sub": "部品の結合"
+          },
+          {
+            "label": "3. 欠陥あり？ (Defective?)",
+            "sub": "不良品の排除"
+          },
+          {
+            "label": "4. 稼働中 (Operational)",
+            "sub": "出荷準備完了"
+          }
+        ]
+      },
+      "note": "TOEICの文章で defective という単語が出てきたら、faulty や flawed などの類義語を探しましょう。operational であれば、意図した通りに機能しているということです。",
+      "dialogueGlosses": [],
+      "noticeGloss": "欠陥のあるセンサーは交換され、システム全体が完全に稼働するようになりました。"
+    },
+    {
+      "id": "oversee-overlook",
+      "patternTag": "動作の対比",
+      "question": "検査官は欠陥を見つけましたか？",
+      "choices": [
+        {
+          "id": "no-missed",
+          "label": "いいえ、見落としてしまいました。",
+          "feedback": "その通りです。overlook は気づかない、または見落とすことを意味し、oversee は監督・管理することを意味します。"
+        },
+        {
+          "id": "yes-caught",
+          "label": "はい、それを監督しました。",
+          "feedback": "不正解です。overlooked は検査中に完全に見落とされたことを意味します。"
+        }
+      ],
+      "explain": "oversee はプロセスを監督または監視することを意味します。overlook は間違いや欠陥を見落とすことを意味します。",
+      "heroGlosses": [
+        "日々の業務を監督するために管理職が採用されました。",
+        "テスト中に設計上の欠陥を見落とすわけにはいきません。"
+      ],
+      "heroArrows": [
+        [
+          "生産を監督する"
+        ],
+        [
+          "見落とす",
+          "設計ミス"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "混同しやすい製造関連の動詞",
+        "headers": [
+          "動詞",
+          "職場での意味",
+          "一般的な目的語"
+        ],
+        "rows": [
+          {
+            "senseA": "監督または監視する (v)",
+            "senseB": "生産、スタッフ、業務"
+          },
+          {
+            "senseA": "見落とす、または無視する (v)",
+            "senseB": "欠陥、エラー、軽微な不具合"
+          },
+          {
+            "senseA": "受け入れを拒否する (v)",
+            "senseB": "破損品、欠陥部品"
+          }
+        ]
+      },
+      "note": "スペルに注意してください。oversee は肯定的な管理を意味しますが、overlook は品質管理における重大なミスを意味します。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "output-capacity",
+      "patternTag": "生産の限界",
+      "question": "工場は今、これ以上の製品を生産できますか？",
+      "choices": [
+        {
+          "id": "no-max",
+          "label": "いいえ、完全に限界に達しています。",
+          "feedback": "正解です。full capacity は、生産可能な最大量に達していることを意味します。"
+        },
+        {
+          "id": "yes-more",
+          "label": "はい、簡単に増産できます。",
+          "feedback": "不正解です。full capacity で稼働しているということは、増産するための余力やリソースがないことを意味します。"
+        }
+      ],
+      "explain": "output は実際に生産された製品の量（生産高）です。capacity は施設が生産できる最大の潜在能力（生産能力）です。",
+      "heroGlosses": [
+        "私たちの週次生産高は15パーセント増加しました。",
+        "新しい機械を導入して生産能力を拡大する必要があります。"
+      ],
+      "heroArrows": [
+        [
+          "実際の生産量"
+        ],
+        [
+          "最大潜在限界",
+          "設備の追加"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "実際の生産ユニット数",
+            "okLabel": "稼働中",
+            "blockedLabel": "未使用"
+          },
+          {
+            "sub": "総潜在限界",
+            "okLabel": "限界値",
+            "blockedLabel": "なし"
+          }
+        ]
+      },
+      "note": "工場の output は日々変動しますが、capacity は機械を増設したり施設を拡張したりしない限り固定されています。",
+      "dialogueGlosses": [
+        "次の注文のために生産高を2倍にすることはできますか？",
+        "いいえ、この施設での最大生産能力を超えてしまいます。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "consistent-faulty",
+      "patternTag": "品質基準",
+      "question": "ボトルのサイズはバラバラですか？",
+      "choices": [
+        {
+          "id": "no-uniform",
+          "label": "いいえ、すべて均一です。",
+          "feedback": "正解です。consistent は、常に同様の状態を保ち、同じ基準を満たし続けていることを意味します。"
+        },
+        {
+          "id": "yes-vary",
+          "label": "はい、サイズが異なります。",
+          "feedback": "不正解です。consistent はばらつきがなく、均一であることを意味します。"
+        }
+      ],
+      "explain": "consistent は品質や測定値が均一で信頼できる状態を指します。faulty は製品に欠陥がある、または正常に機能していない状態を指します。",
+      "heroGlosses": [
+        "すべての生産ラインで一貫した基準を維持しなければなりません。",
+        "部品の配線不良のため、そのバッチは不合格となりました。"
+      ],
+      "heroArrows": [
+        [
+          "均一で信頼できる"
+        ],
+        [
+          "欠陥または破損",
+          "個々の部品"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "原材料",
+            "sub": "均一な投入素材"
+          },
+          {
+            "label": "組み立て",
+            "sub": "一貫したプロセス"
+          },
+          {
+            "label": "検査",
+            "sub": "不良品の特定"
+          },
+          {
+            "label": "廃棄",
+            "sub": "欠陥品の処分"
+          }
+        ]
+      },
+      "note": "品質管理検査に合格するためには、製品の測定値が consistent である必要があります。faulty な品物はすぐに不合格となります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "設備のアップグレードと検査スケジュール",
+    "paragraphGlosses": [
+      "定期検査のため、金曜日にメインの生産ラインを一時的に停止しますのでお知らせいたします。この期間中、将来の生産における欠陥を防ぐため、技術者がいくつかの摩耗した機械部品を交換します。",
+      "バッチ全体の一貫性を維持するため、仕掛品の中からランダムサンプリングを行います。軽微な欠陥が見つかったユニットは、直ちに不合格となります。"
+    ],
+    "entries": {
+      "productionLine": {
+        "meaning": "製造工程の順序",
+        "watchFor": "Line は、列、製品群、または生産ラインを意味することがあります。"
+      },
+      "inspection": {
+        "meaning": "入念な検査",
+        "watchFor": "検査に合格したからといって、自動的に顧客へ配送されるわけではありません。"
+      },
+      "machinery": {
+        "meaning": "集合的に捉えた機械類",
+        "watchFor": "machinery は不可算名詞であり、machines は可算名詞です。"
+      },
+      "defect": {
+        "meaning": "許容品質を満たさなくなる欠陥や不具合",
+        "watchFor": "輸送中の破損とは異なり、原因が重要になります。"
+      },
+      "consistency": {
+        "meaning": "均一性や信頼性の度合い",
+        "watchFor": "consistency は of の後に使い、consistent は品質を修飾します。"
+      },
+      "sampling": {
+        "meaning": "検査のために選ばれたサンプルを抽出すること",
+        "watchFor": "サンプルをテストしたからといって、すべてのユニットが合格したことにはなりません。"
+      },
+      "workInProgress": {
+        "meaning": "未完成の作業または仕掛品",
+        "watchFor": "作業が開始されたからといって、出荷準備が整ったわけではありません。"
+      },
+      "flaw": {
+        "meaning": "不完全な部分や欠陥",
+        "watchFor": "flaw は小さな不完全さを指すことがあり、すべての flaw が製品を使用不可にするわけではありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "試作品を作るには、部品を組み合わせる（assembling）必要があります。",
+      "欠陥のある（faulty）ギアが、損傷を引き起こし操業を停止させる原因となります。",
+      "oversee は監督することを意味し、これはマネージャーの仕事です。",
+      "output は実際の生産量であり、最大生産能力（capacity）によって制限されます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "組立ラインの状況はどうですか？",
+        "options": [
+          "完全に稼働しています。",
+          "欠陥のため停止しています。"
+        ],
+        "transcriptGloss": "多少の遅れはありましたが、組立ラインは現在、完全に稼働しています。",
+        "why": "operational は、以前に遅れがあったとしても、ラインが正常に稼働していることを意味します。"
+      },
+      {
+        "id": "lt-2",
+        "question": "品質検査中、スーパーバイザーは何をしましたか？",
+        "options": [
+          "シフト全体を監督しました。",
+          "重大なエラーを見落としました。"
+        ],
+        "transcriptGloss": "残念ながら、スーパーバイザーは最初のバッチの重大な欠陥を見落としてしまいました。",
+        "why": "overlooked は、彼女が欠陥に気づかなかったことを意味し、これは重大なミスです。"
+      }
+    ],
+    "confusableNote": "お知らせの中で defect（物理的な欠陥）という単語を見ましたね。deficit はお金やリソースの不足（赤字）を指し、物理的な製造上の欠陥を指すものではありません。"
+  },
+  "recap": [
+    "assemble は組み立てるという物理的な行為であり、inspect はその後の品質検査を指します。",
+    "defective は製品に欠陥があることを示し、operational は機械が正常に稼働していることを意味します。",
+    "oversee はプロセスを監督することを意味し、overlook はエラーや欠陥を見落とすことを意味します。",
+    "output は実際の生産量であり、capacity は可能な最大の潜在生産量を指します。",
+    "consistent は均一で信頼できることを意味し、faulty は欠陥がある、または正しく機能していないことを意味します。"
+  ]
+}

@@ -1,0 +1,1053 @@
+{
+  "id": "06",
+  "domainId": "02",
+  "title": "Hiring, Applications & Training",
+  "subtitle": "Vacancies, shortlisted candidates vs hires, qualifications, and workshops.",
+  "cards": [
+    {
+      "id": "shortlist-hire",
+      "number": 1,
+      "patternTag": "Status chain",
+      "termA": {
+        "text": "shortlist",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "hire",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The recruitment team has shortlisted five applicants for the manager role.",
+        "question": "Has the new manager been chosen yet?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are still evaluating",
+            "isCorrect": true,
+            "feedback": "Correct. Shortlisting only narrows the pool to a few candidates. The final hiring decision happens later."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the position is filled",
+            "isCorrect": false,
+            "feedback": "Not yet. Shortlisted candidates must still go through interviews before anyone is hired."
+          }
+        ]
+      },
+      "explain": "To shortlist is to select a small group of applicants for final interviews. To hire is to officially give someone the job.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We "
+            },
+            {
+              "text": "shortlisted",
+              "tone": "a",
+              "arrow": "selected for interviews",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " five candidates from the seventy who applied."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The board decided to "
+            },
+            {
+              "text": "hire",
+              "tone": "b",
+              "arrow": "give the job to",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the most "
+            },
+            {
+              "text": "experienced",
+              "tone": "b",
+              "arrow": "highly qualified",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " applicant."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Screen",
+            "sub": "Review resumes",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Shortlist",
+            "sub": "Select top candidates",
+            "tone": "a"
+          },
+          {
+            "label": "3. Interview",
+            "sub": "Assess skills",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Hire",
+            "sub": "Extend job offer",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC passages, being "
+          },
+          {
+            "text": "shortlisted",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is a preliminary step. Do not confuse it with a final "
+          },
+          {
+            "text": "hiring decision",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " or job offer."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Have we "
+            },
+            {
+              "text": "shortlisted",
+              "tone": "a"
+            },
+            {
+              "text": " the candidates for the open position?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, we selected four, and we plan to "
+            },
+            {
+              "text": "hire",
+              "tone": "b"
+            },
+            {
+              "text": " one by Friday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vacancy-position",
+      "number": 2,
+      "patternTag": "Two senses",
+      "termA": {
+        "text": "vacancy",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "position",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The hotel has no vacancies, but our corporate office has an open position.",
+        "question": "What does vacancy mean in this context?",
+        "choices": [
+          {
+            "id": "room",
+            "label": "An available guest room",
+            "isCorrect": true,
+            "feedback": "Perfect. In hospitality, vacancy means an empty room. In hiring, an open position or vacancy means an unfilled job."
+          },
+          {
+            "id": "job",
+            "label": "A job opening at the hotel",
+            "isCorrect": false,
+            "feedback": "Careful. The hotel has no vacancies (rooms), while the corporate office has an open position (job)."
+          }
+        ]
+      },
+      "explain": "A vacancy can refer to an empty hotel room or an unfilled job. A position refers to a specific job role or a physical location.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We have a "
+            },
+            {
+              "text": "vacancy",
+              "tone": "a",
+              "arrow": "unfilled job opening",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in our marketing department."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please adjust the "
+            },
+            {
+              "text": "position",
+              "tone": "b",
+              "arrow": "physical placement",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of the projector before the "
+            },
+            {
+              "text": "training session",
+              "tone": "b",
+              "arrow": "workshop event",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " begins."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Context-dependent hiring and facility terms",
+        "headers": [
+          "Word",
+          "Hiring context",
+          "Facility context"
+        ],
+        "rows": [
+          {
+            "word": "vacancy",
+            "senseA": "unfilled job role",
+            "senseB": "available guest room"
+          },
+          {
+            "word": "position",
+            "senseA": "job title or rank",
+            "senseB": "physical location"
+          },
+          {
+            "word": "open",
+            "senseA": "accepting applications",
+            "senseB": "unlocked or accessible"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always look at the surrounding words. "
+          },
+          {
+            "text": "Fill a vacancy",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " refers to hiring, while "
+          },
+          {
+            "text": "no vacancies",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " on a hotel sign refers to rooms."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Human Resources · Global Tech",
+        "subject": "New Job Advertisement",
+        "parts": [
+          {
+            "text": "We are advertising a "
+          },
+          {
+            "text": "vacancy",
+            "tone": "a"
+          },
+          {
+            "text": " for an entry-level "
+          },
+          {
+            "text": "position",
+            "tone": "b"
+          },
+          {
+            "text": " in accounting. Interested staff should apply by Tuesday."
+          }
+        ]
+      }
+    },
+    {
+      "id": "qualification-requirement",
+      "number": 3,
+      "patternTag": "Limit & time",
+      "termA": {
+        "text": "qualification",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "requirement",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "A master's degree is a mandatory requirement for this senior role.",
+        "question": "Can an applicant with only a bachelor's degree be considered?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is compulsory",
+            "isCorrect": true,
+            "feedback": "Exactly. A requirement is a mandatory condition that must be met to qualify for the role."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, if they have good references",
+            "isCorrect": false,
+            "feedback": "Incorrect. Unlike preferred qualifications, a requirement is strictly compulsory."
+          }
+        ]
+      },
+      "explain": "A requirement is a compulsory condition that must be satisfied. A qualification is a professional credential, skill, or experience that makes someone suitable.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "She has the perfect "
+            },
+            {
+              "text": "qualifications",
+              "tone": "a",
+              "arrow": "skills and credentials",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the job."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Meeting the "
+            },
+            {
+              "text": "required experience",
+              "tone": "b",
+              "arrow": "mandatory minimum",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is necessary to "
+            },
+            {
+              "text": "qualify",
+              "tone": "b",
+              "arrow": "become eligible",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " for the exam."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Minimum Requirements",
+            "sub": "Mandatory filters (e.g., degree)",
+            "tone": "b",
+            "marker": "Required",
+            "splitPct": 40,
+            "okSide": "right",
+            "okLabel": "Eligible",
+            "blockedLabel": "Rejected"
+          },
+          {
+            "label": "Preferred Qualifications",
+            "sub": "Bonus assets (e.g., extra years)",
+            "tone": "a",
+            "marker": "Preferred",
+            "splitPct": 75,
+            "okSide": "right",
+            "okLabel": "Top Tier",
+            "blockedLabel": "Standard"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look for words like "
+          },
+          {
+            "text": "mandatory, necessary, or must",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to identify requirements. "
+          },
+          {
+            "text": "Preferred or asset",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " indicates non-mandatory qualifications."
+          }
+        ]
+      }
+    },
+    {
+      "id": "temporary-permanent",
+      "number": 4,
+      "patternTag": "Schedule shift",
+      "termA": {
+        "text": "temporary",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "permanent",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "We need to find a temporary replacement while Sarah is on leave.",
+        "question": "Will the new hire keep the job indefinitely?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, the role has a fixed end date",
+            "isCorrect": true,
+            "feedback": "Correct. A temporary replacement only fills in for a limited duration until the permanent employee returns."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is a stable career move",
+            "isCorrect": false,
+            "feedback": "Incorrect. Temporary roles are limited in time, contrasting with permanent positions."
+          }
+        ]
+      },
+      "explain": "Temporary means limited in duration. Permanent means intended to continue indefinitely without a pre-determined end date.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "They hired "
+            },
+            {
+              "text": "temporary",
+              "tone": "a",
+              "arrow": "limited duration",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " staff to handle the seasonal rush."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "He accepted a "
+            },
+            {
+              "text": "permanent",
+              "tone": "b",
+              "arrow": "indefinite contract",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " position after his "
+            },
+            {
+              "text": "probationary period",
+              "tone": "b",
+              "arrow": "initial trial",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " ended."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "Contract Type",
+            "sub": "Duration of role",
+            "tone": "mid"
+          },
+          {
+            "label": "Temporary",
+            "sub": "Fixed-term / seasonal",
+            "tone": "a"
+          },
+          {
+            "label": "Probationary",
+            "sub": "Trial period",
+            "tone": "mid"
+          },
+          {
+            "label": "Permanent",
+            "sub": "Indefinite contract",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "temporary/permanent",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (duration) with "
+          },
+          {
+            "text": "part-time/full-time",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (hours worked per week). A temporary worker can work full-time hours."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is this "
+            },
+            {
+              "text": "temporary",
+              "tone": "a"
+            },
+            {
+              "text": " assignment going to become "
+            },
+            {
+              "text": "permanent",
+              "tone": "b"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, if you complete the trial successfully, we will offer a contract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orientation-workshop",
+      "number": 5,
+      "patternTag": "Two workplace senses",
+      "termA": {
+        "text": "orientation",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "training session",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "All new hires must attend the orientation on Monday morning.",
+        "question": "Who is this event designed for?",
+        "choices": [
+          {
+            "id": "new",
+            "label": "Newly joined employees",
+            "isCorrect": true,
+            "feedback": "Correct. Orientation is an introductory program specifically for welcoming and introducing new participants."
+          },
+          {
+            "id": "all",
+            "label": "Experienced staff learning new software",
+            "isCorrect": false,
+            "feedback": "Incorrect. Existing staff learning new skills would attend a training session or workshop, not orientation."
+          }
+        ]
+      },
+      "explain": "Orientation is an introductory program for new employees. A training session is a scheduled period for learning or upgrading specific skills.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The employee "
+            },
+            {
+              "text": "orientation",
+              "tone": "a",
+              "arrow": "introductory program",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " covers company policies."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We scheduled an "
+            },
+            {
+              "text": "interactive",
+              "tone": "b",
+              "arrow": "hands-on practice",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "training session",
+              "tone": "b",
+              "arrow": "skill learning event",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " for the new software."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Comparison of workplace learning events",
+        "headers": [
+          "Event Type",
+          "Primary Audience",
+          "Main Goal"
+        ],
+        "rows": [
+          {
+            "word": "orientation",
+            "senseA": "newly hired employees",
+            "senseB": "welcome and introduce policies"
+          },
+          {
+            "word": "training session",
+            "senseA": "new or existing staff",
+            "senseB": "teach specific work skills"
+          },
+          {
+            "word": "continuing education",
+            "senseA": "licensed professionals",
+            "senseB": "maintain credentials"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If the text mentions "
+          },
+          {
+            "text": "welcoming, introducing, or first day",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", it refers to orientation. If it mentions "
+          },
+          {
+            "text": "learning a specific tool or manual",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", it is a training session."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Human Resources · Apex Solutions",
+    "date": "October 14",
+    "subject": "Update on Recruitment & Onboarding",
+    "paragraphs": [
+      [
+        {
+          "text": "We are pleased to announce that our recent "
+        },
+        {
+          "text": "recruitment",
+          "entryId": "recruitment"
+        },
+        {
+          "text": " drive was highly successful. After we decided to "
+        },
+        {
+          "text": "shortlist",
+          "entryId": "shortlist"
+        },
+        {
+          "text": " eight outstanding applicants, the department managers completed the final interviews. We have officially extended a "
+        },
+        {
+          "text": "job offer",
+          "entryId": "jobOffer"
+        },
+        {
+          "text": " to three individuals, and we expect them to "
+        },
+        {
+          "text": "accept an offer",
+          "entryId": "acceptAnOffer"
+        },
+        {
+          "text": " by the end of the week."
+        }
+      ],
+      [
+        {
+          "text": "Each new "
+        },
+        {
+          "text": "hire",
+          "entryId": "hire"
+        },
+        {
+          "text": " will begin their employment with a mandatory "
+        },
+        {
+          "text": "orientation",
+          "entryId": "orientation"
+        },
+        {
+          "text": " program on November 1. Following this introduction, they will complete a "
+        },
+        {
+          "text": "probationary period",
+          "entryId": "probationaryPeriod"
+        },
+        {
+          "text": " of three months. Please review the updated onboarding "
+        },
+        {
+          "text": "manual",
+          "entryId": "manual"
+        },
+        {
+          "text": " to help welcome our new team members."
+        }
+      ]
+    ],
+    "entries": {
+      "recruitment": {
+        "id": "recruitment",
+        "term": "recruitment",
+        "pos": "n",
+        "meaning": "process of finding and attracting employees",
+        "commonUse": "recruitment drive",
+        "watchFor": "The process itself, not an individual appointment.",
+        "spokenText": "Our recruitment drive attracted many qualified applicants."
+      },
+      "shortlist": {
+        "id": "shortlist",
+        "term": "shortlist",
+        "pos": "v",
+        "meaning": "select a smaller group for further assessment",
+        "commonUse": "shortlist applicants",
+        "watchFor": "Shortlisted candidates are not hired yet.",
+        "spokenText": "We will shortlist the top five candidates tomorrow."
+      },
+      "jobOffer": {
+        "id": "jobOffer",
+        "term": "job offer",
+        "pos": "n phrase",
+        "meaning": "formal proposal of employment",
+        "commonUse": "extend a job offer",
+        "watchFor": "An offer is not yet an acceptance or a contract.",
+        "spokenText": "The HR director sent out the formal job offer."
+      },
+      "acceptAnOffer": {
+        "id": "acceptAnOffer",
+        "term": "accept an offer",
+        "pos": "v phrase",
+        "meaning": "agree to proposed employment",
+        "commonUse": "accept an offer by Friday",
+        "watchFor": "Differs from simply receiving or reviewing an offer.",
+        "spokenText": "She decided to accept the offer this morning."
+      },
+      "hire": {
+        "id": "hire",
+        "term": "hire",
+        "pos": "n",
+        "meaning": "a newly employed person",
+        "commonUse": "welcome the new hires",
+        "watchFor": "Can be a verb (to employ) or a noun (the person employed).",
+        "spokenText": "The new hires will start their training next week."
+      },
+      "orientation": {
+        "id": "orientation",
+        "term": "orientation",
+        "pos": "n",
+        "meaning": "introductory program for new participants",
+        "commonUse": "employee orientation",
+        "watchFor": "Meant for welcoming, not advanced skill training.",
+        "spokenText": "Orientation begins at nine in the main conference room."
+      },
+      "probationaryPeriod": {
+        "id": "probationaryPeriod",
+        "term": "probationary period",
+        "pos": "n phrase",
+        "meaning": "initial trial period in employment",
+        "commonUse": "complete a probationary period",
+        "watchFor": "A trial status, not a permanent contract guarantee.",
+        "spokenText": "His performance will be reviewed during the probationary period."
+      },
+      "manual": {
+        "id": "manual",
+        "term": "manual",
+        "pos": "n",
+        "meaning": "book or document giving instructions",
+        "commonUse": "employee manual",
+        "watchFor": "Noun means guide; adjective means done by hand.",
+        "spokenText": "Please refer to the training manual for system instructions."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The hiring committee decided to ",
+        "options": [
+          "shortlist",
+          "hire"
+        ],
+        "correct": "shortlist",
+        "after": " four applicants for a second round of interviews.",
+        "why": "Interviews are still ongoing, so they are shortlisting, not hiring yet."
+      },
+      {
+        "id": "sl-2",
+        "before": "Because of seasonal demand, we are offering a ",
+        "options": [
+          "temporary",
+          "permanent"
+        ],
+        "correct": "temporary",
+        "after": " position that ends in December.",
+        "why": "The position has a specified end date, making it temporary."
+      },
+      {
+        "id": "sl-3",
+        "before": "A valid driver's license is a mandatory ",
+        "options": [
+          "qualification",
+          "requirement"
+        ],
+        "correct": "requirement",
+        "after": " for the delivery job.",
+        "why": "Mandatory conditions are classified as requirements."
+      },
+      {
+        "id": "sl-4",
+        "before": "The newly hired technicians must attend the ",
+        "options": [
+          "orientation",
+          "training session"
+        ],
+        "correct": "orientation",
+        "after": " to learn about company benefits.",
+        "why": "Orientation is the introductory welcome program for new hires."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the applicant?",
+        "options": [
+          "They have been selected for the final interview round.",
+          "They have officially been given the job."
+        ],
+        "correct": "They have been selected for the final interview round.",
+        "transcript": [
+          {
+            "text": "We are pleased to inform you that you have been "
+          },
+          {
+            "text": "shortlisted",
+            "tone": "a"
+          },
+          {
+            "text": " for the senior analyst position."
+          }
+        ],
+        "why": "Shortlisted means they made the cut for interviews, not that they are hired."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "US",
+        "question": "What type of role is being advertised?",
+        "options": [
+          "A steady, long-term position.",
+          "A short-term role filling in for someone."
+        ],
+        "correct": "A steady, long-term position.",
+        "transcript": [
+          {
+            "text": "The department is looking to fill a "
+          },
+          {
+            "text": "permanent",
+            "tone": "b"
+          },
+          {
+            "text": " position in our logistics team."
+          }
+        ],
+        "why": "Permanent indicates a long-term role without a pre-set end date."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The supervisor asked us to read the safety ",
+      "options": [
+        "manual",
+        "annual"
+      ],
+      "correct": "manual",
+      "promptAfter": " before operating the machinery.",
+      "contrastNote": "You saw manual (instruction book) in the notice. Annual means occurring once a year."
+    }
+  },
+  "recap": [
+    {
+      "lead": "shortlist vs hire",
+      "summary": "Shortlisting narrows down the applicant pool; hiring officially employs the candidate."
+    },
+    {
+      "lead": "vacancy vs position",
+      "summary": "Vacancy can mean an empty room or job; position refers to a job role or physical location."
+    },
+    {
+      "lead": "qualification vs requirement",
+      "summary": "Requirements are mandatory conditions; qualifications are credentials that show suitability."
+    },
+    {
+      "lead": "temporary vs permanent",
+      "summary": "Temporary roles have a fixed end date; permanent roles are ongoing."
+    },
+    {
+      "lead": "orientation vs training session",
+      "summary": "Orientation welcomes new hires; training sessions teach specific skills to staff."
+    }
+  ]
+}

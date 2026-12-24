@@ -1,0 +1,1042 @@
+{
+  "id": "16",
+  "domainId": "04",
+  "track": "shared",
+  "title": "High-Risk Spelling & Word Forms",
+  "subtitle": "Double-letter traps, uncountable academic nouns, UK/US consistency, and vowel swaps.",
+  "cards": [
+    {
+      "id": "accommodation-recommendation",
+      "number": 1,
+      "patternTag": "Double consonants",
+      "termA": {
+        "text": "accommodation",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "recommendation",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "AU",
+        "line": "The university housing office sent a letter confirming my booking.",
+        "question": "Which spelling is correct for the housing provided?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "accommodation",
+            "isCorrect": true,
+            "feedback": "Correct. Accommodation is spelled with two c's and two m's."
+          },
+          {
+            "id": "opt-b",
+            "label": "accomodation",
+            "isCorrect": false,
+            "feedback": "Incorrect. This common trap misses the second 'm'."
+          }
+        ]
+      },
+      "explain": "Accommodation requires two c's and two m's, whereas recommendation requires only one c but two m's. These are among the most frequently misspelled words in IELTS Listening and Writing.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The student union helps international scholars secure suitable "
+            },
+            {
+              "text": "accommodation",
+              "tone": "a",
+              "arrow": "housing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " near the campus."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I submitted a strong letter of "
+            },
+            {
+              "text": "recommendation",
+              "tone": "b",
+              "arrow": "endorsement",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " from my previous professor."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Double Consonant Breakdown",
+        "headers": [
+          "Word",
+          "Consonants",
+          "Common Trap"
+        ],
+        "rows": [
+          {
+            "word": "accommodation",
+            "senseA": "Double C, Double M",
+            "senseB": "accomodation (missing m)"
+          },
+          {
+            "word": "recommendation",
+            "senseA": "Single C, Double M",
+            "senseB": "reccomendation (extra c)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always double-check "
+          },
+          {
+            "text": "accommodation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for two c's and two m's, and "
+          },
+          {
+            "text": "recommendation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for a single c."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Did you manage to secure your university "
+            },
+            {
+              "text": "accommodation",
+              "tone": "a"
+            },
+            {
+              "text": " for next semester?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Yes, I followed your "
+            },
+            {
+              "text": "recommendation",
+              "tone": "b"
+            },
+            {
+              "text": " and booked a room in the halls of residence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "necessary-questionnaire",
+      "number": 2,
+      "patternTag": "Silent & doubled letters",
+      "termA": {
+        "text": "necessary",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "questionnaire",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "Before we analyze the market trends, we must distribute the feedback form.",
+        "question": "Which spelling is correct for the survey document?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "questionaire",
+            "isCorrect": false,
+            "feedback": "Incorrect. This word requires a double 'n' before the suffix."
+          },
+          {
+            "id": "opt-b",
+            "label": "questionnaire",
+            "isCorrect": true,
+            "feedback": "Correct. Questionnaire is spelled with a double 'n'."
+          }
+        ]
+      },
+      "explain": "Necessary contains one 'c' and a double 's'. Questionnaire contains a double 'n' derived from 'question' plus the suffix '-naire'.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It is "
+            },
+            {
+              "text": "necessary",
+              "tone": "a",
+              "arrow": "essential",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to gather sufficient data before drawing conclusions."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Each participant completed a detailed "
+            },
+            {
+              "text": "questionnaire",
+              "tone": "b",
+              "arrow": "survey form",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " regarding their energy usage."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Silent & Doubled Letters",
+        "headers": [
+          "Target Word",
+          "Spelling Focus",
+          "IELTS Trap"
+        ],
+        "rows": [
+          {
+            "word": "necessary",
+            "senseA": "1 'c', 2 's' letters",
+            "senseB": "neccessary (double c)"
+          },
+          {
+            "word": "questionnaire",
+            "senseA": "Double 'n' before -aire",
+            "senseB": "questionaire (single n)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember that "
+          },
+          {
+            "text": "necessary",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " has one collar and two sleeves (one c, two s's), while "
+          },
+          {
+            "text": "questionnaire",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " keeps the double n."
+          }
+        ]
+      },
+      "notice": {
+        "from": "IELTS Writing Task 1 Examiner Memo",
+        "subject": "Spelling Accuracy in Data Descriptions",
+        "parts": [
+          {
+            "text": "Candidates must ensure that "
+          },
+          {
+            "text": "necessary",
+            "tone": "a"
+          },
+          {
+            "text": " details, such as those gathered from a "
+          },
+          {
+            "text": "questionnaire",
+            "tone": "b"
+          },
+          {
+            "text": ", are spelled correctly to secure a high Lexical Resource band score."
+          }
+        ]
+      }
+    },
+    {
+      "id": "information-equipment",
+      "number": 3,
+      "patternTag": "Uncountable nouns",
+      "termA": {
+        "text": "information",
+        "pos": "n (uncount)",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "equipment",
+        "pos": "n (uncount)",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The laboratory recently upgraded all of its scientific apparatus.",
+        "question": "Which phrase is grammatically correct for academic writing?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "new equipment",
+            "isCorrect": true,
+            "feedback": "Correct. Equipment is uncountable and never takes an 's'."
+          },
+          {
+            "id": "opt-b",
+            "label": "new equipments",
+            "isCorrect": false,
+            "feedback": "Incorrect. Equipment cannot be pluralized with 's'."
+          }
+        ]
+      },
+      "explain": "Information and equipment are strictly uncountable in English. They cannot be preceded by 'a' or pluralized with '-s'. Use 'pieces of' if you need to count them.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The website provides valuable "
+            },
+            {
+              "text": "information",
+              "tone": "a",
+              "arrow": "uncountable data",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for prospective students."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The research team purchased state-of-the-art "
+            },
+            {
+              "text": "equipment",
+              "tone": "b",
+              "arrow": "uncountable gear",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the field study."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Uncountable Academic Nouns",
+        "headers": [
+          "Noun",
+          "Correct Form",
+          "Incorrect Plural Trap"
+        ],
+        "rows": [
+          {
+            "word": "information",
+            "senseA": "some information",
+            "senseB": "informations / an information"
+          },
+          {
+            "word": "equipment",
+            "senseA": "new equipment",
+            "senseB": "equipments / an equipment"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Never add -s to "
+          },
+          {
+            "text": "information",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "equipment",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " in your IELTS writing tasks."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We need more "
+            },
+            {
+              "text": "information",
+              "tone": "a"
+            },
+            {
+              "text": " about the local weather patterns."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I agree, and we must also check if our meteorological "
+            },
+            {
+              "text": "equipment",
+              "tone": "b"
+            },
+            {
+              "text": " is fully calibrated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-practise",
+      "number": 4,
+      "patternTag": "UK / US variants",
+      "termA": {
+        "text": "practice",
+        "pos": "n / v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "practise",
+        "pos": "v (UK)",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "NZ",
+        "line": "To improve your academic writing, you must write essays regularly.",
+        "question": "In British English, which spelling is correct for the verb form?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "practice",
+            "isCorrect": false,
+            "feedback": "Incorrect. In UK English, 'practice' with a 'c' is exclusively a noun."
+          },
+          {
+            "id": "opt-b",
+            "label": "practise",
+            "isCorrect": true,
+            "feedback": "Correct. In UK English, the verb is spelled with an 's'."
+          }
+        ]
+      },
+      "explain": "In British, Australian, and Canadian English, 'practice' is the noun and 'practise' is the verb. In US English, 'practice' is used for both forms.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It takes years of "
+            },
+            {
+              "text": "practice",
+              "tone": "a",
+              "arrow": "noun form",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to master a musical instrument."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Students must "
+            },
+            {
+              "text": "practise",
+              "tone": "b",
+              "arrow": "verb form (UK)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " their presentation skills before the seminar."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "UK vs US Noun/Verb Spelling",
+        "headers": [
+          "Region",
+          "Noun Form",
+          "Verb Form"
+        ],
+        "rows": [
+          {
+            "word": "United Kingdom (UK)",
+            "senseA": "practice (with 'c')",
+            "senseB": "practise (with 's')"
+          },
+          {
+            "word": "United States (US)",
+            "senseA": "practice (with 'c')",
+            "senseB": "practice (with 'c')"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Keep your spelling consistent: if you use UK English, distinguish "
+          },
+          {
+            "text": "practice",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (noun) from "
+          },
+          {
+            "text": "practise",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (verb)."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Academic Writing Style Guide (UK)",
+        "subject": "Noun-Verb Distinctions",
+        "parts": [
+          {
+            "text": "Remember that "
+          },
+          {
+            "text": "practice",
+            "tone": "a"
+          },
+          {
+            "text": " is the noun and "
+          },
+          {
+            "text": "practise",
+            "tone": "b"
+          },
+          {
+            "text": " is the verb. A similar rule applies to licence and license."
+          }
+        ]
+      }
+    },
+    {
+      "id": "separate-definitely",
+      "number": 5,
+      "patternTag": "Vowel-swap traps",
+      "termA": {
+        "text": "separate",
+        "pos": "adj / v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "definitely",
+        "pos": "adv",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The research team will publish their findings next month.",
+        "question": "Which spelling is correct for the adverb meaning certainly?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "definately",
+            "isCorrect": false,
+            "feedback": "Incorrect. This is a common trap; the word is spelled with an 'i' in the middle."
+          },
+          {
+            "id": "opt-b",
+            "label": "definitely",
+            "isCorrect": true,
+            "feedback": "Correct. Definitely is derived from 'definite' and ends in -ly."
+          }
+        ]
+      },
+      "explain": "Separate is often misspelled as 'seperate' (remember 'there is a rat in separate'). Definitely is often misspelled as 'definately' (remember it comes from 'finite').",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We analyzed the data in "
+            },
+            {
+              "text": "separate",
+              "tone": "a",
+              "arrow": "distinct",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " categories to avoid confusion."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The new policy will "
+            },
+            {
+              "text": "definitely",
+              "tone": "b",
+              "arrow": "certainly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " improve student retention rates."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Vowel-Swap Traps",
+        "headers": [
+          "Word",
+          "Correct Vowels",
+          "Common Misspelling"
+        ],
+        "rows": [
+          {
+            "word": "separate",
+            "senseA": "s-e-p-a-r-a-t-e",
+            "senseB": "seperate (using 'e' instead of 'a')"
+          },
+          {
+            "word": "definitely",
+            "senseA": "d-e-f-i-n-i-t-e-l-y",
+            "senseB": "definately (using 'a' instead of 'i')"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch out for vowel swaps: "
+          },
+          {
+            "text": "separate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " has an 'a' in the middle, and "
+          },
+          {
+            "text": "definitely",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " has an 'i'."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should we write "
+            },
+            {
+              "text": "separate",
+              "tone": "a"
+            },
+            {
+              "text": " reports for each field site?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, that will "
+            },
+            {
+              "text": "definitely",
+              "tone": "b"
+            },
+            {
+              "text": " make the data easier to analyze."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an edited draft",
+    "from": "IELTS Writing Task 2 · Candidate Self-Edit Checklist",
+    "date": "Task 2 · 1 min",
+    "subject": "Candidate Self-Edit Checklist for a University Field Study Report",
+    "paragraphs": [
+      [
+        {
+          "text": "Before submitting the final draft, a thorough proofreading process is "
+        },
+        {
+          "text": "necessary",
+          "entryId": "necessary"
+        },
+        {
+          "text": " to ensure academic credibility. I must verify that every "
+        },
+        {
+          "text": "occurrence",
+          "entryId": "occurrence"
+        },
+        {
+          "text": " of key terminology is spelled correctly, especially at the "
+        },
+        {
+          "text": "beginning",
+          "entryId": "beginning"
+        },
+        {
+          "text": " of sections where errors are most noticeable."
+        }
+      ],
+      [
+        {
+          "text": "A "
+        },
+        {
+          "text": "successful",
+          "entryId": "successful"
+        },
+        {
+          "text": " report requires a "
+        },
+        {
+          "text": "separate",
+          "entryId": "separate"
+        },
+        {
+          "text": " analysis of the environmental impacts. I will "
+        },
+        {
+          "text": "definitely",
+          "entryId": "definitely"
+        },
+        {
+          "text": " check the spelling of "
+        },
+        {
+          "text": "development",
+          "entryId": "development"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "maintenance",
+          "entryId": "maintenance"
+        },
+        {
+          "text": ", as these terms appear frequently in the infrastructure section."
+        }
+      ]
+    ],
+    "entries": {
+      "necessary": {
+        "id": "necessary",
+        "term": "necessary",
+        "pos": "adj",
+        "meaning": "required or essential",
+        "commonUse": "It is necessary to complete the survey.",
+        "watchFor": "Spelling with double 'c' (neccessary) is incorrect; it has one 'c' and double 's'.",
+        "spokenText": "It is necessary to double-check all your sources."
+      },
+      "occurrence": {
+        "id": "occurrence",
+        "term": "occurrence",
+        "pos": "n",
+        "meaning": "an event or incident",
+        "commonUse": "A rare occurrence in the region.",
+        "watchFor": "Spelling with single 'c' or single 'r' (occurence) is incorrect; it has double 'c' and double 'r'.",
+        "spokenText": "The sudden power outage was an unexpected occurrence."
+      },
+      "beginning": {
+        "id": "beginning",
+        "term": "beginning",
+        "pos": "n",
+        "meaning": "the start of something",
+        "commonUse": "At the beginning of the semester.",
+        "watchFor": "Spelling with single 'n' (begining) is incorrect; double the 'n' before adding -ing.",
+        "spokenText": "At the beginning of the lecture, the professor outlined the syllabus."
+      },
+      "successful": {
+        "id": "successful",
+        "term": "successful",
+        "pos": "adj",
+        "meaning": "achieving aim or popularity",
+        "commonUse": "A successful business venture.",
+        "watchFor": "Spelling with single 'c' or single 's' (succesful) is incorrect; it has double 'c' and double 's'.",
+        "spokenText": "The launch of the new satellite was highly successful."
+      },
+      "separate": {
+        "id": "separate",
+        "term": "separate",
+        "pos": "adj",
+        "meaning": "distinct or standing apart",
+        "commonUse": "Keep the two files separate.",
+        "watchFor": "Spelling with 'e' in the middle (seperate) is incorrect; remember 'there is a rat in separate'.",
+        "spokenText": "Please keep the organic waste in a separate container."
+      },
+      "definitely": {
+        "id": "definitely",
+        "term": "definitely",
+        "pos": "adv",
+        "meaning": "without doubt; certainly",
+        "commonUse": "I will definitely attend the seminar.",
+        "watchFor": "Spelling with 'a' (definately) is incorrect; it is derived from 'definite'.",
+        "spokenText": "The results will definitely be published by tomorrow morning."
+      },
+      "development": {
+        "id": "development",
+        "term": "development",
+        "pos": "n",
+        "meaning": "the process of growing or improving",
+        "commonUse": "Economic development in rural areas.",
+        "watchFor": "Spelling with an extra 'e' after 'p' (developement) is incorrect.",
+        "spokenText": "Sustainable development is a key focus of the research project."
+      },
+      "maintenance": {
+        "id": "maintenance",
+        "term": "maintenance",
+        "pos": "n",
+        "meaning": "the work of keeping something in proper condition",
+        "commonUse": "Routine maintenance of laboratory equipment.",
+        "watchFor": "Spelling as 'maintainance' is incorrect; the 'ai' changes to 'e'.",
+        "spokenText": "The building requires regular maintenance to ensure safety."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The student housing office provided excellent ",
+        "options": [
+          "accommodation",
+          "accomodation"
+        ],
+        "correct": "accommodation",
+        "after": " for international scholars.",
+        "why": "Accommodation is spelled with two c's and two m's."
+      },
+      {
+        "id": "s2",
+        "before": "It is highly recommended to gather ",
+        "options": [
+          "information",
+          "informations"
+        ],
+        "correct": "information",
+        "after": " from multiple peer-reviewed sources.",
+        "why": "Information is an uncountable noun and cannot be pluralized with 's'."
+      },
+      {
+        "id": "s3",
+        "before": "The laboratory requires regular ",
+        "options": [
+          "maintenance",
+          "maintainance"
+        ],
+        "correct": "maintenance",
+        "after": " to keep the sensors calibrated.",
+        "why": "Maintenance is spelled with 'ten' in the middle, not 'tain'."
+      },
+      {
+        "id": "s4",
+        "before": "The local council will ",
+        "options": [
+          "definitely",
+          "definately"
+        ],
+        "correct": "definitely",
+        "after": " approve the new recycling initiative.",
+        "why": "Definitely is derived from 'definite' and contains no 'a'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Which spelling is correct for the noun meaning a formal set of questions?",
+        "options": [
+          "questionnaire",
+          "questionaire"
+        ],
+        "correct": "questionnaire",
+        "transcript": [
+          {
+            "text": "We distributed a detailed "
+          },
+          {
+            "text": "questionnaire",
+            "tone": "a"
+          },
+          {
+            "text": " to gather feedback from the participants."
+          }
+        ],
+        "why": "Questionnaire requires a double 'n' before the suffix."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "AU",
+        "question": "In British English, which spelling is correct for the verb form?",
+        "options": [
+          "practice",
+          "practise"
+        ],
+        "correct": "practise",
+        "transcript": [
+          {
+            "text": "To improve your academic writing, you must "
+          },
+          {
+            "text": "practise",
+            "tone": "a"
+          },
+          {
+            "text": " every day."
+          }
+        ],
+        "why": "In UK English, 'practise' with an 's' is the verb form."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The research team successfully completed the ",
+      "options": [
+        "occurrence",
+        "programme"
+      ],
+      "correct": "programme",
+      "promptAfter": " despite initial funding delays.",
+      "contrastNote": "A programme is a planned series of activities, whereas an occurrence is an event or instance."
+    }
+  },
+  "recap": [
+    {
+      "lead": "accommodation vs recommendation",
+      "summary": "Accommodation has two c's and two m's; recommendation has one c and two m's."
+    },
+    {
+      "lead": "necessary vs questionnaire",
+      "summary": "Necessary has one c and two s's; questionnaire has a double n."
+    },
+    {
+      "lead": "information vs equipment",
+      "summary": "Both are uncountable academic nouns and must never be pluralized with -s."
+    },
+    {
+      "lead": "practice vs practise",
+      "summary": "UK English distinguishes noun (practice) from verb (practise); US English uses practice for both."
+    },
+    {
+      "lead": "separate vs definitely",
+      "summary": "Separate has an 'a' in the middle; definitely has an 'i' and no 'a'."
+    }
+  ]
+}

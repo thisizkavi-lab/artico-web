@@ -1,0 +1,336 @@
+{
+  "cards": [
+    {
+      "id": "actually-originally",
+      "patternTag": "答案转换",
+      "question": "渡轮什么时候出发？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "星期四",
+          "feedback": "actually 引入了更正后的最终出发日期。"
+        },
+        {
+          "id": "opt-b",
+          "label": "星期二",
+          "feedback": "星期二是最初的计划，随后被更改了。"
+        }
+      ],
+      "explain": "说话者经常先用 'originally' 陈述最初的计划，然后用 'actually' 或 'sorry, I meant' 进行纠正，从而给出最终正确的细节。",
+      "heroGlosses": [
+        "预订原本定在五月。",
+        "我们实际上会在六月到达。"
+      ],
+      "heroArrows": [
+        [
+          "最初计划"
+        ],
+        [
+          "真实或最终的细节"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "评估出发详情",
+        "rows": [
+          {
+            "why": "星期二是初步计划，已被纠正。"
+          },
+          {
+            "why": "actually 引入了更正后的真实出发日期。"
+          }
+        ]
+      },
+      "note": "务必注意听提到的第一个日期之后的内容：originally 标记被放弃的计划，而 actually 确认正确答案。",
+      "dialogueGlosses": [
+        "我记录你的到达时间是10月12日，对吗？",
+        "我们原本是按那个时间预订的，但实际上我们不得不推迟到14日。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "no-longer-still",
+      "patternTag": "状态变更",
+      "question": "哪项服务仍然免费？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "导游服务",
+          "feedback": "still 表明导游服务仍然免费。"
+        },
+        {
+          "id": "opt-b",
+          "label": "穿梭巴士",
+          "feedback": "no longer 表明免费穿梭巴士服务已经结束。"
+        }
+      ],
+      "explain": "'No longer' 表示已经结束的过去政策或福利，而 'still' 确认某个条件仍然有效且未改变。",
+      "heroGlosses": [
+        "博物馆周一不再开放。",
+        "但你周末仍然可以参观。"
+      ],
+      "heroArrows": [
+        [
+          "停止这样做"
+        ],
+        [
+          "继续保持"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 过去状态",
+            "sub": "提供免费穿梭巴士服务"
+          },
+          {
+            "label": "2. 政策转变",
+            "sub": "不再免费（现需收费）"
+          },
+          {
+            "label": "3. 当前状态",
+            "sub": "导游服务仍然免费"
+          }
+        ]
+      },
+      "note": "识别状态变化：no longer 暗示一项结束的福利，而 still 确认一项有效的福利。",
+      "dialogueGlosses": [
+        "泳池对非会员仍然开放吗？",
+        "不，我们不再允许公众进入，不过会员仍然可以免费入场。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "included-extra",
+      "patternTag": "费用陷阱",
+      "question": "住客必须为哪项支付额外费用？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "水疗中心使用权",
+          "feedback": "extra 表明使用水疗中心需要额外收费。"
+        },
+        {
+          "id": "opt-b",
+          "label": "早餐",
+          "feedback": "included 意味着早餐包含在基础房费中。"
+        }
+      ],
+      "explain": "'Included' 意味着包含在基础价格中，而 'extra' 或 'surcharge' 表示额外的成本。",
+      "heroGlosses": [
+        "床单包含在你的预订中。",
+        "但如果你需要毛巾，将需要额外付费。"
+      ],
+      "heroArrows": [
+        [
+          "无额外费用"
+        ],
+        [
+          "额外收费"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "住宿费用明细",
+        "headers": [
+          "服务",
+          "状态",
+          "财务影响"
+        ],
+        "rows": [
+          {
+            "senseA": "包含在基础费率中",
+            "senseB": "无需额外付款"
+          },
+          {
+            "senseA": "作为额外费用收取",
+            "senseB": "附加费计入最终账单"
+          }
+        ]
+      },
+      "note": "区分包含的项目与需要额外费用的项目，以避免错误的成本计算。",
+      "dialogueGlosses": [],
+      "noticeGloss": "Wi-Fi 包含在房费中，但洗衣服务需要额外收费。"
+    },
+    {
+      "id": "booked-out-available",
+      "patternTag": "预订状态",
+      "question": "客户现在可以预订哪种房型？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "单人房",
+          "feedback": "available 意味着可以立即预订。"
+        },
+        {
+          "id": "opt-b",
+          "label": "双人房",
+          "feedback": "booked out 意味着没有空房了。"
+        }
+      ],
+      "explain": "'Booked out' 意味着该选项已无空位。'Available' 意味着可以立即预订。",
+      "heroGlosses": [
+        "上午的观光团今天已经订满。",
+        "不过，下午的时间段还可以预订。"
+      ],
+      "heroArrows": [
+        [
+          "已完全预订"
+        ],
+        [
+          "开放预订"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 可预订",
+            "sub": "空位对所有人开放"
+          },
+          {
+            "label": "2. 紧张",
+            "sub": "只剩少量名额"
+          },
+          {
+            "label": "3. 已订满",
+            "sub": "没有名额；仅限候补"
+          }
+        ]
+      },
+      "note": "当首选选项已订满时，请仔细听是否有其他可用的替代方案。",
+      "dialogueGlosses": [
+        "我能买两张晚上7点渡轮的票吗？",
+        "恐怕那个航次已经订满，但晚上9点的班次仍然可以预订。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "rather-than-as-well-as",
+      "patternTag": "替换与添加",
+      "question": "说话者拒绝了哪个领域？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "产品设计",
+          "feedback": "rather than 拒绝了产品设计，转而选择市场营销。"
+        },
+        {
+          "id": "opt-b",
+          "label": "更新网站",
+          "feedback": "as well as 将更新网站作为一项额外任务添加进来。"
+        }
+      ],
+      "explain": "'Rather than' 引入了一个被拒绝的替代方案，而 'as well as' 引入了一个同样被选中的附加项目。",
+      "heroGlosses": [
+        "我们将租一辆巴士，而不是坐火车。",
+        "我们需要一个司机以及一个导游。"
+      ],
+      "heroArrows": [
+        [
+          "而不是 / 被拒绝"
+        ],
+        [
+          "除……之外 / 保留"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "分析说话者的偏好",
+        "rows": [
+          {
+            "why": "rather than 拒绝咖啡，转而选择茶。"
+          },
+          {
+            "why": "选择了茶，as well as 在订单中加入了蛋糕。"
+          }
+        ]
+      },
+      "note": "使用 rather than 来识别被淘汰的选项，使用 as well as 来识别必须同时包含的项目。",
+      "dialogueGlosses": [],
+      "noticeGloss": "我们将专注于数字宣传而不是平面媒体，并且我们既会聘请设计师也会聘请文案。"
+    }
+  ],
+  "scene": {
+    "label": "在听力文本中",
+    "subject": "预订修改与费用咨询",
+    "paragraphGlosses": [
+      "在牙科诊所，前台注意到病人原本预约的是周二上午 10 点。然而，病人打电话来说：“事实上，我需要改到周四下午。”前台更新了预订并询问紧急联系电话，提醒他们如果需要回电，诊所的直线分机号是 402。",
+      "后来，在预订旅舍时，客人询问了自助厨房设施。经办人确认这些设施可以使用，但指出停车不再免费。“我们过去提供免费停车，但现在每天收取少量费用，”她解释说。",
+      "最后，关于当地博物馆之旅，经办人提到标准门票是十五英镑。不过，学生和老年人可以要求享受十英镑的优惠价，前提是他们在抵达时出示有效的身份证件。"
+    ],
+    "entries": {
+      "originally": {
+        "meaning": "在先前的初始状态下",
+        "watchFor": "最初的细节几乎总是干扰项。"
+      },
+      "actually": {
+        "meaning": "引入真实情况、澄清或纠正",
+        "watchFor": "注意听该词紧随其后的纠正内容。"
+      },
+      "emergency_contact": {
+        "meaning": "需要协助时需通知的人",
+        "watchFor": "写下联系人的姓名或电话号码，而不是申请人的。"
+      },
+      "extension": {
+        "meaning": "接通内部电话线的附加数字",
+        "watchFor": "不要与截止日期延长或建筑加建混淆。"
+      },
+      "self_catering": {
+        "meaning": "客人自己准备餐食",
+        "watchFor": "这意味着租金中不包含餐饮费。"
+      },
+      "no_longer": {
+        "meaning": "以前为真，现在不为真",
+        "watchFor": "如果题目问的是当前的服务，请勿选择此选项。"
+      },
+      "admission_fee": {
+        "meaning": "进入场馆的费用",
+        "watchFor": "核实此费用是否包含在团费中还是单独收取。"
+      },
+      "concession": {
+        "meaning": "符合条件者的优惠价格",
+        "watchFor": "注意听学生证等资格要求。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Originally 表示更改前的最初计划。",
+      "No longer 表示免费服务已经结束，现在需要付费。",
+      "Included 意味着午餐费用包含在团费中。",
+      "Rather than 拒绝教室选项，转而支持在线学习。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "周五上午的工作坊状态如何？",
+        "options": [
+          "已完全额满",
+          "仍然有名额"
+        ],
+        "transcriptGloss": "我们昨天还有一些名额，但周五上午的场次现在已经完全订满了。",
+        "why": "发言者确认周五的场次已经没有名额了。"
+      },
+      {
+        "id": "l2",
+        "question": "学生需要为什么付费？",
+        "options": [
+          "课程教材",
+          "实验室设备费"
+        ],
+        "transcriptGloss": "你的实验室设备费其实已经包含在学费里了，但你需要为课程教材支付额外的费用。",
+        "why": "教材需要额外付费，而实验室费用已包含在内。"
+      }
+    ],
+    "confusableNote": "Self-catering 描述的是自己做饭的住宿，而 admission fee 是入场成本。"
+  },
+  "recap": [
+    "使用 originally 表示最初的计划，使用 actually 识别最终修正的细节。",
+    "No longer 表示已经结束的过去政策，而 still 确认持续的状况。",
+    "Included 项目包含在基础价格中，而额外项目需要加收费用。",
+    "Booked out 意为已完全预订，而 available 意为开放立即预订。",
+    "Rather than 拒绝第二个选项，而 as well as 包含两个选项。"
+  ]
+}

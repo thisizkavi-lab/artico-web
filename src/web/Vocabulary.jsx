@@ -65,8 +65,8 @@ const VOCAB_ORIGIN_META = {
   ielts: {
     label: 'IELTS',
     href: '#/application/tests/ielts/home/study',
-    lexiconTab: 'IELTS Academic Lexicon',
-    subtitle: 'Academic Word List collocations, Task 1 trend verbs, and Task 2 topic packs built on top of Core Vocabulary.',
+    lexiconTab: 'IELTS Specialized Lexicon',
+    subtitle: '24 contrast chapters and 2,401 exam entries across Listening, Reading, Writing, Speaking, and high-transfer IELTS topics.',
     packs: [
       { code: '01', title: 'Task 1 trends and data verbs', detail: 'surge, plateau, fluctuate, overtake, account for, proportion' },
       { code: '02', title: 'Academic Word List collocations', detail: 'pose a threat, allocate funding, address inequality, empirical evidence' },
@@ -213,8 +213,10 @@ function VocabularyIndex({ japanese, from, tab }) {
         </a>
 
         <div className="vl-chooser-head">
-          <h1>{t('Vocabulary')}</h1>
-          <span className="vl-chooser-sub">{origin.label}</span>
+          <h1 lang="en">Vocabulary</h1>
+          <span className="vl-chooser-sub">
+            {lang !== 'en' && t('Vocabulary') !== 'Vocabulary' ? `${t('Vocabulary')} · ${origin.label}` : origin.label}
+          </span>
         </div>
 
         <div className="vl-choice-grid" aria-label={`${origin.label} vocabulary tracks`}>
@@ -239,7 +241,7 @@ function VocabularyIndex({ japanese, from, tab }) {
             <div className="vl-choice-copy">
               <h2>{origin.lexiconTab}</h2>
               <p className="vl-choice-meta">
-                {from === 'toeic' ? '24 chapters · 2,132 entries' : '10 packs · 100 academic entries'}
+                {from === 'toeic' ? '24 chapters · 2,132 entries' : '24 chapters · 2,401 entries'}
               </p>
               <svg className="vl-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7" />

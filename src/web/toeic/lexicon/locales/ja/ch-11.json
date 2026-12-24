@@ -1,0 +1,339 @@
+{
+  "cards": [
+    {
+      "id": "dispatch-deliver",
+      "patternTag": "配送状況",
+      "question": "部品はもう顧客のオフィスに届きましたか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、まだ輸送中です",
+          "feedback": "正解です。dispatch は「倉庫から商品を発送すること」を意味します。まだ到着はしていません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、受け取られました",
+          "feedback": "不正解です。dispatch は「商品の出発」を指し、delivery は「到着」を指します。"
+        }
+      ],
+      "explain": "dispatch は「施設から商品を発送する」ことであり、deliver は「それらを最終目的地に届ける」ことです。",
+      "heroGlosses": [
+        "私たちの物流チームは、正午に大口の貨物を発送（dispatch）しました。",
+        "配送業者は、壊れやすい小包を明日の朝に配達（deliver）する予定です。"
+      ],
+      "heroArrows": [
+        [
+          "倉庫から発送"
+        ],
+        [
+          "目的地へ届ける",
+          "到着時刻"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "dispatch (発送済み)",
+        "labelB": "deliver (目的地に到着)"
+      },
+      "note": "TOEICでは、dispatch date（発送日）は「パッケージが販売元を出発する日」であるのに対し、delivery date（配達日）は「購入者がそれを受け取る日」を指します。",
+      "dialogueGlosses": [
+        "配送業者は、新しいオフィスチェアをもう配達してくれましたか？",
+        "いいえ、でも昨日、保管倉庫から発送はされました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "carrier-courier",
+      "patternTag": "サービスの規模",
+      "question": "どのようなサービスが利用されましたか？",
+      "choices": [
+        {
+          "id": "local",
+          "label": "迅速で専門的な配達員",
+          "feedback": "正解です。courier は、緊急の書類や小さな小包を直接届ける、専門的なサービスや配達員を指します。"
+        },
+        {
+          "id": "bulk",
+          "label": "大規模な大口貨物輸送会社",
+          "feedback": "不正解です。大規模な大口輸送は、通常、地元の courier ではなく、貨物輸送会社（carrier）が担当します。"
+        }
+      ],
+      "explain": "carrier は「商品を（多くは大口で）輸送する会社」全般を指す広い用語です。courier は「小さな小包や書類を迅速かつ直接届ける専門的なサービス」を指します。",
+      "heroGlosses": [
+        "その輸送会社（carrier）は、貨物コンテナを鉄道で輸送しました。",
+        "私たちは、当日配送のために、至急の設計図をクーリエ（courier）便で送りました。"
+      ],
+      "heroArrows": [
+        [
+          "大手輸送会社"
+        ],
+        [
+          "特急の配達員",
+          "迅速な対応"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 注文 (Order)",
+            "sub": "商品の梱包"
+          },
+          {
+            "label": "2. 輸送会社 (Carrier)",
+            "sub": "大口貨物の輸送"
+          },
+          {
+            "label": "3. クーリエ (Courier)",
+            "sub": "地域の戸別配送"
+          },
+          {
+            "label": "4. 配達 (Delivery)",
+            "sub": "受領の署名"
+          }
+        ]
+      },
+      "note": "大手の物流、貨物、または海運会社について話すときは carrier を使用します。迅速な、地域限定の、または手渡しの小包には courier を使用します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "地域内の配達には、指定のクーリエ（courier）サービスをご利用ください。大口貨物は、代わりに当社の主要な輸送会社（carrier）との間でスケジュールを調整する必要があります。"
+    },
+    {
+      "id": "parcel-cargo",
+      "patternTag": "輸送品のサイズ",
+      "question": "何が輸送されていますか？",
+      "choices": [
+        {
+          "id": "bulk",
+          "label": "大量の商業貨物",
+          "feedback": "正解です。cargo は、船、飛行機、またはトラックで運ばれる大規模な商業用貨物を指します。"
+        },
+        {
+          "id": "small",
+          "label": "包装された1つの小さな小包",
+          "feedback": "不正解です。包装された1つの小さな小包は parcel であり、大口の cargo ではありません。"
+        }
+      ],
+      "explain": "parcel は、郵便やクーリエサービスを通じて送られる「包装された1つの小さな小包」です。cargo は、船、飛行機、列車、またはトラックで大口輸送される「大量の貨物」を指します。",
+      "heroGlosses": [
+        "郵便室の係員は、各小包（parcel）を郵便番号順に仕分けしました。",
+        "作業員たちは、輸送コンテナから貨物（cargo）を降ろしました。"
+      ],
+      "heroArrows": [
+        [
+          "個別の小包"
+        ],
+        [
+          "大口商業貨物",
+          "大型金属箱"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "容積別の物流用語",
+        "headers": [
+          "用語",
+          "一般的な容積",
+          "一般的な輸送方法"
+        ],
+        "rows": [
+          {
+            "senseA": "包装された1つの小包",
+            "senseB": "クーリエのバンまたは郵便サービス"
+          },
+          {
+            "senseA": "段ボール箱に入った製品群",
+            "senseB": "配送トラックまたはパレット"
+          },
+          {
+            "senseA": "大口の商業貨物",
+            "senseB": "コンテナ船または貨物飛行機"
+          }
+        ]
+      },
+      "note": "TOEICにおいて、parcel は通常オフィスの郵便室で扱われ、cargo は出荷ドック、港、税関倉庫などで管理されます。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "fragile-oversized",
+      "patternTag": "取扱タイプ",
+      "question": "なぜその段ボール箱は慎重な取り扱いが必要なのですか？",
+      "choices": [
+        {
+          "id": "breakable",
+          "label": "壊れやすい品物が入っているため",
+          "feedback": "正解です。fragile は「壊れやすい」という意味で、丁寧な取り扱いを必要とします。"
+        },
+        {
+          "id": "heavy",
+          "label": "標準の重量制限を超えているため",
+          "feedback": "不正解です。サイズや重量の制限を超えているものは oversized（規定外サイズ）であり、fragile（壊れやすい）ではありません。"
+        }
+      ],
+      "explain": "fragile は「壊れやすい」品物を表します。oversized は「標準の寸法や重量制限を超えている」パッケージを表し、多くの場合、特別な貨物取り扱いを必要とします。",
+      "heroGlosses": [
+        "破損を防ぐため、その貨物に「壊れやすい（fragile）」と印をつけてください。",
+        "輸送会社は、規定外サイズ（oversized）の輸送用木箱に対して追加料金を請求しました。"
+      ],
+      "heroArrows": [
+        [
+          "壊れやすい"
+        ],
+        [
+          "標準サイズ超過"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "標準 (Standard)",
+            "sub": "通常の郵便料金"
+          },
+          {
+            "label": "割れ物 (Fragile)",
+            "sub": "追加の緩衝材と配慮"
+          },
+          {
+            "label": "規定外 (Oversized)",
+            "sub": "特別な貨物取り扱い"
+          }
+        ]
+      },
+      "note": "TOEICの請求書に出てくる handling fees（取扱手数料）に注意しましょう。fragile（壊れやすい）な品物も oversized（規定外サイズ）の木箱も、どちらも追加のサービス料金が発生する原因になります。",
+      "dialogueGlosses": [
+        "この規定外サイズ（oversized）の木箱には追加料金がかかりますか？",
+        "はい。それに中身が壊れやすい（fragile）ものですので、特別な取り扱いへの支払いも必要です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "tracking-confirmation",
+      "patternTag": "情報の種類",
+      "question": "パッケージはまだ輸送中ですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、すでに到着しています",
+          "feedback": "正解です。配達確認（delivery confirmation）は、パッケージが目的地に無事到着した後にのみ送信されます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、まだ輸送中です",
+          "feedback": "不正解です。追跡（tracking）はパッケージが輸送中であるときに使用されます。確認（confirmation）は配達が完了したことを意味します。"
+        }
+      ],
+      "explain": "tracking（追跡）は、輸送中の貨物のリアルタイムな進捗を監視できるものです。delivery confirmation（配達確認）は、貨物が到着したことを示す最終的な証明または通知です。",
+      "heroGlosses": [
+        "追跡番号（tracking number）を使って、発送状況を確認してください。",
+        "受付係が箱の受領署名をした後、業者は配達確認（delivery confirmation）を送ってきました。"
+      ],
+      "heroArrows": [
+        [
+          "リアルタイム監視"
+        ],
+        [
+          "到着の証明",
+          "受領の確認"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "位置情報の更新を監視",
+            "okLabel": "追跡中",
+            "blockedLabel": "未到着"
+          },
+          {
+            "sub": "最終受領の署名完了",
+            "okLabel": "確認済み",
+            "blockedLabel": "完了"
+          }
+        ]
+      },
+      "note": "TOEICの設問で「品物が到着したか」を問われた場合、顧客が delivery confirmation（配達確認）を受け取っているか、あるいはまだ tracking（追跡）情報を確認している最中なのかをチェックしましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "改訂された配送手順および貨物ガイドライン",
+    "paragraphGlosses": [
+      "改訂された貨物ガイドラインは11月1日より有効（effective）となりますのでご注意ください。遅延を避けるため、すべての発送貨物（cargo）は西側ドック横の指定区域（designated area）に積み込む必要があります。当社の主要な輸送会社（carrier）は、仕分けされていないパレットを受け付けません。",
+      "緊急の書類については、ファイルが到着次第（upon arrival）、クーリエ（courier）便を手配してください。壊れやすい（fragile）品物は緩衝材を多めに入れて梱包し、発送領収書はお手元に保管（for your records）してください。"
+    ],
+    "entries": {
+      "effective": {
+        "meaning": "特定の期日から適用され始めること（有効な）",
+        "watchFor": "「効率的な」という意味ではありません。その日付より前は、古い規則が適用されます。"
+      },
+      "cargo": {
+        "meaning": "船、航空機、またはトラックで運ばれる貨物",
+        "watchFor": "個人の手荷物ではなく、商業用の貨物を指します。"
+      },
+      "designatedArea": {
+        "meaning": "特定の目的のために特別に割り当てられたスペース（指定区域）",
+        "watchFor": "空いている場所ならどこでもよいわけではなく、割り当てられた区域のみを指します。"
+      },
+      "carrier": {
+        "meaning": "商品を輸送する会社（輸送業者）",
+        "watchFor": "販売者ではなく、輸送を提供する業者を指します。"
+      },
+      "courier": {
+        "meaning": "パッケージやメッセージを迅速に届ける人または会社（クーリエ・配達員）",
+        "watchFor": "大口の貨物輸送会社とは異なり、通常は地域限定で迅速なサービスを指します。"
+      },
+      "uponArrival": {
+        "meaning": "物や人が到着した直後（到着次第）",
+        "watchFor": "到着する前ではなく、到着した瞬間に発生します。"
+      },
+      "fragile": {
+        "meaning": "壊れやすい、割れやすい",
+        "watchFor": "追加の緩衝材と慎重な取り扱いが必要です。"
+      },
+      "forYourRecords": {
+        "meaning": "自身の控えや証明として保管するため",
+        "watchFor": "書類の返送や署名を求めているわけではありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "注文品は倉庫を出発しているが到着はしていないため、delivered ではなく dispatched が適切です。",
+      "迅速で地域限定の手渡し書類には、courier が使用されます。",
+      "ガラスは簡単に壊れるため、fragile（壊れやすい）であることを意味します。",
+      "パッケージの移動をリアルタイムで監視するには、tracking number（追跡番号）が必要です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-11-1",
+        "question": "貨物の状況はどうなっていますか？",
+        "options": [
+          "倉庫から発送されました。",
+          "顧客のオフィスに到着しました。"
+        ],
+        "transcriptGloss": "貨物は今朝早く、メルボルンの保管倉庫から発送（dispatched）されました。",
+        "why": "dispatched は「発送された」という意味であり、まだ配達（delivered）はされていません。"
+      },
+      {
+        "id": "lt-11-2",
+        "question": "請求書に追加料金が発生しているのはなぜですか？",
+        "options": [
+          "パッケージが標準の寸法を超えていたため。",
+          "パッケージに壊れやすい品物が入っていたため。"
+        ],
+        "transcriptGloss": "木箱が規定外サイズ（oversized）だったため、追加料金を支払う必要がありました。",
+        "why": "oversized は「標準のサイズ制限を超えていること」を指し、壊れやすいこととは異なります。"
+      }
+    ],
+    "confusableNote": "Carrier（rが2つ）は「輸送会社」です。Career（eが2つ）は「職業上の経歴（キャリア）」を指します。"
+  },
+  "recap": [
+    "dispatch は商品を発送する行為であり、delivery は目的地への到着を指します。",
+    "carrier は大規模な大口貨物を扱い、courier は迅速、地域限定、または専門的な小包を扱います。",
+    "parcel は1つの小さな小包であり、cargo は船、飛行機、トラックで運ばれる大口の商業貨物を指します。",
+    "fragile な品物は壊れやすく、oversized な品物は標準のサイズや重量制限を超えています。",
+    "tracking は輸送中のパッケージを監視し、delivery confirmation はそれが到着したことを証明します。"
+  ]
+}

@@ -47,8 +47,37 @@ interface CardProps {
   onExitFocus?: () => void
 }
 
-function pick(text: BilingualText, ja: boolean): string {
-  return ja ? text.ja : text.en
+function pick(text: BilingualText, _ja: boolean): string {
+  return text.en
+}
+
+function BilingualCopy({
+  text,
+  ja,
+  marksEn,
+  marksJa,
+  showMarks = false,
+  className,
+}: {
+  text: BilingualText
+  ja: boolean
+  marksEn?: any
+  marksJa?: any
+  showMarks?: boolean
+  className?: string
+}) {
+  return (
+    <span className={className ? `tcc-bilingual-block ${className}` : 'tcc-bilingual-block'}>
+      <span lang="en">
+        {marksEn ? <ToeicAnnotatedText text={text.en} marks={marksEn} active={showMarks} /> : text.en}
+      </span>
+      {ja && text.ja && text.ja !== text.en && (
+        <span className="tc-support-sub" lang="ja">
+          {marksJa ? <ToeicAnnotatedText text={text.ja} marks={marksJa} active={showMarks} /> : text.ja}
+        </span>
+      )}
+    </span>
+  )
 }
 
 function MarginNote({
@@ -61,14 +90,18 @@ function MarginNote({
   showMarks: boolean
 }) {
   if (!note) return null
-  const label = note.label ? pick(note.label, ja) : ja ? 'メモ' : 'Note'
-  const marks = ja ? note.marksJa : note.marksEn
+  const label = note.label ? note.label.en : 'Note'
   return (
     <aside className="tcc-margin-note" aria-label={label}>
-      <strong className="tcc-margin-note-label">{label}:</strong>{' '}
-      <span>
-        <ToeicAnnotatedText text={pick(note.text, ja)} marks={marks} active={showMarks} />
-      </span>
+      <p className="tcc-margin-note-en" lang="en">
+        <strong className="tcc-margin-note-label">{label}:</strong>{' '}
+        <ToeicAnnotatedText text={note.text.en} marks={note.marksEn} active={showMarks} />
+      </p>
+      {ja && note.text.ja && (
+        <p className="tcc-margin-note-ja" lang="ja">
+          <ToeicAnnotatedText text={note.text.ja} marks={note.marksJa} active={showMarks} />
+        </p>
+      )}
     </aside>
   )
 }
@@ -85,8 +118,12 @@ function FormatFigureCardView({
   return (
     <article className="tcc-card tcc-card-format">
       <header className="tcc-head">
-        <h2 className="tcc-title">{pick(card.title, ja)}</h2>
-        <p className="tcc-lead">{pick(card.lead, ja)}</p>
+        <h2 className="tcc-title">
+          <BilingualCopy text={card.title} ja={ja} />
+        </h2>
+        <p className="tcc-lead">
+          <BilingualCopy text={card.lead} ja={ja} />
+        </p>
       </header>
 
       <ToeicVisualFigure id={card.figure} ja={ja} />
@@ -96,12 +133,16 @@ function FormatFigureCardView({
           <li key={pt.index} className="tcc-point">
             <span className="tcc-point-num" aria-hidden="true">{pt.index}</span>
             <div className="tcc-point-body">
-              <strong>{pick(pt.title, ja)}</strong>
+              <strong>
+                <BilingualCopy text={pt.title} ja={ja} />
+              </strong>
               <p>
-                <ToeicAnnotatedText
-                  text={pick(pt.body, ja)}
-                  marks={ja ? pt.marksJa : pt.marksEn}
-                  active={showMarks}
+                <BilingualCopy
+                  text={pt.body}
+                  ja={ja}
+                  marksEn={pt.marksEn}
+                  marksJa={pt.marksJa}
+                  showMarks={showMarks}
                 />
               </p>
             </div>
@@ -136,7 +177,7 @@ function AccentStudioCardView({
   return (
     <article className="tcc-card tcc-card-accent">
       <header className="tcc-head">
-        <h2 className="tcc-title">{pick(card.title, ja)}</h2>
+        <h2 className="tcc-title"><BilingualCopy text={card.title} ja={ja} /></h2>
       </header>
 
       <div className="tcc-pill-tabs" role="tablist" aria-label={ja ? '英語アクセント切替' : 'Exam accents'}>
@@ -184,11 +225,13 @@ function AccentStudioCardView({
       </div>
 
       <div className="tcc-accent-callout">
-        <strong>{active.code} · {pick(active.name, ja)}:</strong>{' '}
-        <ToeicAnnotatedText
-          text={pick(active.note, ja)}
-          marks={ja ? active.noteMarksJa : active.noteMarksEn}
-          active={showMarks}
+        <strong lang="en">{active.code} · {active.name.en}:</strong>{' '}
+        <BilingualCopy
+          text={active.note}
+          ja={ja}
+          marksEn={active.noteMarksEn}
+          marksJa={active.noteMarksJa}
+          showMarks={showMarks}
         />
       </div>
 
@@ -209,26 +252,26 @@ function TrapCompareCardView({
   return (
     <article className="tcc-card tcc-card-compare">
       <header className="tcc-head">
-        <h2 className="tcc-title">{pick(card.title, ja)}</h2>
-        <p className="tcc-lead">{pick(card.lead, ja)}</p>
+        <h2 className="tcc-title"><BilingualCopy text={card.title} ja={ja} /></h2>
+        <p className="tcc-lead"><BilingualCopy text={card.lead} ja={ja} /></p>
       </header>
 
       <div className="tcc-compare-list">
         {card.rows.map((row, i) => (
           <div key={i} className="tcc-compare-pair">
             <div className="tcc-compare-side is-trap">
-              <span className="tcc-side-badge is-trap">{pick(row.trapLabel, ja)}</span>
+              <span className="tcc-side-badge is-trap" lang="en">{row.trapLabel.en}</span>
               <p className="tcc-side-quote" lang="en">
                 <ToeicAnnotatedText text={row.trapExample} marks={row.trapMarks} active={showMarks} />
               </p>
-              <p className="tcc-side-why">{pick(row.trapWhy, ja)}</p>
+              <p className="tcc-side-why"><BilingualCopy text={row.trapWhy} ja={ja} /></p>
             </div>
             <div className="tcc-compare-side is-fix">
-              <span className="tcc-side-badge is-fix">{pick(row.fixLabel, ja)}</span>
+              <span className="tcc-side-badge is-fix" lang="en">{row.fixLabel.en}</span>
               <p className="tcc-side-quote" lang="en">
                 <ToeicAnnotatedText text={row.fixExample} marks={row.fixMarks} active={showMarks} />
               </p>
-              <p className="tcc-side-why">{pick(row.fixWhy, ja)}</p>
+              <p className="tcc-side-why"><BilingualCopy text={row.fixWhy} ja={ja} /></p>
             </div>
           </div>
         ))}
@@ -403,10 +446,12 @@ function WorkedAudioCardView({
                 {card.answerText && <strong lang="en">{card.answerText}</strong>}
               </div>
               <p>
-                <ToeicAnnotatedText
-                  text={pick(card.reason, ja)}
-                  marks={ja ? card.reasonMarksJa : card.reasonMarksEn}
-                  active={showMarks}
+                <BilingualCopy
+                  text={card.reason}
+                  ja={ja}
+                  marksEn={card.reasonMarksEn}
+                  marksJa={card.reasonMarksJa}
+                  showMarks={showMarks}
                 />
               </p>
             </div>
@@ -424,10 +469,12 @@ function WorkedAudioCardView({
                     <span className="tcc-answer-pill">{ja ? '正解' : 'Key'}</span> {q.answer}
                   </p>
                   <p className="tcc-q-reason">
-                    <ToeicAnnotatedText
-                      text={pick(q.reason, ja)}
-                      marks={ja ? q.marksJa : q.marksEn}
-                      active={showMarks}
+                    <BilingualCopy
+                      text={q.reason}
+                      ja={ja}
+                      marksEn={q.marksEn}
+                      marksJa={q.marksJa}
+                      showMarks={showMarks}
                     />
                   </p>
                 </div>
@@ -623,16 +670,18 @@ function WorkedReadingCardView({
       {revealed && (
         <div className="tcc-explain-box">
           <div className="tcc-explain-head">
-            <span className="tcc-answer-pill">
-              {ja ? '正解' : 'Answer'} ({card.answerKey})
+            <span className="tcc-answer-pill" lang="en">
+              Answer ({card.answerKey})
             </span>
             <strong lang="en">{card.answerText}</strong>
           </div>
           <p>
-            <ToeicAnnotatedText
-              text={pick(card.reason, ja)}
-              marks={ja ? card.reasonMarksJa : card.reasonMarksEn}
-              active={showMarks}
+            <BilingualCopy
+              text={card.reason}
+              ja={ja}
+              marksEn={card.reasonMarksEn}
+              marksJa={card.reasonMarksJa}
+              showMarks={showMarks}
             />
           </p>
         </div>
@@ -687,12 +736,12 @@ function QuickCheckCardView({
       {chosen && (
         <div className={`tcc-explain-box${chosen.correct ? ' is-ok' : ' is-warn'}`}>
           <div className="tcc-explain-head">
-            <span className="tcc-answer-pill">
-              {chosen.correct ? (ja ? '正解' : 'Correct') : (ja ? 'ひっかけ注意' : 'Watch out')}
+            <span className="tcc-answer-pill" lang="en">
+              {chosen.correct ? 'Correct' : 'Watch out'}
             </span>
           </div>
-          <p>{pick(chosen.feedback, ja)}</p>
-          <p className="tcc-takeaway">{pick(card.takeaway, ja)}</p>
+          <p><BilingualCopy text={chosen.feedback} ja={ja} /></p>
+          <p className="tcc-takeaway"><BilingualCopy text={card.takeaway} ja={ja} /></p>
         </div>
       )}
 
@@ -720,8 +769,8 @@ function PracticeHandoffCardView({
 }) {
   return (
     <article className="tcc-card tcc-card-handoff">
-      <h2 className="tcc-title">{pick(card.title, ja)}</h2>
-      <p className="tcc-lead">{pick(card.body, ja)}</p>
+      <h2 className="tcc-title"><BilingualCopy text={card.title} ja={ja} /></h2>
+      <p className="tcc-lead"><BilingualCopy text={card.body} ja={ja} /></p>
 
       <div className="tcc-handoff-actions">
         {card.practicePart && onOpenPractice && (

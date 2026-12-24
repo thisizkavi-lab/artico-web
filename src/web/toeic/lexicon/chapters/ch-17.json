@@ -1,0 +1,1030 @@
+{
+  "id": "17",
+  "domainId": "05",
+  "title": "Billing, Expenses & Reimbursements",
+  "subtitle": "Expense claims, receipts, reimbursement rules, and payment status.",
+  "cards": [
+    {
+      "id": "invoice-receipt",
+      "number": 1,
+      "patternTag": "Payment status",
+      "termA": {
+        "text": "invoice",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "receipt",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The supplier issued an invoice for the office furniture.",
+        "question": "Does this document prove the furniture has been paid for?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is a request for payment",
+            "isCorrect": true,
+            "feedback": "Correct. An invoice is a bill requesting payment. A receipt is issued only after the payment is made."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is proof of payment",
+            "isCorrect": false,
+            "feedback": "Careful. An invoice is a request for payment, not proof that the money was sent."
+          }
+        ]
+      },
+      "explain": "An invoice requests payment for goods or services. A receipt is issued after payment is completed to serve as proof.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We received an "
+            },
+            {
+              "text": "invoice",
+              "tone": "a",
+              "arrow": "request for payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the catering services."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Please attach the "
+            },
+            {
+              "text": "receipt",
+              "tone": "b",
+              "arrow": "proof of payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to your expense claim."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Invoice",
+            "sub": "Request for payment",
+            "tone": "a"
+          },
+          {
+            "label": "2. Payment",
+            "sub": "Funds transferred",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Receipt",
+            "sub": "Proof of payment",
+            "tone": "b"
+          },
+          {
+            "label": "4. Reconcile",
+            "sub": "Match records",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC exam, an "
+          },
+          {
+            "text": "invoice",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " means money is still owed, whereas a "
+          },
+          {
+            "text": "receipt",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " confirms the transaction is complete."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Did you pay the "
+            },
+            {
+              "text": "invoice",
+              "tone": "a"
+            },
+            {
+              "text": " for the software licenses?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Yes, I just filed the "
+            },
+            {
+              "text": "receipt",
+              "tone": "b"
+            },
+            {
+              "text": " in our accounting folder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reimburse-refund",
+      "number": 2,
+      "patternTag": "Recipient direction",
+      "termA": {
+        "text": "reimburse",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "refund",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The company will reimburse you for your travel expenses.",
+        "question": "Who is receiving the money?",
+        "choices": [
+          {
+            "id": "employee",
+            "label": "An employee who spent personal funds",
+            "isCorrect": true,
+            "feedback": "Correct. Reimburse means to pay back an employee for business expenses they paid out of pocket."
+          },
+          {
+            "id": "customer",
+            "label": "A customer returning a product",
+            "isCorrect": false,
+            "feedback": "Incorrect. Returning money to a customer for a purchase is a refund."
+          }
+        ]
+      },
+      "explain": "Reimburse is used when a company pays back an employee for business expenses. Refund is used when a business returns money to a customer.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We will "
+            },
+            {
+              "text": "reimburse",
+              "tone": "a",
+              "arrow": "repay employee",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " your client dinner expenses."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The store will "
+            },
+            {
+              "text": "refund",
+              "tone": "b",
+              "arrow": "repay customer",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the defective monitor purchase."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Repayment directions in business transactions",
+        "headers": [
+          "Action",
+          "Recipient",
+          "Typical Context"
+        ],
+        "rows": [
+          {
+            "word": "reimburse",
+            "senseA": "Employee",
+            "senseB": "Business travel, meals, or supplies"
+          },
+          {
+            "word": "refund",
+            "senseA": "Customer",
+            "senseB": "Returned goods, canceled events"
+          },
+          {
+            "word": "waive",
+            "senseA": "Client / Member",
+            "senseB": "Removing a penalty or service fee"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look at the "
+          },
+          {
+            "text": "relationship",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " of the parties. Employees submit claims to be "
+          },
+          {
+            "text": "reimbursed",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", while buyers request a "
+          },
+          {
+            "text": "refund",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Finance Department",
+        "subject": "Travel Expense Policy Update",
+        "parts": [
+          {
+            "text": "To be "
+          },
+          {
+            "text": "reimbursed",
+            "tone": "a"
+          },
+          {
+            "text": " for client meals, you must submit an itemized receipt. The finance team cannot issue a "
+          },
+          {
+            "text": "refund",
+            "tone": "b"
+          },
+          {
+            "text": " for personal travel bookings."
+          }
+        ]
+      }
+    },
+    {
+      "id": "subtotal-total",
+      "number": 3,
+      "patternTag": "Calculation layers",
+      "termA": {
+        "text": "subtotal",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "total",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "The subtotal of the order is eighty dollars.",
+        "question": "Is eighty dollars the final amount the customer must pay?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, taxes or fees may be added",
+            "isCorrect": true,
+            "feedback": "Correct. The subtotal is the sum before extra charges like tax, shipping, or service fees are added."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is the final amount due",
+            "isCorrect": false,
+            "feedback": "Incorrect. The subtotal is only an intermediate sum before final additions."
+          }
+        ]
+      },
+      "explain": "The subtotal is the sum of the individual items before taxes, discounts, or shipping. The total is the final amount due.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "subtotal",
+              "tone": "a",
+              "arrow": "before tax and fees",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is ninety dollars, "
+            },
+            {
+              "text": "exclusive of shipping",
+              "tone": "a",
+              "arrow": "delivery cost not added yet",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The grand "
+            },
+            {
+              "text": "total",
+              "tone": "b",
+              "arrow": "final amount due",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " includes all local taxes."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Subtotal",
+            "sub": "Sum of items only",
+            "tone": "a",
+            "marker": "$100.00",
+            "splitPct": 65,
+            "okSide": "left",
+            "okLabel": "Items",
+            "blockedLabel": "No Tax"
+          },
+          {
+            "label": "Total",
+            "sub": "Final amount payable",
+            "tone": "b",
+            "marker": "$115.00",
+            "splitPct": 80,
+            "okSide": "right",
+            "okLabel": "Tax & Fees",
+            "blockedLabel": "Final"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In TOEIC reading passages, check if questions ask for the "
+          },
+          {
+            "text": "price of items",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (subtotal) or the "
+          },
+          {
+            "text": "final charge",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (total) to avoid calculation traps."
+          }
+        ]
+      }
+    },
+    {
+      "id": "accounts-payable-receivable",
+      "number": 4,
+      "patternTag": "Cash flow direction",
+      "termA": {
+        "text": "accounts payable",
+        "pos": "n plural",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "accounts receivable",
+        "pos": "n plural",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Please forward this supplier invoice to accounts payable.",
+        "question": "Does this department handle money coming in or going out?",
+        "choices": [
+          {
+            "id": "outgoing",
+            "label": "Going out (bills the company owes)",
+            "isCorrect": true,
+            "feedback": "Correct. Accounts payable handles money the company owes to suppliers. Accounts receivable handles money owed by customers."
+          },
+          {
+            "id": "incoming",
+            "label": "Coming in (money customers owe)",
+            "isCorrect": false,
+            "feedback": "Incorrect. Accounts receivable is the department that tracks incoming payments from customers."
+          }
+        ]
+      },
+      "explain": "Accounts payable represents money the company owes to vendors. Accounts receivable represents money owed to the company by its customers.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our "
+            },
+            {
+              "text": "accounts payable",
+              "tone": "a",
+              "arrow": "money we owe",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " team will process the vendor invoice."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We contacted "
+            },
+            {
+              "text": "accounts receivable",
+              "tone": "b",
+              "arrow": "money owed to us",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to collect the unpaid client balance."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Corporate accounting departments",
+        "headers": [
+          "Department",
+          "Primary Function",
+          "Key Document"
+        ],
+        "rows": [
+          {
+            "word": "accounts payable",
+            "senseA": "Pay money to vendors",
+            "senseB": "Supplier Invoice"
+          },
+          {
+            "word": "accounts receivable",
+            "senseA": "Collect money from clients",
+            "senseB": "Billing Statement"
+          },
+          {
+            "word": "bookkeeping",
+            "senseA": "Record daily transactions",
+            "senseB": "General Ledger"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember: "
+          },
+          {
+            "text": "payable",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " means you must pay out. "
+          },
+          {
+            "text": "receivable",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means you are waiting to receive funds."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Why is this vendor payment delayed?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "It is still pending approval in "
+            },
+            {
+              "text": "accounts payable",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waive-incur",
+      "number": 5,
+      "patternTag": "Fee responsibility",
+      "termA": {
+        "text": "waive",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "incur",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "The bank agreed to waive the late payment fee.",
+        "question": "Does the customer have to pay the fee?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, the fee was removed",
+            "isCorrect": true,
+            "feedback": "Correct. To waive a fee means to officially remove the requirement to pay it."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it must be paid",
+            "isCorrect": false,
+            "feedback": "Incorrect. Waiving means the charge is canceled or forgiven."
+          }
+        ]
+      },
+      "explain": "To waive means to remove or forgive a charge. To incur means to become responsible for a cost or fee due to an action.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The manager decided to "
+            },
+            {
+              "text": "waive",
+              "tone": "a",
+              "arrow": "forgive or remove",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the processing fee."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Late submissions will "
+            },
+            {
+              "text": "incur",
+              "tone": "b",
+              "arrow": "become liable for",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a ten percent surcharge."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Action",
+            "sub": "Late payment",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Incur",
+            "sub": "Fee is added",
+            "tone": "b"
+          },
+          {
+            "label": "3. Request",
+            "sub": "Ask for removal",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Waive",
+            "sub": "Fee is removed",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a company "
+          },
+          {
+            "text": "waives",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " a charge, the customer saves money. If they "
+          },
+          {
+            "text": "incur",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " a charge, they must pay more."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Billing Operations · Apex Utilities",
+    "date": "October 14",
+    "subject": "Overdue Account Resolution",
+    "paragraphs": [
+      [
+        {
+          "text": "Our records show that your account is currently "
+        },
+        {
+          "text": "past due",
+          "entryId": "pastDue"
+        },
+        {
+          "text": ". To avoid service interruption, please "
+        },
+        {
+          "text": "settle",
+          "entryId": "settle"
+        },
+        {
+          "text": " the outstanding "
+        },
+        {
+          "text": "balance due",
+          "entryId": "balanceDue"
+        },
+        {
+          "text": " immediately. You can view the "
+        },
+        {
+          "text": "itemized",
+          "entryId": "itemized"
+        },
+        {
+          "text": " charges on your latest "
+        },
+        {
+          "text": "billing statement",
+          "entryId": "billingStatement"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "Please note that late payments "
+        },
+        {
+          "text": "incur",
+          "entryId": "incur"
+        },
+        {
+          "text": " a five percent "
+        },
+        {
+          "text": "surcharge",
+          "entryId": "surcharge"
+        },
+        {
+          "text": ". However, if you make a "
+        },
+        {
+          "text": "partial payment",
+          "entryId": "partialPayment"
+        },
+        {
+          "text": " today, we may "
+        },
+        {
+          "text": "waive",
+          "entryId": "waive"
+        },
+        {
+          "text": " the penalty fee."
+        }
+      ]
+    ],
+    "entries": {
+      "pastDue": {
+        "id": "pastDue",
+        "term": "past due",
+        "pos": "adj",
+        "meaning": "not paid by the required date",
+        "commonUse": "past-due account / invoice",
+        "watchFor": "Means overdue, not simply a bill from the past.",
+        "spokenText": "Your account is currently past due."
+      },
+      "settle": {
+        "id": "settle",
+        "term": "settle",
+        "pos": "v",
+        "meaning": "to pay or resolve an outstanding debt",
+        "commonUse": "settle a bill / account",
+        "watchFor": "Settle means to complete the payment, not just negotiate it.",
+        "spokenText": "Please settle the outstanding balance today."
+      },
+      "balanceDue": {
+        "id": "balanceDue",
+        "term": "balance due",
+        "pos": "n phrase",
+        "meaning": "the remaining unpaid portion of a bill",
+        "commonUse": "settle the balance due",
+        "watchFor": "This is the remaining amount, not necessarily the original total.",
+        "spokenText": "The balance due must be paid immediately."
+      },
+      "itemized": {
+        "id": "itemized",
+        "term": "itemized",
+        "pos": "adj",
+        "meaning": "listed individually with separate costs",
+        "commonUse": "itemized receipt / bill",
+        "watchFor": "An itemized bill shows individual items, not just a single total.",
+        "spokenText": "You can view the itemized charges online."
+      },
+      "billingStatement": {
+        "id": "billingStatement",
+        "term": "billing statement",
+        "pos": "n",
+        "meaning": "a summary of transactions and balances over a period",
+        "commonUse": "monthly billing statement",
+        "watchFor": "A statement lists past activity, unlike a new invoice.",
+        "spokenText": "Check your latest billing statement for details."
+      },
+      "incur": {
+        "id": "incur",
+        "term": "incur",
+        "pos": "v",
+        "meaning": "to become liable for a cost or penalty",
+        "commonUse": "incur a fee / charge",
+        "watchFor": "Incurring a fee means you have to pay it.",
+        "spokenText": "Late payments incur a five percent surcharge."
+      },
+      "surcharge": {
+        "id": "surcharge",
+        "term": "surcharge",
+        "pos": "n",
+        "meaning": "an extra fee added to the base cost",
+        "commonUse": "apply a surcharge",
+        "watchFor": "A surcharge increases the total price, unlike a discount.",
+        "spokenText": "A late surcharge has been added to the account."
+      },
+      "partialPayment": {
+        "id": "partialPayment",
+        "term": "partial payment",
+        "pos": "n",
+        "meaning": "paying only a portion of the total amount due",
+        "commonUse": "accept a partial payment",
+        "watchFor": "The remaining balance is still owed after a partial payment.",
+        "spokenText": "We received a partial payment of fifty dollars."
+      },
+      "waive": {
+        "id": "waive",
+        "term": "waive",
+        "pos": "v",
+        "meaning": "to officially remove a fee or requirement",
+        "commonUse": "waive a late fee",
+        "watchFor": "Waiving a fee means the customer does not have to pay it.",
+        "spokenText": "We will waive the penalty fee this time."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-17-1",
+        "before": "The client requested an ",
+        "options": [
+          "invoice",
+          "receipt"
+        ],
+        "correct": "invoice",
+        "after": " so their finance department could authorize the payment.",
+        "why": "An invoice is requested before payment is made, while a receipt is only issued after payment."
+      },
+      {
+        "id": "sl-17-2",
+        "before": "The company will ",
+        "options": [
+          "reimburse",
+          "refund"
+        ],
+        "correct": "reimburse",
+        "after": " employees for any public transit costs incurred during the conference.",
+        "why": "Reimburse is used for repaying employees, while refund is for returning money to customers."
+      },
+      {
+        "id": "sl-17-3",
+        "before": "Please review the ",
+        "options": [
+          "subtotal",
+          "total"
+        ],
+        "correct": "subtotal",
+        "after": " to verify the price of the items before taxes are added.",
+        "why": "The subtotal is the sum of items before taxes and other fees are calculated."
+      },
+      {
+        "id": "sl-17-4",
+        "before": "If you pay the balance today, we will ",
+        "options": [
+          "waive",
+          "incur"
+        ],
+        "correct": "waive",
+        "after": " the standard processing fee.",
+        "why": "Waive means to remove or forgive the fee, which is a benefit for paying today."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-17-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the vendor payment?",
+        "options": [
+          "It is being handled by the department that pays bills.",
+          "It is being handled by the department that collects customer payments."
+        ],
+        "correct": "It is being handled by the department that pays bills.",
+        "transcript": [
+          {
+            "text": "The invoice has been sent to "
+          },
+          {
+            "text": "accounts payable",
+            "tone": "a"
+          },
+          {
+            "text": " for processing."
+          }
+        ],
+        "why": "Accounts payable is the department responsible for paying vendor invoices."
+      },
+      {
+        "id": "lt-17-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What will happen if the payment is late?",
+        "options": [
+          "The customer will have to pay an extra fee.",
+          "The customer will receive a discount."
+        ],
+        "correct": "The customer will have to pay an extra fee.",
+        "transcript": [
+          {
+            "text": "Please note that late accounts will "
+          },
+          {
+            "text": "incur",
+            "tone": "b"
+          },
+          {
+            "text": " a service charge."
+          }
+        ],
+        "why": "Incur means to become liable for, so the customer must pay the extra service charge."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-17-1",
+      "promptBefore": "The billing department will ",
+      "options": [
+        "waive",
+        "wave"
+      ],
+      "correct": "waive",
+      "promptAfter": " the late fee because of the system outage.",
+      "contrastNote": "Waive (with an 'i') means to remove or forgive a fee. Wave (with no 'i') means to move your hand back and forth."
+    }
+  },
+  "recap": [
+    {
+      "lead": "invoice vs receipt",
+      "summary": "An invoice is a request for payment; a receipt is proof that payment was made."
+    },
+    {
+      "lead": "reimburse vs refund",
+      "summary": "Reimburse is paying back an employee; refund is returning money to a customer."
+    },
+    {
+      "lead": "subtotal vs total",
+      "summary": "Subtotal is the cost of items before taxes and fees; total is the final amount due."
+    },
+    {
+      "lead": "accounts payable vs receivable",
+      "summary": "Accounts payable handles outgoing bills; accounts receivable tracks incoming customer payments."
+    },
+    {
+      "lead": "waive vs incur",
+      "summary": "Waive means to remove or forgive a fee; incur means to become responsible for paying a fee."
+    }
+  ]
+}

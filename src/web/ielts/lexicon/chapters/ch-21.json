@@ -1,0 +1,1028 @@
+{
+  "id": "21",
+  "domainId": "06",
+  "track": "shared",
+  "title": "Climate, Ecology & Food",
+  "subtitle": "Energy sources, emissions vs waste, biodiversity chains, sustainability, and climate action.",
+  "cards": [
+    {
+      "id": "renewable-vs-finite",
+      "number": 1,
+      "patternTag": "Energy resources",
+      "termA": {
+        "text": "renewable",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "finite",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The island's power grid relies on a mix of wind, solar, and coal, but the local council aims to phase out the coal component entirely by 2030.",
+        "question": "Which term describes the coal component of this energy mix?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "finite",
+            "isCorrect": true,
+            "feedback": "Coal is a finite resource because it exists in limited quantities and cannot be replenished."
+          },
+          {
+            "id": "opt-b",
+            "label": "renewable",
+            "isCorrect": false,
+            "feedback": "Renewable resources like wind and solar replenish naturally, which coal does not."
+          }
+        ]
+      },
+      "explain": "Renewable energy sources replenish naturally over short periods, whereas finite resources exist in limited quantities and cannot be replaced once depleted.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The country is shifting toward "
+            },
+            {
+              "text": "renewable",
+              "tone": "a",
+              "arrow": "self-replenishing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " energy to meet its climate targets."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Fossil fuels are "
+            },
+            {
+              "text": "finite",
+              "tone": "b",
+              "arrow": "limited in supply",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " resources that will eventually run out."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Energy Resource Comparison",
+        "headers": [
+          "Resource Type",
+          "Replenishment Rate",
+          "Examples"
+        ],
+        "rows": [
+          {
+            "word": "Renewable",
+            "senseA": "Naturally self-replenishing",
+            "senseB": "Solar, wind, geothermal"
+          },
+          {
+            "word": "Finite",
+            "senseA": "Fixed, depletable reserves",
+            "senseB": "Coal, oil, natural gas"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Focus on whether the resource replenishes naturally ("
+          },
+          {
+            "text": "renewable",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ") or exists in a fixed, exhaustible supply ("
+          },
+          {
+            "text": "finite",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ")."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Should we invest in solar panels or stick with coal power?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Solar is "
+            },
+            {
+              "text": "renewable",
+              "tone": "a"
+            },
+            {
+              "text": ", whereas coal is "
+            },
+            {
+              "text": "finite",
+              "tone": "b"
+            },
+            {
+              "text": " and will eventually run out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emissions-vs-waste",
+      "number": 2,
+      "patternTag": "Environmental nouns",
+      "termA": {
+        "text": "emissions",
+        "pos": "n pl",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "waste",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The factory was fined not for its chimney exhaust, but for dumping chemical byproducts into the nearby riverbed.",
+        "question": "What did the factory get fined for?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "waste",
+            "isCorrect": true,
+            "feedback": "Dumping physical chemical byproducts refers to waste, not airborne emissions."
+          },
+          {
+            "id": "opt-b",
+            "label": "emissions",
+            "isCorrect": false,
+            "feedback": "Emissions refer specifically to gases and particles released into the atmosphere."
+          }
+        ]
+      },
+      "explain": "Emissions refer to gases and particles discharged into the atmosphere, while waste refers to discarded solid, liquid, or hazardous materials.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Stricter regulations have successfully reduced carbon "
+            },
+            {
+              "text": "emissions",
+              "tone": "a",
+              "arrow": "airborne gases",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " from vehicles."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Industrial "
+            },
+            {
+              "text": "waste",
+              "tone": "b",
+              "arrow": "discarded material",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must be treated properly before it is sent to landfills."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Pollution Mediums",
+        "headers": [
+          "Type",
+          "Primary Medium",
+          "Common Examples"
+        ],
+        "rows": [
+          {
+            "word": "Emissions",
+            "senseA": "Air / Atmosphere",
+            "senseB": "Carbon dioxide, methane, exhaust fumes"
+          },
+          {
+            "word": "Waste",
+            "senseA": "Land / Water",
+            "senseB": "Plastic packaging, chemical runoff, food scraps"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember that "
+          },
+          {
+            "text": "emissions",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " go into the air, whereas "
+          },
+          {
+            "text": "waste",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is physical material discarded on land or in water."
+          }
+        ]
+      },
+      "notice": {
+        "from": "EPA Compliance Report 2023",
+        "subject": "Industrial Site Audit",
+        "parts": [
+          {
+            "text": "The facility succeeded in lowering its greenhouse gas "
+          },
+          {
+            "text": "emissions",
+            "tone": "a"
+          },
+          {
+            "text": ", but failed to manage its hazardous chemical "
+          },
+          {
+            "text": "waste",
+            "tone": "b"
+          },
+          {
+            "text": " safely."
+          }
+        ]
+      }
+    },
+    {
+      "id": "biodiversity-vs-habitat",
+      "number": 3,
+      "patternTag": "Ecological chain",
+      "termA": {
+        "text": "biodiversity",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "habitat",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "Clearing the ancient woodland destroyed the nesting grounds of several rare bird species, leading to a collapse in local species variety.",
+        "question": "What was directly destroyed first, leading to the loss of species variety?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "habitat",
+            "isCorrect": true,
+            "feedback": "The nesting grounds represent the physical habitat that was destroyed."
+          },
+          {
+            "id": "opt-b",
+            "label": "biodiversity",
+            "isCorrect": false,
+            "feedback": "Biodiversity is the resulting variety of species, which declined as a consequence of habitat loss."
+          }
+        ]
+      },
+      "explain": "A habitat is the physical environment where a species lives, while biodiversity is the variety of all life forms within an ecosystem.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Protecting the natural "
+            },
+            {
+              "text": "habitat",
+              "tone": "b",
+              "arrow": "physical home",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of koalas is crucial for their survival."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "Agricultural expansion has led to a dramatic decline in regional "
+            },
+            {
+              "text": "biodiversity",
+              "tone": "a",
+              "arrow": "variety of life",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Habitat Loss",
+            "sub": "Physical homes destroyed",
+            "tone": "b"
+          },
+          {
+            "label": "2. Population Decline",
+            "sub": "Species struggle to survive",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Lower Biodiversity",
+            "sub": "Fewer species remain",
+            "tone": "a"
+          },
+          {
+            "label": "4. Fragile Ecosystem",
+            "sub": "System becomes unstable",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A "
+          },
+          {
+            "text": "habitat",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the home of a species, whereas "
+          },
+          {
+            "text": "biodiversity",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is the overall variety of life in that area."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Why is wetland conservation so important?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Because destroying that "
+            },
+            {
+              "text": "habitat",
+              "tone": "b"
+            },
+            {
+              "text": " will severely reduce local "
+            },
+            {
+              "text": "biodiversity",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sustainable-vs-organic",
+      "number": 4,
+      "patternTag": "Food & farming",
+      "termA": {
+        "text": "sustainable",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "organic",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "The farm uses natural compost instead of synthetic fertilizers, but its heavy water use is depleting the local aquifer faster than it can recharge.",
+        "question": "Which term describes the farm's chemical-free growing method, despite its high water consumption?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "organic",
+            "isCorrect": true,
+            "feedback": "Organic farming avoids synthetic chemicals, but high water use means it is not sustainable."
+          },
+          {
+            "id": "opt-b",
+            "label": "sustainable",
+            "isCorrect": false,
+            "feedback": "Sustainable practices must not deplete natural resources like water over the long term."
+          }
+        ]
+      },
+      "explain": "Organic refers specifically to farming without synthetic chemicals, while sustainable refers to practices that can be maintained long-term without depleting natural resources.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We need to adopt "
+            },
+            {
+              "text": "sustainable",
+              "tone": "a",
+              "arrow": "resource-conserving",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " fishing practices to prevent fish stocks from collapsing."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Many consumers are willing to pay a premium for "
+            },
+            {
+              "text": "organic",
+              "tone": "b",
+              "arrow": "chemical-free",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " produce grown without pesticides."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Farming Claims Audited",
+        "rows": [
+          {
+            "source": "The farm uses zero synthetic pesticides but drains the local river dry.",
+            "claim": "The farm is fully sustainable.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "Draining the river dry depletes natural resources, which is not sustainable."
+          },
+          {
+            "source": "The crops are grown using natural compost and biological pest control.",
+            "claim": "The crops are organic.",
+            "verdict": "TRUE",
+            "tone": "b",
+            "why": "Avoiding synthetic chemicals meets the definition of organic farming."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Organic",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " food is grown without synthetic chemicals, but it is only "
+          },
+          {
+            "text": "sustainable",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " if it does not deplete resources like water or soil over time."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Agricultural Certification Board",
+        "subject": "Eco-Labeling Standards",
+        "parts": [
+          {
+            "text": "To be certified "
+          },
+          {
+            "text": "organic",
+            "tone": "b"
+          },
+          {
+            "text": ", crops must be chemical-free, but long-term water management is required to be truly "
+          },
+          {
+            "text": "sustainable",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mitigate-vs-adapt-to",
+      "number": 5,
+      "patternTag": "Climate responses",
+      "termA": {
+        "text": "mitigate",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "adapt to",
+        "pos": "v phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The city council decided to build sea walls to protect coastal properties from rising sea levels, rather than focusing solely on reducing local carbon output.",
+        "question": "What strategy is the council prioritizing by building these sea walls?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "adapting to climate impacts",
+            "isCorrect": true,
+            "feedback": "Building sea walls is an adjustment to cope with the effects of rising seas."
+          },
+          {
+            "id": "opt-b",
+            "label": "mitigating climate change",
+            "isCorrect": false,
+            "feedback": "Mitigation involves reducing the causes of climate change, such as cutting carbon emissions."
+          }
+        ]
+      },
+      "explain": "To mitigate means to reduce the severity or causes of climate change (e.g., cutting emissions), whereas to adapt to means to adjust to its actual or expected consequences (e.g., building sea walls).",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Planting trees helps to "
+            },
+            {
+              "text": "mitigate",
+              "tone": "a",
+              "arrow": "reduce severity",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " global warming by absorbing carbon dioxide."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Coastal cities must "
+            },
+            {
+              "text": "adapt to",
+              "tone": "b",
+              "arrow": "adjust to impacts",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " rising sea levels by upgrading their drainage systems."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Climate Action Strategies",
+        "headers": [
+          "Strategy",
+          "Primary Goal",
+          "Key Actions"
+        ],
+        "rows": [
+          {
+            "word": "Mitigate",
+            "senseA": "Reduce causes / emissions",
+            "senseB": "Solar transition, reforestation"
+          },
+          {
+            "word": "Adapt to",
+            "senseA": "Adjust to consequences",
+            "senseB": "Sea walls, drought-resistant crops"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Mitigation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " tackles the root causes of climate change, while "
+          },
+          {
+            "text": "adaptation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " deals with managing the consequences."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Should we focus on cutting emissions or building flood barriers?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "We must do both: "
+            },
+            {
+              "text": "mitigate",
+              "tone": "a"
+            },
+            {
+              "text": " the warming by cutting emissions, and "
+            },
+            {
+              "text": "adapt to",
+              "tone": "b"
+            },
+            {
+              "text": " the floods we cannot avoid."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a science passage",
+    "from": "IELTS Reading Section 3 · Wetland Ecology",
+    "date": "Academic Reading · 3 min",
+    "subject": "Coastal Wetland Restoration",
+    "paragraphs": [
+      [
+        {
+          "text": "Coastal wetlands are vital ecosystems currently threatened by "
+        },
+        {
+          "text": "climate change",
+          "entryId": "e1"
+        },
+        {
+          "text": " and rising sea levels. Historically, these areas suffered from severe "
+        },
+        {
+          "text": "environmental degradation",
+          "entryId": "e2"
+        },
+        {
+          "text": " due to urban expansion and agricultural runoff."
+        }
+      ],
+      [
+        {
+          "text": "Restoring these wetlands is now recognized as a key strategy for climate "
+        },
+        {
+          "text": "mitigation",
+          "entryId": "e3"
+        },
+        {
+          "text": ". By trapping carbon in their soils, wetlands act as carbon sinks, reducing the volume of "
+        },
+        {
+          "text": "greenhouse gas",
+          "entryId": "e4"
+        },
+        {
+          "text": " in the atmosphere and lowering overall "
+        },
+        {
+          "text": "carbon emissions",
+          "entryId": "e5"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "Furthermore, wetland restoration supports "
+        },
+        {
+          "text": "adaptation",
+          "entryId": "e6"
+        },
+        {
+          "text": " efforts by acting as natural storm buffers. This dual benefit ensures long-term ecological "
+        },
+        {
+          "text": "sustainability",
+          "entryId": "e7"
+        },
+        {
+          "text": " while protecting vulnerable coastal communities from extreme weather events."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "climate change",
+        "pos": "n",
+        "meaning": "long-term changes in global or regional climate patterns",
+        "commonUse": "Often discussed in academic contexts regarding shifts in temperature and weather patterns.",
+        "watchFor": "Weather on one particular day is not climate change.",
+        "spokenText": "Scientists are studying how climate change affects bird migration patterns."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "environmental degradation",
+        "pos": "n",
+        "meaning": "deterioration of the environment through depletion of resources and destruction of ecosystems",
+        "commonUse": "Used to describe broad ecological damage from pollution or deforestation.",
+        "watchFor": "Not limited to one specific form of pollution; it covers overall ecosystem decline.",
+        "spokenText": "Deforestation has caused severe environmental degradation in the rainforest."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "mitigation",
+        "pos": "n",
+        "meaning": "action reducing the causes or severity of a problem, especially climate change",
+        "commonUse": "Commonly paired with carbon reduction and renewable energy initiatives.",
+        "watchFor": "Distinguish mitigation (reducing causes) from adaptation (adjusting to impacts).",
+        "spokenText": "Reforestation is a natural form of climate mitigation."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "greenhouse gas",
+        "pos": "n",
+        "meaning": "gas that absorbs and emits infrared radiation, trapping heat in the atmosphere",
+        "commonUse": "Refers to carbon dioxide, methane, nitrous oxide, and fluorinated gases.",
+        "watchFor": "Not all air pollutants are greenhouse gases; some do not trap heat.",
+        "spokenText": "Methane is a highly potent greenhouse gas produced by agriculture."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "carbon emissions",
+        "pos": "n",
+        "meaning": "carbon dioxide released into the atmosphere from human activities",
+        "commonUse": "Frequently measured in metric tons to track industrial footprints.",
+        "watchFor": "Read whether a measure includes CO2 only or other gases expressed as equivalents.",
+        "spokenText": "The government introduced a tax to discourage carbon emissions."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "adaptation",
+        "pos": "n",
+        "meaning": "adjustment to actual or expected climate conditions to minimize harm",
+        "commonUse": "Refers to physical infrastructure changes like sea walls or flood-resistant buildings.",
+        "watchFor": "Adaptation does not necessarily reduce the emissions causing warming.",
+        "spokenText": "Building elevated roads is a form of climate adaptation."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "sustainability",
+        "pos": "n",
+        "meaning": "ability to continue an activity or maintain a system without depleting resources",
+        "commonUse": "Used in business, agriculture, and urban planning to denote long-term viability.",
+        "watchFor": "Not a synonym for cheapness; sustainable practices can sometimes have higher upfront costs.",
+        "spokenText": "The company is auditing its supply chain to improve its environmental sustainability."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The country's transition to ",
+        "options": [
+          "renewable",
+          "finite"
+        ],
+        "correct": "renewable",
+        "after": " energy sources like wind and solar has reduced its reliance on coal.",
+        "why": "Wind and solar are renewable because they replenish naturally, unlike coal."
+      },
+      {
+        "id": "s2",
+        "before": "The factory was penalized for releasing toxic ",
+        "options": [
+          "emissions",
+          "waste"
+        ],
+        "correct": "waste",
+        "after": " into the local river system.",
+        "why": "Toxic liquid discharged into water is classified as waste, whereas emissions go into the air."
+      },
+      {
+        "id": "s3",
+        "before": "Building sea walls is a clear example of how coastal cities must ",
+        "options": [
+          "mitigate",
+          "adapt to"
+        ],
+        "correct": "adapt to",
+        "after": " rising sea levels.",
+        "why": "Building sea walls is an adjustment to cope with the effects of rising seas, which is adaptation."
+      },
+      {
+        "id": "s4",
+        "before": "Although the apples were certified ",
+        "options": [
+          "organic",
+          "sustainable"
+        ],
+        "correct": "organic",
+        "after": ", the farm's excessive water consumption was depleting the local aquifer.",
+        "why": "Organic refers to chemical-free farming, but high water depletion makes it unsustainable."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the primary focus of the speaker's proposal?",
+        "options": [
+          "Reducing emissions",
+          "Managing waste"
+        ],
+        "correct": "Reducing emissions",
+        "transcript": [
+          {
+            "text": "We need to install scrubbers on the exhaust stacks to cut down on our gaseous "
+          },
+          {
+            "text": "emissions",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The speaker mentions gaseous emissions from exhaust stacks, which are airborne pollutants."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What does the speaker say about the project's goals?",
+        "options": [
+          "It aims to mitigate climate change",
+          "It aims to adapt to climate change"
+        ],
+        "correct": "It aims to adapt to climate change",
+        "transcript": [
+          {
+            "text": "Rather than trying to stop the floods, we are raising the foundations of these homes to "
+          },
+          {
+            "text": "adapt to",
+            "tone": "b"
+          },
+          {
+            "text": " the new normal."
+          }
+        ],
+        "why": "Raising foundations is an adjustment to cope with flooding, which is adaptation."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The destruction of the rainforest has led to a severe loss of ",
+      "options": [
+        "biodiversity",
+        "habitat"
+      ],
+      "correct": "biodiversity",
+      "promptAfter": ", as thousands of unique species have vanished from the region.",
+      "contrastNote": "A habitat is the physical environment where a species lives, whereas biodiversity refers to the variety of life forms within that environment."
+    }
+  },
+  "recap": [
+    {
+      "lead": "renewable vs finite",
+      "summary": "Renewable resources replenish naturally, while finite resources exist in limited, depletable quantities."
+    },
+    {
+      "lead": "emissions vs waste",
+      "summary": "Emissions are gases released into the air, whereas waste refers to discarded solid or liquid materials."
+    },
+    {
+      "lead": "biodiversity vs habitat",
+      "summary": "A habitat is a physical home for species, while biodiversity is the overall variety of life in an ecosystem."
+    },
+    {
+      "lead": "sustainable vs organic",
+      "summary": "Organic farming avoids synthetic chemicals, whereas sustainable practices avoid depleting resources over time."
+    },
+    {
+      "lead": "mitigate vs adapt to",
+      "summary": "Mitigation tackles the root causes of climate change, while adaptation adjusts infrastructure to cope with its impacts."
+    }
+  ]
+}

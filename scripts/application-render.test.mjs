@@ -42,7 +42,7 @@ test('English Tests, IELTS directory, and individual skill pages render', { time
     ]) {
       const route = parseRoute(hash)
       assert.equal(route.page,'application',hash)
-      const markup = renderToStaticMarkup(createElement(IeltsCourse,{route}))
+      const markup = renderToStaticMarkup(createElement(LanguageProvider, null, createElement(IeltsCourse,{route})))
       assert.ok(markup.length > 300, hash + ': empty HTML')
       assert.ok(markup.includes(text), hash + ': missing heading')
       if (hash === '#/application/tests') assert.ok(markup.includes('TOEIC Listening'), 'TOEIC should appear below IELTS')
@@ -349,7 +349,7 @@ test('Application directories preserve course access with minimal navigation', {
     }
     for (const mode of ['study', 'practice']) {
       const html = await render('IeltsCourse', '#/application/tests/ielts/home/' + mode)
-      assert.equal((html.match(/class="ie2-hub-card/g) || []).length, 6, 'IELTS has exactly the six core hub cards')
+      assert.equal((html.match(/class="ie2-hub-card/g) || []).length, 8, 'IELTS has the six core hub cards plus Grammar and Vocabulary')
       for (const area of ['listening','reading','writing','speaking']) assert.ok(html.includes('/' + area + '/' + mode), area + ' retains the requested mode')
       assert.ok(html.includes('/mock/practice'), 'Mock Tests remain accessible from Study and Practice')
       assert.ok(html.includes('/overview/study'), 'Everything about IELTS remains accessible from Hub')
@@ -498,10 +498,12 @@ test('Application directories preserve course access with minimal navigation', {
     const overview = renderToStaticMarkup(createElement(LanguageProvider, null,
       createElement(Courses, { route:parseRoute('#/courses'), learning:{ last:null } })))
     assert.equal(overview.split('href="#/courses?application"').length, 2)
-    for (const [lang, title] of [['ja','実践'], ['zh','实际应用'], ['ko','실전 활용'], ['ne','व्यावहारिक प्रयोग']]) {
+    for (const [lang, supportPrompt] of [['ja','英語で何をしてみたいですか？'], ['zh','你想用英语做什么？'], ['ko','영어로 무엇을 해 보고 싶나요?'], ['ne','तपाईं अंग्रेजीमा के गर्न चाहनुहुन्छ?']]) {
       storage.set('artico.explanation-language.v1', lang)
       const localized = renderToStaticMarkup(createElement(LanguageProvider, null, createElement(ApplicationDirectory)))
-      assert.ok(localized.includes('<h1>' + title + '</h1>'), lang + ' directory heading')
+      assert.ok(localized.includes('<h1 lang="en">Application</h1>'), lang + ' directory keeps English primary heading')
+      assert.ok(localized.includes('lang="' + lang + '"'), lang + ' directory renders localized support layer')
+      assert.ok(localized.includes(supportPrompt), lang + ' directory localized subtitle')
       for (const track of applicationTracks) {
         assert.ok(!localized.includes(track.enSummary), lang + ' description for ' + track.id)
         assert.ok(localized.includes('href="#/application/' + track.id + '"'), lang + ' destination for ' + track.id)

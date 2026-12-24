@@ -1,0 +1,1027 @@
+{
+  "id": "11",
+  "domainId": "03",
+  "title": "Shipping, Freight & Tracking",
+  "subtitle": "Dispatched vs delivered, couriers, customs holds, and fragile parcels.",
+  "cards": [
+    {
+      "id": "dispatch-deliver",
+      "number": 1,
+      "patternTag": "Shipping status",
+      "termA": {
+        "text": "dispatch",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "deliver",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The warehouse dispatched the replacement parts this morning.",
+        "question": "Have the parts arrived at the customer's office yet?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they are still in transit",
+            "isCorrect": true,
+            "feedback": "Correct. Dispatching means sending the goods out from the warehouse. They have not arrived yet."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they were received",
+            "isCorrect": false,
+            "feedback": "Incorrect. Dispatch is the departure of goods, while delivery is the arrival."
+          }
+        ]
+      },
+      "explain": "To dispatch is to send goods out from a facility. To deliver is to bring them to their final destination.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Our logistics team "
+            },
+            {
+              "text": "dispatched",
+              "tone": "a",
+              "arrow": "sent out from warehouse",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the bulk shipment at noon."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The courier will "
+            },
+            {
+              "text": "deliver",
+              "tone": "b",
+              "arrow": "bring to destination",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the fragile parcel "
+            },
+            {
+              "text": "tomorrow morning",
+              "tone": "b",
+              "arrow": "arrival time",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/dispatch-deliver.jpg",
+        "alt": "Parcel leaving a warehouse loading dock versus courier handing it to a receptionist",
+        "labelA": "dispatch (sent out)",
+        "labelB": "deliver (arrived at destination)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, a "
+          },
+          {
+            "text": "dispatch date",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is when the package leaves the seller, whereas the "
+          },
+          {
+            "text": "delivery date",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is when the buyer receives it."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Has the carrier "
+            },
+            {
+              "text": "delivered",
+              "tone": "b"
+            },
+            {
+              "text": " our new office chairs yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, but they were "
+            },
+            {
+              "text": "dispatched",
+              "tone": "a"
+            },
+            {
+              "text": " from the depot yesterday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carrier-courier",
+      "number": 2,
+      "patternTag": "Service scale",
+      "termA": {
+        "text": "carrier",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "courier",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "We hired a local courier to transport the signed contracts across town.",
+        "question": "What kind of service was used?",
+        "choices": [
+          {
+            "id": "local",
+            "label": "A fast, specialized delivery person",
+            "isCorrect": true,
+            "feedback": "Correct. A courier is a specialized service or person delivering urgent documents or small parcels directly."
+          },
+          {
+            "id": "bulk",
+            "label": "A large-scale bulk freight company",
+            "isCorrect": false,
+            "feedback": "Incorrect. Large-scale bulk transport is typically handled by a freight carrier, not a local courier."
+          }
+        ]
+      },
+      "explain": "A carrier is a broad term for any company transporting goods (often in bulk). A courier is a specialized service for fast, direct delivery of small parcels or documents.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The shipping "
+            },
+            {
+              "text": "carrier",
+              "tone": "a",
+              "arrow": "large transport company",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " moved the cargo containers by rail."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We sent the urgent blueprints via a "
+            },
+            {
+              "text": "courier",
+              "tone": "b",
+              "arrow": "express messenger",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " service for "
+            },
+            {
+              "text": "same-day delivery",
+              "tone": "b",
+              "arrow": "fast turnaround",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Order",
+            "sub": "Items packed",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Carrier",
+            "sub": "Bulk freight transport",
+            "tone": "a"
+          },
+          {
+            "label": "3. Courier",
+            "sub": "Local door-to-door",
+            "tone": "b"
+          },
+          {
+            "label": "4. Delivery",
+            "sub": "Signed receipt",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "carrier",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when discussing major logistics, freight, or shipping lines. Use "
+          },
+          {
+            "text": "courier",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for rapid, local, or hand-delivered parcels."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Office Services Desk",
+        "subject": "Urgent Document Delivery",
+        "parts": [
+          {
+            "text": "For local deliveries, please use our designated "
+          },
+          {
+            "text": "courier",
+            "tone": "b"
+          },
+          {
+            "text": " service. Bulk freight must be scheduled with our primary shipping "
+          },
+          {
+            "text": "carrier",
+            "tone": "a"
+          },
+          {
+            "text": " instead."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parcel-cargo",
+      "number": 3,
+      "patternTag": "Shipment size",
+      "termA": {
+        "text": "parcel",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "cargo",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "The cargo was loaded onto the container ship yesterday.",
+        "question": "What is being transported?",
+        "choices": [
+          {
+            "id": "bulk",
+            "label": "Large quantities of commercial goods",
+            "isCorrect": true,
+            "feedback": "Correct. Cargo refers to large-scale commercial goods carried on ships, planes, or trucks."
+          },
+          {
+            "id": "small",
+            "label": "A single small wrapped package",
+            "isCorrect": false,
+            "feedback": "Incorrect. A single small wrapped package is a parcel, not bulk cargo."
+          }
+        ]
+      },
+      "explain": "A parcel is a single, small wrapped package sent through postal or courier services. Cargo refers to large quantities of goods transported in bulk by ship, plane, train, or truck.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The mailroom clerk sorted each "
+            },
+            {
+              "text": "parcel",
+              "tone": "a",
+              "arrow": "individual package",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by postal code."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Workers unloaded the "
+            },
+            {
+              "text": "cargo",
+              "tone": "b",
+              "arrow": "bulk commercial goods",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " from the "
+            },
+            {
+              "text": "shipping container",
+              "tone": "b",
+              "arrow": "large metal box",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Logistics Terminology by Volume",
+        "headers": [
+          "Term",
+          "Typical Volume",
+          "Common Transport Method"
+        ],
+        "rows": [
+          {
+            "word": "parcel",
+            "senseA": "Single wrapped package",
+            "senseB": "Courier van or postal service"
+          },
+          {
+            "word": "carton",
+            "senseA": "Cardboard box of units",
+            "senseB": "Delivery truck or pallet"
+          },
+          {
+            "word": "cargo",
+            "senseA": "Bulk commercial freight",
+            "senseB": "Container ship or cargo plane"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, "
+          },
+          {
+            "text": "parcels",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " are usually handled by office mailrooms, while "
+          },
+          {
+            "text": "cargo",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is managed at shipping docks, ports, and customs warehouses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fragile-oversized",
+      "number": 4,
+      "patternTag": "Handling type",
+      "termA": {
+        "text": "fragile",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "oversized",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Please handle this carton carefully because the glassware inside is fragile.",
+        "question": "Why does the carton need careful handling?",
+        "choices": [
+          {
+            "id": "breakable",
+            "label": "It contains easily broken items",
+            "isCorrect": true,
+            "feedback": "Correct. Fragile means easily broken, requiring gentle handling."
+          },
+          {
+            "id": "heavy",
+            "label": "It exceeds the standard weight limit",
+            "isCorrect": false,
+            "feedback": "Incorrect. Exceeding size or weight limits makes an item oversized, not fragile."
+          }
+        ]
+      },
+      "explain": "Fragile describes items that are easily broken. Oversized describes packages that exceed standard dimensions or weight limits, often requiring special freight handling.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Mark the shipment as "
+            },
+            {
+              "text": "fragile",
+              "tone": "a",
+              "arrow": "easily broken",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to prevent damage."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The carrier charged extra for the "
+            },
+            {
+              "text": "oversized",
+              "tone": "b",
+              "arrow": "exceeds standard size",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " shipping crate."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "Standard",
+            "sub": "Regular postal rates",
+            "tone": "mid"
+          },
+          {
+            "label": "Fragile",
+            "sub": "Extra padding & care",
+            "tone": "a"
+          },
+          {
+            "label": "Oversized",
+            "sub": "Special freight handling",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look out for "
+          },
+          {
+            "text": "handling fees",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " in TOEIC invoices. Both "
+          },
+          {
+            "text": "fragile",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " items and "
+          },
+          {
+            "text": "oversized",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " crates can trigger additional service charges."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Is there an extra fee for this "
+            },
+            {
+              "text": "oversized",
+              "tone": "b"
+            },
+            {
+              "text": " crate?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, and since the contents are "
+            },
+            {
+              "text": "fragile",
+              "tone": "a"
+            },
+            {
+              "text": ", we must pay for special handling too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tracking-confirmation",
+      "number": 5,
+      "patternTag": "Information type",
+      "termA": {
+        "text": "tracking",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "delivery confirmation",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "We received a delivery confirmation email once the parcel was signed for.",
+        "question": "Is the package still on its way?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it has already arrived",
+            "isCorrect": true,
+            "feedback": "Correct. Delivery confirmation is sent only after the package has successfully reached its destination."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is still in transit",
+            "isCorrect": false,
+            "feedback": "Incorrect. Tracking is used while the package is in transit. Confirmation means the delivery is complete."
+          }
+        ]
+      },
+      "explain": "Tracking allows you to monitor the real-time progress of a shipment in transit. Delivery confirmation is the final proof or notification that the shipment has arrived.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Use the "
+            },
+            {
+              "text": "tracking number",
+              "tone": "a",
+              "arrow": "monitor real-time progress",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to check the shipment status."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The vendor sent a "
+            },
+            {
+              "text": "delivery confirmation",
+              "tone": "b",
+              "arrow": "proof of arrival",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " after the receptionist "
+            },
+            {
+              "text": "signed for",
+              "tone": "b",
+              "arrow": "acknowledged receipt",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " the box."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "In Transit (Tracking)",
+            "sub": "Monitor location updates",
+            "tone": "a",
+            "marker": "Shipped",
+            "splitPct": 45,
+            "okSide": "left",
+            "okLabel": "Tracking active",
+            "blockedLabel": "Not arrived"
+          },
+          {
+            "label": "Arrived (Confirmation)",
+            "sub": "Final receipt signed",
+            "tone": "b",
+            "marker": "Delivered",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Confirmed",
+            "blockedLabel": "Done"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a TOEIC question asks if an item has arrived, check if the customer has received "
+          },
+          {
+            "text": "delivery confirmation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " or if they are still checking the "
+          },
+          {
+            "text": "tracking information",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Logistics Department · Apex Manufacturing",
+    "date": "October 14",
+    "subject": "Updated Shipping Procedures & Freight Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "Please note that our updated freight guidelines are "
+        },
+        {
+          "text": "effective",
+          "entryId": "effective"
+        },
+        {
+          "text": " November 1. To avoid delays, all outbound "
+        },
+        {
+          "text": "cargo",
+          "entryId": "cargo"
+        },
+        {
+          "text": " must be loaded into the "
+        },
+        {
+          "text": "designated area",
+          "entryId": "designatedArea"
+        },
+        {
+          "text": " by the west dock. Our primary "
+        },
+        {
+          "text": "carrier",
+          "entryId": "carrier"
+        },
+        {
+          "text": " will not accept unsorted pallets."
+        }
+      ],
+      [
+        {
+          "text": "For urgent documents, please schedule a "
+        },
+        {
+          "text": "courier",
+          "entryId": "courier"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "upon arrival",
+          "entryId": "uponArrival"
+        },
+        {
+          "text": " of the files. Ensure that any "
+        },
+        {
+          "text": "fragile",
+          "entryId": "fragile"
+        },
+        {
+          "text": " items are packed with extra cushioning, and keep the shipping receipt "
+        },
+        {
+          "text": "for your records",
+          "entryId": "forYourRecords"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "effective": {
+        "id": "effective",
+        "term": "effective",
+        "pos": "adj",
+        "meaning": "starting to apply from a specific date",
+        "commonUse": "effective November 1",
+        "watchFor": "Does not mean efficient. Old rules still apply before that date.",
+        "spokenText": "The updated guidelines are effective November 1."
+      },
+      "cargo": {
+        "id": "cargo",
+        "term": "cargo",
+        "pos": "n",
+        "meaning": "goods carried on a ship, aircraft, or truck",
+        "commonUse": "load the cargo",
+        "watchFor": "Refers to commercial goods, not personal luggage.",
+        "spokenText": "All outbound cargo must be loaded by the west dock."
+      },
+      "designatedArea": {
+        "id": "designatedArea",
+        "term": "designated area",
+        "pos": "n phrase",
+        "meaning": "space specifically assigned for one purpose",
+        "commonUse": "designated area for loading",
+        "watchFor": "Means the assigned zone only, not any empty spot.",
+        "spokenText": "Please use the designated area by the west dock."
+      },
+      "carrier": {
+        "id": "carrier",
+        "term": "carrier",
+        "pos": "n",
+        "meaning": "company that transports goods",
+        "commonUse": "shipping carrier",
+        "watchFor": "The carrier is the transport provider, not the seller.",
+        "spokenText": "Our primary carrier will not accept unsorted pallets."
+      },
+      "courier": {
+        "id": "courier",
+        "term": "courier",
+        "pos": "n",
+        "meaning": "person or company delivering packages or messages quickly",
+        "commonUse": "schedule a courier",
+        "watchFor": "Usually local and fast, unlike bulk freight carriers.",
+        "spokenText": "Please schedule a courier for urgent documents."
+      },
+      "uponArrival": {
+        "id": "uponArrival",
+        "term": "upon arrival",
+        "pos": "phrase",
+        "meaning": "right when something or someone arrives",
+        "commonUse": "upon arrival of the files",
+        "watchFor": "Happens immediately at arrival, not before.",
+        "spokenText": "Schedule a courier upon arrival of the files."
+      },
+      "fragile": {
+        "id": "fragile",
+        "term": "fragile",
+        "pos": "adj",
+        "meaning": "easily broken",
+        "commonUse": "fragile items",
+        "watchFor": "Requires extra padding and careful handling.",
+        "spokenText": "Ensure that any fragile items are packed with extra cushioning."
+      },
+      "forYourRecords": {
+        "id": "forYourRecords",
+        "term": "for your records",
+        "pos": "phrase",
+        "meaning": "to keep as your own copy or proof",
+        "commonUse": "keep this receipt for your records",
+        "watchFor": "Not asking you to return or sign the document.",
+        "spokenText": "Keep the shipping receipt for your records."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-11-1",
+        "before": "The warehouse manager confirmed that the order was ",
+        "options": [
+          "dispatched",
+          "delivered"
+        ],
+        "correct": "dispatched",
+        "after": " yesterday, but it has not reached the client yet.",
+        "why": "The order has left the warehouse but not arrived, so it was dispatched, not delivered."
+      },
+      {
+        "id": "sl-11-2",
+        "before": "We hired a local ",
+        "options": [
+          "carrier",
+          "courier"
+        ],
+        "correct": "courier",
+        "after": " to hand-deliver the contract to the law office down the street.",
+        "why": "A courier is used for fast, local, hand-delivered documents."
+      },
+      {
+        "id": "sl-11-3",
+        "before": "Because the glass vases are ",
+        "options": [
+          "fragile",
+          "oversized"
+        ],
+        "correct": "fragile",
+        "after": " they must be wrapped in bubble wrap before shipping.",
+        "why": "Glass is easily broken, which means it is fragile."
+      },
+      {
+        "id": "sl-11-4",
+        "before": "The customer requested the ",
+        "options": [
+          "tracking number",
+          "delivery confirmation"
+        ],
+        "correct": "tracking number",
+        "after": " so she could monitor her package's journey online.",
+        "why": "Monitoring a package's journey in real-time requires a tracking number."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-11-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the shipment?",
+        "options": [
+          "It has been sent out from the warehouse.",
+          "It has arrived at the customer's office."
+        ],
+        "correct": "It has been sent out from the warehouse.",
+        "transcript": [
+          {
+            "text": "The shipment was "
+          },
+          {
+            "text": "dispatched",
+            "tone": "a"
+          },
+          {
+            "text": " early this morning from our Melbourne depot."
+          }
+        ],
+        "why": "Dispatched means sent out, not yet delivered."
+      },
+      {
+        "id": "lt-11-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Why is there an extra charge on the invoice?",
+        "options": [
+          "The package exceeded standard dimensions.",
+          "The package contained breakable items."
+        ],
+        "correct": "The package exceeded standard dimensions.",
+        "transcript": [
+          {
+            "text": "We had to pay an extra fee because the crate was "
+          },
+          {
+            "text": "oversized",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "Oversized refers to exceeding standard size limits, not being breakable."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-11",
+      "promptBefore": "The logistics team selected a ",
+      "options": [
+        "carrier",
+        "career"
+      ],
+      "correct": "carrier",
+      "promptAfter": " that specializes in refrigerated transport.",
+      "contrastNote": "Carrier (with a double 'r') is a transport company. Career (with a double 'e') refers to a professional life path."
+    }
+  },
+  "recap": [
+    {
+      "lead": "dispatch vs deliver",
+      "summary": "Dispatch is the act of sending goods out; delivery is the arrival at the destination."
+    },
+    {
+      "lead": "carrier vs courier",
+      "summary": "Carriers handle large-scale bulk freight; couriers handle fast, local, or specialized parcels."
+    },
+    {
+      "lead": "parcel vs cargo",
+      "summary": "A parcel is a single small package; cargo refers to bulk commercial goods on ships, planes, or trucks."
+    },
+    {
+      "lead": "fragile vs oversized",
+      "summary": "Fragile items are easily broken; oversized items exceed standard size or weight limits."
+    },
+    {
+      "lead": "tracking vs delivery confirmation",
+      "summary": "Tracking monitors a package in transit; delivery confirmation proves it has arrived."
+    }
+  ]
+}

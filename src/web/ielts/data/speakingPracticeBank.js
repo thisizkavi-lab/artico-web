@@ -460,6 +460,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-1-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-1-model.mp3',
     accentLabel: 'British candidate model · ~1:50 spoken monologue',
     instructions:
@@ -520,6 +521,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-2-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-2-model.mp3',
     accentLabel: 'Australian candidate model · ~1:50 spoken monologue',
     instructions:
@@ -580,6 +582,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-3-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-3-model.mp3',
     accentLabel: 'Canadian candidate model · ~1:50 spoken monologue',
     instructions:
@@ -640,6 +643,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-4-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-4-model.mp3',
     accentLabel: 'Irish candidate model · ~1:50 spoken monologue',
     instructions:
@@ -700,6 +704,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-5-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-5-model.mp3',
     accentLabel: 'Scottish/British candidate model · ~1:50 spoken monologue',
     instructions:
@@ -760,6 +765,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-6-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-6-model.mp3',
     accentLabel: 'New Zealand candidate model · ~1:50 spoken monologue',
     instructions:
@@ -820,6 +826,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-7-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-7-model.mp3',
     accentLabel: 'American/International candidate model · ~1:50 spoken monologue',
     instructions:
@@ -880,6 +887,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
+    examinerAudio: 'audio/ielts/v2/sp-p2-8-examiner.mp3',
     modelAudio: 'audio/ielts/v2/sp-p2-8-model.mp3',
     accentLabel: 'British candidate model · ~1:50 spoken monologue',
     instructions:

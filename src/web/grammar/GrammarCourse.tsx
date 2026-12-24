@@ -3,8 +3,7 @@
 // (heroes, more examples, and two-speaker dialogues with normal / 0.8x slow speed).
 // Zero visible "Level 1..4" labels; internal progression stays strictly under the hood.
 
-import React, { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-const IeltsGrammarApp = lazy(() => import('../ielts/grammar/IeltsGrammarApp'))
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useLanguage } from '../Language'
 import {
   getGrammarChapterMeta,
@@ -12,6 +11,11 @@ import {
   GRAMMAR_CHAPTERS,
   GRAMMAR_SECTIONS,
 } from './curriculum'
+import {
+  getExamFocusChapters,
+  getExamFocusSet,
+  type GrammarExamFocus,
+} from './examFocus'
 import { evaluateYourTurn, isTransformCorrect } from './evaluators'
 import { useGrammarAudio, type UseGrammarAudioResult } from './grammarAudio'
 import { loadGrammarState, saveGrammarState, type GrammarCourseState } from './grammarState'
@@ -53,34 +57,12 @@ function grammarHref(
   lessonId?: string,
   mode?: 'study' | 'practice',
   from?: GrammarFrom,
-  tab?: 'essential' | 'exam',
 ): string {
   const qs = new URLSearchParams()
   if (lessonId && mode === 'practice') qs.set('mode', 'practice')
   if (from) qs.set('from', from)
-  if (!lessonId && (from === 'ielts' || from === 'toeic') && tab) qs.set('tab', tab)
   const suffix = qs.toString() ? `?${qs.toString()}` : ''
   return lessonId ? `#/grammar/${lessonId}${suffix}` : `#/grammar${suffix}`
-}
-
-function GrammarChooserArt({ kind }: { kind: 'essential' | 'exam' }) {
-  if (kind === 'essential') {
-    return (
-      <svg className="gm-choice-art" viewBox="0 0 96 96" width="84" height="84" fill="none" aria-hidden="true">
-        <rect x="14" y="16" width="54" height="66" rx="11" fill="currentColor" fillOpacity="0.11" stroke="currentColor" strokeWidth="2.4" />
-        <path d="M26 32h30M26 44h22M26 56h26" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-        <circle cx="67" cy="64" r="15" fill="#ffffff" fillOpacity="0.92" stroke="currentColor" strokeWidth="2.4" />
-        <path d="M61 64.5 65.2 68.5 73.5 60" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      </svg>
-    )
-  }
-  return (
-    <svg className="gm-choice-art" viewBox="0 0 96 96" width="84" height="84" fill="none" aria-hidden="true">
-      <rect x="16" y="18" width="64" height="60" rx="12" fill="currentColor" fillOpacity="0.11" stroke="currentColor" strokeWidth="2.4" />
-      <path d="M28 36h40M28 49h24M28 62h32" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M58 49h10l-3.5-3.5M68 49l-3.5 3.5" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  )
 }
 
 /* --- Minimal Studio Audio Trigger Icon Button --- */
@@ -941,17 +923,19 @@ function GrammarSectionPicker({
   )
 }
 
-/* --- Unified Essential Grammar Hub (Social Fluency Course Map Structure: 12 Sections, 175 Chapters) --- */
+/* --- Unified Essential Grammar Hub (12 Sections, 175 Chapters + IELTS / TOEIC Focus Toggle) --- */
 function GrammarHub({
   state,
   from,
-  tab,
+  examFocus,
+  onToggleFocus,
   lang,
   catalogLocale,
 }: {
   state: GrammarCourseState
   from?: GrammarFrom
-  tab?: 'essential' | 'exam'
+  examFocus: GrammarExamFocus | null
+  onToggleFocus: (next: GrammarExamFocus | null) => void
   lang: GrammarLang
   catalogLocale: GrammarCatalogLocale | null
 }) {
@@ -1007,14 +991,30 @@ function GrammarHub({
     [currentSection.id],
   )
 
+  const activePool = useMemo(
+    () => (examFocus ? getExamFocusChapters(examFocus) : GRAMMAR_CHAPTERS),
+    [examFocus],
+  )
+
+  const focusGroups = useMemo(() => {
+    if (!examFocus) return []
+    const focusSet = getExamFocusSet(examFocus)
+    return GRAMMAR_SECTIONS.map((sec) => ({
+      section: sec,
+      items: GRAMMAR_CHAPTERS.filter((ch) => ch.sectionId === sec.id && focusSet.has(ch.id)),
+    })).filter((g) => g.items.length > 0)
+  }, [examFocus])
+
   const searchGroups = useMemo(() => {
     if (!trimmedQuery) return []
+    const focusSet = examFocus ? getExamFocusSet(examFocus) : null
     return GRAMMAR_SECTIONS.map((sec) => {
       const locSec = catalogLocale?.sections?.[String(sec.id)]
       const secHay = `${sec.id} section ${String(sec.id).padStart(2, '0')} ${sec.title} ${sec.subtitle} ${locSec?.title ?? ''} ${locSec?.subtitle ?? ''}`.toLowerCase()
       const secMatch = queryTokens.length > 0 && queryTokens.every((tok) => secHay.includes(tok))
       const items = GRAMMAR_CHAPTERS.filter((ch) => {
         if (ch.sectionId !== sec.id) return false
+        if (focusSet && !focusSet.has(ch.id)) return false
         if (chapterNumberQuery !== null) return ch.number === chapterNumberQuery
         if (secMatch) return true
         const locCh = catalogLocale?.chapters?.[ch.id]
@@ -1023,9 +1023,12 @@ function GrammarHub({
       })
       return { section: sec, items }
     }).filter((g) => g.items.length > 0)
-  }, [trimmedQuery, chapterNumberQuery, queryTokens, catalogLocale])
+  }, [trimmedQuery, chapterNumberQuery, queryTokens, catalogLocale, examFocus])
 
-  const completedCount = state.completedLessons.length
+  const completedCount = useMemo(
+    () => activePool.filter((ch) => completedSet.has(ch.id)).length,
+    [activePool, completedSet],
+  )
 
   const renderChapterRows = (items: typeof GRAMMAR_CHAPTERS) => (
     <div className="gm-chapters-card" role="list">
@@ -1065,122 +1068,7 @@ function GrammarHub({
 
   const originLabel = from === 'social' ? ui.socialFluency : from === 'ielts' ? 'IELTS' : from === 'toeic' ? 'TOEIC' : null
   const originHref = from ? GRAMMAR_ORIGIN_HREF[from] : null
-  const isExamOrigin = from === 'ielts' || from === 'toeic'
-  const examRoadmap = isExamOrigin ? ui.examRoadmaps[from] : null
 
-  // Two-card entrance chooser for IELTS and TOEIC (mirrors TOEIC Listening / Reading cards)
-  if (isExamOrigin && !tab && originLabel && originHref && examRoadmap) {
-    return (
-      <div className="gm-hub-map gm-chooser-page">
-        <a className="gm-origin-back" href={originHref}>
-          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M12.5 5 7.5 10l5 5" />
-          </svg>
-          <span>{originLabel}</span>
-        </a>
-
-        <div className="gm-chooser-head">
-          <h1>{ui.grammar}</h1>
-          <span className="gm-chooser-sub">{originLabel}</span>
-        </div>
-
-        <div className="gm-choice-grid" aria-label={`${originLabel} ${ui.grammar}`}>
-          <a
-            className="gm-choice-tile is-primary"
-            href={grammarHref(undefined, undefined, from, 'essential')}
-          >
-            <div className="gm-choice-copy">
-              <h2>{ui.essentialGrammar}</h2>
-              <p className="gm-choice-meta">
-                {ui.essentialTileMeta}
-                {completedCount > 0 ? ` · ${ui.doneBadge(completedCount)}` : ''}
-              </p>
-              <svg className="gm-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </div>
-            <GrammarChooserArt kind="essential" />
-          </a>
-
-          <a
-            className="gm-choice-tile is-exam"
-            href={grammarHref(undefined, undefined, from, 'exam')}
-          >
-            <div className="gm-choice-copy">
-              <h2>{examRoadmap.title}</h2>
-              <p className="gm-choice-meta">{examRoadmap.tileMeta}</p>
-              <svg className="gm-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </div>
-            <GrammarChooserArt kind="exam" />
-          </a>
-        </div>
-      </div>
-    )
-  }
-
-  // Exam-specific Grammar track view (?from=ielts|toeic&tab=exam)
-  if (isExamOrigin && tab === 'exam' && examRoadmap) {
-    if (from === 'ielts') {
-      return (
-        <Suspense fallback={<div className="gm-hub-map" aria-busy="true" />}>
-          <IeltsGrammarApp
-            backHref={grammarHref(undefined, undefined, from)}
-            essentialHref={grammarHref(undefined, undefined, from, 'essential')}
-          />
-        </Suspense>
-      )
-    }
-    return (
-      <div className="gm-hub-map">
-        <a className="gm-origin-back" href={grammarHref(undefined, undefined, from)}>
-          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M12.5 5 7.5 10l5 5" />
-          </svg>
-          <span>{ui.grammar}</span>
-        </a>
-
-        <section className="gm-exam-panel" aria-label={examRoadmap.title}>
-          <div className="gm-exam-panel-head">
-            <span className="gm-exam-badge">{ui.inDevelopment}</span>
-            <h1>{examRoadmap.title}</h1>
-            <p>{examRoadmap.subtitle}</p>
-          </div>
-
-          <div className="gm-chapters-card" role="list">
-            {examRoadmap.items.map((item) => (
-              <div key={item.code} role="listitem" className="gm-chapter-row is-roadmap">
-                <span className="gm-row-num">{item.code}</span>
-                <span className="gm-row-title">
-                  <span className="gm-row-main">{item.title}</span>
-                  <small className="gm-row-snippet">{item.detail}</small>
-                </span>
-              </div>
-            ))}
-          </div>
-
-          <div className="gm-exam-panel-actions">
-            <a className="gm-primary-cta" href={grammarHref(undefined, undefined, from, 'essential')}>
-              <span>{ui.openEssentialGrammar}</span>
-              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M5 10h10M11 6l4 4-4 4" />
-              </svg>
-            </a>
-            {from === 'toeic' && examRoadmap.extraLabel && (
-              <a className="gm-secondary-cta" href="#/application/tests/toeic/reading?mode=study&part=5">
-                <span>{examRoadmap.extraLabel}</span>
-              </a>
-            )}
-          </div>
-        </section>
-      </div>
-    )
-  }
-
-  // Essential Grammar chapter hub (direct from Home/Social, or ?from=ielts|toeic&tab=essential)
-  const backHref = isExamOrigin ? grammarHref(undefined, undefined, from) : originHref
-  const backLabel = isExamOrigin ? ui.grammar : originLabel
   const currentSecLocale = catalogLocale?.sections?.[String(currentSection.id)]
   const currentSecTitle = currentSecLocale?.title || currentSection.title
   const currentSecSubtitle = currentSecLocale?.subtitle || currentSection.subtitle
@@ -1189,14 +1077,21 @@ function GrammarHub({
     String(currentSection.rangeEnd).padStart(3, '0'),
   )
 
+  const leadCopy =
+    examFocus === 'ielts'
+      ? ui.focusLeadIelts(activePool.length)
+      : examFocus === 'toeic'
+        ? ui.focusLeadToeic(activePool.length)
+        : ui.hubLead
+
   return (
     <div className="gm-hub-map">
-      {backHref && backLabel && (
-        <a className="gm-origin-back" href={backHref}>
+      {originHref && originLabel && (
+        <a className="gm-origin-back" href={originHref}>
           <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M12.5 5 7.5 10l5 5" />
           </svg>
-          <span>{backLabel}</span>
+          <span>{originLabel}</span>
         </a>
       )}
 
@@ -1205,15 +1100,27 @@ function GrammarHub({
           <div className="gm-hub-title-row">
             <h1>{ui.essentialGrammar}</h1>
             {completedCount > 0 && (
-              <span className="gm-hub-progress" aria-label={ui.doneCount(completedCount, GRAMMAR_CHAPTERS.length)}>
-                {ui.doneCount(completedCount, GRAMMAR_CHAPTERS.length)}
+              <span className="gm-hub-progress" aria-label={ui.doneCount(completedCount, activePool.length)}>
+                {ui.doneCount(completedCount, activePool.length)}
               </span>
             )}
           </div>
-          <p className="gm-hub-lead">{ui.hubLead}</p>
+          <p className="gm-hub-lead">{leadCopy}</p>
         </header>
 
         <div className="gm-map-find">
+          {(from === 'ielts' || from === 'toeic') && (
+            <button
+              type="button"
+              className={`gm-focus-switch${examFocus === from ? ' is-active' : ''}`}
+              aria-pressed={examFocus === from}
+              onClick={() => onToggleFocus(examFocus === from ? null : from)}
+            >
+              <span className="gm-focus-dot" aria-hidden="true" />
+              <span>{from === 'ielts' ? ui.focusIelts : ui.focusToeic}</span>
+            </button>
+          )}
+
           <label className="gm-map-search">
             <svg className="gm-map-search-icon" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <circle cx="9" cy="9" r="5.5" />
@@ -1235,13 +1142,24 @@ function GrammarHub({
           {searchGroups.length === 0 ? (
             <div className="gm-empty-state">
               <p>{ui.noMatches(query.trim())}</p>
-              <button
-                type="button"
-                className="gm-tool-btn"
-                onClick={() => setQuery('')}
-              >
-                {ui.showAllChapters}
-              </button>
+              <div className="gm-empty-actions">
+                <button
+                  type="button"
+                  className="gm-tool-btn"
+                  onClick={() => setQuery('')}
+                >
+                  {ui.showAllChapters}
+                </button>
+                {examFocus && (
+                  <button
+                    type="button"
+                    className="gm-tool-btn"
+                    onClick={() => onToggleFocus(null)}
+                  >
+                    {ui.focusResetAll}
+                  </button>
+                )}
+              </div>
             </div>
           ) : (
             searchGroups.map(({ section, items }) => {
@@ -1257,6 +1175,21 @@ function GrammarHub({
               )
             })
           )}
+        </div>
+      ) : examFocus ? (
+        <div className="gm-focus-groups">
+          {focusGroups.map(({ section, items }) => {
+            const locSecTitle = catalogLocale?.sections?.[String(section.id)]?.title || section.title
+            return (
+              <section key={section.id} className="gm-result-group" aria-label={locSecTitle}>
+                <h2>
+                  <span>{ui.sectionLabel(String(section.id).padStart(2, '0'))}</span>
+                  {locSecTitle}
+                </h2>
+                {renderChapterRows(items)}
+              </section>
+            )
+          })}
         </div>
       ) : (
         <section className="gm-unit-section" aria-label={currentSecTitle}>
@@ -1359,15 +1292,47 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
     setFocusOpen(false)
   }, [audio])
 
+  // Support legacy ?tab=exam links by toggling on that exam's focus smoothly,
+  // and clear an opposite-exam stale focus when entering from IELTS or TOEIC.
+  useEffect(() => {
+    if (route.tab === 'exam' && (route.from === 'ielts' || route.from === 'toeic')) {
+      updateState((prev) => (prev.examFocus === route.from ? prev : { ...prev, examFocus: route.from! }))
+    } else if (route.from === 'ielts' && state.examFocus === 'toeic') {
+      updateState((prev) => ({ ...prev, examFocus: null }))
+    } else if (route.from === 'toeic' && state.examFocus === 'ielts') {
+      updateState((prev) => ({ ...prev, examFocus: null }))
+    }
+  }, [route.from, route.tab, state.examFocus, updateState])
+
+  const handleToggleFocus = useCallback(
+    (next: GrammarExamFocus | null) => {
+      updateState((prev) => ({ ...prev, examFocus: next }))
+    },
+    [updateState],
+  )
+
+  // Only apply exam focus inside its matching exam section (IELTS in IELTS, TOEIC in TOEIC).
+  const activeFocus: GrammarExamFocus | null =
+    route.from === 'ielts' && state.examFocus === 'ielts'
+      ? 'ielts'
+      : route.from === 'toeic' && state.examFocus === 'toeic'
+        ? 'toeic'
+        : null
+
   if (!chapterMeta) {
     return (
       <div className="aw-page gm-page" lang={lang}>
-        <GrammarHub state={state} from={route.from} tab={route.tab} lang={lang} catalogLocale={catalogLocale} />
+        <GrammarHub
+          state={state}
+          from={route.from}
+          examFocus={activeFocus}
+          onToggleFocus={handleToggleFocus}
+          lang={lang}
+          catalogLocale={catalogLocale}
+        />
       </div>
     )
   }
-
-  const hubReturnTab = route.from === 'ielts' || route.from === 'toeic' ? 'essential' : undefined
 
   if (!lesson || lesson.id !== chapterMeta.id) {
     const loadingTitle = catalogLocale?.chapters?.[chapterMeta.id]?.title || chapterMeta.title
@@ -1375,7 +1340,7 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
       <div className="aw-page gm-page" lang={lang}>
         <div className="gm-shell">
           <div className="gm-sticky-bar">
-            <a href={grammarHref(undefined, undefined, route.from, hubReturnTab)} className="gm-back-btn">
+            <a href={grammarHref(undefined, undefined, route.from)} className="gm-back-btn">
               <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M12.5 5 7.5 10l5 5" />
               </svg>
@@ -1401,11 +1366,15 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
   const colorKeyA = chapterLocale?.colorKey?.aLabel || lesson.colorKey.aLabel
   const colorKeyB = chapterLocale?.colorKey?.bLabel || lesson.colorKey.bLabel
 
-  const lessonIndex = GRAMMAR_CHAPTERS.findIndex((l) => l.id === lesson.id)
-  const prevLesson = lessonIndex > 0 ? GRAMMAR_CHAPTERS[lessonIndex - 1] : null
+  const focusedSequence =
+    activeFocus && getExamFocusSet(activeFocus).has(lesson.id)
+      ? getExamFocusChapters(activeFocus)
+      : GRAMMAR_CHAPTERS
+  const lessonIndex = focusedSequence.findIndex((l) => l.id === lesson.id)
+  const prevLesson = lessonIndex > 0 ? focusedSequence[lessonIndex - 1] : null
   const nextLesson =
-    lessonIndex >= 0 && lessonIndex < GRAMMAR_CHAPTERS.length - 1
-      ? GRAMMAR_CHAPTERS[lessonIndex + 1]
+    lessonIndex >= 0 && lessonIndex < focusedSequence.length - 1
+      ? focusedSequence[lessonIndex + 1]
       : null
   const nextLessonTitle = nextLesson
     ? catalogLocale?.chapters?.[nextLesson.id]?.title || nextLesson.title
@@ -1564,7 +1533,7 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
     <div className="aw-page gm-page" lang={lang}>
       <div className="gm-shell">
         <div className="gm-sticky-bar">
-          <a href={grammarHref(undefined, undefined, route.from, hubReturnTab)} className="gm-back-btn">
+          <a href={grammarHref(undefined, undefined, route.from)} className="gm-back-btn">
             <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M12.5 5 7.5 10l5 5" />
             </svg>
@@ -1622,6 +1591,11 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
           <div className="gm-lesson-kicker">
             <span className="gm-chapter-pill">{lesson.id}</span>
             {sectionTitle && <span className="gm-section-crumb">{sectionTitle}</span>}
+            {activeFocus && getExamFocusSet(activeFocus).has(lesson.id) && (
+              <span className="gm-focus-kicker-badge">
+                {activeFocus === 'ielts' ? ui.focusBadgeIelts : ui.focusBadgeToeic}
+              </span>
+            )}
           </div>
           <h1>{displayTitle}</h1>
           <p className="gm-lesson-sub">{displaySubtitle}</p>
@@ -1751,7 +1725,7 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
               </svg>
             </a>
           ) : (
-            <a href={grammarHref(undefined, undefined, route.from, hubReturnTab)} className="gm-primary-cta">
+            <a href={grammarHref(undefined, undefined, route.from)} className="gm-primary-cta">
               <span>{ui.allChapters}</span>
               <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 10h10M11 6l4 4-4 4" />
@@ -1797,7 +1771,7 @@ export default function GrammarCourse({ route }: { route: GrammarRoute }) {
         nextChapterHref={
           nextLesson
             ? grammarHref(nextLesson.id, 'study', route.from)
-            : grammarHref(undefined, undefined, route.from, hubReturnTab)
+            : grammarHref(undefined, undefined, route.from)
         }
         onClose={() => setRecapModal(null)}
         onNavigate={handleRecapNavigate}

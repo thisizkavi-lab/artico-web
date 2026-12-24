@@ -3,12 +3,13 @@ import { loadLessonData } from './social-fluency/lib/data'
 import {
   loadApplication, loadConnect, loadFoundation, loadGuide, loadHome, loadIeltsCourse, loadLibrary,
   loadOtherHalf, loadProgress, loadSelfAssessment, loadSocialFluency, loadToeicCourse,
-  loadVocabulary,
+  loadVocabulary, loadNotes,
 } from './screenLoaders'
 
 const screens = {
   courses: loadLibrary,
   saved: loadLibrary,
+  notes: loadNotes,
   practice: loadLibrary,
   home: loadHome,
   connect: loadConnect,

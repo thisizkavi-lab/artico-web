@@ -23,7 +23,7 @@
  *   - ETS 111-pattern Coverage Heatmap (>= minPractice / >= 3x on --scope=all / --scope=practice)
  *
  * Usage:
- *   node scripts/toeic-qa-lint.ts [--json] [--strict] [--scope=all|live|draft|practice|study|diag|mock01|mock02|mock03]
+ *   node scripts/toeic-qa-lint.ts [--json] [--strict] [--scope=all|live|draft|practice|study|diag|mock01|mock02|mock03|mock04|mock05]
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -71,7 +71,7 @@ const args = process.argv.slice(2)
 const JSON_OUT = args.includes('--json')
 const STRICT = args.includes('--strict')
 const SCOPE = (args.find((a) => a.startsWith('--scope=')) || '--scope=all').split('=')[1]
-const VALID_SCOPES = new Set(['all', 'live', 'draft', 'practice', 'study', 'diag', 'mock01', 'mock02', 'mock03'])
+const VALID_SCOPES = new Set(['all', 'live', 'draft', 'practice', 'study', 'diag', 'mock01', 'mock02', 'mock03', 'mock04', 'mock05'])
 
 interface AuditBucket {
   totalQuestions: number
@@ -1252,6 +1252,8 @@ async function main(): Promise<void> {
   const { MOCK_FORM_01 } = await import('../src/web/toeic/mocks/index.ts')
   const { FORM: M02 } = await import('../src/web/toeic/banks/mockForm02.ts')
   const { FORM: M03 } = await import('../src/web/toeic/banks/mockForm03.ts')
+  const { FORM: M04 } = await import('../src/web/toeic/banks/mockForm04.ts')
+  const { FORM: M05 } = await import('../src/web/toeic/banks/mockForm05.ts')
   const { LISTENING_STUDY_LESSONS, READING_STUDY_LESSONS } = await import('../src/web/toeic/study/index.ts')
   const { TOEIC_LISTENING_MODULES } = await import('../src/web/toeic/data/listeningChapters.ts')
   const { TOEIC_READING_MODULES } = await import('../src/web/toeic/data/readingChapters.ts')
@@ -1310,13 +1312,21 @@ async function main(): Promise<void> {
   if (SCOPE === 'all' || SCOPE === 'draft' || SCOPE === 'mock03') {
     run('mock-form-03', (b) => auditMockForm(b, M03, 'mock03', studySectionById))
   }
+  if (SCOPE === 'all' || SCOPE === 'draft' || SCOPE === 'mock04') {
+    run('mock-form-04', (b) => auditMockForm(b, M04, 'mock04', studySectionById))
+  }
+  if (SCOPE === 'all' || SCOPE === 'draft' || SCOPE === 'mock05') {
+    run('mock-form-05', (b) => auditMockForm(b, M05, 'mock05', studySectionById))
+  }
   const attrTargetBucket =
     buckets['live-practice'] ||
     buckets['draft-practice'] ||
     buckets['diagnostic-30'] ||
     buckets['mock-form-01'] ||
     buckets['mock-form-02'] ||
-    buckets['mock-form-03']
+    buckets['mock-form-03'] ||
+    buckets['mock-form-04'] ||
+    buckets['mock-form-05']
   if (attrTargetBucket) {
     auditAttributionsFile(attrTargetBucket)
   }

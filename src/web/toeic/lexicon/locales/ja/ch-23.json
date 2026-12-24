@@ -1,0 +1,333 @@
+{
+  "cards": [
+    {
+      "id": "renovation-relocate",
+      "patternTag": "物件の状態",
+      "question": "この会社は新しいビルに移転する予定ですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、現在のオフィスを改装しています",
+          "feedback": "正解です。under renovation は現在のスペースを改修・改装することを意味し、新しい場所への移転（relocate）とは異なります。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、移転する予定です",
+          "feedback": "不正解です。relocate は新しい場所へ移転することを意味します。renovation は現在の場所を修繕・改装することです。"
+        }
+      ],
+      "explain": "under renovation は現在のスペースが改装中であることを意味します。relocate は、事業所をまったく別の住所へ移転することを意味します。",
+      "heroGlosses": [
+        "3階のオフィスは来月まで改装中（under renovation）です。",
+        "本社をダウンタウンのより大きな施設へ移転（relocate）する予定です。"
+      ],
+      "heroArrows": [
+        [
+          "現在の空間を改装"
+        ],
+        [
+          "新しい場所へ移転"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "under renovation (改装中)",
+        "labelB": "relocate (移転する)"
+      },
+      "note": "現在のオフィスを改装すること（remodeling）と、新しい場所へ移転すること（moving to a new site）を混同しないようにしましょう。",
+      "dialogueGlosses": [
+        "郊外の施設に移転（relocate）する予定はありますか？",
+        "いいえ、現在の本社が改装中（under renovation）なだけです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "tenant-landlord",
+      "patternTag": "賃貸契約における役割",
+      "question": "要望書を送る責任があるのは誰ですか？",
+      "choices": [
+        {
+          "id": "renter",
+          "label": "スペースを借りている人",
+          "feedback": "正解です。tenant はそのスペースを占有して借りている人（賃借人）を指します。"
+        },
+        {
+          "id": "owner",
+          "label": "物件の所有者",
+          "feedback": "不正解です。landlord は所有者（大家）であり、tenant が借り手（店借人・テナント）です。"
+        }
+      ],
+      "explain": "tenant は物件を借りて使用する「賃借人」です。landlord は物件を貸し出す「大家・賃貸人（所有者や管理組織）」を指します。",
+      "heroGlosses": [
+        "その店借人（tenant）は昨日、3年間の商業賃貸借契約に署名しました。",
+        "私たちの大家さん（landlord）は先週、オフィスの拡張計画を承認してくれました。"
+      ],
+      "heroArrows": [
+        [
+          "借り手"
+        ],
+        [
+          "物件の所有者"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "賃貸借契約における役割",
+        "headers": [
+          "役割",
+          "行動",
+          "責任"
+        ],
+        "rows": [
+          {
+            "senseA": "毎月の家賃を支払う",
+            "senseB": "スペースを占有・使用する"
+          },
+          {
+            "senseA": "家賃を回収する",
+            "senseB": "建物の構造を維持・管理する"
+          }
+        ]
+      },
+      "note": "tenant（店借人）は landlord（大家）に家賃を支払います。リーディング問題では、これらの役割の関係性を整理して読み進めましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "すべての店借人（tenant）は、構造上の変更を行う前に大家（landlord）に通知しなければなりません。"
+    },
+    {
+      "id": "furnished-unfurnished",
+      "patternTag": "物件の設備状態",
+      "question": "オフィスには机や椅子が付いてきますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、家具を購入する必要があります",
+          "feedback": "正解です。unfurnished は家具が付いていない（家具なしの）状態を意味します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、必要な設備がすべて揃っています",
+          "feedback": "不正解です。furnished は家具付きを意味し、unfurnished は家具なし（空室）を意味します。"
+        }
+      ],
+      "explain": "furnished（家具付き）のスペースには、机や椅子などの家具があらかじめ備わっています。unfurnished（家具なし）のスペースは空室の状態で引き渡されるため、入居者が自分で家具を用意する必要があります。",
+      "heroGlosses": [
+        "大家は、短期賃貸向けに家具付き（furnished）のスイートルームを提供しています。",
+        "家具なし（unfurnished）のオフィスを借りたことで、レイアウトを自由にカスタマイズできました。"
+      ],
+      "heroArrows": [
+        [
+          "机や椅子を含む"
+        ],
+        [
+          "家具のない空室"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "オフィス賃貸の選択肢",
+        "headers": [
+          "選択肢",
+          "家具の有無",
+          "コスト水準"
+        ],
+        "rows": [
+          {
+            "senseA": "あり（机、椅子など）",
+            "senseB": "月額賃料が高め"
+          },
+          {
+            "senseA": "なし（空室）",
+            "senseB": "月額賃料が安め"
+          }
+        ]
+      },
+      "note": "unfurnished（家具なし）のオフィスは賃料が抑えられますが、セットアップのための追加予算が必要になります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "utilities-amenities",
+      "patternTag": "施設関連の費用",
+      "question": "電気代は家賃に含まれていますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、電気代は別料金です",
+          "feedback": "正解です。utilities（電気や水道などの公共料金）は除外されており、amenities（ジムやラウンジなどの快適設備）はカバーされています。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、すべての請求がカバーされています",
+          "feedback": "不正解です。utilities は電気や水道などの基本的なインフラサービスを指し、ここでは別料金となっています。"
+        }
+      ],
+      "explain": "utilities は電気、水道、ガスなどの不可欠な公共サービス（光熱費）を指します。amenities はジム、ラウンジ、共同キッチンなど、利便性や快適性を高めるための付加的な設備を指します。",
+      "heroGlosses": [
+        "エネルギー消費量が多かったため、今月の光熱費（utility bill）は高くなりました。",
+        "このビルには、共同の屋上テラスのような魅力的な共用設備（amenities）が備わっています。"
+      ],
+      "heroArrows": [
+        [
+          "電気代や水道代"
+        ],
+        [
+          "快適な付加設備"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "ビルの諸経費 vs 設備特徴",
+        "headers": [
+          "カテゴリー",
+          "具体例",
+          "請求の形態"
+        ],
+        "rows": [
+          {
+            "senseA": "電気、水道、ガス",
+            "senseB": "通常、使用量に応じて請求"
+          },
+          {
+            "senseA": "ジム、ラウンジ、駐車場",
+            "senseB": "基本賃料に含まれることが多い"
+          }
+        ]
+      },
+      "note": "TOEICでは、utilities（光熱費）が賃貸価格に含まれているか、それとも別途請求されるかを必ず確認するようにしましょう。",
+      "dialogueGlosses": [
+        "私たちの商業賃貸契約に光熱費（utilities）は含まれていますか？",
+        "いいえ、電気代は別途支払いますが、共同の付帯設備（amenities）は無料で利用できます。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "efficient-renewable",
+      "patternTag": "エネルギー利用",
+      "question": "これは、オフィスが太陽光発電で稼働するようになったという意味ですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、単に消費電力が少なくなったという意味です",
+          "feedback": "正解です。energy-efficient は、同じ作業を行うのにより少ない電力しか使わない（省エネの）という意味であり、必ずしも再生可能エネルギーを使っているとは限りません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、グリーン電力を使用しています",
+          "feedback": "不正解です。renewable energy はエネルギーの発生源（太陽光や風力など）を指し、efficient は消費量が少ないことを指します。"
+        }
+      ],
+      "explain": "energy-efficient は、ある作業を行うために使用する電気や燃料が少なくて済むこと（省エネ）を意味します。renewable energy は、太陽光や風力のように自然に補充される資源から得られるエネルギー（再生可能エネルギー）を指します。",
+      "heroGlosses": [
+        "物件管理会社は、省エネ型（energy-efficient）の暖房システムを導入しました。",
+        "わが社は、すべての電力を再生可能エネルギー（renewable energy）から調達することを約束しました。"
+      ],
+      "heroArrows": [
+        [
+          "消費電力を削減"
+        ],
+        [
+          "太陽光や風力"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 調達 (Source)",
+            "sub": "再生可能エネルギー（太陽光）"
+          },
+          {
+            "label": "2. 送電 (Deliver)",
+            "sub": "送電網による電力輸送"
+          },
+          {
+            "label": "3. 消費 (Consume)",
+            "sub": "省エネ型の家電製品"
+          }
+        ]
+      },
+      "note": "電力が従来の化石燃料から供給されている場合であっても、建物内で省エネ型（energy-efficient）の機器を使用することは可能です。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "年次賃貸契約の更新および物件検査",
+    "paragraphGlosses": [
+      "メトロ・パークウェイ400番地の商業スペース（commercial space）をご利用の皆様へお知らせいたします。年次の賃貸契約更新（lease renewal）の時期が近づいてまいりましたので、物件管理会社（property management）は敷地（premises）全体の安全検査を実施いたします。共用エリア（common area）で不具合を見つけた場合は、ビル管理人（building manager）に直接報告してください。",
+      "メンテナンス依頼（maintenance request）を提出するには、オンラインポータルをご利用ください。また、店借人の皆様におかれましては、次回の光熱費請求書（utility bill）に季節的な暖房費の調整が反映されますのでご留意ください。安全な環境づくりへのご協力に感謝いたします。"
+    ],
+    "entries": {
+      "commercialSpace": {
+        "meaning": "商業目的・ビジネス用途に利用可能なエリア",
+        "watchFor": "「内覧可能」であることは、すでに「契約済み」であることを意味しません。"
+      },
+      "leaseRenewal": {
+        "meaning": "賃貸借契約の延長または新たな契約期間の設定",
+        "watchFor": "「検討中」であることは、更新が「合意された」ことを意味しません。"
+      },
+      "propertyManagement": {
+        "meaning": "不動産および関連サービスの管理・運営",
+        "watchFor": "物件の「管理」は、物件の「所有」とは異なります。"
+      },
+      "premises": {
+        "meaning": "企業や組織が使用する建物やその敷地",
+        "watchFor": "場所を指す premises は通常複数形です。論理学における premise は「前提」を意味します。"
+      },
+      "commonArea": {
+        "meaning": "入居者が共同で使用するスペース（共用スペース）",
+        "watchFor": "ここでの common は「共同の・共有の」という意味であり、「よくある・頻繁な」という意味ではありません。"
+      },
+      "buildingManager": {
+        "meaning": "建物の手配や運営・管理を監督する人",
+        "watchFor": "必ずしも物件の所有者（大家）や、自社のマネージャーを指すとは限りません。"
+      },
+      "maintenanceRequest": {
+        "meaning": "設備の不具合の修理や点検を求める依頼",
+        "watchFor": "「依頼が提出された」ことは、すでに「修理作業が完了した」ことを意味しません。"
+      },
+      "utilityBill": {
+        "meaning": "電気、水道、ガスなどの基本サービスの利用料金請求書",
+        "watchFor": "請求書（bill）は支払うべき金額を示すもので、領収書（receipt）は支払いが完了したことを証明するものです。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "relocate は「新しい場所へ移転する」という意味の動詞です。",
+      "landlord は家賃を回収する「大家（所有者）」であり、tenant は「店借人（借り手）」です。",
+      "unfurnished は「家具なし」を意味し、借り手が家具を購入する必要があります。",
+      "ジムや庭園は「快適設備（amenities）」であり、水道や電気などの「公共サービス（utilities）」とは異なります。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "大家はどのような対応に同意しましたか？",
+        "options": [
+          "契約の署名を延期すること。",
+          "賃貸契約をキャンセルすること。"
+        ],
+        "transcriptGloss": "大家は、賃貸契約の更新を来月まで延期する（postpone）ことに同意しました。",
+        "why": "postpone は「後日の日程に延期する」という意味であり、キャンセル（cancel）するわけではありません。"
+      },
+      {
+        "id": "lt-2",
+        "question": "依頼の締め切りはいつですか？",
+        "options": [
+          "遅くとも金曜日まで。",
+          "金曜日の朝から。"
+        ],
+        "transcriptGloss": "私たちはメンテナンス依頼を遅くとも金曜日（no later than Friday）までに提出しなければなりません。",
+        "why": "no later than Friday は、金曜日を最終的な締め切り期限として設定する表現です。"
+      }
+    ],
+    "confusableNote": "上記のお知らせで premises（建物、敷地）という単語が登場しました。似たスペルの promises は「何かを行うという約束・誓約」を意味します。"
+  },
+  "recap": [
+    "under renovation は現在のスペースを改装することを意味し、relocate は事業所を新しい住所へ移転することを意味します。",
+    "tenant はスペースを借りて使用する「店借人」であり、landlord は家賃を回収する「大家（所有者）」です。",
+    "furnished のスペースには机や椅子が含まれます。unfurnished のスペースは空室であり、自分でセットアップする必要があります。",
+    "utilities は電気や水道などの「不可欠な公共サービス」であり、amenities はジムやラウンジなどの「快適な付帯設備」です。",
+    "energy-efficient は「消費電力が少ない（省エネ）」ことを意味し、renewable energy は太陽光や風力などの「グリーンな再生可能エネルギー」を指します。"
+  ]
+}

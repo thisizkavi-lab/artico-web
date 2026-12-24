@@ -20,6 +20,7 @@ const InterviewsCourse = lazy(() => import('./interviews/InterviewsCourse'))
 const PresentationCourse = lazy(() => import('./PresentationCourse'))
 const AcademicCourse = lazy(() => import('./AcademicCourse'))
 const WritingStudio = lazy(() => import('./WritingStudio'))
+const BusinessCourse = lazy(() => import('./business/BusinessCourse'))
 
 function TrackExercise({ track, language, learning, update }) {
   const ja = language === 'ja'
@@ -286,7 +287,7 @@ export default function Application({ route, learning, update }) {
   if (route.id === 'writing') return <Suspense fallback={<div className="aw-page" role="status">Loading Writing Studio...</div>}><WritingStudio route={route} /></Suspense>
   if (route.id === 'interviews') return <Suspense fallback={<div className="aw-page" role="status">Loading Interviews…</div>}><InterviewsCourse route={route} learning={learning} update={update} /></Suspense>
   if (route.id === 'academic') return <Suspense fallback={<div className="aw-page" role="status">Loading Academic &amp; Research Writing...</div>}><AcademicCourse route={route} learning={learning} update={update} /></Suspense>
-  if (route.id === 'business') return <BusinessEnglishPreview activeLanguage={activeLanguage} />
+  if (route.id === 'business') return <Suspense fallback={<div className="aw-page" role="status">Loading Business English...</div>}><BusinessCourse route={route} /></Suspense>
   if (route.id === 'presentations') return <Suspense fallback={<div className="aw-page" role="status">Loading Presentations…</div>}><PresentationCourse route={route} learning={learning} update={update} /></Suspense>
   const track = applicationTrack(route.id)
   if (!track) return null

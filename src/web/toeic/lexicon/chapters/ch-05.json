@@ -1,0 +1,1013 @@
+{
+  "id": "05",
+  "domainId": "02",
+  "title": "Roles, Teams & Office Spaces",
+  "subtitle": "Who reports to whom, collective staff terms, and office equipment distinctions.",
+  "cards": [
+    {
+      "id": "employer-employee",
+      "number": 1,
+      "patternTag": "Workplace roles",
+      "termA": {
+        "text": "employer",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "employee",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The new employee is clipping on her security badge.",
+        "question": "Is the person receiving the job or giving it?",
+        "choices": [
+          {
+            "id": "hired-worker",
+            "label": "Receiving the job (hired worker)",
+            "isCorrect": true,
+            "feedback": "Correct. The employee is the hired worker, whereas the employer is the company or boss providing the job."
+          },
+          {
+            "id": "job-giver",
+            "label": "Giving the job (company or boss)",
+            "isCorrect": false,
+            "feedback": "Incorrect. The employer gives the job; the employee is the hired worker."
+          }
+        ]
+      },
+      "explain": "An employer is the organization or person that provides jobs. An employee is the individual hired to do the work.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Our "
+            },
+            {
+              "text": "employer",
+              "tone": "a",
+              "arrow": "company giving jobs",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " provides comprehensive health coverage to every "
+            },
+            {
+              "text": "employee",
+              "tone": "b",
+              "arrow": "hired worker",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Each "
+            },
+            {
+              "text": "employee",
+              "tone": "b",
+              "arrow": "individual staff member",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must submit their signed contract to the "
+            },
+            {
+              "text": "employer",
+              "tone": "a",
+              "arrow": "hiring organization",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/employer-employee.jpg",
+        "alt": "Hiring manager offering a welcome folder versus new employee clipping on an ID badge",
+        "labelA": "employer (gives the job)",
+        "labelB": "employee (hired worker)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch the suffixes: "
+          },
+          {
+            "text": "employer (-er)",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is the entity that pays, while "
+          },
+          {
+            "text": "employee (-ee)",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the individual worker who receives the salary."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Does our "
+            },
+            {
+              "text": "employer",
+              "tone": "a"
+            },
+            {
+              "text": " match retirement contributions?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, every full-time "
+            },
+            {
+              "text": "employee",
+              "tone": "b"
+            },
+            {
+              "text": " is eligible after six months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supervisor-reportto",
+      "number": 2,
+      "patternTag": "Reporting structure",
+      "termA": {
+        "text": "supervisor",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "report to",
+        "pos": "v phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "All junior analysts report to the regional director.",
+        "question": "Does report to mean writing a document here?",
+        "choices": [
+          {
+            "id": "no-supervision",
+            "label": "No, it means they are managed by her",
+            "isCorrect": true,
+            "feedback": "Spot on. In business, to report to someone means they are your direct supervisor or manager."
+          },
+          {
+            "id": "yes-document",
+            "label": "Yes, they must write a report",
+            "isCorrect": false,
+            "feedback": "Careful. Report to is a functional phrase meaning to be under someone's direct supervision."
+          }
+        ]
+      },
+      "explain": "A supervisor is the person who oversees your daily work. To report to someone means to have them as your official manager.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Your immediate "
+            },
+            {
+              "text": "supervisor",
+              "tone": "a",
+              "arrow": "overseeing manager",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " will approve your weekly time sheets."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The new marketing associates will "
+            },
+            {
+              "text": "report to",
+              "tone": "b",
+              "arrow": "be supervised by",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the creative director."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Associate",
+            "sub": "Junior staff member",
+            "tone": "b"
+          },
+          {
+            "label": "2. Reports To",
+            "sub": "Direct line of authority",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Supervisor",
+            "sub": "Oversees daily tasks",
+            "tone": "a"
+          },
+          {
+            "label": "4. Director",
+            "sub": "Heads the division",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not take "
+          },
+          {
+            "text": "report to",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " literally as writing papers. It simply defines who your "
+          },
+          {
+            "text": "supervisor",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is in the company hierarchy."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Human Resources · Onboarding Team",
+        "subject": "Reporting Structure Update",
+        "parts": [
+          {
+            "text": "Please confirm with your "
+          },
+          {
+            "text": "supervisor",
+            "tone": "a"
+          },
+          {
+            "text": " before changing shifts. All temporary workers "
+          },
+          {
+            "text": "report to",
+            "tone": "b"
+          },
+          {
+            "text": " the department coordinator."
+          }
+        ]
+      }
+    },
+    {
+      "id": "staff-personnel",
+      "number": 3,
+      "patternTag": "Collective terms",
+      "termA": {
+        "text": "staff",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "personnel",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Only authorized personnel may enter the server room.",
+        "question": "Does personnel refer to private personal matters here?",
+        "choices": [
+          {
+            "id": "no-employees",
+            "label": "No, it means employees or workers",
+            "isCorrect": true,
+            "feedback": "Correct. Personnel means the collective group of employees or staff members. Do not confuse it with personal."
+          },
+          {
+            "id": "yes-private",
+            "label": "Yes, it refers to private files",
+            "isCorrect": false,
+            "feedback": "Incorrect. Personnel with double-n and -el means the staff or workforce, not private/personal."
+          }
+        ]
+      },
+      "explain": "Staff is the general collective term for the employees of an organization. Personnel is a slightly more formal term for the workforce or the department managing them.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Our office "
+            },
+            {
+              "text": "staff",
+              "tone": "a",
+              "arrow": "collective employees",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " will attend the annual safety seminar."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "All security "
+            },
+            {
+              "text": "personnel",
+              "tone": "b",
+              "arrow": "workforce members",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must carry their ID badges at all times."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Collective workforce terms on the TOEIC exam",
+        "headers": [
+          "Term",
+          "Grammar Category",
+          "Typical Context"
+        ],
+        "rows": [
+          {
+            "word": "staff",
+            "senseA": "Collective noun",
+            "senseB": "General office employees"
+          },
+          {
+            "word": "personnel",
+            "senseA": "Plural noun",
+            "senseB": "Formal operations or HR records"
+          },
+          {
+            "word": "workforce",
+            "senseA": "Singular noun",
+            "senseB": "Total available labor pool"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with spelling. "
+          },
+          {
+            "text": "Personnel",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " has double 'n' and ends in 'el'. It refers to "
+          },
+          {
+            "text": "staff members",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", never private personal affairs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "printer-photocopier",
+      "number": 4,
+      "patternTag": "Office equipment",
+      "termA": {
+        "text": "printer",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "photocopier",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "I need to make ten duplicates of this contract on the photocopier.",
+        "question": "Is the speaker generating a new document from a laptop?",
+        "choices": [
+          {
+            "id": "no-duplicating",
+            "label": "No, they are duplicating an existing paper",
+            "isCorrect": true,
+            "feedback": "Exactly. A photocopier duplicates an existing paper document, while a printer produces a fresh hard copy from a digital file."
+          },
+          {
+            "id": "yes-digital",
+            "label": "Yes, they are printing a digital file",
+            "isCorrect": false,
+            "feedback": "Incorrect. Duplicating an existing paper is the job of a photocopier, not a printer."
+          }
+        ]
+      },
+      "explain": "A printer produces physical paper documents directly from digital files. A photocopier duplicates existing physical paper documents.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Please send the PDF to the network "
+            },
+            {
+              "text": "printer",
+              "tone": "a",
+              "arrow": "digital to paper",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in the hallway."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Place the original page on the glass to use the "
+            },
+            {
+              "text": "photocopier",
+              "tone": "b",
+              "arrow": "makes paper duplicates",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Office equipment functional distinctions",
+        "headers": [
+          "Device",
+          "Input Source",
+          "Output Result"
+        ],
+        "rows": [
+          {
+            "word": "printer",
+            "senseA": "Digital file (laptop/PC)",
+            "senseB": "Fresh paper document"
+          },
+          {
+            "word": "photocopier",
+            "senseA": "Physical paper page",
+            "senseB": "Paper duplicate copies"
+          },
+          {
+            "word": "scanner",
+            "senseA": "Physical paper page",
+            "senseB": "Digital file (PDF/JPEG)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1 photo descriptions, look closely at what the person is holding. If they are placing a sheet of paper on top of a glass surface, they are using a "
+          },
+          {
+            "text": "photocopier or scanner",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", not just operating a "
+          },
+          {
+            "text": "printer",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is the wireless "
+            },
+            {
+              "text": "printer",
+              "tone": "a"
+            },
+            {
+              "text": " connected to the local network yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, but if you need multiple duplicates, use the "
+            },
+            {
+              "text": "photocopier",
+              "tone": "b"
+            },
+            {
+              "text": " instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headquarters-branch",
+      "number": 5,
+      "patternTag": "Office locations",
+      "termA": {
+        "text": "headquarters",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "branch",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "Our local branch handles customer service, but executive decisions are made in Chicago.",
+        "question": "Is the main controlling office located locally?",
+        "choices": [
+          {
+            "id": "no-chicago",
+            "label": "No, the main office is in Chicago",
+            "isCorrect": true,
+            "feedback": "Correct. Chicago holds the headquarters (main office), while the local site is just a branch."
+          },
+          {
+            "id": "yes-local",
+            "label": "Yes, the local office is the main center",
+            "isCorrect": false,
+            "feedback": "Incorrect. The local site is a branch; the main controlling office (headquarters) is in Chicago."
+          }
+        ]
+      },
+      "explain": "Headquarters refers to the main administrative center or head office of an organization. A branch is a local or regional office representing the company in a specific area.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The board of directors met at our corporate "
+            },
+            {
+              "text": "headquarters",
+              "tone": "a",
+              "arrow": "main office center",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in London."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We are opening a new retail "
+            },
+            {
+              "text": "branch",
+              "tone": "b",
+              "arrow": "local office site",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in Boston next month."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Headquarters (HQ)",
+            "sub": "Central administration & executives",
+            "tone": "a",
+            "marker": "Main Center",
+            "splitPct": 25,
+            "okSide": "left",
+            "okLabel": "HQ",
+            "blockedLabel": "Branches"
+          },
+          {
+            "label": "Regional Branches",
+            "sub": "Local sales & customer support",
+            "tone": "b",
+            "marker": "Local Sites",
+            "splitPct": 75,
+            "okSide": "right",
+            "okLabel": "Branches",
+            "blockedLabel": "HQ"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Note that "
+          },
+          {
+            "text": "headquarters",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " always ends with an 's' even when referring to a single main office. Do not write headquarter."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Office Administration · Regional Headquarters",
+    "date": "October 14",
+    "subject": "New Office Equipment & Staff Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "To support our growing "
+        },
+        {
+          "text": "workforce",
+          "entryId": "workforce"
+        },
+        {
+          "text": ", the administrative "
+        },
+        {
+          "text": "department",
+          "entryId": "department"
+        },
+        {
+          "text": " has purchased new "
+        },
+        {
+          "text": "office equipment",
+          "entryId": "officeEquipment"
+        },
+        {
+          "text": " for the third-floor "
+        },
+        {
+          "text": "work area",
+          "entryId": "workArea"
+        },
+        {
+          "text": ". This includes a high-speed network "
+        },
+        {
+          "text": "printer",
+          "entryId": "printer"
+        },
+        {
+          "text": " and a digital "
+        },
+        {
+          "text": "scanner",
+          "entryId": "scanner"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "All "
+        },
+        {
+          "text": "personnel",
+          "entryId": "personnel"
+        },
+        {
+          "text": " in this division will "
+        },
+        {
+          "text": "report to",
+          "entryId": "reportTo"
+        },
+        {
+          "text": " the project coordinator for training on these devices. Please contact "
+        },
+        {
+          "text": "human resources",
+          "entryId": "humanResources"
+        },
+        {
+          "text": " if you require additional ergonomic desk setups."
+        }
+      ]
+    ],
+    "entries": {
+      "workforce": {
+        "id": "workforce",
+        "term": "workforce",
+        "pos": "n",
+        "meaning": "the total number of employees in an organization",
+        "commonUse": "growing workforce",
+        "watchFor": "Refers to the people, not the physical office space.",
+        "spokenText": "To support our growing workforce, we are upgrading our systems."
+      },
+      "department": {
+        "id": "department",
+        "term": "department",
+        "pos": "n",
+        "meaning": "a specific functional unit within an organization",
+        "commonUse": "administrative department",
+        "watchFor": "A department is an internal unit, not an external contractor.",
+        "spokenText": "The administrative department handled the equipment order."
+      },
+      "officeEquipment": {
+        "id": "officeEquipment",
+        "term": "office equipment",
+        "pos": "n phrase",
+        "meaning": "machines and tools used in an office environment",
+        "commonUse": "order office equipment",
+        "watchFor": "Normally uncountable; do not write office equipments.",
+        "spokenText": "We ordered new office equipment for the team."
+      },
+      "workArea": {
+        "id": "workArea",
+        "term": "work area",
+        "pos": "n phrase",
+        "meaning": "the physical space designated for performing work",
+        "commonUse": "third-floor work area",
+        "watchFor": "Refers to the physical location, not a digital platform.",
+        "spokenText": "Please keep your individual work area clean."
+      },
+      "printer": {
+        "id": "printer",
+        "term": "printer",
+        "pos": "n",
+        "meaning": "a machine that prints digital files onto paper",
+        "commonUse": "network printer",
+        "watchFor": "Do not confuse with a photocopier, which duplicates paper.",
+        "spokenText": "The network printer is located near the elevators."
+      },
+      "scanner": {
+        "id": "scanner",
+        "term": "scanner",
+        "pos": "n",
+        "meaning": "a device that converts physical documents into digital files",
+        "commonUse": "digital scanner",
+        "watchFor": "A scanner creates digital copies, it does not print them.",
+        "spokenText": "Use the scanner to save the contract as a PDF."
+      },
+      "personnel": {
+        "id": "personnel",
+        "term": "personnel",
+        "pos": "n",
+        "meaning": "the collective group of employees working for an organization",
+        "commonUse": "all personnel",
+        "watchFor": "Spelled with double n and one l; do not confuse with personal.",
+        "spokenText": "All personnel must attend the training session."
+      },
+      "reportTo": {
+        "id": "reportTo",
+        "term": "report to",
+        "pos": "v phrase",
+        "meaning": "be managed or supervised by a specific person",
+        "commonUse": "report to the coordinator",
+        "watchFor": "Refers to management hierarchy, not writing a report.",
+        "spokenText": "You will report to the project coordinator."
+      },
+      "humanResources": {
+        "id": "humanResources",
+        "term": "human resources",
+        "pos": "n phrase",
+        "meaning": "the department responsible for managing employee relations and hiring",
+        "commonUse": "contact human resources",
+        "watchFor": "Handles staffing and benefits, not technical support.",
+        "spokenText": "Please submit your onboarding forms to human resources."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The company is a major ",
+        "options": [
+          "employer",
+          "employee"
+        ],
+        "correct": "employer",
+        "after": " in the region, providing over five hundred local jobs.",
+        "why": "The company provides the jobs, so it is the employer."
+      },
+      {
+        "id": "sl-2",
+        "before": "All junior designers must ",
+        "options": [
+          "report to",
+          "supervise"
+        ],
+        "correct": "report to",
+        "after": " the creative director for project approval.",
+        "why": "Junior designers are managed by the director, so they report to her."
+      },
+      {
+        "id": "sl-3",
+        "before": "To duplicate this printed flyer, please use the ",
+        "options": [
+          "photocopier",
+          "printer"
+        ],
+        "correct": "photocopier",
+        "after": " in the administrative room.",
+        "why": "Duplicating an existing paper flyer requires a photocopier, not a printer."
+      },
+      {
+        "id": "sl-4",
+        "before": "Our corporate ",
+        "options": [
+          "headquarters",
+          "branch"
+        ],
+        "correct": "headquarters",
+        "after": " is in Tokyo, but we have local offices in ten other cities.",
+        "why": "Tokyo is the main administrative center, which is the headquarters."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Who is responsible for approving the budget?",
+        "options": [
+          "The employee",
+          "The employer"
+        ],
+        "correct": "The employer",
+        "transcript": [
+          {
+            "text": "The final budget approval must come directly from the "
+          },
+          {
+            "text": "employer",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The employer refers to the company management with decision-making power."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Where will the executive board meeting take place?",
+        "options": [
+          "At the regional branch",
+          "At the main headquarters"
+        ],
+        "correct": "At the main headquarters",
+        "transcript": [
+          {
+            "text": "The executive board will assemble at our corporate "
+          },
+          {
+            "text": "headquarters",
+            "tone": "b"
+          },
+          {
+            "text": " next Monday."
+          }
+        ],
+        "why": "Headquarters refers to the main central office where the executive board meets."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "Please submit your updated resume to the ",
+      "options": [
+        "personnel",
+        "personal"
+      ],
+      "correct": "personnel",
+      "promptAfter": " department for review.",
+      "contrastNote": "Personnel (with double n and -el) refers to the staff or human resources department. Personal (with one n and -al) means private or individual."
+    }
+  },
+  "recap": [
+    {
+      "lead": "employer vs employee",
+      "summary": "The employer gives the job and pays the salary; the employee is the hired worker."
+    },
+    {
+      "lead": "supervisor vs report to",
+      "summary": "A supervisor is the manager who oversees tasks; report to describes who you work under."
+    },
+    {
+      "lead": "staff vs personnel",
+      "summary": "Both mean the collective workforce, but personnel is more formal and can refer to HR."
+    },
+    {
+      "lead": "printer vs photocopier",
+      "summary": "Printers output digital files to paper; photocopiers duplicate existing physical pages."
+    },
+    {
+      "lead": "headquarters vs branch",
+      "summary": "Headquarters is the main central office; a branch is a local or regional office."
+    }
+  ]
+}

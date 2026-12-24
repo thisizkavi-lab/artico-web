@@ -4,56 +4,39 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 
 const REPO_ROOT = new URL('../../../', import.meta.url)
 
-test('IELTS Grammar (8 chapters, 32 drills) and IELTS Academic Lexicon (10 packs, 100 entries, 30 checks) have zero em/en dashes and valid answers', async () => {
+test('Essential Grammar IELTS/TOEIC focus sets (32 each) and IELTS Specialized Lexicon (24 chapters, 2,401 entries) have zero em/en dashes and valid structure', async () => {
   const { createServer } = await import('vite')
   const vite = await createServer({ appType: 'custom', server: { middlewareMode: true, hmr: false }, logLevel: 'error' })
   try {
-    const { IELTS_GRAMMAR_CHAPTERS } = await vite.ssrLoadModule('/src/web/ielts/grammar/ieltsGrammarData.ts')
-    assert.equal(IELTS_GRAMMAR_CHAPTERS.length, 8)
-    let totalDrills = 0
-    for (const ch of IELTS_GRAMMAR_CHAPTERS) {
-      assert.ok(ch.id && ch.code && ch.title && ch.rule && ch.band6 && ch.band8 && ch.note)
-      assert.ok(ch.examples.length >= 3, `${ch.id} needs >= 3 examples`)
-      assert.ok(ch.drills.length === 4, `${ch.id} needs 4 drills`)
-      for (const d of ch.drills) {
-        totalDrills += 1
-        assert.ok(d.answer >= 0 && d.answer < d.options.length, `Bad answer index on ${d.id}`)
-      }
-    }
-    assert.equal(totalDrills, 32)
+    const { IELTS_GRAMMAR_IDS, TOEIC_GRAMMAR_IDS, getExamFocusChapters } = await vite.ssrLoadModule('/src/web/grammar/examFocus.ts')
+    assert.equal(IELTS_GRAMMAR_IDS.length, 32)
+    assert.equal(TOEIC_GRAMMAR_IDS.length, 32)
+    assert.equal(getExamFocusChapters('ielts').length, 32)
+    assert.equal(getExamFocusChapters('toeic').length, 32)
 
-    const { IELTS_LEXICON_PACKS } = await vite.ssrLoadModule('/src/web/ielts/lexicon/ieltsLexiconData.ts')
-    assert.equal(IELTS_LEXICON_PACKS.length, 10)
-    let totalEntries = 0
-    let totalQuizzes = 0
-    for (const pack of IELTS_LEXICON_PACKS) {
-      assert.ok(pack.id && pack.code && pack.title && pack.summary)
-      assert.equal(pack.entries.length, 10, `${pack.id} should have 10 entries`)
-      assert.equal(pack.quizzes.length, 3, `${pack.id} should have 3 quizzes`)
-      totalEntries += pack.entries.length
-      totalQuizzes += pack.quizzes.length
-      for (const q of pack.quizzes) {
-        assert.ok(q.answer >= 0 && q.answer < q.options.length, `Bad answer index on ${q.id}`)
-      }
-    }
-    assert.equal(totalEntries, 100)
-    assert.equal(totalQuizzes, 30)
+    const lexCatalog = JSON.parse(readFileSync(new URL('src/web/ielts/lexicon/catalog.json', REPO_ROOT), 'utf8'))
+    const lexEntries = JSON.parse(readFileSync(new URL('src/web/ielts/lexicon/entries.json', REPO_ROOT), 'utf8'))
+    assert.equal(lexCatalog.domains.length, 6)
+    assert.equal(lexCatalog.chapters.length, 24)
+    assert.equal(lexCatalog.totalEntries, lexEntries.length)
+    assert.ok(lexEntries.length >= 2300, `Expected >= 2300 IELTS lexicon entries, got ${lexEntries.length}`)
 
     const { IELTS_UI } = await vite.ssrLoadModule('/src/web/ielts/i18n/ui.ts')
     for (const lang of ['en', 'ja', 'ne', 'zh', 'ko']) {
       assert.ok(IELTS_UI[lang]?.everythingAboutIelts, `Missing UI copy for ${lang}`)
-      assert.ok(IELTS_UI[lang]?.l1CoachNote, `Missing L1 coach note for ${lang}`)
+      assert.ok(IELTS_UI[lang]?.reviewTitle, `Missing reviewTitle copy for ${lang}`)
     }
   } finally {
     await vite.close()
   }
 
   for (const rel of [
-    'src/web/ielts/grammar/ieltsGrammarData.ts',
-    'src/web/ielts/grammar/IeltsGrammarApp.tsx',
-    'src/web/ielts/grammar/ielts-grammar.css',
-    'src/web/ielts/lexicon/ieltsLexiconData.ts',
+    'src/web/grammar/examFocus.ts',
     'src/web/ielts/lexicon/IeltsLexiconApp.tsx',
+    'src/web/ielts/lexicon/IeltsLexiconHub.tsx',
+    'src/web/ielts/lexicon/IeltsLexiconChapter.tsx',
+    'src/web/ielts/lexicon/IeltsLexiconVisuals.tsx',
+    'src/web/ielts/lexicon/i18n.ts',
     'src/web/ielts/lexicon/ielts-lexicon.css',
     'src/web/ielts/i18n/ui.ts',
     'src/web/ielts/i18n/localeLoader.ts',

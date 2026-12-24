@@ -1,0 +1,1066 @@
+{
+  "id": "08",
+  "domainId": "02",
+  "track": "gt",
+  "title": "Notices, Eligibility & Workplace Rules",
+  "subtitle": "Eligibility vs guarantee, compulsory rules, fee waivers vs refunds, and notice periods.",
+  "cards": [
+    {
+      "id": "eligible-vs-guaranteed",
+      "number": 1,
+      "patternTag": "Qualification vs seat",
+      "termA": {
+        "text": "eligible",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "guaranteed",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The notice states that all full-time staff are eligible to apply for the parking scheme, but a permit is not guaranteed.",
+        "question": "If you are eligible for the parking scheme, do you definitely get a permit?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, you only have the right to apply for one.",
+            "isCorrect": true,
+            "feedback": "Eligibility means you meet the criteria to apply, but limited spaces mean a spot is not guaranteed."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, eligibility ensures a spot is reserved for you.",
+            "isCorrect": false,
+            "feedback": "This is a common trap: meeting the basic requirements does not guarantee final allocation."
+          }
+        ]
+      },
+      "explain": "Being eligible means you meet the necessary conditions to apply or be considered, whereas a guaranteed outcome means your place or benefit is absolutely assured.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "All registered members are "
+            },
+            {
+              "text": "eligible",
+              "tone": "a",
+              "arrow": "qualified to apply",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to request a parking permit."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "However, a parking space is not "
+            },
+            {
+              "text": "guaranteed",
+              "tone": "b",
+              "arrow": "assured of a spot",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " due to limited capacity."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Meet Criteria",
+            "sub": "Become eligible",
+            "tone": "a"
+          },
+          {
+            "label": "2. Submit Request",
+            "sub": "Under review",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Final Allocation",
+            "sub": "Guaranteed seat",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS General Reading, look out for rules where being "
+          },
+          {
+            "text": "eligible",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is merely the first step, while a spot is only "
+          },
+          {
+            "text": "guaranteed",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " after formal confirmation."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "I completed the training, so am I "
+            },
+            {
+              "text": "eligible",
+              "tone": "a"
+            },
+            {
+              "text": " for the weekend shift bonus?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "You are eligible to apply, but the bonus is only "
+            },
+            {
+              "text": "guaranteed",
+              "tone": "b"
+            },
+            {
+              "text": " if you actually get rostered for those hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compulsory-vs-optional",
+      "number": 2,
+      "patternTag": "Obligation scale",
+      "termA": {
+        "text": "compulsory",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "optional",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The safety induction is compulsory for all factory visitors, but wearing the high-visibility vest in the office area is optional.",
+        "question": "Can a visitor choose to skip the safety induction?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, because it is compulsory.",
+            "isCorrect": true,
+            "feedback": "Compulsory means it is a mandatory rule that must be followed."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, because it is optional in some areas.",
+            "isCorrect": false,
+            "feedback": "Only the office vest rule is optional; the induction itself is compulsory."
+          }
+        ]
+      },
+      "explain": "Compulsory actions are strictly required by rules or laws, while optional actions are left to your personal choice.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Attending the morning safety briefing is "
+            },
+            {
+              "text": "compulsory",
+              "tone": "a",
+              "arrow": "strictly required",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for all site visitors."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The afternoon social gathering is entirely "
+            },
+            {
+              "text": "optional",
+              "tone": "b",
+              "arrow": "voluntary",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " but recommended."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Workplace Requirements vs Preferences",
+        "headers": [
+          "Category",
+          "Compulsory",
+          "Optional"
+        ],
+        "rows": [
+          {
+            "word": "Safety Gear",
+            "senseA": "Required by law (steel-toed boots)",
+            "senseB": "Extra comfort items (cushioned insoles)"
+          },
+          {
+            "word": "Training",
+            "senseA": "Annual compliance modules",
+            "senseB": "Professional development seminars"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch for synonyms in texts: "
+          },
+          {
+            "text": "compulsory",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " often matches 'mandatory' or 'required', while "
+          },
+          {
+            "text": "optional",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " matches 'discretionary' or 'at your own choice'."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Is it "
+            },
+            {
+              "text": "compulsory",
+              "tone": "a"
+            },
+            {
+              "text": " to submit our timesheets by Friday noon?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, it is mandatory. Adding comments to the tasks, however, is completely "
+            },
+            {
+              "text": "optional",
+              "tone": "b"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waive-vs-refund",
+      "number": 3,
+      "patternTag": "Fee rules",
+      "termA": {
+        "text": "waive",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "refund",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "If you cancel within the grace period, we will waive the processing fee; otherwise, you must pay it and request a refund later.",
+        "question": "What happens if the company waives a fee?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "You do not have to pay it in the first place.",
+            "isCorrect": true,
+            "feedback": "To waive a fee means to voluntarily set aside or cancel the requirement to pay it."
+          },
+          {
+            "id": "opt-b",
+            "label": "They return the money you already paid.",
+            "isCorrect": false,
+            "feedback": "Returning money already paid is a refund, not a waiver."
+          }
+        ]
+      },
+      "explain": "To waive a fee means to cancel the charge before it is paid, whereas to refund means to return money that has already been paid.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The administration decided to "
+            },
+            {
+              "text": "waive",
+              "tone": "a",
+              "arrow": "cancel the charge",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the registration fee for student applicants."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "They will only "
+            },
+            {
+              "text": "refund",
+              "tone": "b",
+              "arrow": "return paid money",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " your deposit if the event is cancelled."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Fee Adjustments",
+        "headers": [
+          "Action",
+          "Timing",
+          "Financial Impact"
+        ],
+        "rows": [
+          {
+            "word": "Waive",
+            "senseA": "Before payment is made",
+            "senseB": "Reduces the balance due to zero"
+          },
+          {
+            "word": "Refund",
+            "senseA": "After payment is processed",
+            "senseB": "Returns cash to your account"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with "
+          },
+          {
+            "text": "non-refundable",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " deposits: even if a refund is blocked, you can sometimes ask them to "
+          },
+          {
+            "text": "waive",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " future booking fees instead."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "Since my flight was delayed, will the hotel "
+            },
+            {
+              "text": "refund",
+              "tone": "b"
+            },
+            {
+              "text": " my booking?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "They cannot refund a promotional rate, but they might "
+            },
+            {
+              "text": "waive",
+              "tone": "a"
+            },
+            {
+              "text": " the change fee for your next stay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prior-notice-vs-effective-immediately",
+      "number": 4,
+      "patternTag": "Notice periods",
+      "termA": {
+        "text": "prior notice",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "effective immediately",
+        "pos": "phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The policy states that shift changes require 24 hours' prior notice, but safety suspensions are effective immediately.",
+        "question": "If a safety suspension is effective immediately, when does it start?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Right now, without any delay.",
+            "isCorrect": true,
+            "feedback": "Effective immediately means there is no warning period; the change applies instantly."
+          },
+          {
+            "id": "opt-b",
+            "label": "After a 24-hour grace period.",
+            "isCorrect": false,
+            "feedback": "A grace period or advance warning is called prior notice."
+          }
+        ]
+      },
+      "explain": "Prior notice is advance warning given before a change takes place, whereas effective immediately means a rule or decision applies instantly.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "You must give two weeks' "
+            },
+            {
+              "text": "prior notice",
+              "tone": "a",
+              "arrow": "advance warning",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " before terminating your contract."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The new security protocols are "
+            },
+            {
+              "text": "effective immediately",
+              "tone": "b",
+              "arrow": "starting right now",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", with no grace period."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "prior notice",
+            "sub": "48 hours required",
+            "tone": "a",
+            "marker": "Booking",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Valid change",
+            "blockedLabel": "Fee charged"
+          },
+          {
+            "label": "effective immediately",
+            "sub": "No warning period",
+            "tone": "b",
+            "marker": "Now",
+            "splitPct": 0,
+            "okSide": "right",
+            "okLabel": "Active now",
+            "blockedLabel": "N/A"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In workplace notices, look for specific timeframes attached to "
+          },
+          {
+            "text": "prior notice",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (e.g., 'written notice'), and contrast them with instant actions that are "
+          },
+          {
+            "text": "effective immediately",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Can I cancel my gym membership without any "
+            },
+            {
+              "text": "prior notice",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, but if you relocate, the cancellation is "
+            },
+            {
+              "text": "effective immediately",
+              "tone": "b"
+            },
+            {
+              "text": " upon presenting proof of address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exempt-from-vs-liable-for",
+      "number": 5,
+      "patternTag": "Exceptions & duty",
+      "termA": {
+        "text": "exempt from",
+        "pos": "adj phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "liable for",
+        "pos": "adj phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "While registered charities are exempt from the annual levy, they remain liable for any administrative processing fees.",
+        "question": "Does a registered charity have to pay the annual levy?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, they are excused from paying it.",
+            "isCorrect": true,
+            "feedback": "Being exempt from a charge means you are legally excused from paying it."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, they are legally responsible for it.",
+            "isCorrect": false,
+            "feedback": "They are liable for processing fees, but exempt from the annual levy."
+          }
+        ]
+      },
+      "explain": "Exempt from means excused from a rule, duty, or payment, while liable for means legally responsible or answerable for a cost or damage.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Senior citizens are "
+            },
+            {
+              "text": "exempt from",
+              "tone": "a",
+              "arrow": "excused from",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the standard entry charge."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Tenants are "
+            },
+            {
+              "text": "liable for",
+              "tone": "b",
+              "arrow": "responsible for",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " any damage caused to the property."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Contract Clause Analysis",
+        "rows": [
+          {
+            "source": "Part-time staff are exempt from the annual levy but remain liable for any key replacement costs.",
+            "claim": "Part-time staff do not have to pay for lost keys.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "They are exempt from the levy, but they are still liable for replacement costs."
+          },
+          {
+            "source": "Part-time staff are exempt from the annual levy but remain liable for any key replacement costs.",
+            "claim": "The annual levy does not apply to part-time workers.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "The text explicitly states they are exempt from this specific fee."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS, look out for fine print: being "
+          },
+          {
+            "text": "exempt from",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " one fee does not mean you are not "
+          },
+          {
+            "text": "liable for",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " other associated costs."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Am I "
+            },
+            {
+              "text": "exempt from",
+              "tone": "a"
+            },
+            {
+              "text": " the cleaning fee if I tidy up myself?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, all guests are "
+            },
+            {
+              "text": "liable for",
+              "tone": "b"
+            },
+            {
+              "text": " the standard service charge regardless of room condition."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a workplace notice",
+    "from": "IELTS Part 1 · Community Centre Policy",
+    "date": "Part 1 · 1 min",
+    "subject": "Membership Terms & Refund Policy",
+    "paragraphs": [
+      [
+        {
+          "text": "To access the facilities, all residents must apply for a membership card. While anyone living in the district is "
+        },
+        {
+          "text": "eligible",
+          "entryId": "e1"
+        },
+        {
+          "text": " to join, holding a card does not guarantee access to peak-hour classes. Booking these sessions "
+        },
+        {
+          "text": "in advance",
+          "entryId": "e2"
+        },
+        {
+          "text": " is highly recommended to secure your place."
+        }
+      ],
+      [
+        {
+          "text": "Please note that the annual registration fee is strictly "
+        },
+        {
+          "text": "non-refundable",
+          "entryId": "e3"
+        },
+        {
+          "text": " once processed. However, the centre manager may choose to "
+        },
+        {
+          "text": "waive",
+          "entryId": "e4"
+        },
+        {
+          "text": " this charge for low-income applicants who submit proof of status. All members must present their card upon entry; this rule is "
+        },
+        {
+          "text": "compulsory",
+          "entryId": "e5"
+        },
+        {
+          "text": " for safety auditing."
+        }
+      ],
+      [
+        {
+          "text": "The "
+        },
+        {
+          "text": "validity",
+          "entryId": "e6"
+        },
+        {
+          "text": " of each pass is exactly twelve calendar months from the date of issue. If you fail to renew before the expiry date, you will "
+        },
+        {
+          "text": "forfeit",
+          "entryId": "e7"
+        },
+        {
+          "text": " any accumulated loyalty points and must pay a reinstatement fee."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "eligible",
+        "pos": "adj",
+        "meaning": "meeting stated conditions to be considered or receive something",
+        "commonUse": "eligible for a discount, eligible to apply",
+        "watchFor": "Eligibility does not guarantee selection or payment.",
+        "spokenText": "You are eligible to apply for the grant, but you must submit the paperwork first."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "in advance",
+        "pos": "adv phrase",
+        "meaning": "before the event or specified time",
+        "commonUse": "book in advance, pay in advance",
+        "watchFor": "Booking before arrival differs from purchasing at the door.",
+        "spokenText": "Tickets must be purchased in advance to secure the early-bird rate."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "non-refundable",
+        "pos": "adj",
+        "meaning": "not repayable under ordinary stated terms",
+        "commonUse": "non-refundable deposit, non-refundable booking fee",
+        "watchFor": "May apply to one fee, not every part of a payment; read exceptions.",
+        "spokenText": "The deposit is non-refundable if you cancel less than 24 hours before the event."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "waive",
+        "pos": "v",
+        "meaning": "give up a right or remove a usual requirement",
+        "commonUse": "waive a fee, waive the rules",
+        "watchFor": "A potential waiver is not an automatic waiver; it requires approval.",
+        "spokenText": "The university agreed to waive the application fee for international students."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "compulsory",
+        "pos": "adj",
+        "meaning": "required by a rule",
+        "commonUse": "compulsory attendance, compulsory training",
+        "watchFor": "Recommended or encouraged does not mean compulsory.",
+        "spokenText": "Wearing safety goggles in the laboratory is compulsory."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "validity",
+        "pos": "n",
+        "meaning": "period or condition of official acceptance",
+        "commonUse": "period of validity, check the validity of",
+        "watchFor": "Validity may also be limited by location or user, not just time.",
+        "spokenText": "The validity of this travel pass is limited to off-peak hours."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "forfeit",
+        "pos": "v",
+        "meaning": "lose a right, money or benefit because of a condition",
+        "commonUse": "forfeit a deposit, forfeit the right to",
+        "watchFor": "Only the stated benefit is lost unless other charges are mentioned.",
+        "spokenText": "If you cancel your booking late, you will forfeit your entire deposit."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "Even if you are ",
+        "options": [
+          "eligible",
+          "guaranteed"
+        ],
+        "correct": "eligible",
+        "after": " to apply for the grant, you might not receive it.",
+        "why": "Eligibility only means you qualify to apply; it does not guarantee you will get the grant."
+      },
+      {
+        "id": "s2",
+        "before": "The manager agreed to ",
+        "options": [
+          "waive",
+          "refund"
+        ],
+        "correct": "waive",
+        "after": " the registration fee, so I did not have to pay anything at checkout.",
+        "why": "To waive a fee means to cancel it before payment, whereas a refund returns money already paid."
+      },
+      {
+        "id": "s3",
+        "before": "Because the policy was ",
+        "options": [
+          "effective immediately",
+          "prior notice"
+        ],
+        "correct": "effective immediately",
+        "after": " we had no time to prepare for the price increase.",
+        "why": "'Effective immediately' means starting right now without any warning period."
+      },
+      {
+        "id": "s4",
+        "before": "As a registered charity, the museum is ",
+        "options": [
+          "exempt from",
+          "liable for"
+        ],
+        "correct": "exempt from",
+        "after": " local property taxes.",
+        "why": "Charities are excused or freed from paying taxes, which is described as being 'exempt from'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "NZ",
+        "question": "Is the safety seminar optional for part-time workers?",
+        "options": [
+          "No, it is compulsory for all staff.",
+          "Yes, only full-time staff must attend."
+        ],
+        "correct": "No, it is compulsory for all staff.",
+        "transcript": [
+          {
+            "text": "Please note that the safety seminar is "
+          },
+          {
+            "text": "compulsory",
+            "tone": "a"
+          },
+          {
+            "text": " for everyone, regardless of contract type."
+          }
+        ],
+        "why": "The speaker states the seminar is compulsory for everyone, meaning it is not optional for part-time workers."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "Did the customer get their money back?",
+        "options": [
+          "Yes, they received a refund.",
+          "No, the fee was waived on their next booking."
+        ],
+        "correct": "No, the fee was waived on their next booking.",
+        "transcript": [
+          {
+            "text": "We cannot issue a cash "
+          },
+          {
+            "text": "refund",
+            "tone": "b"
+          },
+          {
+            "text": " for this ticket, but we will gladly "
+          },
+          {
+            "text": "waive",
+            "tone": "a"
+          },
+          {
+            "text": " the booking fee on your next trip."
+          }
+        ],
+        "why": "The speaker explicitly denies a refund, offering a fee waiver for the next booking instead."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "Meeting the basic requirements makes you ",
+      "options": [
+        "eligible",
+        "guaranteed"
+      ],
+      "correct": "eligible",
+      "promptAfter": " to enter the competition, but a prize is not assured.",
+      "contrastNote": "Eligibility is about meeting criteria to participate, while a guarantee ensures a specific outcome."
+    }
+  },
+  "recap": [
+    {
+      "lead": "eligible vs guaranteed",
+      "summary": "Eligibility means you meet the criteria to apply, whereas guaranteed means the outcome is 100% assured."
+    },
+    {
+      "lead": "compulsory vs optional",
+      "summary": "Compulsory rules must be followed by law or policy, while optional actions are completely voluntary."
+    },
+    {
+      "lead": "waive vs refund",
+      "summary": "To waive is to cancel a charge before payment is made; to refund is to return money after payment."
+    },
+    {
+      "lead": "prior notice vs effective immediately",
+      "summary": "Prior notice requires advance warning before a change, while effective immediately means it starts right now."
+    },
+    {
+      "lead": "exempt from vs liable for",
+      "summary": "Being exempt excuses you from a duty or fee, while being liable makes you legally responsible for it."
+    }
+  ]
+}

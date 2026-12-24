@@ -10,6 +10,9 @@ const FloatingClockSettings =
   import.meta.env.MODE === 'ios'
     ? null
     : lazy(() => import('./floating-clock/FloatingClock').then((m) => ({ default: m.FloatingClockSettings })))
+const FloatingNotesSettings = lazy(() =>
+  import('./notes/FloatingNotes').then((m) => ({ default: m.FloatingNotesSettings })),
+)
 import {
   avatarOptions,
   learningProfiles,
@@ -796,6 +799,9 @@ function AccountPanel({ preferences, onClose, storageAvailable, orientationAnswe
           <FloatingClockSettings />
         </Suspense>
       )}
+      <Suspense fallback={null}>
+        <FloatingNotesSettings />
+      </Suspense>
       {!preferences.persistent && <small role="status">{t('Settings are saved for this visit only.')}</small>}
       <div className="ap-shortcuts">
         <a href="#/connect" onClick={onClose}>

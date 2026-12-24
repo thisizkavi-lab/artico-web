@@ -1,0 +1,345 @@
+{
+  "cards": [
+    {
+      "id": "back-then-vs-eventually",
+      "patternTag": "Story timeline",
+      "question": "哪个词确立了故事的历史背景？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "back then",
+          "feedback": "'Back then' 设定了历史或过去的背景。"
+        },
+        {
+          "id": "opt-b",
+          "label": "eventually",
+          "feedback": "'Eventually' 标记了最终结果，而不是最初的背景。"
+        }
+      ],
+      "explain": "使用 'back then' 来确立过去的时代或状态，使用 'eventually' 来标记一系列事件后的最终结局。",
+      "heroGlosses": [
+        "那时候的生活慢得多，在大家都能上网之前。",
+        "我们走了三个小时，但最终到达了顶峰。"
+      ],
+      "heroArrows": [
+        [
+          "在那个过去的时代"
+        ],
+        [
+          "最终"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. back then",
+            "sub": "设定过去的时代"
+          },
+          {
+            "label": "2. at first",
+            "sub": "最初的反应"
+          },
+          {
+            "label": "3. before long",
+            "sub": "势头积聚"
+          },
+          {
+            "label": "4. eventually",
+            "sub": "最终的解决"
+          }
+        ]
+      },
+      "note": "在用 'eventually' 解决叙事弧线之前，先用 'back then' 确立背景。",
+      "dialogueGlosses": [
+        "那时候我常常害怕公开演讲。",
+        "但你最终通过练习克服了它。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "at-first-vs-it-turned-out",
+      "patternTag": "Expectation vs reality",
+      "question": "哪个短语引入了与预期相反的实际现实？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "it turned out",
+          "feedback": "'It turned out' 引入了实际的、令人惊讶的现实。"
+        },
+        {
+          "id": "opt-b",
+          "label": "at first",
+          "feedback": "'At first' 引入了最初的、不正确的预期。"
+        }
+      ],
+      "explain": "使用 'at first' 建立最初的印象，使用 'it turned out' 揭示实际的、往往令人惊讶的现实。",
+      "heroGlosses": [
+        "起初我相当紧张，因为我一个人也不认识。",
+        "我们以为会下雨，但结果是个晴天。"
+      ],
+      "heroArrows": [
+        [
+          "起初"
+        ],
+        [
+          "实际证明是"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "预期与现实的对比",
+        "rows": [
+          {
+            "why": "将 'At first' 或隐性预期与实际现实进行对比。"
+          },
+          {
+            "why": "'It turned out' 引入了实际的、令人惊讶的现实。"
+          }
+        ]
+      },
+      "note": "使用 'at first' 对比最初的印象，并使用 'it turned out' 表达实际的结果。",
+      "dialogueGlosses": [],
+      "noticeGloss": "使用 'at first' 设定一个假设，并用 'it turned out' 进行对比的考生，在话语标记语（discourse markers）这一项上得分更高。"
+    },
+    {
+      "id": "relieved-vs-overwhelmed",
+      "patternTag": "Specific feelings",
+      "question": "哪个词描述了压力感或被过多信息/任务淹没的感觉？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "overwhelmed",
+          "feedback": "'Overwhelmed' 描述了被强烈的感情或需求所压倒的状态。"
+        },
+        {
+          "id": "opt-b",
+          "label": "relieved",
+          "feedback": "'Relieved' 描述了焦虑消除后轻松愉悦的感觉。"
+        }
+      ],
+      "explain": "当忧虑或负担减轻时使用 'relieved'，当情绪或任务过于繁重无法应对时使用 'overwhelmed'。",
+      "heroGlosses": [
+        "当他们找到我丢失的护照时，我感到无比轻松。",
+        "突然增加的工作量让她感到不堪重负。"
+      ],
+      "heroArrows": [
+        [
+          "焦虑消除"
+        ],
+        [
+          "情绪上不堪重负"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "具体感受",
+        "headers": [
+          "单词",
+          "含义 / 用法 A",
+          "含义 / 用法 B"
+        ],
+        "rows": [
+          {
+            "senseA": "因忧虑消失而感到高兴",
+            "senseB": "当航班安全降落时，我松了一口气。"
+          },
+          {
+            "senseA": "感到突然、强烈且难以控制的情绪",
+            "senseB": "面对如此庞大的人群，我感到不知所措。"
+          },
+          {
+            "senseA": "极其高兴和兴奋",
+            "senseB": "收到奖学金时她非常激动。"
+          }
+        ]
+      },
+      "note": "通过在积极解决时使用 'relieved'，在压力巨大的情况下使用 'overwhelmed'，来展现丰富的情感表达范围。",
+      "dialogueGlosses": [
+        "演讲结束时你感觉如何？",
+        "结束了让我松了一口气，但大家积极的反响也让我有些受宠若惊。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "stand-out-vs-stick-in-my-mind",
+      "patternTag": "Explaining impact",
+      "question": "哪个短语强调持久的脑海画面或记忆？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick in my mind",
+          "feedback": "'Stick in my mind' 指的是持久、清晰的记忆。"
+        },
+        {
+          "id": "opt-b",
+          "label": "stand out",
+          "feedback": "'Stand out' 意味着在群体中非常突出或引人注目。"
+        }
+      ],
+      "explain": "使用 'stand out' 描述非常突出或优秀的事物，使用 'stick in my mind' 描述随着时间推移依然清晰的记忆。",
+      "heroGlosses": [
+        "她杰出的领导能力使她在其他候选人中脱颖而出。",
+        "港口的美景将永远留在我的脑海中。"
+      ],
+      "heroArrows": [
+        [
+          "十分突出"
+        ],
+        [
+          "留在记忆中"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "解释影响",
+        "headers": [
+          "单词",
+          "含义 / 用法 A",
+          "含义 / 用法 B"
+        ],
+        "rows": [
+          {
+            "senseA": "比其他事物好得多或明显得多",
+            "senseB": "她的奉献精神使她在团队中脱颖而出。"
+          },
+          {
+            "senseA": "被清晰地记住很长时间",
+            "senseB": "那次特别的日落将永远留在我的脑海中。"
+          }
+        ]
+      },
+      "note": "用 'stand out' 描述独特特征，用 'stick in my mind' 描述持久印象。",
+      "dialogueGlosses": [],
+      "noticeGloss": "避免过度使用像 'it was unforgettable' (令人难忘) 这样的陈词滥调。相反，描述为什么某个事件脱颖而出 (stands out)，或者为什么细节会留在脑海中 (stick in your mind)。"
+    },
+    {
+      "id": "looking-back-vs-at-the-time",
+      "patternTag": "Then vs now",
+      "question": "哪个短语标志着说话者当前的、反思性的视角？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "looking back",
+          "feedback": "'Looking back' 标志着当前对过去事件的反思。"
+        },
+        {
+          "id": "opt-b",
+          "label": "at the time",
+          "feedback": "'At the time' 指的是说话者在过去事件发生期间的反应。"
+        }
+      ],
+      "explain": "使用 'at the time' 描述你在过去事件中的感受，使用 'looking back' 提供你当前的、反思性的视角。",
+      "heroGlosses": [
+        "我当时并没有意识到自己有多幸运。",
+        "但现在回想起来，我明白那是一次宝贵的教训。"
+      ],
+      "heroArrows": [
+        [
+          "在过去的那个时刻"
+        ],
+        [
+          "现在反思"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "感觉像是一场灾难",
+            "okLabel": "狭隘的视角",
+            "blockedLabel": "没有反思"
+          },
+          {
+            "sub": "意识到这是一次教训",
+            "okLabel": "更宽广的视角",
+            "blockedLabel": "困在过去"
+          }
+        ]
+      },
+      "note": "将 'at the time' 的过去反应与 'looking back' 的现在智慧进行对比。",
+      "dialogueGlosses": [
+        "你后悔独自搬到一个新城市吗？",
+        "当时是的，但现在回想起来，这是我做过的最好的决定。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在口语第二部分的演讲中",
+    "subject": "一次难忘的独自旅行",
+    "paragraphGlosses": [
+      "我想聊聊几年前我独自乘坐火车穿越苏格兰高地的旅行。我原本计划和朋友一起去，但他们在最后一刻取消了。我决定冒一次险，还是独自出发了。",
+      "起初，对于独自在偏远路线上导航，我感到相当焦虑。然而，事情并没有像我担心的那样糟糕。我在火车上遇到了一些非常棒的当地人，他们给了我很好的徒步建议。",
+      "回想起来，那次旅行是我自信心的一个重要转折点。它教会了我如何应对突发情况，而且绝对不虚此行。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "几年前",
+        "watchFor": "对已完成的动作使用一般过去时，而不是现在完成时。"
+      },
+      "e2": {
+        "meaning": "在另一个过去事件之前形成的意图",
+        "watchFor": "后接动词不定式。"
+      },
+      "e3": {
+        "meaning": "开始旅程",
+        "watchFor": "不要与 'set up' (安排) 混淆。"
+      },
+      "e4": {
+        "meaning": "在最初阶段",
+        "watchFor": "在讲述故事时，避免使用 'at the first'。"
+      },
+      "e5": {
+        "meaning": "发展成意料之外或最终的结果",
+        "watchFor": "通常后接 'to be' 或 'that' 从句。"
+      },
+      "e6": {
+        "meaning": "从当前的视角审视过去",
+        "watchFor": "在句首使用时，其后要加逗号。"
+      },
+      "e7": {
+        "meaning": "结果证明所花的时间或精力是值得的",
+        "watchFor": "后接名词或动名词，而不是不定式。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Turn out' 意为产生某种结果，而 'turn up' 意为到达或出现。",
+      "使用过去完成进行时来描述在过去事件之前被中断或改变的意图。",
+      "使用以 -ed 结尾的形容词描述人的感受，使用以 -ing 结尾的形容词描述引起该感受的事物。",
+      "正确的介词短语搭配是 'stick in my mind'，而不是 'on'。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "说话者为什么要提到他们最初的预期？",
+        "options": [
+          "为了展示他们的观点是如何改变的",
+          "为了抱怨服务"
+        ],
+        "transcriptGloss": "我本以为这次旅行会很无聊，但结果却非常引人入胜。",
+        "why": "说话者使用 'it turned out' 将他们最初的负面预期与积极的现实进行对比。"
+      },
+      {
+        "id": "l2",
+        "question": "说话者目前对这一挑战的看法是什么？",
+        "options": [
+          "他们后悔冒险",
+          "他们觉得这很有价值"
+        ],
+        "transcriptGloss": "当时压力很大，但现在回想起来，付出这些努力是值得的。",
+        "why": "'Looking back' 标志着一种反思性的转变，表明他们现在珍视这段经历。"
+      }
+    ],
+    "confusableNote": "'Overwhelmed' 描述被强烈的情感所淹没，而 'overrun' 则指物理上的占领、横行或泛滥。"
+  },
+  "recap": [
+    "使用 'back then' 确立过去的时代，使用 'eventually' 标记最终的结局。",
+    "使用 'at first' 对比最初的预期，并使用 'it turned out' 表达实际的现实。",
+    "使用 'relieved' 表达焦虑消除，使用 'overwhelmed' 表达强烈的情感，以此来精准表达情绪的变化。",
+    "自然地突出难忘的元素：用 'stand out' 表达独特的特征，用 'stick in my mind' 表达持久的记忆。",
+    "通过对比过去的即时反应 ('at the time') 与当前的感悟 ('looking back')，展现成熟的反思。"
+  ]
+}

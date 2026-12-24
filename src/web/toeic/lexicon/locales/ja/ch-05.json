@@ -1,0 +1,347 @@
+{
+  "cards": [
+    {
+      "id": "employer-employee",
+      "patternTag": "職場の役割",
+      "question": "仕事を提供する側ですか、それとも仕事をもらう側ですか？",
+      "choices": [
+        {
+          "id": "hired-worker",
+          "label": "仕事をもらう側（雇われている従業員）",
+          "feedback": "正解です。employee は雇われている従業員を指し、employer は仕事を提供する会社や上司を指します。"
+        },
+        {
+          "id": "job-giver",
+          "label": "仕事を提供する側（会社や上司）",
+          "feedback": "不正解です。employer が仕事を提供する側であり、employee は雇われている従業員です。"
+        }
+      ],
+      "explain": "employer は仕事を提供する組織や個人（雇い主）を指します。employee はその仕事をするために雇われた個人（従業員）を指します。",
+      "heroGlosses": [
+        "私たちの雇い主（employer）は、すべての従業員（employee）に対して包括的な医療保険を提供しています。",
+        "各従業員（employee）は、署名済みの契約書を雇い主（employer）に提出しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "仕事を与える会社",
+          "雇われた労働者"
+        ],
+        [
+          "個々のスタッフ",
+          "雇用する組織"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "employer (仕事を与える側)",
+        "labelB": "employee (雇われる側)"
+      },
+      "note": "接尾辞に注目しましょう。employer（-er）は給与を支払う主体であり、employee（-ee）は給与を受け取る個々の労働者です。",
+      "dialogueGlosses": [
+        "私たちの雇い主（employer）は、退職金の積立金と同額を拠出してくれますか？",
+        "はい、すべてのフルタイム従業員（employee）は、勤続6ヶ月が経過すれば対象になります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "supervisor-reportto",
+      "patternTag": "報告体制・組織構造",
+      "question": "ここでの report to は「書類を作成して報告する」という意味ですか？",
+      "choices": [
+        {
+          "id": "no-supervision",
+          "label": "いいえ、彼女の部下として管理されているという意味です",
+          "feedback": "その通りです。ビジネスにおいて report to は、その人が直属の監督者（上司）やマネージャーであることを意味します。"
+        },
+        {
+          "id": "yes-document",
+          "label": "はい、報告書を書かなければならないという意味です",
+          "feedback": "注意してください。report to は、誰かの直接の監督下にあることを意味する機能的な表現です。"
+        }
+      ],
+      "explain": "supervisor は日々の業務を監督する人（上司）です。report to は、その人を公式のマネージャーとして仰ぐ（〜の部下である、〜に指示を仰ぐ）という意味です。",
+      "heroGlosses": [
+        "あなたの直属の上司（supervisor）が、週次のタイムシートを承認します。",
+        "新しいマーケティングアソシエイトたちは、クリエイティブディレクターの部下となります（report to）。"
+      ],
+      "heroArrows": [
+        [
+          "監督する管理者"
+        ],
+        [
+          "〜の監督を受ける"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. アソシエイト (Associate)",
+            "sub": "若手スタッフ"
+          },
+          {
+            "label": "2. 直属部下 (Reports To)",
+            "sub": "直接の指揮命令系統"
+          },
+          {
+            "label": "3. 上司 (Supervisor)",
+            "sub": "日々の業務を監督"
+          },
+          {
+            "label": "4. 部長 (Director)",
+            "sub": "部門の責任者"
+          }
+        ]
+      },
+      "note": "report to を「書類を書く」と文字通りに受け取らないようにしましょう。これは単に、会社の組織図において誰があなたの supervisor（上司）であるかを示しているだけです。",
+      "dialogueGlosses": [],
+      "noticeGloss": "シフトを変更する前に、必ず上司（supervisor）に確認してください。すべての派遣労働者は、部門コーディネーターの指示に従う（report to）ことになります。"
+    },
+    {
+      "id": "staff-personnel",
+      "patternTag": "集合的な表現",
+      "question": "ここでの personnel は、プライベートな「個人の事柄」を指していますか？",
+      "choices": [
+        {
+          "id": "no-employees",
+          "label": "いいえ、従業員や職員という意味です",
+          "feedback": "正解です。personnel は従業員やスタッフの集合体を意味します。personal（個人の）と混同しないようにしましょう。"
+        },
+        {
+          "id": "yes-private",
+          "label": "はい、プライベートなファイルを指しています",
+          "feedback": "不正解です。nが2つで最後が -el で終わる personnel は、スタッフや全職員を意味し、プライベートな個人（personal）のことではありません。"
+        }
+      ],
+      "explain": "staff は組織の従業員を指す一般的な集合名詞です。personnel は、全職員や、それらを管理する部門（人事部）を指す、ややフォーマルな表現です。",
+      "heroGlosses": [
+        "オフィスのスタッフ（staff）全員が、年次の安全セミナーに参加します。",
+        "すべての警備員（personnel）は、常にIDバッジを携帯しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "集合的な従業員"
+        ],
+        [
+          "全職員・メンバー"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "TOEIC試験における集合的な労働者を表す用語",
+        "headers": [
+          "用語",
+          "文法上の分類",
+          "代表的な文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "集合名詞",
+            "senseB": "一般的なオフィス従業員"
+          },
+          {
+            "senseA": "複数扱い名詞",
+            "senseB": "公式な業務や人事記録"
+          },
+          {
+            "senseA": "単数名詞",
+            "senseB": "利用可能な全労働力"
+          }
+        ]
+      },
+      "note": "スペルに注意しましょう。personnel は 'n' が2つで、最後が 'el' で終わります。これは staff（職員）を指し、プライベートな personal（個人の）事柄を指すことはありません。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "printer-photocopier",
+      "patternTag": "オフィス機器",
+      "question": "話者はノートPCから新しい文書を作成していますか？",
+      "choices": [
+        {
+          "id": "no-duplicating",
+          "label": "いいえ、既存の紙の書類を複製しています",
+          "feedback": "その通りです。photocopier（コピー機）は既存の紙の書類を複製するもので、printer（プリンター）はデジタルファイルから新しい印刷物を作成するものです。"
+        },
+        {
+          "id": "yes-digital",
+          "label": "はい、デジタルファイルを印刷しています",
+          "feedback": "不正解です。既存の紙を複製するのは photocopier（コピー機）の役割であり、printer（プリンター）ではありません。"
+        }
+      ],
+      "explain": "printer はデジタルファイルから直接、物理的な紙の書類を出力します。photocopier は既存の物理的な紙の書類を複製（コピー）します。",
+      "heroGlosses": [
+        "廊下にあるネットワークプリンター（printer）にPDFを送信してください。",
+        "コピー機（photocopier）を使用するには、原稿をガラス面の上に置いてください。"
+      ],
+      "heroArrows": [
+        [
+          "デジタルから紙へ"
+        ],
+        [
+          "紙の複製を作る"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "オフィス機器の機能的な違い",
+        "headers": [
+          "機器",
+          "入力ソース",
+          "出力結果"
+        ],
+        "rows": [
+          {
+            "senseA": "デジタルファイル (PCなど)",
+            "senseB": "新規の印刷書類"
+          },
+          {
+            "senseA": "物理的な紙の原稿",
+            "senseB": "紙の複製コピー"
+          },
+          {
+            "senseA": "物理的な紙の原稿",
+            "senseB": "デジタルファイル (PDF/JPEG)"
+          }
+        ]
+      },
+      "note": "Part 1の写真描写問題では、人物が手に持っているものに注目しましょう。ガラス面の上に紙を置いている場合は、単に printer を操作しているのではなく、photocopier（コピー機）やスキャナーを使用しています。",
+      "dialogueGlosses": [
+        "ワイヤレスプリンター（printer）はもうローカルネットワークに接続されましたか？",
+        "はい、でも複数枚のコピーが必要な場合は、代わりにコピー機（photocopier）を使ってください。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "headquarters-branch",
+      "patternTag": "オフィスの場所",
+      "question": "全体を管理する本社は、この地域にありますか？",
+      "choices": [
+        {
+          "id": "no-chicago",
+          "label": "いいえ、本社はシカゴにあります",
+          "feedback": "正解です。シカゴに headquarters（本社）があり、地元のオフィスは単なる branch（支店）にすぎません。"
+        },
+        {
+          "id": "yes-local",
+          "label": "はい、地元のオフィスが主要な中心地です",
+          "feedback": "不正解です。地元のオフィスは支店（branch）であり、全体を管理する本社（headquarters）はシカゴにあります。"
+        }
+      ],
+      "explain": "headquarters は組織の主要な管理中心地（本社・本部）を指します。branch は特定の地域で会社を代表する、現地または地方のオフィス（支店・支社）です。",
+      "heroGlosses": [
+        "取締役会は、ロンドンにある本社（headquarters）で開催されました。",
+        "来月、ボストンに新しい小売支店（branch）を開設します。"
+      ],
+      "heroArrows": [
+        [
+          "本社の中心地"
+        ],
+        [
+          "地方の支店"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "中央管理および役員",
+            "okLabel": "本社 (HQ)",
+            "blockedLabel": "支店 (Branches)"
+          },
+          {
+            "sub": "地域の営業および顧客サポート",
+            "okLabel": "支店 (Branches)",
+            "blockedLabel": "本社 (HQ)"
+          }
+        ]
+      },
+      "note": "headquarters は、単一の本社を指す場合であっても、常に最後に 's' が付くことに注意してください。headquarter と書かないようにしましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "新しいオフィス機器とスタッフのガイドライン",
+    "paragraphGlosses": [
+      "拡大する従業員（workforce）をサポートするため、総務部（department）は3階のワークスペース（work area）向けに新しいオフィス機器（office equipment）を購入しました。これには高速ネットワークプリンター（printer）とデジタルスキャナーが含まれます。",
+      "この部門のすべての職員（personnel）は、これらの機器に関する研修を受けるため、プロジェクトコーディネーターに指示を仰いで（report to）ください。人間工学に基づいたデスク環境の追加設置が必要な場合は、人事部（human resources）までご連絡ください。"
+    ],
+    "entries": {
+      "workforce": {
+        "meaning": "組織における全従業員の数、総労働力",
+        "watchFor": "物理的なオフィススペースではなく、そこで働く人々を指します。"
+      },
+      "department": {
+        "meaning": "組織内の特定の機能部門（部署）",
+        "watchFor": "外部の請負業者ではなく、社内の組織単位を指します。"
+      },
+      "officeEquipment": {
+        "meaning": "オフィス環境で使用される機械や道具（事務機器）",
+        "watchFor": "通常は不可算名詞です。office equipments と複数形にしないようにしましょう。"
+      },
+      "workArea": {
+        "meaning": "業務を行うために指定された物理的なスペース（作業エリア）",
+        "watchFor": "デジタルプラットフォームではなく、物理的な場所を指します。"
+      },
+      "printer": {
+        "meaning": "デジタルファイルを紙に印刷する機械",
+        "watchFor": "紙を複製する photocopier（コピー機）と混同しないようにしましょう。"
+      },
+      "scanner": {
+        "meaning": "物理的な書類をデジタルファイルに変換する装置",
+        "watchFor": "スキャナーはデジタルコピーを作成するものであり、印刷は行いません。"
+      },
+      "personnel": {
+        "meaning": "組織で働く従業員の集合体（全職員、人事部）",
+        "watchFor": "nが2つでlが1つのスペルです。personal（個人の）と混同しないようにしましょう。"
+      },
+      "reportTo": {
+        "meaning": "特定の人物によって管理・監督される（〜の部下である）",
+        "watchFor": "報告書を書くことではなく、管理上の上下関係を指します。"
+      },
+      "humanResources": {
+        "meaning": "従業員関係の管理や採用を担当する部署（人事部）",
+        "watchFor": "技術サポートではなく、人員配置や福利厚生を扱います。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "仕事を提供するのが会社なので、employer が正解です。",
+      "若手デザイナーはディレクターに管理されるため、report to が適しています。",
+      "既存の紙のチラシを複製するには、printer ではなく photocopier が必要です。",
+      "東京は主要な管理の中心地であるため、headquarters が正解です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "予算を承認する責任は誰にありますか？",
+        "options": [
+          "従業員 (The employee)",
+          "雇い主・会社 (The employer)"
+        ],
+        "transcriptGloss": "最終的な予算の承認は、雇い主（employer）から直接得なければなりません。",
+        "why": "employer は、意思決定権を持つ会社の経営陣や管理者を指します。"
+      },
+      {
+        "id": "lt-2",
+        "question": "役員会はどこで開催されますか？",
+        "options": [
+          "地域の支店 (At the regional branch)",
+          "本社のメインオフィス (At the main headquarters)"
+        ],
+        "transcriptGloss": "役員会は、来週の月曜日に当社の本社（headquarters）に招集されます。",
+        "why": "headquarters は、役員会が開催される主要な中心オフィスを指します。"
+      }
+    ],
+    "confusableNote": "Personnel（nが2つで最後が -el）は、職員や人事部を指します。Personal（nが1つで最後が -al）は、私的な、または個人のという意味です。"
+  },
+  "recap": [
+    "employer は仕事を提供して給与を支払う側であり、employee は雇われて働く労働者です。",
+    "supervisor は業務を監督するマネージャーであり、report to は誰の部下として働くかを表します。",
+    "どちらも集合的な労働力を意味しますが、personnel の方がフォーマルで、人事部を指すこともあります。",
+    "printer はデジタルファイルを紙に出力し、photocopier は既存の物理的なページを複製します。",
+    "headquarters は主要な中心オフィス（本社）であり、branch は地方や地域のオフィス（支店）です。"
+  ]
+}

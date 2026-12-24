@@ -1,0 +1,1177 @@
+{
+  "id": "04",
+  "domainId": "01",
+  "title": "Two Senses & Paraphrases",
+  "subtitle": "Familiar words with workplace senses, high-frequency phrasal verbs, and confusable twins.",
+  "cards": [
+    {
+      "id": "address-verb-noun",
+      "number": 1,
+      "patternTag": "Two senses",
+      "termA": {
+        "text": "address",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "address",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The supervisor will address the scheduling issues tomorrow.",
+        "question": "What is the supervisor going to do?",
+        "choices": [
+          {
+            "id": "deal-with",
+            "label": "Deal with the problems",
+            "isCorrect": true,
+            "feedback": "Correct. As a verb before a problem, address means to handle or resolve it."
+          },
+          {
+            "id": "write-location",
+            "label": "Write down a street location",
+            "isCorrect": false,
+            "feedback": "Incorrect. That is the noun sense. Here, it is a verb meaning to tackle a problem."
+          }
+        ]
+      },
+      "explain": "As a verb, address means to deal with or respond to an issue. As a noun, it refers to a physical or digital location.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We must",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "address",
+              "tone": "a",
+              "arrow": "deal with",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "these client complaints immediately.",
+              "tone": "normal"
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please verify your shipping",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "address",
+              "tone": "b",
+              "arrow": "delivery location",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "before submitting the form.",
+              "tone": "normal"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Two senses of common workplace words",
+        "headers": [
+          "Word",
+          "Sense A (Verb)",
+          "Sense B (Noun)"
+        ],
+        "rows": [
+          {
+            "word": "address",
+            "senseA": "deal with or resolve an issue",
+            "senseB": "physical or digital location"
+          },
+          {
+            "word": "charge",
+            "senseA": "require payment of an amount",
+            "senseB": "fee or price of a service"
+          },
+          {
+            "word": "issue",
+            "senseA": "formally release or provide",
+            "senseB": "problem or publication edition"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When you see",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "address followed by an issue",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", it is always a verb meaning to resolve. When preceded by shipping or email, it is a",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "noun location",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ".",
+            "tone": "normal"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "How should we",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "address",
+              "tone": "a"
+            },
+            {
+              "text": " the sudden drop in website traffic?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Let's first check if the server",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "address",
+              "tone": "b"
+            },
+            {
+              "text": " was updated correctly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putoff-calloff",
+      "number": 2,
+      "patternTag": "Schedule shift",
+      "termA": {
+        "text": "put off",
+        "pos": "phrasal v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "call off",
+        "pos": "phrasal v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The outdoor staff picnic was put off until next Tuesday.",
+        "question": "Is the picnic still going to happen?",
+        "choices": [
+          {
+            "id": "yes-later",
+            "label": "Yes, on a later date",
+            "isCorrect": true,
+            "feedback": "Correct! Put off means to postpone. The event is delayed, not canceled."
+          },
+          {
+            "id": "no-canceled",
+            "label": "No, it was canceled",
+            "isCorrect": false,
+            "feedback": "Incorrect. Call off means to cancel. Put off means it will happen later."
+          }
+        ]
+      },
+      "explain": "Put off means to postpone an event to a later time. Call off means to cancel it entirely.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We had to",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "put off",
+              "tone": "a",
+              "arrow": "postpone to later",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "the training session until Friday.",
+              "tone": "normal"
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Management decided to",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "call off",
+              "tone": "b",
+              "arrow": "cancel completely",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "the project due to budget cuts.",
+              "tone": "normal"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "put off (postpone)",
+            "sub": "Event moves to a future slot",
+            "tone": "a",
+            "marker": "New Date",
+            "splitPct": 60,
+            "okSide": "right",
+            "okLabel": "Rescheduled",
+            "blockedLabel": "Original Date"
+          },
+          {
+            "label": "call off (cancel)",
+            "sub": "Event is removed from schedule",
+            "tone": "b",
+            "marker": "Canceled",
+            "splitPct": 40,
+            "okSide": "left",
+            "okLabel": "Removed",
+            "blockedLabel": "No longer exists"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look for time prepositions like",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "until or to",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "right after the verb. If they exist, the event was",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "put off",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", not called off.",
+            "tone": "normal"
+          }
+        ]
+      },
+      "notice": {
+        "from": "Human Resources",
+        "subject": "Safety Seminar Update",
+        "parts": [
+          {
+            "text": "Please note that tomorrow's safety seminar is",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "put off",
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "until next week. Do not",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "call off",
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "your preparation as the content remains mandatory.",
+            "tone": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carryout-lookinto",
+      "number": 3,
+      "patternTag": "Action vs State",
+      "termA": {
+        "text": "carry out",
+        "pos": "phrasal v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "look into",
+        "pos": "phrasal v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "The maintenance crew will carry out the safety inspection tomorrow.",
+        "question": "What is the crew going to do?",
+        "choices": [
+          {
+            "id": "perform",
+            "label": "Perform the inspection",
+            "isCorrect": true,
+            "feedback": "Spot on. Carry out means to perform, execute, or complete a task."
+          },
+          {
+            "id": "investigate",
+            "label": "Investigate a complaint",
+            "isCorrect": false,
+            "feedback": "Incorrect. Investigating or researching an issue is 'looking into' it."
+          }
+        ]
+      },
+      "explain": "Carry out means to perform or execute a task. Look into means to investigate, research, or examine a problem.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Technicians must",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "carry out",
+              "tone": "a",
+              "arrow": "perform / execute",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "routine repairs every month.",
+              "tone": "normal"
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Our support team will",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "look into",
+              "tone": "b",
+              "arrow": "investigate / research",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "the billing error immediately.",
+              "tone": "normal"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Look into",
+            "sub": "Investigate the issue",
+            "tone": "b"
+          },
+          {
+            "label": "2. Plan",
+            "sub": "Determine action",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Carry out",
+            "sub": "Perform the work",
+            "tone": "a"
+          },
+          {
+            "label": "4. Complete",
+            "sub": "Verify results",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "look into",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "when a problem is first reported and needs research. Use",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "carry out",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "when physical work, surveys, or planned tasks are executed.",
+            "tone": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "issue-verb-noun",
+      "number": 4,
+      "patternTag": "Two senses",
+      "termA": {
+        "text": "issue",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "issue",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Security will issue new parking permits next Monday.",
+        "question": "What is security going to do?",
+        "choices": [
+          {
+            "id": "provide",
+            "label": "Provide or distribute permits",
+            "isCorrect": true,
+            "feedback": "Correct! As a verb, issue means to formally distribute, release, or provide."
+          },
+          {
+            "id": "complain",
+            "label": "Report a parking problem",
+            "isCorrect": false,
+            "feedback": "Incorrect. The noun 'issue' means a problem, but here it is a verb meaning to distribute."
+          }
+        ]
+      },
+      "explain": "As a verb, issue means to formally distribute or release. As a noun, it can mean a problem or a single edition of a publication.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The department will",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "issue",
+              "tone": "a",
+              "arrow": "formally distribute",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "refunds within ten business days.",
+              "tone": "normal"
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Please report any technical",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "issue",
+              "tone": "b",
+              "arrow": "problem / defect",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "to the IT help desk.",
+              "tone": "normal"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Contextual meanings of 'issue'",
+        "headers": [
+          "Part of Speech",
+          "Typical Context",
+          "Meaning"
+        ],
+        "rows": [
+          {
+            "word": "Verb",
+            "senseA": "issue + refund / permit / badge",
+            "senseB": "formally distribute or release"
+          },
+          {
+            "word": "Noun (Problem)",
+            "senseA": "technical / billing + issue",
+            "senseB": "problem or matter to resolve"
+          },
+          {
+            "word": "Noun (Media)",
+            "senseA": "May / current + issue",
+            "senseB": "single edition of a magazine"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "issue",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "is followed by a document or money, it is a verb meaning to distribute. If it is preceded by an adjective like 'technical', it is a",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "noun meaning problem",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ".",
+            "tone": "normal"
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Did they",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "issue",
+              "tone": "a"
+            },
+            {
+              "text": " the revised safety guidelines yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, but there is an",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "issue",
+              "tone": "b"
+            },
+            {
+              "text": " with the printing format on page three."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintain-senses",
+      "number": 5,
+      "patternTag": "Two senses",
+      "termA": {
+        "text": "maintain",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "maintain",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "We must maintain our current prices to remain competitive.",
+        "question": "What should we do with the prices?",
+        "choices": [
+          {
+            "id": "keep-same",
+            "label": "Keep them at the same level",
+            "isCorrect": true,
+            "feedback": "Correct! In this context, maintain means to keep or preserve a state or level."
+          },
+          {
+            "id": "repair-prices",
+            "label": "Repair or service them",
+            "isCorrect": false,
+            "feedback": "Incorrect. You maintain equipment (repair/service), but you maintain prices (keep them the same)."
+          }
+        ]
+      },
+      "explain": "Maintain can mean to keep equipment in good working condition (service/repair) or to preserve a steady state, standard, or relationship.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Our technicians regularly",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "maintain",
+              "tone": "a",
+              "arrow": "service / keep in repair",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "the factory machinery.",
+              "tone": "normal"
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The company strives to",
+              "tone": "normal"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "maintain",
+              "tone": "b",
+              "arrow": "preserve / keep steady",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "high standards of customer service.",
+              "tone": "normal"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "maintain (equipment)",
+            "sub": "Regular servicing to prevent breakdown",
+            "tone": "a",
+            "marker": "Service Interval",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Functional",
+            "blockedLabel": "Breakdown"
+          },
+          {
+            "label": "maintain (standards/prices)",
+            "sub": "Keeping a steady level over time",
+            "tone": "b",
+            "marker": "Steady Level",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Consistent",
+            "blockedLabel": "Fluctuation"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look at the object: maintaining",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "machinery or facilities",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "means servicing them. Maintaining",
+            "tone": "normal"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "standards, prices, or relationships",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "means keeping them steady.",
+            "tone": "normal"
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Operations Desk · Harbor Logistics",
+    "date": "July 12",
+    "subject": "Revised Delivery & Facility Access",
+    "paragraphs": [
+      [
+        {
+          "text": "Please note that our revised loading rules are "
+        },
+        {
+          "text": "effective",
+          "entryId": "effective"
+        },
+        {
+          "text": " July 15. Because the north freight lift is "
+        },
+        {
+          "text": "out of service",
+          "entryId": "outOfService"
+        },
+        {
+          "text": " for inspection, couriers must use the "
+        },
+        {
+          "text": "designated area",
+          "entryId": "designatedArea"
+        },
+        {
+          "text": " at the east entrance."
+        }
+      ],
+      [
+        {
+          "text": "Visiting drivers should collect a "
+        },
+        {
+          "text": "complimentary",
+          "entryId": "complimentary"
+        },
+        {
+          "text": " badge from reception "
+        },
+        {
+          "text": "upon arrival",
+          "entryId": "uponArrival"
+        },
+        {
+          "text": ". Updated gate permits are issued "
+        },
+        {
+          "text": "within",
+          "entryId": "within"
+        },
+        {
+          "text": " two "
+        },
+        {
+          "text": "business days",
+          "entryId": "businessDays"
+        },
+        {
+          "text": ". Keep this confirmation "
+        },
+        {
+          "text": "for your records",
+          "entryId": "forYourRecords"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "effective": {
+        "id": "effective",
+        "term": "effective",
+        "pos": "adj",
+        "meaning": "starting to apply from a specific date",
+        "commonUse": "effective Monday / effective July 15",
+        "watchFor": "Does not mean efficient. Old rules still apply before that date.",
+        "spokenText": "The revised delivery rules are effective July 15."
+      },
+      "outOfService": {
+        "id": "outOfService",
+        "term": "out of service",
+        "pos": "phrase",
+        "meaning": "temporarily not operating",
+        "commonUse": "elevator is out of service",
+        "watchFor": "Temporary closure or repair, not permanently removed.",
+        "spokenText": "The north loading lift will be out of service until Thursday."
+      },
+      "designatedArea": {
+        "id": "designatedArea",
+        "term": "designated area",
+        "pos": "n phrase",
+        "meaning": "space specifically assigned for one purpose",
+        "commonUse": "park in the designated area",
+        "watchFor": "Means the assigned zone only, not any empty spot.",
+        "spokenText": "Drivers must unload in the designated area by the east gate."
+      },
+      "uponArrival": {
+        "id": "uponArrival",
+        "term": "upon arrival",
+        "pos": "phrase",
+        "meaning": "right when you arrive",
+        "commonUse": "check in upon arrival",
+        "watchFor": "Happens at check-in, not before departure or after finishing.",
+        "spokenText": "Please check in at security upon arrival."
+      },
+      "complimentary": {
+        "id": "complimentary",
+        "term": "complimentary",
+        "pos": "adj",
+        "meaning": "provided free of charge",
+        "commonUse": "complimentary shuttle / pass",
+        "watchFor": "Do not confuse with complementary (goes well with something).",
+        "spokenText": "Visitors receive a complimentary temporary parking pass."
+      },
+      "within": {
+        "id": "within",
+        "term": "within",
+        "pos": "prep",
+        "meaning": "before the end of a stated time window",
+        "commonUse": "within three business days",
+        "watchFor": "No more than three days, not guaranteed to take exactly three.",
+        "spokenText": "Replacement passes arrive within two business days."
+      },
+      "businessDays": {
+        "id": "businessDays",
+        "term": "business days",
+        "pos": "n phrase",
+        "meaning": "regular working days (usually Monday to Friday)",
+        "commonUse": "two business days of receipt",
+        "watchFor": "Weekends and public holidays usually do not count.",
+        "spokenText": "Allow two business days for processing."
+      },
+      "forYourRecords": {
+        "id": "forYourRecords",
+        "term": "for your records",
+        "pos": "phrase",
+        "meaning": "to keep as your own copy or proof",
+        "commonUse": "keep this receipt for your records",
+        "watchFor": "Not asking you to sign or send a reply back.",
+        "spokenText": "Please keep this notice for your records."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The board decided to ",
+        "options": [
+          "put off",
+          "call off"
+        ],
+        "correct": "put off",
+        "after": " the merger talks until next quarter.",
+        "why": "The preposition 'until' indicates a delay to a later date, which means 'put off' (postpone) is correct."
+      },
+      {
+        "id": "sl-2",
+        "before": "Our team will ",
+        "options": [
+          "carry out",
+          "look into"
+        ],
+        "correct": "look into",
+        "after": " the customer's complaint about the billing discrepancy.",
+        "why": "A complaint requires investigation and research, which is 'look into'."
+      },
+      {
+        "id": "sl-3",
+        "before": "The HR department will ",
+        "options": [
+          "issue",
+          "address"
+        ],
+        "correct": "issue",
+        "after": " new identification badges to all employees next week.",
+        "why": "Badges are physical items being distributed, so the verb 'issue' is correct."
+      },
+      {
+        "id": "sl-4",
+        "before": "We must ",
+        "options": [
+          "maintain",
+          "address"
+        ],
+        "correct": "maintain",
+        "after": " our high quality standards to keep our clients happy.",
+        "why": "Standards need to be preserved or kept steady, which is 'maintain'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is happening to the press conference?",
+        "options": [
+          "It is postponed until Friday.",
+          "It is canceled completely."
+        ],
+        "correct": "It is canceled completely.",
+        "transcript": [
+          {
+            "text": "The press conference has been "
+          },
+          {
+            "text": "called off",
+            "tone": "b"
+          },
+          {
+            "text": " due to scheduling conflicts."
+          }
+        ],
+        "why": "'Called off' means canceled completely, not postponed."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What is the speaker going to do about the system error?",
+        "options": [
+          "Investigate the cause of the error.",
+          "Perform a system upgrade immediately."
+        ],
+        "correct": "Investigate the cause of the error.",
+        "transcript": [
+          {
+            "text": "I will personally "
+          },
+          {
+            "text": "look into",
+            "tone": "a"
+          },
+          {
+            "text": " the system error reported by the team."
+          }
+        ],
+        "why": "'Look into' means to investigate or research the cause of a problem."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The hotel offers a ",
+      "options": [
+        "complimentary",
+        "complementary"
+      ],
+      "correct": "complimentary",
+      "promptAfter": " breakfast to all guests.",
+      "contrastNote": "Complimentary (with an 'i') means free of charge. Complementary (with an 'e') means completing or matching something else."
+    }
+  },
+  "recap": [
+    {
+      "lead": "address (v) vs address (n)",
+      "summary": "As a verb, address means to deal with an issue. As a noun, it is a physical or digital location."
+    },
+    {
+      "lead": "put off vs call off",
+      "summary": "Put off means to postpone to a later date. Call off means to cancel the event entirely."
+    },
+    {
+      "lead": "carry out vs look into",
+      "summary": "Carry out means to perform or execute a task. Look into means to investigate or research a problem."
+    },
+    {
+      "lead": "issue (v) vs issue (n)",
+      "summary": "As a verb, issue means to formally distribute. As a noun, it refers to a problem or a publication edition."
+    },
+    {
+      "lead": "maintain (service) vs maintain (steady)",
+      "summary": "Maintain can mean servicing physical equipment or keeping standards and prices at a steady level."
+    }
+  ]
+}

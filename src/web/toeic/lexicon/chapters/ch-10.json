@@ -1,0 +1,968 @@
+{
+  "id": "10",
+  "domainId": "03",
+  "title": "Pricing, Invoices & Store Sales",
+  "subtitle": "Quotes, invoices vs receipts, balances due, and customer-facing retail terms.",
+  "cards": [
+    {
+      "id": "invoice-receipt",
+      "number": 1,
+      "patternTag": "Payment status",
+      "termA": {
+        "text": "invoice",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "receipt",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The supplier sent an invoice for the office furniture.",
+        "question": "Has this furniture bill been paid yet?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, payment is still due",
+            "isCorrect": true,
+            "feedback": "Correct. An invoice is a request for payment. A receipt is only issued after the payment is made."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is already paid",
+            "isCorrect": false,
+            "feedback": "Incorrect. An invoice is a bill demanding payment, not a proof of payment."
+          }
+        ]
+      },
+      "explain": "An invoice is a bill sent to request payment for goods or services. A receipt is a document given to prove that payment has already been received.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The supplier sent an "
+            },
+            {
+              "text": "invoice",
+              "tone": "a",
+              "arrow": "bill demanding payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for the office furniture."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please keep the "
+            },
+            {
+              "text": "receipt",
+              "tone": "b",
+              "arrow": "proof of payment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in case you need to return the item."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/invoice-receipt.jpg",
+        "alt": "Paper bill awaiting payment versus stamped paid receipt slip",
+        "labelA": "invoice (payment due)",
+        "labelB": "receipt (already paid)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC test, an "
+          },
+          {
+            "text": "invoice",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is sent to ask for money, while a "
+          },
+          {
+            "text": "receipt",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is issued after the transaction is complete."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Did you pay the "
+            },
+            {
+              "text": "invoice",
+              "tone": "a"
+            },
+            {
+              "text": " for the catering service?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, I did. I will forward the "
+            },
+            {
+              "text": "receipt",
+              "tone": "b"
+            },
+            {
+              "text": " to your email now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "due-overdue",
+      "number": 2,
+      "patternTag": "Deadline status",
+      "termA": {
+        "text": "due",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "overdue",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The quarterly utility payment is due on Friday.",
+        "question": "Is this utility payment late?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is expected by Friday",
+            "isCorrect": true,
+            "feedback": "Exactly. Due means expected or required by a certain date. It is not late yet."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is already late",
+            "isCorrect": false,
+            "feedback": "Careful. Due means required by a deadline. Overdue means the deadline has already passed."
+          }
+        ]
+      },
+      "explain": "Due indicates the deadline by which a payment or task must be completed. Overdue means the deadline has passed and the payment or task is late.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The quarterly utility payment is "
+            },
+            {
+              "text": "due",
+              "tone": "a",
+              "arrow": "expected by deadline",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " on Friday."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We must charge a fee because your account is "
+            },
+            {
+              "text": "overdue",
+              "tone": "b",
+              "arrow": "past the deadline",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by ten days."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "due on Friday",
+            "sub": "on-time window",
+            "tone": "a",
+            "marker": "Friday",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "On Time",
+            "blockedLabel": "Late"
+          },
+          {
+            "label": "overdue payment",
+            "sub": "past deadline",
+            "tone": "b",
+            "marker": "Friday",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Overdue",
+            "blockedLabel": "On Time"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "due",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " with "
+          },
+          {
+            "text": "overdue",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". A due payment is normal business; an overdue payment triggers warnings and penalties."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Billing Department · Apex Power",
+        "subject": "Notice of Outstanding Balance",
+        "parts": [
+          {
+            "text": "Your monthly payment was "
+          },
+          {
+            "text": "due",
+            "tone": "a"
+          },
+          {
+            "text": " on June 1. Because it is now "
+          },
+          {
+            "text": "overdue",
+            "tone": "b"
+          },
+          {
+            "text": ", a late fee has been added to your account."
+          }
+        ]
+      }
+    },
+    {
+      "id": "downpayment-balance",
+      "number": 3,
+      "patternTag": "Payment stages",
+      "termA": {
+        "text": "down payment",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "balance",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "We require a 20 percent down payment before we order the custom parts.",
+        "question": "Does the customer pay the entire cost upfront?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, only an initial portion",
+            "isCorrect": true,
+            "feedback": "Correct. A down payment is the first partial payment. The remaining amount is the balance."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, the full amount is paid",
+            "isCorrect": false,
+            "feedback": "Incorrect. A down payment is only the first installment, not the total sum."
+          }
+        ]
+      },
+      "explain": "A down payment is an initial partial payment made to secure a purchase. The balance is the remaining amount of money that is owed later.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We require a 20 percent "
+            },
+            {
+              "text": "down payment",
+              "tone": "a",
+              "arrow": "initial deposit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " before we order the custom parts."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The remaining "
+            },
+            {
+              "text": "balance",
+              "tone": "b",
+              "arrow": "remaining amount due",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must be paid upon delivery of the goods."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Down Payment",
+            "sub": "Initial deposit (e.g., 20%)",
+            "tone": "a"
+          },
+          {
+            "label": "2. Processing",
+            "sub": "Order is prepared",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Balance Due",
+            "sub": "Remaining 80% owed",
+            "tone": "b"
+          },
+          {
+            "label": "4. Full Payment",
+            "sub": "Account settled",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In purchasing agreements, a "
+          },
+          {
+            "text": "down payment",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is paid first to start the order, and the "
+          },
+          {
+            "text": "balance",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is settled at a later stage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "retail-wholesale",
+      "number": 4,
+      "patternTag": "Market level",
+      "termA": {
+        "text": "retail",
+        "pos": "adj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "wholesale",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "We buy our inventory at wholesale prices and sell it to the public.",
+        "question": "Does the public buy directly at the wholesale price?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they buy at retail prices",
+            "isCorrect": true,
+            "feedback": "Spot on. Wholesale is for business-to-business bulk buying. Retail is for individual consumers."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, everyone gets the same price",
+            "isCorrect": false,
+            "feedback": "Incorrect. Wholesale prices are lower but require bulk orders, whereas retail is for single items sold to the public."
+          }
+        ]
+      },
+      "explain": "Retail refers to selling goods in small quantities directly to final consumers. Wholesale refers to selling goods in large quantities at lower prices, usually to other businesses.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "retail",
+              "tone": "a",
+              "arrow": "sold to consumers",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " price of this jacket is ninety dollars at the boutique."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We buy our inventory at "
+            },
+            {
+              "text": "wholesale",
+              "tone": "b",
+              "arrow": "bulk business price",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " prices and sell it to the public."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Comparison of Retail and Wholesale Channels",
+        "headers": [
+          "Feature",
+          "Retail",
+          "Wholesale"
+        ],
+        "rows": [
+          {
+            "word": "Target Buyer",
+            "senseA": "Individual consumer",
+            "senseB": "Businesses / Retailers"
+          },
+          {
+            "word": "Order Volume",
+            "senseA": "Single units or small quantities",
+            "senseB": "Large bulk quantities"
+          },
+          {
+            "word": "Unit Price",
+            "senseA": "Higher (covers store overhead)",
+            "senseB": "Lower (discounted for volume)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Wholesale transactions usually involve a "
+          },
+          {
+            "text": "minimum order quantity",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", whereas retail stores allow customers to buy "
+          },
+          {
+            "text": "single items",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Can we purchase these office chairs at the "
+            },
+            {
+              "text": "wholesale",
+              "tone": "b"
+            },
+            {
+              "text": " rate?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Only if we order fifty or more; otherwise, we pay the standard "
+            },
+            {
+              "text": "retail",
+              "tone": "a"
+            },
+            {
+              "text": " price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carry-browse",
+      "number": 5,
+      "patternTag": "Store activity",
+      "termA": {
+        "text": "carry",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "browse",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "Our local department store does not carry that brand of electronics.",
+        "question": "Does the store sell that brand?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they do not stock it",
+            "isCorrect": true,
+            "feedback": "Correct. In a retail context, carry means to keep in stock or offer for sale."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, but it is sold out",
+            "isCorrect": false,
+            "feedback": "Incorrect. If a store does not carry a brand, they do not sell or stock it at all."
+          }
+        ]
+      },
+      "explain": "To carry means to stock and sell a particular product or brand. To browse means to look through goods in a store or catalog without a definite plan to buy.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Our local department store does not "
+            },
+            {
+              "text": "carry",
+              "tone": "a",
+              "arrow": "stock and sell",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " that brand of electronics."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Customers often "
+            },
+            {
+              "text": "browse",
+              "tone": "b",
+              "arrow": "look around without buying",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the aisles before making a final purchase."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Store: carry",
+            "sub": "stocks the product on shelves",
+            "tone": "a",
+            "marker": "Stocked",
+            "splitPct": 40,
+            "okSide": "right",
+            "okLabel": "Available",
+            "blockedLabel": "Not Sold"
+          },
+          {
+            "label": "Customer: browse",
+            "sub": "looks around the store",
+            "tone": "b",
+            "marker": "Deciding",
+            "splitPct": 70,
+            "okSide": "left",
+            "okLabel": "Browsing",
+            "blockedLabel": "Bought"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with "
+          },
+          {
+            "text": "carry",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " in retail passages. It rarely means physically lifting an item; it almost always means "
+          },
+          {
+            "text": "keeping an item in stock",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Store Management · Oakwood Furniture",
+    "date": "October 5",
+    "subject": "New Pricing Policy & Store Operations",
+    "paragraphs": [
+      [
+        {
+          "text": "Please review the updated guidelines for customer transactions. When a customer requests a custom order, we must provide a detailed "
+        },
+        {
+          "text": "price estimate",
+          "entryId": "priceEstimate"
+        },
+        {
+          "text": " before processing any funds. To secure the order, the customer must make a "
+        },
+        {
+          "text": "down payment",
+          "entryId": "downPayment"
+        },
+        {
+          "text": " of at least thirty percent, with the remaining "
+        },
+        {
+          "text": "balance",
+          "entryId": "balance"
+        },
+        {
+          "text": " due upon delivery."
+        }
+      ],
+      [
+        {
+          "text": "Additionally, please remind shoppers that we do not "
+        },
+        {
+          "text": "carry",
+          "entryId": "carry"
+        },
+        {
+          "text": " custom fabrics at our standard "
+        },
+        {
+          "text": "retail",
+          "entryId": "retail"
+        },
+        {
+          "text": " outlets. If a customer wishes to "
+        },
+        {
+          "text": "browse",
+          "entryId": "browse"
+        },
+        {
+          "text": " our limited-edition catalog, direct them to the customer service desk. Always issue a printed "
+        },
+        {
+          "text": "receipt",
+          "entryId": "receipt"
+        },
+        {
+          "text": " immediately after any credit card payment is completed."
+        }
+      ]
+    ],
+    "entries": {
+      "priceEstimate": {
+        "id": "priceEstimate",
+        "term": "price estimate",
+        "pos": "n",
+        "meaning": "approximate expected price",
+        "commonUse": "provide a price estimate",
+        "watchFor": "An estimate is not a final invoice and may change.",
+        "spokenText": "We will provide a price estimate for the custom table."
+      },
+      "downPayment": {
+        "id": "downPayment",
+        "term": "down payment",
+        "pos": "n",
+        "meaning": "first portion of total purchase price",
+        "commonUse": "make a down payment",
+        "watchFor": "A down payment is only a deposit, not the full payment.",
+        "spokenText": "The customer made a down payment on the sofa."
+      },
+      "balance": {
+        "id": "balance",
+        "term": "balance",
+        "pos": "n",
+        "meaning": "remaining amount to pay",
+        "commonUse": "balance due",
+        "watchFor": "The balance excludes the part already paid.",
+        "spokenText": "The remaining balance is due next Tuesday."
+      },
+      "carry": {
+        "id": "carry",
+        "term": "carry",
+        "pos": "v",
+        "meaning": "sell or stock a type of item",
+        "commonUse": "carry a brand",
+        "watchFor": "In retail, carry means to keep in stock, not to transport.",
+        "spokenText": "We do not carry that brand of paint anymore."
+      },
+      "retail": {
+        "id": "retail",
+        "term": "retail",
+        "pos": "adj",
+        "meaning": "selling directly to final consumers",
+        "commonUse": "retail price",
+        "watchFor": "Retail prices are higher than wholesale prices.",
+        "spokenText": "The retail price is listed on the tag."
+      },
+      "browse": {
+        "id": "browse",
+        "term": "browse",
+        "pos": "v",
+        "meaning": "look through goods without necessarily buying",
+        "commonUse": "browse catalog",
+        "watchFor": "Browsing does not guarantee a sale will occur.",
+        "spokenText": "Feel free to browse our collection."
+      },
+      "receipt": {
+        "id": "receipt",
+        "term": "receipt",
+        "pos": "n",
+        "meaning": "proof of payment or receiving goods",
+        "commonUse": "keep the receipt",
+        "watchFor": "A receipt is proof of a past payment, not a request for money.",
+        "spokenText": "Please sign the receipt at the bottom."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The accounting department will not process the reimbursement without an official ",
+        "options": [
+          "invoice",
+          "receipt"
+        ],
+        "correct": "receipt",
+        "after": " showing that you already paid the hotel.",
+        "why": "A receipt proves payment was already made, which is required for reimbursement."
+      },
+      {
+        "id": "sl-2",
+        "before": "Please submit your monthly sales report; it was ",
+        "options": [
+          "due",
+          "overdue"
+        ],
+        "correct": "due",
+        "after": " yesterday and is now late.",
+        "why": "The sentence says the report is now late, meaning the original due date has passed."
+      },
+      {
+        "id": "sl-3",
+        "before": "To buy the machinery, we paid a five thousand dollar ",
+        "options": [
+          "down payment",
+          "balance"
+        ],
+        "correct": "down payment",
+        "after": " and will pay the rest next month.",
+        "why": "Paying the rest next month indicates the first payment was a down payment."
+      },
+      {
+        "id": "sl-4",
+        "before": "Because they buy in massive quantities, commercial builders pay ",
+        "options": [
+          "retail",
+          "wholesale"
+        ],
+        "correct": "wholesale",
+        "after": " prices for lumber.",
+        "why": "Buying in massive quantities qualifies the buyers for wholesale prices."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the status of the client's payment?",
+        "options": [
+          "The client has already paid the bill.",
+          "The client still owes money to the company."
+        ],
+        "correct": "The client still owes money to the company.",
+        "transcript": [
+          {
+            "text": "We have sent the "
+          },
+          {
+            "text": "invoice",
+            "tone": "a"
+          },
+          {
+            "text": " to the client for the consulting work."
+          }
+        ],
+        "why": "Sending an invoice means requesting payment; the money has not been paid yet."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What does the speaker say about the product?",
+        "options": [
+          "The store does not stock this item.",
+          "The store is currently sold out of this item."
+        ],
+        "correct": "The store does not stock this item.",
+        "transcript": [
+          {
+            "text": "I am sorry, but our boutique does not "
+          },
+          {
+            "text": "carry",
+            "tone": "b"
+          },
+          {
+            "text": " that particular brand of shoes."
+          }
+        ],
+        "why": "Not carrying a brand means the store does not stock or sell it at all, rather than just being temporarily sold out."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The designer selected a ",
+      "options": [
+        "complementary",
+        "complimentary"
+      ],
+      "correct": "complementary",
+      "promptAfter": " color scheme that matched the office lobby perfectly.",
+      "contrastNote": "Complementary (with an 'e') means matching or completing something well. Complimentary (with an 'i') means free of charge."
+    }
+  },
+  "recap": [
+    {
+      "lead": "invoice vs receipt",
+      "summary": "An invoice requests payment; a receipt proves payment has been made."
+    },
+    {
+      "lead": "due vs overdue",
+      "summary": "Due indicates the upcoming deadline; overdue means the deadline has passed."
+    },
+    {
+      "lead": "down payment vs balance",
+      "summary": "A down payment is the initial deposit; the balance is the remaining amount owed."
+    },
+    {
+      "lead": "retail vs wholesale",
+      "summary": "Retail is for individual consumer sales; wholesale is for bulk business sales."
+    },
+    {
+      "lead": "carry vs browse",
+      "summary": "Carry means to stock and sell an item; browse means to look around without a set plan to buy."
+    }
+  ]
+}

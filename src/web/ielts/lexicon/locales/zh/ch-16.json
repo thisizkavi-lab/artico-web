@@ -1,0 +1,353 @@
+{
+  "cards": [
+    {
+      "id": "accommodation-recommendation",
+      "patternTag": "Double consonants",
+      "question": "以下哪种拼写对于所提供的住房是正确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "accommodation",
+          "feedback": "正确。Accommodation 的拼写包含两个 c 和两个 m。"
+        },
+        {
+          "id": "opt-b",
+          "label": "accomodation",
+          "feedback": "错误。这个常见陷阱漏掉了第二个 'm'。"
+        }
+      ],
+      "explain": "Accommodation 需要两个 c 和两个 m，而 recommendation 只需要一个 c 但需要两个 m。这两个词是雅思听力和写作中最常拼错的单词。",
+      "heroGlosses": [
+        "学生会帮助国际学者在校园附近找到合适的住宿。",
+        "我提交了前任教授写的一封强有力的推荐信。"
+      ],
+      "heroArrows": [
+        [
+          "住宿"
+        ],
+        [
+          "推荐/认可"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "双辅音拆解",
+        "headers": [
+          "单词",
+          "辅音字母",
+          "常见陷阱"
+        ],
+        "rows": [
+          {
+            "senseA": "双 C，双 M",
+            "senseB": "accomodation (漏掉 m)"
+          },
+          {
+            "senseA": "单 C，双 M",
+            "senseB": "reccomendation (多写了 c)"
+          }
+        ]
+      },
+      "note": "请务必仔细检查 accommodation 是否有双 c 和双 m，而 recommendation 则是单 c。",
+      "dialogueGlosses": [
+        "你下学期的大学住宿安排好了吗？",
+        "是的，我听从了你的建议，预订了学生公寓的房间。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "necessary-questionnaire",
+      "patternTag": "Silent & doubled letters",
+      "question": "以下哪种拼写对于调查问卷是正确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "questionaire",
+          "feedback": "错误。该单词在后缀前需要双写 'n'。"
+        },
+        {
+          "id": "opt-b",
+          "label": "questionnaire",
+          "feedback": "正确。Questionnaire 的拼写包含双 'n'。"
+        }
+      ],
+      "explain": "Necessary 包含一个 'c' 和双 's'。Questionnaire 包含双 'n'，由 'question' 加上后缀 '-naire' 构成。",
+      "heroGlosses": [
+        "在得出结论之前，收集足够的数据是必要的。",
+        "每位参与者都填写了一份关于其能源使用情况的详细问卷。"
+      ],
+      "heroArrows": [
+        [
+          "必要的"
+        ],
+        [
+          "调查问卷"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "不发音与双写字母",
+        "headers": [
+          "目标单词",
+          "拼写重点",
+          "雅思陷阱"
+        ],
+        "rows": [
+          {
+            "senseA": "1个 'c'，2个 's'",
+            "senseB": "neccessary (双写 c)"
+          },
+          {
+            "senseA": "在 -aire 前双写 'n'",
+            "senseB": "questionaire (单写 n)"
+          }
+        ]
+      },
+      "note": "记住 necessary 有一个领子和两只袖子 (一个 c，两个 s)，而 questionnaire 则保留双写 n。",
+      "dialogueGlosses": [],
+      "noticeGloss": "考生必须确保正确拼写必要的信息 (例如通过 questionnaire 收集的信息)，以获得较高的词汇资源 (Lexical Resource) 评分。"
+    },
+    {
+      "id": "information-equipment",
+      "patternTag": "Uncountable nouns",
+      "question": "在学术写作中，以下哪个短语在语法上是正确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "new equipment",
+          "feedback": "正确。Equipment 是不可数名词，绝不能加 's'。"
+        },
+        {
+          "id": "opt-b",
+          "label": "new equipments",
+          "feedback": "错误。Equipment 不能通过加 's' 变复数。"
+        }
+      ],
+      "explain": "在英语中，information 和 equipment 是严格不可数的。它们前面不能加 'a'，也不能加 '-s' 变复数。如果需要计数，请使用 'pieces of'。",
+      "heroGlosses": [
+        "该网站为有意向报考的学生提供了宝贵的信息。",
+        "研究团队为实地考察购买了最先进的设备。"
+      ],
+      "heroArrows": [
+        [
+          "不可数数据/信息"
+        ],
+        [
+          "不可数设备"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "学术不可数名词",
+        "headers": [
+          "名词",
+          "正确形式",
+          "错误复数陷阱"
+        ],
+        "rows": [
+          {
+            "senseA": "some information",
+            "senseB": "informations / an information"
+          },
+          {
+            "senseA": "new equipment",
+            "senseB": "equipments / an equipment"
+          }
+        ]
+      },
+      "note": "在雅思写作中，切勿在 information 或 equipment 后面加 -s。",
+      "dialogueGlosses": [
+        "我们需要更多关于当地天气模式的信息。",
+        "我同意，而且我们还必须检查我们的气象设备是否已完全校准。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "practice-practise",
+      "patternTag": "UK / US variants",
+      "question": "在英式英语中，以下哪种拼写是动词形式的正确拼写？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "practice",
+          "feedback": "错误。在英式英语中，带有 'c' 的 'practice' 仅用作名词。"
+        },
+        {
+          "id": "opt-b",
+          "label": "practise",
+          "feedback": "正确。在英式英语中，动词的拼写带有 's'。"
+        }
+      ],
+      "explain": "在英国、澳大利亚和加拿大英语中，'practice' 是名词，'practise' 是动词。在美式英语中，'practice' 同时用于这两种形式。",
+      "heroGlosses": [
+        "掌握一门乐器需要多年的练习。",
+        "学生必须在研讨会之前练习他们的陈述技巧。"
+      ],
+      "heroArrows": [
+        [
+          "名词形式"
+        ],
+        [
+          "动词形式 (英式)"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "英式与美式名词/动词拼写",
+        "headers": [
+          "地区",
+          "名词形式",
+          "动词形式"
+        ],
+        "rows": [
+          {
+            "senseA": "practice (带有 'c')",
+            "senseB": "practise (带有 's')"
+          },
+          {
+            "senseA": "practice (带有 'c')",
+            "senseB": "practice (带有 'c')"
+          }
+        ]
+      },
+      "note": "保持拼写一致：如果你使用英式英语，请区分 practice (名词) 和 practise (动词)。",
+      "dialogueGlosses": [],
+      "noticeGloss": "请记住，practice 是名词，practise 是动词。类似的规则也适用于 licence 和 license。"
+    },
+    {
+      "id": "separate-definitely",
+      "patternTag": "Vowel-swap traps",
+      "question": "以下哪种拼写是表示“肯定地/确定地”的副词的正确拼写？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "definately",
+          "feedback": "错误。这是一个常见陷阱；该单词中间应拼写为 'i'。"
+        },
+        {
+          "id": "opt-b",
+          "label": "definitely",
+          "feedback": "正确。Definitely 派生自 'definite'，并以 -ly 结尾。"
+        }
+      ],
+      "explain": "Separate 经常被错拼为 'seperate' (记住 'separate 中有一个 rat (老鼠)')。Definitely 经常被错拼为 'definately' (记住它来自 'finite')。",
+      "heroGlosses": [
+        "我们将数据分为不同的类别进行分析，以避免混淆。",
+        "新政策肯定会提高学生留存率。"
+      ],
+      "heroArrows": [
+        [
+          "独立的/不同的"
+        ],
+        [
+          "肯定地"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "元音替换陷阱",
+        "headers": [
+          "单词",
+          "正确元音",
+          "常见拼写错误"
+        ],
+        "rows": [
+          {
+            "senseA": "s-e-p-a-r-a-t-e",
+            "senseB": "seperate (用 'e' 代替了 'a')"
+          },
+          {
+            "senseA": "d-e-f-i-n-i-t-e-l-y",
+            "senseB": "definately (用 'a' 代替了 'i')"
+          }
+        ]
+      },
+      "note": "注意元音替换：separate 中间是 'a'，而 definitely 中间是 'i'。",
+      "dialogueGlosses": [
+        "我们应该为每个实地考察地点撰写独立的报告吗？",
+        "是的，这肯定会使数据更容易分析。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在修改后的草稿中",
+    "subject": "大学实地考察报告考生自改清单",
+    "paragraphGlosses": [
+      "在提交最终草稿之前，进行彻底的校对是必要的，以确保学术可信度。我必须核实每个关键术语的出现拼写是否正确，特别是在最容易注意到错误的章节开头。",
+      "一份成功的报告需要对环境影响进行独立的分析。我肯定会检查 development 和 maintenance 的拼写，因为这些术语经常出现在基础设施部分。"
+    ],
+    "entries": {
+      "necessary": {
+        "meaning": "必需的或必不可少的",
+        "watchFor": "拼写为双 'c' (neccessary) 是错误的；它有一个 'c' 和双 's'。"
+      },
+      "occurrence": {
+        "meaning": "事件或发生的事",
+        "watchFor": "拼写为单 'c' 或单 'r' (occurence) 是错误的；它有双 'c' 和双 'r'。"
+      },
+      "beginning": {
+        "meaning": "某事的开始",
+        "watchFor": "拼写为单 'n' (begining) 是错误的；在加 -ing 之前要双写 'n'。"
+      },
+      "successful": {
+        "meaning": "达到目的或受欢迎的",
+        "watchFor": "拼写为单 'c' 或单 's' (succesful) 是错误的；它有双 'c' 和双 's'。"
+      },
+      "separate": {
+        "meaning": "不同的或独立的",
+        "watchFor": "中间拼写为 'e' (seperate) 是错误的；记住 'separate 中有一个 rat (老鼠)'。"
+      },
+      "definitely": {
+        "meaning": "毫无疑问地；肯定地",
+        "watchFor": "拼写为 'a' (definately) 是错误的；它派生自 'definite'。"
+      },
+      "development": {
+        "meaning": "成长或改进的过程",
+        "watchFor": "在 'p' 后面多写一个 'e' (developement) 是错误的。"
+      },
+      "maintenance": {
+        "meaning": "保持某物处于良好状态的工作",
+        "watchFor": "拼写为 'maintainance' 是错误的；其中的 'ai' 要变为 'e'。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Accommodation 的拼写包含两个 c 和两个 m。",
+      "Information 是不可数名词，不能加 's' 变复数。",
+      "Maintenance 中间拼写为 'ten'，而不是 'tain'。",
+      "Definitely 派生自 'definite'，且不包含 'a'。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "以下哪种拼写是表示“一套正式问题”的名词的正确拼写？",
+        "options": [
+          "questionnaire",
+          "questionaire"
+        ],
+        "transcriptGloss": "我们发放了一份详细的调查问卷，以收集参与者的反馈。",
+        "why": "Questionnaire 在后缀前需要双写 'n'。"
+      },
+      {
+        "id": "l2",
+        "question": "在英式英语中，以下哪种拼写是动词形式的正确拼写？",
+        "options": [
+          "practice",
+          "practise"
+        ],
+        "transcriptGloss": "为了提高你的学术写作水平，你必须每天练习。",
+        "why": "在英式英语中，带有 's' 的 'practise' 是动词形式。"
+      }
+    ],
+    "confusableNote": "Programme 指计划好的一系列活动 (项目/方案)，而 occurrence 指发生的事件或实例。"
+  },
+  "recap": [
+    "Accommodation 有两个 c 和两个 m；recommendation 有一个 c 和两个 m。",
+    "Necessary 有一个 c 和两个 s；questionnaire 有双写 n。",
+    "两者都是学术不可数名词，绝不能加 -s 变复数。",
+    "英式英语区分名词 (practice) 和动词 (practise)；美式英语中两者均使用 practice。",
+    "Separate 中间是 'a'；definitely 中间是 'i' 且没有 'a'。"
+  ]
+}

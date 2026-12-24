@@ -1,0 +1,326 @@
+{
+  "cards": [
+    {
+      "id": "to-some-extent-vs-entirely",
+      "patternTag": "Thesis hedging",
+      "question": "복잡한 사회 문제를 논할 때 250자 에세이에서 더 안전한 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "to some extent",
+          "feedback": "의견에 단서를 달면 모순에 빠지지 않고 여러 측면을 탐색할 수 있습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "entirely",
+          "feedback": "전면적인 동의를 주장하는 것은 짧은 에세이에서 논리적으로 방어하기 매우 어렵습니다."
+        }
+      ],
+      "explain": "주장에 단서를 적절히 달면 250자 안에서 방어하기 힘든 과도한 주장을 깔끔하게 피할 수 있습니다.",
+      "heroGlosses": [
+        "설탕세 부과 제안에 어느 정도(to some extent) 동의합니다.",
+        "기술이 교실 속 교사를 완전히(entirely) 대체할 수 있다고 주장하는 것은 비현실적입니다."
+      ],
+      "heroArrows": [
+        [
+          "부분적으로"
+        ],
+        [
+          "완전히"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "동의에 단서를 닻",
+            "okLabel": "방어 가능",
+            "blockedLabel": "절대적"
+          },
+          {
+            "sub": "절대적 주장",
+            "okLabel": "거의 아님",
+            "blockedLabel": "비현실적"
+          }
+        ]
+      },
+      "note": "논지를 방어 가능하게 유지하려면 to some extent를 사용하고, 드문 절대적 조건에는 entirely를 아껴두세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "mitigate-vs-eliminate",
+      "patternTag": "Policy realism",
+      "question": "사고의 심각성과 빈도를 줄이려는 현실적인 목표를 가장 잘 나타내는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mitigate",
+          "feedback": "mitigate는 무엇인가를 덜 심각하게 만든다는 뜻으로, 현실적인 정책 목표입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "eliminate",
+          "feedback": "eliminate는 완전히 없앤다는 뜻인데, 교통 위험의 경우 대개 불가능합니다."
+        }
+      ],
+      "explain": "정책은 보통 복잡한 문제를 완전히 제거하기(eliminate)보다는 피해를 줄이는(mitigate) 역할을 합니다.",
+      "heroGlosses": [
+        "새로운 속도 제한은 보행자 위험을 완화(mitigate)하도록 설계되었습니다.",
+        "어떤 단일 정책도 현대 도시에서 빈곤을 완전히 없앨(eliminate) 수는 없습니다."
+      ],
+      "heroArrows": [
+        [
+          "영향을 줄이다"
+        ],
+        [
+          "완전히 제거하다"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 위험 파악",
+            "sub": "핵심 문제 평가"
+          },
+          {
+            "label": "2. 피해 완화",
+            "sub": "영향의 심각성 줄이기"
+          },
+          {
+            "label": "3. 원인 제거",
+            "sub": "실제로는 거의 불가능"
+          }
+        ]
+      },
+      "note": "부정적 결과를 완화하는 정책을 제안하세요. 완전히 없앨 것이라고 주장하면 순진해 보일 수 있습니다.",
+      "dialogueGlosses": [
+        "정부가 쓰레기를 없애기 위해 플라스틱 포장을 금지해야 할까요?",
+        "전면 금지는 비현실적이지만, 높은 세금은 환경 피해를 완화(mitigate)할 수 있습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "exacerbate-vs-alleviate",
+      "patternTag": "Opposite effects",
+      "question": "문제를 더 악화시키는 의도치 않은 결과를 설명하는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "exacerbate",
+          "feedback": "exacerbate는 기존의 문제나 나쁜 상황을 더 악화시킨다는 뜻입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "alleviate",
+          "feedback": "alleviate는 문제를 덜 심각하게 만든다는 뜻으로, 악화시키는 것의 반대말입니다."
+        }
+      ],
+      "explain": "기존 문제를 악화시키는 것(exacerbate)과 압박을 덜어주는 것(alleviate)의 차이입니다.",
+      "heroGlosses": [
+        "대중교통 예산 삭감은 교통 체증을 더욱 악화시킬(exacerbate) 뿐입니다.",
+        "보조금을 지급하는 버스 요금은 가족들의 생활비를 완화(alleviate)하는 데 도움이 될 것입니다."
+      ],
+      "heroArrows": [
+        [
+          "더 악화시키다"
+        ],
+        [
+          "부담을 덜어주다"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "주거 안정성에 미치는 보조금의 영향",
+        "takeaway": "규제 없는 보조금은 물가 상승을 악화시킬(exacerbate) 수 있는 반면, 맞춤형 지원은 이를 완화(alleviate)하는 효과가 있습니다.",
+        "bars": [
+          {
+            "note": "물가 상승을 악화시킴"
+          },
+          {
+            "note": "부담을 덜어줌"
+          }
+        ]
+      },
+      "note": "나쁜 정책이 위기를 어떻게 악화시키는지(exacerbate), 좋은 정책이 어떻게 이를 완화하는지(alleviate) 설명하여 대조를 보여주세요.",
+      "dialogueGlosses": [
+        "도로를 더 많이 건설하면 도시 교통 체증을 완화(alleviate)할 수 있을까요?",
+        "사실, 더 많은 사람들이 운전하도록 부추겨서 오히려 문제를 악화시키는(exacerbate) 경우가 많습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "incentivise-vs-mandate",
+      "patternTag": "Policy levers",
+      "question": "태양 에너지를 법으로 의무화하는 것을 가장 잘 나타내는 용어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mandate",
+          "feedback": "mandate는 공식적인 법률이나 규정을 통해 무언가를 의무화한다는 뜻입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "incentivise",
+          "feedback": "incentivise는 법이 아니라 보상을 통해 행동을 장려한다는 뜻입니다."
+        }
+      ],
+      "explain": "보상이나 보조금을 통해 행동을 장려하는 것(incentivise)과 법으로 요구하는 것(mandate)의 차이입니다.",
+      "heroGlosses": [
+        "정부는 세금 환급을 통해 친환경 에너지 사용을 장려(incentivise)해야 합니다.",
+        "자발적인 준수만 바랄 것이 아니라, 법으로 탄소 한도를 의무화(mandate)해야 합니다."
+      ],
+      "heroArrows": [
+        [
+          "보상으로 장려하다"
+        ],
+        [
+          "의무화하다"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "친환경 에너지를 위한 정책 접근법",
+        "headers": [
+          "접근법",
+          "장려 (당근)",
+          "의무화 (채찍)"
+        ],
+        "rows": [
+          {
+            "senseA": "전기차 세금 환급",
+            "senseB": "2035년까지 휘발유 차 금지"
+          },
+          {
+            "senseA": "높은 자발적 채택",
+            "senseB": "잠재적 정치적 저항"
+          }
+        ]
+      },
+      "note": "정부는 긍정적인 선택을 장려(incentivise)할 수도 있고, 엄격한 법적 체계를 통해 준수를 의무화(mandate)할 수도 있습니다.",
+      "dialogueGlosses": [
+        "모든 신축 주택에 태양광 패널 설치를 의무화(mandate)해야 할까요?",
+        "세액 공제로 주택 소유자들을 먼저 장려(incentivise)하는 것이 더 효과적일 수 있습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "viable-vs-ideal",
+      "patternTag": "Pragmatic evaluation",
+      "question": "이 무료 자동차 제안을 어떻게 평가하시겠습니까?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "It is an ideal but unviable solution.",
+          "feedback": "이론적으로는 완벽하지만(ideal) 예산 한계 때문에 실현 가능하거나 실행할 수 없습니다(viable)."
+        },
+        {
+          "id": "opt-b",
+          "label": "It is a viable but unideal solution.",
+          "feedback": "도시에 여유가 없다면 그 해결책은 실현 가능한(viable) 것이 아닙니다."
+        }
+      ],
+      "explain": "실제 한계 속에서 실용적이고 실행 가능한 것(viable)과 이론상으로만 완벽한 것(ideal)의 차이입니다.",
+      "heroGlosses": [
+        "버스 노선 개선은 지하철 건설에 대한 매우 실행 가능한(viable) 대안입니다.",
+        "이상적인(ideal) 세상에서는 모든 사람에게 대중교통이 무료일 것입니다."
+      ],
+      "heroArrows": [
+        [
+          "실용적이고 실행 가능함"
+        ],
+        [
+          "이론적으로만 완벽함"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "도시 농업의 실현 가능성",
+        "rows": [
+          {
+            "why": "완벽한 날씨와 무제한의 공간을 가정합니다."
+          },
+          {
+            "why": "기존 예산과 공간 한계 내에서 작동합니다."
+          }
+        ]
+      },
+      "note": "현실적인 제약 속에서 실행 가능한 것(viable)과 이론상으로만 이상적인 것(ideal)을 구분하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Task 2 문단 속에서",
+    "subject": "혼잡 통행료 및 대중교통",
+    "paragraphGlosses": [
+      "제 생각에는 대도시 지역에 혼잡 통행료를 시행하는 것이 매우 효과적입니다. 일부 통근자들이 경제적 불리함에 대해 불평하지만, 장기적인 환경적 혜택이 이러한 초기 비용보다 더 큽니다. 교통 혼잡 감소는 공기 질과 공중 보건을 개선할 가능성이 높습니다.",
+      "따라서 시 정부는 대중교통망 투자를 우선시해야 합니다. 이러한 정책은 통근자 습관의 영구적인 변화를 가져올 수 있습니다. 이 전략이 문제를 어느 정도까지만 해결할 수 있을지라도, 이는 지속 가능한 도시 계획을 향한 중요한 단계로 남아 있습니다."
+    ],
+    "entries": {
+      "e2": {
+        "meaning": "불리한 상황이나 조건",
+        "watchFor": "'damage'와 혼동하지 마세요. 'disadvantage'는 단점이며 물리적인 해를 의미하지 않습니다."
+      },
+      "e3": {
+        "meaning": "더 크거나 중요 하다",
+        "watchFor": "이 동사를 사용할 때는 두 가지를 명시적으로 비교해야 합니다."
+      },
+      "e4": {
+        "meaning": "일어날 가능성이 있거나 예상되는",
+        "watchFor": "미래의 일을 절대적인 사실로 단정하지 말고, 'likely to'를 사용하여 주장을 완화하세요."
+      },
+      "e6": {
+        "meaning": "다른 것들보다 무언가를 더 중요하게 다루다",
+        "watchFor": "다른 관심 분야를 완전히 무시한다는 의미는 아닙니다."
+      },
+      "e7": {
+        "meaning": "무언가가 일어나도록 만들다",
+        "watchFor": "의도적인 정책 목표나 주요 변화를 논할 때 사용하세요."
+      },
+      "e8": {
+        "meaning": "부분적으로; 제한된 범위까지",
+        "watchFor": "완벽한 성공이나 절대적인 실패를 묘사하는 데 사용하지 마세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'completely'라는 단어는 완전한 제거를 나타내며, 이는 'mitigate'보다는 'eliminate'와 일치합니다.",
+      "'Exacerbate'는 문제를 더 악화시킨다는 뜻으로, 더 많은 교통량을 유인한다는 문맥에 적합합니다.",
+      "'legal requirement'는 강제적인 규칙을 암시하며, 이는 'mandate'의 정의입니다.",
+      "대조되는 것은 완벽한 이론적 시나리오('ideal')와 실용적 현실('viable') 사이입니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "화자는 세금이 무엇을 달성할 것이라고 믿나요?",
+        "options": [
+          "오염의 완전한 제거",
+          "오염 영향의 감소"
+        ],
+        "transcriptGloss": "문제를 완전히 없애지는 못하겠지만, 피해를 확실히 완화할 것입니다.",
+        "why": "화자는 세금이 문제를 완전히 제거하는(completely remove) 것이 아니라 완화할(reduce) 것이라고 명시적으로 말합니다."
+      },
+      {
+        "id": "l2",
+        "question": "태양광 도입 의무화에 대한 화자의 견해는 무엇인가요?",
+        "options": [
+          "대중의 저항을 유발할 수 있음",
+          "가장 인기 있는 옵션임"
+        ],
+        "transcriptGloss": "태양광 도입을 장려하면 사람들이 기꺼이 선택하겠지만, 의무화하면 반발에 부딪힐 수 있습니다.",
+        "why": "화자는 태양광 도입을 의무화하면 대중의 반발로 이어질 수 있다고 경고합니다."
+      }
+    ],
+    "confusableNote": "유보적인 입장이 있을 때 주장을 한정하려면 'to some extent'를 사용하고, 'entirely'는 의문의 여지를 남기지 않습니다."
+  },
+  "recap": [
+    "'to some extent'를 사용하여 입장을 한정하고 절대적인 주장을 피함으로써 논지를 방어 가능한 상태로 유지하세요.",
+    "복잡한 문제를 완전히 제거(completely remove)할 것이라고 주장하기보다는 피해를 완화(reduce)하는 정책을 제안하세요.",
+    "개입이 상황을 악화(worsen)시킬지 아니면 압박을 완화(ease)할지 평가하세요.",
+    "자발적 행동 장려(incentivise)와 법적 준수 강제(mandate)를 구분하세요.",
+    "완벽하지만 비현실적인 목표('ideal')와 실용적이고 실행 가능한 해결책('viable')을 대조하세요."
+  ]
+}

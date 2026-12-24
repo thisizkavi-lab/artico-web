@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "every-now-and-then-vs-hardly-ever",
+      "patternTag": "Natural frequency",
+      "question": "もし現在、年に1、2回しか行わない場合、どの表現が最も適切ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "hardly ever",
+          "feedback": "hardly everは「めったにない」という意味で、年に1、2回という頻度にぴったり当てはまります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "every now and then",
+          "feedback": "every now and thenは「時々」という意味で、「めったにない」よりも少し高い頻度を暗示します。"
+        }
+      ],
+      "explain": "'sometimes'や'rarely'の繰り返しを避け、自然な頻度の表現を使うことで、スピーキングパート1のスコアをすぐに向上させることができます。",
+      "heroGlosses": [
+        "I still go back to my hometown every now and then to visit my parents.",
+        "To be honest, I hardly ever watch live television anymore."
+      ],
+      "heroArrows": [
+        [
+          "occasionally"
+        ],
+        [
+          "almost never"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "occasionally",
+            "okLabel": "時々",
+            "blockedLabel": "頻繁"
+          },
+          {
+            "sub": "very rarely",
+            "okLabel": "まれに",
+            "blockedLabel": "時々"
+          }
+        ]
+      },
+      "note": "'sometimes'の代わりに、ポジティブな時々の習慣にはevery now and thenを、ゼロに近い頻度にはhardly everを使いましょう。",
+      "dialogueGlosses": [
+        "Do you go to the cinema often?",
+        "No, hardly ever now, though I do stream movies at home every now and then."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "commute-vs-work-remotely",
+      "patternTag": "Work & study chunks",
+      "question": "オフィスへの実際の移動を表す言葉はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "commute",
+          "feedback": "commuteは、自宅と職場の間の移動を具体的に指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "work remotely",
+          "feedback": "working remotelyは自宅で仕事をするという意味であり、移動そのものを指すわけではありません。"
+        }
+      ],
+      "explain": "Commutingには職場までの物理的な移動が含まれますが、working remotelyは自宅やメインオフィス以外の場所で仕事を行うことを意味します。",
+      "heroGlosses": [
+        "My daily commute takes about forty-five minutes by train.",
+        "I prefer to work remotely because it saves me hours of travel time."
+      ],
+      "heroArrows": [
+        [
+          "travel to work"
+        ],
+        [
+          "work from home"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "勤務地の場所とスタイル",
+        "headers": [
+          "用語",
+          "主な状況",
+          "主なメリット"
+        ],
+        "rows": [
+          {
+            "senseA": "毎日物理的なオフィスへ通勤すること",
+            "senseB": "仕事と家庭の構造的な分離"
+          },
+          {
+            "senseA": "自宅やカフェで働くこと",
+            "senseB": "移動時間とコストを何時間も節約できる"
+          }
+        ]
+      },
+      "note": "交通手段や移動時間について話すときはcommuteを使い、柔軟な働き方について話すときはwork remotelyを使いましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "lively-vs-hectic",
+      "patternTag": "Atmosphere nuance",
+      "question": "この心地よくエネルギッシュな雰囲気を表す形容詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "lively",
+          "feedback": "livelyは、エネルギッシュで活気に満ちた、心地よい雰囲気を表します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "hectic",
+          "feedback": "hecticは、混沌として慌ただしく、ストレスの溜まる雰囲気を暗示します。"
+        }
+      ],
+      "explain": "Livelyはエネルギーやワクワク感といったポジティブなニュアンスを持ちますが、hecticはストレスの多い、混沌とした、あるいは忙しすぎる状況を示唆します。",
+      "heroGlosses": [
+        "The local cafes have a very lively atmosphere on the weekends.",
+        "My mornings are usually quite hectic as I try to get the kids ready for school."
+      ],
+      "heroArrows": [
+        [
+          "vibrant and fun"
+        ],
+        [
+          "rushed and chaotic"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "雰囲気のニュアンス",
+        "headers": [
+          "形容詞",
+          "感情的なトーン",
+          "典型的な場面"
+        ],
+        "rows": [
+          {
+            "senseA": "ポジティブ、活気がある、生命力に満ちている",
+            "senseB": "賑やかな週末のマーケットやカフェ"
+          },
+          {
+            "senseA": "ネガティブ、混沌としている、慌ただしい",
+            "senseB": "ラッシュ時の混雑した駅"
+          }
+        ]
+      },
+      "note": "お気に入りの地元のスポットを説明するときはlivelyを使って熱意を示し、ストレスの多い日課について話すときはhecticを使いましょう。",
+      "dialogueGlosses": [
+        "How do you find living in the city centre?",
+        "It is incredibly lively with all the restaurants, though the traffic can make it a bit hectic during rush hour."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "get-into-vs-stick-with",
+      "patternTag": "Hobby lifecycle",
+      "question": "活動を長期的に継続することを意味する句動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick with",
+          "feedback": "stick withは、習慣や活動をやり抜く、または継続するという意味です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "get into",
+          "feedback": "get intoは、何かに興味を持ち始めるという意味です。"
+        }
+      ],
+      "explain": "Get intoは興味が芽生える初期段階を表し、stick withはその習慣を時間をかけて維持する規律を表します。",
+      "heroGlosses": [
+        "I managed to get into photography during the lockdown.",
+        "It can be difficult to stick with an exercise routine when you are busy."
+      ],
+      "heroArrows": [
+        [
+          "become interested in"
+        ],
+        [
+          "continue doing"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Take up",
+            "sub": "新しい趣味を始める"
+          },
+          {
+            "label": "2. Get into",
+            "sub": "強い興味を持つ"
+          },
+          {
+            "label": "3. Stick with",
+            "sub": "その習慣を長期的に維持する"
+          },
+          {
+            "label": "4. Drift away",
+            "sub": "徐々に興味を失う"
+          }
+        ]
+      },
+      "note": "新しい興味のきっかけにはget intoを使い、日課に対する献身を示すにはstick withを使いましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "not-as-often-as-id-like-vs-never",
+      "patternTag": "Honest Part 1 nuance",
+      "question": "どちらの返答がより自然に聞こえ、答えを広げることができますか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Not as often as I'd like, because of my studies.",
+          "feedback": "これは答えを広げ、複雑な文法を示すための、自然で会話的な方法です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "No, never.",
+          "feedback": "これはあまりにも短く唐突であり、語彙力や流暢さのスコアが制限されてしまいます。"
+        }
+      ],
+      "explain": "きっぱりとした'never'や'no'の代わりに'not as often as I'd like'のような限定語句を使うことで、スピーチをスムーズに保ち、高度な文法構造を示すことができます。",
+      "heroGlosses": [
+        "I visit the local art gallery, though not as often as I'd like.",
+        "I never skip breakfast, as it is the most important meal of the day."
+      ],
+      "heroArrows": [
+        [
+          "less than desired"
+        ],
+        [
+          "absolutely not at any time"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "IELTSスピーキングパート1の戦略",
+        "rows": [
+          {
+            "why": "単純な否定の返答では、複雑な構造や自然な流れをアピールできません。"
+          },
+          {
+            "why": "慣用句のコントロールを示し、さらなる説明の余地を生み出します。"
+          }
+        ]
+      },
+      "note": "そっけない否定の返答は避けましょう。単なるneverよりも、not as often as I'd likeを使って、より丁寧で自然かつ流暢に聞こえるようにしましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Speaking Part 1の場面において",
+    "subject": "平日のルーティンと近所",
+    "paragraphGlosses": [
+      "平日の典型的な日には、物事を整理された状態に保つために、ルーティンを守るように心がけています。仕事前の軽いジョギングの時間を作るために、早起きする習慣が身についています。",
+      "私の近所は、賑やかなカフェがたくさんあって活気のある雰囲気です。絶対的な静けさが必要な時には時々自宅で仕事をするほうが好きですが、大半の時間そこで勉強しています。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "月曜日から金曜日までの普通の日",
+        "watchFor": "'weekend'のルーティンと混同しないように注意しましょう。"
+      },
+      "e2": {
+        "meaning": "確立された習慣を続け・守る",
+        "watchFor": "'with'や'on'ではなく、前置詞の'to'を使用します。"
+      },
+      "e3": {
+        "meaning": "定期的な習慣を身につける",
+        "watchFor": "動名詞の前には'to'ではなく'of'を必ず使用してください。"
+      },
+      "e4": {
+        "meaning": "活動や人のために時間を割く",
+        "watchFor": "名詞が続く場合に'make time to'と言うのは避けましょう。"
+      },
+      "e5": {
+        "meaning": "場所におけるエネルギッシュで活動的、かつ心地よい感覚",
+        "watchFor": "'lively'は副詞ではなく形容詞です。"
+      },
+      "e6": {
+        "meaning": "動き、人、活動に満ちている",
+        "watchFor": "'t'を発音しない点に注意して発音します（buss-ling）。"
+      },
+      "e7": {
+        "meaning": "大部分の機会において、たいてい",
+        "watchFor": "'most of times'と言わないようにしましょう。"
+      },
+      "e8": {
+        "meaning": "ときどき、時折",
+        "watchFor": "'from'という単語を省略しないでください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "時間があるときに行くという肯定的な文脈は、ほとんどないということではなく、時折の習慣であることを示唆しています。",
+      "混雑を避けることは、オフィスへの通勤ではなく、在宅勤務の利点です。",
+      "ストレスや混乱は、活気のある雰囲気ではなく、多忙で慌ただしい雰囲気に関連しています。",
+      "Get intoは、ルーティンを発展させ、開始する初期段階を指します。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話者はどのくらいの頻度で地元の劇場に行きますか？",
+        "options": [
+          "行きたいだけ頻繁に行く。",
+          "希望しているほど頻繁には行かない。"
+        ],
+        "transcriptGloss": "地元の劇場が大好きですが、チケットがかなり高いため、思っているほど頻繁には行きません。",
+        "why": "'not as often as I'd like'というフレーズは、話者がもっと頻繁に行きたいと思っていることを意味します。"
+      },
+      {
+        "id": "l2",
+        "question": "話者は忙しい一日の後にリラックスするために何をしますか？",
+        "options": [
+          "すぐに趣味に取り組み始める。",
+          "時間をかけて徐々にリラックスし、緊張をほぐす。"
+        ],
+        "transcriptGloss": "オフィスでの長い一日の後、他のことを始める前に、リラックスして落ち着くための時間が必要です。",
+        "why": "'wind down'とは、仕事や緊張の期間の後に、徐々にリラックスすることを意味します。"
+      }
+    ],
+    "confusableNote": "'Tend to'は一般的な習慣や傾向を説明するのに対し、'be used to'は動詞の-ing形を必要とし（例：'am used to reading'）、何かに慣れていることを意味します。"
+  },
+  "recap": [
+    "肯定的な時折の習慣には'every now and then'を使い、頻度がほぼゼロの場合には'hardly ever'を使いましょう。",
+    "'Commute'は職場への実際の移動を指し、一方で'working remotely'は自宅や別の場所で働くことを意味します。",
+    "'Lively'は肯定的でエネルギッシュな雰囲気を描写し、一方'hectic'はストレスフルで混沌とした雰囲気を描写します。",
+    "'Get into'は新しい興味を持ち始めることを説明し、一方'stick with'はそれを長期的に維持することを説明します。",
+    "きっぱりと'never'と言う代わりに、否定的な答えを自然に広げるために'not as often as I'd like'を使いましょう。"
+  ]
+}

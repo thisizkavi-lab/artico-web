@@ -1,0 +1,332 @@
+{
+  "cards": [
+    {
+      "id": "plateau-vs-fluctuate",
+      "patternTag": "Curve shapes",
+      "question": "이 평평한 기간을 가장 잘 설명하는 용어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "정체기를 겪었습니다 (plateaued)",
+          "feedback": "'plateau'는 성장기 이후에 안정적인 수준에 도달하는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "변동을 거듭했습니다 (fluctuated)",
+          "feedback": "'fluctuate'는 평평하게 유지되는 것이 아니라 거듭 상승하고 하락하는 것을 의미합니다."
+        }
+      ],
+      "explain": "'plateau'는 급격한 상승 이후의 안정적인 기간을 나타내는 반면, 'fluctuation'은 지속적이고 불규칙한 상하 운동을 포함합니다.",
+      "heroGlosses": [
+        "꺾은선그래프를 보면 3분기 매출이 5,000대에서 정체기(plateaued)를 보였음을 알 수 있습니다.",
+        "반면, 수출 수치는 연간 2,000대에서 4,000대 사이에서 변동을 거듭했습니다(fluctuated)."
+      ],
+      "heroArrows": [
+        [
+          "수평을 유지함"
+        ],
+        [
+          "격렬하게 변동함"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "매출 실적 대비 수출 (1분기-4분기)",
+        "takeaway": "매출은 안정적인 정체기(plateau)에 도달한 반면, 수출은 계속해서 변동했습니다.",
+        "bars": [
+          {
+            "note": "초기 상승"
+          },
+          {
+            "note": "정체기를 보임"
+          },
+          {
+            "note": "변동을 거듭함"
+          }
+        ]
+      },
+      "note": "상승 추세 이후의 평평한 기간에는 'plateau'를 사용하고, 지속적이고 불규칙한 변화에는 'fluctuate'를 남겨두세요.",
+      "dialogueGlosses": [
+        "마지막 몇 시간 동안 온도가 정체기(plateaued)를 유지했다고 말해야 할까요?",
+        "네, 끊임없이 변동하던(fluctuated) 아침과 달리 38도로 평평하게 유지되었기 때문입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "surge-vs-edge-up",
+      "patternTag": "Pace & scale",
+      "question": "이 느리고 미미한 성장을 정확하게 설명하는 동사구는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "서서히 올랐습니다 (edged up)",
+          "feedback": "'edge up'은 시간이 지남에 따라 소폭으로 점진적으로 증가하는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "급증했습니다 (surged)",
+          "feedback": "'surge'는 갑작스럽고 극적이며 엄청난 증가를 의미합니다."
+        }
+      ],
+      "explain": "'surge'는 수치의 갑작스럽고 거대한 급증을 뜻하는 반면, 'edge up'은 소폭의 점진적인 상승을 나타냅니다.",
+      "heroGlosses": [
+        "정책 변화 직후 수요가 갑자기 급증(surge)했습니다.",
+        "한편, 금리는 소수점 단위로 계속해서 서서히 올랐습니다(edge up)."
+      ],
+      "heroArrows": [
+        [
+          "급격한 상승"
+        ],
+        [
+          "천천히 올라감"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "수요 대비 금리",
+        "takeaway": "수요는 엄청난 급증(surge)을 겪은 반면, 금리는 서서히 오르는(edged up) 데 그쳤습니다.",
+        "bars": [
+          {
+            "note": "기준선"
+          },
+          {
+            "note": "급증"
+          },
+          {
+            "note": "서서히 오름"
+          }
+        ]
+      },
+      "note": "미미한 변화에 'surge'와 같은 극적인 단어는 피하세요. 학술적 중립성을 유지하려면 'edge up'을 사용하세요.",
+      "dialogueGlosses": [
+        "그래프를 보면 사용자가 50명에서 52명으로 늘어났는데, 이걸 'surge'라고 할 수 있나요?",
+        "아니요, 너무 작습니다. 분기 동안 아주 약간 서서히 올랐을(edged up) 뿐입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "outstrip-vs-overtake",
+      "patternTag": "Relative growth",
+      "question": "태양광 발전이 풍력 발전을 추월한 순간을 구체적으로 강조하는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "추월하다 (overtake)",
+          "feedback": "'overtake'는 특정 시점에 한 범주가 다른 범주를 앞지를 때 사용됩니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "능가하다 (outstrip)",
+          "feedback": "'outstrip'은 전반적으로 더 빠르게 성장하거나 훨씬 더 큰 상태를 유지하는 것을 의미합니다."
+        }
+      ],
+      "explain": "'overtake'는 경쟁자를 교차하거나 앞지르는 특정 순간을 가리키는 반면, 'outstrip'은 더 빠르게 성장하거나 규모 면에서 능가하는 것을 강조합니다.",
+      "heroGlosses": [
+        "2030년까지 깨끗한 물에 대한 수요가 공급을 능가할(outstrip) 것으로 예상됩니다.",
+        "내년에는 전기차 판매량이 디젤차 판매량을 추월할(overtake) 것으로 전망됩니다."
+      ],
+      "heroArrows": [
+        [
+          "크게 초과함"
+        ],
+        [
+          "순위를 앞지름"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "자원 공급 대비 수요 (2030년)",
+        "takeaway": "수요가 가용한 공급을 크게 능가할(outstrip) 것으로 전망됩니다.",
+        "bars": [
+          {
+            "note": "제한됨"
+          },
+          {
+            "note": "공급을 능가함"
+          }
+        ]
+      },
+      "note": "꺾은선그래프의 교차점에는 'overtake'를 사용하고, 전반적으로 더 빠른 성장률을 설명할 때는 'outstrip'을 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "peak-vs-recover",
+      "patternTag": "Turning points",
+      "question": "최저점 이후에 다시 위로 올라가는 회복세를 설명하는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "회복하다 (recover)",
+          "feedback": "'recover'는 하락 이후 이전의 높은 수준으로 돌아가는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "정점에 도달하다 (peak)",
+          "feedback": "'peak'는 전체 기간 중 절대적인 최고점에 도달하는 것을 의미합니다."
+        }
+      ],
+      "explain": "'peak'는 곡선에서 가장 높은 지점인 반면, 'recovery'는 저점이나 하락세에서 다시 반등하는 과정입니다.",
+      "heroGlosses": [
+        "이 회사의 주가는 2019년 말에 150달러로 정점(peaked)에 도달했습니다.",
+        "그 후의 폭락에서 시장이 회복(recover)하는 데 3년이 걸렸습니다."
+      ],
+      "heroArrows": [
+        [
+          "최고점에 도달함"
+        ],
+        [
+          "다시 반등함"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 정점 (Peak)",
+            "sub": "도달한 최고점"
+          },
+          {
+            "label": "2. 저점 (Trough)",
+            "sub": "하락세의 최저점"
+          },
+          {
+            "label": "3. 회복 (Recover)",
+            "sub": "이전 수준으로 복귀"
+          }
+        ]
+      },
+      "note": "'recover'를 새로운 정점에 도달하는 것과 혼동하지 마세요. 회복은 기준선으로 돌아가는 것만을 의미합니다.",
+      "dialogueGlosses": [
+        "경기 침체 이후 승객 수가 새로운 정점(peak)에 도달했나요?",
+        "아니요, 단지 경기 침체 전 수준으로 겨우 회복(recover)했을 뿐입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "observed-vs-projected",
+      "patternTag": "Past vs forecast",
+      "question": "2030년의 데이터는 어떻게 설명해야 하나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "예측된 데이터 (projected data)",
+          "feedback": "'projected data'는 미래의 추정치나 예측을 나타냅니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "관측된 데이터 (observed data)",
+          "feedback": "'observed data'는 실제로 기록된 역사적 측정값을 나타냅니다."
+        }
+      ],
+      "explain": "'observed data'는 사실에 기반한 역사적 기록을 나타내고, 'projected data'는 미래의 추정치, 모델 또는 예측을 나타냅니다.",
+      "heroGlosses": [
+        "관측된(observed) 수치는 2010년부터 2020년까지 꾸준한 성장을 보여줍니다.",
+        "그러나 예측된(projected) 값은 2040년까지 급격한 감소를 시사합니다."
+      ],
+      "heroArrows": [
+        [
+          "기록된 역사적 사실"
+        ],
+        [
+          "미래 예측"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "역사적 사실",
+            "okLabel": "검증됨",
+            "blockedLabel": "예측 없음"
+          },
+          {
+            "sub": "미래 추정치",
+            "okLabel": "추정치",
+            "blockedLabel": "사실 없음"
+          }
+        ]
+      },
+      "note": "예측된(projected) 추세를 설명할 때는 항상 조심스러운 표현(예: '예상된다')을 사용하고, 관측된(observed) 추세에는 과거 단순 시제를 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Task 1 보고서에서",
+    "subject": "통근 열차 대비 버스 이동 (2010년 - 2030년)",
+    "paragraphGlosses": [
+      "꺾은선그래프와 표는 20년 동안의 일일 통근 이동 변화를 보여줍니다. 추세에 대한 명확한 개요를 제공하자면, 철도 이용은 인기가 높아진 반면 버스 수송은 꾸준한 감소세를 보였습니다.",
+      "상세한 비교에 따르면, 2010년에는 버스 이동 건수가 철도 이동 건수를 훨씬 앞질렀습니다. 하지만 버스 수치는 하락하기 전에 계속해서 변동한 반면, 철도 수치는 크게 상승하기 전에 안정적인 상태를 유지했습니다.",
+      "2030년까지의 예측에 따르면, 철도 이용이 전체 일일 통근 이동의 대부분을 차지하여 버스 이용을 완전히 추월할 것으로 보음니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "시각적 데이터를 사용하여 보여주거나 명확하게 하다",
+        "watchFor": "시각 자료가 그래픽 요소가 없는 단순한 표인 경우 'illustrate'를 사용하지 마세요. 'show'나 'present'가 더 안전합니다."
+      },
+      "e2": {
+        "meaning": "주요 추세나 특징에 대한 전반적인 요약",
+        "watchFor": "개요(overview)에는 구체적인 숫자나 데이터 포인트가 포함되어서는 안 됩니다. 일반적인 수준을 유지하세요."
+      },
+      "e3": {
+        "meaning": "차이점이나 유사점을 조사하는 행위",
+        "watchFor": "'comparison from'이 아니라 'comparison between' 또는 'comparison of'를 사용하세요."
+      },
+      "e4": {
+        "meaning": "수나 양이 불규칙하게 오르내리다",
+        "watchFor": "단 한 번의 상승과 하락을 설명할 때는 'fluctuate'를 사용하지 마세요. 여러 번의 변화가 필요합니다."
+      },
+      "e5": {
+        "meaning": "일정 기간 동안 거의 변하지 않고 유지되다",
+        "watchFor": "데이터가 단지 매우 느리게 변하는 것이 아니라 실제로 평평한지 확인하세요."
+      },
+      "e6": {
+        "meaning": "연구에 기반한 미래 상황의 추정 또는 예측",
+        "watchFor": "예측(projection)을 논할 때는 항상 미래 시제나 조심스러운 동사를 사용하세요."
+      },
+      "e7": {
+        "meaning": "무엇의 특정 비율을 형성하거나 구성하다",
+        "watchFor": "원인을 논의하는 경우가 아니라면 Task 1에서 '설명하다'라는 의미로 'account for'를 사용하지 마세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "상승 후 안정적이고 평평한 수준에 도달했음을 나타내므로 'Plateaued'가 맞습니다.",
+      "2025년은 미래이므로 관측된 역사적 사실이 아니라 예측에 해당하기 때문에 'Projected'가 맞습니다.",
+      "증가가 작고 점진적인 것이 아니라 거대하고 갑작스럽기 때문에 'Surge'가 맞습니다.",
+      "순위나 위치에서 경쟁자를 앞지르는 것을 가리키므로 'Overtake'가 맞습니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "하반기 등록 인원은 어떻게 되었나요?",
+        "options": [
+          "완전히 평평하게 유지되었습니다.",
+          "거듭 상승하고 하락했습니다."
+        ],
+        "transcriptGloss": "수치가 안정되기를 바랐지만, 학기가 끝나기 전에 실제로 꽤 많이 변동했습니다(fluctuated).",
+        "why": "'Fluctuated'는 수치가 평평하게 유지되는 것이 아니라 거듭 상승하고 하락했음을 의미합니다."
+      },
+      {
+        "id": "l2",
+        "question": "화자는 에너지 소비에 대한 미래 추정치를 어떻게 설명하나요?",
+        "options": [
+          "관측된 역사적 추세로 설명합니다.",
+          "예측된 미래 추정치로 설명합니다."
+        ],
+        "transcriptGloss": "2040년의 예측된(projected) 수치는 태양광 발전에 크게 의존하고 있음을 보여줍니다.",
+        "why": "'Projected'는 과거의 관측된 데이터가 아니라 미래의 추정치를 나타냅니다."
+      }
+    ],
+    "confusableNote": "'Overtake'는 다른 범주를 앞지르는 정확한 순간을 가리키는 반면, 'outstrip'은 전반적으로 더 빠르게 성장하거나 능가하는 것을 가리킵니다."
+  },
+  "recap": [
+    "상승 후의 평평한 기간에는 'plateau'를 사용하고, 지속적이고 불규칙한 오르내림에는 'fluctuate'를 사용하세요.",
+    "갑작스럽고 극적인 증가에는 'surge'를 사용하고, 소폭의 점진적인 증가에는 'edge up'을 사용하세요.",
+    "'Overtake'는 특정 시점에 다른 범주를 앞지르는 것을 의미하고, 'outstrip'은 속도나 규모 면에서 능가하는 것을 의미합니다.",
+    "'Peak'는 도달한 최고점인 반면, 'recover'는 하락 후 이전 수준으로 복귀하는 것을 의미합니다.",
+    "'Observed'는 사실에 기반한 과거 데이터를 가리키고, 'projected'는 미래의 추정치 및 예측을 가리킵니다."
+  ]
+}

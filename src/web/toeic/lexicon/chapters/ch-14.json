@@ -1,0 +1,1002 @@
+{
+  "id": "14",
+  "domainId": "04",
+  "title": "Trains, Transit & Car Rentals",
+  "subtitle": "Commuter passes, service suspensions, detours, tolls, and rental rules.",
+  "cards": [
+    {
+      "id": "suspended-disruption",
+      "number": 1,
+      "patternTag": "Service status",
+      "termA": {
+        "text": "suspended service",
+        "pos": "n phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "service disruption",
+        "pos": "n phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "Due to track maintenance, the express train is a suspended service today.",
+        "question": "Will the express train run at all today?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is temporarily stopped",
+            "isCorrect": true,
+            "feedback": "Correct. A suspended service is completely halted or paused for the time being."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, but with minor delays",
+            "isCorrect": false,
+            "feedback": "Incorrect. A disruption means delays or minor changes, but suspended means it is not running."
+          }
+        ]
+      },
+      "explain": "A suspended service is completely stopped or paused. A service disruption means there are delays or minor changes, but some transport is still running.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The rail line announced a "
+            },
+            {
+              "text": "suspended service",
+              "tone": "a",
+              "arrow": "completely stopped",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " on the northern route."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Expect a minor "
+            },
+            {
+              "text": "service disruption",
+              "tone": "b",
+              "arrow": "delays but still running",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " during the morning rush hour."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Normal Service",
+            "sub": "Trains on schedule",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Disruption",
+            "sub": "Delays & minor rerouting",
+            "tone": "b"
+          },
+          {
+            "label": "3. Suspended Service",
+            "sub": "All trains stopped",
+            "tone": "a"
+          },
+          {
+            "label": "4. Replacement Bus",
+            "sub": "Alternative road transit",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If the TOEIC announcement mentions a "
+          },
+          {
+            "text": "suspended service",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", look for alternative transit options like a "
+          },
+          {
+            "text": "replacement bus",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Is the train line facing a minor "
+            },
+            {
+              "text": "service disruption",
+              "tone": "b"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, it is a fully "
+            },
+            {
+              "text": "suspended service",
+              "tone": "a"
+            },
+            {
+              "text": " until tomorrow morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detour-reroute",
+      "number": 2,
+      "patternTag": "Path change",
+      "termA": {
+        "text": "detour",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "reroute",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The city will reroute outbound buses during the parade.",
+        "question": "Are the outbound buses canceled?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they will take a different path",
+            "isCorrect": true,
+            "feedback": "Correct. Rerouting means changing the path or direction, not canceling the service."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, all outbound transit is off",
+            "isCorrect": false,
+            "feedback": "Incorrect. Reroute means to direct along a different path."
+          }
+        ]
+      },
+      "explain": "Reroute is the action of directing transit along a different path. A detour is the alternative route itself around an obstruction.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We had to take a "
+            },
+            {
+              "text": "detour",
+              "tone": "a",
+              "arrow": "alternative road path",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " because of the highway construction."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The transit authority will "
+            },
+            {
+              "text": "reroute",
+              "tone": "b",
+              "arrow": "change the service path",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " all local trains to Track 3."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Standard Route",
+            "sub": "Direct path through main junction",
+            "tone": "mid",
+            "marker": "Closed",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Normal",
+            "blockedLabel": "Blocked"
+          },
+          {
+            "label": "Detour / Reroute",
+            "sub": "Alternative path around obstruction",
+            "tone": "a",
+            "marker": "Open",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Detour",
+            "blockedLabel": "Active"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A "
+          },
+          {
+            "text": "detour",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " often adds travel time, so passengers should consult the revised "
+          },
+          {
+            "text": "timetable",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to avoid being late."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Transit Operations Desk",
+        "subject": "Weekend Track Maintenance",
+        "parts": [
+          {
+            "text": "We will "
+          },
+          {
+            "text": "reroute",
+            "tone": "b"
+          },
+          {
+            "text": " inbound trains this Saturday. Please follow the posted signs to take the necessary "
+          },
+          {
+            "text": "detour",
+            "tone": "a"
+          },
+          {
+            "text": " around the central junction."
+          }
+        ]
+      }
+    },
+    {
+      "id": "toll-fare",
+      "number": 3,
+      "patternTag": "Transit fees",
+      "termA": {
+        "text": "toll",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "fare adjustment",
+        "pos": "n phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "Drivers must pay a five-dollar toll at the bridge entrance.",
+        "question": "What is this payment for?",
+        "choices": [
+          {
+            "id": "road-use",
+            "label": "A fee for using the bridge",
+            "isCorrect": true,
+            "feedback": "Correct. A toll is a fee charged for using a specific road, bridge, or tunnel."
+          },
+          {
+            "id": "ticket-diff",
+            "label": "An extra charge for riding a train further",
+            "isCorrect": false,
+            "feedback": "Incorrect. That would be a fare adjustment, which resolves train or bus ticket differences."
+          }
+        ]
+      },
+      "explain": "A toll is a fee for using a road, bridge, or tunnel. A fare adjustment is the payment difference required when a passenger changes their transit route or travels beyond their ticket limit.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The rental agreement does not cover the highway "
+            },
+            {
+              "text": "toll",
+              "tone": "a",
+              "arrow": "road usage fee",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please visit the ticket office to pay your "
+            },
+            {
+              "text": "fare adjustment",
+              "tone": "b",
+              "arrow": "ticket price difference",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Transit Fee Comparison",
+        "headers": [
+          "Fee Type",
+          "Applies To",
+          "Payment Location"
+        ],
+        "rows": [
+          {
+            "word": "toll",
+            "senseA": "Roads, bridges, tunnels",
+            "senseB": "Electronic gantry or toll booth"
+          },
+          {
+            "word": "fare adjustment",
+            "senseA": "Trains, subways, buses",
+            "senseB": "Station ticket machine or office"
+          },
+          {
+            "word": "refundable deposit",
+            "senseA": "Rental cars, equipment",
+            "senseB": "Rental agency desk"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, a "
+          },
+          {
+            "text": "toll",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is paid by drivers, while a "
+          },
+          {
+            "text": "fare adjustment",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is paid by train or subway commuters at a station machine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "agreement-period",
+      "number": 4,
+      "patternTag": "Rental rules",
+      "termA": {
+        "text": "rental agreement",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "rental period",
+        "pos": "n phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Please sign the rental agreement before collecting the keys.",
+        "question": "What is the customer signing?",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "The official contract",
+            "isCorrect": true,
+            "feedback": "Correct. The rental agreement is the written contract setting the terms and conditions."
+          },
+          {
+            "id": "duration",
+            "label": "A document showing only the dates",
+            "isCorrect": false,
+            "feedback": "Incorrect. The dates make up the rental period, but the agreement is the entire contract."
+          }
+        ]
+      },
+      "explain": "The rental agreement is the legal contract containing all terms, insurance coverage, and rules. The rental period is the specific duration of time the customer hires the vehicle.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Review the "
+            },
+            {
+              "text": "rental agreement",
+              "tone": "a",
+              "arrow": "written contract",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for any additional driver fees."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "You can extend your "
+            },
+            {
+              "text": "rental period",
+              "tone": "b",
+              "arrow": "duration of hire",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by calling the agency."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Select Car",
+            "sub": "Choose compact car",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Sign Agreement",
+            "sub": "Accept terms & insurance",
+            "tone": "a"
+          },
+          {
+            "label": "3. Rental Period",
+            "sub": "Active hire duration",
+            "tone": "b"
+          },
+          {
+            "label": "4. Return Car",
+            "sub": "Drop-off at designated area",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always check if the "
+          },
+          {
+            "text": "rental agreement",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " requires a "
+          },
+          {
+            "text": "refundable deposit",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when picking up the vehicle."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Can we register an additional driver under this "
+            },
+            {
+              "text": "rental agreement",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, but only if they are registered for the entire "
+            },
+            {
+              "text": "rental period",
+              "tone": "b"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmission-types",
+      "number": 5,
+      "patternTag": "Vehicle options",
+      "termA": {
+        "text": "automatic transmission",
+        "pos": "n phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "manual transmission",
+        "pos": "n phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "I prefer a rental car with manual transmission because I like shifting gears.",
+        "question": "Does the speaker want a car that shifts gears automatically?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they want to shift gears themselves",
+            "isCorrect": true,
+            "feedback": "Correct. Manual transmission requires the driver to change gears using a clutch and gear stick."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they want the car to do it",
+            "isCorrect": false,
+            "feedback": "Incorrect. Automatic transmission shifts gears automatically; manual requires the driver to do it."
+          }
+        ]
+      },
+      "explain": "Automatic transmission vehicles change gears automatically as you drive. Manual transmission vehicles require the driver to shift gears manually using a gear stick and clutch pedal.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Most rental fleets in North America feature "
+            },
+            {
+              "text": "automatic transmission",
+              "tone": "a",
+              "arrow": "shifts gears automatically",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " as standard."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Renting a car with "
+            },
+            {
+              "text": "manual transmission",
+              "tone": "b",
+              "arrow": "requires manual gear shifting",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is often more economical in Europe."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Automatic Transmission",
+            "sub": "No clutch pedal, car shifts gears",
+            "tone": "a",
+            "marker": "Easy",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "Standard",
+            "blockedLabel": "None"
+          },
+          {
+            "label": "Manual Transmission",
+            "sub": "Clutch pedal, driver shifts gears",
+            "tone": "b",
+            "marker": "Shifting",
+            "splitPct": 70,
+            "okSide": "left",
+            "okLabel": "Manual",
+            "blockedLabel": "Clutch"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When booking a "
+          },
+          {
+            "text": "rental car",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " abroad, always verify the transmission type, as many countries default to "
+          },
+          {
+            "text": "manual transmission",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Regional Transit Authority & Fleet Services",
+    "date": "October 14",
+    "subject": "Service Suspensions & Shuttle Bus Detours",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that due to scheduled track maintenance, there will be a "
+        },
+        {
+          "text": "suspended service",
+          "entryId": "suspendedService"
+        },
+        {
+          "text": " on the northbound rail line this weekend. To assist commuters, a "
+        },
+        {
+          "text": "replacement bus",
+          "entryId": "replacementBus"
+        },
+        {
+          "text": " will operate between Central Station and the airport terminal. Passengers should consult the revised "
+        },
+        {
+          "text": "timetable",
+          "entryId": "timetable"
+        },
+        {
+          "text": " as the road "
+        },
+        {
+          "text": "detour",
+          "entryId": "detour"
+        },
+        {
+          "text": " may add fifteen minutes to your travel time."
+        }
+      ],
+      [
+        {
+          "text": "For those renting vehicles at the airport, the "
+        },
+        {
+          "text": "car rental agency",
+          "entryId": "carRentalAgency"
+        },
+        {
+          "text": " advises reviewing your "
+        },
+        {
+          "text": "rental agreement",
+          "entryId": "rentalAgreement"
+        },
+        {
+          "text": " before departure. Ensure you have a "
+        },
+        {
+          "text": "valid ticket",
+          "entryId": "validTicket"
+        },
+        {
+          "text": " or pass if you plan to use the express shuttle lanes. Please keep this notice "
+        },
+        {
+          "text": "for your records",
+          "entryId": "forYourRecords"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "suspendedService": {
+        "id": "suspendedService",
+        "term": "suspended service",
+        "pos": "n phrase",
+        "meaning": "service that has temporarily stopped",
+        "commonUse": "rail line suspended service",
+        "watchFor": "It means a complete temporary halt, not just a delay.",
+        "spokenText": "The northbound rail line has a suspended service this weekend."
+      },
+      "replacementBus": {
+        "id": "replacementBus",
+        "term": "replacement bus",
+        "pos": "n phrase",
+        "meaning": "bus provided instead of disrupted transport",
+        "commonUse": "board the replacement bus",
+        "watchFor": "Only runs along the affected rail section, not the entire city.",
+        "spokenText": "A replacement bus will operate between the stations."
+      },
+      "timetable": {
+        "id": "timetable",
+        "term": "timetable",
+        "pos": "n",
+        "meaning": "table showing scheduled services and times",
+        "commonUse": "check the revised timetable",
+        "watchFor": "Shows planned times, which may change during disruptions.",
+        "spokenText": "Please check the revised timetable before traveling."
+      },
+      "detour": {
+        "id": "detour",
+        "term": "detour",
+        "pos": "n",
+        "meaning": "alternative route around an obstruction",
+        "commonUse": "take a detour",
+        "watchFor": "A detour usually increases overall travel duration.",
+        "spokenText": "The road detour may add fifteen minutes to your trip."
+      },
+      "carRentalAgency": {
+        "id": "carRentalAgency",
+        "term": "car rental agency",
+        "pos": "n phrase",
+        "meaning": "company renting vehicles",
+        "commonUse": "visit the car rental agency",
+        "watchFor": "The agency rents out cars; it is not a repair shop.",
+        "spokenText": "The car rental agency is located next to baggage claim."
+      },
+      "rentalAgreement": {
+        "id": "rentalAgreement",
+        "term": "rental agreement",
+        "pos": "n phrase",
+        "meaning": "contract setting rental terms",
+        "commonUse": "sign the rental agreement",
+        "watchFor": "Contains terms like insurance coverage and fuel policies.",
+        "spokenText": "Review your rental agreement before leaving the lot."
+      },
+      "validTicket": {
+        "id": "validTicket",
+        "term": "valid ticket",
+        "pos": "n phrase",
+        "meaning": "ticket meeting applicable travel conditions",
+        "commonUse": "must present a valid ticket",
+        "watchFor": "Must be active and correct for the specific zone or route.",
+        "spokenText": "Passengers must hold a valid ticket before boarding."
+      },
+      "forYourRecords": {
+        "id": "forYourRecords",
+        "term": "for your records",
+        "pos": "phrase",
+        "meaning": "to keep as your own copy or proof",
+        "commonUse": "keep this document for your records",
+        "watchFor": "No reply or signature is required for this copy.",
+        "spokenText": "Please retain this transit notice for your records."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-14-1",
+        "before": "Because of the severe blizzard, the train line announced a ",
+        "options": [
+          "suspended service",
+          "service disruption"
+        ],
+        "correct": "suspended service",
+        "after": " until the tracks are cleared.",
+        "why": "A complete halt until tracks are cleared indicates a suspended service, not just a minor disruption."
+      },
+      {
+        "id": "sl-14-2",
+        "before": "The city decided to ",
+        "options": [
+          "reroute",
+          "detour"
+        ],
+        "correct": "reroute",
+        "after": " the shuttle buses during the street festival.",
+        "why": "Reroute is the verb meaning to direct transit along a different path."
+      },
+      {
+        "id": "sl-14-3",
+        "before": "Commuters must pay a ",
+        "options": [
+          "fare adjustment",
+          "toll"
+        ],
+        "correct": "fare adjustment",
+        "after": " at the exit gate if they travel past their ticket zone.",
+        "why": "A fare adjustment resolves ticket price differences at station gates, while a toll is for road use."
+      },
+      {
+        "id": "sl-14-4",
+        "before": "The customer extended their ",
+        "options": [
+          "rental period",
+          "rental agreement"
+        ],
+        "correct": "rental period",
+        "after": " by two extra days.",
+        "why": "An extension of days refers to the rental period (duration), not the written agreement itself."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-14-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is required of the driver?",
+        "options": [
+          "They must pay a toll at the bridge.",
+          "They must pay a fare adjustment at the station."
+        ],
+        "correct": "They must pay a toll at the bridge.",
+        "transcript": [
+          {
+            "text": "Please note that drivers crossing the harbor bridge must pay a five-dollar "
+          },
+          {
+            "text": "toll",
+            "tone": "a"
+          },
+          {
+            "text": " electronic fee."
+          }
+        ],
+        "why": "The word toll indicates a road usage fee for crossing the bridge, not a train fare adjustment."
+      },
+      {
+        "id": "lt-14-2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What type of vehicle did the client reserve?",
+        "options": [
+          "A car with manual transmission.",
+          "A car with automatic transmission."
+        ],
+        "correct": "A car with manual transmission.",
+        "transcript": [
+          {
+            "text": "The client specifically requested a compact car with "
+          },
+          {
+            "text": "manual transmission",
+            "tone": "b"
+          },
+          {
+            "text": " for their trip."
+          }
+        ],
+        "why": "The transcript specifies manual transmission, meaning the driver wants to shift gears manually."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-14",
+      "promptBefore": "Passengers must present a ",
+      "options": [
+        "valid ticket",
+        "valued ticket"
+      ],
+      "correct": "valid ticket",
+      "promptAfter": " to the conductor upon boarding.",
+      "contrastNote": "Valid means legally acceptable and active for travel. Valued means highly appreciated or esteemed, which does not fit transit rules."
+    }
+  },
+  "recap": [
+    {
+      "lead": "suspended service vs service disruption",
+      "summary": "Suspended service means transport is completely stopped; disruption means delays but services still run."
+    },
+    {
+      "lead": "detour vs reroute",
+      "summary": "Reroute is the verb action of changing a path; detour is the alternative route around an obstruction."
+    },
+    {
+      "lead": "toll vs fare adjustment",
+      "summary": "A toll is a fee for using roads or bridges; a fare adjustment is a ticket price difference paid at transit stations."
+    },
+    {
+      "lead": "rental agreement vs rental period",
+      "summary": "The rental agreement is the written contract; the rental period is the specific duration of the hire."
+    },
+    {
+      "lead": "automatic vs manual transmission",
+      "summary": "Automatic transmission shifts gears on its own; manual transmission requires the driver to shift gears."
+    }
+  ]
+}

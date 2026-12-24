@@ -1,0 +1,338 @@
+{
+  "cards": [
+    {
+      "id": "vocational-academic",
+      "patternTag": "Education paths",
+      "question": "実用的な大工仕事のコースを表す用語はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "vocational (職業訓練の)",
+          "feedback": "Vocational (職業訓練) コースは、特定の職業のための直接的で実践的な技術に焦点を当てています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "academic (学術的な)",
+          "feedback": "Academic (学術) コースは、理論的な学習や一般的な研究に焦点を当てています。"
+        }
+      ],
+      "explain": "Vocational (職業訓練) は特定の職業や実践的なキャリアに向けて学生を準備させるのに対し、academic (学術) 教育は理論的な知識や研究ベースの学問分野に焦点を当てています。",
+      "heroGlosses": [
+        "その大学は、資格を持つ電気技師の不足に対応するため、vocational (職業訓練) プログラムを拡大しました。",
+        "彼女は academic (学術的な) 進路を選択し、文学と歴史研究に焦点を当てました。"
+      ],
+      "heroArrows": [
+        [
+          "実践的な職業"
+        ],
+        [
+          "理論的な学習"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "教育の進路の比較",
+        "headers": [
+          "側面",
+          "Vocational (職業訓練)",
+          "Academic (学術)"
+        ],
+        "rows": [
+          {
+            "senseA": "実践的な職業技術",
+            "senseB": "理論的な知識"
+          },
+          {
+            "senseA": "ワークショップと見習い制度",
+            "senseB": "講義室と図書館"
+          }
+        ]
+      },
+      "note": "IELTSのライティングでは、就業への準備について議論する際、vocational (職業訓練) と academic (学術的な学習) を対比させると効果的です。",
+      "dialogueGlosses": [
+        "高校卒業生に対して、大学ではなく vocational (職業訓練) に進むようもっと促すべきだと思いますか？",
+        "もちろんです。実践的な技術は非常に高く評価されています。もっとも、研究職においては academic (学術的な) 進路も依然として不可欠ですが。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "preventive-curative",
+      "patternTag": "Healthcare spectrum",
+      "question": "このクリニックはどのような医療アプローチに焦点を当てていますか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "preventive (予防的な)",
+          "feedback": "Preventive (予防的) な対策は、病気が発生する前に防ぐことを目的としています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "curative (治療的な)",
+          "feedback": "Curative (治療的) な対策は、すでに発症した病気を治療することを目的としています。"
+        }
+      ],
+      "explain": "Preventive (予防) 医療はライフスタイルや検診を通じて病気を防ぐことに焦点を当てるのに対し、curative (治療) 医療は既存の病気を治療し治癒させることに焦点を当てています。",
+      "heroGlosses": [
+        "preventive (予防) 医学への投資は、公立病院の長期的な負担を軽減します。",
+        "curative (治療的) な治療は極めて重要ですが、早期介入よりも費用がかかることがよくあります。"
+      ],
+      "heroArrows": [
+        [
+          "病気の予防"
+        ],
+        [
+          "病気の治療"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Preventive Care (予防ケア)",
+            "sub": "検診と健康的な習慣"
+          },
+          {
+            "label": "2. Early Diagnosis (早期診断)",
+            "sub": "問題を早期に発見すること"
+          },
+          {
+            "label": "3. Curative Treatment (治療的治療)",
+            "sub": "手術と投薬"
+          }
+        ]
+      },
+      "note": "健康教育を主張する場合は preventive (予防的な) を使い、病院のインフラについて議論する場合は curative (治療的な) を使用してください。",
+      "dialogueGlosses": [
+        "政府は公共のジム施設のような preventive (予防的) な対策により多くの予算を配分すべきでしょうか？",
+        "はい、後になって curative (治療的) な病院での治療だけに頼るよりも、はるかに費用対効果が高いです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "sedentary-active",
+      "patternTag": "Public health",
+      "question": "このデスクワーク中心のライフスタイルを最もよく表す形容詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "sedentary (座りがちな)",
+          "feedback": "Sedentary は、身体活動がほとんど、またはまったくないライフスタイルを表します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "active (活動的な)",
+          "feedback": "Active は、定期的な身体の動きを特徴とするライフスタイルを表します。"
+        }
+      ],
+      "explain": "sedentary (座りがちな) ライフスタイルは長時間の着席と最小限の運動を伴い、これは定期的な運動を取り入れる active (活動的な) ライフスタイルとは対照的です。",
+      "heroGlosses": [
+        "現代のオフィスワークは、慢性的な健康問題を引き起こす可能性のある sedentary (座りがちな) 日常を助長しています。",
+        "自転車専用道路を通じて active (活動的な) ライフスタイルを促進することは、都市の健康を改善することができます。"
+      ],
+      "heroArrows": [
+        [
+          "座りっぱなしで不活発"
+        ],
+        [
+          "身体を動かす"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "活動レベルと健康への影響",
+        "headers": [
+          "ライフスタイル",
+          "日常の活動",
+          "健康リスク"
+        ],
+        "rows": [
+          {
+            "senseA": "長時間の着席、デスクワーク",
+            "senseB": "慢性疾患の高いリスク"
+          },
+          {
+            "senseA": "定期的な運動、身体の動き",
+            "senseB": "心血管健康の改善"
+          }
+        ]
+      },
+      "note": "公衆衛生に関するエッセイでは、sedentary を lifestyle や routine などの言葉と組み合わせ、active な習慣と対比させてください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "健康報告書: sedentary (座りがちな) ライフスタイルから active (活動的な) ライフスタイルへ移行することで、心血管疾患のリスクが30パーセント減少します。"
+    },
+    {
+      "id": "productivity-workload",
+      "patternTag": "Work analysis",
+      "question": "このシナリオで増加した指標は何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "productivity (生産性)",
+          "feedback": "Productivity は、単位時間あたりのアウトプットの効率を測定します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "workload (仕事量)",
+          "feedback": "Workload は割り当てられたタスクの総量であり、今回は変化していません。"
+        }
+      ],
+      "explain": "Productivity (生産性) は一定の時間内に生み出されるアウトプットの効率を指すのに対し、workload (仕事量) は割り当てられた実際の仕事やタスクの量を指します。",
+      "heroGlosses": [
+        "自動化ツールの導入により、労働時間を増やすことなく従業員の productivity (生産性) が向上しました。",
+        "スタッフは、過度な workload (仕事量) が燃え尽き症候群や高い離職率の原因になっていると不満を漏らしました。"
+      ],
+      "heroArrows": [
+        [
+          "生産効率"
+        ],
+        [
+          "割り当てられたタスクの量"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "職場のパフォーマンス指標",
+        "rows": [
+          {
+            "why": "完了したタスクの総数が増加したことは、割り当てられた仕事量が増えたのではなく、より高い productivity (生産性) を示しています。"
+          },
+          {
+            "why": "割り当てられたタスクの増加は、直接的に workload (仕事量) の増加を表します。"
+          }
+        ]
+      },
+      "note": "productivity (効率) と workload (タスクの量) を混同しないようにしてください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "社内メモ: 高い productivity (生産性) レベルを維持するために、すべての部門において日々の workload (仕事量) が管理可能な範囲にとどまるようにしなければなりません。"
+    },
+    {
+      "id": "automation-reskilling",
+      "patternTag": "Labour transition",
+      "question": "労働者が仕事を維持するために経たプロセスは何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "reskilling (リスキリング)",
+          "feedback": "Reskilling は、別の仕事をするために新しいスキルを学ぶプロセスです。"
+        },
+        {
+          "id": "opt-b",
+          "label": "automation (自動化)",
+          "feedback": "Automation は、彼らの元の手作業に取って代わった技術のことです。"
+        }
+      ],
+      "explain": "Automation (自動化) とは、人間の介入なしにタスクを実行するための技術の使用であり、これによって労働者に新しいスキルを訓練する reskilling (リスキリング) が必要になることがよくあります。",
+      "heroGlosses": [
+        "automation (自動化) の急速な台頭により、多くの伝統的な事務職が失われました。",
+        "政府は、仕事を失った労働者が技術職へ移行できるよう、reskilling (リスキリング) の取り組みに資金を提供しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "機械主導のタスク"
+        ],
+        [
+          "新しいスキルの習得"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Automation (自動化)",
+            "sub": "ロボットが手作業に取って代わる"
+          },
+          {
+            "label": "2. Skill Gap (スキルの乖離)",
+            "sub": "労働者に新しい能力が必要になる"
+          },
+          {
+            "label": "3. Reskilling (リスキリング)",
+            "sub": "デジタルツールのトレーニング"
+          }
+        ]
+      },
+      "note": "仕事の未来に関するエッセイでは、課題として automation (自動化) を提示し、解決策として reskilling (リスキリング) を提示してください。",
+      "dialogueGlosses": [
+        "automation (自動化) によって私たちの現在の職務が廃れてしまうのではないかと心配ですか？",
+        "それはリスクですが、データ分析における積極的な reskilling (リスキリング) を行うことで、雇用され続けることができるでしょう。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "エッセイの抜粋より",
+    "subject": "国家予算のバランス: 教育と保健",
+    "paragraphGlosses": [
+      "現代の政府は、異なるセクター間で資金を配分する際にジレンマに直面しています。一部では、高等教育への投資が学術的な業績 (academic achievement) や国家のイノベーションを促進する鍵であると主張する一方で、別の人々は差し迫った技術職の不足を補うために強力な職業訓練 (vocational training) を支持しています。しかし、高額な授業料 (tuition fees) が学生にいずれの道へ進むことも思いとどまらせることが多く、的を絞った財政支援の必要性が浮き彫りになっています。",
+      "同様に、ヘルスケア分野においても、事後的な治療から予防ケア (preventive care) への移行が、長期的な公衆衛生 (public health) の持続可能性にとって極めて重要です。健康教育プログラムにおいて学習者の粘り強さ (persistence) を育むことは、個人がより良いライフスタイルの選択を行えるようにし、最終的には病院への負担を軽減することにつながります。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "中等教育以降の学習、特に大学",
+        "watchFor": "higher education (高等教育) が理論的な科学のみを指すと仮定しないでください。専門職学位も含まれます。"
+      },
+      "e2": {
+        "meaning": "教育的な達成または成功。通常は成績や学位によって測定されます。",
+        "watchFor": "この用語をテストの点数だけに限定しないでください。教育における総合的な節目を指すこともあります。"
+      },
+      "e3": {
+        "meaning": "特定の職業や技術のためのスキルの訓練",
+        "watchFor": "vocational training (職業訓練) を学術的な学習より劣っていると見なさないでください。労働市場において非常に高く評価されています。"
+      },
+      "e4": {
+        "meaning": "指導や教育コースに対して請求される費用",
+        "watchFor": "tuition fees (授業料) には、住居費や教科書代などの生活費は含まれません。"
+      },
+      "e5": {
+        "meaning": "病気のリスクを軽減すること、または問題を早期に発見することを目的としたサービス",
+        "watchFor": "preventive care (予防ケア) には、進行した病気に対する積極的な医療治療は含まれません。"
+      },
+      "e6": {
+        "meaning": "集団の健康を保護し改善すること",
+        "watchFor": "public health (公衆衛生) は地域社会に焦点を当てるのに対し、臨床医学は個々の患者に焦点を当てます。"
+      },
+      "e7": {
+        "meaning": "困難にもかかわらず、努力と参加を継続すること",
+        "watchFor": "persistence (粘り強さ) とは、すぐに高い成績を収めることだけでなく、挑戦し続けることを意味します。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "配管や電気工事は実践的な職業であり、vocational training (職業訓練) に分類されます。",
+      "検診は、既存の進行した病気を治療するのではなく、病気を予防するか早期に発見することを目的としています。",
+      "長時間の着席は、sedentary (座りがちな) ライフスタイルの決定的な特徴です。",
+      "アシスタントを雇うことはタスクの量を分散させるのに役立ち、これによって workload (仕事量) が軽減されます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話し手によると、なぜリスキリングプログラムが必要なのですか？",
+        "options": [
+          "自動化されたシステムに適応するため",
+          "労働時間を増やすため"
+        ],
+        "transcriptGloss": "自動化が製造業の性質を変化させているため、私たちは reskilling (リスキリング) プログラムに投資する必要があります。",
+        "why": "話し手は、reskilling (リスキリング) を製造業における自動化がもたらす変化に直接結びつけています。"
+      },
+      {
+        "id": "l2",
+        "question": "このクリニックの主な焦点は何ですか？",
+        "options": [
+          "進行した病気の治療",
+          "病気始まる前の予防"
+        ],
+        "transcriptGloss": "私たちの主な目標は preventive care (予防ケア) ですが、緊急事態に備えて curative (治療) 施設も維持しなければなりません。",
+        "why": "話し手は、自分たちの主な目標が preventive care (予防ケア) であると明示的に述べています。"
+      }
+    ],
+    "confusableNote": "automation (自動化) は技術がタスクを実行することを指すのに対し、reskilling (リスキリング) は適応するために新しいスキルを学ぶ人間のプロセスを指します。"
+  },
+  "recap": [
+    "Vocational (職業) 教育は実践的な職業技術に焦点を当てるのに対し、academic (学術) 教育は理論的な学習に焦点を当てています。",
+    "Preventive (予防) ケアは病気を防ぐことを目的とするのに対し、curative (治療) ケアは既存の病気を治療します。",
+    "sedentary (座りがちな) ライフスタイルは最小限の身体の動きしか伴わないのに対し、active (活動的な) ライフスタイルは定期的な運動を取り入れます。",
+    "Productivity (生産性) はアウトプットの効率を測定するのに対し、workload (仕事量) は割り当てられたタスクの総量です。",
+    "Automation (自動化) は労働の技術的な代替であり、これが人間の reskilling (リスキリング) の必要性を促します。"
+  ]
+}

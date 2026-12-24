@@ -1,0 +1,328 @@
+{
+  "cards": [
+    {
+      "id": "few-vs-a-few",
+      "patternTag": "Polarity flip",
+      "question": "주민 대다수가 시범 운영 시간에 반대했나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "아니요, 반대한 사람이 거의 없었습니다.",
+          "feedback": "Few는 거의 없다는 부정적인 의미를 내포합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "네, 소수의 집단이 반대했습니다.",
+          "feedback": "소수의 집단이 반대한 것은 few가 아니라 a few로 표현됩니다."
+        }
+      ],
+      "explain": "Few는 거의 없다는 부정적인 어조를 띠는 반면, a few는 몇몇 또는 소수가 있다는 긍정적인 어조를 띱니다.",
+      "heroGlosses": [
+        "우리에게 남은 선택지가 거의 없습니다.",
+        "우리에게 남은 선택지가 몇 개 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "거의 없음"
+        ],
+        [
+          "몇몇 있음"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "거의 없음 (부정적)",
+            "okLabel": "few",
+            "blockedLabel": "many"
+          },
+          {
+            "sub": "조금 있음 (긍정적)",
+            "okLabel": "a few",
+            "blockedLabel": "none"
+          }
+        ]
+      },
+      "note": "IELTS에서는 긍정의 의미인 a few와 달리, 부정의 의미로 쓰이는 few에 주의하세요.",
+      "dialogueGlosses": [
+        "설문조사에 따르면 새로운 운영 시간을 지지하는 주민이 거의 없습니다.",
+        "아쉽네요. 하지만 최소한 몇 명은 찬성하고 있어요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "only-vs-mainly",
+      "patternTag": "Scope restrictor",
+      "question": "지방 의회가 이번 시범 운영의 유일한 재원인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "아니요, 다른 소규모 재원도 있습니다.",
+          "feedback": "Mainly는 다른 소규모 재원이 존재할 가능성을 열어둡니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "네, 유일한 재원입니다.",
+          "feedback": "만약 유일한 재원이라면 본문에서 only나 solely를 사용했을 것입니다."
+        }
+      ],
+      "explain": "Only는 절대적이며 다른 모든 가능성을 배제합니다. Mainly는 대다수를 나타내지만 예외를 명시적으로 허용합니다.",
+      "heroGlosses": [
+        "도서관은 평일에만 운영합니다.",
+        "도서관은 주로 평일에 운영합니다."
+      ],
+      "heroArrows": [
+        [
+          "오직"
+        ],
+        [
+          "대체로"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "재원 범위 비교",
+        "rows": [
+          {
+            "why": "Mainly는 기업 기부금과 같은 다른 소규모 재원을 허용합니다."
+          },
+          {
+            "why": "Solely와 only는 모두 절대적인 배제를 나타냅니다."
+          }
+        ]
+      },
+      "note": "True/False 문제에서는 only와 같은 절대적 제한어와 mainly와 같은 부분적 한정어를 주의 깊게 구분하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "시범 운영은 주로 저녁 시간에 집중되지만, 등록된 회원에게만 적용됩니다."
+    },
+    {
+      "id": "not-necessarily-vs-never",
+      "patternTag": "Partial negation",
+      "question": "참가율이 낮으면 실패가 보장되나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "아니요, 실패가 보장되는 것은 아닙니다.",
+          "feedback": "Not necessarily는 다른 결과가 나올 여지를 남겨둡니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "네, 실패는 확실합니다.",
+          "feedback": "실패가 확실하다면 본문에서 절대 성공하지 못할 것(never succeed)이라고 했을 것입니다."
+        }
+      ],
+      "explain": "Not necessarily는 가능성은 있지만 보장되지 않음을 나타냅니다. Never는 일어날 확률이 0%임을 의미합니다.",
+      "heroGlosses": [
+        "참가율이 낮다고 해서 반드시 실패를 의미하는 것은 아닙니다.",
+        "도서관이 영구적으로 폐쇄되는 일은 절대 없을 것입니다."
+      ],
+      "heroArrows": [
+        [
+          "보장되지 않음"
+        ],
+        [
+          "0% 확률"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "보장되지 않음 (일어날 수 있음)",
+            "okLabel": "possible",
+            "blockedLabel": "certain"
+          },
+          {
+            "sub": "0% 확률",
+            "okLabel": "never",
+            "blockedLabel": "any chance"
+          }
+        ]
+      },
+      "note": "Not necessarily와 같은 부분 부정은 주장을 제한할 때 자주 사용되는 반면, never는 절대적 부정입니다.",
+      "dialogueGlosses": [
+        "마감일을 놓치면 저희 지원서는 절대 검토되지 않나요?",
+        "꼭 그렇지는 않지만, 접수될 가능성은 매우 낮습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "contradict-vs-not-given",
+      "patternTag": "False vs Not Given",
+      "question": "'시범 운영 시간에 5,000파운드의 비용이 들 것이다'라는 진술에 대한 판정은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "NOT GIVEN",
+          "feedback": "본문에서 예산에 대해 언급하지 않았으므로, 해당 정보는 주어지지 않았습니다(not given)."
+        },
+        {
+          "id": "opt-b",
+          "label": "FALSE",
+          "feedback": "본문에서 다른 비용을 언급하며 이 진술과 모순될 때만 거짓(false)이 됩니다."
+        }
+      ],
+      "explain": "진술이 본문과 반대되는 내용을 주장하면 모순(contradict)됩니다. 본문이 세부 사항에 대해 완전히 침묵하고 있다면 주어지지 않은 것(not given)입니다.",
+      "heroGlosses": [
+        "사실은 저자의 주장과 모순됩니다.",
+        "예산 세부 사항은 본문에 나와 있지 않습니다."
+      ],
+      "heroArrows": [
+        [
+          "반대됨"
+        ],
+        [
+          "누락됨"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "독해 지문 평가",
+        "rows": [
+          {
+            "why": "본문은 평일을 명시하고 있으며, 이는 주말 운영과 직접적으로 모순됩니다."
+          },
+          {
+            "why": "본문은 시범 운영 비용에 대해 완전히 침묵하고 있습니다."
+          }
+        ]
+      },
+      "note": "함정에 빠지지 않으려면 False로 표시하기 전에 진술이 본문과 실제로 모순되는지 확인하세요. 그렇지 않다면 Not Given입니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "지문과 모순되지 않는 한 진술이 거짓이라고 가정하지 마세요. 그렇지 않다면 not given을 선택해야 합니다."
+    },
+    {
+      "id": "seldom-vs-occasionally",
+      "patternTag": "Frequency scale",
+      "question": "도서관이 오후 8시 이후에도 자주 개방하나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "아니요, 매우 드뭅니다.",
+          "feedback": "Seldom은 드물게라는 뜻으로, 빈도가 매우 낮음을 나타냅니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "네, 정기적으로 개방합니다.",
+          "feedback": "Occasionally는 가끔이라는 뜻이지만, seldom은 거의 없다는 뜻입니다."
+        }
+      ],
+      "explain": "Seldom은 드물게라는 뜻으로 빈도가 거의 0에 가깝습니다. Occasionally는 가끔이라는 뜻으로, 낮지만 주기적인 빈도를 나타냅니다.",
+      "heroGlosses": [
+        "월요일에는 도서관이 붐비는 일이 거의 없습니다.",
+        "우리는 가끔 지역 사회 행사를 개최합니다."
+      ],
+      "heroArrows": [
+        [
+          "드물게"
+        ],
+        [
+          "가끔"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "드물게 / 거의 없음",
+            "okLabel": "rare",
+            "blockedLabel": "frequent"
+          },
+          {
+            "sub": "가끔 / 때때로",
+            "okLabel": "occasional",
+            "blockedLabel": "rare"
+          }
+        ]
+      },
+      "note": "빈도 묘사를 정확하게 일치시키기 위해 seldom(거의 -않는)과 occasionally(가끔)를 구분하세요.",
+      "dialogueGlosses": [
+        "여기서 공부하는 일이 거의 없으신가요?",
+        "가끔 들르기는 하지만, 집에서 공부하는 것을 더 선호해요."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "시험 지문에서",
+    "subject": "시립 도서관 시범 운영 시간",
+    "paragraphGlosses": [
+      "이 짧은 발췌문은 시립 도서관 시범 운영 시간의 변경 제안안을 개괄합니다. 위원회에 따르면, 이번 시범 운영은 저녁 연장 운영이 더 많은 방문객을 유치할 수 있는지 평가하는 것을 목표로 합니다. 본문은 일정을 상세히 다룹니다.",
+      "일부 지역 주민들은 이 제안에 동의합니다. 하지만 도서관이 공휴일에도 계속 개방할 것이라는 진술은 본문에 나와 있지 않습니다(not given). 사실, 공휴일 휴관은 시 서비스의 일반적인 방침과 모순(contradict)됩니다.",
+      "시범 운영은 주로 평일에 집중되며, 주말인 토요일 오전에는 비교적 적게 운영됩니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "연속된 글의 한 부분",
+        "watchFor": "다른 곳에서는 정확한 진술일지라도 지정된 지문에서 뒷받침되지 않을 수 있습니다."
+      },
+      "e2": {
+        "meaning": "긴 글에서 선택된 일부",
+        "watchFor": "출처의 전체 논거가 포함되어 있다고 생각하지 마세요."
+      },
+      "e3": {
+        "meaning": "정보나 주장을 표현하는 문장",
+        "watchFor": "일치하는 명사가 아니라 명제 전체를 비교하세요."
+      },
+      "e6": {
+        "meaning": "의견이 일치하거나 일관되다",
+        "watchFor": "주제가 일치하는 것만으로는 부족하며, 의미가 일치해야 합니다."
+      },
+      "e7": {
+        "meaning": "다른 주장과 양립할 수 없는 내용을 진술하거나 보여주다",
+        "watchFor": "증거가 부족한 것은 모순이 아닙니다."
+      },
+      "e8": {
+        "meaning": "지정된 본문에서 뒷받침되지도 않고 모순되지도 않음",
+        "watchFor": "외부 사실을 이용하거나 누락된 증거를 FALSE/NO로 바꾸지 마세요."
+      },
+      "e9": {
+        "meaning": "출처에 명시된 바에 따름",
+        "watchFor": "문제에서 저자 자신의 의견이 아니라 설문조사 결과를 물어볼 수 있습니다."
+      },
+      "e35": {
+        "meaning": "주로, 대부분",
+        "watchFor": "다른 토양 유형이나 사소한 예외가 포함될 수 있습니다."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Few는 거의 없음을 의미하므로 온라인 검색의 필요성과 부합합니다.",
+      "Mainly는 지역 기업과 같은 다른 소규모 재원을 허용합니다.",
+      "Not necessarily는 실패할 수도 있지만 그것이 보장되지는 않음을 나타냅니다.",
+      "Not given은 본문에서 정보가 완전히 누락되었을 때 사용됩니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "도서관의 주말 운영 시간에 대한 화자의 의견은 무엇인가요?",
+        "options": [
+          "거의 이용되지 않습니다.",
+          "전혀 이용되지 않습니다."
+        ],
+        "transcriptGloss": "일요일 오후에는 방문객을 거의 볼 수 없습니다.",
+        "why": "Seldom은 드물게(rarely)를 의미하며, 결코 -않다(never)가 아닙니다."
+      },
+      {
+        "id": "l2",
+        "question": "프로젝트 재원은 어떻게 마련되나요?",
+        "options": [
+          "오직 의회에 의해서만 마련됩니다.",
+          "대부분 의회에 의해 마련됩니다."
+        ],
+        "transcriptGloss": "이 프로젝트는 주로 지방 의회의 재원으로 운영됩니다.",
+        "why": "Predominantly는 주로 또는 대부분을 의미하며, 독점적으로(exclusively)를 의미하지 않습니다."
+      }
+    ],
+    "confusableNote": "Contradict는 사실 간의 직접적인 충돌이 필요하지만, Not Given은 정보가 완전히 누락되었을 때 사용됩니다."
+  },
+  "recap": [
+    "Few는 거의 없음을 의미하는 부정적인 표현이고, a few는 조금 있음을 의미하는 긍정적인 표현입니다.",
+    "Only는 절대적이고 배타적인 반면, mainly는 사소한 예외를 허용합니다.",
+    "Not necessarily는 가능성의 여지를 남겨두는 반면, never는 확률이 0임을 의미합니다.",
+    "Contradict는 직접적인 사실적 충돌이 필요하지만, not given은 세부 사항이 누락되었을 때 적용됩니다.",
+    "Seldom은 드물게(0에 가까움)를 의미하고, occasionally는 가끔(때때로)을 의미합니다."
+  ]
+}

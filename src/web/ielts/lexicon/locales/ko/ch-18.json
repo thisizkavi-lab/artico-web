@@ -1,0 +1,345 @@
+{
+  "cards": [
+    {
+      "id": "back-then-vs-eventually",
+      "patternTag": "이야기 타임라인",
+      "question": "이야기의 역사적 배경을 설정하는 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "back then",
+          "feedback": "'back then'은 역사적이거나 과거의 배경을 설정해 줘요."
+        },
+        {
+          "id": "opt-b",
+          "label": "eventually",
+          "feedback": "'eventually'는 초기 배경이 아니라 최종 결과를 나타내요."
+        }
+      ],
+      "explain": "과거의 시대나 상태를 나타낼 때는 'back then'을 쓰고, 여러 사건 이후의 최종 결말을 나타낼 때는 'eventually'를 사용해 보세요.",
+      "heroGlosses": [
+        "모두가 인터넷을 쓰기 전인 그 시절에는 삶이 훨씬 더 느긋했어요.",
+        "3시간을 걸은 끝에 결국 정상에 도착했어요."
+      ],
+      "heroArrows": [
+        [
+          "그 과거의 시절에"
+        ],
+        [
+          "결국"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. back then",
+            "sub": "과거 시절 설정"
+          },
+          {
+            "label": "2. at first",
+            "sub": "처음 반응"
+          },
+          {
+            "label": "3. before long",
+            "sub": "점차 분위기 고조"
+          },
+          {
+            "label": "4. eventually",
+            "sub": "최종 결말"
+          }
+        ]
+      },
+      "note": "'back then'으로 배경을 설정한 후 'eventually'로 서사의 흐름을 마무리해 보세요.",
+      "dialogueGlosses": [
+        "그 시절에는 사람들 앞에서 말하는 게 정말 힘들었어요.",
+        "하지만 연습을 통해 결국 극복해 냈잖아요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "at-first-vs-it-turned-out",
+      "patternTag": "기대와 현실",
+      "question": "기대와는 달랐던 실제 현실을 소개하는 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "it turned out",
+          "feedback": "'it turned out'은 실제의 놀라운 현실을 소개해 줘요."
+        },
+        {
+          "id": "opt-b",
+          "label": "at first",
+          "feedback": "'at first'는 처음의 잘못된 기대를 나타내요."
+        }
+      ],
+      "explain": "처음의 인상을 나타낼 때는 'at first'를 쓰고, 실제의 종종 놀라운 현실을 밝힐 때는 'it turned out'을 사용해 보세요.",
+      "heroGlosses": [
+        "아는 사람이 아무도 없어서 처음에는 꽤 긴장했어요.",
+        "비가 올 줄 알았는데 알고 보니 맑은 날씨였어요."
+      ],
+      "heroArrows": [
+        [
+          "처음에는"
+        ],
+        [
+          "알고 보니 실제로 ~임이 드러난"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "기대와 현실 대조",
+        "rows": [
+          {
+            "why": "'at first' 또는 암묵적인 기대가 실제 현실과 대조돼요."
+          },
+          {
+            "why": "'it turned out'이 실제의 놀라운 현실을 소개해 줘요."
+          }
+        ]
+      },
+      "note": "'at first'로 처음의 인상을 표현하고 'it turned out'으로 실제 결과를 대조해 보세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "거짓 전제를 세울 때 'at first'를 쓰고 이를 'it turned out'으로 대조하는 응시자들은 담화 표지 점수를 더 높게 받아요."
+    },
+    {
+      "id": "relieved-vs-overwhelmed",
+      "patternTag": "구체적인 감정",
+      "question": "스트레스나 과도한 정보로 짓눌리는 느낌을 묘사하는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "overwhelmed",
+          "feedback": "'overwhelmed'는 강한 감정이나 요구에 압도된 상태를 묘사해요."
+        },
+        {
+          "id": "opt-b",
+          "label": "relieved",
+          "feedback": "'relieved'는 불안감이 사라졌을 때의 기분 좋은 느낌을 묘사해요."
+        }
+      ],
+      "explain": "걱정이나 부담이 사라졌을 때는 'relieved'를 쓰고, 감정이나 일이 너무 벅차서 감당하기 힘들 때는 'overwhelmed'를 사용해 보세요.",
+      "heroGlosses": [
+        "잃어버린 여권을 찾았을 때 정말 안도했어요.",
+        "갑작스러운 업무량 때문에 그녀는 벅찬 감정을 느꼈어요."
+      ],
+      "heroArrows": [
+        [
+          "불안감이 해소된"
+        ],
+        [
+          "감정에 압도된"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "구체적인 감정",
+        "headers": [
+          "단어",
+          "의미 / 용도 A",
+          "의미 / 용도 B"
+        ],
+        "rows": [
+          {
+            "senseA": "걱정이 사라져서 행복한 느낌",
+            "senseB": "비행기가 무사히 착륙했을 때 안도했어요."
+          },
+          {
+            "senseA": "갑작스럽고 강하게 감당하기 힘든 감정",
+            "senseB": "어마어마한 군중의 규모에 압도당했어요."
+          },
+          {
+            "senseA": "매우 기쁘고 신나는 상태",
+            "senseB": "그녀는 장학금을 받게 되어 매우 신났어요."
+          }
+        ]
+      },
+      "note": "긍정적인 해결에는 'relieved'를, 고강도 스트레스 상황에는 'overwhelmed'를 사용하여 감정의 폭을 보여주세요.",
+      "dialogueGlosses": [
+        "발표를 끝냈을 때 기분이 어땠나요?",
+        "끝나서 안도감이 들었지만, 긍정적인 피드백을 너무 많이 받아서 벅차기도 했어요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "stand-out-vs-stick-in-my-mind",
+      "patternTag": "영향력 설명하기",
+      "question": "오 오래 남는 정신적 이미지나 기억을 강조하는 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick in my mind",
+          "feedback": "'stick in my mind'는 지속적이고 생생한 기억을 가리켜요."
+        },
+        {
+          "id": "opt-b",
+          "label": "stand out",
+          "feedback": "'stand out'은 무리 중에서 아주 두드러지거나 눈에 띈다는 뜻이에요."
+        }
+      ],
+      "explain": "매우 두드러지거나 우수한 것을 묘사할 때는 'stand out'을 쓰고, 시간이 지나도 생생하게 남는 기억에는 'stick in my mind'를 사용해 보세요.",
+      "heroGlosses": [
+        "그녀의 뛰어난 리더십 덕분에 다른 후보들 중에서 그녀가 돋보여요.",
+        "항구의 풍경은 제 머릿속에 영원히 남을 거예요."
+      ],
+      "heroArrows": [
+        [
+          "두드러지다"
+        ],
+        [
+          "기억에 남다"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "영향력 설명하기",
+        "headers": [
+          "단어",
+          "의미 / 용도 A",
+          "의미 / 용도 B"
+        ],
+        "rows": [
+          {
+            "senseA": "다른 것보다 훨씬 낫거나 눈에 잘 띄는 것",
+            "senseB": "그녀의 헌신 덕분에 팀에서 그녀가 돋보였어요."
+          },
+          {
+            "senseA": "오랫동안 선명하게 기억되는 것",
+            "senseB": "그 특정 일몰은 제 기억 속에서 절대 잊히지 않을 거예요."
+          }
+        ]
+      },
+      "note": "독특한 특징은 'stand out'으로 묘사하고, 오래 남는 인상은 'stick in my mind'로 표현해 보세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "'정말 잊을 수 없었어요' 같은 상투적인 표현은 너무 자주 쓰지 마세요. 대신 어떤 이벤트가 왜 돋보이는지, 세부 사항이 왜 기억에 남는지 설명해 보세요."
+    },
+    {
+      "id": "looking-back-vs-at-the-time",
+      "patternTag": "그 시절과 지금",
+      "question": "말하는 사람의 현재 반성적 시각을 나타내는 표현은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "looking back",
+          "feedback": "'looking back'은 과거 사건에 대한 현재의 성찰을 나타내요."
+        },
+        {
+          "id": "opt-b",
+          "label": "at the time",
+          "feedback": "'at the time'은 과거 사건 당시 화자의 반응을 가리켜요."
+        }
+      ],
+      "explain": "과거 사건 당시의 감정을 묘사할 때는 'at the time'을 쓰고, 현재의 성찰적 시각을 전할 때는 'looking back'을 사용해 보세요.",
+      "heroGlosses": [
+        "당시에는 내가 얼마나 운이 좋은지 몰랐어요.",
+        "하지만 돌이켜보니 그것이 소중한 교훈이었다는 걸 알겠어요."
+      ],
+      "heroArrows": [
+        [
+          "그 과거의 순간에"
+        ],
+        [
+          "지금 성찰해 보면"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "재난처럼 느껴짐",
+            "okLabel": "협소한 시야",
+            "blockedLabel": "성찰 없음"
+          },
+          {
+            "sub": "교훈이었음을 깨달음",
+            "okLabel": "더 넓은 시야",
+            "blockedLabel": "과거에 갇힘"
+          }
+        ]
+      },
+      "note": "'at the time'을 사용한 과거의 반응과 'looking back'을 사용한 현재의 지혜를 서로 대조해 보세요.",
+      "dialogueGlosses": [
+        "혼자 새 도시로 이사한 걸 후회했나요?",
+        "그 당시에는 그랬지만, 돌이켜보면 제가 내린 결정 중 최고였어요."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "스피킹 파트 2 발표 중에서",
+    "subject": "기억에 남는 혼자만의 여행",
+    "paragraphGlosses": [
+      "저는 몇 년 전에 스코틀랜드 하이랜드를 가로질러 했던 홀로 기차 여행에 대해 이야기하고 싶습니다. 원래는 친구와 함께 여행할 계획이었지만, 친구가 막판에 취소해야 했습니다. 저는 위험을 감수하고 어쨌든 혼자 출발하기로 결심했습니다.",
+      "처음에는 외진 경로를 혼자 찾아가는 것이 꽤 불안했습니다. 하지만 상황은 제가 두려워했던 것만큼 나쁘게 흘러가지 않았습니다. 기차에서 훌륭한 하이킹 팁을 알려주신 멋진 현지인들을 만났습니다.",
+      "돌아보면, 그 여행은 제 자신감에 있어 큰 전환점이 되었습니다. 예상치 못한 상황을 대처하는 법을 가르쳐 주었으며, 그 노력은 분명히 그럴 가치가 있었습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "지금으로부터 몇 년 전",
+        "watchFor": "완료된 동작에는 현재완료가 아니라 단순과거를 사용하세요."
+      },
+      "e2": {
+        "meaning": "다른 과거 사건 이전에 형성된 의도",
+        "watchFor": "뒤에 투부정사 동사를 사용하세요."
+      },
+      "e3": {
+        "meaning": "여행을 떠나다",
+        "watchFor": "(준비하다 뜻의) 'set up'과 혼동하지 마세요."
+      },
+      "e4": {
+        "meaning": "초기 단계 동안",
+        "watchFor": "이야기를 시작할 때 'at the first'라고 말하지 않도록 하세요."
+      },
+      "e5": {
+        "meaning": "예상치 못한 또는 결국의 결과로 발전하다",
+        "watchFor": "종종 'to be' 또는 'that' 절이 뒤따릅니다."
+      },
+      "e6": {
+        "meaning": "현재 시점에서 과거를 돌이켜볼 때",
+        "watchFor": "문장을 시작할 때 뒤에 쉼표를 사용하세요."
+      },
+      "e7": {
+        "meaning": "들인 시간이나 노력에 비해 결과가 가치 있음",
+        "watchFor": "투부정사가 아니라 명사나 동명사를 뒤에 쓰세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Turn out은 특정 결과를 맺는다는 뜻이고, turn up은 도착하거나 나타난다는 뜻입니다.",
+      "과거 사건 이전에 중단되거나 변경된 의도를 묘사할 때는 과거완료진행형을 사용하세요.",
+      "사람의 감정을 묘사할 때는 -ed 형용사를 사용하고, 감정을 유발하는 사물을 묘사할 때는 -ing 형용사를 사용하세요.",
+      "올바른 전치사 관용구는 'on'이 아니라 'stick in my mind'입니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "화자가 자신의 초기 예상을 언급하는 이유는 무엇인가요?",
+        "options": [
+          "자신의 의견이 어떻게 바뀌었는지 보여주기 위해",
+          "서비스에 대해 불평하기 위해"
+        ],
+        "transcriptGloss": "저는 투어가 지루할 것이라 예상했지만, 알고 보니 엄청나게 흥미진진했습니다.",
+        "why": "화자는 자신의 초기 부정적 예상과 긍정적인 실제 현실을 대조하기 위해 'it turned out'을 사용합니다."
+      },
+      {
+        "id": "l2",
+        "question": "어려움에 대한 화자의 현재 시각은 어떠한가요?",
+        "options": [
+          "위험을 감수한 것을 후회한다",
+          "가치 있는 일이었다고 느낀다"
+        ],
+        "transcriptGloss": "그 당시에는 스트레스가 많았지만, 돌이켜보면 그럴 가치가 있었습니다.",
+        "why": "'Looking back'은 그들이 이제 그 경험을 소중히 여긴다는 점을 보여주는 성찰적 전환을 나타냅니다."
+      }
+    ],
+    "confusableNote": "Overwhelmed는 강한 감정에 압도된 상태를 묘사하는 반면, overrun은 물리적으로 우글거리거나 들끓는 것을 의미합니다."
+  },
+  "recap": [
+    "'back then'을 사용하여 과거 시대를 설정하고 'eventually'를 사용하여 최종 결말을 표시하세요.",
+    "'at the first'를 사용한 초기 예상과 'it turned out'을 사용한 실제 현실을 대조하세요.",
+    "사라진 불안감에는 'relieved'를, 강렬한 감정에는 'overwhelmed'를 사용하여 정확한 감정의 변화를 표현하세요.",
+    "뚜렷한 특징에는 'stand out'을, 지속되는 기억에는 'stick in my mind'를 사용하여 기억에 남는 요소를 자연스럽게 강조하세요.",
+    "즉각적인 과거의 반응('at the time')과 현재의 통찰력('looking back')을 대조하여 성숙한 성찰을 보여주세요."
+  ]
+}

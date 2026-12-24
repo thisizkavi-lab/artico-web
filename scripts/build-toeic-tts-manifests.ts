@@ -10,6 +10,8 @@
  *   - scripts/toeic-audio-mock01-38.json   (54 tracks)
  *   - scripts/toeic-audio-mock02-38.json   (54 tracks)
  *   - scripts/toeic-audio-mock03-38.json   (54 tracks)
+ *   - scripts/toeic-audio-mock04-38.json   (54 tracks)
+ *   - scripts/toeic-audio-mock05-38.json   (54 tracks)
  *
  * Usage:
  *   node scripts/build-toeic-tts-manifests.ts
@@ -19,6 +21,8 @@ import { basename, resolve } from 'node:path'
 import { FORM as DIAG } from '../src/web/toeic/banks/diagnostic30.ts'
 import { MOCK_FORM_02_LISTENING } from '../src/web/toeic/banks/mockForm02Listening.ts'
 import { MOCK_FORM_03_LISTENING } from '../src/web/toeic/banks/mockForm03Listening.ts'
+import { MOCK_FORM_04_LISTENING } from '../src/web/toeic/banks/mockForm04Listening.ts'
+import { MOCK_FORM_05_LISTENING } from '../src/web/toeic/banks/mockForm05Listening.ts'
 import { MOCK01_LISTENING } from '../src/web/toeic/mocks/mockForm01Listening.ts'
 import { PART1_PRACTICE_TASKS } from '../src/web/toeic/practice/part1.ts'
 import { PART2_PRACTICE_TASKS } from '../src/web/toeic/practice/part2.ts'
@@ -412,11 +416,13 @@ function main(): void {
   )
   writeManifest('toeic-audio-prac-p4-38.json', pracP4Tracks)
 
-  // 7-9. Mock Forms 01, 02, 03 (54 tracks each, calibrated for 40-50 min total Listening)
+  // 7-11. Mock Forms 01-05 (54 tracks each, calibrated for 40-50 min total Listening)
   const mockConfigs = [
     { file: 'toeic-audio-mock01-38.json', bank: MOCK01_LISTENING, p1p2Final: 4.0, spokenPause: 5.0 },
     { file: 'toeic-audio-mock02-38.json', bank: MOCK_FORM_02_LISTENING, p1p2Final: 4.0, spokenPause: 4.2 },
     { file: 'toeic-audio-mock03-38.json', bank: MOCK_FORM_03_LISTENING, p1p2Final: 4.5, spokenPause: 6.8 },
+    { file: 'toeic-audio-mock04-38.json', bank: MOCK_FORM_04_LISTENING, p1p2Final: 4.5, spokenPause: 5.8 },
+    { file: 'toeic-audio-mock05-38.json', bank: MOCK_FORM_05_LISTENING, p1p2Final: 4.5, spokenPause: 5.8 },
   ] as const
 
   for (const cfg of mockConfigs) {

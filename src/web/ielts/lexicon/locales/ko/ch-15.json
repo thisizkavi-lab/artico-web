@@ -1,0 +1,346 @@
+{
+  "cards": [
+    {
+      "id": "economic-vs-economical",
+      "patternTag": "Twin adjectives",
+      "question": "이러한 국가 성장 조치를 올바르게 설명하는 형용사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "economic",
+          "feedback": "Economic은 국가 경제, 무역, 금융과 관련이 있습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "economical",
+          "feedback": "Economical은 돈이나 자원을 절약한다는 의미로, 여기서는 의미가 너무 좁습니다."
+        }
+      ],
+      "explain": "Economic은 국가나 시스템의 경제 또는 금융과 관련이 있습니다. Economical은 낭비를 피하고, 돈을 절약하거나, 자원을 신중하게 사용하는 것을 의미합니다.",
+      "heroGlosses": [
+        "그 국가의 경제 성장이 둔화되었습니다.",
+        "소형 하이브리드 자동차는 도시에서 운행하기에 더 경제적(알뜰함)입니다."
+      ],
+      "heroArrows": [
+        [
+          "금융과 관련된"
+        ],
+        [
+          "돈과 연료를 절약하는"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Economic 대 Economical",
+        "headers": [
+          "용어",
+          "주요 초점",
+          "예시 맥락"
+        ],
+        "rows": [
+          {
+            "senseA": "국가 금융, 무역 및 산업",
+            "senseB": "경제 정책, 경제 지표"
+          },
+          {
+            "senseA": "돈, 연료 또는 시간 절약",
+            "senseB": "경제적인 자동차, 절약형 레시피"
+          }
+        ]
+      },
+      "note": "거시 금융에는 economic을 사용하고, 예산을 절약하는 선택에는 economical을 사용하세요.",
+      "dialogueGlosses": [
+        "우리는 이러한 환경 규제의 경제적 영향을 평가해야 합니다.",
+        "동의합니다만, 이를 실행할 경제적인(비용이 적게 드는) 방법도 찾아야 합니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "effective-vs-efficient",
+      "patternTag": "Goal vs waste",
+      "question": "패널의 낭비 최소화 능력을 설명하는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "efficient",
+          "feedback": "Efficient는 시간, 에너지, 돈의 낭비를 최소화하면서 생산적으로 일하는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "effective",
+          "feedback": "Effective는 원하는 결과를 달성하는 것을 의미하지만, 낭비에 초점을 맞추지는 않습니다."
+        }
+      ],
+      "explain": "Effective는 의도한 결과가 나타나는 것(효과가 있음)을 의미합니다. Efficient는 시간, 노력, 자원의 낭비를 최소화하여 작업을 수행하는 것(효율적임)을 의미합니다.",
+      "heroGlosses": [
+        "이 신약은 통증을 줄이는 데 매우 효과적입니다.",
+        "그 공장은 기계를 업그레이드한 후 더 효율적이 되었습니다."
+      ],
+      "heroArrows": [
+        [
+          "치료 효과를 냄"
+        ],
+        [
+          "낭비와 비용이 적음"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "목표 달성 대 자원 최적화",
+        "rows": [
+          {
+            "why": "질병을 치료했기 때문에 effective(효과적)였지만, 막대한 비용 때문에 매우 inefficient(비효율적)였습니다."
+          },
+          {
+            "why": "연비는 efficient(효율적)이지만, 트럭을 움직인다는 기본 목표를 달성하지 못하므로 ineffective(효과가 없음)합니다."
+          }
+        ]
+      },
+      "note": "Effective한 과정은 일을 완수하는 것이고, efficient한 과정은 자원을 낭비하지 않고 완수하는 것입니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "알림: 기후 목표를 달성하려면 에너지 효율적이면서도 효과적인 탄소 포집 시스템을 구축해야 합니다."
+    },
+    {
+      "id": "affect-vs-effect",
+      "patternTag": "POS twin",
+      "question": "동사로서 빈칸에 들어갈 올바른 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "affect",
+          "feedback": "Affect는 영향을 미치거나 변화를 일으키는 것을 의미하는 동사입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "effect",
+          "feedback": "Effect는 보통 변화의 결과를 의미하는 명사입니다."
+        }
+      ],
+      "explain": "Affect는 거의 항상 영향을 미치거나 변화를 일으키는 동사로 쓰입니다. Effect는 거의 항상 행동의 결과나 영향을 의미하는 명사로 쓰입니다.",
+      "heroGlosses": [
+        "지구 온도 상승은 농작물 수확량에 영향을 미칩니다.",
+        "온실 효과가 지구를 온난화시키고 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "동사: 영향을 미치다"
+        ],
+        [
+          "명사: 결과"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Affect 대 Effect 사용법",
+        "headers": [
+          "단어",
+          "품사",
+          "전형적인 기능"
+        ],
+        "rows": [
+          {
+            "senseA": "동사",
+            "senseB": "영향을 미치다: '소음이 내 집중력에 영향을 미친다.'"
+          },
+          {
+            "senseA": "명사",
+            "senseB": "결과: '소음이 나에게 나쁜 영향을 미쳤다.'"
+          }
+        ]
+      },
+      "note": "기억하세요: Affect는 Action(동사: 행동)이고, Effect는 End result(명사: 최종 결과)입니다.",
+      "dialogueGlosses": [
+        "새로운 세법이 우리의 연구 자금 지원에 영향을 미칠 것이라고 생각하시나요?",
+        "네, 직접적인 영향으로 내년에 10%의 예산 삭감이 있을 것입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "comprise-vs-constitute",
+      "patternTag": "Whole vs parts",
+      "question": "부분들이 전체를 구성함을 올바르게 나타내는 동사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "constitute",
+          "feedback": "Constitute는 부분들이 전체를 구성한다는 의미입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "comprise",
+          "feedback": "Comprise는 전체가 부분들로 이루어져 있음을 의미합니다 (예: 학부는 10개의 학과로 구성된다)."
+        }
+      ],
+      "explain": "전체는 부분들로 구성됩니다 (comprise를 능동태로 쓸 때 뒤에 'of'를 사용하지 마세요). 부분들이 전체를 구성(constitute)합니다. 또는 전체가 부분들로 구성(is composed of)됩니다.",
+      "heroGlosses": [
+        "그 소장품은 200점이 넘는 희귀 필사본으로 구성되어 있습니다.",
+        "이 12개의 장이 교과서 전체를 구성합니다."
+      ],
+      "heroArrows": [
+        [
+          "전체가 부분들로 구성되다"
+        ],
+        [
+          "부분들이 전체를 구성하다"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "구성의 방향",
+        "headers": [
+          "주어",
+          "동사",
+          "목적어"
+        ],
+        "rows": [
+          {
+            "senseA": "comprises",
+            "senseB": "부분들 ('of' 없음)"
+          },
+          {
+            "senseA": "constitute",
+            "senseB": "전체"
+          },
+          {
+            "senseA": "is composed of",
+            "senseB": "부분들"
+          }
+        ]
+      },
+      "note": "격식 있는 글쓰기에서는 'comprised of'라는 표현을 피하고, 대신 comprises나 is composed of를 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "보고서 발췌: 연구팀은 6명의 수석 과학자로 구성되어 있으며, 이들의 공동 연구 결과가 우리 제안서의 기초를 구성합니다."
+    },
+    {
+      "id": "prospective-vs-perspective",
+      "patternTag": "Look-alike twins",
+      "question": "이러한 잠재적인 미래의 학생들을 설명하는 단어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "prospective",
+          "feedback": "Prospective는 미래에 잠재적이거나 예상되는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "perspective",
+          "feedback": "Perspective는 관점을 의미하는 명사입니다."
+        }
+      ],
+      "explain": "Prospective는 미래에 어떤 일이 일어나거나 누군가가 될 것으로 기대되는 대상을 설명하는 형용사입니다. Perspective는 관점이나 정신적 시각을 의미하는 명사입니다.",
+      "heroGlosses": [
+        "대학은 예비 학생들을 위한 오픈 데이를 개최했습니다.",
+        "여행은 사람들이 삶에 대한 더 넓은 관점을 갖도록 도와줍니다."
+      ],
+      "heroArrows": [
+        [
+          "잠재적인 미래의"
+        ],
+        [
+          "관점"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Prospective 대 Perspective",
+        "headers": [
+          "단어",
+          "품사",
+          "핵심 의미"
+        ],
+        "rows": [
+          {
+            "senseA": "형용사",
+            "senseB": "잠재적인, 미래의 또는 예상되는"
+          },
+          {
+            "senseA": "명사",
+            "senseB": "관점, 시각 또는 각도"
+          }
+        ]
+      },
+      "note": "형용사 prospective(미래의)와 명사 perspective(관점)를 혼동하지 마세요.",
+      "dialogueGlosses": [
+        "우리는 예비 구매자들로부터 피드백을 수집해야 합니다.",
+        "그것은 그들이 실제로 어떤 기능을 원하는지에 대한 귀중한 관점을 제공할 것입니다."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "학술 비평에서",
+    "subject": "보조금을 지원받는 가정용 열펌프에 대한 비평",
+    "paragraphGlosses": [
+      "가정용 열펌프에 보조금을 지급하려는 정부의 최근 계획은 주거용 탄소 배출에 대한 지속 가능한 해결책으로 프레임이 짜여 있습니다. 그러나 독립적인 연구에 따르면 장비의 초기 비용이 저소득 가구에게 여전히 큰 장벽으로 남아 있습니다.",
+      "이 정책은 도시 지역에 상당한 영향을 미쳤지만, 농촌 지역사회에는 도달하지 못했습니다. 결과적으로 예상보다 적은 수의 사람들이 이 기술을 채택하여, 이 제도의 전반적인 타당성에 대한 의문이 제기되고 있습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "용납할 수 없는 고갈이나 피해 없이 지속될 수 있는",
+        "watchFor": "환경적 의미는 맥락에 따라 달라집니다. 영구적(permanent)이라는 단어의 동의어로 사용하는 것은 피하세요."
+      },
+      "e2": {
+        "meaning": "문제를 해결하는 방법",
+        "watchFor": "'solution of'가 아닌 'solution to'를 사용하세요."
+      },
+      "e3": {
+        "meaning": "체계적인 조사",
+        "watchFor": "일반적으로 셀 수 없는 명사입니다. 'a research' 대신 'a study' 또는 'studies'를 사용하세요."
+      },
+      "e4": {
+        "meaning": "목적에 필요한 도구 또는 장치",
+        "watchFor": "셀 수 없는 명사입니다. 'equipments'는 절대 사용하지 말고 'pieces of equipment'를 사용하세요."
+      },
+      "e5": {
+        "meaning": "양이나 영향 면에서 크거나 중요한",
+        "watchFor": "통계적으로 반드시 유의미하다는 뜻은 아니며, 고정된 수치적 기준은 없습니다."
+      },
+      "e6": {
+        "meaning": "무언가에 미치는 영향",
+        "watchFor": "'impact to X'는 피하세요. 'impact something'처럼 동사로 사용하는 것도 가능합니다."
+      },
+      "e7": {
+        "meaning": "더 적은 수의 사람들",
+        "watchFor": "사람(people)과 같이 셀 수 있는 명사에는 'fewer'를 사용하고, 셀 수 없는 명사에는 'less'를 사용하세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Economic은 국가 경제와 관련이 있는 반면, economical은 돈을 절약하는 것을 의미합니다.",
+      "Effective는 원하는 결과(에너지 생성)를 달성하는 것을 의미하고, efficient는 낭비를 최소화하는 데 초점을 맞춥니다.",
+      "Affect는 영향을 미치는 것을 의미하는 동사이고, effect는 명사입니다.",
+      "전체(위원회)는 부분들(연구원들)로 구성(comprises)됩니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "엔진의 연료 절약 능력을 설명하는 데 어떤 용어가 사용되나요?",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "transcriptGloss": "새로운 하이브리드 엔진이 정말 그렇게 운행하기에 경제적(연비가 좋음)인가요?",
+        "why": "화자는 연료와 돈을 절약하는 것에 대해 묻고 있으므로 'economical'이 필요합니다."
+      },
+      {
+        "id": "l2",
+        "question": "화자는 우리가 무엇을 얻어야 한다고 말하나요?",
+        "options": [
+          "prospective",
+          "perspective"
+        ],
+        "transcriptGloss": "우리는 세계 무역에 대해 더 넓은 관점을 가질 필요가 있습니다.",
+        "why": "화자는 관점을 언급하고 있으므로 'perspective'가 맞습니다."
+      }
+    ],
+    "confusableNote": "Prospective는 잠재적이거나 미래의 것을 의미하는 반면, perspective는 관점을 의미합니다."
+  },
+  "recap": [
+    "Economic은 금융 시스템과 관련이 있고, economical은 돈이나 자원을 절약하는 것을 의미합니다.",
+    "Effective는 목표를 달성하는 것을 의미하고, efficient는 최소한의 낭비로 목표를 달성하는 것을 의미합니다.",
+    "Affect는 동사(영향을 미치다)이고, effect는 명사(결과)입니다.",
+    "전체는 부분들로 구성(comprises)되고, 부분들은 전체를 구성(constitute)합니다.",
+    "Prospective는 잠재적이거나 미래의 것을 의미하고, perspective는 관점을 의미합니다."
+  ]
+}

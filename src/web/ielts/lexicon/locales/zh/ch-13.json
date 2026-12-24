@@ -1,0 +1,326 @@
+{
+  "cards": [
+    {
+      "id": "to-some-extent-vs-entirely",
+      "patternTag": "论点限定",
+      "question": "在讨论复杂的社会问题时，哪一个短语在250字的文章中更安全？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "to some extent (在一定程度上)",
+          "feedback": "限定你的同意程度可以让你探讨多个方面，而不会自相矛盾。"
+        },
+        {
+          "id": "opt-b",
+          "label": "entirely (完全地)",
+          "feedback": "在短篇论文中，主张绝对同意在逻辑上是极难辩护的。"
+        }
+      ],
+      "explain": "限定论点可以巧妙地避免在250字内无法辩护的笼统断言。",
+      "heroGlosses": [
+        "我在一定程度上同意对含糖饮料征税的提议。",
+        "声称技术可以完全取代课堂教师是不切实际的。"
+      ],
+      "heroArrows": [
+        [
+          "部分地"
+        ],
+        [
+          "完全地"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "限定同意程度",
+            "okLabel": "可辩护的",
+            "blockedLabel": "绝对的"
+          },
+          {
+            "sub": "绝对化断言",
+            "okLabel": "极少属实",
+            "blockedLabel": "不切实际"
+          }
+        ]
+      },
+      "note": "使用 to some extent 来保持论点的可辩护性，而将 entirely 留给极少数绝对的情况。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "mitigate-vs-eliminate",
+      "patternTag": "政策务实性",
+      "question": "哪一个动词最能描述他们减少事故严重程度和频率的务实目标？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mitigate (缓解/减轻)",
+          "feedback": "Mitigate 意为减轻严重性，这是一个务实的政策目标。"
+        },
+        {
+          "id": "opt-b",
+          "label": "eliminate (消除/根除)",
+          "feedback": "Eliminate 意为完全消除，这对于交通风险来说通常是不可能的。"
+        }
+      ],
+      "explain": "政策通常是减少伤害 (mitigate)，而不是完全消除一个复杂的社会问题 (eliminate)。",
+      "heroGlosses": [
+        "新的限速规定旨在减轻对行人的危险。",
+        "没有任何单一政策能够消除现代城市中的贫困。"
+      ],
+      "heroArrows": [
+        [
+          "减轻影响"
+        ],
+        [
+          "完全消除"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 识别风险",
+            "sub": "评估核心问题"
+          },
+          {
+            "label": "2. 减轻伤害",
+            "sub": "降低影响的严重程度"
+          },
+          {
+            "label": "3. 消除起因",
+            "sub": "在实践中极少可行"
+          }
+        ]
+      },
+      "note": "建议那些能减轻 (mitigate) 负面结果的政策，因为声称能完全消除 (eliminate) 它们听起来很不成熟。",
+      "dialogueGlosses": [
+        "政府应该禁止塑料包装以消除垃圾吗？",
+        "全面禁止是不切实际的，但高额税收可以减轻对环境的破坏。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "exacerbate-vs-alleviate",
+      "patternTag": "相反效果",
+      "question": "哪一个动词描述了这种使问题变得更糟的非预期后果？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "exacerbate (加剧/恶化)",
+          "feedback": "Exacerbate 意为使现有的问题或糟糕的状况变得更糟。"
+        },
+        {
+          "id": "opt-b",
+          "label": "alleviate (缓解/减轻)",
+          "feedback": "Alleviate 意为减轻问题的严重性，这与使问题恶化相反。"
+        }
+      ],
+      "explain": "使现有问题恶化 (exacerbate) 与缓解其压力 (alleviate) 的对比。",
+      "heroGlosses": [
+        "削减公共交通预算只会加剧交通拥堵。",
+        "补贴公交票价将有助于减轻家庭的生活成本负担。"
+      ],
+      "heroArrows": [
+        [
+          "使恶化"
+        ],
+        [
+          "缓解压力"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "补贴对住房负担能力的影响",
+        "takeaway": "缺乏监管的补贴可能会加剧价格通胀，而有针对性的救助则有助于缓解通胀。",
+        "bars": [
+          {
+            "note": "加剧通胀"
+          },
+          {
+            "note": "缓解压力"
+          }
+        ]
+      },
+      "note": "通过解释糟糕的政策如何加剧 (exacerbate) 危机，而好的政策如何缓解 (alleviate) 危机来展现对比。",
+      "dialogueGlosses": [
+        "修建更多道路会缓解城市交通拥堵吗？",
+        "实际上，它往往会通过鼓励更多人开车而加剧这一问题。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "incentivise-vs-mandate",
+      "patternTag": "政策杠杆",
+      "question": "哪一个术语描述了通过法律强制推行太阳能？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mandate (强制执行/命令)",
+          "feedback": "Mandate 意为通过官方法律或法规使某事成为强制性的。"
+        },
+        {
+          "id": "opt-b",
+          "label": "incentivise (激励/鼓励)",
+          "feedback": "Incentivise 意为通过奖励而非法律来鼓励某种行为。"
+        }
+      ],
+      "explain": "通过奖励或补贴鼓励行为 (incentivise) 与通过法律强制要求 (mandate) 的对比。",
+      "heroGlosses": [
+        "国家应该通过税收返还来激励绿色能源的使用。",
+        "我们不能寄希望于自愿遵守，而必须通过法律强制规定碳排放限制。"
+      ],
+      "heroArrows": [
+        [
+          "通过奖励鼓励"
+        ],
+        [
+          "强制执行"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "绿色能源的政策途径",
+        "headers": [
+          "途径",
+          "激励 (胡萝卜)",
+          "强制 (大棒)"
+        ],
+        "rows": [
+          {
+            "senseA": "电动汽车税收返还",
+            "senseB": "到2035年禁止汽油车"
+          },
+          {
+            "senseA": "高自愿采用率",
+            "senseB": "潜在的政治阻力"
+          }
+        ]
+      },
+      "note": "政府可以激励 (incentivise) 积极的选择，也可以通过严格的法律框架强制 (mandate) 遵守。",
+      "dialogueGlosses": [
+        "我们应该强制要求所有新住宅安装太阳能电池板吗？",
+        "先通过税收抵免来激励房主可能会更有效。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "viable-vs-ideal",
+      "patternTag": "务实评估",
+      "question": "你会如何描述这个免费汽车的提议？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "这是一个理想但不可行的解决方案。",
+          "feedback": "它在理论上是完美的 (ideal)，但由于预算限制，在实际中并不可行或无法运作 (viable)。"
+        },
+        {
+          "id": "opt-b",
+          "label": "这是一个可行但不理想的解决方案。",
+          "feedback": "如果城市负担不起，这个解决方案就是不可行的。"
+        }
+      ],
+      "explain": "在现实限制下切实可行 (viable) 与仅在理论上完美 (ideal) 的对比。",
+      "heroGlosses": [
+        "改善公交线路是建设地铁的一个非常可行的替代方案。",
+        "在理想的世界里，公共交通对每个人都应该是免费的。"
+      ],
+      "heroArrows": [
+        [
+          "切实可行的"
+        ],
+        [
+          "理论上完美的"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "城市农业的可行性",
+        "rows": [
+          {
+            "why": "它假设了完美的天气和无限的空间。"
+          },
+          {
+            "why": "它在现有的预算和空间限制内运作。"
+          }
+        ]
+      },
+      "note": "区分在现实世界约束下可行 (viable) 的方案与仅在理论上理想 (ideal) 的方案。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在 Task 2 段落中",
+    "subject": "拥堵收费与公共交通",
+    "paragraphGlosses": [
+      "在我看来，在大都市地区实施拥堵收费是非常有效的。尽管一些通勤者抱怨经济上的不利条件，但长期的环境效益超过了这些初始成本。减少交通拥堵可能会改善空气质量和公共健康。",
+      "因此，市政府应当优先投资公共交通网络。此类政策可以带来通勤习惯的永久性转变。尽管这一策略可能只能在一定程度上解决问题，但它仍然是迈向可持续城市规划的关键一步。"
+    ],
+    "entries": {
+      "e2": {
+        "meaning": "不利的情况或条件",
+        "watchFor": "不要与损害混淆；disadvantage 是指缺点或不利条件，而不是物理上的伤害。"
+      },
+      "e3": {
+        "meaning": "大于或比...更重要",
+        "watchFor": "使用该动词时，确保明确对比两件事物。"
+      },
+      "e4": {
+        "meaning": "很可能或预期会发生",
+        "watchFor": "避免将未来的事件说成绝对的事实；使用 'likely to' 来进行限定。"
+      },
+      "e6": {
+        "meaning": "将某事视为比其他事更重要",
+        "watchFor": "并不意味着完全忽略其他关注的领域。"
+      },
+      "e7": {
+        "meaning": "导致或引起某事的发生",
+        "watchFor": "在讨论刻意的政策目标或重大转变时使用。"
+      },
+      "e8": {
+        "meaning": "部分地；在有限的程度上",
+        "watchFor": "不要用来描述完全的成功或绝对的失败。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "“completely”一词表示绝对消除，这与“eliminate”相符，而非“mitigate”。",
+      "“Exacerbate”意为使问题恶化，这符合吸引更多交通流量的语境。",
+      "“legal requirement”意味着强制性规则，这正是“mandate”的定义。",
+      "对比在于完美的理论设想 (ideal) 与实际现实 (viable) 之间。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言人认为这项税收将达到什么效果？",
+        "options": [
+          "完全消除污染",
+          "减轻污染的影响"
+        ],
+        "transcriptGloss": "它不太可能消除这个问题，但肯定会减轻损害。",
+        "why": "发言人明确表示，税收将减轻 (mitigate) 而不是消除 (eliminate) 该问题。"
+      },
+      {
+        "id": "l2",
+        "question": "发言人对强制采用太阳能持什么观点？",
+        "options": [
+          "可能会引起公众抵制",
+          "这是最受欢迎的选择"
+        ],
+        "transcriptGloss": "如果我们激励人们采用太阳能，大家会自愿选择；但如果我们强制执行，我们可能会面临强烈抵制。",
+        "why": "发言人警告说，强制采用太阳能可能会导致公众的强烈抵制。"
+      }
+    ],
+    "confusableNote": "当你有所保留时，使用 'to some extent' 来限定你的同意程度，而 'entirely' 则不留任何怀疑的余地。"
+  },
+  "recap": [
+    "使用 'to some extent' 来限定你的立场并保持论点的可辩护性，避免绝对化的断言。",
+    "建议那些能减轻 (mitigate) 伤害的政策，而不是声称它们能完全消除 (eliminate) 复杂的社会问题。",
+    "评估某项干预措施是会加剧 (exacerbate) 局势，还是会缓解 (alleviate) 压力。",
+    "区分鼓励自愿行为 (incentivise) 与通过法律强制遵守 (mandate)。",
+    "将完美但不切实际的目标 (ideal) 与切实可行的解决方案 (viable) 进行对比。"
+  ]
+}

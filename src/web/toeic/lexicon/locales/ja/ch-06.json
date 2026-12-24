@@ -1,0 +1,362 @@
+{
+  "cards": [
+    {
+      "id": "shortlist-hire",
+      "patternTag": "Status chain",
+      "question": "新しいマネージャーはもう決まりましたか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、まだ選考中です",
+          "feedback": "その通りです。shortlist（候補者を絞り込む）は、候補者を数名に絞る段階を指します。最終的な採用決定（hire）はその後に行われます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、採用が決定しました",
+          "feedback": "まだ決まっていません。shortlistされた候補者は、採用が決定する前にさらに面接を受ける必要があります。"
+        }
+      ],
+      "explain": "shortlistは最終面接に進む少数の応募者を選び出すことを意味します。hireは正式に誰かを採用して仕事を任せることを意味します。",
+      "heroGlosses": [
+        "応募してきた70名の中から、5名の候補者を絞り込みました（shortlist）。",
+        "取締役会は、最も経験豊富な応募者を採用する（hire）ことに決定しました。"
+      ],
+      "heroArrows": [
+        [
+          "面接用に選抜"
+        ],
+        [
+          "仕事を任せる",
+          "高い適性あり"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 書類選考 (Screen)",
+            "sub": "履歴書の確認"
+          },
+          {
+            "label": "2. 候補絞り込み (Shortlist)",
+            "sub": "優秀な候補者の選抜"
+          },
+          {
+            "label": "3. 面接 (Interview)",
+            "sub": "スキルの評価"
+          },
+          {
+            "label": "4. 採用 (Hire)",
+            "sub": "内定通知の送付"
+          }
+        ]
+      },
+      "note": "TOEICの長文問題において、shortlist（候補者リストに残る）は初期の段階です。最終的な採用決定（hiring decision）や内定通知と混同しないようにしましょう。",
+      "dialogueGlosses": [
+        "募集職種の候補者は絞り込み（shortlist）終わりましたか？",
+        "はい、4名を選抜しました。金曜日までに1名を採用（hire）する予定です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "vacancy-position",
+      "patternTag": "Two senses",
+      "question": "この文脈における vacancy はどういう意味ですか？",
+      "choices": [
+        {
+          "id": "room",
+          "label": "空いている客室",
+          "feedback": "大正解です。ホテル業界において vacancy は「空室」を意味します。採用活動において、空きポジションや vacancy は「未充足の求人」を意味します。"
+        },
+        {
+          "id": "job",
+          "label": "ホテルでの求人",
+          "feedback": "注意しましょう。ホテルには vacancies（空室）がありませんが、本社のオフィスには open position（求人ポスト）があります。"
+        }
+      ],
+      "explain": "vacancy はホテルの空室、または未充足の求人の両方を指すことができます。position は特定の職務（役職）や、物理的な位置を指します。",
+      "heroGlosses": [
+        "マーケティング部門に欠員（vacancy）が1名あります。",
+        "研修セッションが始まる前に、プロジェクターの位置（position）を調整してください。"
+      ],
+      "heroArrows": [
+        [
+          "未充足の求人"
+        ],
+        [
+          "物理的な配置",
+          "ワークショップ"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "文脈で変わる採用・施設関連用語",
+        "headers": [
+          "単語",
+          "採用の文脈",
+          "施設の文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "未充足の職務・求人",
+            "senseB": "空いている客室"
+          },
+          {
+            "senseA": "職種名や役職",
+            "senseB": "物理的な位置"
+          },
+          {
+            "senseA": "応募受付中",
+            "senseB": "解錠されている・出入り可能"
+          }
+        ]
+      },
+      "note": "常に前後の単語を確認しましょう。fill a vacancy は「採用する」ことを指し、ホテルの看板にある no vacancies は「満室」を意味します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "経理部門のエントリーレベルの職務（position）について、欠員（vacancy）の募集を行っています。興味のあるスタッフは火曜日までに応募してください。"
+    },
+    {
+      "id": "qualification-requirement",
+      "patternTag": "Limit & time",
+      "question": "学士号しか持っていない応募者でも検討対象になりますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、それは必須条件です",
+          "feedback": "その通りです。requirement（必須要件）は、その職務に適格となるために満たさなければならない義務的な条件です。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、推薦状が良ければ対象になります",
+          "feedback": "不適切です。歓迎される資格（preferred qualifications）とは異なり、requirement（必須要件）は厳格に義務付けられています。"
+        }
+      ],
+      "explain": "requirement は満たさなければならない必須の条件です。qualification は、その人に適性があることを示す専門的な資格、スキル、または経験を指します。",
+      "heroGlosses": [
+        "彼女はその仕事に最適な資格や能力（qualifications）を持っています。",
+        "試験の受験資格（qualify）を得るには、求められる実務経験（required experience）を満たす必要があります。"
+      ],
+      "heroArrows": [
+        [
+          "スキルや資格"
+        ],
+        [
+          "必須の最低条件",
+          "資格を満たす"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "必須フィルター（例: 学位）",
+            "okLabel": "適格",
+            "blockedLabel": "不採用"
+          },
+          {
+            "sub": "優遇される資産（例: 追加の経験年数）",
+            "okLabel": "最優秀層",
+            "blockedLabel": "標準"
+          }
+        ]
+      },
+      "note": "mandatory（義務的な）、necessary（必要な）、must（〜しなければならない）といった単語に注目して要件（requirements）を見極めましょう。preferred（望ましい）や asset（強み）は、必須ではない資格・能力を示します。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "temporary-permanent",
+      "patternTag": "Schedule shift",
+      "question": "新しく採用された人は、その仕事をずっと続けることになりますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、その職務にはあらかじめ終了日が決まっています",
+          "feedback": "その通りです。一時的な代替要員（temporary）は、正規の従業員が戻ってくるまでの限られた期間だけ職務を務めます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、安定したキャリアのステップになります",
+          "feedback": "不適切です。一時的な（temporary）職務は期間が限定されており、終身・無期の（permanent）職務とは対照的です。"
+        }
+      ],
+      "explain": "temporary は期間が限定されていることを意味します。permanent は、あらかじめ決められた終了日がなく、無期限に継続することを意図していることを意味します。",
+      "heroGlosses": [
+        "彼らは繁忙期の混雑に対応するため、臨時（temporary）のスタッフを雇いました。",
+        "彼は試用期間（probationary period）が終了した後、正社員（permanent）としての職を受け入れました。"
+      ],
+      "heroArrows": [
+        [
+          "限定された期間"
+        ],
+        [
+          "無期雇用契約",
+          "最初の試用"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "契約形態",
+            "sub": "職務の期間"
+          },
+          {
+            "label": "有期雇用 (Temporary)",
+            "sub": "期間契約 / 季節雇用"
+          },
+          {
+            "label": "試用期間 (Probationary)",
+            "sub": "お試し期間"
+          },
+          {
+            "label": "無期雇用 (Permanent)",
+            "sub": "期間の定めのない契約"
+          }
+        ]
+      },
+      "note": "temporary / permanent（雇用の期間）と、part-time / full-time（週あたりの労働時間）を混同しないようにしましょう。派遣や臨時の労働者であっても、フルタイムの労働時間で働くことがあります。",
+      "dialogueGlosses": [
+        "この一時的な（temporary）配属は、将来的に本採用（permanent）になるのでしょうか？",
+        "はい、試用期間を無事に終えれば、無期雇用の契約を提示します。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "orientation-workshop",
+      "patternTag": "Two workplace senses",
+      "question": "このイベントは誰を対象に設計されていますか？",
+      "choices": [
+        {
+          "id": "new",
+          "label": "新しく入社した従業員",
+          "feedback": "その通りです。orientation（オリエンテーション）は、新しい参加者を歓迎し紹介するために特化した導入プログラムです。"
+        },
+        {
+          "id": "all",
+          "label": "新しいソフトウェアを学ぶ経験豊富なスタッフ",
+          "feedback": "不適切です。既存のスタッフが新しいスキルを学ぶ場合は、オリエンテーションではなく、研修セッション（training session）やワークショップに参加します。"
+        }
+      ],
+      "explain": "orientation は新入社員向けの導入プログラムです。training session は、特定のスキルを習得または向上させるために予定された時間です。",
+      "heroGlosses": [
+        "社員向けオリエンテーション（orientation）では、会社の就業規則について説明します。",
+        "新しいソフトウェアに関する、実践的な研修セッション（training session）を計画しました。"
+      ],
+      "heroArrows": [
+        [
+          "導入プログラム"
+        ],
+        [
+          "実践的な練習",
+          "スキル習得イベント"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "職場における学習イベントの比較",
+        "headers": [
+          "イベントの種類",
+          "主な対象者",
+          "主な目的"
+        ],
+        "rows": [
+          {
+            "senseA": "新しく採用された従業員",
+            "senseB": "歓迎および方針の紹介"
+          },
+          {
+            "senseA": "新規または既存のスタッフ",
+            "senseB": "特定の業務スキルの指導"
+          },
+          {
+            "senseA": "資格を持つ専門職",
+            "senseB": "資格・ライセンスの維持"
+          }
+        ]
+      },
+      "note": "文章の中に welcoming（歓迎）、introducing（紹介）、first day（初日）といった言葉があれば、それは orientation を指します。特定のツールやマニュアルの学習について言及されている場合は、training session です。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "採用およびオンボーディングに関する最新情報",
+    "paragraphGlosses": [
+      "このたびの採用（recruitment）活動が大変成功したことをお知らせいたします。優秀な8名の応募者を絞り込んだ（shortlist）後、部門マネージャーによる最終面接が完了しました。現在、3名の方に正式な内定通知（job offer）を送付しており、今週末までに内定を承諾（accept an offer）していただける見込みです。",
+      "新入社員（hire）は全員、11月1日に行われる必須のオリエンテーション（orientation）プログラムから勤務を開始します。この導入プログラムの後、3ヶ月間の試用期間（probationary period）に入ります。新しいチームメンバーを温かく迎えるために、更新されたオンボーディングマニュアル（manual）をあらかじめ確認しておいてください。"
+    ],
+    "entries": {
+      "recruitment": {
+        "meaning": "従業員を見つけ、惹きつけるプロセス",
+        "watchFor": "個人の採用決定ではなく、プロセスそのものを指します。"
+      },
+      "shortlist": {
+        "meaning": "さらなる評価のために、より小さなグループを選抜すること",
+        "watchFor": "shortlistされた候補者は、まだ採用されたわけではありません。"
+      },
+      "jobOffer": {
+        "meaning": "雇用の正式な提案（内定提示）",
+        "watchFor": "提示（offer）は、まだ承諾や契約の締結を意味するものではありません。"
+      },
+      "acceptAnOffer": {
+        "meaning": "提示された雇用条件に合意すること",
+        "watchFor": "単にオファーを受け取ったり検討したりすることとは異なります。"
+      },
+      "hire": {
+        "meaning": "新しく雇われた人（新入社員）",
+        "watchFor": "動詞（雇う）としても、名詞（採用された人）としても使われます。"
+      },
+      "orientation": {
+        "meaning": "新しい参加者のための導入プログラム",
+        "watchFor": "歓迎や紹介を目的としており、高度なスキル研修ではありません。"
+      },
+      "probationaryPeriod": {
+        "meaning": "雇用における最初の試用期間",
+        "watchFor": "お試しのステータスであり、無期雇用の契約を保証するものではありません。"
+      },
+      "manual": {
+        "meaning": "指示や手順が書かれた本や文書（手引書）",
+        "watchFor": "名詞では「ガイド・説明書」、形容詞では「手動の・手作業の」を意味します。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "面接がまだ継続中であるため、彼らは採用（hiring）ではなく、候補者の絞り込み（shortlisting）を行っている段階です。",
+      "職務にあらかじめ終了日が設定されているため、一時的な（temporary）雇用になります。",
+      "義務的な条件は、必須要件（requirements）に分類されます。",
+      "オリエンテーション（orientation）は、新入社員を歓迎するための導入プログラムです。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "応募者の現在の状況はどうなっていますか？",
+        "options": [
+          "最終面接の選考対象に選ばれました。",
+          "正式に採用が決定しました。"
+        ],
+        "transcriptGloss": "シニアアナリスト職の候補者リスト（shortlist）に、あなたが残ったことをお知らせいたします。",
+        "why": "shortlisted は面接の選考対象に残ったことを意味し、まだ採用されたわけではありません。"
+      },
+      {
+        "id": "lt-2",
+        "question": "どのような職種が募集されていますか？",
+        "options": [
+          "安定した、長期的な職務です。",
+          "誰かの代替を務める、短期的な職務です。"
+        ],
+        "transcriptGloss": "当部門では、物流チームの正社員（permanent）のポジションを募集しています。",
+        "why": "permanent は、あらかじめ決められた終了日のない長期的な職務を示します。"
+      }
+    ],
+    "confusableNote": "お知らせの中に manual（説明書）という単語がありました。annual は「年に1回の」という意味です。"
+  },
+  "recap": [
+    "shortlistは応募者グループを絞り込むことであり、hireは候補者を正式に雇用することです。",
+    "vacancyは空室または求人を意味し、positionは職務または物理的な位置を指します。",
+    "requirementsは必須の条件であり、qualificationsは適性を示す資格や能力です。",
+    "temporaryの職務には終了日がありますが、permanentの職務は継続的なものです。",
+    "orientationは新入社員を歓迎するものであり、training sessionはスタッフに特定のスキルを教えるものです。"
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "id": "24",
+  "domainId": "06",
+  "title": "Safety, Inspections & Health",
+  "subtitle": "Protective gear, emergency drills, hazard notices, and health coverage.",
+  "cards": [
+    {
+      "id": "injury-damage",
+      "number": 1,
+      "patternTag": "Safety outcome",
+      "termA": {
+        "text": "injury",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "damage",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "The warehouse manager reported minor damage to the forklift.",
+        "question": "Was any worker hurt?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, only the vehicle was harmed",
+            "isCorrect": true,
+            "feedback": "Correct. Damage refers to physical harm to objects or property, not people."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, a worker was injured",
+            "isCorrect": false,
+            "feedback": "Careful. Injury is used for people. Damage is used for property."
+          }
+        ]
+      },
+      "explain": "Use injury when a person is physically hurt. Use damage when an object, machine, or property is harmed.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The fallen crate caused severe "
+            },
+            {
+              "text": "damage",
+              "tone": "b",
+              "arrow": "harm to property",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to the conveyor belt."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Fortunately, no "
+            },
+            {
+              "text": "injury",
+              "tone": "a",
+              "arrow": "harm to a person",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " was reported "
+            },
+            {
+              "text": "after the slip",
+              "tone": "a",
+              "arrow": "workers are safe",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Safety Incident Classifications",
+        "headers": [
+          "Term",
+          "Target Affected",
+          "TOEIC Context"
+        ],
+        "rows": [
+          {
+            "word": "injury",
+            "senseA": "Employees or visitors",
+            "senseB": "Medical reports, first aid"
+          },
+          {
+            "word": "damage",
+            "senseA": "Equipment or facilities",
+            "senseB": "Maintenance costs, repairs"
+          },
+          {
+            "word": "near miss",
+            "senseA": "No one and nothing",
+            "senseB": "Safety warning, preventive action"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, look closely at the subject. If a machine is broken, it is",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "damaged",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". If a worker is bleeding or bruised, they have an",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "injury",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Did anyone suffer an "
+            },
+            {
+              "text": "injury",
+              "tone": "a"
+            },
+            {
+              "text": " during the chemical spill?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, but there was some "
+            },
+            {
+              "text": "damage",
+              "tone": "b"
+            },
+            {
+              "text": " to the floor tiles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evacuate-evacuation",
+      "number": 2,
+      "patternTag": "Action vs Event",
+      "termA": {
+        "text": "evacuate",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "evacuation",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "Staff must evacuate the building immediately when the alarm sounds.",
+        "question": "Is this an action or an event?",
+        "choices": [
+          {
+            "id": "action",
+            "label": "An action to perform",
+            "isCorrect": true,
+            "feedback": "Correct. Evacuate is the verb meaning to leave the unsafe area."
+          },
+          {
+            "id": "event",
+            "label": "A scheduled event",
+            "isCorrect": false,
+            "feedback": "Not quite. Evacuate is the action verb. Evacuation is the noun representing the event or process."
+          }
+        ]
+      },
+      "explain": "Evacuate is the physical action of leaving a dangerous place. Evacuation is the noun for the organized departure or drill.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We must "
+            },
+            {
+              "text": "evacuate",
+              "tone": "a",
+              "arrow": "leave the area",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the laboratory "
+            },
+            {
+              "text": "immediately",
+              "tone": "a",
+              "arrow": "urgent action",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The annual "
+            },
+            {
+              "text": "evacuation",
+              "tone": "b",
+              "arrow": "safety drill event",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is scheduled for next Tuesday."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Alarm Sounds",
+            "sub": "Emergency triggered",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Evacuate",
+            "sub": "Staff leave building",
+            "tone": "a"
+          },
+          {
+            "label": "3. Assemble",
+            "sub": "Gather at exit point",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Evacuation Complete",
+            "sub": "Headcount verified",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "TOEIC notices often announce an",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "evacuation drill",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". This is a practice run, meaning there is no real danger, but employees must still",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "evacuate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " the premises."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Safety Committee · Facility Operations",
+        "subject": "Scheduled Emergency Drill",
+        "parts": [
+          {
+            "text": "During the "
+          },
+          {
+            "text": "evacuation",
+            "tone": "b"
+          },
+          {
+            "text": " drill, please "
+          },
+          {
+            "text": "evacuate",
+            "tone": "a"
+          },
+          {
+            "text": " through the nearest emergency exit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazard-precaution",
+      "number": 3,
+      "patternTag": "Cause vs Prevention",
+      "termA": {
+        "text": "hazard",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "precaution",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "Wearing safety goggles is a necessary precaution in the lab.",
+        "question": "Is the precaution itself the danger?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is a safety step",
+            "isCorrect": true,
+            "feedback": "Correct. A precaution is an action taken beforehand to prevent danger."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is the threat",
+            "isCorrect": false,
+            "feedback": "Incorrect. The hazard is the threat. The precaution is the protective action."
+          }
+        ]
+      },
+      "explain": "A hazard is a source of potential danger. A precaution is a preventive action taken to avoid that danger.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The spilled oil on the floor is a serious "
+            },
+            {
+              "text": "hazard",
+              "tone": "a",
+              "arrow": "source of danger",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Taking a simple "
+            },
+            {
+              "text": "precaution",
+              "tone": "b",
+              "arrow": "preventive action",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " can prevent "
+            },
+            {
+              "text": "costly accidents",
+              "tone": "b",
+              "arrow": "reduces risk",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Identify Hazard",
+            "sub": "Wet floor / exposed wires",
+            "tone": "a",
+            "marker": "Risk Present",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "Danger Zone",
+            "blockedLabel": "Unsafe"
+          },
+          {
+            "label": "Take Precaution",
+            "sub": "Post warning sign / wear gear",
+            "tone": "b",
+            "marker": "Risk Managed",
+            "splitPct": 70,
+            "okSide": "right",
+            "okLabel": "Safe Zone",
+            "blockedLabel": "Protected"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember: "
+          },
+          {
+            "text": "hazards",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " are negative things to be removed or marked. "
+          },
+          {
+            "text": "Precautions",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " are positive actions or gear used to stay safe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "obstruct-clear",
+      "number": 4,
+      "patternTag": "Block vs Clear",
+      "termA": {
+        "text": "obstruct",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "clear the aisle",
+        "pos": "v phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Please do not obstruct the emergency exit with delivery boxes.",
+        "question": "Should the boxes stay in front of the exit?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, move them away",
+            "isCorrect": true,
+            "feedback": "Correct. Obstruct means to block. The exit must remain completely open."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they belong there",
+            "isCorrect": false,
+            "feedback": "Incorrect. Obstructing an exit is a safety violation. They must be moved."
+          }
+        ]
+      },
+      "explain": "To obstruct is to block a path or exit. To clear the aisle is to remove those blockages so people can pass safely.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Do not "
+            },
+            {
+              "text": "obstruct",
+              "tone": "a",
+              "arrow": "block the path",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the hallway with "
+            },
+            {
+              "text": "surplus inventory",
+              "tone": "a",
+              "arrow": "creates a barrier",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "clear the aisle",
+              "tone": "b",
+              "arrow": "remove all obstacles",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " before the safety inspectors arrive."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Walkway Safety Actions",
+        "headers": [
+          "Action",
+          "Result on Path",
+          "Safety Status"
+        ],
+        "rows": [
+          {
+            "word": "obstruct",
+            "senseA": "Blocks passage with items",
+            "senseB": "Violation / Hazard"
+          },
+          {
+            "word": "clear the aisle",
+            "senseA": "Removes items from path",
+            "senseB": "Compliant / Safe"
+          },
+          {
+            "word": "bypass",
+            "senseA": "Goes around an obstacle",
+            "senseB": "Temporary workaround"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1 photos, look for boxes or equipment. If they block a walkway, they "
+          },
+          {
+            "text": "obstruct",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " it. If the walkway is empty, workers have successfully "
+          },
+          {
+            "text": "cleared the aisle",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "These shipping pallets "
+            },
+            {
+              "text": "obstruct",
+              "tone": "a"
+            },
+            {
+              "text": " the main walkway."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "I will "
+            },
+            {
+              "text": "clear the aisle",
+              "tone": "b"
+            },
+            {
+              "text": " right away."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closed-status",
+      "number": 5,
+      "patternTag": "Closure Duration",
+      "termA": {
+        "text": "temporarily closed",
+        "pos": "adj phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "permanently closed",
+        "pos": "adj phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "The clinic is temporarily closed for routine maintenance today.",
+        "question": "Will the clinic open again?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, after maintenance",
+            "isCorrect": true,
+            "feedback": "Correct. Temporarily closed means it will reopen after a limited period."
+          },
+          {
+            "id": "no",
+            "label": "No, it is shut forever",
+            "isCorrect": false,
+            "feedback": "Incorrect. Permanently closed means it is shut forever. Temporarily means it is short-term."
+          }
+        ]
+      },
+      "explain": "Temporarily closed indicates a brief, limited shutdown with plans to reopen. Permanently closed means the facility is shut down for good.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The main laboratory is "
+            },
+            {
+              "text": "temporarily closed",
+              "tone": "a",
+              "arrow": "shut for a short time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " until Friday."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The old warehouse is "
+            },
+            {
+              "text": "permanently closed",
+              "tone": "b",
+              "arrow": "shut forever",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " after the "
+            },
+            {
+              "text": "structural failure",
+              "tone": "b",
+              "arrow": "will not reopen",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Temporarily Closed",
+            "sub": "Closed for repairs",
+            "tone": "a",
+            "marker": "Reopens Friday",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Open Again",
+            "blockedLabel": "Closed"
+          },
+          {
+            "label": "Permanently Closed",
+            "sub": "Facility shut down",
+            "tone": "b",
+            "marker": "No Reopening",
+            "splitPct": 80,
+            "okSide": "left",
+            "okLabel": "Closed",
+            "blockedLabel": "Closed"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "TOEIC questions often ask when a facility will reopen. If it is",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "temporarily closed",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", look for a specific date or time. If it is",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " "
+          },
+          {
+            "text": "permanently closed",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", it will not reopen."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Safety Operations · Plant 4",
+    "date": "October 14",
+    "subject": "Routine Inspection & Safety Compliance",
+    "paragraphs": [
+      [
+        {
+          "text": "To comply with local "
+        },
+        {
+          "text": "safety regulations",
+          "entryId": "safetyRegulations"
+        },
+        {
+          "text": ", all "
+        },
+        {
+          "text": "authorized personnel",
+          "entryId": "authorizedPersonnel"
+        },
+        {
+          "text": " must wear "
+        },
+        {
+          "text": "protective equipment",
+          "entryId": "protectiveEquipment"
+        },
+        {
+          "text": " when entering the assembly zone. Please pay close attention to the "
+        },
+        {
+          "text": "warning sign",
+          "entryId": "warningSign"
+        },
+        {
+          "text": " posted at the entrance, which indicates that "
+        },
+        {
+          "text": "safety goggles",
+          "entryId": "safetyGoggles"
+        },
+        {
+          "text": " are mandatory."
+        }
+      ],
+      [
+        {
+          "text": "During our "
+        },
+        {
+          "text": "routine inspection",
+          "entryId": "routineInspection"
+        },
+        {
+          "text": " yesterday, we noted several minor hazards. If you notice any issues, please file an "
+        },
+        {
+          "text": "incident report",
+          "entryId": "incidentReport"
+        },
+        {
+          "text": " immediately so we can take swift "
+        },
+        {
+          "text": "corrective action",
+          "entryId": "correctiveAction"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "safetyRegulations": {
+        "id": "safetyRegulations",
+        "term": "safety regulations",
+        "pos": "n phrase",
+        "meaning": "rules relating to safe conduct",
+        "commonUse": "comply with safety regulations",
+        "watchFor": "Rule exists does not prove everyone followed it.",
+        "spokenText": "All staff must comply with safety regulations."
+      },
+      "authorizedPersonnel": {
+        "id": "authorizedPersonnel",
+        "term": "authorized personnel",
+        "pos": "n phrase",
+        "meaning": "people with permission to enter or perform a task",
+        "commonUse": "authorized personnel only",
+        "watchFor": "Personnel means staff; personal is an adjective.",
+        "spokenText": "Only authorized personnel may enter the lab."
+      },
+      "protectiveEquipment": {
+        "id": "protectiveEquipment",
+        "term": "protective equipment",
+        "pos": "n phrase",
+        "meaning": "equipment intended to reduce exposure to harm",
+        "commonUse": "wear protective equipment",
+        "watchFor": "Available does not mean actually worn.",
+        "spokenText": "Please wear your protective equipment."
+      },
+      "warningSign": {
+        "id": "warningSign",
+        "term": "warning sign",
+        "pos": "n phrase",
+        "meaning": "sign indicating a danger or required caution",
+        "commonUse": "post a warning sign",
+        "watchFor": "A warning indicates risk, not proof an injury occurred.",
+        "spokenText": "We posted a warning sign near the wet floor."
+      },
+      "safetyGoggles": {
+        "id": "safetyGoggles",
+        "term": "safety goggles",
+        "pos": "n phrase",
+        "meaning": "protective eyewear",
+        "commonUse": "wear safety goggles",
+        "watchFor": "Provision does not establish they were used.",
+        "spokenText": "Safety goggles are required in this zone."
+      },
+      "routineInspection": {
+        "id": "routineInspection",
+        "term": "routine inspection",
+        "pos": "n phrase",
+        "meaning": "regular planned examination",
+        "commonUse": "conduct routine inspection",
+        "watchFor": "Regular inspection is not necessarily prompted by an incident.",
+        "spokenText": "The routine inspection is scheduled for Tuesday."
+      },
+      "incidentReport": {
+        "id": "incidentReport",
+        "term": "incident report",
+        "pos": "n phrase",
+        "meaning": "record of an event, often involving safety or interruption",
+        "commonUse": "file an incident report",
+        "watchFor": "An incident does not need to involve an injury.",
+        "spokenText": "Please file an incident report for the minor spill."
+      },
+      "correctiveAction": {
+        "id": "correctiveAction",
+        "term": "corrective action",
+        "pos": "n phrase",
+        "meaning": "measure to address an identified problem",
+        "commonUse": "take corrective action",
+        "watchFor": "Proposed action is not completed action.",
+        "spokenText": "We took corrective action to fix the broken railing."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-24-1",
+        "before": "The safety officer confirmed that the forklift collision caused minor ",
+        "options": [
+          "damage",
+          "injury"
+        ],
+        "correct": "damage",
+        "after": " to the loading dock door.",
+        "why": "The target is the loading dock door (property), so damage is correct."
+      },
+      {
+        "id": "sl-24-2",
+        "before": "In the event of a fire, employees must ",
+        "options": [
+          "evacuate",
+          "evacuation"
+        ],
+        "correct": "evacuate",
+        "after": " the building immediately.",
+        "why": "The sentence requires a verb (must evacuate) rather than a noun."
+      },
+      {
+        "id": "sl-24-3",
+        "before": "Wearing a hard hat is a standard safety ",
+        "options": [
+          "precaution",
+          "hazard"
+        ],
+        "correct": "precaution",
+        "after": " on active construction sites.",
+        "why": "Wearing a hard hat is a preventive action (precaution), not a danger (hazard)."
+      },
+      {
+        "id": "sl-24-4",
+        "before": "Do not leave equipment in the hallway where it might ",
+        "options": [
+          "obstruct",
+          "clear the aisle"
+        ],
+        "correct": "obstruct",
+        "after": " the emergency exit route.",
+        "why": "Leaving equipment in the hallway would block (obstruct) the exit route."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-24-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What did the safety team do?",
+        "options": [
+          "They took steps to reduce risk.",
+          "They ignored the danger."
+        ],
+        "correct": "They took steps to reduce risk.",
+        "transcript": [
+          {
+            "text": "The safety team took every "
+          },
+          {
+            "text": "precaution",
+            "tone": "b"
+          },
+          {
+            "text": " to avoid a hazard."
+          }
+        ],
+        "why": "Taking precautions means taking steps to reduce risk."
+      },
+      {
+        "id": "lt-24-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Can staff access the north wing next week?",
+        "options": [
+          "Yes, it will reopen.",
+          "No, it is permanently shut."
+        ],
+        "correct": "Yes, it will reopen.",
+        "transcript": [
+          {
+            "text": "The north wing is "
+          },
+          {
+            "text": "temporarily closed",
+            "tone": "a"
+          },
+          {
+            "text": " for inspections."
+          }
+        ],
+        "why": "Temporarily closed means it is shut for a short time and will reopen."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-24-1",
+      "promptBefore": "Only authorized ",
+      "options": [
+        "personnel",
+        "personal"
+      ],
+      "correct": "personnel",
+      "promptAfter": " are allowed to enter the laboratory.",
+      "contrastNote": "Personnel (with double 'n' and 'el') refers to staff or employees. Personal (with one 'n' and 'al') means private or individual."
+    }
+  },
+  "recap": [
+    {
+      "lead": "injury vs damage",
+      "summary": "Injury applies to physical harm to people, while damage applies to physical harm to property."
+    },
+    {
+      "lead": "evacuate vs evacuation",
+      "summary": "Evacuate is the action verb of leaving, while evacuation is the noun for the event or drill."
+    },
+    {
+      "lead": "hazard vs precaution",
+      "summary": "A hazard is the source of danger, whereas a precaution is the action taken to prevent it."
+    },
+    {
+      "lead": "obstruct vs clear the aisle",
+      "summary": "Obstruct means to block a path, while clearing the aisle means removing obstacles."
+    },
+    {
+      "lead": "temporarily vs permanently closed",
+      "summary": "Temporarily closed means a short-term shutdown with reopening, while permanently closed is forever."
+    }
+  ]
+}

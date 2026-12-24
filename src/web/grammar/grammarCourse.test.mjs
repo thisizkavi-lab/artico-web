@@ -9,6 +9,7 @@ import {
   resolveGrammarChapterId,
 } from './curriculum.ts'
 import { evaluateYourTurn, isTransformCorrect } from './evaluators.ts'
+import { getExamFocusChapters, IELTS_GRAMMAR_IDS, TOEIC_GRAMMAR_IDS } from './examFocus.ts'
 import { sanitizeGrammarState } from './grammarState.ts'
 import { loadGrammarSection } from './sectionLoader.ts'
 import { buildGrammarWorksheetPdf } from './worksheetPdf.ts'
@@ -445,4 +446,25 @@ test('All 175 Essential Grammar chapters have studio MP3 sprites on disk and val
     }
   }
   assert.ok(totalCues >= 2300, `Expected >= 2300 verified cues across 175 chapters, got ${totalCues}`)
+})
+
+test('Curated IELTS and TOEIC focus subsets map cleanly to non-basic Essential Grammar chapters', () => {
+  for (const [label, ids, focus] of [
+    ['IELTS', IELTS_GRAMMAR_IDS, 'ielts'],
+    ['TOEIC', TOEIC_GRAMMAR_IDS, 'toeic'],
+  ]) {
+    assert.equal(ids.length, 32, `${label} should curate 32 chapters`)
+    assert.equal(new Set(ids).size, ids.length, `${label} has duplicate chapter ids`)
+    const chapters = getExamFocusChapters(focus)
+    assert.equal(chapters.length, 32, `${label} chapter lookup mismatch`)
+    let prev = 0
+    for (const ch of chapters) {
+      assert.ok(ch.number >= 75, `${label} chapter ${ch.id} should skip basic A1/A2 chapters`)
+      assert.ok(ch.number > prev, `${label} chapters should be strictly ascending`)
+      prev = ch.number
+    }
+  }
+  assert.equal(sanitizeGrammarState({ examFocus: 'ielts' }).examFocus, 'ielts')
+  assert.equal(sanitizeGrammarState({ examFocus: 'toeic' }).examFocus, 'toeic')
+  assert.equal(sanitizeGrammarState({ examFocus: 'invalid' }).examFocus, null)
 })

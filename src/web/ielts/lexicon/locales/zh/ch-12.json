@@ -1,0 +1,356 @@
+{
+  "cards": [
+    {
+      "id": "salutation-alignment",
+      "patternTag": "Openings & sign-offs",
+      "question": "我应该使用哪种称呼和落款组合？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Dear Sir or Madam / Yours faithfully",
+          "feedback": "当收件人姓名未知时，以 'Dear Sir or Madam' 开头，并以 'Yours faithfully' 结尾。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Dear Ms Sato / Yours sincerely",
+          "feedback": "只有在提供或已知具体姓名时，才使用具体姓名和 'Yours sincerely'。"
+        }
+      ],
+      "explain": "在雅思普通培训类（G类）正式书信中，未知的收件人需要使用 'Dear Sir or Madam' 和 'Yours faithfully'。已知的收件人则需要使用其称呼和姓氏，并配合 'Yours sincerely'。",
+      "heroGlosses": [
+        "由于不知道经理的名字，我以 Dear Sir or Madam 开头，并以 Yours faithfully 结尾。",
+        "我将信件写给 Dear Ms Sato，并以 Yours sincerely 署名。"
+      ],
+      "heroArrows": [
+        [
+          "未知收件人"
+        ],
+        [
+          "已知姓名收件人"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "称呼与落款对齐规范",
+        "headers": [
+          "收件人状态",
+          "称呼",
+          "落款"
+        ],
+        "rows": [
+          {
+            "senseA": "Dear Sir or Madam",
+            "senseB": "Yours faithfully"
+          },
+          {
+            "senseA": "Dear Ms Sato / Mr Smith",
+            "senseB": "Yours sincerely"
+          },
+          {
+            "senseA": "Dear Ken",
+            "senseB": "Best wishes / Warm regards"
+          }
+        ]
+      },
+      "note": "请务必将开头称呼与正确的结尾落款相对应：未知的收件人使用 Yours faithfully，而已知的收件人使用 Yours sincerely。",
+      "dialogueGlosses": [],
+      "noticeGloss": "给当地议会写一封信。如果您不知道官员的名字，请以 Dear Sir or Madam 开头。"
+    },
+    {
+      "id": "polite-firmness",
+      "patternTag": "Polite firmness",
+      "question": "哪种表达方式能保持坚定、礼貌且正式的语气？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "I would appreciate it if you could resolve this today.",
+          "feedback": "这既坚定、正式又礼貌，在语体合适度方面得分更高。"
+        },
+        {
+          "id": "opt-b",
+          "label": "I demand that you resolve this today.",
+          "feedback": "这听起来过于强势和无礼，可能会降低您的语气得分。"
+        }
+      ],
+      "explain": "正式的投诉信需要做到礼貌而坚定。像 'I would appreciate' 这样的短语表达了紧迫性，同时不会显得有敌意，而 'I demand' 则违背了所要求的礼貌语气。",
+      "heroGlosses": [
+        "如蒙您对此事给予及时关注，我将不胜感激。",
+        "避免写 I demand a refund，因为这太具对抗性了。"
+      ],
+      "heroArrows": [
+        [
+          "礼貌请求"
+        ],
+        [
+          "攻击性语气"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "礼貌坚定 vs 强硬要求",
+        "headers": [
+          "语气",
+          "例句表达",
+          "雅思影响"
+        ],
+        "rows": [
+          {
+            "senseA": "I would appreciate it if you could...",
+            "senseB": "在任务完成度与语气上得分高"
+          },
+          {
+            "senseA": "I demand that you immediately...",
+            "senseB": "因语体不当而降低得分"
+          }
+        ]
+      },
+      "note": "使用条件句请求来保持说服力，而无需诉诸无礼的要求。",
+      "dialogueGlosses": [
+        "我该如何要求退还押金？",
+        "写 'I would appreciate the return of my deposit'，而不是 'I demand' 它。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "complaint-resolution",
+      "patternTag": "Complaint resolution",
+      "question": "哪个动词描述的是解决物理问题本身？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "rectify",
+          "feedback": "rectify 意为纠正或修复故障或错误。"
+        },
+        {
+          "id": "opt-b",
+          "label": "compensate",
+          "feedback": "compensate 意为赔偿损失或不便。"
+        }
+      ],
+      "explain": "“rectify” 意为纠正或修复故障或错误。“compensate” 意为提供资金或其他形式的赔偿，以弥补损失或不便。",
+      "heroGlosses": [
+        "我们将立即采取措施修复管道缺陷。",
+        "航空公司同意就行李延误对我们进行赔偿。"
+      ],
+      "heroArrows": [
+        [
+          "修复故障"
+        ],
+        [
+          "赔偿损失"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 报告故障",
+            "sub": "通知房东/经理"
+          },
+          {
+            "label": "2. 纠正/修复",
+            "sub": "修理或纠正缺陷"
+          },
+          {
+            "label": "3. 赔偿",
+            "sub": "为所造成的额外损失付款"
+          }
+        ]
+      },
+      "note": "在要求物理或行政上的修复时使用 rectify，在要求经济补偿时使用 compensate。",
+      "dialogueGlosses": [
+        "房东会修复天花板的漏水问题吗？",
+        "是的，而且他们必须赔偿我们因地毯损坏造成的损失。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "problem-nouns",
+      "patternTag": "Problem nouns",
+      "question": "哪个名词最适合描述火车时刻表的系统性瘫痪？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "disruption",
+          "feedback": "disruption 指的是服务或日程的系统性中断。"
+        },
+        {
+          "id": "opt-b",
+          "label": "inconvenience",
+          "feedback": "inconvenience 指的是给个人带来的麻烦或困扰。"
+        }
+      ],
+      "explain": "使用 'disruption' 表示服务、日程或系统的系统性中断。使用 'inconvenience' 表示给个人带来的困扰、麻烦或额外负担。",
+      "heroGlosses": [
+        "对于此次延误可能给您带来的任何不便，我深表歉意。",
+        "暴风雨对当地铁路网造成了严重的中断。"
+      ],
+      "heroArrows": [
+        [
+          "个人困扰"
+        ],
+        [
+          "系统性瘫痪"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "问题名词对比",
+        "headers": [
+          "名词",
+          "侧重点",
+          "典型语境"
+        ],
+        "rows": [
+          {
+            "senseA": "个人的麻烦或困扰",
+            "senseB": "向客户道歉"
+          },
+          {
+            "senseA": "系统性或日程瘫痪",
+            "senseB": "火车延误、停电"
+          }
+        ]
+      },
+      "note": "区分客户感受到的个人不便（inconvenience）与影响服务的系统性中断（disruption）。",
+      "dialogueGlosses": [],
+      "noticeGloss": "对于目前北线中断给您带来的任何不便，我们深表歉意。"
+    },
+    {
+      "id": "register-alignment",
+      "patternTag": "Register alignment",
+      "question": "哪个短语更适合用于高度正式的请求？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "at your earliest convenience",
+          "feedback": "这是要求采取行动的标准、礼貌且正式的表达。"
+        },
+        {
+          "id": "opt-b",
+          "label": "as soon as possible",
+          "feedback": "在专业书信中，这听起来可能过于苛求或不够正式。"
+        }
+      ],
+      "explain": "'At your earliest convenience' 是要求采取行动的标准、礼貌且正式的表达。'As soon as possible'（或 ASAP）在专业书信中听起来可能过于苛求或不够正式。",
+      "heroGlosses": [
+        "请在您方便时尽早将签署的合同寄回。",
+        "如果你能尽快帮我搬家，请告诉我。"
+      ],
+      "heroArrows": [
+        [
+          "礼貌正式的请求"
+        ],
+        [
+          "非正式 / 紧急"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "语体对齐",
+        "headers": [
+          "短语",
+          "语体",
+          "最佳适用场景"
+        ],
+        "rows": [
+          {
+            "senseA": "高度正式",
+            "senseB": "给官员、房东或大学的信件"
+          },
+          {
+            "senseA": "中性 / 紧急",
+            "senseB": "给朋友的半正式或个人信件"
+          }
+        ]
+      },
+      "note": "将您请求的紧迫性与语体相匹配：正式信件中使用 at your earliest convenience，个人或非正式信件中则保留使用 as soon as possible。",
+      "dialogueGlosses": [
+        "我应该要求尽快回复吗？",
+        "不，写 'at your earliest convenience' 以保持正式。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在G类书信中",
+    "subject": "租住公寓的供暖故障",
+    "paragraphGlosses": [
+      "Dear Sir or Madam, 我写此信是为了投诉我公寓里的供暖安排。",
+      "该系统于周一发生故障，造成了严重的中断，导致我无法为客厅供暖。",
+      "如蒙您能在方便时尽早修复这一故障，我将不胜感激。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "收件人姓名未知时使用的正式问候语",
+        "watchFor": "在信末务必与 'Yours faithfully' 搭配使用。"
+      },
+      "e2": {
+        "meaning": "对某事表示不满或烦恼",
+        "watchFor": "避免说 'complain for' 或 'make a complain'。"
+      },
+      "e3": {
+        "meaning": "事情计划或组织的方式",
+        "watchFor": "不要与 'arrange'（动词）混淆。"
+      },
+      "e4": {
+        "meaning": "对某事正常流程或活动的干扰/中断",
+        "watchFor": "使用 'disruption to'，而不是 'disruption of' 或 'disruption for'。"
+      },
+      "e5": {
+        "meaning": "缺乏做某事的能力、手段或机会",
+        "watchFor": "后面务必接动词原形（例如 'unable to attend'）。"
+      },
+      "e6": {
+        "meaning": "对……表示感激",
+        "watchFor": "通常后接 'it if you could' 或直接接名词。"
+      },
+      "e7": {
+        "meaning": "纠正、修复或补救问题或错误",
+        "watchFor": "不要用于简单物品的物理修理（如 'rectify a chair'）；应针对情况、错误或系统使用。"
+      },
+      "e8": {
+        "meaning": "在对您而言方便或合适的时候尽早",
+        "watchFor": "不要在给朋友的非正式信件中使用；应使用 'as soon as you can' 代替。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "以 'Dear Sir or Madam' 开头的信件必须以 'Yours faithfully' 结尾。",
+      "与动词 'complain' 连用的正确介词是 'about'。",
+      "'Rectify' 意为纠正或修复物理故障，而 'compensate' 意为赔偿损失。",
+      "相比于更紧急/非正式的 'as soon as possible'，'At your earliest convenience' 是更受推荐的正式表达方式。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "说话者请求的是什么？",
+        "options": [
+          "系统的物理修复",
+          "针对该麻烦的经济赔偿"
+        ],
+        "transcriptGloss": "如蒙您今天能派人来修复锅炉的问题，我将不胜感激。",
+        "why": "说话者使用 'rectify the problem' 来请求修理，而不是经济赔偿。"
+      },
+      {
+        "id": "l2",
+        "question": "说话者写信的原因是什么？",
+        "options": [
+          "报告个人不便",
+          "报告系统性的服务中断"
+        ],
+        "transcriptGloss": "正在进行的供水工程对整个街区的供水造成了重大中断。",
+        "why": "说话者强调了影响整个街区的 'disruption to the supply'（供水中断），这是一个系统性问题。"
+      }
+    ],
+    "confusableNote": "使用 'inconvenience' 表示轻微的个人困扰，使用 'disruption' 表示系统性或大范围的中断。"
+  },
+  "recap": [
+    "未知的收件人使用 Yours faithfully；已知的收件人使用 Yours sincerely。",
+    "礼貌的条件句请求能保持坚定且易得高分的正式语气，这与具有攻击性的要求不同。",
+    "Rectify 意为纠正或修复故障；compensate 意为赔偿损失或麻烦。",
+    "Inconvenience 指个人困扰；disruption 指系统性的服务瘫痪。",
+    "At your earliest convenience 是标准的正式结尾请求；as soon as possible 则较为非正式。"
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "opposite-vs-adjacent-to",
+      "patternTag": "地图导向",
+      "question": "哪一个词描述了学生会与图书馆之间的位置关系？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "opposite",
+          "feedback": "Opposite 表示隔着一个开放空间、道路或走廊相对。"
+        },
+        {
+          "id": "opt-b",
+          "label": "adjacent to",
+          "feedback": "Adjacent to 意为共享一条边界或一面墙，在此处不正确。"
+        }
+      ],
+      "explain": "Opposite 意为隔着空间、道路或走廊相对，而 adjacent to 则意为紧邻或共享边界。",
+      "heroGlosses": [
+        "阶梯教室在主食堂对面。",
+        "研讨室与实验室相邻。"
+      ],
+      "heroArrows": [
+        [
+          "隔着...相对"
+        ],
+        [
+          "紧邻"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "雅思地图题中的空间关系",
+        "headers": [
+          "关系",
+          "空间布局",
+          "雅思地图线索"
+        ],
+        "rows": [
+          {
+            "senseA": "隔着道路或走廊相对",
+            "senseB": "从你的参考点直接向正对面看"
+          },
+          {
+            "senseA": "共享一面墙或边界",
+            "senseB": "在同一侧的隔壁"
+          }
+        ]
+      },
+      "note": "请务必检查是否有道路或走廊将两个位置隔开，以此来区分 opposite 和 adjacent to。",
+      "dialogueGlosses": [
+        "衣帽间是在主入口旁边吗？",
+        "不，它在接待处对面，就在主走廊的另一侧。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "turn-left-vs-on-your-left",
+      "patternTag": "路线视角",
+      "question": "说话者是否指示你改变步行方向？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "是的，向左转",
+          "feedback": "说话者说野餐区在你的左侧 (on your left)，这是一个静态位置，而不是转弯。"
+        },
+        {
+          "id": "opt-b",
+          "label": "没有，它在你的左侧",
+          "feedback": "On your left 表示物体相对于你当前路径的位置，无需转弯。"
+        }
+      ],
+      "explain": "Turn left 是一个需要你改变行进方向的动作，而 on your left 则是描述地标相对于你当前向前移动时的静态位置。",
+      "heroGlosses": [
+        "在交叉路口，你应该向左转才能找到花园。",
+        "当你沿着走廊往前走时，办公室就在你的左侧。"
+      ],
+      "heroArrows": [
+        [
+          "改变方向"
+        ],
+        [
+          "在你的左侧"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 进入并定位",
+            "sub": "面向行进方向"
+          },
+          {
+            "label": "2. 向前移动",
+            "sub": "经过沿途的地标"
+          },
+          {
+            "label": "3. 确定侧边",
+            "sub": "识别你左侧/右侧的物品"
+          },
+          {
+            "label": "4. 转弯 (若有指示)",
+            "sub": "只有在被告知向左转时才改变方向"
+          }
+        ]
+      },
+      "note": "请仔细聆听，以区分向左转 (turn left) 的动作与在左侧 (on your left) 的静态位置。",
+      "dialogueGlosses": [],
+      "noticeGloss": "从双扇门进入，穿过接待处继续直行，研讨室就在你的左侧，就在庭院的前面。"
+    },
+    {
+      "id": "agree-on-vs-rule-out",
+      "patternTag": "教程决策",
+      "question": "学生们决定使用调查问卷了吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "是的，他们就此达成了一致",
+          "feedback": "他们将其排除了 (ruled it out)，这意味着他们决定不使用它。"
+        },
+        {
+          "id": "opt-b",
+          "label": "没有，他们将其排除了",
+          "feedback": "排除 (ruling out) 一个选项意味着将其从考虑范围中剔除。"
+        }
+      ],
+      "explain": "Agree on 意为达成共同决定以接受某个选项，而 rule out 意为将某个选项从考虑范围中排除。",
+      "heroGlosses": [
+        "我们设法就最终的陈述主题达成了一致。",
+        "由于缺乏文献来源，我们不得不排除了第一个选项。"
+      ],
+      "heroArrows": [
+        [
+          "达成共识"
+        ],
+        [
+          "排除"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "第三部分 教程决策追踪",
+        "rows": [
+          {
+            "why": "他们排除了个人陈述，转而选择论文。"
+          },
+          {
+            "why": "两位发言者都接受了这最终的选择。"
+          }
+        ]
+      },
+      "note": "在第三部分中，发言者经常讨论多个选项；在确定他们最终达成一致 (agree on) 的内容之前，请先追踪他们排除 (rule out) 了什么。",
+      "dialogueGlosses": [
+        "我们应该在陈述中使用调查数据吗？",
+        "实际上，由于样本量太小，我们应该排除那个选项，转而就案例研究达成一致。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "however-vs-moreover",
+      "patternTag": "讲座路标",
+      "question": "第二个分句是与第一个分句形成对比，还是支持第一个分句？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "形成对比",
+          "feedback": "Moreover 用于添加支持性信息，而不是进行对比。"
+        },
+        {
+          "id": "opt-b",
+          "label": "支持它",
+          "feedback": "Moreover 标志着一个额外的、起强化作用的观点，用以支持先前的陈述。"
+        }
+      ],
+      "explain": "However 标志着对比、修正或反驳，而 moreover 则标志着对当前观点的补充或强化。",
+      "heroGlosses": [
+        "结果令人鼓舞；然而，还需要更多的研究。",
+        "该理论很完美；此外，它还得到了实证数据的支持。"
+      ],
+      "heroArrows": [
+        [
+          "然而 / 但是"
+        ],
+        [
+          "此外 / 而且"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "第四部分 话语标记语",
+        "headers": [
+          "路标类型",
+          "功能",
+          "常见雅思例词"
+        ],
+        "rows": [
+          {
+            "senseA": "标志着对比或反驳",
+            "senseB": "but, on the other hand, yet"
+          },
+          {
+            "senseA": "添加支持或强化的观点",
+            "senseB": "furthermore, in addition, besides"
+          }
+        ]
+      },
+      "note": "在第四部分的讲座中，however 提示你视角将发生转变，而 moreover 则表明发言者正在对同一论点进行扩展。",
+      "dialogueGlosses": [],
+      "noticeGloss": "绿带倡议成功保护了当地的生物多样性；然而，它限制了住宅开发。此外，基础设施成本也显著上升。"
+    },
+    {
+      "id": "correlated-with-vs-caused-by",
+      "patternTag": "讲座证据",
+      "question": "该研究是否证明空气污染是入院治疗的直接原因？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "是的，它是直接原因",
+          "feedback": "相关性不等于因果关系；可能还涉及其他因素。"
+        },
+        {
+          "id": "opt-b",
+          "label": "没有，它只是相关",
+          "feedback": "Correlated with 意味着存在统计学上的联系，但直接的因果关系并未得到证实。"
+        }
+      ],
+      "explain": "Correlated with 表示两个变量之间存在统计学上的关联或联系，而 caused by 则表示直接的、已证实的因果关系。",
+      "heroGlosses": [
+        "温度升高与能源消耗增加呈正相关。",
+        "停电是由严重的雷击引起的。"
+      ],
+      "heroArrows": [
+        [
+          "与...有联系"
+        ],
+        [
+          "直接由于"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "科学证据分析",
+        "rows": [
+          {
+            "why": "相关性并不意味着直接的因果关系。"
+          },
+          {
+            "why": "文本明确指出了直接的因果联系。"
+          }
+        ]
+      },
+      "note": "在第四部分的单选题中要特别小心：发言者经常提到两个因素相互关联 (correlated with)，但考试选项可能会错误地声称其中一个是另一个引起的 (caused by)。",
+      "dialogueGlosses": [
+        "讲师说，屏幕时间的增加与睡眠质量差相关。",
+        "是的，但她警告说，睡眠问题不一定仅仅是由屏幕引起的。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在场馆指南中",
+    "subject": "游客路线与项目规划",
+    "paragraphGlosses": [
+      "欢迎来到植物园。当您穿过主入口时，您会发现接待处就在您的正前方。如果您沿着主要的人行通道继续直行，您会在右侧看到热带温室。该温室正对着位于您左侧的玫瑰园。",
+      "对于我们的野外项目，我们需要在两条主通道交叉的路口汇合。研究实验室位于木制展馆内，该展馆与主展览厅相邻。让我们确保在辅导课开始前不要迷路。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "人们进入场馆的地点或大门",
+        "watchFor": "不要将主入口与侧面的紧急出口混淆。"
+      },
+      "e2": {
+        "meaning": "游客获取信息的接待区域或服务台",
+        "watchFor": "请听清在到达接待处之前还是之后需要转弯。"
+      },
+      "e3": {
+        "meaning": "根据听者的行进方向，位于其右侧",
+        "watchFor": "这是相对于你的移动而言的，而不是固定的罗盘方向。"
+      },
+      "e4": {
+        "meaning": "正对或在参考点的另一侧",
+        "watchFor": "确保有两个位置之间隔着一条走廊或道路。"
+      },
+      "e5": {
+        "meaning": "在不转弯的情况下继续朝同一方向向前移动",
+        "watchFor": "如果被告知继续直行，请不要在第一个交叉路口转弯。"
+      },
+      "e6": {
+        "meaning": "紧邻或共享一面墙或边界",
+        "watchFor": "与 opposite 不同，相邻的建筑之间没有道路或走廊隔开。"
+      },
+      "e7": {
+        "meaning": "在两条或多条道路、公路或走廊相交的地点",
+        "watchFor": "请听清在交叉路口应该向左转还是向右转。"
+      },
+      "e8": {
+        "meaning": "专供行人行走的指定路线，禁止车辆通行",
+        "watchFor": "区分人行通道与主自行车道。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Opposite 是正确的，因为咖啡馆和礼品店隔着大厅相对。",
+      "Turn left 是在交叉路口改变方向所需的动作动词短语。",
+      "Agree on 是正确的，因为他们接受了该提议作为最终决定。",
+      "Correlated with 是正确的，因为观察到了统计学上的联系，但其他因素导致无法证实直接的因果关系。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "行政办公室位于哪里？",
+        "options": [
+          "在主大厅对面",
+          "与主大厅相邻"
+        ],
+        "transcriptGloss": "行政办公室与主大厅相邻，共享其西侧墙壁。",
+        "why": "共享一面墙意味着它是相邻的 (adjacent to)，而不是在对面 (opposite)。"
+      },
+      {
+        "id": "l2",
+        "question": "学生们对陈述主题做出了什么决定？",
+        "options": [
+          "他们就海岸侵蚀主题达成了一致。",
+          "他们排除了海岸侵蚀主题。"
+        ],
+        "transcriptGloss": "我们最初考虑了海岸侵蚀，但由于缺乏近期数据，我们不得不将其排除了。",
+        "why": "由于数据限制，他们拒绝了海岸侵蚀这一主题。"
+      }
+    ],
+    "confusableNote": "相关性 (correlation) 表示统计学上的关系，而因果关系 (causation) 则需要证明存在直接且排他的机制。"
+  },
+  "recap": [
+    "Opposite 意为隔着空间相对，而 adjacent to 则意为共享一条边界或一面墙。",
+    "Turn left 是改变方向的动作，而 on your left 则是描述相对于你视角的静态位置。",
+    "Agree on 表示接受某个选项，而 rule out 则表示将其从考虑范围中排除。",
+    "However 引入对比性观点，而 moreover 则为论点添加支持性信息。",
+    "Correlated with 表明相互关联的关系，而 caused by 则表示直接的因果联系。"
+  ]
+}

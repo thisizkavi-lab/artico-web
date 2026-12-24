@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "teen-vs-ty",
+      "patternTag": "-teen vs -ty",
+      "question": "注册费的正确价格是多少？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "£30",
+          "feedback": "说话者使用了短促、无重音的结尾 'thirty'，且末尾没有鼻音。"
+        },
+        {
+          "id": "opt-b",
+          "label": "£13",
+          "feedback": "Thirteen 会有明显的末尾鼻音 /n/，且主重音在第二个音节上。"
+        }
+      ],
+      "explain": "区分以 -teen 和 -ty 结尾的数字是雅思听力中的经典难点。请注意听 -teen 中强烈的末尾鼻音 /n/ 和后置重音，而 -ty 则是以元音结尾的短促、无重音音节。",
+      "heroGlosses": [
+        "价格是13英镑，不是30英镑。",
+        "我们的旅行团正好还剩30个名额。"
+      ],
+      "heroArrows": [
+        [
+          "13 (重读 -teen)"
+        ],
+        [
+          "30 (非重读 -ty)"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "重音与结尾对比",
+        "headers": [
+          "数字对",
+          "Teen 结尾 (长音 / 重读)",
+          "Ty 结尾 (短音 / 非重读)"
+        ],
+        "rows": [
+          {
+            "senseA": "thir-TEEN (强 /n/ 音)",
+            "senseB": "THIR-ty (短 /i/ 或 /ee/ 音)"
+          },
+          {
+            "senseA": "four-TEEN (强 /n/ 音)",
+            "senseB": "FOR-ty (短 /i/ 或 /ee/ 音)"
+          },
+          {
+            "senseA": "fif-TEEN (强 /n/ 音)",
+            "senseB": "FIF-ty (短 /i/ 或 /ee/ 音)"
+          }
+        ]
+      },
+      "note": "务必通过听末尾的鼻音 /n/ 来识别 teen 数字，并结合上下文线索 (如常见的团体人数或合理的价位) 进行判断。",
+      "dialogueGlosses": [
+        "您能确认一下团队人数是30人吗？",
+        "不，是13人，所以我们只需要一辆小型面包车。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "quarter-vs-three-quarters",
+      "patternTag": "Fractions & decimals",
+      "question": "赞成新图书馆的居民比例是多少？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "75%",
+          "feedback": "Three quarters 相当于 0.75 或 75%。"
+        },
+        {
+          "id": "opt-b",
+          "label": "25%",
+          "feedback": "A quarter 相当于 0.25 或 25%。"
+        }
+      ],
+      "explain": "在雅思学术类写作 Task 1 和听力 Section 4 中，分数经常会被口头读出。你必须能够瞬间将口头表达的分数 (如 'a quarter' 或 'three quarters') 对应到它们的小数或百分比形式。",
+      "heroGlosses": [
+        "只花掉了四分之一的预算。",
+        "班里将近四分之三的人通过了。"
+      ],
+      "heroArrows": [
+        [
+          "0.25 或 25%"
+        ],
+        [
+          "0.75 或 75%"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "口头分数与小数的对应",
+        "takeaway": "在听力图表题中，听到 'quarter' 对应 0.25，听到 'three quarters' 对应 0.75。",
+        "bars": [
+          {
+            "note": "四分之一"
+          },
+          {
+            "note": "二分之一"
+          },
+          {
+            "note": "四分之三"
+          }
+        ]
+      },
+      "note": "在记录数据摘要时，要随时准备好将分数转换为百分比或小数。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "per-person-vs-total-fee",
+      "patternTag": "Unit basis",
+      "question": "如果一个四口之家入场，他们支付的最经济的费率是多少？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "40美元的总费用",
+          "feedback": "40美元的总费用比四个人按每人15美元计算 (共60美元) 更便宜。"
+        },
+        {
+          "id": "opt-b",
+          "label": "15美元的单人费率",
+          "feedback": "按每人15美元支付会导致总额高达60美元。"
+        }
+      ],
+      "explain": "雅思听力 Section 1 经常考查单价与总价的对比。你必须区分个人费用 (per person、per night) 与全包的总费用。",
+      "heroGlosses": [
+        "每人费用为10英镑，总费用为40英镑。",
+        "总费用已包含所有设备租赁费。"
+      ],
+      "heroArrows": [
+        [
+          "每人"
+        ],
+        [
+          "全包费用"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "个人费率",
+            "okLabel": "单人",
+            "blockedLabel": "团体"
+          },
+          {
+            "sub": "全包费用",
+            "okLabel": "全部",
+            "blockedLabel": "单人"
+          }
+        ]
+      },
+      "note": "注意区分 each、individual 或 per head 等词与 flat rate、total 或 package 等词。",
+      "dialogueGlosses": [
+        "入场费是每人15英镑吗？",
+        "不，那是整个四人团体的总费用。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "by-friday-vs-until-friday",
+      "patternTag": "Cutoff vs duration",
+      "question": "最晚什么时候可以提交反馈表？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "周四上午",
+          "feedback": "说话者明确表示表格必须在 'by Thursday morning' (周四上午之前) 提交。"
+        },
+        {
+          "id": "opt-b",
+          "label": "周五",
+          "feedback": "周五是展览结束的时间，而不是提交表格的截止日期。"
+        }
+      ],
+      "explain": "'By' 表示截止日期 (在特定时间或之前)，而 'until' 表示持续到该时间点。混淆这两者会导致在预订表单中写错日期。",
+      "heroGlosses": [
+        "请在周五前提交。",
+        "课程一直持续到周五。"
+      ],
+      "heroArrows": [
+        [
+          "最晚截止日期"
+        ],
+        [
+          "一直到周五"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "最晚截止日期",
+            "okLabel": "在...或之前",
+            "blockedLabel": "太迟"
+          },
+          {
+            "sub": "持续时间",
+            "okLabel": "持续进行至",
+            "blockedLabel": "之后停止"
+          }
+        ]
+      },
+      "note": "用 by 表示有期限的一次性动作，用 until 表示持续的状态。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "half-past-vs-quarter-to",
+      "patternTag": "Spoken clock times",
+      "question": "讲座几点开始？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "5:45",
+          "feedback": "Quarter to six 意思是差15分钟到6点，即 5:45。"
+        },
+        {
+          "id": "opt-b",
+          "label": "6:15",
+          "feedback": "Quarter past six 应该是 6:15。"
+        }
+      ],
+      "explain": "英国和澳大利亚的说话者经常使用传统的时钟表达方式。'Half past' 表示半点 (过30分)，'quarter to' 表示差一刻 (差15分)，'quarter past' 表示过一刻 (过15分)。",
+      "heroGlosses": [
+        "我们将在五点半见面。",
+        "课程在四点四十五分开始。"
+      ],
+      "heroArrows": [
+        [
+          "5:30"
+        ],
+        [
+          "4:45"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "quarter past five (五点一刻)",
+            "sub": "5:15"
+          },
+          {
+            "label": "half past five (五点半)",
+            "sub": "5:30"
+          },
+          {
+            "label": "quarter to six (六点差一刻)",
+            "sub": "5:45"
+          }
+        ]
+      },
+      "note": "快速将口头表达的时间 (如 quarter to) 转换为数字格式，以避免写错小时数。",
+      "dialogueGlosses": [
+        "火车是六点差一刻开吗？",
+        "实际上，它是五点半开，所以我们必须早点到。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在听力文本中",
+    "subject": "团体预订详情",
+    "paragraphGlosses": [
+      "你好，我打电话是想为我们的生物俱乐部预订野外考察。我们需要从下个月开始预订旅馆两周 (a fortnight)。价格是每晚80英镑，包含 (inclusive of) 所有餐食和设备租赁。",
+      "我们有30名 (thirty) 学生参加，这占我们总会员人数的四分之三 (three quarters)。旅馆经理提到他们大约 (approximately) 可以容纳40名客人，所以我们的空间非常充裕。",
+      "押金必须尽快支付。总共 (in total) 是400英镑。我今天会直接把款项转到您的账户。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "两周的时间 (十四天)",
+        "watchFor": "不要与 'fourteen months' (十四个月) 或 'forty nights' (四十个夜晚) 混淆。"
+      },
+      "e2": {
+        "meaning": "每个指定的单位",
+        "watchFor": "区分个人费率与团体固定总价。"
+      },
+      "e3": {
+        "meaning": "包括范围的边界或所有提到的项目",
+        "watchFor": "检查所报价格中是否已包含起止点或额外费用。"
+      },
+      "e4": {
+        "meaning": "数字 30",
+        "watchFor": "注意听短促、无重音的结尾，避免与 thirteen (13) 混淆。"
+      },
+      "e5": {
+        "meaning": "四个等份中的三份 (75% 或 0.75)",
+        "watchFor": "如果题目要求写单词，不要写成 'three point four' 或 '3/4'。"
+      },
+      "e6": {
+        "meaning": "接近但并非完全准确或精确",
+        "watchFor": "近似值不应被记录为保证精确的数字。"
+      },
+      "e7": {
+        "meaning": "合并后的或全部的总额",
+        "watchFor": "确保你写下的是最终的总和，而不是单个项目的价格。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Quarter to eight 意思是差15分钟到8点，即 7:45。",
+      "By 表示截止日期，而 until 表示持续时间。",
+      "Per 表示个人费率，需要乘以人数。",
+      "Three quarters 相当于 75%，而 a quarter 是 25%。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "押金是多少？",
+        "options": [
+          "£80",
+          "£30"
+        ],
+        "transcriptGloss": "总费用是80英镑，但押金只有30英镑。",
+        "why": "说话者将80英镑的总费用与30英镑的押金进行了对比。"
+      },
+      {
+        "id": "l2",
+        "question": "申请必须在什么时候完成？",
+        "options": [
+          "周四",
+          "周五"
+        ],
+        "transcriptGloss": "你可以一直写到周五，但必须在周四前提交。",
+        "why": "截止日期是周四，尽管系统入口会一直开放到周五。"
+      }
+    ],
+    "confusableNote": "Half past five 意思是 5:30，而 quarter to five 意思是 4:45。"
+  },
+  "recap": [
+    "注意听 -teen 中强烈的末尾鼻音 /n/ 和后置重音，以及 -ty 中短促、无重音的结尾。",
+    "瞬间将口头表达的分数对应到它们的小数 (0.25 与 0.75) 或百分比 (25% 与 75%) 形式。",
+    "区分个人单价与固定、全包的团体价格。",
+    "使用 'by' 表示特定的截止日期，使用 'until' 表示持续到某一点的时间段。",
+    "掌握传统的英式时钟表达方式，以正确识别 5:30 和 5:45 等数字时间。"
+  ]
+}

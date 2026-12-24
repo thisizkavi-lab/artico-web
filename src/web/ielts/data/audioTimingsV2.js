@@ -7,7 +7,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 150.36,
     "lines": {
       "s1-p1-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 43.78
       },
       "s1-p1-b": {
@@ -28,7 +28,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 140.92,
     "lines": {
       "s1-p2-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 28.64
       },
       "s1-p2-b": {
@@ -49,7 +49,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 153.53,
     "lines": {
       "s1-p3-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 44.57
       },
       "s1-p3-b": {
@@ -70,7 +70,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 198.36,
     "lines": {
       "s1-p4-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 76.52
       },
       "s1-p4-b": {
@@ -91,7 +91,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 149.79,
     "lines": {
       "s2-p1-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 65.79
       },
       "s2-p1-b": {
@@ -109,10 +109,10 @@ export const AUDIO_TIMINGS_V2 = {
     }
   },
   "audio/ielts/sim/sim2-p2.mp3": {
-    "duration": 137.0,
+    "duration": 137,
     "lines": {
       "s2-p2-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 41.96
       },
       "s2-p2-b": {
@@ -133,7 +133,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 149.43,
     "lines": {
       "s2-p3-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 56.73
       },
       "s2-p3-b": {
@@ -154,7 +154,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 182.18,
     "lines": {
       "s2-p4-a": {
-        "start": 0.0,
+        "start": 0,
         "end": 74.76
       },
       "s2-p4-b": {
@@ -175,7 +175,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 124.56,
     "lines": {
       "t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.02
       },
       "t2": {
@@ -191,7 +191,7 @@ export const AUDIO_TIMINGS_V2 = {
         "end": 34.55
       },
       "t5": {
-        "start": 35.0,
+        "start": 35,
         "end": 47.87
       },
       "t6": {
@@ -224,7 +224,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 98.41,
     "lines": {
       "p-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 39.81
       },
       "p-1": {
@@ -237,7 +237,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 128.59,
     "lines": {
       "t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 7.93
       },
       "t2": {
@@ -286,7 +286,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 95.05,
     "lines": {
       "p-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 40.09
       },
       "p-1": {
@@ -299,7 +299,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 111.6,
     "lines": {
       "t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.38
       },
       "t2": {
@@ -348,7 +348,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 98.08,
     "lines": {
       "p-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 47.41
       },
       "p-1": {
@@ -361,7 +361,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 103.92,
     "lines": {
       "t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 10.29
       },
       "t2": {
@@ -398,7 +398,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 92.31,
     "lines": {
       "p-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 39.52
       },
       "p-1": {
@@ -411,7 +411,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 160.08,
     "lines": {
       "p1-1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 4.59
       },
       "p1-1-t2": {
@@ -468,7 +468,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 152.39,
     "lines": {
       "p1-2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.76
       },
       "p1-2-t2": {
@@ -517,7 +517,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 160.57,
     "lines": {
       "p2-1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 11.71
       },
       "p2-1-t2": {
@@ -566,7 +566,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 180.15,
     "lines": {
       "p2-2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 21.41
       },
       "p2-2-t2": {
@@ -611,7 +611,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 220.28,
     "lines": {
       "p3-1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 13.59
       },
       "p3-1-t2": {
@@ -680,7 +680,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 219.12,
     "lines": {
       "p3-2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 12.68
       },
       "p3-2-t2": {
@@ -733,7 +733,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 253.41,
     "lines": {
       "p4-1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 51.29
       },
       "p4-1-t2": {
@@ -762,7 +762,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 246.07,
     "lines": {
       "p4-2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 41.13
       },
       "p4-2-t2": {
@@ -791,7 +791,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 61.92,
     "lines": {
       "l02-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.04
       },
       "l02-t2": {
@@ -824,7 +824,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 86.04,
     "lines": {
       "l03-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.86
       },
       "l03-t2": {
@@ -865,7 +865,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 107.24,
     "lines": {
       "l04-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 12.79
       },
       "l04-t2": {
@@ -890,7 +890,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 89.36,
     "lines": {
       "l05-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 22.15
       },
       "l05-t2": {
@@ -911,7 +911,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 104.28,
     "lines": {
       "l06-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 9.87
       },
       "l06-t2": {
@@ -952,7 +952,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 102.42,
     "lines": {
       "l07-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 19.22
       },
       "l07-t2": {
@@ -977,7 +977,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 57.3,
     "lines": {
       "l08-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 15.53
       },
       "l08-t2": {
@@ -998,7 +998,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 24.27,
     "lines": {
       "p1-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.67
       },
       "p1-1": {
@@ -1019,7 +1019,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 9.79,
     "lines": {
       "p2-prompt": {
-        "start": 0.0,
+        "start": 0,
         "end": 9.19
       }
     }
@@ -1028,11 +1028,11 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 38.2,
     "lines": {
       "p3-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 8.85
       },
       "p3-1": {
-        "start": 10.0,
+        "start": 10,
         "end": 20.61
       },
       "p3-2": {
@@ -1049,7 +1049,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 172.93,
     "lines": {
       "ac02-p1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 4.29
       },
       "ac02-p1-t2": {
@@ -1074,7 +1074,7 @@ export const AUDIO_TIMINGS_V2 = {
       },
       "ac02-p1-t7": {
         "start": 64.74,
-        "end": 88.0
+        "end": 88
       },
       "ac02-p1-t8": {
         "start": 88.45,
@@ -1106,7 +1106,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 222.74,
     "lines": {
       "ac02-p2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 16.88
       },
       "ac02-p2-t2": {
@@ -1147,7 +1147,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 178.77,
     "lines": {
       "ac02-p3-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 9.59
       },
       "ac02-p3-t2": {
@@ -1212,7 +1212,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 178.57,
     "lines": {
       "ac02-p4-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 26.42
       },
       "ac02-p4-t2": {
@@ -1221,7 +1221,7 @@ export const AUDIO_TIMINGS_V2 = {
       },
       "ac02-p4-t3": {
         "start": 69.43,
-        "end": 96.0
+        "end": 96
       },
       "ac02-p4-t4": {
         "start": 96.45,
@@ -1237,7 +1237,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 24.9,
     "lines": {
       "p1-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.47
       },
       "p1-1": {
@@ -1258,7 +1258,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 10.65,
     "lines": {
       "p2-prompt": {
-        "start": 0.0,
+        "start": 0,
         "end": 10.05
       }
     }
@@ -1267,7 +1267,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 36.1,
     "lines": {
       "p3-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 8.4
       },
       "p3-1": {
@@ -1288,7 +1288,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 29.6,
     "lines": {
       "p1-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.52
       },
       "p1-1": {
@@ -1309,7 +1309,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 7.93,
     "lines": {
       "p2-prompt": {
-        "start": 0.0,
+        "start": 0,
         "end": 7.33
       }
     }
@@ -1318,7 +1318,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 37.03,
     "lines": {
       "p3-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 6.94
       },
       "p3-1": {
@@ -1339,7 +1339,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 150.83,
     "lines": {
       "gt02-p1-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 4.97
       },
       "gt02-p1-t2": {
@@ -1396,7 +1396,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 213.14,
     "lines": {
       "gt02-p2-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 20.11
       },
       "gt02-p2-t2": {
@@ -1425,7 +1425,7 @@ export const AUDIO_TIMINGS_V2 = {
       },
       "gt02-p2-t8": {
         "start": 158.21,
-        "end": 175.0
+        "end": 175
       },
       "gt02-p2-t9": {
         "start": 175.45,
@@ -1437,7 +1437,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 174.25,
     "lines": {
       "gt02-p3-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 9.38
       },
       "gt02-p3-t2": {
@@ -1502,7 +1502,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 175.21,
     "lines": {
       "gt02-p4-t1": {
-        "start": 0.0,
+        "start": 0,
         "end": 37.36
       },
       "gt02-p4-t2": {
@@ -1527,7 +1527,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 25.42,
     "lines": {
       "p1-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 6.31
       },
       "p1-1": {
@@ -1548,7 +1548,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 9.29,
     "lines": {
       "p2-prompt": {
-        "start": 0.0,
+        "start": 0,
         "end": 8.69
       }
     }
@@ -1557,7 +1557,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 33.19,
     "lines": {
       "p3-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 7.27
       },
       "p3-1": {
@@ -1578,7 +1578,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 42.44,
     "lines": {
       "sp-p1-1-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 2.81
       },
       "sp-p1-1-q2": {
@@ -1598,7 +1598,7 @@ export const AUDIO_TIMINGS_V2 = {
         "end": 24.85
       },
       "sp-p1-1-q6": {
-        "start": 26.0,
+        "start": 26,
         "end": 30.34
       },
       "sp-p1-1-q7": {
@@ -1615,7 +1615,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 33.91,
     "lines": {
       "sp-p1-2-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 2.43
       },
       "sp-p1-2-q2": {
@@ -1643,7 +1643,7 @@ export const AUDIO_TIMINGS_V2 = {
         "end": 27.85
       },
       "sp-p1-2-q8": {
-        "start": 29.0,
+        "start": 29,
         "end": 32.66
       }
     }
@@ -1652,7 +1652,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 40.14,
     "lines": {
       "sp-p1-3-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.71
       },
       "sp-p1-3-q2": {
@@ -1689,7 +1689,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 43.08,
     "lines": {
       "sp-p1-4-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 4.42
       },
       "sp-p1-4-q2": {
@@ -1697,7 +1697,7 @@ export const AUDIO_TIMINGS_V2 = {
         "end": 8.85
       },
       "sp-p1-4-q3": {
-        "start": 10.0,
+        "start": 10,
         "end": 13.2
       },
       "sp-p1-4-q4": {
@@ -1726,7 +1726,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 41.29,
     "lines": {
       "sp-p1-5-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.54
       },
       "sp-p1-5-q2": {
@@ -1763,7 +1763,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 42.31,
     "lines": {
       "sp-p1-6-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 3.03
       },
       "sp-p1-6-q2": {
@@ -1800,7 +1800,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 97.27,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 96.77
       }
     }
@@ -1809,7 +1809,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 97.82,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 97.32
       }
     }
@@ -1818,7 +1818,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 97.83,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 97.33
       }
     }
@@ -1827,7 +1827,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 108.63,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 108.13
       }
     }
@@ -1836,7 +1836,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 108.47,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 107.97
       }
     }
@@ -1845,7 +1845,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 101.42,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 100.92
       }
     }
@@ -1854,7 +1854,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 111.33,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 110.83
       }
     }
@@ -1863,7 +1863,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 107.07,
     "lines": {
       "model": {
-        "start": 0.0,
+        "start": 0,
         "end": 106.57
       }
     }
@@ -1872,7 +1872,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 44.11,
     "lines": {
       "sp-p3-1-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 6.86
       },
       "sp-p3-1-q2": {
@@ -1901,7 +1901,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 45.54,
     "lines": {
       "sp-p3-2-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.94
       },
       "sp-p3-2-q2": {
@@ -1930,7 +1930,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 48.02,
     "lines": {
       "sp-p3-3-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.24
       },
       "sp-p3-3-q2": {
@@ -1959,7 +1959,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 46.13,
     "lines": {
       "sp-p3-4-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.65
       },
       "sp-p3-4-q2": {
@@ -1988,7 +1988,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 44.78,
     "lines": {
       "sp-p3-5-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 4.54
       },
       "sp-p3-5-q2": {
@@ -2000,7 +2000,7 @@ export const AUDIO_TIMINGS_V2 = {
         "end": 18.85
       },
       "sp-p3-5-q4": {
-        "start": 20.0,
+        "start": 20,
         "end": 27.95
       },
       "sp-p3-5-q5": {
@@ -2017,7 +2017,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 47.07,
     "lines": {
       "sp-p3-6-q1": {
-        "start": 0.0,
+        "start": 0,
         "end": 6.61
       },
       "sp-p3-6-q2": {
@@ -2046,7 +2046,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 64.56,
     "lines": {
       "sp-study-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 6.68
       },
       "sp-study-1": {
@@ -2063,7 +2063,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 79.54,
     "lines": {
       "sp-study-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.14
       },
       "sp-study-1": {
@@ -2092,7 +2092,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 148.13,
     "lines": {
       "sp-study-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 109.26
       },
       "sp-study-1": {
@@ -2117,7 +2117,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 115.84,
     "lines": {
       "sp-study-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.15
       },
       "sp-study-1": {
@@ -2146,7 +2146,7 @@ export const AUDIO_TIMINGS_V2 = {
     "duration": 58.51,
     "lines": {
       "sp-study-0": {
-        "start": 0.0,
+        "start": 0,
         "end": 5.85
       },
       "sp-study-1": {
@@ -2168,6 +2168,78 @@ export const AUDIO_TIMINGS_V2 = {
       "sp-study-5": {
         "start": 45.07,
         "end": 57.66
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-1-examiner.mp3": {
+    "duration": 21.2,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.2
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-2-examiner.mp3": {
+    "duration": 21.04,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.04
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-3-examiner.mp3": {
+    "duration": 19.96,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 19.96
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-4-examiner.mp3": {
+    "duration": 20.6,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 20.6
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-5-examiner.mp3": {
+    "duration": 21.32,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.32
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-6-examiner.mp3": {
+    "duration": 21.36,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.36
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-7-examiner.mp3": {
+    "duration": 21.92,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.92
+      }
+    }
+  },
+  "audio/ielts/v2/sp-p2-8-examiner.mp3": {
+    "duration": 21.92,
+    "lines": {
+      "p2-prompt": {
+        "start": 0,
+        "end": 21.92
       }
     }
   }

@@ -1,0 +1,332 @@
+{
+  "cards": [
+    {
+      "id": "plateau-vs-fluctuate",
+      "patternTag": "Curve shapes",
+      "question": "哪个术语最适合描述这段平稳期？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "It plateaued",
+          "feedback": "Plateau 表示在经历一段增长期后达到稳定水平。"
+        },
+        {
+          "id": "opt-b",
+          "label": "It fluctuated",
+          "feedback": "Fluctuate 表示反复起伏，而不是保持平稳。"
+        }
+      ],
+      "explain": "Plateau (平稳期) 代表急剧上升后的稳定期，而 fluctuation (波动) 则指持续的、无规律的上下起伏。",
+      "heroGlosses": [
+        "折线图显示，第三季度销量在 5,000 件的水平进入平稳期。",
+        "相比之下，全年出口额在 2,000 到 4,000 件之间波动。"
+      ],
+      "heroArrows": [
+        [
+          "趋于平稳"
+        ],
+        [
+          "剧烈波动"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "销售业绩与出口额对比 (第一季度至第四季度)",
+        "takeaway": "销量达到稳定的平稳期，而出口额持续波动。",
+        "bars": [
+          {
+            "note": "初始上升"
+          },
+          {
+            "note": "进入平稳期"
+          },
+          {
+            "note": "波动"
+          }
+        ]
+      },
+      "note": "对于上升趋势后的平稳期，请使用 plateau；对于持续、不稳定的变化，请使用 fluctuate。",
+      "dialogueGlosses": [
+        "我应该说温度在最后几个小时进入平稳期吗？",
+        "是的，因为温度保持在 38 度没有变化，不像上午那样一直在波动。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "surge-vs-edge-up",
+      "patternTag": "Pace & scale",
+      "question": "哪个动词短语准确地描述了这种缓慢、微小的增长？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "edged up",
+          "feedback": "Edging up 意味着随着时间的推移，出现微小、渐进的增长。"
+        },
+        {
+          "id": "opt-b",
+          "label": "surged",
+          "feedback": "Surging 意味着突然、剧烈且大幅度的增长。"
+        }
+      ],
+      "explain": "Surge 是指数量突然大幅飙升，而 edge up 则指微小、渐进的增长。",
+      "heroGlosses": [
+        "政策出台后，需求立即出现突然激增。",
+        "与此同时，利率继续以零点几个百分点的幅度微升。"
+      ],
+      "heroArrows": [
+        [
+          "快速跳升"
+        ],
+        [
+          "缓慢爬升"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "需求与利率对比",
+        "takeaway": "需求经历了大幅激增，而利率仅微幅上升。",
+        "bars": [
+          {
+            "note": "基准"
+          },
+          {
+            "note": "激增"
+          },
+          {
+            "note": "微升"
+          }
+        ]
+      },
+      "note": "避免对微小的变化使用像 surge 这样夸张的词；使用 edge up 以保持学术中立性。",
+      "dialogueGlosses": [
+        "图表显示用户数从 50 增加到 52。这算激增 (surge) 吗？",
+        "不算，这个增幅太小了。它在这一季度只是轻微上升 (edged up)。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "outstrip-vs-overtake",
+      "patternTag": "Relative growth",
+      "question": "哪个动词特指太阳能超过风能的那一刻？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "overtake",
+          "feedback": "Overtake 用于某一类别在特定时间点超过另一类别。"
+        },
+        {
+          "id": "opt-b",
+          "label": "outstrip",
+          "feedback": "Outstrip 意为增长更快，或在整体规模上明显大于对方。"
+        }
+      ],
+      "explain": "Overtake 指的是超越或赶超竞争对手的具体时刻，而 outstrip 则强调增长更快或在规模上超过对方。",
+      "heroGlosses": [
+        "到 2030 年，对清洁水的需求预计将超过供应。",
+        "预计明年电动汽车的销量将超过柴油车。"
+      ],
+      "heroArrows": [
+        [
+          "大幅超过"
+        ],
+        [
+          "排名超越"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "资源供应与需求对比 (2030年)",
+        "takeaway": "预计需求将大大超过可用供应。",
+        "bars": [
+          {
+            "note": "有限"
+          },
+          {
+            "note": "超过供应"
+          }
+        ]
+      },
+      "note": "在折线图中，用 overtake 表示交叉点，用 outstrip 描述整体更快的增长率。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "peak-vs-recover",
+      "patternTag": "Turning points",
+      "question": "哪个动词描述了低谷后的向上回升？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "recover",
+          "feedback": "Recover 意为在下跌后重新回到先前的较高水平。"
+        },
+        {
+          "id": "opt-b",
+          "label": "peak",
+          "feedback": "Peak 意为达到整个时期的绝对最高点。"
+        }
+      ],
+      "explain": "Peak 是曲线上的最高点，而 recovery 是从低谷或衰退中反弹恢复的过程。",
+      "heroGlosses": [
+        "该公司股价在 2019 年底达到 150 美元的顶峰。",
+        "市场花了三年时间才从随后的崩盘中恢复过来。"
+      ],
+      "heroArrows": [
+        [
+          "达到最高点"
+        ],
+        [
+          "反弹回升"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Peak (顶峰)",
+            "sub": "达到的最高点"
+          },
+          {
+            "label": "2. Trough (低谷)",
+            "sub": "下跌的最低点"
+          },
+          {
+            "label": "3. Recover (恢复)",
+            "sub": "返回先前的水平"
+          }
+        ]
+      },
+      "note": "不要将 recover 与达到新高 (peak) 混淆；recovery 仅表示返回到基准水平。",
+      "dialogueGlosses": [
+        "衰退过后，乘客人数是否达到了新的顶峰？",
+        "没有，他们只是勉强恢复到了衰退前的水平。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "observed-vs-projected",
+      "patternTag": "Past vs forecast",
+      "question": "应该如何描述 2030 年的数据？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "projected data",
+          "feedback": "Projected data 指的是未来的估计或预测。"
+        },
+        {
+          "id": "opt-b",
+          "label": "observed data",
+          "feedback": "Observed data 指的是实际记录的历史测量值。"
+        }
+      ],
+      "explain": "Observed data 代表真实的历史记录，而 projected data 则代表未来的估计、模型或预测。",
+      "heroGlosses": [
+        "观测数据显示，从 2010 年到 2020 年呈现稳定增长。",
+        "然而，预测值表明到 2040 年将出现急剧下降。"
+      ],
+      "heroArrows": [
+        [
+          "记录的历史数据"
+        ],
+        [
+          "未来预测"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "历史事实",
+            "okLabel": "已验证",
+            "blockedLabel": "无预测"
+          },
+          {
+            "sub": "未来估计",
+            "okLabel": "估计值",
+            "blockedLabel": "无事实"
+          }
+        ]
+      },
+      "note": "在描述预测趋势 (projected trends) 时，务必使用不确定性语言 (例如 'is expected to')，但在描述观测趋势 (observed trends) 时，请使用一般过去时。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在 Task 1 报告中",
+    "subject": "通勤铁路与巴士出行对比 (2010年至2030年)",
+    "paragraphGlosses": [
+      "折线图和表格展示了二十年间每日通勤人数的变化。通过对趋势的清晰概述，显而易见的是，铁路出行越来越受欢迎，而巴士交通则面临持续下滑。",
+      "详细对比显示，在 2010 年，巴士出行人数远超铁路。然而，尽管巴士的数据在下跌前持续波动，铁路人数在经历显著上升趋势之前成功保持了稳定。",
+      "到 2030 年，预测表明铁路出行将占每日通勤总人数的大部分，完全超越巴士出行。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "通过直观的数据进行展示或阐明",
+        "watchFor": "如果图表是没有任何图形元素的简单表格，请不要使用 'illustrate'；使用 'show' 或 'present' 更安全。"
+      },
+      "e2": {
+        "meaning": "对主要趋势或特征的总体概述",
+        "watchFor": "概述 (overview) 不应包含具体的数字或数据点；请保持其概括性。"
+      },
+      "e3": {
+        "meaning": "检查差异或相似之处的行为",
+        "watchFor": "请使用 'comparison between' 或 'comparison of'，不要使用 'comparison from'。"
+      },
+      "e4": {
+        "meaning": "在数量或额度上无规律地起伏",
+        "watchFor": "不要用 fluctuate 来描述单次的上升和下降；它需要多次起伏。"
+      },
+      "e5": {
+        "meaning": "在一段时间内保持基本不变",
+        "watchFor": "确保数据确实是平稳的，而不仅仅是变化非常缓慢。"
+      },
+      "e6": {
+        "meaning": "基于研究对未来情况作出的估计或预测",
+        "watchFor": "在讨论预测 (projections) 时，务必使用将来时态或不确定性动词。"
+      },
+      "e7": {
+        "meaning": "构成、包含或占有某物的特定份额",
+        "watchFor": "在 Task 1 中，除非是在讨论原因，否则不要将 'account for' 用作 '解释' 的意思。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Plateaued 是正确的，因为它表示在上升后达到稳定、平缓的水平。",
+      "Projected 是正确的，因为 2025 年在未来，这使其成为预测，而不是观测到的历史事实。",
+      "Surge 是正确的，因为这种增长是巨大且突然的，而不是微小且渐进的。",
+      "Overtake 是正确的，因为它指的是在排名或位置上超越竞争对手。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "下半年入学人数发生了什么变化？",
+        "options": [
+          "人数保持完全平稳。",
+          "人数反复起伏。"
+        ],
+        "transcriptGloss": "尽管我们希望人数能稳定下来，但实际上在学期结束前，人数波动得相当厉害。",
+        "why": "Fluctuated 意味着人数反复起伏，而不是保持平稳。"
+      },
+      {
+        "id": "l2",
+        "question": "发言人如何描述对未来能源消耗的估计？",
+        "options": [
+          "作为观测到的历史趋势。",
+          "作为预测的未来估计。"
+        ],
+        "transcriptGloss": "2040 年的预测数据显示出对太阳能的显著依赖。",
+        "why": "Projected 指的是未来的估计，而不是过去观测到的数据。"
+      }
+    ],
+    "confusableNote": "Overtake 指的是超越另一类别的精确时刻，而 outstrip 则指增长更快或整体上超过。"
+  },
+  "recap": [
+    "用 plateau 表示上升后的平稳期，用 fluctuate 表示持续无规律的起伏。",
+    "用 surge 表示突然、剧烈的增长，用 edge up 表示微小、渐进的增量。",
+    "Overtake 意为在特定时间点超越另一类别，而 outstrip 意为在速度或规模上超过。",
+    "Peak 是达到的最高点，而 recover 意为在下跌后恢复到先前的水平。",
+    "Observed 指的是真实的历史数据，而 projected 指的是未来的估计和预测。"
+  ]
+}

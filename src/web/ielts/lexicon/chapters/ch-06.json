@@ -1,0 +1,1036 @@
+{
+  "id": "06",
+  "domainId": "02",
+  "track": "academic",
+  "title": "Evidence, Certainty & Research",
+  "subtitle": "Separating hypotheses from findings, surface claims from proof, and correlation from cause.",
+  "cards": [
+    {
+      "id": "suggest-vs-establish",
+      "number": 1,
+      "patternTag": "Evidence strength",
+      "termA": {
+        "text": "suggest",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "establish",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The early pilot data (suggests / establishes) a link, but we need a larger trial to prove it.",
+        "question": "Which verb best reflects the tentative nature of the early pilot data?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "suggests",
+            "isCorrect": true,
+            "feedback": "Suggests indicates a tentative clue without claiming absolute proof."
+          },
+          {
+            "id": "opt-b",
+            "label": "establishes",
+            "isCorrect": false,
+            "feedback": "Establishes is too strong for early, unproven pilot data."
+          }
+        ]
+      },
+      "explain": "To suggest is to point toward a possibility without final proof, whereas to establish is to demonstrate a fact so clearly that it becomes widely accepted.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The initial surveys "
+            },
+            {
+              "text": "suggest",
+              "tone": "a",
+              "arrow": "tentatively indicate",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a slight shift in consumer habits."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Long-term studies "
+            },
+            {
+              "text": "establish",
+              "tone": "b",
+              "arrow": "prove conclusively",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a clear link between diet and health."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Initial Clues",
+            "sub": "suggest a link",
+            "tone": "a"
+          },
+          {
+            "label": "2. Rigorous Trials",
+            "sub": "gather data",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Peer Consensus",
+            "sub": "establish the fact",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Reading, look for "
+          },
+          {
+            "text": "suggest",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to identify tentative hypotheses, and "
+          },
+          {
+            "text": "establish",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for verified scientific consensus."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The initial survey results "
+            },
+            {
+              "text": "suggest",
+              "tone": "a"
+            },
+            {
+              "text": " a slight preference for online learning."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, but we must run a controlled trial to "
+            },
+            {
+              "text": "establish",
+              "tone": "b"
+            },
+            {
+              "text": " a definitive cause."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assumption-vs-finding",
+      "number": 2,
+      "patternTag": "Research roles",
+      "termA": {
+        "text": "assumption",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "finding",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "NZ",
+        "line": "Our initial (assumption / finding) was that the material would expand, but the actual trial data showed it shrank.",
+        "question": "Which word refers to the untested starting belief?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "assumption",
+            "isCorrect": true,
+            "feedback": "An assumption is an untested premise accepted at the start."
+          },
+          {
+            "id": "opt-b",
+            "label": "finding",
+            "isCorrect": false,
+            "feedback": "A finding is the actual observed result of the trial."
+          }
+        ]
+      },
+      "explain": "An assumption is an untested belief taken for granted at the start of research, while a finding is an empirical result observed during the study.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Their model relies on the "
+            },
+            {
+              "text": "assumption",
+              "tone": "a",
+              "arrow": "untested premise",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " that resources are infinite."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The key "
+            },
+            {
+              "text": "finding",
+              "tone": "b",
+              "arrow": "observed result",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of the study was a 10% drop in energy use."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Research Phase Comparison",
+        "headers": [
+          "Stage",
+          "Assumption (Premise)",
+          "Finding (Outcome)"
+        ],
+        "rows": [
+          {
+            "word": "Initial",
+            "senseA": "Unproven starting belief",
+            "senseB": "Not yet available"
+          },
+          {
+            "word": "Post-Trial",
+            "senseA": "Validated or discarded",
+            "senseB": "Hard data collected"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful in IELTS listening: an "
+          },
+          {
+            "text": "assumption",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is often challenged by a subsequent "
+          },
+          {
+            "text": "finding",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "title": "DEPARTMENT MEMO",
+        "accent": "UK",
+        "parts": [
+          {
+            "text": "The preliminary "
+          },
+          {
+            "text": "assumption",
+            "tone": "a"
+          },
+          {
+            "text": " regarding soil stability was contradicted by our latest "
+          },
+          {
+            "text": "finding",
+            "tone": "b"
+          },
+          {
+            "text": " of high moisture levels."
+          }
+        ]
+      }
+    },
+    {
+      "id": "apparent-vs-verified",
+      "number": 3,
+      "patternTag": "Surface vs proven",
+      "termA": {
+        "text": "apparent",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "verified",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The (apparent / verified) drop in emissions was actually a sensor error, as the lab later confirmed.",
+        "question": "Which word describes a change that seemed real but was actually an error?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "apparent",
+            "isCorrect": true,
+            "feedback": "Apparent means seeming to be true on the surface, though not necessarily so."
+          },
+          {
+            "id": "opt-b",
+            "label": "verified",
+            "isCorrect": false,
+            "feedback": "Verified means proven to be true by rigorous checking."
+          }
+        ]
+      },
+      "explain": "Something apparent seems true based on immediate, superficial observation, whereas a verified fact has been systematically checked and proven correct.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "apparent",
+              "tone": "a",
+              "arrow": "seeming, unproven",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " recovery was due to a seasonal spike."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We only publish "
+            },
+            {
+              "text": "verified",
+              "tone": "b",
+              "arrow": "proven, checked",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " data from independent laboratories."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating the Water Leak Claim",
+        "rows": [
+          {
+            "source": "The pipe looks dry on the outside.",
+            "claim": "The system is completely sealed.",
+            "verdict": "TRAP",
+            "tone": "a",
+            "why": "This is an apparent state, not a verified one."
+          },
+          {
+            "source": "Pressure gauges show zero drop over 24 hours.",
+            "claim": "No water is escaping.",
+            "verdict": "FINAL",
+            "tone": "b",
+            "why": "The integrity has been verified by measurement."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish between "
+          },
+          {
+            "text": "apparent",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " trends (which might be illusions) and "
+          },
+          {
+            "text": "verified",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " facts in IELTS Reading True/False/Not Given questions."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "There is an "
+            },
+            {
+              "text": "apparent",
+              "tone": "a"
+            },
+            {
+              "text": " increase in student engagement this term."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We need to check the log files to see if this is a "
+            },
+            {
+              "text": "verified",
+              "tone": "b"
+            },
+            {
+              "text": " trend."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "correlate-vs-trigger",
+      "number": 4,
+      "patternTag": "Link vs cause",
+      "termA": {
+        "text": "correlate",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "trigger",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "While ice cream sales and sunburns (correlate / trigger) during summer, eating ice cream does not cause burns.",
+        "question": "Which verb describes two variables moving together without one causing the other?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "correlate",
+            "isCorrect": true,
+            "feedback": "Correlate means they share a statistical link, but one does not cause the other."
+          },
+          {
+            "id": "opt-b",
+            "label": "trigger",
+            "isCorrect": false,
+            "feedback": "Trigger implies a direct causal action, which is incorrect here."
+          }
+        ]
+      },
+      "explain": "Two variables correlate when they change in tandem, but one does not necessarily trigger (directly cause) the other.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "High test scores "
+            },
+            {
+              "text": "correlate",
+              "tone": "a",
+              "arrow": "link statistically",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " strongly with family income."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "A sudden drop in temperature can "
+            },
+            {
+              "text": "trigger",
+              "tone": "b",
+              "arrow": "directly cause",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the automated heating system."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Ice Cream Sales and Sunburns",
+        "rows": [
+          {
+            "source": "Both metrics rise together in July.",
+            "claim": "Eating ice cream causes sunburns.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "The two trends correlate but have no causal link."
+          },
+          {
+            "source": "UV radiation exposure increases melanin damage.",
+            "claim": "Sunlight causes sunburns.",
+            "verdict": "TRUE",
+            "tone": "b",
+            "why": "UV rays directly trigger the skin reaction."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse correlation with causation. If two factors "
+          },
+          {
+            "text": "correlate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", do not assume one will "
+          },
+          {
+            "text": "trigger",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " the other."
+          }
+        ]
+      },
+      "notice": {
+        "title": "SAFETY REPORT",
+        "accent": "AU",
+        "parts": [
+          {
+            "text": "High wind speeds "
+          },
+          {
+            "text": "correlate",
+            "tone": "a"
+          },
+          {
+            "text": " with system alerts, but only a direct physical impact will "
+          },
+          {
+            "text": "trigger",
+            "tone": "b"
+          },
+          {
+            "text": " the emergency shutdown."
+          }
+        ]
+      }
+    },
+    {
+      "id": "replicate-vs-revise",
+      "number": 5,
+      "patternTag": "Scientific cycle",
+      "termA": {
+        "text": "replicate",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "revise",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "If other laboratories cannot (replicate / revise) our results, we will have to change our model.",
+        "question": "Which verb refers to repeating the experiment to get the same results?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "replicate",
+            "isCorrect": true,
+            "feedback": "Replicate means to duplicate or repeat an experiment to verify its findings."
+          },
+          {
+            "id": "opt-b",
+            "label": "revise",
+            "isCorrect": false,
+            "feedback": "Revise means to alter or correct a theory or text."
+          }
+        ]
+      },
+      "explain": "Researchers replicate a study by repeating it with new participants to see if the results hold, which may eventually force them to revise the original theory.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Other researchers failed to "
+            },
+            {
+              "text": "replicate",
+              "tone": "a",
+              "arrow": "repeat successfully",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the original laboratory findings."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We had to "
+            },
+            {
+              "text": "revise",
+              "tone": "b",
+              "arrow": "alter and update",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " our hypothesis after the new trials."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Formulate Theory",
+            "sub": "Initial model",
+            "tone": "a"
+          },
+          {
+            "label": "2. Replicate Trials",
+            "sub": "Test across samples",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Revise Model",
+            "sub": "Update based on anomalies",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Task 2, you can discuss the need to "
+          },
+          {
+            "text": "replicate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " social studies before governments "
+          },
+          {
+            "text": "revise",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " public policies."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must "
+            },
+            {
+              "text": "replicate",
+              "tone": "a"
+            },
+            {
+              "text": " this chemistry experiment under identical conditions."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "If the outcome changes, we will have to "
+            },
+            {
+              "text": "revise",
+              "tone": "b"
+            },
+            {
+              "text": " our original hypothesis."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an academic passage",
+    "from": "IELTS Reading Section 3 · Urban Ecology",
+    "date": "Section 3 · 2 min read",
+    "subject": "Urban Tree Cooling Trials",
+    "paragraphs": [
+      [
+        {
+          "text": "Researchers testing urban heat islands formulated a "
+        },
+        {
+          "text": "hypothesis",
+          "entryId": "e1"
+        },
+        {
+          "text": " that broad-leaf canopy trees would lower surface temperatures by 3 degrees. Their "
+        },
+        {
+          "text": "tentative",
+          "entryId": "e2"
+        },
+        {
+          "text": " models suggested that shade alone was responsible. However, when they began to "
+        },
+        {
+          "text": "observe",
+          "entryId": "e3"
+        },
+        {
+          "text": " actual street-level conditions, the data revealed a more complex interaction."
+        }
+      ],
+      [
+        {
+          "text": "The final "
+        },
+        {
+          "text": "findings",
+          "entryId": "e4"
+        },
+        {
+          "text": " were "
+        },
+        {
+          "text": "consistent with",
+          "entryId": "e5"
+        },
+        {
+          "text": " transpiration-driven cooling rather than simple shading. These results do not "
+        },
+        {
+          "text": "undermine",
+          "entryId": "e6"
+        },
+        {
+          "text": " the value of urban forestry, but they do require a more "
+        },
+        {
+          "text": "robust",
+          "entryId": "e7"
+        },
+        {
+          "text": " framework for future city planning."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "hypothesis",
+        "pos": "n",
+        "meaning": "a proposed explanation to be tested",
+        "commonUse": "Formulate a hypothesis before gathering data.",
+        "watchFor": "A hypothesis is not a proven result.",
+        "spokenText": "Our hypothesis was that the new material would resist heat better than the old one."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "tentative",
+        "pos": "adj",
+        "meaning": "not final or fully certain",
+        "commonUse": "The committee reached a tentative agreement.",
+        "watchFor": "Tentative results may be revised later.",
+        "spokenText": "We have a tentative schedule for the research phase, but it might change."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "observe",
+        "pos": "v",
+        "meaning": "notice or record a phenomenon",
+        "commonUse": "Scientists observe animal behavior in the wild.",
+        "watchFor": "Observation alone may not establish the change's cause.",
+        "spokenText": "We need to observe how the plants react to different light levels."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "findings",
+        "pos": "n pl",
+        "meaning": "results of a study or investigation",
+        "commonUse": "The findings were published in a peer-reviewed journal.",
+        "watchFor": "Findings are not the same as recommendations.",
+        "spokenText": "The findings of the survey show a clear preference for flexible working hours."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "consistent with",
+        "pos": "adj phrase",
+        "meaning": "compatible with other evidence or an explanation",
+        "commonUse": "The results are consistent with previous research.",
+        "watchFor": "Other explanations may also fit; this does not uniquely prove causation.",
+        "spokenText": "The new data is entirely consistent with our original theory."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "undermine",
+        "pos": "v",
+        "meaning": "weaken support or confidence",
+        "commonUse": "The new evidence threatens to undermine the prosecution's case.",
+        "watchFor": "Weakening an explanation is not always refuting it.",
+        "spokenText": "This single bad review does not undermine the overall success of the product."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "robust",
+        "pos": "adj",
+        "meaning": "not easily affected by reasonable variation or difficulty",
+        "commonUse": "The system needs a robust security framework.",
+        "watchFor": "Robust does not mean universal or unquestionably true.",
+        "spokenText": "We conducted a robust analysis to ensure the results were reliable."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The laboratory was able to ",
+        "options": [
+          "suggest",
+          "establish"
+        ],
+        "correct": "establish",
+        "after": " the link beyond doubt using genetic sequencing.",
+        "why": "Beyond doubt indicates absolute proof, which matches establish rather than suggest."
+      },
+      {
+        "id": "s2",
+        "before": "We must discard the ",
+        "options": [
+          "assumption",
+          "finding"
+        ],
+        "correct": "assumption",
+        "after": " that all participants have high-speed internet.",
+        "why": "An assumption is an untested starting belief, whereas a finding is a proven result."
+      },
+      {
+        "id": "s3",
+        "before": "The ",
+        "options": [
+          "apparent",
+          "verified"
+        ],
+        "correct": "apparent",
+        "after": " success of the campaign was misleading, as sales fell the next month.",
+        "why": "Misleading success indicates it was only apparent (seeming), not verified (proven)."
+      },
+      {
+        "id": "s4",
+        "before": "A rise in temperature does not always ",
+        "options": [
+          "correlate",
+          "trigger"
+        ],
+        "correct": "trigger",
+        "after": " the cooling system if the thermostat is broken.",
+        "why": "Trigger implies a direct causal action, which is prevented by a broken thermostat."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What did the researchers do when they could not replicate the results?",
+        "options": [
+          "They published the original findings anyway.",
+          "They revised their initial theory."
+        ],
+        "correct": "They revised their initial theory.",
+        "transcript": [
+          {
+            "text": "We tried to "
+          },
+          {
+            "text": "replicate",
+            "tone": "a"
+          },
+          {
+            "text": " the experiment three times, but the results varied. Consequently, we had to "
+          },
+          {
+            "text": "revise",
+            "tone": "b"
+          },
+          {
+            "text": " our initial theory."
+          }
+        ],
+        "why": "The speaker states they had to revise their theory because they could not replicate the results."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "How does the speaker describe the current state of the data?",
+        "options": [
+          "The data is robust and ready for publication.",
+          "The data is tentative and requires more work."
+        ],
+        "correct": "The data is tentative and requires more work.",
+        "transcript": [
+          {
+            "text": "At this stage, our conclusions are purely "
+          },
+          {
+            "text": "tentative",
+            "tone": "a"
+          },
+          {
+            "text": ". We need a much more "
+          },
+          {
+            "text": "robust",
+            "tone": "b"
+          },
+          {
+            "text": " dataset before we can publish."
+          }
+        ],
+        "why": "The speaker explicitly describes the current conclusions as tentative and notes the need for a robust dataset."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The data is too weak to ",
+      "options": [
+        "suggest",
+        "establish"
+      ],
+      "correct": "establish",
+      "promptAfter": " a permanent rule, though it does point to a trend.",
+      "contrastNote": "Suggest implies pointing to a possibility, whereas establish means proving it conclusively."
+    }
+  },
+  "recap": [
+    {
+      "lead": "suggest vs establish",
+      "summary": "Suggest indicates a tentative possibility, while establish proves a fact conclusively."
+    },
+    {
+      "lead": "assumption vs finding",
+      "summary": "An assumption is an untested starting premise, whereas a finding is an empirical result."
+    },
+    {
+      "lead": "apparent vs verified",
+      "summary": "Apparent describes what seems true on the surface, while verified describes what is proven."
+    },
+    {
+      "lead": "correlate vs trigger",
+      "summary": "Correlate means moving together statistically, while trigger means directly causing an event."
+    },
+    {
+      "lead": "replicate vs revise",
+      "summary": "Replicate means repeating a study to verify results, while revise means updating the model."
+    }
+  ]
+}

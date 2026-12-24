@@ -32,6 +32,8 @@ import {
 import { FORM as DIAGNOSTIC_30 } from './toeic/banks/diagnostic30.ts'
 import { FORM as MOCK_FORM_02 } from './toeic/banks/mockForm02.ts'
 import { FORM as MOCK_FORM_03 } from './toeic/banks/mockForm03.ts'
+import { FORM as MOCK_FORM_04 } from './toeic/banks/mockForm04.ts'
+import { FORM as MOCK_FORM_05 } from './toeic/banks/mockForm05.ts'
 import {
   ALL_TOEIC_STUDY_LESSONS,
   LISTENING_STUDY_LESSONS,
@@ -98,7 +100,7 @@ function assertOwnedJpg1200x900(relPath, context) {
 
 function assertDraftPhotoHeld(photo, context = 'Part 1 photo') {
   const path = photo?.src || ''
-  assert.match(path, /^assets\/toeic\/part1\/photos\/p1-(diag|f02|f03)-\d+\.jpg$/)
+  assert.match(path, /^assets\/toeic\/part1\/photos\/p1-(diag|f02|f03|f04|f05)-\d+\.jpg$/)
   assertOwnedJpg1200x900(path, context)
   assert.ok(photo.alt, `${context}: missing photo alt text`)
   if (photo.credit) {
@@ -705,7 +707,7 @@ function verifyFullUnseenMockForm(form, label) {
   }
 }
 
-test('Zero audio holds remain and all 356 studio .mp3 files exist on disk and are synced', () => {
+test('Zero audio holds remain and all 464 studio .mp3 files exist on disk and are synced', () => {
   const held = [...TIMING_BY_OUT.keys()].filter(isReviewRecordingHeld)
   assert.equal(held.length, 0, 'Expected 0 held recordings in reviewRecordings.ts')
   for (const track of [
@@ -715,6 +717,8 @@ test('Zero audio holds remain and all 356 studio .mp3 files exist on disk and ar
     'audio/toeic/mock01/m01-q01.mp3',
     '/artico-web/audio/toeic/mock02/f02-p1-q01.mp3?v=review',
     'audio/toeic/mock03/f03-p1-q01.mp3',
+    'audio/toeic/mock04/f04-p1-q01.mp3',
+    'audio/toeic/mock05/f05-p1-q01.mp3',
   ]) {
     assert.equal(isReviewRecordingHeld(track), false, `Expected unheld track: ${track}`)
   }
@@ -726,6 +730,8 @@ test('Zero audio holds remain and all 356 studio .mp3 files exist on disk and ar
     mock01: 54,
     mock02: 54,
     mock03: 54,
+    mock04: 54,
+    mock05: 54,
   }
   let totalStudioMp3 = 0
   for (const [sub, expectedCount] of Object.entries(expectedCounts)) {
@@ -738,10 +744,10 @@ test('Zero audio holds remain and all 356 studio .mp3 files exist on disk and ar
       assert.ok(TIMING_BY_OUT.has(rel), `Missing timing entry in audioTimings.generated.json for ${rel}`)
     }
   }
-  assert.equal(totalStudioMp3, 356, 'Expected exactly 356 studio .mp3 files (22 Study + 8 Diag30 + 164 Practice + 162 Mocks 01-03)')
+  assert.equal(totalStudioMp3, 464, 'Expected exactly 464 studio .mp3 files (22 Study + 8 Diag30 + 164 Practice + 270 Mocks 01-05)')
 })
 
-test('All 1,247 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-03) have Artico-owned 1200x900 photos, synced timings, unlocked payloads, and zero duplicate IDs or prompts', async () => {
+test('All 1,647 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-05) have Artico-owned 1200x900 photos, synced timings, unlocked payloads, and zero duplicate IDs or prompts', async () => {
   // 1. Dedicated 30-Q Diagnostic (2, 4, 3, 3, 5, 4, 9)
   assert.equal(DIAGNOSTIC_30.listening.part1.length, 2)
   assert.equal(DIAGNOSTIC_30.listening.part2.length, 4)
@@ -762,16 +768,18 @@ test('All 1,247 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-03) hav
     assertAudioSynced(s.audioSrc, s.turns.length, `Diag30 ${s.id}`)
   }
 
-  // 2. Full-Length Unseen Mock Form 02 & Form 03 (200 Qs each, calibrated ~45m audio)
+  // 2. Full-Length Unseen Mock Forms 02-05 (200 Qs each, calibrated ~45m audio)
   verifyFullUnseenMockForm(MOCK_FORM_02, 'MockForm02')
   verifyFullUnseenMockForm(MOCK_FORM_03, 'MockForm03')
+  verifyFullUnseenMockForm(MOCK_FORM_04, 'MockForm04')
+  verifyFullUnseenMockForm(MOCK_FORM_05, 'MockForm05')
 
-  // 3. Verify all 62 Practice sets (617 Qs), Diagnostic 30, and Mock Forms 01-03 are unlocked with non-null payloads
+  // 3. Verify all 62 Practice sets (617 Qs), Diagnostic 30, and Mock Forms 01-05 are unlocked with non-null payloads
   const practiceCatalog = getAllPracticeCatalog()
   assert.equal(practiceCatalog.length, 62)
   assert.equal(practiceCatalog.reduce((s, t) => s + t.itemCount, 0), 617)
   const mockCatalog = getAllMockCatalog()
-  assert.equal(mockCatalog.length, 10)
+  assert.equal(mockCatalog.length, 16)
   for (const item of mockCatalog) {
     assert.equal(isDraftMock(item.id), false, `Mock must be unlocked: ${item.id}`)
     const published = await loadMockLauncherPayload(item.id)
@@ -792,7 +800,7 @@ test('All 1,247 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-03) hav
     assert.ok(!allIds.has(resolvedId), `Duplicate graded item id: ${resolvedId}`)
     allIds.add(resolvedId)
   }
-  for (const form of [DIAGNOSTIC_30, MOCK_FORM_01, MOCK_FORM_02, MOCK_FORM_03]) {
+  for (const form of [DIAGNOSTIC_30, MOCK_FORM_01, MOCK_FORM_02, MOCK_FORM_03, MOCK_FORM_04, MOCK_FORM_05]) {
     for (const q of form.listening.part1) {
       recordItem(q, form.id)
       assertOwnedJpg1200x900(q.photo.src, `${form.id} Q${q.number}`)
@@ -822,6 +830,6 @@ test('All 1,247 graded Qs (Diagnostic 30, 62-set Practice, Mock Forms 01-03) hav
       }
     }
   }
-  assert.equal(allIds.size, 1247, 'Exact 1,247 unique graded items across Diagnostic 30 + 62 Practice + Mock Forms 01-03')
-  assert.equal(allPhotoSrcs.size, 56, 'Exact 56 unique Part 1 photos across graded items (+ 4 Study = 60)')
+  assert.equal(allIds.size, 1647, 'Exact 1,647 unique graded items across Diagnostic 30 + 62 Practice + Mock Forms 01-05')
+  assert.equal(allPhotoSrcs.size, 68, 'Exact 68 unique Part 1 photos across graded items (+ 4 Study = 72)')
 })

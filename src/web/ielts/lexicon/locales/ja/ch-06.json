@@ -1,0 +1,331 @@
+{
+  "cards": [
+    {
+      "id": "suggest-vs-establish",
+      "patternTag": "Evidence strength",
+      "question": "初期のパイロットデータの仮説的な性質を最もよく表している動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "suggests",
+          "feedback": "Suggestsは、絶対的な証明を主張することなく、仮説的な手がかりを示すものです。"
+        },
+        {
+          "id": "opt-b",
+          "label": "establishes",
+          "feedback": "Establishesは、初期の未検証のパイロットデータに対しては強すぎる表現です。"
+        }
+      ],
+      "explain": "suggestは最終的な証明なしに可能性を指し示すことを意味するのに対し、establishは事実を非常に明確に示して広く受け入れられるようにすることを意味します。",
+      "heroGlosses": [
+        "初期の調査は、消費者の習慣にわずかな変化があることを示唆しています（suggest）。",
+        "長期的な研究により、食事と健康の間の明確な関連性が立証されています（establish）。"
+      ],
+      "heroArrows": [
+        [
+          "仮説的に示す"
+        ],
+        [
+          "決定的に証明する"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 初期のてがかり",
+            "sub": "関連性を示唆する（suggest）"
+          },
+          {
+            "label": "2. 厳密な試験",
+            "sub": "データを収集する"
+          },
+          {
+            "label": "3. 査読者の合意",
+            "sub": "事実を立証する（establish）"
+          }
+        ]
+      },
+      "note": "IELTSのリーディングでは、仮説的な仮説を特定するためにsuggestを探し、検証された科学的合意にはestablishを探してください。",
+      "dialogueGlosses": [
+        "初期の調査結果は、オンライン学習へのわずかな好意を示唆しています（suggest）。",
+        "はい、しかし決定的な原因を立証する（establish）ためには、対照実験を行う必要があります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "assumption-vs-finding",
+      "patternTag": "Research roles",
+      "question": "検証されていない初期の信念を指す単語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "assumption",
+          "feedback": "Assumptionは、開始時に受け入れられる検証されていない前提のことです。"
+        },
+        {
+          "id": "opt-b",
+          "label": "finding",
+          "feedback": "Findingは、試験の実際に観察された結果のことです。"
+        }
+      ],
+      "explain": "assumptionは研究の開始時に当然のこととされる検証されていない信念であるのに対し、findingは研究中に観察された実証的な結果です。",
+      "heroGlosses": [
+        "彼らのモデルは、資源が無限であるという前提（assumption）に依存しています。",
+        "その研究の主要な知見（finding）は、エネルギー使用量の10%の減少でした。"
+      ],
+      "heroArrows": [
+        [
+          "検証されていない前提"
+        ],
+        [
+          "観察された結果"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "研究フェーズの比較",
+        "headers": [
+          "段階",
+          "前提 (Assumption)",
+          "知見 (Finding)"
+        ],
+        "rows": [
+          {
+            "senseA": "未証明の初期の信念",
+            "senseB": "まだ得られていない"
+          },
+          {
+            "senseA": "検証されるか破棄される",
+            "senseB": "確実なデータが収集される"
+          }
+        ]
+      },
+      "note": "IELTSのリスニングでは注意してください。assumptionは、その後のfindingによって覆されることがよくあります。",
+      "dialogueGlosses": [],
+      "noticeGloss": "土壌の安定性に関する予備的な前提（assumption）は、高い水分レベルという最新の知見（finding）によって矛盾が示されました。"
+    },
+    {
+      "id": "apparent-vs-verified",
+      "patternTag": "Surface vs proven",
+      "question": "本物のように見えたが、実際には誤りであった変化を表す単語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "apparent",
+          "feedback": "Apparentは、必ずしもそうとは限らないものの、表面上は真実であるように見えることを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "verified",
+          "feedback": "Verifiedは、厳密な検証によって真実であると証明されていることを意味します。"
+        }
+      ],
+      "explain": "apparentなものは、直接的で表面的な観察に基づいて真実であるように見えるのに対し、verifiedな事実は、体系的に検証され、正しいと証明されたものです。",
+      "heroGlosses": [
+        "一見したところの（apparent）回復は、季節的な急増によるものでした。",
+        "私たちは、独立した研究所からの検証された（verified）データのみを公開しています。"
+      ],
+      "heroArrows": [
+        [
+          "一見したところの、未証明の"
+        ],
+        [
+          "証明された、検証された"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "水漏れ主張の評価",
+        "rows": [
+          {
+            "why": "これは一見したところの（apparent）状態であり、検証された（verified）状態ではありません。"
+          },
+          {
+            "why": "完全性は測定によって検証されています（verified）。"
+          }
+        ]
+      },
+      "note": "IELTSリーディングのTrue/False/Not Given問題では、一見したところの（apparent）傾向（錯覚の可能性があります）と、検証された（verified）事実を区別してください。",
+      "dialogueGlosses": [
+        "今学期は、学生の関与が一見したところ（apparent）増加しているように見えます。",
+        "これが検証された（verified）傾向であるかどうかを確認するために、ログファイルをチェックする必要があります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "correlate-vs-trigger",
+      "patternTag": "Link vs cause",
+      "question": "一方が他方を引き起こすことなく、2つの変数が連動して動くことを表す動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "correlate",
+          "feedback": "Correlateは、統計的な関連性を共有しているものの、一方が他方の原因にはなっていないことを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "trigger",
+          "feedback": "Triggerは直接的な因果関係を伴う動作を意味するため、ここでは不適切です。"
+        }
+      ],
+      "explain": "2つの変数が連動して変化するとき、それらは相関（correlate）しますが、一方が他方を必ずしも誘発（trigger: 直接原因となる）するわけではありません。",
+      "heroGlosses": [
+        "高いテストのスコアは、世帯収入と強く相関しています（correlate）。",
+        "急激な気温の低下は、自動暖房システムを起動させる（trigger）可能性があります。"
+      ],
+      "heroArrows": [
+        [
+          "統計的に関連する"
+        ],
+        [
+          "直接原因となる"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "アイスクリームの売上と日焼け",
+        "rows": [
+          {
+            "why": "2つの傾向は相関（correlate）していますが、因果関係はありません。"
+          },
+          {
+            "why": "紫外線が皮膚の反応を直接引き起こします（trigger）。"
+          }
+        ]
+      },
+      "note": "相関関係と因果関係を混同しないでください。2つの要因が相関（correlate）していても、一方が他方を誘発する（trigger）とは限りません。",
+      "dialogueGlosses": [],
+      "noticeGloss": "強風はシステムのアラートと相関（correlate）していますが、直接的な物理的衝撃のみが緊急停止を起動させます（trigger）。"
+    },
+    {
+      "id": "replicate-vs-revise",
+      "patternTag": "Scientific cycle",
+      "question": "同じ結果を得るために実験を繰り返すことを指す動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "replicate",
+          "feedback": "Replicateは、知見を検証するために実験を複製または繰り返すことを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "revise",
+          "feedback": "Reviseは、理論や文章を変更または修正することを意味します。"
+        }
+      ],
+      "explain": "研究者は、結果が維持されるかどうかを確認するために、新しい参加者で研究を再現（replicate）します。これにより、最終的に元の理論を修正（revise）せざるを得なくなる場合があります。",
+      "heroGlosses": [
+        "他の研究者たちは、元の実験室での知見を再現（replicate）することができませんでした。",
+        "新しい試験の後、私たちは仮説を修正（revise）しなければなりませんでした。"
+      ],
+      "heroArrows": [
+        [
+          "再現に成功する"
+        ],
+        [
+          "変更して更新する"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 理論の構築",
+            "sub": "初期モデル"
+          },
+          {
+            "label": "2. 試験の再現",
+            "sub": "サンプル全体でのテスト"
+          },
+          {
+            "label": "3. モデルの修正",
+            "sub": "異常値に基づく更新"
+          }
+        ]
+      },
+      "note": "IELTSのタスク2では、政府が公共政策を修正（revise）する前に、社会調査を再現（replicate）する必要性について議論することができます。",
+      "dialogueGlosses": [
+        "この化学実験を同一の条件下で再現（replicate）しなければなりません。",
+        "結果が変わる場合は、元の仮説を修正（revise）しなければならなくなります。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "学術的な文章において",
+    "subject": "都市の樹木による冷却効果の試験",
+    "paragraphGlosses": [
+      "都市のヒートアイランド現象を検証している研究者たちは、広葉樹の樹冠が地表温度を3度下げるとの仮説を立てました。彼らの仮説的なモデルは、日陰だけがその原因であることを示唆（suggest）していました。しかし、彼らが実際の路上レベルの状況を観察し始めると、データはより複雑な相互作用を明らかにしました。",
+      "最終的な知見（finding）は、単なる日陰ではなく、蒸散による冷却効果と一致していました。これらの結果は都市林業の価値を損なう（undermine）ものではありませんが、将来の都市計画のためのより強固な（robust）枠組みを必要とします。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "検証されるべき提案された説明",
+        "watchFor": "仮説（hypothesis）は証明された結果ではありません。"
+      },
+      "e2": {
+        "meaning": "最終的ではない、または完全に確実ではない",
+        "watchFor": "仮説的な（tentative）結果は、後で修正される可能性があります。"
+      },
+      "e3": {
+        "meaning": "現象に気づく、または記録する",
+        "watchFor": "観察（observation）だけでは、変化の原因を立証（establish）できない場合があります。"
+      },
+      "e4": {
+        "meaning": "研究または調査の結果",
+        "watchFor": "知見（findings）は推奨事項と同じではありません。"
+      },
+      "e5": {
+        "meaning": "他の証拠や説明と矛盾しない",
+        "watchFor": "他の説明も当てはまる可能性があり、これだけで因果関係が証明されるわけではありません。"
+      },
+      "e6": {
+        "meaning": "支持や信頼を弱める",
+        "watchFor": "説明を弱める（undermine）ことが、必ずしもそれを論破することとは限りません。"
+      },
+      "e7": {
+        "meaning": "合理的な変動や困難に容易に影響されない",
+        "watchFor": "強固（robust）であることは、普遍的であることや疑いようもなく真実であることを意味するわけではありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "「疑いの余地がない」は絶対的な証明を示しており、これはsuggestではなくestablishに一致します。",
+      "assumptionは検証されていない初期の信念であるのに対し、findingは証明された結果です。",
+      "誤解を招く成功は、それが検証された（verified: 証明された）ものではなく、一見したところの（apparent: 見かけ上の）ものに過ぎなかったことを示しています。",
+      "Triggerは直接的な因果関係を伴う動作を意味しますが、壊れたサーモスタットによってそれが妨げられます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "研究者たちは結果を再現できなかったとき、何をしましたか？",
+        "options": [
+          "とにかく元の知見を公開した。",
+          "初期の理論を修正した。"
+        ],
+        "transcriptGloss": "私たちは実験を3回再現（replicate）しようと試みましたが、結果はばらばらでした。その結果、初期の理論を修正（revise）せざるを得ませんでした。",
+        "why": "話し手は、結果を再現できなかったため、理論を修正しなければならなかったと述べています。"
+      },
+      {
+        "id": "l2",
+        "question": "話し手はデータの現在の状態をどのように説明していますか？",
+        "options": [
+          "データは強固であり、公開の準備ができている。",
+          "データは仮説的なものであり、さらなる作業が必要である。"
+        ],
+        "transcriptGloss": "現段階では、私たちの結論は純粋に仮説的な（tentative）ものです。公開する前に、はるかに強固な（robust）データセットが必要です。",
+        "why": "話し手は現在の結論を明示的に仮説的（tentative）であると説明し、強固な（robust）データセットの必要性を指摘しています。"
+      }
+    ],
+    "confusableNote": "Suggestは可能性を指し示すことを意味するのに対し、establishはそれを決定的に証明することを意味します。"
+  },
+  "recap": [
+    "Suggestは仮説的な可能性を示し、establishは事実を決定的に証明します。",
+    "Assumptionは検証されていない初期の前提であるのに対し、findingは実証的な結果です。",
+    "Apparentは表面上は真実に見えることを表し、verifiedは証明されていることを表します。",
+    "Correlateは統計的に連動して動くことを意味し、triggerは出来事を直接引き起こすことを意味します。",
+    "Replicateは結果を検証するために研究を繰り返すことを意味し、reviseはモデルを更新することを意味します。"
+  ]
+}

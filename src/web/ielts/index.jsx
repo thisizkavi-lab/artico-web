@@ -421,8 +421,6 @@ export default function IeltsCourseV2({ route }) {
               skill={area}
               part={clampedPart}
               track={track}
-              isIntro={isIntro}
-              Body={SkillBody}
               focusOpen={partFocusOpen}
               onCloseFocus={() => setPartFocusOpen(false)}
             />

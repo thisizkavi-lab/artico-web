@@ -1,0 +1,991 @@
+{
+  "id": "15",
+  "domainId": "04",
+  "title": "Hotels, Dining & Catering",
+  "subtitle": "Reservations, complimentary perks, check-in rules, and event catering.",
+  "cards": [
+    {
+      "id": "tentative-confirmed",
+      "number": 1,
+      "patternTag": "Booking status",
+      "termA": {
+        "text": "tentative",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "confirmed",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "We have a tentative booking for the banquet hall on Friday.",
+        "question": "Is the hall guaranteed for our event?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is not finalized",
+            "isCorrect": true,
+            "feedback": "Correct. A tentative booking is a temporary hold and is not finalized yet."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is locked in",
+            "isCorrect": false,
+            "feedback": "Not yet. Tentative means it can still be changed or canceled."
+          }
+        ]
+      },
+      "explain": "Use tentative for a temporary hold that is not yet finalized. Use confirmed when the booking is officially locked in.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The hotel holds a "
+            },
+            {
+              "text": "tentative",
+              "tone": "a",
+              "arrow": "not finalized yet",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " booking for our group."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We received a "
+            },
+            {
+              "text": "confirmed",
+              "tone": "b",
+              "arrow": "officially locked in",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " reservation for three double rooms."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/tentative-confirmed.jpg",
+        "alt": "Hotel keycard beside a faint dashed hold ring versus a solid confirmed checkmark badge",
+        "labelA": "tentative (not final yet)",
+        "labelB": "confirmed (locked in)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A "
+          },
+          {
+            "text": "tentative reservation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " can be lost if another party pays first. Always look for a "
+          },
+          {
+            "text": "confirmed status",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " before booking flights."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Is our banquet hall booking finalized yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, it is still "
+            },
+            {
+              "text": "tentative",
+              "tone": "a"
+            },
+            {
+              "text": " until we pay the deposit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "occupancy-vacancy",
+      "number": 2,
+      "patternTag": "Room availability",
+      "termA": {
+        "text": "occupancy",
+        "pos": "n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "vacancy",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The hotel has a maximum occupancy of two hundred guests.",
+        "question": "Does this tell us how many rooms are currently empty?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it states capacity",
+            "isCorrect": true,
+            "feedback": "Exactly. Occupancy refers to the capacity limit or current filled state, not empty spaces."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it shows empty rooms",
+            "isCorrect": false,
+            "feedback": "Incorrect. Vacancy is the word for available empty rooms."
+          }
+        ]
+      },
+      "explain": "Occupancy refers to the number of people or rooms filled. Vacancy refers to available, empty spaces.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The local fire code limits the room "
+            },
+            {
+              "text": "occupancy",
+              "tone": "a",
+              "arrow": "maximum capacity limit",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to fifty people."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The neon sign outside indicates there is no "
+            },
+            {
+              "text": "vacancy",
+              "tone": "b",
+              "arrow": "available empty room",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " tonight."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Hotel Capacity Terminology",
+        "headers": [
+          "Term",
+          "Focus",
+          "Common TOEIC Context"
+        ],
+        "rows": [
+          {
+            "word": "occupancy",
+            "senseA": "Filled spaces / capacity limit",
+            "senseB": "Maximum occupancy rules"
+          },
+          {
+            "word": "vacancy",
+            "senseA": "Empty, available spaces",
+            "senseB": "Checking for open rooms"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In job contexts, "
+          },
+          {
+            "text": "vacancy",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " means an open position. In hotel contexts, it always means an "
+          },
+          {
+            "text": "available room",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Front Desk · Grand Plaza Hotel",
+        "subject": "Maximum Occupancy Limits",
+        "parts": [
+          {
+            "text": "Please ensure room "
+          },
+          {
+            "text": "occupancy",
+            "tone": "a"
+          },
+          {
+            "text": " does not exceed safety limits. Check for "
+          },
+          {
+            "text": "vacancy",
+            "tone": "b"
+          },
+          {
+            "text": " before reassigning suites."
+          }
+        ]
+      }
+    },
+    {
+      "id": "complimentary-incidental",
+      "number": 3,
+      "patternTag": "Hotel charges",
+      "termA": {
+        "text": "complimentary",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "incidental",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "The continental breakfast is complimentary for all registered guests.",
+        "question": "Will guests be charged for this breakfast?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it is free of charge",
+            "isCorrect": true,
+            "feedback": "Correct. Complimentary means provided free of charge as a perk."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it is billed later",
+            "isCorrect": false,
+            "feedback": "Incorrect. Incidentals are billed, but complimentary items are free."
+          }
+        ]
+      },
+      "explain": "Complimentary items are free perks. Incidental charges are extra personal expenses (like minibar items) billed to the guest.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Enjoy "
+            },
+            {
+              "text": "complimentary",
+              "tone": "a",
+              "arrow": "free of charge",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " bottled water in the "
+            },
+            {
+              "text": "lobby",
+              "tone": "a",
+              "arrow": "main entrance area",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Guests must provide a credit card for "
+            },
+            {
+              "text": "incidental",
+              "tone": "b",
+              "arrow": "extra personal expenses",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " charges."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Room Rate",
+            "sub": "Base lodging cost",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Complimentary Perks",
+            "sub": "Free breakfast & WiFi",
+            "tone": "a"
+          },
+          {
+            "label": "3. Incidentals",
+            "sub": "Minibar & room service fees",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always check if an "
+          },
+          {
+            "text": "amenity",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is described as "
+          },
+          {
+            "text": "complimentary",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ". If not, it may show up on the bill under "
+          },
+          {
+            "text": "incidentals",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adjoining-connecting",
+      "number": 4,
+      "patternTag": "Room layout",
+      "termA": {
+        "text": "adjoining rooms",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "connecting rooms",
+        "pos": "n phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "We booked adjoining rooms for the regional sales team.",
+        "question": "Do these rooms definitely have a door inside connecting them?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, just next to each other",
+            "isCorrect": true,
+            "feedback": "Correct. Adjoining rooms are next to each other but might not have an internal door. Connecting rooms share an inner door."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they share an inner door",
+            "isCorrect": false,
+            "feedback": "Incorrect. That describes connecting rooms, not adjoining rooms."
+          }
+        ]
+      },
+      "explain": "Adjoining rooms are next to each other (sharing a wall). Connecting rooms have an internal door allowing access between them without using the hallway.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The family requested "
+            },
+            {
+              "text": "adjoining rooms",
+              "tone": "a",
+              "arrow": "next to each other",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at the front desk."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Connecting rooms",
+              "tone": "b",
+              "arrow": "internal door access",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " allow guests to walk between "
+            },
+            {
+              "text": "suites",
+              "tone": "b",
+              "arrow": "premium lodging units",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " easily."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Room Layout Differences",
+        "headers": [
+          "Room Type",
+          "Wall Sharing",
+          "Internal Door?"
+        ],
+        "rows": [
+          {
+            "word": "adjoining rooms",
+            "senseA": "Yes, side-by-side",
+            "senseB": "No internal door"
+          },
+          {
+            "word": "connecting rooms",
+            "senseA": "Yes, side-by-side",
+            "senseB": "Yes, private inner door"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC listening section, travelers often clarify whether they want "
+          },
+          {
+            "text": "connecting rooms",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for families, or simply "
+          },
+          {
+            "text": "adjoining rooms",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to stay near colleagues."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Do our adjoining rooms have an internal door?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "No, we need "
+            },
+            {
+              "text": "connecting rooms",
+              "tone": "b"
+            },
+            {
+              "text": " if you want internal access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walkin-required",
+      "number": 5,
+      "patternTag": "Dining access",
+      "termA": {
+        "text": "walk-in",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "reservation required",
+        "pos": "adj phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The hotel restaurant accepts walk-ins during the off-season.",
+        "question": "Do you need to book a table in advance?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, you can just show up",
+            "isCorrect": true,
+            "feedback": "Correct. A walk-in is a customer who arrives without an advance booking."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, booking is mandatory",
+            "isCorrect": false,
+            "feedback": "Incorrect. If walk-ins are accepted, advance booking is not required."
+          }
+        ]
+      },
+      "explain": "A walk-in is a guest who arrives without a booking. Reservation required means you must book in advance to be seated.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The popular bistro does not accept "
+            },
+            {
+              "text": "walk-in",
+              "tone": "a",
+              "arrow": "arriving without booking",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " customers on weekends."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "reservation is required",
+              "tone": "b",
+              "arrow": "booking is mandatory",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " for "
+            },
+            {
+              "text": "parties of",
+              "tone": "b",
+              "arrow": "groups of diners",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " six or more."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Walk-in Access",
+            "sub": "Arrive -> Wait in lobby -> Seated if vacant",
+            "tone": "a",
+            "marker": "Arrive",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "Seated",
+            "blockedLabel": "Wait"
+          },
+          {
+            "label": "Reservation Required",
+            "sub": "Book ahead -> Arrive -> Seated immediately",
+            "tone": "b",
+            "marker": "Booked",
+            "splitPct": 20,
+            "okSide": "right",
+            "okLabel": "Guaranteed",
+            "blockedLabel": "No Entry"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a restaurant is "
+          },
+          {
+            "text": "fully booked",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", they will turn away "
+          },
+          {
+            "text": "walk-ins",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " and only serve those with confirmed table reservations."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Operations Desk · Grand Plaza Hotel",
+    "date": "October 14",
+    "subject": "Annual Conference Lodging & Dining",
+    "paragraphs": [
+      [
+        {
+          "text": "To secure your "
+        },
+        {
+          "text": "accommodation",
+          "entryId": "accommodation"
+        },
+        {
+          "text": " for the upcoming annual conference, please contact the "
+        },
+        {
+          "text": "front desk",
+          "entryId": "frontDesk"
+        },
+        {
+          "text": " before Friday. Our special group "
+        },
+        {
+          "text": "room rate",
+          "entryId": "roomRate"
+        },
+        {
+          "text": " is guaranteed until then, but the hotel is often "
+        },
+        {
+          "text": "fully booked",
+          "entryId": "fullyBooked"
+        },
+        {
+          "text": " during this peak season."
+        }
+      ],
+      [
+        {
+          "text": "Please note that the standard "
+        },
+        {
+          "text": "check-in time",
+          "entryId": "checkInTime"
+        },
+        {
+          "text": " is 3 p.m. Every room includes a complimentary "
+        },
+        {
+          "text": "continental breakfast",
+          "entryId": "continentalBreakfast"
+        },
+        {
+          "text": " as a standard "
+        },
+        {
+          "text": "amenity",
+          "entryId": "amenity"
+        },
+        {
+          "text": ", and "
+        },
+        {
+          "text": "valet parking",
+          "entryId": "valetParking"
+        },
+        {
+          "text": " is available at the main entrance."
+        }
+      ]
+    ],
+    "entries": {
+      "accommodation": {
+        "id": "accommodation",
+        "term": "accommodation",
+        "pos": "n",
+        "meaning": "place or service providing temporary lodging",
+        "commonUse": "arrange accommodation",
+        "watchFor": "Often uncountable in British usage; accommodations plural is common in US.",
+        "spokenText": "To secure your accommodation for the conference, please contact us."
+      },
+      "frontDesk": {
+        "id": "frontDesk",
+        "term": "front desk",
+        "pos": "n phrase",
+        "meaning": "main hotel reception or service counter",
+        "commonUse": "ask the front desk",
+        "watchFor": "This is the primary service point, distinct from back offices.",
+        "spokenText": "Please contact the front desk before Friday."
+      },
+      "roomRate": {
+        "id": "roomRate",
+        "term": "room rate",
+        "pos": "n phrase",
+        "meaning": "price of a hotel room for a specified period",
+        "commonUse": "nightly room rate",
+        "watchFor": "Check if the rate excludes local taxes or resort fees.",
+        "spokenText": "Our special group room rate is guaranteed until Friday."
+      },
+      "fullyBooked": {
+        "id": "fullyBooked",
+        "term": "fully booked",
+        "pos": "adj phrase",
+        "meaning": "all relevant booking spaces taken",
+        "commonUse": "the hotel is fully booked",
+        "watchFor": "Means no vacancies are left for those dates.",
+        "spokenText": "The hotel is often fully booked during this peak season."
+      },
+      "checkInTime": {
+        "id": "checkInTime",
+        "term": "check-in time",
+        "pos": "n phrase",
+        "meaning": "earliest time guests can start their stay under policy",
+        "commonUse": "hotel check-in time",
+        "watchFor": "Arriving before this time does not guarantee room access.",
+        "spokenText": "Please note that the standard check-in time is 3 p.m."
+      },
+      "continentalBreakfast": {
+        "id": "continentalBreakfast",
+        "term": "continental breakfast",
+        "pos": "n phrase",
+        "meaning": "breakfast service often including lighter foods like bread or cereal",
+        "commonUse": "serve a continental breakfast",
+        "watchFor": "Usually does not include hot cooked-to-order dishes.",
+        "spokenText": "Every room includes a complimentary continental breakfast."
+      },
+      "amenity": {
+        "id": "amenity",
+        "term": "amenity",
+        "pos": "n",
+        "meaning": "facility or service improving guest convenience or comfort",
+        "commonUse": "hotel amenities",
+        "watchFor": "Amenities can be free or carry an extra charge.",
+        "spokenText": "Breakfast is included as a standard amenity."
+      },
+      "valetParking": {
+        "id": "valetParking",
+        "term": "valet parking",
+        "pos": "n phrase",
+        "meaning": "service where staff park customers' vehicles",
+        "commonUse": "offer valet parking",
+        "watchFor": "Usually involves a service fee or tip, unlike self-parking.",
+        "spokenText": "Valet parking is available at the main entrance."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The hotel is currently holding a ",
+        "options": [
+          "tentative",
+          "confirmed"
+        ],
+        "correct": "tentative",
+        "after": " booking, so we must pay the deposit to lock it in.",
+        "why": "A deposit is required to finalize a tentative booking into a confirmed one."
+      },
+      {
+        "id": "sl-2",
+        "before": "Because of strict fire safety codes, the maximum ",
+        "options": [
+          "occupancy",
+          "vacancy"
+        ],
+        "correct": "occupancy",
+        "after": " of the conference hall is eighty people.",
+        "why": "Occupancy refers to the capacity limit of people allowed in a space."
+      },
+      {
+        "id": "sl-3",
+        "before": "The bottled water in the minibar is not ",
+        "options": [
+          "complimentary",
+          "incidental"
+        ],
+        "correct": "complimentary",
+        "after": "; you will be charged five dollars.",
+        "why": "If you are charged, the item is not complimentary (free)."
+      },
+      {
+        "id": "sl-4",
+        "before": "We prefer ",
+        "options": [
+          "connecting rooms",
+          "adjoining rooms"
+        ],
+        "correct": "connecting rooms",
+        "after": " so we can walk between them without going out into the cold hallway.",
+        "why": "Connecting rooms have an internal door, whereas adjoining rooms are just next to each other."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Can you get a table without a reservation?",
+        "options": [
+          "No, they are at full capacity.",
+          "Yes, but only at the bar."
+        ],
+        "correct": "No, they are at full capacity.",
+        "transcript": [
+          {
+            "text": "The resort is fully booked, so they cannot accept any "
+          },
+          {
+            "text": "walk-ins",
+            "tone": "a"
+          },
+          {
+            "text": " tonight."
+          }
+        ],
+        "why": "If they cannot accept walk-ins because they are fully booked, you cannot get a table without a reservation."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "Are extra charges covered by the base price?",
+        "options": [
+          "No, they must be paid separately.",
+          "Yes, everything is fully covered."
+        ],
+        "correct": "No, they must be paid separately.",
+        "transcript": [
+          {
+            "text": "Please note that "
+          },
+          {
+            "text": "incidentals",
+            "tone": "b"
+          },
+          {
+            "text": " are not included in the room rate."
+          }
+        ],
+        "why": "Incidentals are extra charges and are not included in the base room rate."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "We need to arrange suitable ",
+      "options": [
+        "accommodation",
+        "accumulation"
+      ],
+      "correct": "accommodation",
+      "promptAfter": " for the visiting delegates.",
+      "contrastNote": "Accommodation refers to lodging or a place to stay. Accumulation means a growing mass or collection of something."
+    }
+  },
+  "recap": [
+    {
+      "lead": "tentative vs confirmed",
+      "summary": "Tentative means a temporary hold that is not final; confirmed means officially locked in."
+    },
+    {
+      "lead": "occupancy vs vacancy",
+      "summary": "Occupancy refers to filled spaces or capacity limits; vacancy refers to empty, available spaces."
+    },
+    {
+      "lead": "complimentary vs incidental",
+      "summary": "Complimentary items are free perks; incidentals are extra charges billed to the guest."
+    },
+    {
+      "lead": "adjoining vs connecting rooms",
+      "summary": "Adjoining rooms are side-by-side; connecting rooms share an internal door for private access."
+    },
+    {
+      "lead": "walk-in vs reservation required",
+      "summary": "A walk-in guest arrives without booking; reservation required means advance booking is mandatory."
+    }
+  ]
+}

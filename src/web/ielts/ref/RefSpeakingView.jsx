@@ -465,10 +465,11 @@ function usePromptPlayer(track) {
   return { play, stop, current, error }
 }
 
-function ExaminerPromptClip({ player, track, disabled = false }) {
-  const startSec = track.lines?.[0]?.start ?? 0
-  const endSec = track.lines?.[0]?.end ?? track.duration
-  const active = player.current?.startIndex === 0 && player.current?.endIndex === 0
+function ExaminerPromptClip({ player, track, lineIndex = 0, disabled = false }) {
+  const safeIdx = Math.min(Math.max(0, lineIndex), Math.max(0, (track.lines?.length || 1) - 1))
+  const startSec = track.lines?.[safeIdx]?.start ?? 0
+  const endSec = track.lines?.[safeIdx]?.end ?? track.duration
+  const active = player.current?.startIndex === safeIdx && player.current?.endIndex === safeIdx
   const pos = player.current?.time ?? 0
 
   return (
@@ -476,7 +477,7 @@ function ExaminerPromptClip({ player, track, disabled = false }) {
       type="button"
       className="sp-clip"
       disabled={disabled}
-      onClick={() => player.play(0, 0)}
+      onClick={() => player.play(safeIdx, safeIdx)}
       aria-label={`${active ? 'Stop' : 'Play'} question`}
     >
       <span>
@@ -861,7 +862,10 @@ function SpeakingCandidatePractice({ part }) {
                       key={idx}
                       type="button"
                       aria-pressed={idx === qIdx}
-                      onClick={() => setQIdx(idx)}
+                      onClick={() => {
+                        player.stop()
+                        setQIdx(idx)
+                      }}
                     >
                       Q{idx + 1}
                     </button>
@@ -881,7 +885,12 @@ function SpeakingCandidatePractice({ part }) {
               </>
             )}
             {activeSet.audioTrack && (
-              <ExaminerPromptClip player={player} track={activeSet.audioTrack} disabled={busy} />
+              <ExaminerPromptClip
+                player={player}
+                track={activeSet.audioTrack}
+                lineIndex={part === 2 ? 0 : qIdx}
+                disabled={busy}
+              />
             )}
           </section>
 

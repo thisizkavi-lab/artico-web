@@ -1,0 +1,334 @@
+{
+  "cards": [
+    {
+      "id": "on-balance-vs-to-be-honest",
+      "patternTag": "Spoken stance",
+      "question": "哪个短语最能表明候选人在得出结论前已经权衡了双方观点？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "on balance",
+          "feedback": "‘on balance’ 表示你已经权衡了积极和消极的论点，从而得出了理性的结论。"
+        },
+        {
+          "id": "opt-b",
+          "label": "to be honest",
+          "feedback": "‘to be honest’ 引入的是坦诚的个人观点或承认，而不是平衡的评估。"
+        }
+      ],
+      "explain": "当你想要向考官展示你正在权衡相互竞争的因素以得出公正的结论时，请使用 'on balance'。使用 'to be honest' 来表达坦率、直接的个人观点，或承认自己知识上的局限。",
+      "heroGlosses": [
+        "我认为，总的来说，远程工作的优点大于缺点。",
+        "嗯，老实说，我觉得这个演示文稿非常重复。"
+      ],
+      "heroArrows": [
+        [
+          "all things considered"
+        ],
+        [
+          "frankly speaking"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "权衡与坦白承认",
+        "headers": [
+          "短语",
+          "功能",
+          "雅思典型语境"
+        ],
+        "rows": [
+          {
+            "senseA": "权衡利弊以得出最终判断",
+            "senseB": "第三部分：评估政策结果"
+          },
+          {
+            "senseA": "传达直接、个人或略带批判性的观点",
+            "senseB": "第一部分或第三部分：承认个人局限性"
+          }
+        ]
+      },
+      "note": "使用 on balance 来表现批判性思维，而把 to be honest 留作个人承认时使用。",
+      "dialogueGlosses": [
+        "你认为住在城市里比住在乡下好吗？",
+        "嗯，老实说，我更喜欢乡村生活，但总的来说，城市提供了好得多的职业机会。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "tend-to-vs-always",
+      "patternTag": "Spoken hedging",
+      "question": "哪个回答避免了不准确、绝对化的概括？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "They tend to prefer simpler interfaces, though many are highly tech-savvy.",
+          "feedback": "'tend to' 正确地弱化了语气，承认了一种普遍模式，而不声称它适用于所有人。"
+        },
+        {
+          "id": "opt-b",
+          "label": "They always struggle with technology because they did not grow up with it.",
+          "feedback": "'always' 是一个绝对化的说法，很容易被推翻，在第三部分听起来不够学术。"
+        }
+      ],
+      "explain": "在雅思口语第三部分中，像 'always' 这样的绝对化词汇会让你的论点容易受到反例的攻击。用 'tend to' 缓和你的观点表现出学术的成熟和严谨。",
+      "heroGlosses": [
+        "老一辈人往往比年轻员工更看重工作的稳定性。",
+        "如今年轻人总是用社交媒体获取新闻。"
+      ],
+      "heroArrows": [
+        [
+          "generally do"
+        ],
+        [
+          "without exception"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "普遍趋势（缓和）",
+            "okLabel": "有保留",
+            "blockedLabel": "绝对"
+          },
+          {
+            "sub": "绝对主张（未缓和）",
+            "okLabel": "绝对",
+            "blockedLabel": "有保留"
+          }
+        ]
+      },
+      "note": "用像 tend to 这样有保留的短语代替 always 等绝对术语，使你的论点更具说服力。",
+      "dialogueGlosses": [],
+      "noticeGloss": "使用 tend to 的考生得分高于依赖 always 等绝对词汇的考生。"
+    },
+    {
+      "id": "trade-off-vs-drawback",
+      "patternTag": "Compromise vs flaw",
+      "question": "哪个词最能描述这种权衡得失的情况？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "trade-off",
+          "feedback": "'trade-off' 涉及一种妥协，即你在一个领域接受损失以在另一个领域获得收益。"
+        },
+        {
+          "id": "opt-b",
+          "label": "drawback",
+          "feedback": "'drawback' 仅仅是一个缺点或负面点，没有平衡妥协的概念。"
+        }
+      ],
+      "explain": "'trade-off' 是一种策略性妥协，即你接受消极的结果来换取积极的结果。'drawback' 仅仅是某种情况的消极特征或缺点。",
+      "heroGlosses": [
+        "经济增长与环境保护之间存在权衡。",
+        "住在郊区的主要缺点是每天漫长的通勤。"
+      ],
+      "heroArrows": [
+        [
+          "balanced compromise"
+        ],
+        [
+          "disadvantage"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "评估城市规划决策",
+        "rows": [
+          {
+            "why": "它平衡了明显的收益（速度）与明显的损失（自然）。"
+          },
+          {
+            "why": "噪音只是一种缺点，因为噪音本身并没有带来直接的好处。"
+          }
+        ]
+      },
+      "note": "在讨论政策妥协时使用 trade-off，在列举简单缺点时使用 drawback。",
+      "dialogueGlosses": [
+        "这条新的收费公路是个好主意吗？",
+        "这是一个权衡。我们节省了时间，但缺点是每天的高昂费用。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "shift-away-from-vs-hold-on-to",
+      "patternTag": "Social change",
+      "question": "哪个动词短语组合准确描述了这些相反的趋势？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Young people shift away from cable, while older people hold on to it.",
+          "feedback": "'shift away from' 描述了行为上的转变，而 'hold on to' 描述了保留旧习惯。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Young people hold on to cable, while older people shift away from it.",
+          "feedback": "这颠倒了两个动词短语的含义。"
+        }
+      ],
+      "explain": "使用 'shift away from' 来描述社会转型或从传统习惯中脱离。使用 'hold on to' 来描述对传统习俗、价值观或方法的保护或保留。",
+      "heroGlosses": [
+        "我们看到实体零售店向在线购物的明显转变。",
+        "许多社区仍然坚持他们当地的文化节庆。"
+      ],
+      "heroArrows": [
+        [
+          "transition from"
+        ],
+        [
+          "keep or retain"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 传统习惯",
+            "sub": "每天使用实体现金"
+          },
+          {
+            "label": "2. 过渡",
+            "sub": "摆脱纸币"
+          },
+          {
+            "label": "3. 保留",
+            "sub": "保留现金以备紧急情况"
+          }
+        ]
+      },
+      "note": "将对现代趋势的转变与坚持传统价值观的愿望进行对比。",
+      "dialogueGlosses": [],
+      "noticeGloss": "虽然年轻群体正在远离传统零售，但老一代人继续坚守实体店面。"
+    },
+    {
+      "id": "long-run-vs-short-term",
+      "patternTag": "Time horizon",
+      "question": "哪个短语正确描述了最终的长期经济效益？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "in the long run",
+          "feedback": "'in the long run' 指的是在较长时期内的最终结果。"
+        },
+        {
+          "id": "opt-b",
+          "label": "in the short term",
+          "feedback": "'in the short term' 指的是眼前的、临时的成本或影响。"
+        }
+      ],
+      "explain": "使用 'in the short term' 来描述直接的、临时的后果或成本。使用 'in the long run' 来描述政策或决策多年来的最终、持久影响。",
+      "heroGlosses": [
+        "投资教育长远来看会带来巨大的回报。",
+        "该政策可能会在短期内造成一些混乱。"
+      ],
+      "heroArrows": [
+        [
+          "over time"
+        ],
+        [
+          "initially"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "直接的临时成本",
+            "okLabel": "即时",
+            "blockedLabel": "未来"
+          },
+          {
+            "sub": "最终持久的利益",
+            "okLabel": "持久",
+            "blockedLabel": "即时"
+          }
+        ]
+      },
+      "note": "通过对比短期内发生的事情和长期的后果来构建你的第三部分回答。",
+      "dialogueGlosses": [
+        "我们应该立即禁止塑料包装吗？",
+        "这可能会在短期内导致供应问题，但从长远来看，这对环境至关重要。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在口语第三部分交流中",
+    "subject": "无现金城市与老年居民",
+    "paragraphGlosses": [
+      "考官：你认为向无现金城市过渡对老年人有什么影响？\n\n考生：嗯，就我个人而言，我会谨慎对待“所有老年人都难以适应科技”这种假设。不过，从那些不太懂技术的人的角度来看，突然的转变可能会带来孤立感。当然，这因人而异，因为有些老年人适应得非常快。",
+      "一个主要问题是，数字素养的缺乏是导致社会排斥的因素之一。如果商店拒绝使用实体货币，一个意想不到的后果就是，一些弱势群体会被彻底排除在日常交易之外。",
+      "我认为一个明智的折中方案是在基本服务中保留现金选项。总的来说，虽然数字支付带来了极大的便利，但我们必须确保没有人被落下。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "对拟议的行动或概括表示谨慎",
+        "watchFor": "不要将 'wary'（谨慎的）与 'weary'（疲惫的）混淆。"
+      },
+      "e2": {
+        "meaning": "考虑特定群体的观点",
+        "watchFor": "确保后面跟一个特定的群体，而不仅仅是一个抽象概念。"
+      },
+      "e3": {
+        "meaning": "承认个人偏好或情况各不相同",
+        "watchFor": "总是要跟进具体如何或为什么不同的例子。"
+      },
+      "e4": {
+        "meaning": "影响结果的若干要素之一",
+        "watchFor": "使用 'to' 或 'in' 来连接到结果。"
+      },
+      "e5": {
+        "meaning": "行动中未计划的、通常是消极的结果",
+        "watchFor": "发音为 /ˌʌnɪnˈtendɪd/。不要与可能是积极结果的 'unexpected outcome' 混淆。"
+      },
+      "e6": {
+        "meaning": "满足对立双方的实用折中方案",
+        "watchFor": "确保该方案确实解决了论点的双方。"
+      },
+      "e7": {
+        "meaning": "在考虑了所有事实或相反论点之后",
+        "watchFor": "不要在每个句子的开头都使用；将其留作你的最终判断。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "使用 'tend to' 比绝对的 'always' 更安全、更准确。",
+      "野生动物的消失仅仅是一个消极的副作用（缺点），而不是一个平衡的折中方案。",
+      "实现气候目标需要转向化石燃料之外的能源，而不是保留它们。",
+      "高昂的初期成本与最终的长期财务回报形成了对比。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "为什么说话者喜欢用 'tend to' 而不是 'always'？",
+        "options": [
+          "为了避免做出不准确的概括",
+          "为了表达绝对的确定性"
+        ],
+        "transcriptGloss": "如果你说老年人总是拒绝科技，你会因为过度概括而被扣分。他们倾向于喜欢熟悉的系统，但并非所有人都是这样。",
+        "why": "说话者明确警告不要用绝对术语进行过度概括。"
+      },
+      {
+        "id": "l2",
+        "question": "说话者对新的数字身份系统有什么看法？",
+        "options": [
+          "这是一个纯粹的缺点，没有任何好处",
+          "这是安全和隐私之间的一种权衡"
+        ],
+        "transcriptBox": "",
+        "transcriptGloss": "我们获得了更好的安全性，但失去了一些隐私。这是一个典型的权衡，而不仅仅是一个简单的缺点。",
+        "why": "说话者描述了收益（安全性）和损失（隐私）的平衡。"
+      }
+    ],
+    "confusableNote": "'Hold on to' 意为保持或保留，而 'shift away from' 意为从某种习惯中转变开来。"
+  },
+  "recap": [
+    "使用 'on balance' 来权衡对立的论点，并用 'to be honest' 来引入坦率的个人坦白。",
+    "用 'tend to' 软化广泛的主张，以避免使用像 'always' 这样的绝对词汇的学术陷阱。",
+    "'Trade-off' 是一种平衡收益与损失的折中，而 'drawback' 仅仅是一个消极特征。",
+    "用 'shift away from' 来描述社会转型，用 'hold on to' 来描述保留传统习惯。",
+    "将眼前的、暂时的影响（'in the short term'）与最终的、持久的结果（'in the long run'）进行对比。"
+  ]
+}

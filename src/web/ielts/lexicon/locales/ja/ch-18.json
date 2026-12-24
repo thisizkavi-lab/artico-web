@@ -1,0 +1,345 @@
+{
+  "cards": [
+    {
+      "id": "back-then-vs-eventually",
+      "patternTag": "Story timeline",
+      "question": "物語の歴史的な背景を設定する単語はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "back then",
+          "feedback": "「Back then」は歴史的または過去の背景を設定します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "eventually",
+          "feedback": "「Eventually」は最終的な結果を示すものであり、初期の背景を示すものではありません。"
+        }
+      ],
+      "explain": "過去の時代や状態を設定するには「back then」を使い、一連の出来事の後の最終的な解決を示すには「eventually」を使います。",
+      "heroGlosses": [
+        "誰もがインターネットを利用できるようになる前、当時の生活はもっとのんびりしていました。",
+        "歩いて3時間かかりましたが、私たちは最終的に山頂に到着しました。"
+      ],
+      "heroArrows": [
+        [
+          "その過去の時代に"
+        ],
+        [
+          "最終的に"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. back then",
+            "sub": "過去の時代を設定する"
+          },
+          {
+            "label": "2. at first",
+            "sub": "最初の反応"
+          },
+          {
+            "label": "3. before long",
+            "sub": "勢いが増す"
+          },
+          {
+            "label": "4. eventually",
+            "sub": "最終的な解決"
+          }
+        ]
+      },
+      "note": "「eventually」で物語の展開を締めくくる前に、「back then」を使って設定を確立しましょう。",
+      "dialogueGlosses": [
+        "当時は人前で話すのが苦手でした。",
+        "しかし、練習を重ねて最終的にそれを克服したのですね。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "at-first-vs-it-turned-out",
+      "patternTag": "Expectation vs reality",
+      "question": "予想に反した実際の現実を導入するフレーズはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "it turned out",
+          "feedback": "「It turned out」は、実際の発覚した驚くべき現実を導入します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "at first",
+          "feedback": "「At first」は、最初の誤った予想を導入します。"
+        }
+      ],
+      "explain": "最初の印象を設定するには「at first」を使い、実際には（多くの場合驚くべきことに）どうであったかという現実を明らかにするには「it turned out」を使います。",
+      "heroGlosses": [
+        "最初は誰も知り合いがいなかったので、とても緊張していました。",
+        "雨を予想していましたが、結果的には晴れの日になりました。"
+      ],
+      "heroArrows": [
+        [
+          "最初は"
+        ],
+        [
+          "実際には-だと分かった"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "予想と現実の検証",
+        "rows": [
+          {
+            "why": "「At first」または暗黙の予想が、実際の現実と対比されます。"
+          },
+          {
+            "why": "「It turned out」は、実際の発覚した驚くべき現実を導入します。"
+          }
+        ]
+      },
+      "note": "「at first」を使った最初の印象と、「it turned out」を使った実際の結果を対比させましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "「at first」を使って誤った前提を設定し、それを「it turned out」と対比させる受験者は、談話標識（ディスコースマーカー）の評価でより高いスコアを獲得できます。"
+    },
+    {
+      "id": "relieved-vs-overwhelmed",
+      "patternTag": "Specific feelings",
+      "question": "ストレスや、多すぎる情報・仕事に圧倒されている感覚を表す単語はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "overwhelmed",
+          "feedback": "「Overwhelmed」は、強烈な感情や要求に圧倒されている状態を表します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "relieved",
+          "feedback": "「Relieved」は、不安が解消されたときの安堵した気持ちを表します。"
+        }
+      ],
+      "explain": "心配事や負担が取り除かれたときには「relieved」を使い、感情やタスクが対処しきれないほど強烈になったときには「overwhelmed」を使います。",
+      "heroGlosses": [
+        "紛失したパスポートが見つかったとき、私は信じられないほどホッとしました。",
+        "彼女は突然の仕事量に圧倒されてしまいました。"
+      ],
+      "heroArrows": [
+        [
+          "不安が解消された"
+        ],
+        [
+          "感情的に圧倒された"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "特定の感情",
+        "headers": [
+          "単語",
+          "意味・用法 A",
+          "意味・用法 B"
+        ],
+        "rows": [
+          {
+            "senseA": "心配事がなくなり、嬉しく安心している様子",
+            "senseB": "飛行機が無事に着陸したとき、私はホッとしました。"
+          },
+          {
+            "senseA": "突然の、対処しきれないほどの強い感情を抱いている様子",
+            "senseB": "群衆のあまりの多さに圧倒されました。"
+          },
+          {
+            "senseA": "非常に嬉しく、興奮している様子",
+            "senseB": "彼女は奨学金を受け取ることができて大喜びしていました。"
+          }
+        ]
+      },
+      "note": "肯定的な解決には「relieved」を使い、ストレスの高い状況には「overwhelmed」を使うことで、感情表現の幅広さを示しましょう。",
+      "dialogueGlosses": [
+        "プレゼンテーションが終わったとき、どのように感じましたか？",
+        "終わってホッとしましたが、好意的なフィードバックの多さに圧倒されました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "stand-out-vs-stick-in-my-mind",
+      "patternTag": "Explaining impact",
+      "question": "心に残り続けるイメージや記憶を強調するフレーズはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick in my mind",
+          "feedback": "「Stick in my mind」は、心に残り続ける鮮明な記憶を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "stand out",
+          "feedback": "「Stand out」は、集団の中で非常に目立つ、または際立っていることを意味します。"
+        }
+      ],
+      "explain": "非常に目立つものや優れているものを描写するには「stand out」を使い、時間が経っても鮮明に残る記憶には「stick in my mind」を使います。",
+      "heroGlosses": [
+        "彼女の優れたリーダーシップ能力は、他の候補者の中で際立っています。",
+        "港の景色は、いつも私の心に残り続けるでしょう。"
+      ],
+      "heroArrows": [
+        [
+          "際立つ"
+        ],
+        [
+          "記憶に残る"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "影響の説明",
+        "headers": [
+          "単語",
+          "意味・用法 A",
+          "意味・用法 B"
+        ],
+        "rows": [
+          {
+            "senseA": "他よりもはるかに優れている、または目立っていること",
+            "senseB": "彼女の献身的な姿勢は、チームの中で際立っていました。"
+          },
+          {
+            "senseA": "長期間にわたって鮮明に記憶されていること",
+            "senseB": "あの独特な夕日は、いつも私の心に残り続けるでしょう。"
+          }
+        ]
+      },
+      "note": "特徴的な要素を描写するときは「stand out」を使い、心に残る印象を表現するときは「stick in my mind」を使いましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "「it was unforgettable（忘れられないものでした）」のような決まり文句の多用は避けましょう。代わりに、なぜその出来事が「stands out（際立っている）」のか、あるいはなぜその詳細が「sticks in your mind（心に残っている）」のかを描写してください。"
+    },
+    {
+      "id": "looking-back-vs-at-the-time",
+      "patternTag": "Then vs now",
+      "question": "話し手の現在の、振り返るような視点を示すフレーズはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "looking back",
+          "feedback": "「Looking back」は、過去の出来事に対する現在の振り返りを示します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "at the time",
+          "feedback": "「At the time」は、過去の出来事の最中における話し手の反応を指します。"
+        }
+      ],
+      "explain": "過去の出来事の最中の感情を描写するには「at the time」を使い、現在の振り返るような視点を示すには「looking back」を使います。",
+      "heroGlosses": [
+        "当時は自分がどれほど幸運だったか気づいていませんでした。",
+        "しかし振り返ってみると、それが貴重な教訓であったことが分かります。"
+      ],
+      "heroArrows": [
+        [
+          "その過去の瞬間に"
+        ],
+        [
+          "今振り返ると"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "大惨事のように感じられた",
+            "okLabel": "狭い視野",
+            "blockedLabel": "振り返りなし"
+          },
+          {
+            "sub": "教訓であったと気づいた",
+            "okLabel": "広い視野",
+            "blockedLabel": "過去にとらわれている"
+          }
+        ]
+      },
+      "note": "「at the time」を使った過去の反応と、「looking back」を使った現在の知恵を対比させましょう。",
+      "dialogueGlosses": [
+        "一人で新しい街に引っ越したことを後悔しましたか？",
+        "当時は後悔していましたが、振り返ってみると、これまでに下した最高の決断でした。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "スピーキング・パート2のスピーチにて",
+    "subject": "思い出深い一人旅",
+    "paragraphGlosses": [
+      "数年前にスコットランドのハイランド地方を一人で旅した電車の旅についてお話ししたいと思います。友人と一緒に旅行する計画を立てていましたが、直前になって友人がキャンセルせざるを得なくなりました。私は思い切って、とにかく一人で出発することにしました。",
+      "最初は、人里離れたルートを一人で進むことにかなり不安を感じていました。しかし、事態は懸念していたほど悪くはなりませんでした。電車の中で素晴らしい地元の人々と出会い、ハイキングの素晴らしいヒントを教えてもらいました。",
+      "振り返ってみると、あの旅は私の自信にとって大きな転機となりました。It taught me how to handle unexpected situations, and it was definitely worth the effort."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "今から数年前",
+        "watchFor": "完了した動作には現在完了形ではなく、過去単純形を使用してください。"
+      },
+      "e2": {
+        "meaning": "別の過去の出来事の前に形成された意図",
+        "watchFor": "後ろに不定詞の動詞を続けてください。"
+      },
+      "e3": {
+        "meaning": "旅を始める",
+        "watchFor": "「set up」（手配する・準備する）と混同しないようにしてください。"
+      },
+      "e4": {
+        "meaning": "初期の段階において",
+        "watchFor": "物語を導入する際、「at the first」と言わないように注意してください。"
+      },
+      "e5": {
+        "meaning": "予想外の結果、または最終的な結果へと発展する",
+        "watchFor": "多くの場合、後ろに「to be」または「that」節が続きます。"
+      },
+      "e6": {
+        "meaning": "現在の視点から過去を考慮すること",
+        "watchFor": "文頭に置く場合は、後ろにカンマを使用してください。"
+      },
+      "e7": {
+        "meaning": "結果が、費やした時間や労力に見合うものであること",
+        "watchFor": "後ろには不定詞ではなく、名詞または動名詞を続けてください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "「Turn out」は特定の結果になることを意味し、一方で「turn up」は到着する、または現れることを意味します。",
+      "過去の出来事の前に中断された、または変更された意図を描写するには、過去完了進行形を使用します。",
+      "人がどのように感じているかを描写するには「-ed」形容詞を使い、その感情を引き起こしている物事を描写するには「-ing」形容詞を使用します。",
+      "正しい前置詞の慣用句は「stick in my mind」であり、「on」ではありません。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話し手はなぜ最初の予想に言及しているのですか？",
+        "options": [
+          "自分の意見がどのように変化したかを示すため",
+          "サービスについて不満を言うため"
+        ],
+        "transcriptGloss": "ツアーは退屈だろうと思っていましたが、結果的には信じられないほど魅力的なものになりました。",
+        "why": "話し手は「it turned out」を使って、最初の否定的な予想と肯定的な現実を対比させています。"
+      },
+      {
+        "id": "l2",
+        "question": "話し手のその課題に対する現在の見解はどのようなものですか？",
+        "options": [
+          "リスクを取ったことを後悔している",
+          "価値があったと感じている"
+        ],
+        "transcriptGloss": "当時はストレスが溜まりましたが、振り返ってみると、努力する価値がありました。",
+        "why": "「Looking back」は、彼らが今その経験を価値あるものとして捉えているという、振り返りの変化を示しています。"
+      }
+    ],
+    "confusableNote": "「Overwhelmed」は強い感情に圧倒されている状態を描写するのに対し、「overrun」は物理的に埋め尽くされている、またははびこっている状態を意味します。"
+  },
+  "recap": [
+    "過去の時代を設定するには「back then」を使い、最終的な解決を示すには「eventually」を使用します。",
+    "「at first」を使った最初の予想と、「it turned out」を使った実際の現実を対比させましょう。",
+    "不安が解消されたときには「relieved」を使い、強烈な感情には「overwhelmed」を使うことで、正確な感情の変化を表現しましょう。",
+    "特徴的な要素には「stand out」を使い、心に残る記憶には「stick in my mind」を使うことで、印象的な要素を自然に強調しましょう。",
+    "直後の過去の反応（「at the time」）と現在の洞察（「looking back」）を対比させることで、成熟した振り返りを示しましょう。"
+  ]
+}

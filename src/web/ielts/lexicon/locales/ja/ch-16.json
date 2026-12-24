@@ -1,0 +1,353 @@
+{
+  "cards": [
+    {
+      "id": "accommodation-recommendation",
+      "patternTag": "Double consonants",
+      "question": "提供される住居の綴りとして正しいものはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "accommodation",
+          "feedback": "正解です。accommodationはcが2つ、mが2つで綴られます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "accomodation",
+          "feedback": "不正解です。これはよくある間違いで、2つ目の「m」が抜けています。"
+        }
+      ],
+      "explain": "accommodationはcが2つ、mが2つ必要ですが、recommendationはcが1つ、mが2つ必要です。これらはIELTSのリスニングとライティングで最も頻繁にスペルミスが起こる単語の一部です。",
+      "heroGlosses": [
+        "学生自治会は、留学生がキャンパス近くの適切な宿泊施設を確保できるよう支援しています。",
+        "私は前任の教授からの強力な推薦状を提出しました。"
+      ],
+      "heroArrows": [
+        [
+          "宿泊施設"
+        ],
+        [
+          "推薦"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "重子音の分解",
+        "headers": [
+          "単語",
+          "子音",
+          "よくある間違い"
+        ],
+        "rows": [
+          {
+            "senseA": "Cが2つ、Mが2つ",
+            "senseB": "accomodation (mが1つ足りない)"
+          },
+          {
+            "senseA": "Cが1つ、Mが2つ",
+            "senseB": "reccomendation (cが1つ多い)"
+          }
+        ]
+      },
+      "note": "accommodationはcが2つ、mが2つあること、recommendationはcが1つであることを常にダブルチェックしてください。",
+      "dialogueGlosses": [
+        "来学期の大学の宿泊施設はなんとか確保できましたか？",
+        "はい、あなたのお勧めに従って、学生寮の部屋を予約しました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "necessary-questionnaire",
+      "patternTag": "Silent & doubled letters",
+      "question": "調査票の綴りとして正しいものはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "questionaire",
+          "feedback": "不正解です。この単語は接尾辞の前に「n」を2つ重ねる必要があります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "questionnaire",
+          "feedback": "正解です。questionnaireは「n」を2つ重ねて綴ります。"
+        }
+      ],
+      "explain": "necessaryは「c」が1つ、「s」が2つ含まれます。questionnaireは「question」に接尾辞の「-naire」が加わったもので、「n」が2つ重なります。",
+      "heroGlosses": [
+        "結論を導き出す前に、十分なデータを収集することが必要です。",
+        "各参加者は、エネルギー使用に関する詳細なアンケート調査票に記入しました。"
+      ],
+      "heroArrows": [
+        [
+          "不可欠な"
+        ],
+        [
+          "調査票"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "黙字と重子音",
+        "headers": [
+          "対象の単語",
+          "スペルのポイント",
+          "IELTSの罠"
+        ],
+        "rows": [
+          {
+            "senseA": "cが1つ、sが2つ",
+            "senseB": "neccessary (cが2つ)"
+          },
+          {
+            "senseA": "-aireの前にnが2つ",
+            "senseB": "questionaire (nが1つ)"
+          }
+        ]
+      },
+      "note": "necessaryは「1つの襟 (one collar = c) と2つの袖 (two sleeves = s)」と覚え、questionnaireはnが2つ重なることを覚えておきましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "受験者は、語彙力 (Lexical Resource) の評価基準で高いバンドスコアを獲得するために、アンケート調査票から収集されるような必要な詳細情報が正しく綴られているか確認する必要があります。"
+    },
+    {
+      "id": "information-equipment",
+      "patternTag": "Uncountable nouns",
+      "question": "学術的な執筆において、文法的に正しい表現はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "new equipment",
+          "feedback": "正解です。equipmentは不可算名詞であり、末尾に「s」が付くことはありません。"
+        },
+        {
+          "id": "opt-b",
+          "label": "new equipments",
+          "feedback": "不正解です。equipmentを「s」で複数形にすることはできません。"
+        }
+      ],
+      "explain": "英語において、informationとequipmentは厳密に不可算名詞です。前に「a」を置いたり、末尾に「-s」を付けて複数形にしたりすることはできません。数える必要がある場合は「pieces of」を使用します。",
+      "heroGlosses": [
+        "このウェブサイトは、入学を希望する学生に貴重な情報を提供しています。",
+        "研究チームは、現地調査のために最先端の機器を購入しました。"
+      ],
+      "heroArrows": [
+        [
+          "不可算名詞のデータ"
+        ],
+        [
+          "不可算名詞の機器"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "学術的な不可算名詞",
+        "headers": [
+          "名詞",
+          "正しい形",
+          "誤った複数形の罠"
+        ],
+        "rows": [
+          {
+            "senseA": "some information",
+            "senseB": "informations / an information"
+          },
+          {
+            "senseA": "new equipment",
+            "senseB": "equipments / an equipment"
+          }
+        ]
+      },
+      "note": "IELTSのライティングタスクでは、informationやequipmentに決して「-s」を付けないでください。",
+      "dialogueGlosses": [
+        "地域の気象パターンについて、もっと情報が必要です。",
+        "同感です。また、気象観測機器が完全に校正されているかどうかも確認しなければなりません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "practice-practise",
+      "patternTag": "UK / US variants",
+      "question": "イギリス英語において、動詞の形として正しい綴りはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "practice",
+          "feedback": "不正解です。イギリス英語では、「c」を用いた「practice」は名詞専用です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "practise",
+          "feedback": "正解です。イギリス英語では、動詞は「s」を用いて綴られます。"
+        }
+      ],
+      "explain": "イギリス、オーストラリア、カナダの英語では、「practice」が名詞で、「practise」が動詞です。アメリカ英語では、両方の形式に「practice」が使用されます。",
+      "heroGlosses": [
+        "楽器を習得するには、何年もの練習が必要です。",
+        "学生はセミナーの前にプレゼンテーションのスキルを練習しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "名詞形"
+        ],
+        [
+          "動詞形 (イギリス英語)"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "イギリス英語 vs アメリカ英語の名詞・動詞の綴り",
+        "headers": [
+          "地域",
+          "名詞形",
+          "動詞形"
+        ],
+        "rows": [
+          {
+            "senseA": "practice (「c」を使用)",
+            "senseB": "practise (「s」を使用)"
+          },
+          {
+            "senseA": "practice (「c」を使用)",
+            "senseB": "practice (「c」を使用)"
+          }
+        ]
+      },
+      "note": "綴りの一貫性を保ちましょう。イギリス英語を使用する場合は、名詞のpracticeと動詞のpractiseを区別してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "practiceが名詞で、practiseが動詞であることを覚えておきましょう。同様のルールがlicence (名詞) とlicense (動詞) にも適用されます。"
+    },
+    {
+      "id": "separate-definitely",
+      "patternTag": "Vowel-swap traps",
+      "question": "「確かに (certainly)」を意味する副詞の綴りとして正しいものはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "definately",
+          "feedback": "不正解です。これはよくある間違いです。この単語の真ん中は「i」で綴られます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "definitely",
+          "feedback": "正解です。definitelyは「definite」に由来し、末尾が「-ly」で終わります。"
+        }
+      ],
+      "explain": "separateはしばしば「seperate」と誤って綴られます (「separateの中にはrat (ネズミ) がいる」と覚えましょう)。definitelyはしばしば「definately」と誤って綴られます (「finite」に由来することを覚えましょう)。",
+      "heroGlosses": [
+        "混乱を避けるため、データを別々のカテゴリに分けて分析しました。",
+        "新しい方針は、学生の定着率を確実に向上させるでしょう。"
+      ],
+      "heroArrows": [
+        [
+          "別々の"
+        ],
+        [
+          "確実に"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "母音入れ替えの罠",
+        "headers": [
+          "単語",
+          "正しい母音",
+          "よくあるスペルミス"
+        ],
+        "rows": [
+          {
+            "senseA": "s-e-p-a-r-a-t-e",
+            "senseB": "seperate (「a」の代わりに「e」を使用)"
+          },
+          {
+            "senseA": "d-e-f-i-n-i-t-e-l-y",
+            "senseB": "definately (「i」の代わりに「a」を使用)"
+          }
+        ]
+      },
+      "note": "母音の入れ替えに注意してください。separateの真ん中には「a」があり、definitelyには「i」があります。",
+      "dialogueGlosses": [
+        "現地の調査地点ごとに別々のレポートを作成すべきでしょうか？",
+        "はい、そうすれば確実にデータが分析しやすくなります。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "編集された下書きにて",
+    "subject": "大学の現地調査レポートにおける受験者用自己編集チェックリスト",
+    "paragraphGlosses": [
+      "最終稿を提出する前に、学術的な信頼性を確保するために徹底的な校正プロセスが必要です。特に間違いが目立ちやすい各セクションの冒頭において、重要な専門用語がすべて正しく綴られているか確認しなければなりません。",
+      "レポートを成功させるには、環境への影響を個別に分析する必要があります。インフラセクションで頻繁に登場するdevelopment (開発) とmaintenance (維持管理) のスペルは、確実にチェックするつもりです。"
+    ],
+    "entries": {
+      "necessary": {
+        "meaning": "必要な、または不可欠な",
+        "watchFor": "「c」を2つ重ねた綴り (neccessary) は誤りです。「c」は1つ、「s」は2つです。"
+      },
+      "occurrence": {
+        "meaning": "出来事、または発生",
+        "watchFor": "「c」または「r」が1つだけの綴り (occurence) は誤りです。「c」も「r」も2つ重ねます。"
+      },
+      "beginning": {
+        "meaning": "物事の始まり、冒頭",
+        "watchFor": "「n」が1つだけの綴り (begining) は誤りです。-ingを付ける前に「n」を2つ重ねます。"
+      },
+      "successful": {
+        "meaning": "目的を達成した、または成功した",
+        "watchFor": "「c」または「s」が1つだけの綴り (succesful) は誤りです。「c」も「s」も2つ重ねます。"
+      },
+      "separate": {
+        "meaning": "別々の、または離れた",
+        "watchFor": "真ん中を「e」にする綴り (seperate) は誤りです。「separateの中にはrat (ネズミ) がいる」と覚えましょう。"
+      },
+      "definitely": {
+        "meaning": "疑いなく、確実に",
+        "watchFor": "「a」を用いた綴り (definately) は誤りです。この単語は「definite」に由来しています。"
+      },
+      "development": {
+        "meaning": "成長または改善のプロセス、開発",
+        "watchFor": "「p」の後に余分な「e」を入れた綴り (developement) は誤りです。"
+      },
+      "maintenance": {
+        "meaning": "適切な状態を維持するための作業、維持管理",
+        "watchFor": "「maintainance」という綴りは誤りです。「ai」が「e」に変化します。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "accommodationはcが2つ、mが2つで綴られます。",
+      "informationは不可算名詞であり、「s」を付けて複数形にすることはできません。",
+      "maintenanceの真ん中は「tain」ではなく「ten」と綴られます。",
+      "definitelyは「definite」に由来し、「a」は含まれません。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "正式な一連の質問を意味する名詞の綴りとして正しいものはどちらですか？",
+        "options": [
+          "questionnaire",
+          "questionaire"
+        ],
+        "transcriptGloss": "参加者からフィードバックを収集するために、詳細なアンケート調査票を配布しました。",
+        "why": "questionnaireは接尾辞の前に「n」を2つ重ねる必要があります。"
+      },
+      {
+        "id": "l2",
+        "question": "イギリス英語において、動詞の形として正しい綴りはどちらですか？",
+        "options": [
+          "practice",
+          "practise"
+        ],
+        "transcriptGloss": "学術的なライティングを向上させるには、毎日練習しなければなりません。",
+        "why": "イギリス英語では、「s」を用いた「practise」が動詞の形です。"
+      }
+    ],
+    "confusableNote": "programmeは計画された一連の活動を指すのに対し、occurrenceは出来事や事例を指します。"
+  },
+  "recap": [
+    "accommodationはcが2つ、mが2つです。recommendationはcが1つ、mが2つです。",
+    "necessaryはcが1つ、sが2つです。questionnaireはnが2つ重なります。",
+    "どちらも学術的な不可算名詞であり、決して「-s」を付けて複数形にしてはいけません。",
+    "イギリス英語では名詞 (practice) と動詞 (practise) を区別しますが、アメリカ英語では両方にpracticeを使用します。",
+    "separateの真ん中には「a」があります。definitelyには「i」があり、「a」はありません。"
+  ]
+}

@@ -1,0 +1,278 @@
+// Part 1 Spoken Formulas (Lessons 01-07): Everyday Work Talk, Requests & Updates
+import type { SpokenFormula } from '../types'
+
+export const PART_01_FORMULAS: Record<string, SpokenFormula[]> = {
+  '01': [
+    {
+      id: 'b01-f1',
+      cueId: 'b01-f1',
+      situation: 'Ask a busy colleague for something specific with a real deadline',
+      segments: [
+        { kind: 'fixed', text: 'Could you ' },
+        { kind: 'fixed', text: 'confirm ', stress: true },
+        { kind: 'slot', slotId: 'item' },
+        { kind: 'fixed', text: ' by ' },
+        { kind: 'slot', slotId: 'time' },
+        { kind: 'fixed', text: ' so we can ' },
+        { kind: 'fixed', text: 'stay on schedule?', stress: true },
+      ],
+      slots: [
+        { id: 'item', label: 'exact item', options: ['Section 3 of the spec', 'the Q2 pricing column', 'the staging login'] },
+        { id: 'time', label: 'deadline', options: ['3 p.m. today', 'Thursday noon', 'end of day Friday'] },
+      ],
+      mouthCue: 'Blend "Could you" -> "Koo-ja" / stress CON-firm and STAY on SCHE-dule.',
+    },
+    {
+      id: 'b01-f2',
+      cueId: 'b01-f2',
+      situation: 'Open a quick desk or call ask without an awkward vague opener',
+      segments: [
+        { kind: 'fixed', text: 'Quick check on ' },
+        { kind: 'slot', slotId: 'topic' },
+        { kind: 'fixed', text: ': do you have ' },
+        { kind: 'fixed', text: 'two minutes', stress: true },
+        { kind: 'fixed', text: ' to look at ' },
+        { kind: 'slot', slotId: 'part' },
+        { kind: 'fixed', text: '?' },
+      ],
+      slots: [
+        { id: 'topic', label: 'topic', options: ['the Singapore order', 'tomorrow\'s demo', 'the client invoice'] },
+        { id: 'part', label: 'specific part', options: ['the label rule', 'slide four', 'the tax line'] },
+      ],
+      mouthCue: 'Pause lightly after the topic / link "look at" -> "loo-kat".',
+    },
+  ],
+  '02': [
+    {
+      id: 'b02-f1',
+      cueId: 'b02-f1',
+      situation: 'Claim your part clearly while naming who still has to approve',
+      segments: [
+        { kind: 'fixed', text: 'I\'ll ' },
+        { kind: 'fixed', text: 'own ', stress: true },
+        { kind: 'slot', slotId: 'task' },
+        { kind: 'fixed', text: ', and ' },
+        { kind: 'slot', slotId: 'approver' },
+        { kind: 'fixed', text: ' still needs to ' },
+        { kind: 'fixed', text: 'sign off.', stress: true },
+      ],
+      slots: [
+        { id: 'task', label: 'your part', options: ['the supplier draft', 'the release checklist', 'the client deck'] },
+        { id: 'approver', label: 'approver', options: ['Finance', 'Legal', 'Security'] },
+      ],
+      mouthCue: 'Link "I\'ll own" -> "ai-lown" / pause cleanly before "and" / link "sign off" -> "sai-noff".',
+    },
+    {
+      id: 'b02-f2',
+      cueId: 'b02-f2',
+      situation: 'Check whether a casual "sounds good" is real sign-off',
+      segments: [
+        { kind: 'fixed', text: 'Just to be ' },
+        { kind: 'fixed', text: 'sure: ', stress: true },
+        { kind: 'fixed', text: 'are you ' },
+        { kind: 'fixed', text: 'approving ', stress: true },
+        { kind: 'slot', slotId: 'item' },
+        { kind: 'fixed', text: ', or do we still need ' },
+        { kind: 'slot', slotId: 'team' },
+        { kind: 'fixed', text: '?' },
+      ],
+      slots: [
+        { id: 'item', label: 'decision', options: ['the 10% discount', 'Friday\'s launch', 'the extra headcount'] },
+        { id: 'team', label: 'other team', options: ['Finance', 'VP sign-off', 'Compliance'] },
+      ],
+      mouthCue: 'Short pause after "sure:" / lift your voice slightly on "approving".',
+    },
+  ],
+  '03': [
+    {
+      id: 'b03-f1',
+      cueId: 'b03-f1',
+      situation: 'Give a crisp 20-second standup update (Done / Waiting / Next)',
+      segments: [
+        { kind: 'slot', slotId: 'done' },
+        { kind: 'fixed', text: ' is ' },
+        { kind: 'fixed', text: 'done. ', stress: true },
+        { kind: 'fixed', text: 'I\'m waiting on ' },
+        { kind: 'slot', slotId: 'blocker' },
+        { kind: 'fixed', text: ', and once that clears I\'ll ' },
+        { kind: 'fixed', text: 'ship the rest.', stress: true },
+      ],
+      slots: [
+        { id: 'done', label: 'finished item', options: ['The firmware check', 'The Q3 budget draft', 'The client onboarding'] },
+        { id: 'blocker', label: 'waiting on', options: ['customs paperwork from Ops', 'API keys from IT', 'pricing sign-off from Finance'] },
+      ],
+      mouthCue: 'Keep three crisp beats: DONE / WAIT-ing on... / once that clears, I\'ll SHIP.',
+    },
+    {
+      id: 'b03-f2',
+      cueId: 'b03-f2',
+      situation: 'Flag a blocker calmly with a concrete unblocking ask',
+      segments: [
+        { kind: 'fixed', text: 'Heads-up: we\'re ' },
+        { kind: 'fixed', text: 'blocked on ', stress: true },
+        { kind: 'slot', slotId: 'item' },
+        { kind: 'fixed', text: '. Could you ' },
+        { kind: 'slot', slotId: 'action' },
+        { kind: 'fixed', text: ' so we don\'t slip?' },
+      ],
+      slots: [
+        { id: 'item', label: 'blocker', options: ['carrier sign-off', 'design assets', 'the vendor invoice'] },
+        { id: 'action', label: 'unblock ask', options: ['escalate with Legal', 'approve the temp limit', 'connect me with Priya'] },
+      ],
+      mouthCue: 'Link "Heads-up" -> "hed-zup" / keep your tone calm and matter-of-fact on "blocked on".',
+    },
+  ],
+  '04': [
+    {
+      id: 'b04-f1',
+      cueId: 'b04-f1',
+      situation: 'Draw a clean line between current scope and nice-to-have additions',
+      segments: [
+        { kind: 'fixed', text: 'To hit ' },
+        { kind: 'slot', slotId: 'date' },
+        { kind: 'fixed', text: ', let\'s keep ' },
+        { kind: 'slot', slotId: 'extra' },
+        { kind: 'fixed', text: ' in ' },
+        { kind: 'fixed', text: 'Phase 2.', stress: true },
+      ],
+      slots: [
+        { id: 'date', label: 'target date', options: ['May 1st', 'Friday\'s pilot', 'the Q3 cutoff'] },
+        { id: 'extra', label: 'new request', options: ['extra languages', 'custom exports', 'weekend analytics'] },
+      ],
+      mouthCue: 'Pause lightly after the date / land firmly and warmly on "Phase TWO".',
+    },
+    {
+      id: 'b04-f2',
+      cueId: 'b04-f2',
+      situation: 'Offer an honest scope-or-date tradeoff when someone adds work',
+      segments: [
+        { kind: 'fixed', text: 'We can ' },
+        { kind: 'fixed', text: 'add ', stress: true },
+        { kind: 'slot', slotId: 'extra' },
+        { kind: 'fixed', text: ', though that pushes launch to ' },
+        { kind: 'slot', slotId: 'newdate' },
+        { kind: 'fixed', text: '. Which do you prefer?' },
+      ],
+      slots: [
+        { id: 'extra', label: 'extra work', options: ['Japanese labels', 'single sign-on', 'the custom report'] },
+        { id: 'newdate', label: 'shifted date', options: ['next Wednesday', 'June 15th', 'the following sprint'] },
+      ],
+      mouthCue: 'Keep "though that pushes..." smooth and neutral, never defensive.',
+    },
+  ],
+  '05': [
+    {
+      id: 'b05-f1',
+      cueId: 'b05-f1',
+      situation: 'Give an honest estimate without accidentally making a guarantee',
+      segments: [
+        { kind: 'slot', slotId: 'day' },
+        { kind: 'fixed', text: ' is our ' },
+        { kind: 'fixed', text: 'current estimate, ', stress: true },
+        { kind: 'fixed', text: 'assuming ' },
+        { kind: 'slot', slotId: 'cond' },
+        { kind: 'fixed', text: '.' },
+      ],
+      slots: [
+        { id: 'day', label: 'day', options: ['Friday', 'Next Tuesday', 'June 10th'] },
+        { id: 'cond', label: 'dependency', options: ['Finance clears freight today', 'QA passes tonight', 'the client signs by noon'] },
+      ],
+      mouthCue: 'Stress CUR-rent ES-ti-mate / pause cleanly before "assuming".',
+    },
+    {
+      id: 'b05-f2',
+      cueId: 'b05-f2',
+      situation: 'Commit to the update time when the final delivery date is still moving',
+      segments: [
+        { kind: 'fixed', text: 'I can\'t guarantee ' },
+        { kind: 'slot', slotId: 'outcome' },
+        { kind: 'fixed', text: ' yet, but I will ' },
+        { kind: 'fixed', text: 'update you by ', stress: true },
+        { kind: 'slot', slotId: 'time' },
+        { kind: 'fixed', text: ' either way.' },
+      ],
+      slots: [
+        { id: 'outcome', label: 'uncertain outcome', options: ['Friday arrival', 'same-day approval', 'a zero-bug cutover'] },
+        { id: 'time', label: 'update time', options: ['noon tomorrow', '3 p.m. today', 'Thursday morning'] },
+      ],
+      mouthCue: 'Steady drop on "either way" so the listener feels calm control.',
+    },
+  ],
+  '06': [
+    {
+      id: 'b06-f1',
+      cueId: 'b06-f1',
+      situation: 'State a cross-border deadline with zero timezone confusion',
+      segments: [
+        { kind: 'fixed', text: 'Let\'s set the cutoff for ' },
+        { kind: 'slot', slotId: 'local' },
+        { kind: 'fixed', text: ', which is ' },
+        { kind: 'slot', slotId: 'theirs' },
+        { kind: 'fixed', text: ' your time.' },
+      ],
+      slots: [
+        { id: 'local', label: 'your time', options: ['Thursday 5 p.m. Tokyo time', 'Friday noon Singapore time', 'Tuesday 9 a.m. Eastern'] },
+        { id: 'theirs', label: 'their time', options: ['8 a.m. London', '9 p.m. Pacific', '2 p.m. UK'] },
+      ],
+      mouthCue: 'Slow slightly on the numbers / emphasize "your time" warmly.',
+    },
+    {
+      id: 'b06-f2',
+      cueId: 'b06-f2',
+      situation: 'Hand off an active task smoothly at the end of your workday',
+      segments: [
+        { kind: 'fixed', text: 'Here\'s where ' },
+        { kind: 'slot', slotId: 'issue' },
+        { kind: 'fixed', text: ' stands: ' },
+        { kind: 'fixed', text: 'one item is still open, ', stress: true },
+        { kind: 'fixed', text: 'and ' },
+        { kind: 'slot', slotId: 'next' },
+        { kind: 'fixed', text: ' is the next step.' },
+      ],
+      slots: [
+        { id: 'issue', label: 'active item', options: ['the carrier ticket', 'the client bug', 'the contract review'] },
+        { id: 'next', label: 'next step', options: ['confirming pickup with DHL', 're-running the staging test', 'getting Legal\'s final edit'] },
+      ],
+      mouthCue: 'Pause cleanly after "stands:" so the listener catches the exact handoff action.',
+    },
+  ],
+  '07': [
+    {
+      id: 'b07-f1',
+      cueId: 'b07-f1',
+      situation: 'Follow up politely without sounding passive-aggressive',
+      segments: [
+        { kind: 'fixed', text: 'Checking back on ' },
+        { kind: 'slot', slotId: 'item' },
+        { kind: 'fixed', text: ': do you have what you need to ' },
+        { kind: 'fixed', text: 'close this by ', stress: true },
+        { kind: 'slot', slotId: 'day' },
+        { kind: 'fixed', text: '?' },
+      ],
+      slots: [
+        { id: 'item', label: 'open item', options: ['the revised quote', 'the security form', 'the design sign-off'] },
+        { id: 'day', label: 'cutoff', options: ['Thursday', 'end of day', 'tomorrow morning'] },
+      ],
+      mouthCue: 'Warm, helpful lift on "do you have what you need" instead of sounding annoyed.',
+    },
+    {
+      id: 'b07-f2',
+      cueId: 'b07-f2',
+      situation: 'Close the loop cleanly once a task is completely resolved',
+      segments: [
+        { kind: 'fixed', text: 'Closing the loop on ' },
+        { kind: 'slot', slotId: 'item' },
+        { kind: 'fixed', text: ': it\'s ' },
+        { kind: 'fixed', text: 'all set, ', stress: true },
+        { kind: 'fixed', text: 'and ' },
+        { kind: 'slot', slotId: 'proof' },
+        { kind: 'fixed', text: '.' },
+      ],
+      slots: [
+        { id: 'item', label: 'topic', options: ['the customs form', 'the invoice fix', 'the onboarding setup'] },
+        { id: 'proof', label: 'proof/result', options: ['the tracking number is in the folder', 'the credit note went out', 'the client confirmed access'] },
+      ],
+      mouthCue: 'Crisp, upbeat cadence on "all SET" to signal zero remaining action.',
+    },
+  ],
+}

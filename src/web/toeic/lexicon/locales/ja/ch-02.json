@@ -1,0 +1,353 @@
+{
+  "cards": [
+    {
+      "id": "mandatory-optional",
+      "patternTag": "ルールの種類",
+      "question": "倉庫の作業員は、この説明会への参加をスキップすることを選択できますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、必ず参加しなければなりません",
+          "feedback": "正解です。mandatory は規則によって義務付けられていることを意味するため、参加は任意ではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、自主的なものです",
+          "feedback": "不正解です。自主的、または選択可能なイベントは optional であり、mandatory ではありません。"
+        }
+      ],
+      "explain": "mandatory は方針や法律によって厳格に義務付けられていることを意味します。optional は個人の選択に委ねられていることを意味します。",
+      "heroGlosses": [
+        "安全説明会への参加を完了することは、すべての倉庫スタッフにとって mandatory（義務）です。",
+        "フィードバックアンケートは optional（任意）ですので、ご希望であればスキップしても構いません。"
+      ],
+      "heroArrows": [
+        [
+          "厳格な義務"
+        ],
+        [
+          "自主的な選択"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "方針要件の比較",
+        "headers": [
+          "用語",
+          "必要性のレベル",
+          "スキップした場合の結果"
+        ],
+        "rows": [
+          {
+            "senseA": "義務的 / 必須 (Compulsory / Required)",
+            "senseB": "方針違反またはペナルティ"
+          },
+          {
+            "senseA": "推奨 / 望ましい (Suggested / Advisable)",
+            "senseB": "ペナルティはないが、推奨される"
+          },
+          {
+            "senseA": "自主的 / 任意 (Voluntary / Choice)",
+            "senseB": "結果や影響は一切なし"
+          }
+        ]
+      },
+      "note": "TOEICでは、スキップできない規則を特定するために required や mandatory といった単語を探しましょう。一方で optional や voluntary な項目は、完全に個人の自由です。",
+      "dialogueGlosses": [
+        "今夜のチームディナーは mandatory（強制参加）ですか？",
+        "いいえ、完全に optional（任意）です。ただ、参加することは強く推奨されています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "subjectto-exempt",
+      "patternTag": "条件・ステータス",
+      "question": "これは、すべての荷物が検査される可能性があるという意味ですか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、この規則に従う必要があります",
+          "feedback": "正解です。subject to は、ある条件や規則に左右される、または拘束されることを意味します。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、検査を免除されています",
+          "feedback": "不正解です。もし検査を免除されているのであれば、exempt from と表現されます。"
+        }
+      ],
+      "explain": "subject to は条件、規則、または承認に左右されることを意味します。exempt from は義務や料金を免除されていることを意味します。",
+      "heroGlosses": [
+        "客室料金は予告なしに変更される場合（subject to change）があります。",
+        "地元の慈善団体は、標準的な商業不動産税を免除（exempt from）されています。"
+      ],
+      "heroArrows": [
+        [
+          "条件次第",
+          "変動の可能性"
+        ],
+        [
+          "支払いの免除"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 標準規則 (Standard Rule)",
+            "sub": "全ユーザーに適用"
+          },
+          {
+            "label": "2. 条件次第 (Subject To)",
+            "sub": "条件に従う必要あり"
+          },
+          {
+            "label": "3. 特別ステータス (Special Status)",
+            "sub": "免除基準を満たす"
+          },
+          {
+            "label": "4. 免除 (Exempt From)",
+            "sub": "規則の適用から除外"
+          }
+        ]
+      },
+      "note": "サービスが subject to availability（空き状況による）となっている場合、必ず利用できるとは限りません。手数料が exempt from（免除）されている場合は、支払う必要はありません。",
+      "dialogueGlosses": [],
+      "noticeGloss": "すべての標準許可証には手続き手数料が課されます（subject to）が、高齢者の方はこの手数料が免除（exempt from）されます。"
+    },
+    {
+      "id": "exceed-under",
+      "patternTag": "制限の修飾語",
+      "question": "重さが19キログラムのバッグは許可されますか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、制限未満です",
+          "feedback": "正解です。19キログラムは制限のわずか下（under）なので、制限を超える（exceed）ことはありません。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、重すぎます",
+          "feedback": "不正解です。19は20未満なので、規則に適合しています。"
+        }
+      ],
+      "explain": "exceed は特定の制限を超えることを意味します。just under はその制限をわずかに下回っていることを意味します。",
+      "heroGlosses": [
+        "経費が1日の予算を超えない（exceed）ようにしてください。",
+        "最終的なプロジェクト費用は、5万ドルをわずかに下回り（just under）ました。"
+      ],
+      "heroArrows": [
+        [
+          "限界を超える"
+        ],
+        [
+          "わずかに下回る"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "超えてはならない (Do not exceed)",
+            "okLabel": "許可",
+            "blockedLabel": "超過"
+          },
+          {
+            "sub": "制限のわずか下 (Just under limit)",
+            "okLabel": "OK",
+            "blockedLabel": "制限値"
+          }
+        ]
+      },
+      "note": "TOEICの図表問題では、数値が目標をわずかに下回っている（just under）か、それとも超えて（exceed）しまっているかを注意深く見てください。制限をほんの少しでも超えれば exceed になります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "solely-exclusively",
+      "patternTag": "限定の修飾語",
+      "question": "一般会員はこのラウンジに入ることができますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、ゴールド会員専用に制限されています",
+          "feedback": "正解です。exclusively は、他のすべてを排除して、その特定のグループのみに限定されていることを意味します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、誰でも入ることができます",
+          "feedback": "不正解です。exclusively は、他のグループの立ち入りが厳格に禁止されていることを意味します。"
+        }
+      ],
+      "explain": "solely は「単独で」または「それだけで」を意味します。exclusively は、特定のグループ、目的、またはエリアに限定されていることを意味します。",
+      "heroGlosses": [
+        "マネージャーは、出張申請を承認する単独の（solely）責任を負っています。",
+        "これらの駐車スペースは、電気自動車専用に（exclusively）確保されています。"
+      ],
+      "heroArrows": [
+        [
+          "〜のみ / 完全に"
+        ],
+        [
+          "限定されたグループ専用"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "制限を表す修飾語",
+        "headers": [
+          "修飾語",
+          "焦点",
+          "職場での文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "単一の責任 / 原因",
+            "senseB": "採用活動を単独で担当 (Solely responsible)"
+          },
+          {
+            "senseA": "限定されたグループのアクセス",
+            "senseB": "優良顧客専用 (Exclusively for premium clients)"
+          },
+          {
+            "senseA": "部分的 / 共有",
+            "senseB": "一部助成金による資金提供 (Partially funded)"
+          }
+        ]
+      },
+      "note": "どちらの単語も厳格な制限を示します。タスクが solely あなたのものであるなら、他の誰もそれを共有しません。部屋が staff exclusively（スタッフ専用）であるなら、顧客は入ることができません。",
+      "dialogueGlosses": [
+        "この研修室は一般に開放されていますか？",
+        "いいえ、ここは社内従業員のワークショップ専用として（exclusively）使用されています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "provided-unless",
+      "patternTag": "条件の分岐点",
+      "question": "わずか12時間前にキャンセルした場合、返金を受けることはできますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、条件を満たしていません",
+          "feedback": "正解です。provided that は必須の条件を提示します。12時間前では遅すぎます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、どのようなキャンセルでも大丈夫です",
+          "feedback": "不正解です。返金は48時間前という条件を満たすかどうかに左右されます。"
+        }
+      ],
+      "explain": "provided that は、何かが起こるという条件のもとで、という意味です。unless は、結果を変化させる唯一の例外を提示します。",
+      "heroGlosses": [
+        "要件を満たしていること（provided that）を条件に、申請は承認されます。",
+        "気象条件が悪化しない限り（unless）、セミナーは予定通り進行します。"
+      ],
+      "heroArrows": [
+        [
+          "〜という条件で",
+          "規則を満たす"
+        ],
+        [
+          "〜を除いて"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "条件が満たされた場合のみ実行",
+            "okLabel": "承認",
+            "blockedLabel": "却下"
+          },
+          {
+            "sub": "例外が発生しない限り実行",
+            "okLabel": "進行",
+            "blockedLabel": "中止"
+          }
+        ]
+      },
+      "note": "provided that は条件を必要とする「青信号」、unless は通常の計画をストップさせる例外を警告する「赤信号」として捉えましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "授業料払い戻し制度の改定について",
+    "paragraphGlosses": [
+      "授業料援助プログラムの改定されたガイドラインをご確認ください。資金援助の受給資格を得る（qualify for）には、従業員はまずセクション3に記載されている要件を満たす（meet the requirements）必要があります。公式の成績証明書の提出は義務（mandatory）ですが、自己紹介書の提出は完全に任意（optional）です。",
+      "すべての払い戻しの承認は予算の空き状況に左右され（subject to budget availability）、資金は先着順（first-come, first-served basis）で分配されます。個人への支給額は、暦年で5,000ドルを超える（exceed）ことはできませんのでご注意ください。"
+    ],
+    "entries": {
+      "qualifyFor": {
+        "meaning": "手当や機会の要件を満たす",
+        "watchFor": "規則を満たすことは必要ですが、即時の支給が保証されるわけではありません。"
+      },
+      "meetRequirements": {
+        "meaning": "必要な条件を満たす",
+        "watchFor": "義務的な要件が1つでも欠けていると、申請資格を失います。"
+      },
+      "mandatory": {
+        "meaning": "義務付けられており、任意ではない",
+        "watchFor": "これは推奨事項ではなく、厳格な規則です。"
+      },
+      "optional": {
+        "meaning": "必須ではない、選択の自由がある",
+        "watchFor": "これを行うのをスキップしても、ペナルティを科されることはありません。"
+      },
+      "subjectTo": {
+        "meaning": "提示された条件、規則、または承認に左右される",
+        "watchFor": "条件が満たされるまで、申請は確定しません。"
+      },
+      "availability": {
+        "meaning": "提供、アクセス、または予約が可能かどうか",
+        "watchFor": "資格を満たしていても、リソースが底をつく可能性があります。"
+      },
+      "firstCome": {
+        "meaning": "到着順に処理される",
+        "watchFor": "予算がなくなると、遅い申請者は受給できなくなります。"
+      },
+      "exceed": {
+        "meaning": "提示された金額や制限を超える",
+        "watchFor": "制限をわずかでも超えることは認められません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "全員が署名しなければならないため、研修は optional（任意）ではなく required（義務 / mandatory）です。",
+      "割引は在庫状況に左右されるため、変更される可能性（subject to change）があります。",
+      "exceed は制限を超えることを意味する正しい動詞です。",
+      "exclusively は、その部屋が顧客専用に制限されていることを示します。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "すべての従業員がワークショップに参加する必要がありますか？",
+        "options": [
+          "いいえ、参加は任意です。",
+          "はい、参加は必須です。"
+        ],
+        "transcriptGloss": "明日の専門性開発ワークショップは、若手スタッフにとっては optional（任意）ですのでご注意ください。",
+        "why": "optional という単語は、参加が mandatory（義務）ではなく自主的であることを示しています。"
+      },
+      {
+        "id": "lt-2",
+        "question": "プロジェクト予算の状況はどうなっていますか？",
+        "options": [
+          "5万ドルをわずかに下回っています。",
+          "5万ドルを超えています。"
+        ],
+        "transcriptGloss": "最終的な改装費用は5万ドルを超える（exceed）見込みです。",
+        "why": "exceed は、費用が5万ドルの制限を超えることを意味します。"
+      }
+    ],
+    "confusableNote": "preferred は「好ましい、望ましい」という意味ですが、厳格に義務付けられているわけではありません。deferred は「延期された、後回しにされた」という意味です。"
+  },
+  "recap": [
+    "mandatory は方針によって厳格に義務付けられていることを意味し、optional は個人の選択に委ねられていることを意味します。",
+    "subject to は条件に左右されることを示し、exempt from は規則や料金を免除されていることを示します。",
+    "exceed は制限を超えることを意味し、just under はその制限をわずかに下回っていることを意味します。",
+    "solely は単一の責任を強調し、exclusively は特定のグループ専用に制限されていることを強調します。",
+    "provided that は必要な条件を提示し、unless は計画を変更する例外を提示します。"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "cards": [
+    {
+      "id": "vocational-academic",
+      "patternTag": "Education paths",
+      "question": "실용적인 목공 과정을 설명하는 용어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "vocational (직업 교육의)",
+          "feedback": "vocational 과정은 특정 직종에 필요한 직접적이고 실무적인 기술에 초점을 맞춥니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "academic (학술의)",
+          "feedback": "academic 과정은 이론적 연구와 일반적인 학술 조사에 초점을 맞춥니다."
+        }
+      ],
+      "explain": "vocational (직업) 훈련은 학생들이 특정 직종과 실무적인 경력을 준비하도록 돕는 반면, academic (학술) 교육은 이론적 지식과 연구 기반의 학문에 초점을 맞춥니다.",
+      "heroGlosses": [
+        "그 대학은 자격을 갖춘 전기 기술자의 부족 문제를 해결하기 위해 vocational 프로그램을 확장했습니다.",
+        "그녀는 문학과 역사 연구에 초점을 맞춘 academic 진로를 선택했습니다."
+      ],
+      "heroArrows": [
+        [
+          "실무적인 직종"
+        ],
+        [
+          "이론적인 연구"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "교육 진로 비교",
+        "headers": [
+          "측면",
+          "Vocational (직업)",
+          "Academic (학술)"
+        ],
+        "rows": [
+          {
+            "senseA": "실무적인 직업 기술",
+            "senseB": "이론적인 지식"
+          },
+          {
+            "senseA": "워크숍 및 도제 제도",
+            "senseB": "강의실 및 도서관"
+          }
+        ]
+      },
+      "note": "IELTS Writing에서 취업 준비도를 논할 때는 vocational 훈련과 academic 연구를 대조하여 서술해 보세요.",
+      "dialogueGlosses": [
+        "고등학교 졸업생들이 대학 대신 vocational 훈련을 받도록 더 장려해야 한다고 생각하시나요?",
+        "물론입니다. 실무 기술은 매우 가치 있게 여겨지니까요. 다만 연구 역할을 위해서는 academic 진로도 여전히 필수적입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "preventive-curative",
+      "patternTag": "Healthcare spectrum",
+      "question": "이 클리닉이 집중하고 있는 의료 접근 방식은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "preventive (예방의)",
+          "feedback": "preventive 조치는 질병이 발생하기 전에 예방하는 것을 목표로 합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "curative (치료의)",
+          "feedback": "curative 조치는 이미 발생한 질병을 치료하는 데 초점을 맞춥니다."
+        }
+      ],
+      "explain": "preventive 의료는 생활 습관과 검진을 통해 질병을 예방하는 데 초점을 맞추는 반면, curative 의료는 기존 질병을 치료하고 치유하는 데 집중합니다.",
+      "heroGlosses": [
+        "preventive 의학에 투자하면 공공 병원의 장기적인 부담을 줄일 수 있습니다.",
+        "curative 치료도 필수적이지만, 조기 개입보다 비용이 더 많이 드는 경우가 많습니다."
+      ],
+      "heroArrows": [
+        [
+          "질병 예방"
+        ],
+        [
+          "질병 치료"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Preventive Care (예방 관리)",
+            "sub": "검진 및 건강한 습관"
+          },
+          {
+            "label": "2. Early Diagnosis (조기 진단)",
+            "sub": "문제를 조기에 발견하기"
+          },
+          {
+            "label": "3. Curative Treatment (치료적 처치)",
+            "sub": "수술 및 약물 치료"
+          }
+        ]
+      },
+      "note": "건강 교육을 옹호할 때는 preventive를 사용하고, 병원 인프라를 논할 때는 curative를 사용해 보세요.",
+      "dialogueGlosses": [
+        "정부가 공공 체육 시설과 같은 preventive 조치에 더 많은 예산을 배정해야 할까요?",
+        "네, 나중에 curative 병원 치료에만 의존하는 것보다 훨씬 더 비용 효율적입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "sedentary-active",
+      "patternTag": "Public health",
+      "question": "이 책상에 앉아만 있는 라이프스타일을 가장 잘 설명하는 형용사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "sedentary (주로 앉아서 하는)",
+          "feedback": "sedentary는 신체 활동이 거의 없거나 전혀 없는 라이프스타일을 설명합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "active (활동적인)",
+          "feedback": "active는 규칙적인 신체적 움직임이 특징인 라이프스타일을 설명합니다."
+        }
+      ],
+      "explain": "sedentary 라이프스타일은 오랫동안 앉아 있고 움직임을 최소화하는 것을 의미하며, 이는 규칙적인 신체 운동을 포함하는 active 라이프스타일과 대조됩니다.",
+      "heroGlosses": [
+        "현대의 사무직 직무는 만성 질환으로 이어질 수 있는 sedentary한 일상을 유도합니다.",
+        "자전거 도로를 통해 active한 라이프스타일을 장려하면 도시의 건강을 증진할 수 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "앉아 있고 비활동적인"
+        ],
+        [
+          "신체적으로 움직이는"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "활동 수준과 건강 결과",
+        "headers": [
+          "라이프스타일",
+          "일일 활동",
+          "건강 위험"
+        ],
+        "rows": [
+          {
+            "senseA": "장시간 앉아 있기, 책상 업무",
+            "senseB": "만성 질환의 높은 위험"
+          },
+          {
+            "senseA": "규칙적인 운동, 움직임",
+            "senseB": "심혈관 건강 개선"
+          }
+        ]
+      },
+      "note": "공중 보건에 관한 에세이에서는 sedentary를 lifestyle이나 routine 같은 단어와 함께 사용하고, 이를 active한 습관과 대조해 보세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "건강 보고서: sedentary한 라이프스타일에서 active한 라이프스타일로 전환하면 심혈관 질환 위험이 30% 감소합니다."
+    },
+    {
+      "id": "productivity-workload",
+      "patternTag": "Work analysis",
+      "question": "이 시나리오에서 증가한 지표는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "productivity (생산성)",
+          "feedback": "productivity는 단위 시간당 산출물의 효율성을 측정합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "workload (업무량)",
+          "feedback": "workload는 할당된 총 업무량으로, 이 시나리오에서는 동일하게 유지되었습니다."
+        }
+      ],
+      "explain": "productivity는 주어진 시간 동안 생산된 산출물의 효율성을 의미하는 반면, workload는 수행하도록 할당된 실제 업무나 과제의 양을 의미합니다.",
+      "heroGlosses": [
+        "자동화 도구의 도입은 더 긴 근무 시간을 요구하지 않고도 직원의 productivity를 높였습니다.",
+        "직원들은 과도한 workload가 번아웃과 높은 이직률을 유발한다고 불만을 토로했습니다."
+      ],
+      "heroArrows": [
+        [
+          "산출 효율성"
+        ],
+        [
+          "할당된 업무량"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "직장 성과 지표",
+        "rows": [
+          {
+            "why": "완료된 총 업무량이 증가한 것은 더 많은 업무가 할당된 것이 아니라, 더 높은 productivity를 나타냅니다."
+          },
+          {
+            "why": "할당된 업무의 증가는 직접적으로 더 많은 workload를 나타냅니다."
+          }
+        ]
+      },
+      "note": "productivity (효율성)와 workload (업무의 양)를 혼동하지 마세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "회사 공지: 높은 productivity 수준을 유지하려면 모든 부서의 일일 workload가 감당할 수 있는 수준으로 유지되도록 해야 합니다."
+    },
+    {
+      "id": "automation-reskilling",
+      "patternTag": "Labour transition",
+      "question": "근로자들이 일자리를 유지하기 위해 거친 과정은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "reskilling (재교육)",
+          "feedback": "reskilling은 다른 일을 하기 위해 새로운 기술을 배우는 과정입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "automation (자동화)",
+          "feedback": "automation은 근로자들의 기존 수작업을 대체한 기술입니다."
+        }
+      ],
+      "explain": "automation은 인간의 개입 없이 작업을 수행하기 위해 기술을 사용하는 것을 말하며, 이는 종종 근로자들에게 새로운 기술을 교육하는 reskilling을 필요로 합니다.",
+      "heroGlosses": [
+        "automation의 급격한 증가로 인해 많은 전통적인 행정 업무가 대체되었습니다.",
+        "정부는 실직한 근로자들이 기술직으로 전환할 수 있도록 reskilling 이니셔티브에 자금을 지원해야 합니다."
+      ],
+      "heroArrows": [
+        [
+          "기계 주도 작업"
+        ],
+        [
+          "새로운 기술 습득"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Automation (자동화)",
+            "sub": "로봇이 수작업을 대체함"
+          },
+          {
+            "label": "2. Skill Gap (기술 격차)",
+            "sub": "근로자들에게 새로운 역량이 필요함"
+          },
+          {
+            "label": "3. Reskilling (재교육)",
+            "sub": "디지털 도구 교육"
+          }
+        ]
+      },
+      "note": "일의 미래에 관한 에세이에서는 automation을 과제로, reskilling을 해결책으로 제시해 보세요.",
+      "dialogueGlosses": [
+        "automation으로 인해 우리의 현재 직무가 사라질까 봐 걱정되시나요?",
+        "위험 요소이긴 하지만, 데이터 분석 분야에서 선제적으로 reskilling을 진행한다면 고용 가능성을 유지할 수 있을 것입니다."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "에세이 발췌문에서",
+    "subject": "국가 예산의 균형: 교육과 보건",
+    "paragraphGlosses": [
+      "현대 정부는 서로 다른 부문 간에 예산을 배분할 때 딜레마에 직면합니다. 어떤 이들은 고등 교육에 투자하는 것이 학업 성취도와 국가 혁신을 촉진하는 열쇠라고 주장하는 반면, 다른 이들은 당장의 기술 인력 부족을 메우기 위해 강력한 직업 훈련을 옹호합니다. 그러나 높은 등록금은 종종 학생들이 두 가지 경로 모두를 추구하는 것을 저해하며, 이는 표적화된 재정 지원의 필요성을 강조합니다.",
+      "마찬가지로 보건 의료 부문에서도 사후 치료에서 예방 관리로의 전환이 장기적인 공중 보건 지속 가능성을 위해 매우 중요합니다. 보건 교육 프로그램에서 학습자의 끈기를 기르는 것은 개인들이 더 나은 라이프스타일을 선택할 수 있도록 힘을 실어주어, 궁극적으로 병원의 부담을 줄일 수 있습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "중등 교육 이후의 학습, 특히 대학 교육",
+        "watchFor": "고등 교육이 이론 과학만을 의미한다고 가정하지 마세요. 전문 학위도 포함됩니다."
+      },
+      "e2": {
+        "meaning": "일반적으로 성적이나 학위로 측정되는 교육적 성취 또는 성공",
+        "watchFor": "이 용어를 단순히 시험 점수에만 국한하지 마세요. 전반적인 교육적 이정표를 의미할 수 있습니다."
+      },
+      "e3": {
+        "meaning": "특정 직업이나 직종을 위한 기술 훈련",
+        "watchFor": "직업 훈련을 학술 연구보다 열등한 것으로 보지 마세요. 노동 시장에서 매우 가치 있게 여겨집니다."
+      },
+      "e4": {
+        "meaning": "수업이나 교육 과정에 대해 부과되는 요금",
+        "watchFor": "등록금에는 주거비나 교재비와 같은 생활비는 포함되지 않습니다."
+      },
+      "e5": {
+        "meaning": "질병 위험을 줄이거나 문제를 조기에 발견하는 것을 목표로 하는 서비스",
+        "watchFor": "예방 관리는 진행된 질병에 대한 적극적인 의학적 치료를 포함하지 않습니다."
+      },
+      "e6": {
+        "meaning": "인구 집단의 건강을 보호하고 증진하는 것",
+        "watchFor": "공중 보건은 지역 사회에 초점을 맞추는 반면, 임상 의학은 개별 환자에게 초점을 맞춥니다."
+      },
+      "e7": {
+        "meaning": "어려움에도 불구하고 지속적인 노력과 참여를 이어가는 것",
+        "watchFor": "끈기는 단순히 즉각적으로 높은 성적을 거두는 것이 아니라, 계속해서 노력하는 것을 의미합니다."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "배관 및 전기 작업은 실무적인 직종으로, 직업 훈련(vocational training)에 해당합니다.",
+      "검진은 기존의 진행된 질병을 치료하기보다는 질병을 예방하거나 조기에 발견하는 것을 목표로 합니다.",
+      "장시간 앉아 있는 것은 주로 앉아서 생활하는(sedentary) 라이프스타일의 결정적인 특징입니다.",
+      "보조원을 고용하면 업무량을 분산하는 데 도움이 되어 업무 부담(workload)을 줄여줍니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "화자에 따르면 왜 재교육(reskilling) 프로그램이 필요한가요?",
+        "options": [
+          "자동화된 시스템에 적응하기 위해",
+          "근무 시간을 늘리기 위해"
+        ],
+        "transcriptGloss": "자동화가 제조업의 본질을 바꾸고 있기 때문에 우리는 재교육(reskilling) 프로그램에 투자해야 합니다.",
+        "why": "화자는 재교육(reskilling)을 제조업에서 자동화가 가져온 변화와 직접적으로 연결하고 있습니다."
+      },
+      {
+        "id": "l2",
+        "question": "이 클리닉의 주된 초점은 무엇인가요?",
+        "options": [
+          "진행된 질병 치료하기",
+          "질병이 시작되기 전에 예방하기"
+        ],
+        "transcriptGloss": "우리의 주된 목표는 예방 관리(preventive care)이지만, 응급 상황을 위한 치료(curative) 시설도 유지해야 합니다.",
+        "why": "화자는 그들의 주된 목표가 예방 관리(preventive care)라고 명시적으로 밝히고 있습니다."
+      }
+    ],
+    "confusableNote": "automation은 기술이 작업을 수행하는 것을 의미하는 반면, reskilling은 이에 적응하기 위해 인간이 새로운 기술을 배우는 과정을 의미합니다."
+  },
+  "recap": [
+    "vocational 교육은 실무적인 직업 기술에 초점을 맞추는 반면, academic 교육은 이론적인 연구에 초점을 맞춥니다.",
+    "preventive 관리는 질병을 예방하는 것을 목표로 하는 반면, curative 관리는 기존 질병을 치료합니다.",
+    "sedentary 라이프스타일은 신체적 움직임을 최소화하는 반면, active 라이프스타일은 규칙적인 운동을 포함합니다.",
+    "productivity는 산출 효율성을 측정하는 반면, workload는 할당된 총 업무량을 의미합니다.",
+    "automation은 노동의 기술적 대체를 의미하며, 이는 인간의 reskilling 필요성을 유발합니다."
+  ]
+}

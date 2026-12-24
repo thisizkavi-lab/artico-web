@@ -23,16 +23,16 @@ export const applicationTracks = [
     ],
   },
   {
+    id:'business', group:'work', icon:'briefcase', en:'Business English', ja:'ビジネス英語',
+    enSummary:'Write clear emails, lead meetings, and navigate workplace discussions with confidence.',
+    jaSummary:'伝わるメールの作成、会議の進行、職場でのやりとりを自信を持ってこなします。',
+    tasks:[], // Dedicated Business English course preview while full curriculum is built.
+  },
+  {
     id:'interviews', group:'work', icon:'briefcase', en:'Interviews', ja:'面接',
     enSummary:'Write a résumé and rehearse answers from your own experience.',
     jaSummary:'レジュメを書き、自分の経験を面接で伝える練習をします。',
     tasks:[], // Routed to the dedicated eight-stage JobsCourse.
-  },
-  {
-    id:'presentations', group:'work', icon:'presentation', en:'Presentations & Public Speaking', ja:'発表・人前で話す',
-    enSummary:'Shape a talk, explain evidence, and answer audience questions.',
-    jaSummary:'発表を組み立て、根拠を示し、聴き手の質問に答えます。',
-    tasks:[], // Routed to the dedicated research-informed 18-lesson PresentationCourse.
   },
   {
     id:'academic', group:'work', icon:'school', en:'Academic & Research Writing', ja:'学術・研究ライティング',
@@ -41,22 +41,22 @@ export const applicationTracks = [
     tasks:[], // Routed to the dedicated 10-part, 32-lesson AcademicCourse writing laboratory.
   },
   {
-    id:'business', group:'work', icon:'briefcase', en:'Business English', ja:'ビジネス英語',
-    enSummary:'Write clear emails, lead meetings, and navigate workplace discussions with confidence.',
-    jaSummary:'伝わるメールの作成、会議の進行、職場でのやりとりを自信を持ってこなします。',
-    tasks:[], // Dedicated Business English course preview while full curriculum is built.
-  },
-  {
-    id:'writing', group:'expression', icon:'pencil', en:'Writing', ja:'ライティング',
-    enSummary:'Explore a prompt, develop a story, or revise your own draft.',
-    jaSummary:'テーマを選んで書き、物語を練り、自分の文章を推敲します。',
-    tasks:[], // Routed to the redesigned four-pillar WritingStudio.
+    id:'presentations', group:'work', icon:'presentation', en:'Presentations & Public Speaking', ja:'発表・人前で話す',
+    enSummary:'Shape a talk, explain evidence, and answer audience questions.',
+    jaSummary:'発表を組み立て、根拠を示し、聴き手の質問に答えます。',
+    tasks:[], // Routed to the dedicated research-informed 18-lesson PresentationCourse.
   },
   {
     id:'reading', group:'expression', icon:'book', en:'Reading & Understanding', ja:'読解・理解',
     enSummary:'Read picture books, everyday documents, and literary classics.',
     jaSummary:'絵本、暮らしの中の文書、文学作品を読み解きます。',
     tasks:[], // Routed to the dedicated ReadingCourse; old generic drills have been replaced.
+  },
+  {
+    id:'writing', group:'expression', icon:'pencil', en:'Writing', ja:'ライティング',
+    enSummary:'Explore a prompt, develop a story, or revise your own draft.',
+    jaSummary:'テーマを選んで書き、物語を練り、自分の文章を推敲します。',
+    tasks:[], // Routed to the redesigned four-pillar WritingStudio.
   },
   {
     id:'ideas', group:'expression', icon:'lightbulb', en:'Ideas & Expression', ja:'アイデア・表現',

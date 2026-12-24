@@ -1,0 +1,332 @@
+{
+  "cards": [
+    {
+      "id": "plateau-vs-fluctuate",
+      "patternTag": "Curve shapes",
+      "question": "この平らな期間を最もよく表している用語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "横ばい状態になった (plateaued)",
+          "feedback": "「plateau」は、成長期の後に安定した水準に達することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "変動した (fluctuated)",
+          "feedback": "「fluctuate」は、平らな状態を維持するのではなく、上昇と下落を繰り返すことを意味します。"
+        }
+      ],
+      "explain": "「plateau」は急激な上昇の後の安定期を表すのに対し、「fluctuation」は上下への不規則な継続的変動を意味します。",
+      "heroGlosses": [
+        "折れ線グラフは、第3四半期に売上高が5,000個で横ばい状態（plateaued）になったことを示しています。",
+        "対照的に、輸出額は年間を通じて2,000個から4,000個の間で変動（fluctuated）しました。"
+      ],
+      "heroArrows": [
+        [
+          "横ばいになった"
+        ],
+        [
+          "激しく変動した"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "売上実績対輸出額（第1四半期 - 第4四半期）",
+        "takeaway": "売上は安定した横ばい状態（plateau）に達した一方、輸出は変動（fluctuate）し続けました。",
+        "bars": [
+          {
+            "note": "初期の上昇"
+          },
+          {
+            "note": "横ばい状態になった"
+          },
+          {
+            "note": "変動した"
+          }
+        ]
+      },
+      "note": "上昇傾向の後の平らな期間には「plateau」を使用し、不規則な継続的変化には「fluctuate」を使用してください。",
+      "dialogueGlosses": [
+        "「最後の数時間で気温が横ばい状態（plateaued）になった」と言ってもいいですか？",
+        "はい、午前中に絶えず変動（fluctuated）していたのとは異なり、38度で平らな状態を維持したため、その表現が適切です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "surge-vs-edge-up",
+      "patternTag": "Pace & scale",
+      "question": "この緩やかでわずかな成長を正確に表している動詞句はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "徐々に上昇した (edged up)",
+          "feedback": "「edge up」は、時間の経過とともに小さく段階的に増加することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "急増した (surged)",
+          "feedback": "「surge」は、突然の劇的かつ大幅な増加を意味します。"
+        }
+      ],
+      "explain": "「surge」は数値の突然かつ大幅な急上昇を指すのに対し、「edge up」は小さく段階的な増加を意味します。",
+      "heroGlosses": [
+        "政策変更の直後に、需要の突然の急増（surge）が発生しました。",
+        "一方、金利は数パーセントの端数ずつ徐々に上昇（edge up）し続けました。"
+      ],
+      "heroArrows": [
+        [
+          "急速な急上昇"
+        ],
+        [
+          "ゆっくりと上昇する"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "需要対金利",
+        "takeaway": "実質需要は大幅な急増（surge）を記録した一方、金利はわずかに上昇（edge up）しただけでした。",
+        "bars": [
+          {
+            "note": "基準線"
+          },
+          {
+            "note": "急増"
+          },
+          {
+            "note": "徐々に上昇した"
+          }
+        ]
+      },
+      "note": "わずかな変化に対して「surge」のような劇的な言葉は避け、学術的な中立性を保つために「edge up」を使用してください。",
+      "dialogueGlosses": [
+        "グラフはユーザー数が50人から52人に増加したことを示しています。これは「surge」ですか？",
+        "いいえ、それは小さすぎます。その四半期を通じてわずかに上昇（edged up）しただけです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "outstrip-vs-overtake",
+      "patternTag": "Relative growth",
+      "question": "太陽光発電が風力発電を追い抜いた瞬間を明確に示している動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "追い抜く (overtake)",
+          "feedback": "「overtake」は、特定の時点で1つのカテゴリーが別のカテゴリーを追い抜くときに使用されます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "上回る (outstrip)",
+          "feedback": "「outstrip」は、全体としてより速く成長するか、大幅に上回り続けることを意味します。"
+        }
+      ],
+      "explain": "「overtake」は競合を追い越す特定の瞬間を指すのに対し、「outstrip」はより速く成長することや、規模において相手を上回ることを強調します。",
+      "heroGlosses": [
+        "クリーンな水への需要は、2030年までに供給を上回る（outstrip）と予想されています。",
+        "電気自動車の販売台数は、来年ディーゼル車の販売台数を追い抜く（overtake）と予測されています。"
+      ],
+      "heroArrows": [
+        [
+          "大幅に上回る"
+        ],
+        [
+          "順位で追い抜く"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "資源の供給対需要（2030年）",
+        "takeaway": "需要は利用可能な供給を大幅に上回る（outstrip）と予測されています。",
+        "bars": [
+          {
+            "note": "限定的"
+          },
+          {
+            "note": "供給を上回る"
+          }
+        ]
+      },
+      "note": "折れ線グラフの交点には「overtake」を使用し、全体的な成長速度が速いことを説明するには「outstrip」を使用してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "peak-vs-recover",
+      "patternTag": "Turning points",
+      "question": "低迷期の後のこの上昇への回復を表している動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "回復する (recover)",
+          "feedback": "「recover」は、下落した後に以前の高い水準に戻ることを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "ピークに達する (peak)",
+          "feedback": "「peak」は、全期間における絶対的な最高点に達することを意味します。"
+        }
+      ],
+      "explain": "「peak」は曲線上の最高点であるのに対し、「recovery」は谷（最低点）や下落から立ち直るプロセスを指します。",
+      "heroGlosses": [
+        "同社の株価は2019年後半に150ドルでピークに達しました（peaked）。",
+        "その後の暴落から市場が回復する（recover）までに3年かかりました。"
+      ],
+      "heroArrows": [
+        [
+          "最高点に達した"
+        ],
+        [
+          "立ち直る"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. ピーク (Peak)",
+            "sub": "達した最高点"
+          },
+          {
+            "label": "2. 谷 (Trough)",
+            "sub": "下落の最低点"
+          },
+          {
+            "label": "3. 回復 (Recover)",
+            "sub": "以前の水準への復帰"
+          }
+        ]
+      },
+      "note": "「recover」を新しいピークへの到達と混同しないでください。「recovery」は基準線に戻ることのみを意味します。",
+      "dialogueGlosses": [
+        "不況の後、乗客数は新たなピークに達しましたか？",
+        "いいえ、不況前の水準までなんとか回復（recover）したにすぎません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "observed-vs-projected",
+      "patternTag": "Past vs forecast",
+      "question": "2030年のデータはどのように説明すべきですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "予測データ (projected data)",
+          "feedback": "「projected data」は、将来の推計や予測を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "観測データ (observed data)",
+          "feedback": "「observed data」は、実際に記録された過去の測定値を指します。"
+        }
+      ],
+      "explain": "「observed data」は事実に基づく過去の記録を表し、「projected data」は将来の推計、モデル、または予測を表します。",
+      "heroGlosses": [
+        "観測された（observed）数値は、2010年から2020年にかけての着実な成長を示しています。",
+        "しかし、予測された（projected）値は、2040年までの急激な減少を示唆しています。"
+      ],
+      "heroArrows": [
+        [
+          "記録された過去のデータ"
+        ],
+        [
+          "将来の予測"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "歴史的事実",
+            "okLabel": "検証済み",
+            "blockedLabel": "予測なし"
+          },
+          {
+            "sub": "将来の推計",
+            "okLabel": "推計値",
+            "blockedLabel": "事実なし"
+          }
+        ]
+      },
+      "note": "予測される（projected）傾向を説明するときは、常に控えめな表現（例：'is expected to'）を使用し、観測された（observed）傾向には過去形を使用してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "タスク1のレポートにおいて",
+    "subject": "通勤鉄道対バスの利用数（2010年 - 2030年）",
+    "paragraphGlosses": [
+      "折れ線グラフと表は、20年間にわたる1日の通勤利用数の変化を示しています。傾向の明確な概要（overview）を示すと、鉄道利用の人気が高まっている一方で、バス輸送は着実な減少に直面していることが明らかです。",
+      "詳細な比較（comparison）によると、2010年にはバスの利用数が鉄道の利用数を大幅に上回っていました。しかし、バスの数値は下落する前に変動（fluctuate）し続けたのに対し、鉄道の数値は大幅な上昇軌道をたどる前に安定した状態を維持しました。",
+      "2030年までに、予測（projection）は鉄道利用が1日の全通勤利用の大部分を占め（account for）、バス利用を完全に追い抜く（overtaking）ことを示しています。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "視覚的なデータを用いて示す、または明確にすること",
+        "watchFor": "視覚資料がグラフィック要素のない単純な表である場合は、「illustrate」を使用しないでください。「show」や「present」の方が安全です。"
+      },
+      "e2": {
+        "meaning": "主な傾向や特徴の一般的な要約",
+        "watchFor": "概要（overview）には具体的な数値やデータポイントを含めるべきではありません。一般的な内容にとどめてください。"
+      },
+      "e3": {
+        "meaning": "違いや類似点を調べる行為",
+        "watchFor": "「comparison between」または「comparison of」を使用し、「comparison from」は使用しないでください。"
+      },
+      "e4": {
+        "meaning": "数値や量が不規則に上下すること",
+        "watchFor": "1回だけの上昇と下落を説明するために「fluctuate」を使用しないでください。複数回の変化が必要です。"
+      },
+      "e5": {
+        "meaning": "ある期間にわたってほぼ変化しない状態を維持すること",
+        "watchFor": "データが単に非常にゆっくり変化しているだけでなく、実際に平らであることを確認してください。"
+      },
+      "e6": {
+        "meaning": "調査に基づく将来の状況の推計または予測",
+        "watchFor": "予測（projection）について議論するときは、常に未来時制や控えめな動詞を使用してください。"
+      },
+      "e7": {
+        "meaning": "何かの特定の割合を構成する、または占めること",
+        "watchFor": "原因について議論している場合を除き、タスク1で「説明する」という意味で「account for」を使用しないでください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "「Plateaued」が正しい理由は、上昇した後に安定した平らな水準に達したことを示しているためです。",
+      "「Projected」が正しい理由は、2025年が将来であり、観測された過去の事実ではなく予測になるためです。",
+      "「Surge」が正しい理由は、増加が小さく段階的なものではなく、大規模かつ突然のものであるためです。",
+      "「Overtake」が正しい理由は、順位や位置において競合を追い抜くことを指しているためです。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "年の後半に登録者数はどうなりましたか？",
+        "options": [
+          "完全に横ばいのままでした。",
+          "上昇と下落を繰り返しました。"
+        ],
+        "transcriptGloss": "数値が落ち着くことを期待していましたが、実際には学期が終わる前にかなり変動（fluctuated）しました。",
+        "why": "「Fluctuated」は、数値が平らなままであるのではなく、上昇と下落を繰り返したことを意味します。"
+      },
+      {
+        "id": "l2",
+        "question": "話者はエネルギー消費の将来の推計をどのように説明していますか？",
+        "options": [
+          "観測された過去の傾向として。",
+          "予測された将来の推計として。"
+        ],
+        "transcriptGloss": "2040年の予測（projected）数値は、太陽光発電への大幅な依存を示しています。",
+        "why": "「Projected」は、過去の観測データではなく、将来の推計を指します。"
+      }
+    ],
+    "confusableNote": "「Overtake」は別のカテゴリーを追い抜く正確な瞬間を指すのに対し、「outstrip」はより速く成長することや、全体的に上回ることを指します。"
+  },
+  "recap": [
+    "上昇の後の平らな期間には「plateau」を使用し、継続的な不規則な上下動には「fluctuate」を使用してください。",
+    "突然の劇的な増加には「surge」を使用し、小さく段階的な増加には「edge up」を使用してください。",
+    "「overtake」は特定の時点で別のカテゴリーを追い抜くことを意味し、「outstrip」はペースや規模において上回ることを意味します。",
+    "「peak」は達した最高点であるのに対し、「recover」は下落した後に以前の水準に戻ることを意味します。",
+    "「observed」は事実に基づく過去のデータを指し、「projected」は将来の推計や予測を指します。"
+  ]
+}

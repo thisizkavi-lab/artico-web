@@ -1,0 +1,356 @@
+{
+  "cards": [
+    {
+      "id": "injury-damage",
+      "patternTag": "安全に関する結果",
+      "question": "ケガをした作業員はいましたか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、車両だけが破損しました",
+          "feedback": "正解です。damage は人ではなく、物や財産に対する物理的な損害を指します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、作業員がケガをしました",
+          "feedback": "注意しましょう。injury は人に対して使われます。damage は財産や物に対して使われます。"
+        }
+      ],
+      "explain": "人が物理的にケガをした場合は injury を使います。物体、機械、または財産が損なわれた場合は damage を使います。",
+      "heroGlosses": [
+        "落下した木箱のせいで、ベルトコンベアに深刻な damage（損傷）が生じました。",
+        "幸いなことに、転倒事故の後に injury（ケガ）の報告はありませんでした。"
+      ],
+      "heroArrows": [
+        [
+          "物への損害"
+        ],
+        [
+          "人への危害",
+          "作業員は無事"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "安全インシデントの分類",
+        "headers": [
+          "用語",
+          "対象となる影響",
+          "TOEICでの文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "従業員または訪問者",
+            "senseB": "医療報告、応急処置"
+          },
+          {
+            "senseA": "設備または施設",
+            "senseB": "メンテナンス費用、修理"
+          },
+          {
+            "senseA": "誰にも何にも影響なし",
+            "senseB": "安全警告、予防措置"
+          }
+        ]
+      },
+      "note": "TOEICでは主語を注意深く見極めましょう。機械が壊れている場合は damaged です。作業員が出血していたり打撲を負ったりしている場合は injury があります。",
+      "dialogueGlosses": [
+        "化学物質の流出中に、誰か injury（ケガ）を負った人はいましたか？",
+        "いいえ、ですが床のタイルに少し damage（損傷）がありました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "evacuate-evacuation",
+      "patternTag": "行動 vs 出来事",
+      "question": "これは行動ですか、それとも出来事ですか？",
+      "choices": [
+        {
+          "id": "action",
+          "label": "行うべき行動",
+          "feedback": "正解です。evacuate は安全でない場所から立ち退くことを意味する動詞です。"
+        },
+        {
+          "id": "event",
+          "label": "予定された出来事",
+          "feedback": "惜しいですね。evacuate は行動を表す動詞です。evacuation は出来事やプロセスを表す名詞です。"
+        }
+      ],
+      "explain": "evacuate は危険な場所から立ち退くという物理的な行動です。evacuation は組織的な避難や避難訓練を表す名詞です。",
+      "heroGlosses": [
+        "私たちは直ちに研究所から evacuate（避難）しなければなりません。",
+        "年に一度の evacuation（避難訓練）は来週の火曜日に予定されています。"
+      ],
+      "heroArrows": [
+        [
+          "エリアを離れる",
+          "緊急行動"
+        ],
+        [
+          "安全訓練イベント"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 警報が鳴る",
+            "sub": "緊急事態の発生"
+          },
+          {
+            "label": "2. 避難する (Evacuate)",
+            "sub": "スタッフが建物から退出"
+          },
+          {
+            "label": "3. 集合する",
+            "sub": "出口地点に集まる"
+          },
+          {
+            "label": "4. 避難完了 (Evacuation Complete)",
+            "sub": "人数の確認完了"
+          }
+        ]
+      },
+      "note": "TOEICの通知では、よく evacuation drill（避難訓練）が告知されます。これは練習なので実際の危険はありませんが、従業員はそれでも敷地から evacuate（避難）しなければなりません。",
+      "dialogueGlosses": [],
+      "noticeGloss": "避難訓練（evacuation drill）の際は、最寄りの非常口から避難（evacuate）してください。"
+    },
+    {
+      "id": "hazard-precaution",
+      "patternTag": "原因 vs 予防",
+      "question": "予防措置そのものが危険なのですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、安全のためのステップです",
+          "feedback": "正解です。precaution は危険を防ぐためにあらかじめ取られる行動です。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、それが脅威です",
+          "feedback": "不正解です。hazard が脅威です。precaution は保護するための行動です。"
+        }
+      ],
+      "explain": "hazard は潜在的な危険の原因です。precaution はその危険を避けるために取られる予防的な行動です。",
+      "heroGlosses": [
+        "床にこぼれたオイルは重大な hazard（危険要素）です。",
+        "簡単な precaution（予防措置）を講じることで、多額の費用がかかる事故を防ぐことができます。"
+      ],
+      "heroArrows": [
+        [
+          "危険の原因"
+        ],
+        [
+          "予防行動",
+          "リスク軽減"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "濡れた床 / 露出した配線",
+            "okLabel": "危険エリア",
+            "blockedLabel": "安全ではない"
+          },
+          {
+            "sub": "警告看板の設置 / 装備の着用",
+            "okLabel": "安全エリア",
+            "blockedLabel": "保護あり"
+          }
+        ]
+      },
+      "note": "覚えておきましょう。hazard は取り除くか印をつけるべき否定的なものです。precaution は安全を保つために行われる肯定的な行動や装備です。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "obstruct-clear",
+      "patternTag": "塞ぐ vs 片付ける",
+      "question": "箱は出口の前に置いたままでよいですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、移動させてください",
+          "feedback": "正解です。obstruct は塞ぐことを意味します。出口は完全に開けておかなければなりません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、そこが置き場所です",
+          "feedback": "不正解です。出口を塞ぐことは安全規則違反です。移動させる必要があります。"
+        }
+      ],
+      "explain": "obstruct は通路や出口を塞ぐことです。clear the aisle は、人々が安全に通れるようにそれらの障害物を取り除くことです。",
+      "heroGlosses": [
+        "余剰在庫で廊下を obstruct（遮断）しないでください。",
+        "安全検査官が到着する前に、通路を clear（片付け）してください。"
+      ],
+      "heroArrows": [
+        [
+          "通路を塞ぐ",
+          "障壁を作る"
+        ],
+        [
+          "障害物を除く"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "通路の安全対策",
+        "headers": [
+          "行動",
+          "通路への影響",
+          "安全ステータス"
+        ],
+        "rows": [
+          {
+            "senseA": "物で通路を塞ぐ",
+            "senseB": "違反 / 危険"
+          },
+          {
+            "senseA": "通路から物を取り除く",
+            "senseB": "適合 / 安全"
+          },
+          {
+            "senseA": "障害物を迂回する",
+            "senseB": "一時的な回避策"
+          }
+        ]
+      },
+      "note": "パート1の写真では、箱や設備に注目してください。それらが通路を塞いでいるなら obstruct しています。通路に何もない状態であれば、作業員が通路を clear にすることに成功しています。",
+      "dialogueGlosses": [
+        "これらの輸送用パレットがメインの通路を obstruct（遮断）しています。",
+        "すぐに通路を clear（片付け）します。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "closed-status",
+      "patternTag": "閉鎖の期間",
+      "question": "クリニックはまた開きますか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、メンテナンスの後に開きます",
+          "feedback": "正解です。temporarily closed は、限られた期間の後に再開することを意味します。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、永久に閉鎖されます",
+          "feedback": "不正解です。permanently closed は永久に閉鎖されることを意味します。temporarily は短期的なものです。"
+        }
+      ],
+      "explain": "temporarily closed は、再開の予定がある一時的・限定的な閉鎖を示します。permanently closed は、その施設が永久に閉鎖されることを意味します。",
+      "heroGlosses": [
+        "メインの研究室は金曜日まで temporarily closed（一時的に閉鎖）されています。",
+        "古い倉庫は構造的な欠陥が見つかったため、permanently closed（永久に閉鎖）されました。"
+      ],
+      "heroArrows": [
+        [
+          "短期間の閉鎖"
+        ],
+        [
+          "永久に閉鎖",
+          "再開しない"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "修理のため閉鎖",
+            "okLabel": "再開",
+            "blockedLabel": "閉鎖中"
+          },
+          {
+            "sub": "施設が閉鎖",
+            "okLabel": "閉鎖",
+            "blockedLabel": "閉鎖"
+          }
+        ]
+      },
+      "note": "TOEICの設問では、施設がいつ再開するかをよく尋ねられます。もし temporarily closed であれば、特定の具体的な日付や時間を探しましょう。permanently closed の場合は再開しません。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "定期検査と安全基準の遵守",
+    "paragraphGlosses": [
+      "地域の safety regulations（安全規則）を遵守するため、すべての authorized personnel（許可された職員）は、組み立て区域に入る際に protective equipment（保護具）を着用しなければなりません。入り口に掲示されている warning sign（警告看板）に細心の注意を払ってください。そこには safety goggles（保護メガネ）の着用が義務付けられていることが示されています。",
+      "昨日行った routine inspection（定期検査）の際、いくつかの軽微な危険箇所が見つかりました。もし問題に気づいた場合は、迅速に corrective action（是正措置）を講じることができるよう、直ちに incident report（インシデント報告書）を提出してください。"
+    ],
+    "entries": {
+      "safetyRegulations": {
+        "meaning": "安全な行動に関する規則",
+        "watchFor": "規則が存在すること自体は、全員がそれに従ったことの証明にはなりません。"
+      },
+      "authorizedPersonnel": {
+        "meaning": "立ち入りや作業の実行を許可された人々",
+        "watchFor": "personnel は「職員（名詞）」を意味します。personal は「個人の（形容詞）」です。"
+      },
+      "protectiveEquipment": {
+        "meaning": "危害への露出を減らすための装備",
+        "watchFor": "装備が用意されているからといって、実際に着用されたとは限りません。"
+      },
+      "warningSign": {
+        "meaning": "危険や必要な注意を示す標識",
+        "watchFor": "警告はリスクを示すものであり、ケガが発生したことの証明ではありません。"
+      },
+      "safetyGoggles": {
+        "meaning": "保護用のメガネ",
+        "watchFor": "支給されているからといって、使用されていたことが確定するわけではありません。"
+      },
+      "routineInspection": {
+        "meaning": "定期的に計画された検査",
+        "watchFor": "定期検査は、必ずしも何か問題が発生したことをきっかけに行われるわけではありません。"
+      },
+      "incidentReport": {
+        "meaning": "安全や業務中断に関わる出来事の記録",
+        "watchFor": "インシデントにケガが伴う必要はありません。"
+      },
+      "correctiveAction": {
+        "meaning": "特定された問題に対処するための措置",
+        "watchFor": "提案された措置は、まだ完了した措置ではありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "対象が搬入口のドア（物）なので、damage が正解です。",
+      "この文には名詞ではなく動詞（must evacuate）が必要です。",
+      "ヘルメットの着用は予防行動（precaution）であり、危険（hazard）ではありません。",
+      "廊下に器具を放置すると、避難経路を塞ぐ（obstruct）ことになります。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-24-1",
+        "question": "安全チームは何をしましたか？",
+        "options": [
+          "リスクを減らすための措置を取りました。",
+          "危険を無視しました。"
+        ],
+        "transcriptGloss": "安全チームは、危険を避けるためにあらゆる precaution（予防措置）を講じました。",
+        "why": "予防措置を講じる（taking precautions）とは、リスクを減らすためのステップを踏むことを意味します。"
+      },
+      {
+        "id": "lt-24-2",
+        "question": "スタッフは来週、北棟に立ち入ることができますか？",
+        "options": [
+          "はい、再開されます。",
+          "いいえ、永久に閉鎖されます。"
+        ],
+        "transcriptGloss": "北棟は検査のため temporarily closed（一時的に閉鎖）されています。",
+        "why": "temporarily closed は、短期間閉鎖され、その後に再開することを意味します。"
+      }
+    ],
+    "confusableNote": "Personnel（nが2つで最後がel）はスタッフや従業員を指します。Personal（nが1つで最後がal）はプライベートや個人のことを意味します。"
+  },
+  "recap": [
+    "injury は人への物理的なケガに適用され、damage は物や財産への物理的な損害に適用されます。",
+    "evacuate は避難するという行動の動詞であり、evacuation は行事や訓練を表す名詞です。",
+    "hazard は危険の原因であり、precaution はそれを防ぐために取られる行動です。",
+    "obstruct は通路を塞ぐことを意味し、clearing the aisle は障害物を取り除くことを意味します。",
+    "temporarily closed は再開を伴う短期的な閉鎖を意味し、permanently closed は永久的な閉鎖を意味します。"
+  ]
+}

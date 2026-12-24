@@ -1,0 +1,357 @@
+{
+  "cards": [
+    {
+      "id": "backorder-discontinued",
+      "patternTag": "在庫状況の対比",
+      "question": "このプリンターは後からでも入手できますか？",
+      "choices": [
+        {
+          "id": "yes",
+          "label": "はい、在庫が届き次第入手できます",
+          "feedback": "正解です。back order（入荷待ち・バックオーダー）は、一時的に在庫切れですが、追加の入荷が予定されている状態を指します。"
+        },
+        {
+          "id": "no",
+          "label": "いいえ、二度と手に入りません",
+          "feedback": "不正解です。それは discontinued（製造中止）の場合です。back order の商品は現在も製造が続けられています。"
+        }
+      ],
+      "explain": "back order（入荷待ち）の商品は一時的に入手できませんが、新しい在庫が届き次第発送されます。一方、discontinued（製造中止）の商品は、恒久的に生産が終了しています。",
+      "heroGlosses": [
+        "RX-2型のプリンターは、現在来月まで入荷待ち（back order）となっています。",
+        "あの古いスキャナーのモデルは、昨年製造中止（discontinued）になりました。"
+      ],
+      "heroArrows": [
+        [
+          "遅れるが届く"
+        ],
+        [
+          "完全に終了"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 在庫あり (In Stock)",
+            "sub": "発送可能"
+          },
+          {
+            "label": "2. 在庫切れ (Out of Stock)",
+            "sub": "手元に在庫なし"
+          },
+          {
+            "label": "3. 入荷待ち (Back Order)",
+            "sub": "遅れるが届く予定"
+          },
+          {
+            "label": "4. 製造中止 (Discontinued)",
+            "sub": "恒久的に生産終了"
+          }
+        ]
+      },
+      "note": "TOEICの長文で back order という言葉が出てきたら「配送の遅れ」を探しましょう。discontinued の場合は「代替モデル」を探すのが鉄則です。",
+      "dialogueGlosses": [
+        "あの工業用ドリルは、まだ入荷待ち（back order）ですか？",
+        "いいえ、あの製品ライン全体が製造中止（discontinued）になったので、別のブランドを選ばなければなりません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "supplier-customer",
+      "patternTag": "役割の対比",
+      "question": "商品を供給しているのはどちらですか？",
+      "choices": [
+        {
+          "id": "other-company",
+          "label": "相手先の企業",
+          "feedback": "正解です。supplier（サプライヤー・供給業者）は、自社に商品を提供する外部のベンダーを指します。"
+        },
+        {
+          "id": "our-company",
+          "label": "自社",
+          "feedback": "不正解です。この取引において自社は customer（顧客・買い手）であり、相手先の supplier が売り手となります。"
+        }
+      ],
+      "explain": "supplier（供給業者・ベンダー）は原材料や商品を企業に販売します。customer（顧客・買い手）はそれらの商品やサービスを購入します。",
+      "heroGlosses": [
+        "当社の主要な供給業者（supplier）が、今朝、配送料金を引き上げました。",
+        "今四半期は顧客（customer）満足度に注力しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "資材を売る側"
+        ],
+        [
+          "製品を買う側"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "サプライチェーンの役割と方向性",
+        "headers": [
+          "役割",
+          "主な行動",
+          "TOEICでの文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "原材料を提供する (supplier)",
+            "senseB": "B2Bのベンダー関係"
+          },
+          {
+            "senseA": "製品を輸送する (logistics)",
+            "senseB": "物流の仲介業者"
+          },
+          {
+            "senseA": "完成品を購入する (customer)",
+            "senseB": "最終消費者またはクライアント"
+          }
+        ]
+      },
+      "note": "「誰が誰にお金を支払っているのか」を常に意識しましょう。調達関連の書簡では、自社が customer（顧客）であり、外部の supplier（供給業者）とやり取りしているケースがほとんどです。",
+      "dialogueGlosses": [],
+      "noticeGloss": "最終顧客（customer）の皆様により良いサービスを提供するため、当社は新しい用紙供給業者（supplier）と契約を締結いたしました。"
+    },
+    {
+      "id": "bulkorder-sample",
+      "patternTag": "数量の対比",
+      "question": "企業はすでに大量購入を行いましたか？",
+      "choices": [
+        {
+          "id": "no-test",
+          "label": "いいえ、テスト用の1点のみです",
+          "feedback": "正解です。sample（サンプル・試供品）は、大量購入の前に品質を評価するために使われる、無料または安価な1点もののアイテムです。"
+        },
+        {
+          "id": "yes-large",
+          "label": "はい、一括発送分を購入しました",
+          "feedback": "不正解です。bulk order（大口注文・一括注文）は大量の発送を指しますが、彼らはまだそれを行っていません。"
+        }
+      ],
+      "explain": "sample（サンプル）はテスト用に提供される製品の小さな試作品です。bulk order（大口注文）は、通常割引料金が適用される、非常にまとまった数量の購入を指します。",
+      "heroGlosses": [
+        "割引を適用してもらうため、大口注文（bulk order）を行いました。",
+        "さらに購入する前に、サンプル（sample）を検査してください。"
+      ],
+      "heroArrows": [
+        [
+          "大量の購入"
+        ],
+        [
+          "小さな試作品"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. サンプル請求 (Sample)",
+            "sub": "まず品質をテスト"
+          },
+          {
+            "label": "2. 評価 (Evaluate)",
+            "sub": "仕様を確認"
+          },
+          {
+            "label": "3. 見積もり (Quote)",
+            "sub": "割引の交渉"
+          },
+          {
+            "label": "4. 大口注文 (Bulk Order)",
+            "sub": "大量に購入"
+          }
+        ]
+      },
+      "note": "bulk order（大口注文）を行う際は、最低注文数量（minimum order requirements）に注意しましょう。供給業者は、取引を獲得するために free sample（無料サンプル）を送ってくることがよくあります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "placeorder-confirmation",
+      "patternTag": "行為と書類の対比",
+      "question": "注文はすでに処理され、確定していますか？",
+      "choices": [
+        {
+          "id": "not-yet",
+          "label": "いいえ、依頼した段階です",
+          "feedback": "正解です。place an order（注文を出す）は依頼を送信する行為そのものを指します。確定（confirmation）はその後に届きます。"
+        },
+        {
+          "id": "yes-confirmed",
+          "label": "はい、完全に確定しています",
+          "feedback": "不正解です。注文を出す（place an order）のは最初のステップに過ぎず、確認書（confirmation）は売り手から送り返される受領書のことです。"
+        }
+      ],
+      "explain": "place an order は商品を注文するという「行為」です。order confirmation は、取引内容を証明するために売り手から送られてくる「注文確認書（または受領メール）」を指します。",
+      "heroGlosses": [
+        "お客様はウェブサイトから注文を出す（place an order）ことができます。",
+        "注文確認（order confirmation）の領収メールをご確認ください。"
+      ],
+      "heroArrows": [
+        [
+          "商品を依頼する"
+        ],
+        [
+          "公式な受領書"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "買い手が依頼を送信",
+            "okLabel": "送信済み",
+            "blockedLabel": "保留中"
+          },
+          {
+            "sub": "売り手が受領を確認",
+            "okLabel": "確認済み",
+            "blockedLabel": "未完了"
+          }
+        ]
+      },
+      "note": "TOEICのリスニングでは、話し手が「注文を出した（placed an order）」ものの、価格を確認するための「注文確認（order confirmation）」メールがまだ届くのを待っている、という展開がよくあります。",
+      "dialogueGlosses": [
+        "新しいオフィスチェアの注文は出しましたか（place an order）？",
+        "はい、ちょうど受信トレイに注文確認書（order confirmation）が届いたところです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "compatible-accessory",
+      "patternTag": "関係性の対比",
+      "question": "このケーブルは異なるブランドの機器でも使えますか？",
+      "choices": [
+        {
+          "id": "yes-works",
+          "label": "はい、それらと一緒に使えます",
+          "feedback": "正解です。compatible（互換性がある）とは、問題なく一緒に機能できることを意味します。"
+        },
+        {
+          "id": "no-brand",
+          "label": "いいえ、特定の1ブランドのみです",
+          "feedback": "不正解です。「すべての主要ブランドと互換性がある（compatible）」とは、多くの異なるシステムで動作するように設計されていることを意味します。"
+        }
+      ],
+      "explain": "compatible は、機器同士が「互換性がある」「適合する」状態を表す形容詞です。accessory は、本体に追加して使用するオプションの「付属品」「アクセサリー」を指します。",
+      "heroGlosses": [
+        "これらのインクカートリッジは、オフィスのプリンターと互換性があります（compatible）。",
+        "三脚はカメラにとって便利な付属品（accessory）です。"
+      ],
+      "heroArrows": [
+        [
+          "システムと適合"
+        ],
+        [
+          "追加のオプション"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "製品の関係性を表す用語",
+        "headers": [
+          "用語",
+          "定義",
+          "具体例"
+        ],
+        "rows": [
+          {
+            "senseA": "一緒に動作可能である (compatible)",
+            "senseB": "MacとPCの両方で動くソフト"
+          },
+          {
+            "senseA": "追加のオプション品 (accessory)",
+            "senseB": "スマートフォンの保護ケース"
+          },
+          {
+            "senseA": "代替となる品 (alternative)",
+            "senseB": "プラスチックコップの代わりに紙コップを使う"
+          }
+        ]
+      },
+      "note": "注意点として、accessory（付属品）は、本体と互換性（compatible）があっても、通常は別売り（sold separately）されています。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "改定版：注文および在庫管理ガイドライン",
+    "paragraphGlosses": [
+      "調達部門の全スタッフへ。倉庫設備を注文する（place an order）際は、その商品（merchandise）が現在在庫切れ（out of stock）になっていないか確認してください。重要なアイテムが入荷待ち（back order）であっても、すぐに依頼をキャンセルしないでください。",
+      "代わりに、メーカーに製造中止（discontinued）のモデルがあるか、あるいは適切な代替品（alternative）を提供してもらえるかを確認してください。大口注文（bulk order）を行う場合は、購入（purchase）を確定する前に部門長に連絡してください。"
+    ],
+    "entries": {
+      "placeAnOrder": {
+        "meaning": "売り手に商品を注文する",
+        "watchFor": "注文を出す（placing the order）ことは依頼の段階であり、最終的な配達とは異なります。"
+      },
+      "merchandise": {
+        "meaning": "販売用に提供されている具体的な商品",
+        "watchFor": "通常は不可算名詞です。merchandises のように複数形にしないよう注意しましょう。"
+      },
+      "outOfStock": {
+        "meaning": "現在、在庫が一時的に切れている状態",
+        "watchFor": "out of stock は一時的なものであり、discontinued（製造中止）とは異なります。"
+      },
+      "backOrder": {
+        "meaning": "在庫がない場合に、後日納品することを前提に受け付けられた注文",
+        "watchFor": "back-ordered（入荷待ち）の商品は遅れているだけで、キャンセルされたわけではありません。"
+      },
+      "discontinued": {
+        "meaning": "メーカーによる製造や提供が終了している状態",
+        "watchFor": "discounted（割引された）と混同しないようにしましょう。"
+      },
+      "alternative": {
+        "meaning": "もう一つの選択肢、または代替となるオプション",
+        "watchFor": "代替品（alternative）は、仕様が一部異なる場合があります。"
+      },
+      "bulkOrder": {
+        "meaning": "大量の数量をまとめて行う注文",
+        "watchFor": "大口注文（bulk orders）には、通常、卸売割引が適用されます。"
+      },
+      "purchase": {
+        "meaning": "何かを購入する、または手に入れること",
+        "watchFor": "動詞（購入する）としても、名詞（購入品）としても使われます。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "文脈の中で「配達を待っている」と述べられているため、商品は恒久的に無くなった（discontinued）のではなく、まだ届く予定（back order）であることを意味します。",
+      "工場に部品を出荷している主体は supplier（供給業者）であり、customer（顧客）ではありません。",
+      "ノートPC50台は大量の購入（bulk order）を意味し、sample（サンプル）であればテスト用の1台になります。",
+      "compatible はバッテリーがノートPCで動作するかどうかを説明する形容詞です。accessory は名詞です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "これらの椅子を追加で注文できますか？",
+        "options": [
+          "いいえ、もう製造されていません。",
+          "はい、ただし遅れが生じています。"
+        ],
+        "transcriptGloss": "メーカーはこのモデルのオフィスチェアを製造中止（discontinued）にしました。",
+        "why": "discontinued は製品の生産が恒久的に終了したことを意味するため、これ以上注文することはできません。"
+      },
+      {
+        "id": "lt-2",
+        "question": "注文はすでに送信されましたか？",
+        "options": [
+          "いいえ、承認を待っているところです。",
+          "はい、注文は確定しています。"
+        ],
+        "transcriptGloss": "予算が承認され次第、注文を出す（place an order）予定です。",
+        "why": "話し手は「will place an order（注文を出す予定だ）」と未来形を使い、予算の承認を条件としているため、まだ注文は行われていません。"
+      }
+    ],
+    "confusableNote": "お知らせの中で discontinued（製造中止）という言葉が出てきました。discounted は「割引された」という意味で、現在も購入可能な状態を指します。"
+  },
+  "recap": [
+    "back order は一時的な入荷待ちを意味し、discontinued は恒久的な製造中止を意味します。",
+    "supplier は商品を提供する側であり、customer はそれを購入して受け取る側です。",
+    "bulk order は大量の購入であり、sample はテスト用の1点もののアイテムです。",
+    "place an order は最初の注文行為であり、confirmation はそれを確認する受領書です。",
+    "compatible は機器同士が適合することを意味し、accessory はオプションの付属品です。"
+  ]
+}

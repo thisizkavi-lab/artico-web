@@ -1,0 +1,1005 @@
+{
+  "id": "09",
+  "domainId": "03",
+  "track": "academic",
+  "title": "Trends, Rates & Visual Data",
+  "subtitle": "Exact verbs for steady, sharp, flat, and diverging curves without exaggerating data.",
+  "cards": [
+    {
+      "id": "plateau-vs-fluctuate",
+      "number": 1,
+      "patternTag": "Curve shapes",
+      "termA": {
+        "text": "plateau",
+        "pos": "v / n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "fluctuate",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "After rising sharply to 80% in 2015, the employment rate remained flat for five years.",
+        "question": "Which term best describes this flat period?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It plateaued",
+            "isCorrect": true,
+            "feedback": "To plateau means to reach a stable level after a period of growth."
+          },
+          {
+            "id": "opt-b",
+            "label": "It fluctuated",
+            "isCorrect": false,
+            "feedback": "To fluctuate means to rise and fall repeatedly, not to remain flat."
+          }
+        ]
+      },
+      "explain": "A plateau represents a period of stability following a sharp rise, whereas fluctuation involves continuous irregular movement up and down.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The line graph shows that sales "
+            },
+            {
+              "text": "plateaued",
+              "tone": "a",
+              "arrow": "levelled off",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at 5,000 units during the third quarter."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "In contrast, the export figures "
+            },
+            {
+              "text": "fluctuated",
+              "tone": "b",
+              "arrow": "varied wildly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " between 2,000 and 4,000 units throughout the year."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Sales Performance vs Exports (Q1-Q4)",
+        "unit": "units",
+        "bars": [
+          {
+            "label": "Q1 Sales",
+            "value": 20,
+            "display": "2,000",
+            "tone": "a",
+            "note": "initial rise"
+          },
+          {
+            "label": "Q3 Sales",
+            "value": 50,
+            "display": "5,000",
+            "tone": "a",
+            "note": "plateaued"
+          },
+          {
+            "label": "Q4 Exports",
+            "value": 35,
+            "display": "3,500",
+            "tone": "b",
+            "note": "fluctuated"
+          }
+        ],
+        "takeaway": "Sales reached a stable plateau while exports continued to fluctuate."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "plateau",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for flat periods after an upward trend, and reserve "
+          },
+          {
+            "text": "fluctuate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for continuous, erratic changes."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Should I say the temperature "
+            },
+            {
+              "text": "plateaued",
+              "tone": "a"
+            },
+            {
+              "text": " in the final hours?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, because it stayed flat at 38 degrees, unlike the morning when it "
+            },
+            {
+              "text": "fluctuated",
+              "tone": "b"
+            },
+            {
+              "text": " constantly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surge-vs-edge-up",
+      "number": 2,
+      "patternTag": "Pace & scale",
+      "termA": {
+        "text": "surge",
+        "pos": "v / n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "edge up",
+        "pos": "v phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "The number of online shoppers grew from 10% to 12% over a five-year period.",
+        "question": "Which verb phrase accurately describes this slow, minor growth?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "edged up",
+            "isCorrect": true,
+            "feedback": "Edging up implies a small, gradual increase over time."
+          },
+          {
+            "id": "opt-b",
+            "label": "surged",
+            "isCorrect": false,
+            "feedback": "Surging implies a sudden, dramatic, and massive increase."
+          }
+        ]
+      },
+      "explain": "A surge is a sudden and massive jump in numbers, whereas to edge up means to make small, incremental gains.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A sudden "
+            },
+            {
+              "text": "surge",
+              "tone": "a",
+              "arrow": "rapid jump",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in demand occurred immediately after the policy change."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Meanwhile, interest rates continued to "
+            },
+            {
+              "text": "edge up",
+              "tone": "b",
+              "arrow": "climb slowly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by fractions of a percent."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Demand vs Interest Rates",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Demand (Pre)",
+            "value": 15,
+            "display": "15%",
+            "tone": "a",
+            "note": "baseline"
+          },
+          {
+            "label": "Demand (Post)",
+            "value": 85,
+            "display": "85%",
+            "tone": "a",
+            "note": "surge"
+          },
+          {
+            "label": "Rates (Post)",
+            "value": 18,
+            "display": "18%",
+            "tone": "b",
+            "note": "edged up"
+          }
+        ],
+        "takeaway": "Demand experienced a massive surge, while interest rates only edged up."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Avoid dramatic words like "
+          },
+          {
+            "text": "surge",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for minor changes; use "
+          },
+          {
+            "text": "edge up",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to maintain academic neutrality."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "The graph shows a rise from 50 to 52 users. Is that a "
+            },
+            {
+              "text": "surge",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, that is too small. It just "
+            },
+            {
+              "text": "edged up",
+              "tone": "b"
+            },
+            {
+              "text": " slightly over the quarter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outstrip-vs-overtake",
+      "number": 3,
+      "patternTag": "Relative growth",
+      "termA": {
+        "text": "outstrip",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "overtake",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "In 2018, solar power generation surpassed wind power for the first time.",
+        "question": "Which verb specifically highlights the moment solar power passed wind power?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "overtake",
+            "isCorrect": true,
+            "feedback": "Overtake is used when one category passes another at a specific point."
+          },
+          {
+            "id": "opt-b",
+            "label": "outstrip",
+            "isCorrect": false,
+            "feedback": "Outstrip means to grow faster or remain significantly larger overall."
+          }
+        ]
+      },
+      "explain": "Overtake refers to the specific moment of crossing or passing a competitor, while outstrip emphasizes growing faster or exceeding them in scale.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Demand for clean water is expected to "
+            },
+            {
+              "text": "outstrip",
+              "tone": "a",
+              "arrow": "exceed greatly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " supply by 2030."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Electric car sales are projected to "
+            },
+            {
+              "text": "overtake",
+              "tone": "b",
+              "arrow": "pass in rank",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " diesel car sales next year."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Resource Supply vs Demand (2030)",
+        "unit": "ML",
+        "bars": [
+          {
+            "label": "Supply",
+            "value": 40,
+            "display": "40ML",
+            "tone": "b",
+            "note": "limited"
+          },
+          {
+            "label": "Demand",
+            "value": 90,
+            "display": "90ML",
+            "tone": "a",
+            "note": "outstrips supply"
+          }
+        ],
+        "takeaway": "Demand is projected to heavily outstrip the available supply."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "overtake",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for the intersection point on a line graph, and "
+          },
+          {
+            "text": "outstrip",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to describe overall faster growth rates."
+          }
+        ]
+      }
+    },
+    {
+      "id": "peak-vs-recover",
+      "number": 4,
+      "patternTag": "Turning points",
+      "termA": {
+        "text": "peak",
+        "pos": "v / n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "recover",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "After falling to an all-time low in 2012, tourism numbers began to climb back to their original level.",
+        "question": "Which verb describes this upward return after a low point?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "recover",
+            "isCorrect": true,
+            "feedback": "To recover means to return to a previous high level after a decline."
+          },
+          {
+            "id": "opt-b",
+            "label": "peak",
+            "isCorrect": false,
+            "feedback": "To peak means to reach the absolute highest point of the entire period."
+          }
+        ]
+      },
+      "explain": "A peak is the highest point on a curve, whereas recovery is the process of bouncing back from a trough or decline.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The company's stock price "
+            },
+            {
+              "text": "peaked",
+              "tone": "a",
+              "arrow": "reached highest point",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at 150 dollars in late 2019."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It took three years for the market to "
+            },
+            {
+              "text": "recover",
+              "tone": "b",
+              "arrow": "bounce back",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " from the subsequent crash."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Peak",
+            "sub": "Highest point reached",
+            "tone": "a"
+          },
+          {
+            "label": "2. Trough",
+            "sub": "Lowest point of decline",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Recover",
+            "sub": "Return to previous levels",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse "
+          },
+          {
+            "text": "recover",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " with reaching a new "
+          },
+          {
+            "text": "peak",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "; recovery only denotes returning to a baseline."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Did the passenger numbers reach a new "
+            },
+            {
+              "text": "peak",
+              "tone": "a"
+            },
+            {
+              "text": " after the recession?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, they merely managed to "
+            },
+            {
+              "text": "recover",
+              "tone": "b"
+            },
+            {
+              "text": " to their pre-recession levels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observed-vs-projected",
+      "number": 5,
+      "patternTag": "Past vs forecast",
+      "termA": {
+        "text": "observed",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "projected",
+        "pos": "adj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "The chart shows historical data up to 2020, followed by dotted lines representing estimates for 2030.",
+        "question": "How should you describe the data for 2030?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "projected data",
+            "isCorrect": true,
+            "feedback": "Projected data refers to future estimates or forecasts."
+          },
+          {
+            "id": "opt-b",
+            "label": "observed data",
+            "isCorrect": false,
+            "feedback": "Observed data refers to actual recorded historical measurements."
+          }
+        ]
+      },
+      "explain": "Observed data represents factual historical records, while projected data represents future estimates, models, or forecasts.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "observed",
+              "tone": "a",
+              "arrow": "recorded historical",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " figures show steady growth from 2010 to 2020."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "However, the "
+            },
+            {
+              "text": "projected",
+              "tone": "b",
+              "arrow": "future forecast",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " values suggest a sharp decline by 2040."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Observed Data",
+            "sub": "Historical facts",
+            "tone": "a",
+            "marker": "2010-2020",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Verified",
+            "blockedLabel": "No Forecasts"
+          },
+          {
+            "label": "Projected Data",
+            "sub": "Future estimates",
+            "tone": "b",
+            "marker": "2021-2040",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Estimates",
+            "blockedLabel": "No Facts"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always use tentative language (e.g., 'is expected to') when describing "
+          },
+          {
+            "text": "projected",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " trends, but use past simple for "
+          },
+          {
+            "text": "observed",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " trends."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a Task 1 report",
+    "from": "IELTS Academic Paper · Model Answer",
+    "date": "Writing Task 1",
+    "subject": "Commuter Rail vs Bus Journeys (2010 to 2030)",
+    "paragraphs": [
+      [
+        {
+          "text": "The line graph and table "
+        },
+        {
+          "text": "illustrate",
+          "entryId": "e1"
+        },
+        {
+          "text": " the changes in daily commuter journeys over a twenty-year period. Providing a clear "
+        },
+        {
+          "text": "overview",
+          "entryId": "e2"
+        },
+        {
+          "text": " of the trends, it is apparent that rail travel has grown in popularity, while bus transit has faced a steady decline."
+        }
+      ],
+      [
+        {
+          "text": "A detailed "
+        },
+        {
+          "text": "comparison",
+          "entryId": "e3"
+        },
+        {
+          "text": " reveals that in 2010, bus journeys far outnumbered rail trips. However, while bus figures continued to "
+        },
+        {
+          "text": "fluctuate",
+          "entryId": "e4"
+        },
+        {
+          "text": " before dropping, rail numbers managed to "
+        },
+        {
+          "text": "remain stable",
+          "entryId": "e5"
+        },
+        {
+          "text": " before experiencing a significant upward trajectory."
+        }
+      ],
+      [
+        {
+          "text": "By 2030, the "
+        },
+        {
+          "text": "projection",
+          "entryId": "e6"
+        },
+        {
+          "text": " indicates that rail travel will "
+        },
+        {
+          "text": "account for",
+          "entryId": "e7"
+        },
+        {
+          "text": " the majority of all daily commuter trips, overtaking bus travel entirely."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "illustrate",
+        "pos": "v",
+        "meaning": "to show or make clear using visual data",
+        "commonUse": "The diagram illustrates the process of water purification.",
+        "watchFor": "Do not use 'illustrate' if the visual is a simple table with no graphic elements; 'show' or 'present' is safer.",
+        "spokenText": "The charts illustrate how renewable energy adoption has changed over the decade."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "overview",
+        "pos": "n",
+        "meaning": "a general summary of the main trends or features",
+        "commonUse": "Overall, the overview shows that expenditure increased in all sectors.",
+        "watchFor": "An overview should not contain specific numbers or data points; keep it general.",
+        "spokenText": "In my overview, I noted that urban populations grew while rural areas shrank."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "comparison",
+        "pos": "n",
+        "meaning": "the act of examining differences or similarities",
+        "commonUse": "A comparison between the two countries reveals a stark difference in literacy rates.",
+        "watchFor": "Use 'comparison between' or 'comparison of', not 'comparison from'.",
+        "spokenText": "A comparison of the two charts shows that spending habits vary by age group."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "fluctuate",
+        "pos": "v",
+        "meaning": "to rise and fall irregularly in number or amount",
+        "commonUse": "Prices fluctuated throughout the winter months.",
+        "watchFor": "Do not use fluctuate to describe a single rise and fall; it requires multiple shifts.",
+        "spokenText": "The exchange rate fluctuated wildly before stabilizing in April."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "remain stable",
+        "pos": "v phrase",
+        "meaning": "to stay approximately unchanged over a period",
+        "commonUse": "The production levels remained stable for three consecutive years.",
+        "watchFor": "Ensure the data is actually flat, not just changing very slowly.",
+        "spokenText": "Despite the economic downturn, employment rates remained stable."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "projection",
+        "pos": "n",
+        "meaning": "an estimate or forecast of a future situation based on study",
+        "commonUse": "The projection for 2050 suggests a doubling of the current population.",
+        "watchFor": "Always use future tenses or tentative verbs when discussing projections.",
+        "spokenText": "According to the latest projection, carbon emissions will peak by 2030."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "account for",
+        "pos": "v phrase",
+        "meaning": "to form, comprise, or make up a specified share of something",
+        "commonUse": "Coal power accounts for 40% of the nation's total energy output.",
+        "watchFor": "Do not use 'account for' to mean 'explain' in Task 1 unless you are discussing causes.",
+        "spokenText": "Students from Asia account for the largest percentage of international enrollments."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The graph shows that the price of wheat ",
+        "options": [
+          "plateaued",
+          "fluctuated"
+        ],
+        "correct": "plateaued",
+        "after": " at 300 dollars per ton after a long period of growth.",
+        "why": "Plateaued is correct because it indicates reaching a stable, flat level after rising."
+      },
+      {
+        "id": "s2",
+        "before": "In 2025, online sales are ",
+        "options": [
+          "observed",
+          "projected"
+        ],
+        "correct": "projected",
+        "after": " to surpass traditional retail sales.",
+        "why": "Projected is correct because 2025 is in the future, making it a forecast rather than an observed historical fact."
+      },
+      {
+        "id": "s3",
+        "before": "The company experienced a sudden ",
+        "options": [
+          "surge",
+          "edge up"
+        ],
+        "correct": "surge",
+        "after": " in website traffic, jumping from 100 to 10,000 visitors in one day.",
+        "why": "Surge is correct because the increase is massive and sudden, not small and gradual."
+      },
+      {
+        "id": "s4",
+        "before": "By the end of the decade, local car manufacturers managed to ",
+        "options": [
+          "overtake",
+          "outstrip"
+        ],
+        "correct": "overtake",
+        "after": " foreign competitors in total sales volume.",
+        "why": "Overtake is correct because it refers to passing competitors in rank or position."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What happened to the enrollment numbers in the second half of the year?",
+        "options": [
+          "They remained completely flat.",
+          "They rose and fell repeatedly."
+        ],
+        "correct": "They rose and fell repeatedly.",
+        "transcript": [
+          {
+            "text": "Although we hoped the numbers would settle, they actually "
+          },
+          {
+            "text": "fluctuated",
+            "tone": "a"
+          },
+          {
+            "text": " quite a bit before the term ended."
+          }
+        ],
+        "why": "Fluctuated means the numbers rose and fell repeatedly rather than staying flat."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "How does the speaker describe the future estimate for energy consumption?",
+        "options": [
+          "As an observed historical trend.",
+          "As a projected future estimate."
+        ],
+        "correct": "As a projected future estimate.",
+        "transcript": [
+          {
+            "text": "The "
+          },
+          {
+            "text": "projected",
+            "tone": "b"
+          },
+          {
+            "text": " figures for 2040 show a significant reliance on solar power."
+          }
+        ],
+        "why": "Projected refers to future estimates rather than past observed data."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The line graph shows that the two trends intersected in 2015, when laptop sales managed to ",
+      "options": [
+        "overtake",
+        "outstrip"
+      ],
+      "correct": "overtake",
+      "promptAfter": " desktop sales.",
+      "contrastNote": "Overtake refers to the precise moment of passing another category, whereas outstrip refers to growing faster or exceeding overall."
+    }
+  },
+  "recap": [
+    {
+      "lead": "plateau vs fluctuate",
+      "summary": "Use plateau for a flat period following a rise, and fluctuate for continuous irregular ups and downs."
+    },
+    {
+      "lead": "surge vs edge up",
+      "summary": "Use surge for sudden, dramatic increases, and edge up for small, gradual increments."
+    },
+    {
+      "lead": "outstrip vs overtake",
+      "summary": "Overtake means to pass another category at a specific point, while outstrip means to exceed in rate or scale."
+    },
+    {
+      "lead": "peak vs recover",
+      "summary": "A peak is the highest point reached, whereas recover means returning to a previous level after a decline."
+    },
+    {
+      "lead": "observed vs projected",
+      "summary": "Observed refers to factual past data, while projected refers to future estimates and forecasts."
+    }
+  ]
+}

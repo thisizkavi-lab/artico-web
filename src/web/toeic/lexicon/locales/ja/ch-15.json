@@ -1,0 +1,332 @@
+{
+  "cards": [
+    {
+      "id": "tentative-confirmed",
+      "patternTag": "予約状況",
+      "question": "イベント会場の予約は確定していますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、まだ確定していません",
+          "feedback": "正解です。tentative（仮の）予約は一時的なキープ状態であり、まだ確定していません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、確定しています",
+          "feedback": "まだ確定していません。tentative は、まだ変更やキャンセルが発生する可能性がある状態を意味します。"
+        }
+      ],
+      "explain": "tentative は、まだ確定していない一時的なキープ状態に対して使います。confirmed は、予約が正式に確定している場合に使います。",
+      "heroGlosses": [
+        "ホテルは、私たちのグループのために仮予約（tentative booking）を維持しています。",
+        "ダブルルーム3部屋の確定済みの予約（confirmed reservation）を受け取りました。"
+      ],
+      "heroArrows": [
+        [
+          "未確定の状態"
+        ],
+        [
+          "正式に確定"
+        ]
+      ],
+      "visual": {
+        "kind": "diptych",
+        "labelA": "tentative (未確定の仮予約)",
+        "labelB": "confirmed (確定済みの予約)"
+      },
+      "note": "仮予約（tentative reservation）は、別のグループが先に支払いを済ませた場合にキャンセルされることがあります。航空券を予約する前に、必ず予約状況が confirmed（確定済み）になっていることを確認してください。",
+      "dialogueGlosses": [
+        "宴会場の予約はもう確定していますか？",
+        "いいえ、保証金を支払うまでは、まだ仮予約（tentative）の状態です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "occupancy-vacancy",
+      "patternTag": "客室の空き状況",
+      "question": "これは現在空いている部屋の数を示していますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、収容人数を示しています",
+          "feedback": "その通りです。occupancy は収容人数の制限や現在の利用状況（ふさがっている状態）を指し、空きスペースのことではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、空室を示しています",
+          "feedback": "不適切です。空いている部屋を表す言葉は vacancy です。"
+        }
+      ],
+      "explain": "occupancy は、利用されている人数や部屋の数を指します。vacancy は、利用可能な空きスペース（空室）を指します。",
+      "heroGlosses": [
+        "地域の防火基準により、この部屋の収容人数（occupancy）は50名に制限されています。",
+        "外のネオンサインは、今夜は満室（no vacancy）であることを示しています。"
+      ],
+      "heroArrows": [
+        [
+          "最大収容人数"
+        ],
+        [
+          "利用可能な空室"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "ホテルの収容・空き関連用語",
+        "headers": [
+          "用語",
+          "焦点",
+          "TOEICでの一般的な文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "ふさがっているスペース・収容制限",
+            "senseB": "最大収容人数の規則"
+          },
+          {
+            "senseA": "空いている・利用可能なスペース",
+            "senseB": "空室の確認"
+          }
+        ]
+      },
+      "note": "求人の文脈では、vacancy は「欠員（空きポジション）」を意味します。ホテルの文脈では、常に「空室」を意味します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "客室の利用人数（occupancy）が安全基準を超えないようにしてください。スイートルームを再割り当てする前に、空室（vacancy）を確認してください。"
+    },
+    {
+      "id": "complimentary-incidental",
+      "patternTag": "ホテル料金",
+      "question": "ゲストはこの朝食に対して料金を請求されますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、無料です",
+          "feedback": "正解です。complimentary は、特典として無料で提供されることを意味します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、後で請求されます",
+          "feedback": "不適切です。雑費（incidentals）は請求されますが、complimentary（無料サービス）の項目は無料です。"
+        }
+      ],
+      "explain": "complimentary は無料の特典を指します。incidental charges（雑費）は、ミニバーの利用など、ゲストに請求される追加の個人的な費用を指します。",
+      "heroGlosses": [
+        "ロビーにある無料の（complimentary）ボトル入りミネラルウォーターをご自由にお召し上がりください。",
+        "宿泊客は、雑費（incidental charges）の支払いのためにクレジットカードを提示する必要があります。"
+      ],
+      "heroArrows": [
+        [
+          "無料サービス",
+          "ロビーエリア"
+        ],
+        [
+          "追加の個人費用"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 客室料金 (Room Rate)",
+            "sub": "基本宿泊費"
+          },
+          {
+            "label": "2. 無料特典 (Complimentary Perks)",
+            "sub": "無料の朝食とWi-Fi"
+          },
+          {
+            "label": "3. 雑費 (Incidentals)",
+            "sub": "ミニバーやルームサービスの料金"
+          }
+        ]
+      },
+      "note": "アメニティが complimentary（無料）と表記されているか常に確認しましょう。そうでない場合、請求書の incidentals（雑費）の項目に表示されることがあります。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "adjoining-connecting",
+      "patternTag": "客室の配置",
+      "question": "これらの部屋には、内部でつながっているドアが必ずありますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、隣り合っているだけです",
+          "feedback": "正解です。adjoining（隣り合う）部屋は隣同士ですが、内側のドアがない場合があります。connecting（コネクティング）部屋は、内側のドアでつながっています。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、内側のドアでつながっています",
+          "feedback": "不適切です。それは adjoining ではなく、connecting の説明です。"
+        }
+      ],
+      "explain": "adjoining は、壁を共有して隣り合っている部屋を指します。connecting は、廊下に出ることなく部屋を行き来できる内側のドアがある部屋を指します。",
+      "heroGlosses": [
+        "その家族はフロントで、隣り合う客室（adjoining rooms）を希望しました。",
+        "コネクティングルーム（connecting rooms）を利用すると、宿泊客は客室間を簡単に行き来できます。"
+      ],
+      "heroArrows": [
+        [
+          "隣り合う部屋"
+        ],
+        [
+          "内側ドアあり",
+          "高級客室"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "客室配置の違い",
+        "headers": [
+          "部屋のタイプ",
+          "壁の共有",
+          "内側のドア"
+        ],
+        "rows": [
+          {
+            "senseA": "はい（隣り合わせ）",
+            "senseB": "内側のドアなし"
+          },
+          {
+            "senseA": "はい（隣り合わせ）",
+            "senseB": "はい（専用の内側ドアあり）"
+          }
+        ]
+      },
+      "note": "TOEICのリスニングセクションでは、旅行者が家族のために connecting rooms（コネクティングルーム）を希望するか、あるいは同僚の近くに泊まるために単に adjoining rooms（隣り合う部屋）を希望するかを明確にする場面がよく登場します。",
+      "dialogueGlosses": [
+        "私たちの隣り合う部屋（adjoining rooms）には、内側で行き来できるドアがありますか？",
+        "いいえ、内側からの行き来を希望される場合は、コネクティングルーム（connecting rooms）が必要です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "walkin-required",
+      "patternTag": "飲食店の利用",
+      "question": "事前にテーブルを予約する必要がありますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、直接行くだけで大丈夫です",
+          "feedback": "正解です。walk-in は、事前予約なしで来店するお客様を指します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、予約が必須です",
+          "feedback": "不適切です。予約なし（walk-ins）を受け入れている場合、事前予約は必須ではありません。"
+        }
+      ],
+      "explain": "walk-in は、予約なしで来店するゲストのことです。reservation required は、席を確保するために事前予約が必須であることを意味します。",
+      "heroGlosses": [
+        "その人気のビストロは、週末は予約なしの客（walk-in customers）を受け付けていません。",
+        "6名以上のグループでのご利用には、予約が必要です（reservation is required）。"
+      ],
+      "heroArrows": [
+        [
+          "予約なし来店"
+        ],
+        [
+          "予約必須",
+          "団体客"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "来店 -> ロビーで待機 -> 空きがあれば案内",
+            "okLabel": "案内あり",
+            "blockedLabel": "待機"
+          },
+          {
+            "sub": "事前予約 -> 来店 -> すぐに案内",
+            "okLabel": "確約",
+            "blockedLabel": "入店不可"
+          }
+        ]
+      },
+      "note": "レストランが満席（fully booked）の場合、予約なしの客（walk-ins）は断られ、テーブルの予約が確定している客のみが案内されます。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "年次カンファレンスの宿泊と食事",
+    "paragraphGlosses": [
+      "今度の年次カンファレンスの宿泊施設（accommodation）を確保するため、金曜日までにフロント（front desk）にご連絡ください。それまではグループ特別客室料金（room rate）が保証されますが、このピークシーズン中、ホテルは満室（fully booked）になることがよくあります。",
+      "通常のチェックイン時間（check-in time）は午後3時ですのでご注意ください。すべての客室には、標準的なアメニティ（amenity）として無料のコンチネンタル朝食（continental breakfast）が含まれており、正面玄関ではバレーパーキング（valet parking）をご利用いただけます。"
+    ],
+    "entries": {
+      "accommodation": {
+        "meaning": "一時的な宿泊を提供する場所やサービス",
+        "watchFor": "イギリス英語では通常不可算名詞として扱われます。アメリカ英語では複数形の accommodations も一般的です。"
+      },
+      "frontDesk": {
+        "meaning": "ホテルのメインレセプションまたはサービスカウンター",
+        "watchFor": "バックオフィスとは異なり、宿泊客への主要なサービス窓口となります。"
+      },
+      "roomRate": {
+        "meaning": "特定の期間におけるホテルの客室料金",
+        "watchFor": "料金に地方税やリゾートフィーが含まれていないか確認してください。"
+      },
+      "fullyBooked": {
+        "meaning": "該当する予約スペースがすべて埋まっている状態",
+        "watchFor": "その日程には空室（vacancies）が残っていないことを意味します。"
+      },
+      "checkInTime": {
+        "meaning": "規定に基づき、宿泊客が滞在を開始できる最も早い時間",
+        "watchFor": "この時間より前に到着しても、客室への入室が保証されるわけではありません。"
+      },
+      "continentalBreakfast": {
+        "meaning": "パンやシリアルなどの軽食を中心とした朝食サービス",
+        "watchFor": "通常、注文を受けてから調理する温かい料理は含まれません。"
+      },
+      "amenity": {
+        "meaning": "宿泊客の利便性や快適性を向上させる設備やサービス",
+        "watchFor": "アメニティは無料の場合もあれば、追加料金がかかる場合もあります。"
+      },
+      "valetParking": {
+        "meaning": "係員が顧客の車を代わりに駐車するサービス",
+        "watchFor": "自分で駐車するセルフパーキングとは異なり、通常はサービス料やチップが必要になります。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "仮予約（tentative booking）を確定（confirmed）させるには、保証金の支払いが必要です。",
+      "occupancy は、スペースに収容できる人数の制限を指します。",
+      "料金が請求される場合、その項目は complimentary（無料）ではありません。",
+      "connecting rooms には内側のドアがありますが、adjoining rooms は単に隣り合っているだけです。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "予約なしで席を確保することはできますか？",
+        "options": [
+          "いいえ、満席です。",
+          "はい、ただしバー席のみです。"
+        ],
+        "transcriptGloss": "リゾートは満室ですので、今夜は予約なしのお客様（walk-ins）を受け入れることができません。",
+        "why": "満席で予約なし（walk-ins）を受け付けられない場合、予約なしで席を確保することはできません。"
+      },
+      {
+        "id": "lt-2",
+        "question": "追加料金は基本料金に含まれていますか？",
+        "options": [
+          "いいえ、別途支払う必要があります。",
+          "はい、すべて完全にカバーされています。"
+        ],
+        "transcriptGloss": "雑費（incidentals）は客室料金に含まれておりませんのでご注意ください。",
+        "why": "雑費（incidentals）は追加料金であり、基本の客室料金には含まれていません。"
+      }
+    ],
+    "confusableNote": "accommodation は「宿泊施設」や「滞在場所」を意味します。accumulation は「蓄積」や「積み重なったもの」を意味します。"
+  },
+  "recap": [
+    "tentative は確定していない一時的なキープ状態を意味し、confirmed は正式に確定していることを意味します。",
+    "occupancy は利用されているスペースや収容人数制限を指し、vacancy は空いている利用可能なスペースを指します。",
+    "complimentary は無料の特典を意味し、incidentals はゲストに請求される追加の雑費を意味します。",
+    "adjoining は部屋が隣り合っていることを意味し、connecting は内側のドアで行き来できる部屋を意味します。",
+    "walk-in は予約なしで来店するゲストを指し、reservation required は事前予約が必須であることを意味します。"
+  ]
+}

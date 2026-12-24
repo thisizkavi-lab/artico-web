@@ -1,0 +1,967 @@
+{
+  "id": "17",
+  "domainId": "05",
+  "track": "shared",
+  "title": "Part 1: Routines, Home & Work",
+  "subtitle": "Natural frequency chunks, commuting and remote work, town atmosphere, and habit verbs.",
+  "cards": [
+    {
+      "id": "every-now-and-then-vs-hardly-ever",
+      "number": 1,
+      "patternTag": "Natural frequency",
+      "termA": {
+        "text": "every now and then",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "hardly ever",
+        "pos": "adv phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "IE",
+        "line": "I used to play tennis weekly, but these days I play ... because of my busy job.",
+        "question": "Which phrase fits best if you play only once or twice a year now?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "hardly ever",
+            "isCorrect": true,
+            "feedback": "Hardly ever means almost never, which perfectly fits a frequency of once or twice a year."
+          },
+          {
+            "id": "opt-b",
+            "label": "every now and then",
+            "isCorrect": false,
+            "feedback": "Every now and then means occasionally, which implies a slightly higher frequency than almost never."
+          }
+        ]
+      },
+      "explain": "Using natural frequency phrases instead of repeating 'sometimes' or 'rarely' instantly elevates your Speaking Part 1 score.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I still go back to my hometown "
+            },
+            {
+              "text": "every now and then",
+              "tone": "a",
+              "arrow": "occasionally",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to visit my parents."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "To be honest, I "
+            },
+            {
+              "text": "hardly ever",
+              "tone": "b",
+              "arrow": "almost never",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " watch live television anymore."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "every now and then",
+            "sub": "occasionally",
+            "tone": "a",
+            "marker": "Sometimes",
+            "splitPct": 35,
+            "okSide": "left",
+            "okLabel": "Occasional",
+            "blockedLabel": "Frequent"
+          },
+          {
+            "label": "hardly ever",
+            "sub": "very rarely",
+            "tone": "b",
+            "marker": "Almost never",
+            "splitPct": 8,
+            "okSide": "left",
+            "okLabel": "Rarely",
+            "blockedLabel": "Sometimes"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Avoid repeating 'sometimes' by using "
+          },
+          {
+            "text": "every now and then",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for positive occasional habits, and "
+          },
+          {
+            "text": "hardly ever",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for near-zero frequency."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Do you go to the cinema often?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, "
+            },
+            {
+              "text": "hardly ever",
+              "tone": "b"
+            },
+            {
+              "text": " now, though I do stream movies at home "
+            },
+            {
+              "text": "every now and then",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commute-vs-work-remotely",
+      "number": 2,
+      "patternTag": "Work & study chunks",
+      "termA": {
+        "text": "commute",
+        "pos": "v / n",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "work remotely",
+        "pos": "v phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "Since our company introduced a hybrid setup, I only have to ... two days a week.",
+        "question": "Which term describes the physical journey to the office?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "commute",
+            "isCorrect": true,
+            "feedback": "Commute refers specifically to the journey between home and work."
+          },
+          {
+            "id": "opt-b",
+            "label": "work remotely",
+            "isCorrect": false,
+            "feedback": "Working remotely means working from home, not the journey itself."
+          }
+        ]
+      },
+      "explain": "Commuting involves physical travel to a workplace, whereas working remotely means performing your job from home or another location outside the main office.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "My daily "
+            },
+            {
+              "text": "commute",
+              "tone": "a",
+              "arrow": "travel to work",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " takes about forty-five minutes by train."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I prefer to "
+            },
+            {
+              "text": "work remotely",
+              "tone": "b",
+              "arrow": "work from home",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " because it saves me hours of travel time."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Workplace Location & Style",
+        "headers": [
+          "Term",
+          "Primary Context",
+          "Key Benefit"
+        ],
+        "rows": [
+          {
+            "word": "commute",
+            "senseA": "Travelling to a physical office daily",
+            "senseB": "Structured separation of work and home"
+          },
+          {
+            "word": "work remotely",
+            "senseA": "Working from home or a cafe",
+            "senseB": "Saves hours of travel time and costs"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "commute",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to discuss transport and travel times, and "
+          },
+          {
+            "text": "work remotely",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to discuss flexible working arrangements."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lively-vs-hectic",
+      "number": 3,
+      "patternTag": "Atmosphere nuance",
+      "termA": {
+        "text": "lively",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "hectic",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "The market square is wonderfully ... on Saturday mornings, full of street music and local vendors.",
+        "question": "Which adjective describes this pleasant, energetic atmosphere?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "lively",
+            "isCorrect": true,
+            "feedback": "Lively describes an energetic, vibrant, and pleasant atmosphere."
+          },
+          {
+            "id": "opt-b",
+            "label": "hectic",
+            "isCorrect": false,
+            "feedback": "Hectic implies a chaotic, rushed, and stressful atmosphere."
+          }
+        ]
+      },
+      "explain": "Lively has positive connotations of energy and excitement, while hectic suggests a stressful, chaotic, or overly busy situation.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The local cafes have a very "
+            },
+            {
+              "text": "lively",
+              "tone": "a",
+              "arrow": "vibrant and fun",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " atmosphere on the weekends."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "My mornings are usually quite "
+            },
+            {
+              "text": "hectic",
+              "tone": "b",
+              "arrow": "rushed and chaotic",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " as I try to get the kids ready for school."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Atmosphere Nuance",
+        "headers": [
+          "Adjective",
+          "Emotional Tone",
+          "Typical Setting"
+        ],
+        "rows": [
+          {
+            "word": "lively",
+            "senseA": "Positive, vibrant, full of life",
+            "senseB": "A bustling weekend market or cafe"
+          },
+          {
+            "word": "hectic",
+            "senseA": "Negative, chaotic, rushed",
+            "senseB": "A crowded train station at rush hour"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Describe your favourite local spots as "
+          },
+          {
+            "text": "lively",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to show enthusiasm, but use "
+          },
+          {
+            "text": "hectic",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when talking about stressful routines."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "How do you find living in the city centre?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "It is incredibly "
+            },
+            {
+              "text": "lively",
+              "tone": "a"
+            },
+            {
+              "text": " with all the restaurants, though the traffic can make it a bit "
+            },
+            {
+              "text": "hectic",
+              "tone": "b"
+            },
+            {
+              "text": " during rush hour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "get-into-vs-stick-with",
+      "number": 4,
+      "patternTag": "Hobby lifecycle",
+      "termA": {
+        "text": "get into",
+        "pos": "phrasal v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "stick with",
+        "pos": "phrasal v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "I tried yoga last month, and I really want to ... it because it helps me relax.",
+        "question": "Which phrasal verb means to continue doing an activity long-term?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "stick with",
+            "isCorrect": true,
+            "feedback": "Stick with means to persevere or continue with a habit or activity."
+          },
+          {
+            "id": "opt-b",
+            "label": "get into",
+            "isCorrect": false,
+            "feedback": "Get into means to start becoming interested in something."
+          }
+        ]
+      },
+      "explain": "Get into describes the initial phase of developing an interest, whereas stick with describes the discipline of maintaining that habit over time.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I managed to "
+            },
+            {
+              "text": "get into",
+              "tone": "a",
+              "arrow": "become interested in",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " photography during the lockdown."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "It can be difficult to "
+            },
+            {
+              "text": "stick with",
+              "tone": "b",
+              "arrow": "continue doing",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " an exercise routine when you are busy."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Take up",
+            "sub": "Start a new hobby",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Get into",
+            "sub": "Develop a strong interest",
+            "tone": "a"
+          },
+          {
+            "label": "3. Stick with",
+            "sub": "Maintain the habit long-term",
+            "tone": "b"
+          },
+          {
+            "label": "4. Drift away",
+            "sub": "Gradually lose interest",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "get into",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for the spark of a new interest, and "
+          },
+          {
+            "text": "stick with",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to show dedication to a routine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "not-as-often-as-id-like-vs-never",
+      "number": 5,
+      "patternTag": "Honest Part 1 nuance",
+      "termA": {
+        "text": "not as often as I'd like",
+        "pos": "phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "never",
+        "pos": "adv",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "Do you read books for pleasure?",
+        "question": "Which response sounds more natural and allows you to expand your answer?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Not as often as I'd like, because of my studies.",
+            "isCorrect": true,
+            "feedback": "This is a natural, conversational way to extend your answer and show complex grammar."
+          },
+          {
+            "id": "opt-b",
+            "label": "No, never.",
+            "isCorrect": false,
+            "feedback": "This is too brief and abrupt, which limits your vocabulary and fluency score."
+          }
+        ]
+      },
+      "explain": "Using qualifiers like 'not as often as I'd like' instead of a flat 'never' or 'no' keeps your speech flowing and demonstrates advanced grammatical structures.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I visit the local art gallery, though "
+            },
+            {
+              "text": "not as often as I'd like",
+              "tone": "a",
+              "arrow": "less than desired",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I "
+            },
+            {
+              "text": "never",
+              "tone": "b",
+              "arrow": "absolutely not at any time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " skip breakfast, as it is the most important meal of the day."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "IELTS Speaking Part 1 Strategy",
+        "rows": [
+          {
+            "source": "I do not go to the gym.",
+            "claim": "Too brief and abrupt for a high band score.",
+            "verdict": "TRAP",
+            "tone": "b",
+            "why": "Simple negative answers fail to showcase complex structures or natural flow."
+          },
+          {
+            "source": "I don't go as often as I'd like, to be honest.",
+            "claim": "Extends the answer naturally with a realistic qualifier.",
+            "verdict": "FINAL",
+            "tone": "a",
+            "why": "Demonstrates idiomatic control and opens up room for further explanation."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Avoid flat negative answers. Use "
+          },
+          {
+            "text": "not as often as I'd like",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to sound more polite, natural, and fluent than a simple "
+          },
+          {
+            "text": "never",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a Speaking Part 1 turn",
+    "from": "IELTS Speaking Part 1 · Routine & Neighbourhood",
+    "date": "Part 1 · 1 min",
+    "subject": "Weekday Routine & Neighbourhood",
+    "paragraphs": [
+      [
+        {
+          "text": "On "
+        },
+        {
+          "text": "a typical weekday",
+          "entryId": "e1"
+        },
+        {
+          "text": ", I try to "
+        },
+        {
+          "text": "stick to a routine",
+          "entryId": "e2"
+        },
+        {
+          "text": " to keep myself organized. I have "
+        },
+        {
+          "text": "get into the habit of",
+          "entryId": "e3"
+        },
+        {
+          "text": " waking up early to "
+        },
+        {
+          "text": "make time for",
+          "entryId": "e4"
+        },
+        {
+          "text": " a quick run before work."
+        }
+      ],
+      [
+        {
+          "text": "My neighbourhood has "
+        },
+        {
+          "text": "a lively atmosphere",
+          "entryId": "e5"
+        },
+        {
+          "text": " with lots of "
+        },
+        {
+          "text": "bustling",
+          "entryId": "e6"
+        },
+        {
+          "text": " cafes. I study there "
+        },
+        {
+          "text": "most of the time",
+          "entryId": "e7"
+        },
+        {
+          "text": ", although I do prefer working from home "
+        },
+        {
+          "text": "from time to time",
+          "entryId": "e8"
+        },
+        {
+          "text": " when I need absolute quiet."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "a typical weekday",
+        "pos": "n phrase",
+        "meaning": "an ordinary day from Monday to Friday",
+        "commonUse": "Used to describe regular work or study schedules.",
+        "watchFor": "Do not confuse with 'weekend' routines.",
+        "spokenText": "On a typical weekday, I usually wake up at 7 AM."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "stick to a routine",
+        "pos": "v phrase",
+        "meaning": "continue following established habits",
+        "commonUse": "Great for talking about self-discipline and daily schedules.",
+        "watchFor": "Use the preposition 'to', not 'with' or 'on'.",
+        "spokenText": "It is hard to stick to a routine when you travel frequently."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "get into the habit of",
+        "pos": "v phrase",
+        "meaning": "develop a regular practice",
+        "commonUse": "Followed by a gerund (-ing form).",
+        "watchFor": "Ensure you use 'of' and not 'to' before the gerund.",
+        "spokenText": "I want to get into the habit of reading before bed."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "make time for",
+        "pos": "v phrase",
+        "meaning": "set aside time for an activity or person",
+        "commonUse": "Used when discussing busy schedules.",
+        "watchFor": "Avoid saying 'make time to' when a noun follows.",
+        "spokenText": "I always try to make time for my family on weekends."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "a lively atmosphere",
+        "pos": "n phrase",
+        "meaning": "an energetic, active, and pleasant feeling in a place",
+        "commonUse": "Perfect for describing cities, markets, or restaurants.",
+        "watchFor": "Lively is an adjective, not an adverb.",
+        "spokenText": "The local market has a lively atmosphere on Saturdays."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "bustling",
+        "pos": "adj",
+        "meaning": "full of movement, people, and activity",
+        "commonUse": "Used to describe busy streets, shops, or stations.",
+        "watchFor": "Pronounced with a silent 't' (buss-ling).",
+        "spokenText": "The streets are bustling with tourists during the summer."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "most of the time",
+        "pos": "adv phrase",
+        "meaning": "on the majority of occasions; usually",
+        "commonUse": "A natural alternative to 'usually' or 'generally'.",
+        "watchFor": "Do not say 'most of times'.",
+        "spokenText": "Most of the time, I cook my own meals at home."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "from time to time",
+        "pos": "adv phrase",
+        "meaning": "occasionally; sometimes",
+        "commonUse": "Adds variety to your spoken frequency expressions.",
+        "watchFor": "Do not omit the word 'from'.",
+        "spokenText": "I still eat fast food from time to time, but not often."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "I only go to the local gym ",
+        "options": [
+          "every now and then",
+          "hardly ever"
+        ],
+        "correct": "every now and then",
+        "after": " when I have a free Saturday morning.",
+        "why": "The positive context of going when free suggests an occasional habit rather than almost never."
+      },
+      {
+        "id": "s2",
+        "before": "I prefer to ",
+        "options": [
+          "commute",
+          "work remotely"
+        ],
+        "correct": "work remotely",
+        "after": " from my home office to avoid the morning traffic.",
+        "why": "Avoiding traffic is a benefit of working from home, not travelling to the office."
+      },
+      {
+        "id": "s3",
+        "before": "The city centre is far too ",
+        "options": [
+          "lively",
+          "hectic"
+        ],
+        "correct": "hectic",
+        "after": " during rush hour, which makes me feel quite stressed.",
+        "why": "Stress and chaos are associated with a hectic atmosphere, not a lively one."
+      },
+      {
+        "id": "s4",
+        "before": "Once you ",
+        "options": [
+          "get into",
+          "stick with"
+        ],
+        "correct": "get into",
+        "after": " a good exercise routine, it becomes much easier to maintain.",
+        "why": "Get into refers to the initial phase of developing and starting a routine."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "CA",
+        "question": "How often does the speaker go to the local theatre?",
+        "options": [
+          "As often as they would like to go.",
+          "Less often than they would prefer."
+        ],
+        "correct": "Less often than they would prefer.",
+        "transcript": [
+          {
+            "text": "I love the local theatre, but I go "
+          },
+          {
+            "text": "not as often as I'd like",
+            "tone": "a"
+          },
+          {
+            "text": " because tickets are quite expensive."
+          }
+        ],
+        "why": "The phrase 'not as often as I'd like' means the speaker wishes they could go more frequently."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What does the speaker do to relax after a busy day?",
+        "options": [
+          "They immediately start working on hobbies.",
+          "They take time to gradually relax and unwind."
+        ],
+        "correct": "They take time to gradually relax and unwind.",
+        "transcript": [
+          {
+            "text": "After a long day at the office, I need some time to "
+          },
+          {
+            "text": "wind down",
+            "tone": "a"
+          },
+          {
+            "text": " before doing anything else."
+          }
+        ],
+        "why": "To 'wind down' means to relax gradually after a period of work or tension."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "I ",
+      "options": [
+        "tend to",
+        "be used to"
+      ],
+      "correct": "tend to",
+      "promptAfter": " read a book before sleeping to help me switch off.",
+      "contrastNote": "Tend to describes a general habit or inclination, whereas 'be used to' requires an -ing verb (e.g., 'am used to reading') and means being accustomed to something."
+    }
+  },
+  "recap": [
+    {
+      "lead": "every now and then vs hardly ever",
+      "summary": "Use 'every now and then' for positive occasional habits, and 'hardly ever' for near-zero frequency."
+    },
+    {
+      "lead": "commute vs work remotely",
+      "summary": "Commute refers to physical travel to work, while working remotely means working from home or another location."
+    },
+    {
+      "lead": "lively vs hectic",
+      "summary": "Lively describes a positive, energetic atmosphere, whereas hectic describes a stressful, chaotic one."
+    },
+    {
+      "lead": "get into vs stick with",
+      "summary": "Get into describes starting a new interest, while stick with describes maintaining it long-term."
+    },
+    {
+      "lead": "not as often as I'd like vs never",
+      "summary": "Use 'not as often as I'd like' to extend negative answers naturally instead of using a flat 'never'."
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "id": "13",
+  "domainId": "04",
+  "track": "shared",
+  "title": "Position, Cause & Policy",
+  "subtitle": "Balanced Task 2 thesis hedging, realistic mitigation, policy levers, and pragmatic conclusions.",
+  "cards": [
+    {
+      "id": "to-some-extent-vs-entirely",
+      "number": 1,
+      "patternTag": "Thesis hedging",
+      "termA": {
+        "text": "to some extent",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "entirely",
+        "pos": "adv",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "Many candidates write that they agree with a policy, but they fail to qualify their position.",
+        "question": "Which phrase is safer for a 250-word essay when discussing a complex social issue?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "to some extent",
+            "isCorrect": true,
+            "feedback": "Qualifying your agreement allows you to explore multiple sides without contradicting yourself."
+          },
+          {
+            "id": "opt-b",
+            "label": "entirely",
+            "isCorrect": false,
+            "feedback": "Claiming absolute agreement is extremely difficult to defend logically in a short essay."
+          }
+        ]
+      },
+      "explain": "Qualifying an argument cleanly avoids sweeping claims you cannot defend in 250 words.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I agree "
+            },
+            {
+              "text": "to some extent",
+              "tone": "a",
+              "arrow": "partially",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " with the proposal to tax sugary drinks."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It is unrealistic to claim that technology can "
+            },
+            {
+              "text": "entirely",
+              "tone": "b",
+              "arrow": "completely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " replace classroom teachers."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "to some extent",
+            "sub": "qualifies agreement",
+            "tone": "a",
+            "marker": "Nuanced",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Defensible",
+            "blockedLabel": "Absolute"
+          },
+          {
+            "label": "entirely",
+            "sub": "absolute claim",
+            "tone": "b",
+            "marker": "Extreme",
+            "splitPct": 90,
+            "okSide": "right",
+            "okLabel": "Rarely true",
+            "blockedLabel": "Unrealistic"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "to some extent",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to keep your thesis defensible, and reserve "
+          },
+          {
+            "text": "entirely",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for rare, absolute conditions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mitigate-vs-eliminate",
+      "number": 2,
+      "patternTag": "Policy realism",
+      "termA": {
+        "text": "mitigate",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "eliminate",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "AU",
+        "line": "The council wants to address traffic accidents, but they know they cannot stop every single crash.",
+        "question": "Which verb best describes their realistic goal of reducing the severity and frequency of accidents?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "mitigate",
+            "isCorrect": true,
+            "feedback": "Mitigate means to make something less severe, which is a realistic policy goal."
+          },
+          {
+            "id": "opt-b",
+            "label": "eliminate",
+            "isCorrect": false,
+            "feedback": "Eliminate means to remove completely, which is usually impossible for traffic risks."
+          }
+        ]
+      },
+      "explain": "Policies usually reduce harm (mitigate) rather than remove a complex issue completely (eliminate).",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The new speed limits are designed to "
+            },
+            {
+              "text": "mitigate",
+              "tone": "a",
+              "arrow": "lessen the impact",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the danger to pedestrians."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No single policy can "
+            },
+            {
+              "text": "eliminate",
+              "tone": "b",
+              "arrow": "completely remove",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " poverty from a modern city."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Identify Risk",
+            "sub": "Assess the core issue",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Mitigate Harm",
+            "sub": "Reduce severity of impact",
+            "tone": "a"
+          },
+          {
+            "label": "3. Eliminate Cause",
+            "sub": "Rarely possible in practice",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Propose policies that "
+          },
+          {
+            "text": "mitigate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " negative outcomes, as claiming they will "
+          },
+          {
+            "text": "eliminate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " them sounds naive."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should the government ban plastic packaging to "
+            },
+            {
+              "text": "eliminate",
+              "tone": "b"
+            },
+            {
+              "text": " waste?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "A total ban is unrealistic, but high taxes could "
+            },
+            {
+              "text": "mitigate",
+              "tone": "a"
+            },
+            {
+              "text": " the environmental damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exacerbate-vs-alleviate",
+      "number": 3,
+      "patternTag": "Opposite effects",
+      "termA": {
+        "text": "exacerbate",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "alleviate",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Adding more lanes to a highway often attracts more cars, making the traffic jams even worse than before.",
+        "question": "Which verb describes this unintended consequence of making the problem worse?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "exacerbate",
+            "isCorrect": true,
+            "feedback": "Exacerbate means to make an existing problem or bad situation worse."
+          },
+          {
+            "id": "opt-b",
+            "label": "alleviate",
+            "isCorrect": false,
+            "feedback": "Alleviate means to make a problem less severe, which is the opposite of making it worse."
+          }
+        ]
+      },
+      "explain": "Making an existing problem worse (exacerbate) vs easing its pressure (alleviate).",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Cutting public transit budgets will only "
+            },
+            {
+              "text": "exacerbate",
+              "tone": "a",
+              "arrow": "make worse",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " traffic congestion."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Subsidised bus fares would help to "
+            },
+            {
+              "text": "alleviate",
+              "tone": "b",
+              "arrow": "ease pressure",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the cost of living for families."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Impact of Subsidies on Housing Affordability",
+        "unit": "Index",
+        "bars": [
+          {
+            "label": "Uncapped Subsidy",
+            "value": 85,
+            "display": "85 (Worse)",
+            "tone": "a",
+            "note": "exacerbates inflation"
+          },
+          {
+            "label": "Targeted Relief",
+            "value": 35,
+            "display": "35 (Better)",
+            "tone": "b",
+            "note": "alleviates pressure"
+          }
+        ],
+        "takeaway": "Unregulated subsidies can exacerbate price inflation, whereas targeted relief works to alleviate it."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Show contrast by explaining how a bad policy might "
+          },
+          {
+            "text": "exacerbate",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " a crisis, while a good one will "
+          },
+          {
+            "text": "alleviate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " it."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Will building more roads "
+            },
+            {
+              "text": "alleviate",
+              "tone": "b"
+            },
+            {
+              "text": " urban traffic congestion?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Actually, it often "
+            },
+            {
+              "text": "exacerbate",
+              "tone": "a"
+            },
+            {
+              "text": " the issue by encouraging more people to drive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incentivise-vs-mandate",
+      "number": 4,
+      "patternTag": "Policy levers",
+      "termA": {
+        "text": "incentivise",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "mandate",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The government wants companies to adopt solar energy. They can either offer tax breaks or pass a law making it compulsory.",
+        "question": "Which term describes making solar energy compulsory by law?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "mandate",
+            "isCorrect": true,
+            "feedback": "To mandate means to make something compulsory through official laws or regulations."
+          },
+          {
+            "id": "opt-b",
+            "label": "incentivise",
+            "isCorrect": false,
+            "feedback": "To incentivise means to encourage behaviour through rewards, not laws."
+          }
+        ]
+      },
+      "explain": "Encouraging behaviour via rewards or subsidies (incentivise) vs requiring it by law (mandate).",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The state should "
+            },
+            {
+              "text": "incentivise",
+              "tone": "a",
+              "arrow": "encourage with rewards",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " green energy use through tax rebates."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Rather than hoping for voluntary compliance, we must "
+            },
+            {
+              "text": "mandate",
+              "tone": "b",
+              "arrow": "make compulsory",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " carbon limits by law."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Policy Approaches to Green Energy",
+        "headers": [
+          "Approach",
+          "Incentivise (Carrot)",
+          "Mandate (Stick)"
+        ],
+        "rows": [
+          {
+            "word": "Mechanism",
+            "senseA": "Tax rebates for electric vehicles",
+            "senseB": "Banning petrol cars by 2035"
+          },
+          {
+            "word": "Public Response",
+            "senseA": "High voluntary adoption",
+            "senseB": "Potential political resistance"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Governments can "
+          },
+          {
+            "text": "incentivise",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " positive choices, or they can "
+          },
+          {
+            "text": "mandate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " compliance through strict legal frameworks."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "Should we "
+            },
+            {
+              "text": "mandate",
+              "tone": "b"
+            },
+            {
+              "text": " solar panel installation on all new homes?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It might be more effective to "
+            },
+            {
+              "text": "incentivise",
+              "tone": "a"
+            },
+            {
+              "text": " homeowners with tax credits first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viable-vs-ideal",
+      "number": 5,
+      "patternTag": "Pragmatic evaluation",
+      "termA": {
+        "text": "viable",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "ideal",
+        "pos": "adj",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "A student suggests that every citizen should get a free electric car. It sounds perfect, but the city cannot afford it.",
+        "question": "How would you describe this free car proposal?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It is an ideal but unviable solution.",
+            "isCorrect": true,
+            "feedback": "It is perfect in theory (ideal) but not practical or workable (viable) due to budget limits."
+          },
+          {
+            "id": "opt-b",
+            "label": "It is a viable but unideal solution.",
+            "isCorrect": false,
+            "feedback": "If the city cannot afford it, the solution is not viable."
+          }
+        ]
+      },
+      "explain": "Practical and workable under real limits (viable) vs perfect only in theory (ideal).",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Improving bus routes is a highly "
+            },
+            {
+              "text": "viable",
+              "tone": "a",
+              "arrow": "practical and workable",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " alternative to building a subway."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "In an "
+            },
+            {
+              "text": "ideal",
+              "tone": "b",
+              "arrow": "perfect in theory",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " world, public transport would be free for everyone."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Feasibility of Urban Farming",
+        "rows": [
+          {
+            "source": "Rooftop gardens can feed 100% of the city in theory.",
+            "claim": "This is an ideal scenario.",
+            "verdict": "TRUE",
+            "tone": "b",
+            "why": "It assumes perfect weather and unlimited space."
+          },
+          {
+            "source": "A 10% reduction in food imports is achievable next year.",
+            "claim": "This is a viable target.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "It works within existing budget and space limits."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish between what is "
+          },
+          {
+            "text": "viable",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " under real-world constraints and what is merely "
+          },
+          {
+            "text": "ideal",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " in theory."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a Task 2 paragraph",
+    "from": "IELTS Writing Task 2 · Sample Essay",
+    "date": "Task 2 · 40 min",
+    "subject": "Congestion Pricing & Public Transit",
+    "paragraphs": [
+      [
+        {
+          "text": "In my view"
+        },
+        {
+          "text": ", implementing congestion charges in metropolitan areas is highly effective. While some commuters complain about the financial "
+        },
+        {
+          "text": "disadvantage",
+          "entryId": "e2"
+        },
+        {
+          "text": ", the long-term environmental benefits "
+        },
+        {
+          "text": "outweigh",
+          "entryId": "e3"
+        },
+        {
+          "text": " these initial costs. Reduced traffic congestion is "
+        },
+        {
+          "text": "likely to",
+          "entryId": "e4"
+        },
+        {
+          "text": " improve air quality and public health."
+        }
+      ],
+      [
+        {
+          "text": "Therefore"
+        },
+        {
+          "text": ", municipal governments should "
+        },
+        {
+          "text": "prioritise",
+          "entryId": "e6"
+        },
+        {
+          "text": " investments in public transit networks. Such policies can "
+        },
+        {
+          "text": "bring about",
+          "entryId": "e7"
+        },
+        {
+          "text": " a permanent shift in commuter habits. Although this strategy may only solve the problem "
+        },
+        {
+          "text": "to some degree",
+          "entryId": "e8"
+        },
+        {
+          "text": ", it remains a crucial step toward sustainable urban planning."
+        }
+      ]
+    ],
+    "entries": {
+      "e2": {
+        "id": "e2",
+        "term": "disadvantage",
+        "pos": "n",
+        "meaning": "an unfavourable circumstance or condition",
+        "commonUse": "The main disadvantage of this policy is the high cost.",
+        "watchFor": "Do not confuse with damage; a disadvantage is a drawback, not physical harm.",
+        "spokenText": "The primary disadvantage of living in a city is the noise."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "outweigh",
+        "pos": "v",
+        "meaning": "be greater or more significant than",
+        "commonUse": "The advantages of technology far outweigh the disadvantages.",
+        "watchFor": "Ensure you explicitly compare two things when using this verb.",
+        "spokenText": "I believe the benefits of studying abroad outweigh the challenges."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "likely to",
+        "pos": "adj phr",
+        "meaning": "probable or expected to happen",
+        "commonUse": "Higher taxes are likely to reduce consumer spending.",
+        "watchFor": "Avoid stating future events as absolute facts; use 'likely to' to hedge.",
+        "spokenText": "The new policy is likely to face some public opposition."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "prioritise",
+        "pos": "v",
+        "meaning": "treat something as being more important than other things",
+        "commonUse": "Schools must prioritise literacy and numeracy.",
+        "watchFor": "Does not mean to completely ignore other areas of concern.",
+        "spokenText": "The council decided to prioritise road safety improvements."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "bring about",
+        "pos": "v phrase",
+        "meaning": "cause something to happen",
+        "commonUse": "The new law helped bring about significant social change.",
+        "watchFor": "Use when discussing deliberate policy goals or major shifts.",
+        "spokenText": "Technology has brought about massive changes in how we work."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "to some degree",
+        "pos": "adv phrase",
+        "meaning": "partially; to a limited extent",
+        "commonUse": "The situation has improved to some degree.",
+        "watchFor": "Do not use to describe complete success or absolute failure.",
+        "spokenText": "I agree with the author's argument to some degree."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "Governments cannot ",
+        "options": [
+          "eliminate",
+          "mitigate"
+        ],
+        "correct": "eliminate",
+        "after": " poverty completely, but they can certainly reduce its severity.",
+        "why": "The word 'completely' signals absolute removal, which matches 'eliminate' rather than 'mitigate'."
+      },
+      {
+        "id": "s2",
+        "before": "Adding more lanes to the highway will only ",
+        "options": [
+          "exacerbate",
+          "alleviate"
+        ],
+        "correct": "exacerbate",
+        "after": " traffic by attracting more cars.",
+        "why": "'Exacerbate' means to make a problem worse, which fits the context of attracting more traffic."
+      },
+      {
+        "id": "s3",
+        "before": "The city decided to ",
+        "options": [
+          "mandate",
+          "incentivise"
+        ],
+        "correct": "mandate",
+        "after": " recycling by making it a legal requirement for all households.",
+        "why": "A 'legal requirement' implies a compulsory rule, which is the definition of 'mandate'."
+      },
+      {
+        "id": "s4",
+        "before": "While a flawless transport system is ",
+        "options": [
+          "ideal",
+          "viable"
+        ],
+        "correct": "ideal",
+        "after": " in theory, we must focus on what is practically achievable with our current budget.",
+        "why": "The contrast is between a perfect theoretical scenario (ideal) and practical reality (viable)."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "US",
+        "question": "What does the speaker believe the tax will achieve?",
+        "options": [
+          "Complete removal of pollution",
+          "Reduction of pollution's impact"
+        ],
+        "correct": "Reduction of pollution's impact",
+        "transcript": [
+          {
+            "text": "It is unlikely to "
+          },
+          {
+            "text": "eliminate",
+            "tone": "b"
+          },
+          {
+            "text": " the issue, but it will certainly "
+          },
+          {
+            "text": "mitigate",
+            "tone": "a"
+          },
+          {
+            "text": " the damage."
+          }
+        ],
+        "why": "The speaker explicitly states that the tax will mitigate (reduce) rather than eliminate (completely remove) the issue."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What is the speaker's view on mandating solar adoption?",
+        "options": [
+          "It might cause public resistance",
+          "It is the most popular option"
+        ],
+        "correct": "It might cause public resistance",
+        "transcript": [
+          {
+            "text": "If we "
+          },
+          {
+            "text": "incentivise",
+            "tone": "a"
+          },
+          {
+            "text": " solar adoption, people will choose it willingly, whereas if we "
+          },
+          {
+            "text": "mandate",
+            "tone": "b"
+          },
+          {
+            "text": " it, we might face a backlash."
+          }
+        ],
+        "why": "The speaker warns that mandating solar adoption could lead to a public backlash."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "I agree ",
+      "options": [
+        "to some extent",
+        "entirely"
+      ],
+      "correct": "to some extent",
+      "promptAfter": " with the proposal, though I have serious reservations about its funding.",
+      "contrastNote": "Use 'to some extent' to qualify your agreement when you have reservations, whereas 'entirely' leaves no room for doubt."
+    }
+  },
+  "recap": [
+    {
+      "lead": "to some extent vs entirely",
+      "summary": "Use 'to some extent' to qualify your position and keep your thesis defensible, avoiding absolute claims."
+    },
+    {
+      "lead": "mitigate vs eliminate",
+      "summary": "Propose policies that mitigate (reduce) harm rather than claiming they will eliminate (completely remove) complex issues."
+    },
+    {
+      "lead": "exacerbate vs alleviate",
+      "summary": "Evaluate whether an intervention will exacerbate (worsen) a situation or alleviate (ease) the pressure."
+    },
+    {
+      "lead": "incentivise vs mandate",
+      "summary": "Distinguish between encouraging voluntary action (incentivise) and making compliance compulsory by law (mandate)."
+    },
+    {
+      "lead": "viable vs ideal",
+      "summary": "Contrast perfect but unrealistic goals (ideal) with practical, workable solutions (viable)."
+    }
+  ]
+}

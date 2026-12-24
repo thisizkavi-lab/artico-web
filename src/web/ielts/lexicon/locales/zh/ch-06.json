@@ -1,0 +1,331 @@
+{
+  "cards": [
+    {
+      "id": "suggest-vs-establish",
+      "patternTag": "Evidence strength",
+      "question": "哪个动词最能反映早期试点数据的初步性质？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "suggests",
+          "feedback": "Suggests 表示初步的线索，不代表绝对的证明。"
+        },
+        {
+          "id": "opt-b",
+          "label": "establishes",
+          "feedback": "Establishes 对于早期、未经证实的试点数据来说语气过强。"
+        }
+      ],
+      "explain": "To suggest 是指在没有最终证据的情况下指向某种可能性，而 to establish 则是极其清晰地证明一个事实，使其被广泛接受。",
+      "heroGlosses": [
+        "初步调查表明消费习惯发生了轻微转变。",
+        "长期研究证实了饮食与健康之间存在明确联系。"
+      ],
+      "heroArrows": [
+        [
+          "初步表明"
+        ],
+        [
+          "确凿证实"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 初步线索",
+            "sub": "表明存在联系"
+          },
+          {
+            "label": "2. 严格试验",
+            "sub": "收集数据"
+          },
+          {
+            "label": "3. 同行共识",
+            "sub": "确立事实"
+          }
+        ]
+      },
+      "note": "在雅思阅读中，寻找 suggest 来识别初步的假设，寻找 establish 来识别已验证的科学共识。",
+      "dialogueGlosses": [
+        "初步调查结果表明，人们对在线学习有轻微的偏好。",
+        "是的，但我们必须进行对照试验来确立明确的因果关系。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "assumption-vs-finding",
+      "patternTag": "Research roles",
+      "question": "哪个词指的是未经测试的初始信念？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "assumption",
+          "feedback": "An assumption 是在研究开始时被接受的、未经测试的前提。"
+        },
+        {
+          "id": "opt-b",
+          "label": "finding",
+          "feedback": "A finding 是试验中实际观察到的结果。"
+        }
+      ],
+      "explain": "An assumption 是在研究开始时被视作理所当然、未经测试的信念，而 a finding 是在研究过程中观察到的实证结果。",
+      "heroGlosses": [
+        "他们的模型依赖于资源无限这一假设。",
+        "该研究的核心发现是能源消耗下降了10%。"
+      ],
+      "heroArrows": [
+        [
+          "未经测试的前提"
+        ],
+        [
+          "观察到的结果"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "研究阶段对比",
+        "headers": [
+          "阶段",
+          "Assumption (前提)",
+          "Finding (结果)"
+        ],
+        "rows": [
+          {
+            "senseA": "未经证实的初始信念",
+            "senseB": "尚未得出"
+          },
+          {
+            "senseA": "被验证或被推翻",
+            "senseB": "收集到确凿数据"
+          }
+        ]
+      },
+      "note": "在雅思听力中要小心：一个 assumption 往往会被随后的 finding 所挑战。",
+      "dialogueGlosses": [],
+      "noticeGloss": "关于土壤稳定性的初步假设与我们最新发现的高水分含量相矛盾。"
+    },
+    {
+      "id": "apparent-vs-verified",
+      "patternTag": "Surface vs proven",
+      "question": "哪个词描述了一个看似真实但实际上是错误的改变？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "apparent",
+          "feedback": "Apparent 意味着表面上看起来是真的，但未必如此。"
+        },
+        {
+          "id": "opt-b",
+          "label": "verified",
+          "feedback": "Verified 意味着通过严格的检查被证明是真实的。"
+        }
+      ],
+      "explain": "Something apparent 是基于直接、表面的观察而显得真实，而 a verified 事实则是经过系统检查并被证明是正确的。",
+      "heroGlosses": [
+        "表面的复苏是由季节性激增引起的。",
+        "我们只发布来自独立实验室的已证实数据。"
+      ],
+      "heroArrows": [
+        [
+          "看似的、未经证实的"
+        ],
+        [
+          "已证实的、经检查的"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "评估漏水声明",
+        "rows": [
+          {
+            "why": "这是一个表面的状态，而不是已证实的。"
+          },
+          {
+            "why": "完整性已通过测量得到证实。"
+          }
+        ]
+      },
+      "note": "在雅思阅读的判断题 (True/False/Not Given) 中，要区分 apparent 的趋势（可能是错觉）和 verified 的事实。",
+      "dialogueGlosses": [
+        "本学期学生的参与度似乎有所增加。",
+        "我们需要检查日志文件，看看这是否是一个已证实的趋势。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "correlate-vs-trigger",
+      "patternTag": "Link vs cause",
+      "question": "哪个动词描述了两个变量共同变化，但其中一个并不导致另一个的变化？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "correlate",
+          "feedback": "Correlate 意味着它们共享统计学上的联系，但其中一个并不导致另一个。"
+        },
+        {
+          "id": "opt-b",
+          "label": "trigger",
+          "feedback": "Trigger 意味着直接的因果行为，这在当前语境下是不正确的。"
+        }
+      ],
+      "explain": "Two variables correlate 当它们协同变化时，但其中一个并不一定会 trigger (直接导致) 另一个。",
+      "heroGlosses": [
+        "高考试成绩与家庭收入密切相关。",
+        "温度骤降会触发自动加热系统。"
+      ],
+      "heroArrows": [
+        [
+          "统计学相关"
+        ],
+        [
+          "直接导致"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "冰淇淋销量与晒伤",
+        "rows": [
+          {
+            "why": "这两个趋势相关，但没有因果联系。"
+          },
+          {
+            "why": "紫外线直接触发皮肤反应。"
+          }
+        ]
+      },
+      "note": "不要混淆相关性与因果关系。如果两个因素 correlate，不要假设其中一个会 trigger 另一个。",
+      "dialogueGlosses": [],
+      "noticeGloss": "高风速与系统警报相关，但只有直接的物理冲击才会触发紧急停机。"
+    },
+    {
+      "id": "replicate-vs-revise",
+      "patternTag": "Scientific cycle",
+      "question": "哪个动词指的是重复实验以获得相同的结果？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "replicate",
+          "feedback": "Replicate 意味着复制或重复实验以验证其发现。"
+        },
+        {
+          "id": "opt-b",
+          "label": "revise",
+          "feedback": "Revise 意味着修改或纠正理论或文本。"
+        }
+      ],
+      "explain": "Researchers replicate 一项研究是通过对新的参与者重复该研究，以观察结果是否成立，这最终可能会迫使他们 revise 原有的理论。",
+      "heroGlosses": [
+        "其他研究人员未能复制最初的实验室发现。",
+        "在新的试验之后，我们不得不修改我们的假设。"
+      ],
+      "heroArrows": [
+        [
+          "成功重复"
+        ],
+        [
+          "修改并更新"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 构建理论",
+            "sub": "初始模型"
+          },
+          {
+            "label": "2. 复制试验",
+            "sub": "跨样本测试"
+          },
+          {
+            "label": "3. 修正模型",
+            "sub": "基于异常情况进行更新"
+          }
+        ]
+      },
+      "note": "在雅思写作 Task 2 中，你可以讨论在政府修改 (revise) 公共政策之前，复制 (replicate) 社会研究的必要性。",
+      "dialogueGlosses": [
+        "我们必须在完全相同的条件下重复这个化学实验。",
+        "如果结果发生变化，我们将不得不修改我们最初的假设。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "学术文章中",
+    "subject": "城市树木降温试验",
+    "paragraphGlosses": [
+      "测试城市热岛效应的研究人员提出了一个假设：阔叶林冠树木能使地表温度降低3度。他们的初步模型表明，这完全是遮阴的作用。然而，当他们开始观察实际的街道状况时，数据揭示了更复杂的相互作用。",
+      "最终的研究发现与蒸腾作用驱动的降温相一致，而非简单的遮阴。这些结果并没有削弱城市林业的价值，但它们确实要求未来的城市规划采用更健全的框架。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "待测试的拟议解释",
+        "watchFor": "Hypothesis (假设) 不是已证实的结果。"
+      },
+      "e2": {
+        "meaning": "非最终的或不完全确定的",
+        "watchFor": "Tentative (初步的) 结果随后可能会被修改。"
+      },
+      "e3": {
+        "meaning": "注意到或记录某种现象",
+        "watchFor": "仅凭 observation (观察) 可能无法确立变化的原因。"
+      },
+      "e4": {
+        "meaning": "研究或调查的结果",
+        "watchFor": "Findings (研究发现) 与建议不同。"
+      },
+      "e5": {
+        "meaning": "与其他证据或解释相兼容",
+        "watchFor": "其他解释也可能适用；这并不能唯一地证明因果关系。"
+      },
+      "e6": {
+        "meaning": "削弱支持或信心",
+        "watchFor": "削弱一个解释并不总是等于驳倒它。"
+      },
+      "e7": {
+        "meaning": "不易受合理变化或困难影响的",
+        "watchFor": "Robust (健全的) 并不意味着普适或毫无疑问是正确的。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "“毋庸置疑”表示绝对的证明，这与 establish 相匹配，而不是 suggest。",
+      "An assumption 是未经测试的初始信念，而 a finding 是已证实的结果。",
+      "“误导性的成功”表明它只是 apparent (表面的)，而不是 verified (已证实的)。",
+      "Trigger 意味着直接的因果行为，而这会被损坏的恒温器所阻止。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "当研究人员无法复制结果时，他们做了什么？",
+        "options": [
+          "他们还是发表了最初的研究发现。",
+          "他们修改了最初的理论。"
+        ],
+        "transcriptGloss": "我们尝试复制了三次实验，但结果各不相同。因此，我们不得不修改我们最初的理论。",
+        "why": "说话者指出，由于无法复制结果，他们不得不修改他们的理论。"
+      },
+      {
+        "id": "l2",
+        "question": "说话者如何描述数据的当前状态？",
+        "options": [
+          "数据很健全，可以发表。",
+          "数据是初步的，需要更多工作。"
+        ],
+        "transcriptGloss": "在目前阶段，我们的结论纯粹是初步的。在发表之前，我们需要一个更健全的数据集。",
+        "why": "说话者明确将当前的结论描述为 tentative (初步的)，并指出需要一个 robust (健全的) 数据集。"
+      }
+    ],
+    "confusableNote": "Suggest 意味着指向某种可能性，而 establish 意味着确凿地证明它。"
+  },
+  "recap": [
+    "Suggest 表示初步的可能性，而 establish 则确凿地证明一个事实。",
+    "An assumption 是未经测试的初始前提，而 a finding 是实证结果。",
+    "Apparent 描述表面上看起来真实的事物，而 verified 描述被证实的事物。",
+    "Correlate 意味着在统计学上共同变化，而 trigger 意味着直接引发事件。",
+    "Replicate 意味着重复研究以验证结果，而 revise 意味着更新模型。"
+  ]
+}

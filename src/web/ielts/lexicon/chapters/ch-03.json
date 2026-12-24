@@ -1,0 +1,1062 @@
+{
+  "id": "03",
+  "domainId": "01",
+  "track": "shared",
+  "title": "Corrections, Switches & Everyday Forms",
+  "subtitle": "Self-correction cues, outdated details, included vs extra fees, and substitution markers.",
+  "cards": [
+    {
+      "id": "actually-originally",
+      "number": 1,
+      "patternTag": "Answer switch",
+      "termA": {
+        "text": "actually",
+        "pos": "adv",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "originally",
+        "pos": "adv",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "We originally planned to depart on Tuesday, but actually, the ferry leaves on Thursday.",
+        "question": "When does the ferry depart?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Thursday",
+            "isCorrect": true,
+            "feedback": "Actually introduces the corrected, final departure day."
+          },
+          {
+            "id": "opt-b",
+            "label": "Tuesday",
+            "isCorrect": false,
+            "feedback": "Tuesday was the original plan, which was subsequently changed."
+          }
+        ]
+      },
+      "explain": "Speakers often state an initial plan using 'originally' before correcting themselves with 'actually' or 'sorry, I meant' to deliver the final, correct detail.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The booking was "
+            },
+            {
+              "text": "originally",
+              "tone": "b",
+              "arrow": "first planned",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " set for May."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We are "
+            },
+            {
+              "text": "actually",
+              "tone": "a",
+              "arrow": "real/final detail",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " arriving in June."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating Departure Details",
+        "rows": [
+          {
+            "source": "We originally set off on Tuesday, but actually, it was Thursday.",
+            "claim": "Departure day is Tuesday",
+            "verdict": "TRAP",
+            "tone": "b",
+            "why": "Tuesday was the initial plan, which was corrected."
+          },
+          {
+            "source": "We originally set off on Tuesday, but actually, it was Thursday.",
+            "claim": "Departure day is Thursday",
+            "verdict": "FINAL",
+            "tone": "a",
+            "why": "Actually introduces the corrected, true departure day."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always listen past the first date mentioned: "
+          },
+          {
+            "text": "originally",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " marks the discarded plan, while "
+          },
+          {
+            "text": "actually",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " confirms the correct answer."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I have your arrival down as the 12th of October, is that right?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We "
+            },
+            {
+              "text": "originally",
+              "tone": "b"
+            },
+            {
+              "text": " booked for then, but "
+            },
+            {
+              "text": "actually",
+              "tone": "a"
+            },
+            {
+              "text": ", we had to push it to the 14th."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-longer-still",
+      "number": 2,
+      "patternTag": "Status change",
+      "termA": {
+        "text": "no longer",
+        "pos": "adv phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "still",
+        "pos": "adv",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The shuttle used to be complimentary, but it is no longer free; however, the guided tour is still included.",
+        "question": "Which service remains free of charge?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "The guided tour",
+            "isCorrect": true,
+            "feedback": "Still indicates that the guided tour remains free."
+          },
+          {
+            "id": "opt-b",
+            "label": "The shuttle",
+            "isCorrect": false,
+            "feedback": "No longer indicates that the free shuttle service has ended."
+          }
+        ]
+      },
+      "explain": "'No longer' indicates a past policy or perk that has ended, whereas 'still' confirms that a condition remains active and unchanged.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The museum is "
+            },
+            {
+              "text": "no longer",
+              "tone": "b",
+              "arrow": "stopped doing this",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " open on Mondays."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "But you can "
+            },
+            {
+              "text": "still",
+              "tone": "a",
+              "arrow": "continues to be",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " visit on weekends."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Past State",
+            "sub": "Free shuttle service offered",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Policy Shift",
+            "sub": "No longer free (now paid)",
+            "tone": "b"
+          },
+          {
+            "label": "3. Current State",
+            "sub": "Guided tour still complimentary",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Identify status changes: "
+          },
+          {
+            "text": "no longer",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " signals an ended perk, whereas "
+          },
+          {
+            "text": "still",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " confirms an active one."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "Is the pool still open to non-members?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, we "
+            },
+            {
+              "text": "no longer",
+              "tone": "b"
+            },
+            {
+              "text": " allow public access, though members "
+            },
+            {
+              "text": "still",
+              "tone": "a"
+            },
+            {
+              "text": " get free entry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "included-extra",
+      "number": 3,
+      "patternTag": "Fee traps",
+      "termA": {
+        "text": "included",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "extra",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Your room rate has breakfast included, but access to the spa is extra.",
+        "question": "What must the guest pay an additional fee for?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Spa access",
+            "isCorrect": true,
+            "feedback": "Extra indicates that spa access requires an additional charge."
+          },
+          {
+            "id": "opt-b",
+            "label": "Breakfast",
+            "isCorrect": false,
+            "feedback": "Included means breakfast is covered by the base room rate."
+          }
+        ]
+      },
+      "explain": "'Included' means covered by the base price, while 'extra' or 'surcharge' indicates an additional cost.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The linen is "
+            },
+            {
+              "text": "included",
+              "tone": "a",
+              "arrow": "no extra cost",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in your booking."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "But towels will cost "
+            },
+            {
+              "text": "extra",
+              "tone": "b",
+              "arrow": "additional charge",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " if you need them."
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "from": "Hostel Booking Confirmation",
+        "subject": "Inclusions and Surcharges",
+        "parts": [
+          {
+            "text": "Wi-Fi is "
+          },
+          {
+            "text": "included",
+            "tone": "a",
+            "arrow": "complimentary",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " in the room rate, but laundry services require an "
+          },
+          {
+            "text": "extra",
+            "tone": "b",
+            "arrow": "surcharge applies",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " fee."
+          }
+        ]
+      },
+      "visual": {
+        "kind": "table",
+        "caption": "Accommodation Fee Breakdown",
+        "headers": [
+          "Service",
+          "Status",
+          "Financial Impact"
+        ],
+        "rows": [
+          {
+            "word": "Wi-Fi & Linens",
+            "senseA": "Included in base rate",
+            "senseB": "No additional payment required"
+          },
+          {
+            "word": "Laundry & Spa",
+            "senseA": "Charged as extra",
+            "senseB": "Surcharge added to final bill"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Distinguish between "
+          },
+          {
+            "text": "included",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " items and those requiring an "
+          },
+          {
+            "text": "extra",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " fee to avoid incorrect cost calculations."
+          }
+        ]
+      }
+    },
+    {
+      "id": "booked-out-available",
+      "number": 4,
+      "patternTag": "Booking status",
+      "termA": {
+        "text": "booked out",
+        "pos": "adj phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "available",
+        "pos": "adj",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "The double rooms are booked out, but we have single rooms available.",
+        "question": "Which room type can the customer book right now?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Single rooms",
+            "isCorrect": true,
+            "feedback": "Available means open for immediate booking."
+          },
+          {
+            "id": "opt-b",
+            "label": "Double rooms",
+            "isCorrect": false,
+            "feedback": "Booked out means there are no vacancies left."
+          }
+        ]
+      },
+      "explain": "'Booked out' means no vacancies remain for that option. 'Available' means open for immediate reservation.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The morning tour is "
+            },
+            {
+              "text": "booked out",
+              "tone": "b",
+              "arrow": "fully reserved",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " today."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "However, the afternoon slot is "
+            },
+            {
+              "text": "available",
+              "tone": "a",
+              "arrow": "open for booking",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Available",
+            "sub": "Vacancies open to all",
+            "tone": "a"
+          },
+          {
+            "label": "2. Limited",
+            "sub": "Only a few spots left",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Booked Out",
+            "sub": "No spots left; waitlist only",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When a preferred option is "
+          },
+          {
+            "text": "booked out",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", listen closely for the alternative that is "
+          },
+          {
+            "text": "available",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Can I get two tickets for the 7 PM ferry?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "I'm afraid that sailing is "
+            },
+            {
+              "text": "booked out",
+              "tone": "b"
+            },
+            {
+              "text": ", but the 9 PM is still "
+            },
+            {
+              "text": "available",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rather-than-as-well-as",
+      "number": 5,
+      "patternTag": "Replace vs add",
+      "termA": {
+        "text": "rather than",
+        "pos": "conj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "as well as",
+        "pos": "prep phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "IE",
+        "line": "I would like to focus on marketing rather than product design, as well as updating the website.",
+        "question": "Which area is rejected by the speaker?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Product design",
+            "isCorrect": true,
+            "feedback": "Rather than rejects product design in favor of marketing."
+          },
+          {
+            "id": "opt-b",
+            "label": "Updating the website",
+            "isCorrect": false,
+            "feedback": "As well as adds updating the website as an additional task."
+          }
+        ]
+      },
+      "explain": "'Rather than' introduces a rejected alternative, whereas 'as well as' introduces an additional item that is also selected.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We will hire a bus "
+            },
+            {
+              "text": "rather than",
+              "tone": "b",
+              "arrow": "instead of / rejected",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " taking the train."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We need a driver "
+            },
+            {
+              "text": "as well as",
+              "tone": "a",
+              "arrow": "in addition to / kept",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a tour guide."
+            }
+          ]
+        }
+      ],
+      "notice": {
+        "from": "Project Planning Memo",
+        "subject": "Resource Allocation",
+        "parts": [
+          {
+            "text": "We will focus on digital outreach "
+          },
+          {
+            "text": "rather than",
+            "tone": "b",
+            "arrow": "replaces print",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " print media, and we will hire a designer "
+          },
+          {
+            "text": "as well as",
+            "tone": "a",
+            "arrow": "adds to team",
+            "align": "right",
+            "pos": "bottom"
+          },
+          {
+            "text": " a copywriter."
+          }
+        ]
+      },
+      "visual": {
+        "kind": "evidence",
+        "caption": "Analyzing Speaker Preferences",
+        "rows": [
+          {
+            "source": "I prefer tea rather than coffee, as well as a slice of cake.",
+            "claim": "The speaker wants coffee",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "Rather than rejects coffee in favor of tea."
+          },
+          {
+            "source": "I prefer tea rather than coffee, as well as a slice of cake.",
+            "claim": "The speaker wants tea and cake",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "Tea is selected, and as well as adds cake to the order."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "rather than",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to identify eliminated options, and "
+          },
+          {
+            "text": "as well as",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to identify items that must be included together."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a listening transcript",
+    "from": "IELTS Part 1 · Dental Clinic & Hostel Booking Change",
+    "date": "Part 1 · 1.5 min",
+    "subject": "Booking Modifications and Fee Inquiries",
+    "paragraphs": [
+      [
+        {
+          "text": "At the dental clinic, the receptionist noted that the patient had "
+        },
+        {
+          "text": "originally",
+          "entryId": "originally"
+        },
+        {
+          "text": " booked for Tuesday at 10 AM. However, the patient called to say, '"
+        },
+        {
+          "text": "actually",
+          "entryId": "actually"
+        },
+        {
+          "text": ", I need to reschedule for Thursday afternoon.' The receptionist updated the booking and asked for an "
+        },
+        {
+          "text": "emergency contact",
+          "entryId": "emergency_contact"
+        },
+        {
+          "text": " number, reminding them that the clinic's direct "
+        },
+        {
+          "text": "extension",
+          "entryId": "extension"
+        },
+        {
+          "text": " is 402 if they need to call back."
+        }
+      ],
+      [
+        {
+          "text": "Later, when booking the hostel, the guest inquired about the "
+        },
+        {
+          "text": "self-catering",
+          "entryId": "self_catering"
+        },
+        {
+          "text": " kitchen facilities. The agent confirmed these are available, but noted that parking is "
+        },
+        {
+          "text": "no longer",
+          "entryId": "no_longer"
+        },
+        {
+          "text": " free of charge. 'We used to offer complimentary parking, but now there is a small daily fee,' she explained."
+        }
+      ],
+      [
+        {
+          "text": "Finally, regarding the local museum tour, the agent mentioned that the standard "
+        },
+        {
+          "text": "admission fee",
+          "entryId": "admission_fee"
+        },
+        {
+          "text": " is fifteen pounds. However, students and seniors can ask for a "
+        },
+        {
+          "text": "concession",
+          "entryId": "concession"
+        },
+        {
+          "text": " rate of ten pounds, provided they show a valid ID upon arrival."
+        }
+      ]
+    ],
+    "entries": {
+      "originally": {
+        "id": "originally",
+        "term": "originally",
+        "pos": "adv",
+        "meaning": "at an earlier starting state",
+        "commonUse": "Used to describe initial plans that changed.",
+        "watchFor": "The original detail is almost always a distractor.",
+        "spokenText": "We originally planned to stay for three nights, but we cut it short."
+      },
+      "actually": {
+        "id": "actually",
+        "term": "actually",
+        "pos": "adv",
+        "meaning": "introduces real situation, clarification, or correction",
+        "commonUse": "Used to correct a previous statement or expectation.",
+        "watchFor": "Listen for the correction immediately following this word.",
+        "spokenText": "I thought the class was at noon, but actually it starts at one."
+      },
+      "emergency_contact": {
+        "id": "emergency_contact",
+        "term": "emergency contact",
+        "pos": "n phrase",
+        "meaning": "person to notify if assistance needed",
+        "commonUse": "Commonly requested on registration forms in Part 1.",
+        "watchFor": "Write down the name or phone number of the contact, not the applicant.",
+        "spokenText": "Please write down your emergency contact's name and mobile number."
+      },
+      "extension": {
+        "id": "extension",
+        "term": "extension",
+        "pos": "n",
+        "meaning": "additional digits to reach internal telephone line",
+        "commonUse": "Used when giving phone numbers in administrative contexts.",
+        "watchFor": "Do not confuse with a deadline extension or a building addition.",
+        "spokenText": "You can reach my desk directly on extension 405."
+      },
+      "self_catering": {
+        "id": "self_catering",
+        "term": "self-catering",
+        "pos": "adj",
+        "meaning": "guests prepare own meals",
+        "commonUse": "Describing holiday apartments or hostel facilities.",
+        "watchFor": "This means food is not provided in the rental price.",
+        "spokenText": "We booked a self-catering apartment to save money on dining out."
+      },
+      "no_longer": {
+        "id": "no_longer",
+        "term": "no longer",
+        "pos": "adv phrase",
+        "meaning": "previously true, not true now",
+        "commonUse": "Signals a change in policy or availability.",
+        "watchFor": "Do not select this option if the question asks for current services.",
+        "spokenText": "The shuttle is no longer operating on Sundays."
+      },
+      "admission_fee": {
+        "id": "admission_fee",
+        "term": "admission fee",
+        "pos": "n phrase",
+        "meaning": "charge to enter a venue",
+        "commonUse": "Discussing museum, gallery, or park entry costs.",
+        "watchFor": "Check if this fee is included in the tour price or charged separately.",
+        "spokenText": "The basic admission fee is ten dollars, but the special exhibit costs extra."
+      },
+      "concession": {
+        "id": "concession",
+        "term": "concession",
+        "pos": "n",
+        "meaning": "reduced price for eligible person",
+        "commonUse": "Offered to students, seniors, or children.",
+        "watchFor": "Listen for eligibility requirements like student cards.",
+        "spokenText": "Is there a concession rate for university students?"
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The seminar was ",
+        "options": [
+          "originally",
+          "actually"
+        ],
+        "correct": "originally",
+        "after": " scheduled for Monday, but due to a scheduling clash, it was moved to Wednesday.",
+        "why": "Originally indicates the initial plan before the change."
+      },
+      {
+        "id": "s2",
+        "before": "The gym is ",
+        "options": [
+          "no longer",
+          "still"
+        ],
+        "correct": "no longer",
+        "after": " free for hotel guests; they now charge a five-pound fee per session.",
+        "why": "No longer indicates that the free service has ended and is now paid."
+      },
+      {
+        "id": "s3",
+        "before": "The price of the tour has lunch ",
+        "options": [
+          "included",
+          "extra"
+        ],
+        "correct": "included",
+        "after": " so you do not need to bring any money for food.",
+        "why": "Included means the cost of lunch is covered in the tour price."
+      },
+      {
+        "id": "s4",
+        "before": "I would prefer to study online ",
+        "options": [
+          "rather than",
+          "as well as"
+        ],
+        "correct": "rather than",
+        "after": " in a classroom, because I need a flexible schedule.",
+        "why": "Rather than rejects the classroom option in favor of online study."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the status of the Friday morning workshop?",
+        "options": [
+          "It is fully booked out",
+          "It is still available"
+        ],
+        "correct": "It is fully booked out",
+        "transcript": [
+          {
+            "text": "We had some spots left yesterday, but the Friday morning session is now completely "
+          },
+          {
+            "text": "booked out",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The speaker confirms that no spots remain for the Friday session."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What does the student need to pay for?",
+        "options": [
+          "The course textbook",
+          "The lab equipment fee"
+        ],
+        "correct": "The course textbook",
+        "transcript": [
+          {
+            "text": "Your lab equipment fee is actually "
+          },
+          {
+            "text": "included",
+            "tone": "b"
+          },
+          {
+            "text": " in the tuition, but you will need to pay "
+          },
+          {
+            "text": "extra",
+            "tone": "a"
+          },
+          {
+            "text": " for the course textbook."
+          }
+        ],
+        "why": "The textbook requires an extra payment, while the lab fee is included."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "We decided to book the ",
+      "options": [
+        "self-catering",
+        "admission fee"
+      ],
+      "correct": "self-catering",
+      "promptAfter": " apartment so we could cook our own meals.",
+      "contrastNote": "Self-catering describes accommodation where you cook for yourself, whereas admission fee is the cost of entry."
+    }
+  },
+  "recap": [
+    {
+      "lead": "actually vs originally",
+      "summary": "Use originally for the initial plan and actually to identify the final corrected detail."
+    },
+    {
+      "lead": "no longer vs still",
+      "summary": "No longer indicates a past policy that has ended, while still confirms an ongoing condition."
+    },
+    {
+      "lead": "included vs extra",
+      "summary": "Included items are covered by the base price, whereas extra items require a surcharge."
+    },
+    {
+      "lead": "booked out vs available",
+      "summary": "Booked out means fully reserved, while available means open for immediate booking."
+    },
+    {
+      "lead": "rather than vs as well as",
+      "summary": "Rather than rejects the second option, while as well as includes both options."
+    }
+  ]
+}

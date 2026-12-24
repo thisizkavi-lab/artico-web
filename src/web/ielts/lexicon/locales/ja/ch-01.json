@@ -1,0 +1,360 @@
+{
+  "cards": [
+    {
+      "id": "oh-zero-vs-double-triple",
+      "patternTag": "Code dictation",
+      "question": "正しい照会番号はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "7704",
+          "feedback": "「Double seven」は77を意味し、「oh」は0を意味するため、7704になります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "2704",
+          "feedback": "「Double」は数字が繰り返されることを意味し、掛け算や2に置き換えることではありません。"
+        }
+      ],
+      "explain": "口頭でコードを伝える際、電話番号、郵便番号、IDなどでは、数字の0に「oh」を使い、繰り返される数字を示すために「double」や「triple」を使用します。",
+      "heroGlosses": [
+        "コードは double five oh eight (5508) です。",
+        "私の照会番号は triple zero nine (0009) です。"
+      ],
+      "heroArrows": [
+        [
+          "550"
+        ],
+        [
+          "000"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "口頭での数字の表現規則",
+        "headers": [
+          "口頭での表現",
+          "意味",
+          "コードの例"
+        ],
+        "rows": [
+          {
+            "senseA": "電話番号、郵便番号、IDにおける数字の0",
+            "senseB": "07704は0-7-7-0-4になります"
+          },
+          {
+            "senseA": "繰り返される文字または数字",
+            "senseB": "double sevenは7-7になります"
+          }
+        ]
+      },
+      "note": "「oh」がゼロを表し、「double」が繰り返される数字を表すことに注意して聞き取ってください。",
+      "dialogueGlosses": [
+        "郵便番号を確認させていただけますか？",
+        "double B nine, oh eight Z (BB9 08Z) です。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "live-vs-leave",
+      "patternTag": "Vowel contrast",
+      "question": "文中で発音されている単語はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "live",
+          "feedback": "短い母音の /ɪ/ は動詞の「live」を示しています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "leave",
+          "feedback": "「leave」は長い母音の /iː/ が特徴ですが、ここでは聞こえません。"
+        }
+      ],
+      "explain": "短い母音の /ɪ/ と長い母音の /iː/ の違いは、live/leave、ship/sheep、sheet/seatのようなペアを混同すると、空欄補充問題でのスペルミスにつながる可能性があります。",
+      "heroGlosses": [
+        "多くの学生は1年目の間、キャンパス内で生活します (live)。",
+        "鍵は受付に置いていってください (leave)。"
+      ],
+      "heroArrows": [
+        [
+          "そこに住む"
+        ],
+        [
+          "出発する、置いていく"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "短母音と長母音のペア",
+        "headers": [
+          "短母音 /ɪ/",
+          "長母音 /iː/",
+          "IELTSでの文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "live /lɪv/ (住む)",
+            "senseB": "leave /liːv/ (出発する)"
+          },
+          {
+            "senseA": "ship /ʃɪp/ (船)",
+            "senseB": "sheep /ʃiːp/ (動物)"
+          },
+          {
+            "senseA": "sheet /ʃɪt/ (紙/シーツ)",
+            "senseB": "seat /siːt/ (座席)"
+          }
+        ]
+      },
+      "note": "スペルミスを防ぐために、「live」のような短母音と「leave」のような長母音を区別しましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "学生は正午までに部屋を退去 (leave) しなければなりません。B棟に居住 (live) している学生は、1日猶予があります。"
+    },
+    {
+      "id": "fare-vs-fair",
+      "patternTag": "Homophone trap",
+      "question": "この文脈で正しいスペルはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "fare",
+          "feedback": "「fare」は公共交通機関の運賃を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "fair",
+          "feedback": "「fair」は展示会、カーニバル、または公平であることを指します。"
+        }
+      ],
+      "explain": "発音が同じ単語は、バスの運賃 (bus fare) と就職説明会 (careers fair) のように、文法的な機能や文脈によって区別する必要があります。",
+      "heroGlosses": [
+        "バスの運賃 (fare) は3ポンドに値上がりしました。",
+        "私たちは来月、就職説明会 (fair) を開催します。"
+      ],
+      "heroArrows": [
+        [
+          "乗車券の価格"
+        ],
+        [
+          "展示会"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "よくある同音異義語",
+        "headers": [
+          "発音",
+          "スペルA",
+          "スペルB"
+        ],
+        "rows": [
+          {
+            "senseA": "fare (旅行・移動の費用)",
+            "senseB": "fair (公平な / 展示会)"
+          },
+          {
+            "senseA": "allowed (許可された)",
+            "senseB": "aloud (声に出して)"
+          },
+          {
+            "senseA": "stationary (動かない)",
+            "senseB": "stationery (文房具)"
+          }
+        ]
+      },
+      "note": "移動費用には「fare」を、イベントには「fair」を書くべきか、文脈から判断します。",
+      "dialogueGlosses": [
+        "地元のクラフトフェアへの入場は無料ですか？",
+        "はい、ですがそこへ行くための電車の運賃 (fare) はかなり高いです。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "principal-vs-principle",
+      "patternTag": "Academic homophone",
+      "question": "この文脈で正しいスペルはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "principal",
+          "feedback": "形容詞としての「principal」は、主な、または主要なという意味です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "principle",
+          "feedback": "「principle」は、根本的な規則や法則を意味する名詞です。"
+        }
+      ],
+      "explain": "学術的な文脈では、「principal」(主な、または校長) と「principle」(根本的な規則や法則) がよく登場します。",
+      "heroGlosses": [
+        "その研究の主な (principal) 理由は、理論を検証することでした。",
+        "その実験はエネルギー保存の法則 (principle) に基づいて行われます。"
+      ],
+      "heroArrows": [
+        [
+          "主な理由"
+        ],
+        [
+          "根本的な法則"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "学術的な同音異義語",
+        "headers": [
+          "発音",
+          "スペルA (具体的/主要な)",
+          "スペルB (抽象的な規則)"
+        ],
+        "rows": [
+          {
+            "senseA": "principal (主要な / 校長)",
+            "senseB": "principle (核心となる規則 / 信念)"
+          },
+          {
+            "senseA": "site (場所) / sight (視覚)",
+            "senseB": "cite (情報源を引用する)"
+          },
+          {
+            "senseA": "course (学習課程)",
+            "senseB": "coarse (粗い質感)"
+          }
+        ]
+      },
+      "note": "主要な物や人には「principal」を、根本的な規則には「principle」を使用します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "主任 (principal) 研究員は、全員が研究室の安全に関する基本原則 (principles) を理解することを強く求めています。"
+    },
+    {
+      "id": "can-vs-cant",
+      "patternTag": "Polarity & stress",
+      "question": "身分証明書なしでの登録は許可されていますか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "いいえ、許可されていません。",
+          "feedback": "話し手は強調された「can't」を使用しており、否定的な制限を示しています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "はい、許可されています。",
+          "feedback": "話し手は弱く発音される「can」ではなく、「can't」と言っています。"
+        }
+      ],
+      "explain": "ネイティブの速い話し言葉では、「can」はしばしば強調されず (/kən/)、一方で「can't」は強調され、最後の /t/ が脱落することがあるため、意味が逆転します。",
+      "heroGlosses": [
+        "オンラインでフォームを提出できます (can)。",
+        "申し訳ありませんが、身分証明書なしでは登録できません (can't)。"
+      ],
+      "heroArrows": [
+        [
+          "強調されない /kən/"
+        ],
+        [
+          "強調される /kɑːnt/"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "リスニングスクリプトの証拠",
+        "rows": [
+          {
+            "why": "弱く発音される「can」は、手数料を支払えば許可されることを示しています。"
+          },
+          {
+            "why": "強調される「can't」は、電卓の使用を明示的に禁止しています。"
+          }
+        ]
+      },
+      "note": "速い話し言葉では、強調される「can't」と強調されない「can」は非常に似て聞こえることがあります。",
+      "dialogueGlosses": [
+        "午後8時以降も図書館のコンピュータを使用できますか？",
+        "いいえ、メインデスクが閉まった後はアクセスできません (can't)。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "リスニングのスクリプトにて",
+    "subject": "コミュニティコースの登録",
+    "paragraphGlosses": [
+      "受付係: コミュニティセンターへようこそ。陶芸クラスの登録のため、詳細をお伺いします。名字を教えていただけますか？\n電話の相手: ヴァンス (Vance) です。名前はサラ (Sarah) で、ミドルネームのイニシャルはJです。",
+      "受付係: ありがとうございます。郵便番号はいかがですか？\n電話の相手: CB2 double 4 DH (CB2 44DH) です。",
+      "受付係: 承知いたしました。メールアドレスもお願いいたします。\n電話の相手: sarah.vance at netlink dot com (sarah.vance@netlink.com) です。",
+      "受付係: バッチリです。それでは、クラスではデザインをスケッチするための文房具 (stationery) と、作業スペースを覆うためのプラスチックシート (sheet) をご持参いただく必要があります。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "苗字",
+        "watchFor": "苗字 (surname) と名前 (given name) の入力欄を入れ替えないように注意してください。"
+      },
+      "e2": {
+        "meaning": "個人に割り当てられた名前",
+        "watchFor": "入力欄の順序は、人物が最初に名前を言った順序と一致するとは限りません。"
+      },
+      "e3": {
+        "meaning": "名前の最初の文字",
+        "watchFor": "フルネームではなく、1文字のアルファベットだけが解答として求められる場合があります。"
+      },
+      "e4": {
+        "meaning": "地域または配達用の郵便識別番号",
+        "watchFor": "聞き取った通りの正確な英数字の組み合わせを書き取ってください。"
+      },
+      "e5": {
+        "meaning": "メールアドレスの @",
+        "watchFor": "アドレス内の「at」は、時刻表の「at 5 p.m. (午後5時に)」とは異なります。"
+      },
+      "e6": {
+        "meaning": "メールやウェブアドレスの中で発音されるピリオド",
+        "watchFor": "口頭で「dot」と言われた場合は、dotという単語ではなく、記号のピリオド (.) になります。"
+      },
+      "e7": {
+        "meaning": "動かない状態 vs 筆記用具",
+        "watchFor": "どちらも同じように発音されます。文脈からスペルを判断してください。"
+      },
+      "e8": {
+        "meaning": "紙・シーツ vs 椅子",
+        "watchFor": "/ʃ/ と /s/ の違いで対象を区別します。母音だけに頼りすぎないようにしてください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Fareは移動の費用を指し、fairは展示会やカーニバルを指します。",
+      "Sheetは1枚の紙を指し、seatは椅子を指します。",
+      "Principalは校長や主要な人物を指し、principleは規則を指します。",
+      "eの入ったstationeryは筆記用具を指し、aの入ったstationaryは動かない状態を意味します。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話し手の郵便番号は何ですか？",
+        "options": [
+          "M60 2AA",
+          "M60 2A"
+        ],
+        "transcriptGloss": "郵便番号は M sixty, double A (M60 2AA) です。",
+        "why": "話し手は「double A」と言っており、これはAが2文字であることを意味します。"
+      },
+      {
+        "id": "l2",
+        "question": "学生は週末に研究室を使用できますか？",
+        "options": [
+          "はい、使用できます。",
+          "いいえ、使用できません。"
+        ],
+        "transcriptGloss": "あいにく、土曜日は研究室を使用できません (can't)。",
+        "why": "強調された「can't」は、否定的な制限を示しています。"
+      }
+    ],
+    "confusableNote": "「principle」は根本的な規則や法則であり、「principal」は校長や主要な点を指します。"
+  },
+  "recap": [
+    "口頭でのコードでは、0に「oh」を使い、繰り返される文字には「double」や「triple」を使用します。",
+    "短い母音 /ɪ/ と長い母音 /iː/ は、空欄補充問題において「live」や「leave」のような動詞を区別します。",
+    "「fare」と「fair」のような同音異義語は、音は同じですが、スペルと文脈が異なります。",
+    "「principal」は主要な項目や校長を指し、「principle」は核心となる規則を指します。",
+    "弱く強調されない「can」と、強く強調される「can't」は、リスニングの解答の肯定・否定を逆転させます。"
+  ]
+}

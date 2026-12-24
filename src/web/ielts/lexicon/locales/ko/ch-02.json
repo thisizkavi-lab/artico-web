@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "teen-vs-ty",
+      "patternTag": "-teen vs -ty",
+      "question": "등록비의 정확한 금액은 얼마인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "£30",
+          "feedback": "화자는 마지막에 비음이 없고 짧고 강세가 없는 어미인 'thirty'를 사용했습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "£13",
+          "feedback": "Thirteen은 마지막에 뚜렷한 비음 /n/ 소리가 나고 두 번째 음절에 제1강세가 옵니다."
+        }
+      ],
+      "explain": "-teen과 -ty 어미를 구별하는 것은 전형적인 IELTS 리스닝 도전 과제입니다. -teen의 강한 마지막 /n/ 소리와 뒤쪽에 오는 강세를, -ty의 짧고 모음으로 끝나는 강세 없는 음절과 비교하여 잘 들어보세요.",
+      "heroGlosses": [
+        "가격은 30파운드가 아니라 13파운드(thirteen)입니다.",
+        "투어에 정확히 30개(thirty)의 자리가 남아 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "13 (강세가 있는 -teen)"
+        ],
+        [
+          "30 (강세가 없는 -ty)"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "강세 및 어미 대비",
+        "headers": [
+          "숫자 쌍",
+          "Teen 어미 (길고 강세 있음)",
+          "Ty 어미 (짧고 강세 없음)"
+        ],
+        "rows": [
+          {
+            "senseA": "thir-TEEN (강한 /n/ 소리)",
+            "senseB": "THIR-ty (짧은 /i/ 또는 /ee/ 소리)"
+          },
+          {
+            "senseA": "four-TEEN (강한 /n/ 소리)",
+            "senseB": "FOR-ty (짧은 /i/ 또는 /ee/ 소리)"
+          },
+          {
+            "senseA": "fif-TEEN (강한 /n/ 소리)",
+            "senseB": "FIF-ty (짧은 /i/ 또는 /ee/ 소리)"
+          }
+        ]
+      },
+      "note": "teen 숫자를 식별하려면 항상 마지막 비음 /n/ 소리를 귀 기울여 듣고, 일반적인 그룹 규모나 현실적인 가격과 같은 문맥적 단서를 찾아보세요.",
+      "dialogueGlosses": [
+        "그룹 규모가 30명(thirty)인지 확인해 주시겠어요?",
+        "아니요, 13명(thirteen)이라서 소형 미니버스 한 대만 있으면 됩니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "quarter-vs-three-quarters",
+      "patternTag": "Fractions & decimals",
+      "question": "새 도서관을 선호한 주민의 비율은 얼마인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "75%",
+          "feedback": "Three quarters는 0.75 또는 75%에 해당합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "25%",
+          "feedback": "A quarter는 0.25 또는 25%에 해당합니다."
+        }
+      ],
+      "explain": "분수는 IELTS Academic Task 1과 Listening Section 4에서 자주 구두로 언급됩니다. 'a quarter'나 'three quarters'와 같이 말로 표현된 분수를 소수나 백분율 값으로 즉시 매칭할 수 있어야 합니다.",
+      "heroGlosses": [
+        "예산의 4분의 1(a quarter)만 사용되었습니다.",
+        "학급의 거의 4분의 3(three quarters)이 통과했습니다."
+      ],
+      "heroArrows": [
+        [
+          "0.25 또는 25%"
+        ],
+        [
+          "0.75 또는 75%"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "구어체 분수의 소수 변환",
+        "takeaway": "리스닝 차트에서 'quarter'는 0.25로, 'three quarters'는 0.75로 들으세요.",
+        "bars": [
+          {
+            "note": "4분의 1"
+          },
+          {
+            "note": "2분의 1"
+          },
+          {
+            "note": "4분의 3"
+          }
+        ]
+      },
+      "note": "데이터 요약을 작성할 때 분수를 백분율이나 소수로 변환할 준비를 하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "per-person-vs-total-fee",
+      "patternTag": "Unit basis",
+      "question": "4인 가족이 입장할 때, 가장 경제적인 요금은 얼마인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "총 요금 40달러",
+          "feedback": "총 요금 40달러가 4명에 대해 1인당 15달러씩 내는 것(60달러)보다 저렴합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "15달러 요금",
+          "feedback": "1인당 15달러를 내면 총 60달러로 더 비싸집니다."
+        }
+      ],
+      "explain": "IELTS Listening Section 1에서는 단가 요금과 정액 총 요금을 비교하는 문제가 자주 출제됩니다. 개인 요금(per person, per night)과 모든 것이 포함된 세션 총 요금을 구분해야 합니다.",
+      "heroGlosses": [
+        "1인당 10파운드(per person)이며, 총 요금은 40파운드입니다.",
+        "총 요금(total fee)에는 모든 장비 대여료가 포함되어 있습니다."
+      ],
+      "heroArrows": [
+        [
+          "각각"
+        ],
+        [
+          "모든 비용이 포함된 금액"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "개별 요금",
+            "okLabel": "단일",
+            "blockedLabel": "그룹"
+          },
+          {
+            "sub": "모든 비용 포함",
+            "okLabel": "전체",
+            "blockedLabel": "단일"
+          }
+        ]
+      },
+      "note": "each, individual, per head와 같은 단어와 flat rate, total, package 같은 단어를 잘 구분하여 살펴보세요.",
+      "dialogueGlosses": [
+        "입장료가 1인당 15파운드인가요?",
+        "아니요, 그것은 4명으로 구성된 그룹 전체의 총 요금입니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "by-friday-vs-until-friday",
+      "patternTag": "Cutoff vs duration",
+      "question": "피드백 양식을 제출할 수 있는 가장 늦은 기한은 언제인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "목요일 오전",
+          "feedback": "화자는 양식을 반드시 '목요일 오전까지(by Thursday morning)' 제출해야 한다고 명시적으로 언급했습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "금요일",
+          "feedback": "금요일은 전시회가 끝나는 날이며, 양식 제출 마감일이 아닙니다."
+        }
+      ],
+      "explain": "'By'는 마감 기한(특정 시간 또는 그 이전)을 나타내는 반면, 'until'은 그 시점까지 지속되는 기간을 나타냅니다. 이를 혼동하면 예약 양식에 잘못된 날짜를 적게 됩니다.",
+      "heroGlosses": [
+        "금요일까지(by Friday) 제출해 주세요.",
+        "과정은 금요일까지(until Friday) 진행됩니다."
+      ],
+      "heroArrows": [
+        [
+          "최종 마감 기한"
+        ],
+        [
+          "금요일까지 계속"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "최종 마감 기한",
+            "okLabel": "당일 또는 그 이전",
+            "blockedLabel": "기한 초과"
+          },
+          {
+            "sub": "지속 기간",
+            "okLabel": "해당 시점까지 계속",
+            "blockedLabel": "이후 종료"
+          }
+        ]
+      },
+      "note": "기한이 있는 단발성 행동에는 by를 사용하고, 지속되는 상태에는 until을 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "half-past-vs-quarter-to",
+      "patternTag": "Spoken clock times",
+      "question": "강의는 몇 시에 시작하나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "5:45",
+          "feedback": "Quarter to six는 6시 15분 전을 의미하므로 5시 45분입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "6:15",
+          "feedback": "Quarter past six는 6시 15분입니다."
+        }
+      ],
+      "explain": "영국 및 호주 화자들은 전통적인 시간 표현을 자주 사용합니다. 'Half past'는 30분 지난 시간, 'quarter to'는 15분 전, 'quarter past'는 15분 지난 시간을 의미합니다.",
+      "heroGlosses": [
+        "우리는 5시 반(half past five)에 만날 것입니다.",
+        "수업은 5시 15분 전(quarter to five)에 시작합니다."
+      ],
+      "heroArrows": [
+        [
+          "5:30"
+        ],
+        [
+          "4:45"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "quarter past five",
+            "sub": "5:15"
+          },
+          {
+            "label": "half past five",
+            "sub": "5:30"
+          },
+          {
+            "label": "quarter to six",
+            "sub": "5:45"
+          }
+        ]
+      },
+      "note": "잘못된 시간을 적지 않도록 quarter to와 같이 구두로 표현된 시간을 디지털 형식으로 빠르게 변환하세요.",
+      "dialogueGlosses": [
+        "기차가 6시 15분 전(quarter to six)에 출발하나요?",
+        "실제로는 5시 반(half past five)에 출발하므로 일찍 도착해야 합니다."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "리스닝 스크립트에서",
+    "subject": "단체 예약 상세 정보",
+    "paragraphGlosses": [
+      "안녕하세요, 저희 생물학 동아리의 현장 학습을 예약하려고 전화드렸습니다. 다음 달부터 2주일(fortnight) 동안 숙소를 예약해야 합니다. 요금은 하룻밤에 80파운드이며, 모든 식사와 장비 대여가 포함(inclusive)되어 있습니다.",
+      "참석하는 학생은 30명(thirty)이며, 이는 전체 회원의 4분의 3(three quarters)에 해당합니다. 숙소 매니저가 약(approximately) 40명의 게스트를 수용할 수 있다고 언급했으니 공간은 넉넉할 것입니다.",
+      "보증금은 곧 지불해야 합니다. 총(total) 400파운드입니다. 오늘 귀하의 계좌로 직접 송금하겠습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "2주의 기간 (14일)",
+        "watchFor": "'fourteen months(14개월)' 또는 'forty nights(40일 밤)'와 혼동하지 마세요."
+      },
+      "e2": {
+        "meaning": "지정된 각 단위당",
+        "watchFor": "개별 요금과 정액 단체 요금을 구분하세요."
+      },
+      "e3": {
+        "meaning": "범위 제한 또는 언급된 모든 항목을 포함함",
+        "watchFor": "제시된 가격에 최종 기한이나 추가 요금이 포함되어 있는지 확인하세요."
+      },
+      "e4": {
+        "meaning": "숫자 30",
+        "watchFor": "thirteen과 혼동하지 않도록 짧고 강세가 없는 어미를 잘 들으세요."
+      },
+      "e5": {
+        "meaning": "동일한 4개 부분 중 3개 (75% 또는 0.75)",
+        "watchFor": "지시 사항에 단어로 적으라고 명시되어 있다면 'three point four'나 '3/4'로 적지 마세요."
+      },
+      "e6": {
+        "meaning": "가깝지만 완전히 정확하거나 정밀하지는 않음",
+        "watchFor": "대략적인 숫자를 보장된 정확한 수치로 기록해서는 안 됩니다."
+      },
+      "e7": {
+        "meaning": "합산된 금액 또는 전체 금액",
+        "watchFor": "개별 품목 가격이 아닌 최종 합계를 적어야 합니다."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Quarter to eight는 8시 15분 전을 의미하므로 7시 45분입니다.",
+      "By는 마감 기한을 나타내는 반면, until은 지속되는 기간을 나타냅니다.",
+      "Per는 인원수에 곱해지는 개별 요금을 나타냅니다.",
+      "Three quarters는 75%에 해당하며, a quarter는 25%입니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "보증금은 얼마인가요?",
+        "options": [
+          "£80",
+          "£30"
+        ],
+        "transcriptGloss": "총 요금은 80파운드이지만, 보증금은 30파운드에 불과합니다.",
+        "why": "화자는 총 요금인 80파운드와 보증금인 30파운드를 대조하여 말하고 있습니다."
+      },
+      {
+        "id": "l2",
+        "question": "신청서는 언제까지 완료해야 하나요?",
+        "options": [
+          "목요일",
+          "금요일"
+        ],
+        "transcriptGloss": "금요일까지 작업할 수는 있지만, 제출은 목요일까지 해야 합니다.",
+        "why": "포털은 금요일까지 열려 있지만, 마감 기한은 목요일입니다."
+      }
+    ],
+    "confusableNote": "Half past five는 5시 30분을 의미하는 반면, quarter to five는 4시 45분을 의미합니다."
+  },
+  "recap": [
+    "-teen의 강한 마지막 비음 /n/ 소리와 뒤쪽에 오는 강세를 잘 듣고, -ty의 짧고 강세가 없는 어미와 구별하세요.",
+    "말로 표현된 분수를 소수(0.25 대 0.75)나 백분율(25% 대 75%) 값으로 즉시 매칭하세요.",
+    "개별 단가 요금과 정액제로 모든 것이 포함된 단체 가격을 구분하세요.",
+    "특정 마감 기한에는 'by'를 사용하고, 특정 시점까지 지속되는 기간에는 'until'을 사용하세요.",
+    "5:30이나 5:45와 같은 디지털 시간을 정확히 파악할 수 있도록 전통적인 영국식 시간 표현을 마스터하세요."
+  ]
+}

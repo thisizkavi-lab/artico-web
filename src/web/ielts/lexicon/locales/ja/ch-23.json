@@ -1,0 +1,349 @@
+{
+  "cards": [
+    {
+      "id": "urbanisation-vs-sprawl",
+      "patternTag": "City growth",
+      "question": "この低密度で自動車に依存した拡大を最もよく表す用語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Suburban sprawl",
+          "feedback": "Suburban sprawl（郊外のスプロール化）は、特に都市が外側へ低密度に広がっていく現象を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Urbanisation",
+          "feedback": "Urbanisation（都市化）は、人口が農村部から都市部へ移行する一般的なプロセスを指します。"
+        }
+      ],
+      "explain": "Urbanisation（都市化）は人口を密集した都市中心部に集中させるのに対し、suburban sprawl（郊外のスプロール化）は人口を外側の低密度で自動車依存の住宅地域へと分散させます。",
+      "heroGlosses": [
+        "急速な urbanisation（都市化）により、人口の80パーセント以上が主要な大都市圏に集中しています。",
+        "抑制の効かない suburban sprawl（郊外のスプロール化）により、住民は郊外の外縁部から毎日長時間の車通勤を余余儀なくされています。"
+      ],
+      "heroArrows": [
+        [
+          "都市の成長"
+        ],
+        [
+          "自動車依存の拡大"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "都市成長の類型",
+        "headers": [
+          "指標",
+          "Urbanisation（都市化）",
+          "Suburban Sprawl（郊外のスプロール化）"
+        ],
+        "rows": [
+          {
+            "senseA": "高密度、垂直方向の成長",
+            "senseB": "低密度、水平方向の広がり"
+          },
+          {
+            "senseA": "公共交通機関、徒歩",
+            "senseB": "自動車依存、高速道路への依存"
+          }
+        ]
+      },
+      "note": "IELTSのライティングでは、urbanisation（都市化）の効率性と、suburban sprawl（郊外のスプロール化）による環境負荷を対比させるとよいでしょう。",
+      "dialogueGlosses": [
+        "急速な urbanisation（都市化）のペースにより、毎月何千人もの人々が都市中心部に引き寄せられています。",
+        "確かにそうですが、それは大規模な suburban sprawl（郊外のスプロール化）も引き起こしており、人々は郊外の外縁部からの長時間の車通勤を余儀なくされています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "ageing-population-vs-birth-rate",
+      "patternTag": "Demographics",
+      "question": "ここで言及されている平均年齢の上昇の主な要因は何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "A falling birth rate",
+          "feedback": "生まれる子どもの数が減ることは、若年層の割合を直接的に低下させ、平均年齢を押し上げる要因となります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "An increase in net migration",
+          "feedback": "移動（移民）は通常、生産年齢人口を流入させるため、平均年齢を下げることになります。"
+        }
+      ],
+      "explain": "Ageing population（高齢化社会）は、平均寿命の伸長と birth rate（出生率）の低下が組み合わさることで発生し、生産年齢人口の割合を減少させます。",
+      "heroGlosses": [
+        "国は、医療サービスの拡充や定年年齢の引き上げを行うことで、ageing population（高齢化社会）に適応しようとしています。",
+        "declining birth rate（出生率の低下）により、地方のいくつかの小学校が閉校に追い込まれました。"
+      ],
+      "heroArrows": [
+        [
+          "平均年齢の上昇"
+        ],
+        [
+          "生まれる赤ちゃんの減少"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "人口動態の変化 (2010年対2030年)",
+        "takeaway": "declining birth rate（出生率の低下）は、ageing population（高齢化社会）の進行を直接的に加速させます。",
+        "bars": [
+          {
+            "note": "1000人あたり"
+          },
+          {
+            "note": "減少傾向"
+          },
+          {
+            "note": "高齢化の基準値"
+          },
+          {
+            "note": "大幅な増加"
+          }
+        ]
+      },
+      "note": "人口動態について議論する際は、birth rate（出生率）を ageing population（高齢化社会）の扶養比率に直接結びつけて説明しましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "declining birth rate（出生率の低下）と平均寿命の伸長により、この国は ageing population（高齢化社会）に直面しており、2040年までに扶養比率を圧迫することになるでしょう。"
+    },
+    {
+      "id": "infrastructure-vs-amenities",
+      "patternTag": "City systems",
+      "question": "この説明によると、開発において不足しているものは何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Amenities",
+          "feedback": "公園、カフェ、コミュニティセンターなどは生活の質を高める空間であり、amenities（アメニティ）に分類されます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Infrastructure",
+          "feedback": "道路や送電網（infrastructure）は、すでに優れていると説明されています。"
+        }
+      ],
+      "explain": "Infrastructure（インフラ）は都市の不可欠な物理的基盤（道路、水道、電力など）を指すのに対し、amenities（アメニティ）は日々の生活の質を高めるサービスや空間（公園、図書館、プールなど）を指します。",
+      "heroGlosses": [
+        "新しい住宅団地が開かれる前に、交通 infrastructure（インフラ）への多額の投資が必要です。",
+        "その郊外の町には、公共の公園、近代的な図書館、地域のスポーツ施設など、優れた amenities（アメニティ）が整っています。"
+      ],
+      "heroArrows": [
+        [
+          "道路と電力"
+        ],
+        [
+          "公園と図書館"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "都市システムの分類",
+        "headers": [
+          "カテゴリー",
+          "主な目的",
+          "具体例"
+        ],
+        "rows": [
+          {
+            "senseA": "不可欠な物理的基盤",
+            "senseB": "下水道、送電網、鉄道"
+          },
+          {
+            "senseA": "生活の質とレジャー",
+            "senseB": "公共の公園、図書館、運動場"
+          }
+        ]
+      },
+      "note": "これらを混同しないようにしてください。infrastructure（インフラ）は機能的かつ構造的なものであるのに対し、amenities（アメニティ）は近隣地域を住みやすく魅力的な場所にするものです。",
+      "dialogueGlosses": [
+        "地方自治体は、浄水場と鉄道のアップグレードに数百万ドルを費やしました。",
+        "それは不可欠な infrastructure（インフラ）ですが、住民は依然として公園や図書館のような地域の amenities（アメニティ）を求めています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "affordable-housing-vs-cost-of-living",
+      "patternTag": "Urban policy",
+      "question": "食料品、エネルギー、交通費などを含む、より広範な経済的圧迫を表す用語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Cost of living",
+          "feedback": "Cost of living（生活費）は、食費、光熱費、交通費など、日々のあらゆる支出を網羅しています。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Affordable housing",
+          "feedback": "Affordable housing（手頃な価格の住宅）は、特に適正な価格の住宅物件を指します。"
+        }
+      ],
+      "explain": "Affordable housing（手頃な価格の住宅）は、収入に対する住居費に関する具体的な政策目標であるのに対し、cost of living（生活費）は日々の基本的な支出全般をカバーします。",
+      "heroGlosses": [
+        "市議会は、エッセンシャルワーカーがその地域から締め出されるのを防ぐため、affordable housing（手頃な価格の住宅）に補助金を出しています。",
+        "cost of living（生活費）の急騰により、多くの世帯が不要不急の支出を削減せざるを得なくなっています。"
+      ],
+      "heroArrows": [
+        [
+          "適正な価格の住宅"
+        ],
+        [
+          "日々の支出"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "都市の生活費分析",
+        "rows": [
+          {
+            "why": "家賃と賃金のギャップは、適正な価格の住宅（affordable housing）が不足していることを示しています。"
+          },
+          {
+            "why": "これらの日々の支出は、住宅費だけでなく、より広範な生活費（cost of living）を表しています。"
+          }
+        ]
+      },
+      "note": "都市計画の解決策を議論する際は affordable housing（手頃な価格の住宅）を使い、家計へのマクロ経済的な圧迫を説明する際は cost of living（生活費）を使いましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "急騰する cost of living（生活費）を補うため、市議会は看護師や教師が職場の近くに住めるよう、affordable housing（手頃な価格の住宅）の計画を拡大しています。"
+    },
+    {
+      "id": "sustainable-tourism-vs-overtourism",
+      "patternTag": "Tourism pressure",
+      "question": "この圧倒的な観光客の流入によって説明される現象は何ですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Overtourism",
+          "feedback": "Overtourism（オーバーツーリズム）は、あまりにも多くの観光客が目的地に押し寄せ、地域住民の生活に悪影響を及ぼすことで発生します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Sustainable tourism",
+          "feedback": "Sustainable tourism（持続可能な観光）は、地域の環境やコミュニティを保護するために観光客を管理することを目指すものです。"
+        }
+      ],
+      "explain": "Overtourism（オーバーツーリズム）は過剰な観光客数による悪影響を表すのに対し、sustainable tourism（持続可能な観光）は地域の文化や生態系を保全するために観光を管理する実践を指します。",
+      "heroGlosses": [
+        "その島では、1日あたりの観光客数を制限し、プラスチックゴミを禁止することで、sustainable tourism（持続可能な観光）を推進しています。",
+        "ヨーロッパの人気都市は overtourism（オーバーツーリズム）に悩まされており、それによって地元の家賃が高騰し、住民が追い出されています。"
+      ],
+      "heroArrows": [
+        [
+          "バランスの取れた観光客の増加"
+        ],
+        [
+          "悪影響を及ぼす観光客の圧力"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 規制のない成長",
+            "sub": "観光客数の急速な増加"
+          },
+          {
+            "label": "2. Overtourism（オーバーツーリズム）",
+            "sub": "地域のインフラが麻痺する"
+          },
+          {
+            "label": "3. 政策介入",
+            "sub": "上限設定や入場料の導入"
+          },
+          {
+            "label": "4. Sustainable Tourism（持続可能な観光）",
+            "sub": "観光客と住民のバランスの取れた比率"
+          }
+        ]
+      },
+      "note": "IELTSのエッセイでは、現代の overtourism（オーバーツーリズム）の危機に対する政策的解決策として sustainable tourism（持続可能な観光）を提示するとよいでしょう。",
+      "dialogueGlosses": [
+        "ベネチアは、日帰り観光客の圧倒的な多さに対処するため、1日あたりの入場料を導入しています。",
+        "はい、彼らは破壊的な overtourism（オーバーツーリズム）から、sustainable tourism（持続可能な観光）のモデルへと移行しようとしています。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "都市計画概要にて",
+    "subject": "中規模鉄道都市に関する都市計画概要",
+    "paragraphGlosses": [
+      "最新の地域計画概要は、地域の人口動態（demographics）の変化を浮き彫りにしています。若い専門職が大都市圏へと移動するにつれ、中規模の鉄道都市では急速な人口高齢化（population ageing）が進んでいます。この傾向は出生率の低下（declining birth rate）によってさらに悪化しており、地域の学校では定員割れが生じる一方で、高齢者サービスはかつてない需要に直面しています。",
+      "これに対処するため、公的政策（public policy）は交通拠点の近くの人口密度（population density）を高めることに焦点を当てなければなりません。周辺の農村地域からの流入（migration）を促すことは、これらの町中心部を活性化させることができます。しかし、計画立案者は、新しい開発が孤立した居住区を作るのではなく、社会的結束（social cohesion）を促進するようにしなければなりません。",
+      "最後に、交通ネットワーク全体の物理的なアクセシビリティ（accessibility）を向上させることが極めて重要です。高齢の住民が駅や広場を容易に移動できるようにすることで、彼らが地域社会のアクティブな参加者であり続けることができます。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "人口の統計的特徴",
+        "watchFor": "単なる総人口数ではなく、年齢、所得、背景などの具体的な内訳を指します。"
+      },
+      "e2": {
+        "meaning": "人口における高齢者の割合または平均年齢の上昇",
+        "watchFor": "単なる人口増加と混同しないでください。総人口は実際には減少している場合もあります。"
+      },
+      "e3": {
+        "meaning": "特定の期間における人口に対する出生数",
+        "watchFor": "合計特殊出生率（fertility rate）は女性1人あたりの出生数を測定するのに対し、出生率（birth rate）は人口1000人あたりで計算されます。"
+      },
+      "e4": {
+        "meaning": "政府当局によって採用される決定や行動指針",
+        "watchFor": "単一の法律だけでなく、全体的な戦略と実施を指します。"
+      },
+      "e5": {
+        "meaning": "単位面積あたりに居住する人口",
+        "watchFor": "密度と総人口を混同しないでください。小さな町でも中心部は高い密度を持つことがあります。"
+      },
+      "e6": {
+        "meaning": "一時的または恒久的に別の場所に住むための人々の移動",
+        "watchFor": "移動（migration）は、国内（国内移動）または国際間のどちらの場合もあります。"
+      },
+      "e7": {
+        "meaning": "社会における信頼、連帯、および結びつきの度合い",
+        "watchFor": "全員が同じ意見を持つという意味ではなく、平和的に協力し合うことを意味します。"
+      },
+      "e8": {
+        "meaning": "多様なニーズを持つ人々が、環境、サービス、または情報をどの程度利用できるかの度合い",
+        "watchFor": "物理的なスロープやエレベーターだけでなく、デジタル情報や通信にも適用されます。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Urbanisation（都市化）は都市中心部への人口集中を指すのに対し、sprawl（スプロール化）は外側への拡大を指します。",
+      "公園や図書館は生活の質を高める空間（amenities）であり、道路や配管のような中核的な物理的ユーティリティ（infrastructure）ではありません。",
+      "補助金が支給される集合住宅は、具体的な政策目標である affordable housing（手頃な価格の住宅）に直接対応しています。",
+      "過剰な観光客による深刻な悪影響は、overtourism（オーバーツーリズム）と表現されます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "新しい住宅地に関して、話し手が最も懸念していることは何ですか？",
+        "options": [
+          "基本的なインフラの不足",
+          "コミュニティ・アメニティの欠如"
+        ],
+        "transcriptGloss": "道路や水道管はすべて整備されていますが、文字通り行く場所がありません。地元の公園やコミュニティセンターのようなアメニティが必要です。",
+        "why": "話し手はインフラ（道路、水道）が整っていることを確認しつつも、コミュニティスペース（アメニティ）の不足を嘆いています。"
+      },
+      {
+        "id": "l2",
+        "question": "地方自治体が現在備えているトレンドは何ですか？",
+        "options": [
+          "出生率の上昇",
+          "高齢化社会"
+        ],
+        "transcriptGloss": "住民の平均年齢が毎年上昇しているため、私たちは高齢化社会（ageing population）を支援するためにサービスを適応させなければなりません。",
+        "why": "話し手は平均年齢の上昇に言及しており、これは高齢化社会（ageing population）を直接的に示しています。"
+      }
+    ],
+    "confusableNote": "Public policy（公的政策）は当局による全体的な行動指針や決定を指すのに対し、social welfare（社会福祉）は特に個人の幸福や支援システムを対象としています。"
+  },
+  "recap": [
+    "Urbanisation（都市化）は人口を密集した都市中心部に集中させる一方、suburban sprawl（郊外のスプロール化）は人口を低密度で自動車依存の郊外へと分散させます。",
+    "Ageing population（高齢化社会）は平均年齢の上昇を特徴とし、主に birth rate（出生率）の低下と平均寿命の伸長によって引き起こされます。",
+    "Infrastructure（インフラ）は都市の不可欠な物理的基盤であるのに対し、amenities（アメニティ）は日々の生活の質を向上させるサービスです。",
+    "Affordable housing（手頃な価格の住宅）は適正な価格の住宅物件を対象とするのに対し、cost of living（生活費）は日々の支出全般をカバーします。",
+    "Sustainable tourism（持続可能な観光）は観光客の影響を責任を持って管理するのに対し、overtourism（オーバーツーリズム）は過剰な混雑が地域の資源を圧倒したときに発生します。"
+  ]
+}

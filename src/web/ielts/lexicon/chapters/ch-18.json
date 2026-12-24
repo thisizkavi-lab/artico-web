@@ -1,0 +1,1034 @@
+{
+  "id": "18",
+  "domainId": "05",
+  "track": "shared",
+  "title": "Part 2: Stories, Feelings & Turning Points",
+  "subtitle": "Timeline signposts, expectation vs reality turns, specific feelings, and reflective endings.",
+  "cards": [
+    {
+      "id": "back-then-vs-eventually",
+      "number": 1,
+      "patternTag": "Story timeline",
+      "termA": {
+        "text": "back then",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "eventually",
+        "pos": "adv",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "AU",
+        "line": "I didn't have a smartphone back then, but eventually I bought one.",
+        "question": "Which word establishes the historical context of the story?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "back then",
+            "isCorrect": true,
+            "feedback": "Back then sets the historical or past context."
+          },
+          {
+            "id": "opt-b",
+            "label": "eventually",
+            "isCorrect": false,
+            "feedback": "Eventually marks the final outcome, not the initial context."
+          }
+        ]
+      },
+      "explain": "Use 'back then' to establish a past era or state, and 'eventually' to mark the ultimate resolution after a series of events.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Life was much slower "
+            },
+            {
+              "text": "back then",
+              "tone": "a",
+              "arrow": "in that past era",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", before everyone had internet access."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It took three hours of walking, but we "
+            },
+            {
+              "text": "eventually",
+              "tone": "b",
+              "arrow": "in the end",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " reached the summit."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. back then",
+            "sub": "sets the past era",
+            "tone": "a"
+          },
+          {
+            "label": "2. at first",
+            "sub": "initial reaction",
+            "tone": "mid"
+          },
+          {
+            "label": "3. before long",
+            "sub": "momentum builds",
+            "tone": "mid"
+          },
+          {
+            "label": "4. eventually",
+            "sub": "ultimate resolution",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Establish the setting with "
+          },
+          {
+            "text": "back then",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " before resolving the narrative arc with "
+          },
+          {
+            "text": "eventually",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I used to struggle with public speaking "
+            },
+            {
+              "text": "back then",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "But you "
+            },
+            {
+              "text": "eventually",
+              "tone": "b"
+            },
+            {
+              "text": " overcame it with practice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-first-vs-it-turned-out",
+      "number": 2,
+      "patternTag": "Expectation vs reality",
+      "termA": {
+        "text": "at first",
+        "pos": "phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "it turned out",
+        "pos": "v phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "At first, the city seemed cold, but it turned out to be incredibly welcoming.",
+        "question": "Which phrase introduces the actual reality that contradicted the expectation?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "it turned out",
+            "isCorrect": true,
+            "feedback": "It turned out introduces the actual, surprising reality."
+          },
+          {
+            "id": "opt-b",
+            "label": "at first",
+            "isCorrect": false,
+            "feedback": "At first introduces the initial, incorrect expectation."
+          }
+        ]
+      },
+      "explain": "Use 'at first' to set up an initial impression, and 'it turned out' to reveal the actual, often surprising, reality.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "I was quite nervous "
+            },
+            {
+              "text": "at first",
+              "tone": "a",
+              "arrow": "initially",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " because I didn't know anyone."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We expected rain, but "
+            },
+            {
+              "text": "it turned out",
+              "tone": "b",
+              "arrow": "actually proved to be",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to be a sunny day."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Expectation vs Reality Check",
+        "rows": [
+          {
+            "source": "I thought the course would be dry, but it turned out to be highly interactive.",
+            "claim": "The speaker expected immediate boredom.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "'At first' or implicit expectation is contrasted with the actual reality."
+          },
+          {
+            "source": "I thought the course would be dry, but it turned out to be highly interactive.",
+            "claim": "The course remained dry throughout.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "'It turned out' introduces the actual, surprising reality."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Contrast initial impressions using "
+          },
+          {
+            "text": "at first",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " with the actual outcome using "
+          },
+          {
+            "text": "it turned out",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Examiner Feedback Sheet",
+        "subject": "Coherence and Cohesion",
+        "parts": [
+          {
+            "text": "Candidates who use "
+          },
+          {
+            "text": "at first",
+            "underline": true
+          },
+          {
+            "text": " to set up a false premise and contrast it with "
+          },
+          {
+            "text": "it turned out",
+            "underline": true
+          },
+          {
+            "text": " score higher on discourse markers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "relieved-vs-overwhelmed",
+      "number": 3,
+      "patternTag": "Specific feelings",
+      "termA": {
+        "text": "relieved",
+        "pos": "adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "overwhelmed",
+        "pos": "adj",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "I was relieved when the exam ended, but overwhelmed by the complexity of the final question.",
+        "question": "Which word describes a feeling of stress or being flooded by too much input?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "overwhelmed",
+            "isCorrect": true,
+            "feedback": "Overwhelmed describes being swamped by intense feelings or demands."
+          },
+          {
+            "id": "opt-b",
+            "label": "relieved",
+            "isCorrect": false,
+            "feedback": "Relieved describes the pleasant feeling when anxiety is removed."
+          }
+        ]
+      },
+      "explain": "Use 'relieved' when a worry or burden is lifted, and 'overwhelmed' when emotions or tasks become too intense to manage.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "I was incredibly "
+            },
+            {
+              "text": "relieved",
+              "tone": "a",
+              "arrow": "anxiety lifted",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " when they found my lost passport."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "She felt "
+            },
+            {
+              "text": "overwhelmed",
+              "tone": "b",
+              "arrow": "emotionally swamped",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by the sudden workload."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Specific Feelings",
+        "headers": [
+          "Word",
+          "Sense / Use A",
+          "Sense / Use B"
+        ],
+        "rows": [
+          {
+            "word": "relieved",
+            "senseA": "feeling happy because worry is gone",
+            "senseB": "I was relieved when the flight landed safely."
+          },
+          {
+            "word": "overwhelmed",
+            "senseA": "feeling sudden, strong, unmanageable emotion",
+            "senseB": "I felt overwhelmed by the sheer size of the crowd."
+          },
+          {
+            "word": "thrilled",
+            "senseA": "extremely pleased and excited",
+            "senseB": "She was thrilled to receive the scholarship."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Show emotional range by using "
+          },
+          {
+            "text": "relieved",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for positive resolution and "
+          },
+          {
+            "text": "overwhelmed",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for high-stress situations."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "How did you feel when you finished the presentation?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I was "
+            },
+            {
+              "text": "relieved",
+              "tone": "a"
+            },
+            {
+              "text": " it was over, but "
+            },
+            {
+              "text": "overwhelmed",
+              "tone": "b"
+            },
+            {
+              "text": " by the positive feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand-out-vs-stick-in-my-mind",
+      "number": 4,
+      "patternTag": "Explaining impact",
+      "termA": {
+        "text": "stand out",
+        "pos": "phrasal v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "stick in my mind",
+        "pos": "v phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "NZ",
+        "line": "The local markets really stand out, and the smells of the spices still stick in my mind.",
+        "question": "Which phrase emphasizes a lasting mental image or memory?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "stick in my mind",
+            "isCorrect": true,
+            "feedback": "Stick in my mind refers to a persistent, vivid memory."
+          },
+          {
+            "id": "opt-b",
+            "label": "stand out",
+            "isCorrect": false,
+            "feedback": "Stand out means to be highly prominent or noticeable in a group."
+          }
+        ]
+      },
+      "explain": "Use 'stand out' to describe something that is highly prominent or superior, and 'stick in my mind' for memories that remain vivid over time.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Her exceptional leadership skills make her "
+            },
+            {
+              "text": "stand out",
+              "tone": "a",
+              "arrow": "be prominent",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " from other candidates."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The view of the harbor will always "
+            },
+            {
+              "text": "stick in my mind",
+              "tone": "b",
+              "arrow": "remain in memory",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Explaining Impact",
+        "headers": [
+          "Word",
+          "Sense / Use A",
+          "Sense / Use B"
+        ],
+        "rows": [
+          {
+            "word": "stand out",
+            "senseA": "to be much better or more visible than others",
+            "senseB": "Her dedication made her stand out from the team."
+          },
+          {
+            "word": "stick in my mind",
+            "senseA": "to be remembered clearly for a long time",
+            "senseB": "That specific sunset will always stick in my mind."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Describe distinctive features with "
+          },
+          {
+            "text": "stand out",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " and lasting impressions with "
+          },
+          {
+            "text": "stick in my mind",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Speaking Test Guide",
+        "subject": "Lexical Resource",
+        "parts": [
+          {
+            "text": "Avoid overusing clichés like 'it was unforgettable.' Instead, describe why an event "
+          },
+          {
+            "text": "stands out",
+            "underline": true
+          },
+          {
+            "text": " or why details "
+          },
+          {
+            "text": "stick in your mind",
+            "underline": true
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    },
+    {
+      "id": "looking-back-vs-at-the-time",
+      "number": 5,
+      "patternTag": "Then vs now",
+      "termA": {
+        "text": "looking back",
+        "pos": "phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "at the time",
+        "pos": "phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "At the time, I was furious, but looking back, it was actually quite funny.",
+        "question": "Which phrase signals the speaker's current, reflective perspective?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "looking back",
+            "isCorrect": true,
+            "feedback": "Looking back signals current reflection on a past event."
+          },
+          {
+            "id": "opt-b",
+            "label": "at the time",
+            "isCorrect": false,
+            "feedback": "At the time refers to the speaker's reaction during the past event."
+          }
+        ]
+      },
+      "explain": "Use 'at the time' to describe your feelings during the past event, and 'looking back' to offer your current, reflective perspective.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I didn't realize how lucky I was "
+            },
+            {
+              "text": "at the time",
+              "tone": "b",
+              "arrow": "during that past moment",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "But "
+            },
+            {
+              "text": "looking back",
+              "tone": "a",
+              "arrow": "reflecting now",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", I see it was a valuable lesson."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "at the time",
+            "sub": "felt like a disaster",
+            "tone": "b",
+            "marker": "Past Event",
+            "splitPct": 30,
+            "okSide": "left",
+            "okLabel": "narrow view",
+            "blockedLabel": "no reflection"
+          },
+          {
+            "label": "looking back",
+            "sub": "realized it was a lesson",
+            "tone": "a",
+            "marker": "Present Day",
+            "splitPct": 85,
+            "okSide": "right",
+            "okLabel": "broader view",
+            "blockedLabel": "stuck in past"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Contrast past reactions with "
+          },
+          {
+            "text": "at the time",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " against present wisdom with "
+          },
+          {
+            "text": "looking back",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Did you regret moving to a new city alone?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "At the time",
+              "tone": "b"
+            },
+            {
+              "text": ", yes, but "
+            },
+            {
+              "text": "looking back",
+              "tone": "a"
+            },
+            {
+              "text": ", it was the best decision I ever made."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a Speaking Part 2 talk",
+    "from": "IELTS Speaking Part 2 · Solo Train Trip",
+    "date": "Part 2 · 2 min",
+    "subject": "A Memorable Solo Journey",
+    "paragraphs": [
+      [
+        {
+          "text": "I would like to talk about a solo train trip I took through the Scottish Highlands "
+        },
+        {
+          "text": "a few years ago",
+          "entryId": "e1"
+        },
+        {
+          "text": ". I "
+        },
+        {
+          "text": "had been planning to",
+          "entryId": "e2"
+        },
+        {
+          "text": " travel with a friend, but they had to cancel at the last minute. I decided to take a risk and "
+        },
+        {
+          "text": "set off",
+          "entryId": "e3"
+        },
+        {
+          "text": " on my own anyway."
+        }
+      ],
+      [
+        {
+          "text": "At first",
+          "entryId": "e4"
+        },
+        {
+          "text": ", I felt quite anxious about navigating the remote routes alone. However, things did not "
+        },
+        {
+          "text": "turn out",
+          "entryId": "e5"
+        },
+        {
+          "text": " as badly as I feared. I met some wonderful locals on the train who gave me great hiking tips."
+        }
+      ],
+      [
+        {
+          "text": "Looking back",
+          "entryId": "e6"
+        },
+        {
+          "text": ", that trip was a major turning point for my self-confidence. It taught me how to handle unexpected situations, and it was definitely "
+        },
+        {
+          "text": "worth the effort",
+          "entryId": "e7"
+        },
+        {
+          "text": "."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "a few years ago",
+        "pos": "adv phrase",
+        "meaning": "some years before now",
+        "commonUse": "Sets the temporal anchor of a story.",
+        "watchFor": "Use past simple for completed actions, not present perfect.",
+        "spokenText": "I visited Vancouver a few years ago."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "had been planning to",
+        "pos": "v frame",
+        "meaning": "intention formed before another past event",
+        "commonUse": "Sets up expectations before a change in plans.",
+        "watchFor": "Follow with an infinitive verb.",
+        "spokenText": "I had been planning to study abroad, but plans changed."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "set off",
+        "pos": "phrasal v",
+        "meaning": "begin a journey",
+        "commonUse": "Great for starting the active part of a travel story.",
+        "watchFor": "Do not confuse with 'set up' (arrange).",
+        "spokenText": "We set off at dawn to beat the traffic."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "at first",
+        "pos": "adv phrase",
+        "meaning": "during the initial stage",
+        "commonUse": "Contrasts initial feelings with later reality.",
+        "watchFor": "Avoid saying 'at the first' when introducing a story.",
+        "spokenText": "At first, the course seemed difficult, but it got easier."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "turn out",
+        "pos": "phrasal v",
+        "meaning": "develop into an unexpected or eventual outcome",
+        "commonUse": "Used to reveal the final reality of a situation.",
+        "watchFor": "Often followed by 'to be' or a 'that' clause.",
+        "spokenText": "The weather turned out to be beautiful."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "looking back",
+        "pos": "discourse marker",
+        "meaning": "considering the past from the current viewpoint",
+        "commonUse": "Signals reflection at the end of a Part 2 talk.",
+        "watchFor": "Use a comma after it when starting a sentence.",
+        "spokenText": "Looking back, I realize how much I learned."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "be worth the effort",
+        "pos": "adj phrase",
+        "meaning": "the result justifies the time or work spent",
+        "commonUse": "Concludes a story with a positive evaluation.",
+        "watchFor": "Follow with a noun or gerund, not an infinitive.",
+        "spokenText": "Climbing the mountain was tough, but it was worth the effort."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "At the beginning of the trip, I felt nervous, but it ",
+        "options": [
+          "turned out",
+          "turned up"
+        ],
+        "correct": "turned out",
+        "after": " to be a fantastic experience.",
+        "why": "Turn out means to have a particular result, while turn up means to arrive or appear."
+      },
+      {
+        "id": "s2",
+        "before": "I ",
+        "options": [
+          "had been planning to",
+          "have planned to"
+        ],
+        "correct": "had been planning to",
+        "after": " take the bus, but I decided to walk instead.",
+        "why": "Use the past perfect continuous to describe an intention that was interrupted or changed before a past event."
+      },
+      {
+        "id": "s3",
+        "before": "I was extremely ",
+        "options": [
+          "relieved",
+          "relieving"
+        ],
+        "correct": "relieved",
+        "after": " when the examiner said I had passed.",
+        "why": "Use -ed adjectives to describe how a person feels, and -ing adjectives to describe the thing causing the feeling."
+      },
+      {
+        "id": "s4",
+        "before": "That rainy afternoon in Galway will always ",
+        "options": [
+          "stick in my mind",
+          "stick on my mind"
+        ],
+        "correct": "stick in my mind",
+        "after": " because of the music.",
+        "why": "The correct prepositional idiom is 'stick in my mind', not 'on'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "Why does the speaker mention their initial expectation?",
+        "options": [
+          "To show how their opinion changed",
+          "To complain about the service"
+        ],
+        "correct": "To show how their opinion changed",
+        "transcript": [
+          {
+            "text": "I expected the tour to be boring, but "
+          },
+          {
+            "text": "it turned out",
+            "tone": "a"
+          },
+          {
+            "text": " to be incredibly engaging."
+          }
+        ],
+        "why": "The speaker uses 'it turned out' to contrast their initial negative expectation with the positive reality."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "AU",
+        "question": "What is the speaker's current view of the challenge?",
+        "options": [
+          "They regret taking the risk",
+          "They feel it was valuable"
+        ],
+        "correct": "They feel it was valuable",
+        "transcript": [
+          {
+            "text": "It was stressful at the time, but "
+          },
+          {
+            "text": "looking back",
+            "tone": "a"
+          },
+          {
+            "text": ", it was worth the effort."
+          }
+        ],
+        "why": "'Looking back' signals a reflective shift showing they now value the experience."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "I was completely ",
+      "options": [
+        "overwhelmed",
+        "overrun"
+      ],
+      "correct": "overwhelmed",
+      "promptAfter": " by the warm welcome I received from the host family.",
+      "contrastNote": "Overwhelmed describes being flooded with strong emotions, whereas overrun means physically swamped or infested."
+    }
+  },
+  "recap": [
+    {
+      "lead": "back then vs eventually",
+      "summary": "Use 'back then' to establish a past era and 'eventually' to mark the ultimate resolution."
+    },
+    {
+      "lead": "at first vs it turned out",
+      "summary": "Contrast initial expectations using 'at first' with the actual reality using 'it turned out'."
+    },
+    {
+      "lead": "relieved vs overwhelmed",
+      "summary": "Express precise emotional shifts using 'relieved' for lifted anxiety and 'overwhelmed' for intense feelings."
+    },
+    {
+      "lead": "stand out vs stick in my mind",
+      "summary": "Highlight memorable elements naturally with 'stand out' for distinct features and 'stick in my mind' for lasting memories."
+    },
+    {
+      "lead": "looking back vs at the time",
+      "summary": "Show mature reflection by contrasting immediate past reactions ('at the time') with current insights ('looking back')."
+    }
+  ]
+}

@@ -29,6 +29,10 @@ import {
 } from './RefIcons.jsx'
 import { AboutIeltsEmblem, IeltsPartArtwork } from './IeltsPartArt.tsx'
 import { IeltsFocusIcon, IeltsFocusTheater } from './IeltsFocusTheater.tsx'
+import { SKILL_METHODS } from '../study/data/skillMethods'
+import { getStudyV3Ui } from '../study/studyI18n'
+import { VisualMethodCards } from '../study/VisualMethodCards'
+import '../study/ielts-study-v3.css'
 
 const PART_TONES = {
   listening: ['sky', 'peach', 'lavender', 'butter'],
@@ -101,7 +105,9 @@ export function RefModeSwitch({ skill, practice, part, track, studyIntro = false
 export function RefSkillEntrance({ skill, practice, track }) {
   const isGt = track === 'gt'
   const { activeLanguage } = useLanguage()
-  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
+  const lang = normalizeIeltsLang(activeLanguage)
+  const ui = IELTS_UI[lang]
+  const showSupport = lang !== 'en'
   const meta = getSkillMeta(skill, isGt)
   if (!meta) return null
 
@@ -115,13 +121,18 @@ export function RefSkillEntrance({ skill, practice, track }) {
 
   const practiceHubLabel =
     skill === 'listening' || skill === 'reading'
-      ? ui.practiceByType
-      : ui.allPracticeExercises
+      ? 'Practice by question type'
+      : 'All practice exercises'
 
   return (
     <div className={`iec-section-home ${countClass}`}>
       <div className="iec-clean-header">
-        <h1>{localizedName}</h1>
+        <div>
+          <h1 lang="en">{name}</h1>
+          {showSupport && localizedName !== name && (
+            <span className="ie2-support-sub" lang={lang}>{localizedName}</span>
+          )}
+        </div>
         <img src={REF_ART_SVG[imageKey]} alt="" />
       </div>
 
@@ -133,7 +144,10 @@ export function RefSkillEntrance({ skill, practice, track }) {
           <span className="iec-about-chip" aria-hidden="true">
             <AboutIeltsEmblem skill={skill} />
           </span>
-          <strong>{ui.aboutSkill(localizedName)}</strong>
+          <div className="ie2-bilingual-copy">
+            <strong lang="en">About {name}</strong>
+            {showSupport && <span className="ie2-support-sub" lang={lang}>{ui.aboutSkill(localizedName)}</span>}
+          </div>
           <IconArrowRight size={18} className="iec-card-arrow" />
         </a>
       )}
@@ -168,11 +182,11 @@ export function RefSkillEntrance({ skill, practice, track }) {
 
       {!practice && (
         <nav className="lesson-foot skill-practice-foot iec-entrance-links" aria-label="Practice exercises">
-          <a className="text-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })}>
-            {ui.fullSkillTests(localizedName)}
+          <a className="text-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })} lang="en">
+            Full {name.toLowerCase()} tests
             <IconArrowRight size={17} />
           </a>
-          <a className="text-link" href={refSkillHref(skill, 'practice', { track })}>
+          <a className="text-link" href={refSkillHref(skill, 'practice', { track })} lang="en">
             {practiceHubLabel}
             <IconArrowRight size={17} />
           </a>
@@ -184,9 +198,14 @@ export function RefSkillEntrance({ skill, practice, track }) {
 
 export function RefSkillAboutView({ skill, track }) {
   const isGt = track === 'gt'
+  const { activeLanguage } = useLanguage()
+  const studyUi = useMemo(() => getStudyV3Ui(activeLanguage), [activeLanguage])
   const meta = getSkillMeta(skill, isGt)
   const orientationKey = getOrientationKey(skill, isGt)
   const details = REF_ORIENTATION[orientationKey]
+  const methodKey =
+    skill === 'writing' ? (isGt ? 'writing-gt' : 'writing-ac') : skill
+  const method = SKILL_METHODS[methodKey]
   const [focusOpen, setFocusOpen] = useState(false)
 
   const practiceHubLabel =
@@ -211,7 +230,7 @@ export function RefSkillAboutView({ skill, track }) {
         id: 'overview',
         content: (
           <section className="iec-card">
-            <h2>How {meta.name} works</h2>
+            <h2>{method?.headline || `How ${meta.name} works`}</h2>
             <div className="iec-fact-pills">
               {facts.map((fact) => (
                 <span key={fact} className="iec-fact-pill">
@@ -219,20 +238,66 @@ export function RefSkillAboutView({ skill, track }) {
                 </span>
               ))}
             </div>
-            <p>{details[3]}</p>
+            <p>{method?.lead || details[3]}</p>
+            {method?.timeBudget?.length > 0 && (
+              <div aria-label={studyUi.timeBudget}>
+                <div className="is3-budget-bar" aria-hidden="true">
+                  {method.timeBudget.map((seg) => (
+                    <span
+                      key={seg.label}
+                      className="is3-budget-seg"
+                      style={{ width: `${seg.share}%` }}
+                    />
+                  ))}
+                </div>
+                <div className="is3-budget-legend">
+                  {method.timeBudget.map((seg) => (
+                    <span key={seg.label} className="is3-budget-item">
+                      <strong>{seg.label}</strong>
+                      <span>{seg.minutes}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
           </section>
         ),
       },
+      ...(method?.steps?.length
+        ? [
+            {
+              id: 'method',
+              content: (
+                <VisualMethodCards
+                  title={studyUi.stepByStepMethod}
+                  steps={method.steps}
+                  skill={methodKey}
+                />
+              ),
+            },
+          ]
+        : []),
       {
         id: 'marking',
         content: (
           <section className="iec-card">
             <h2>{assessmentHeading}</h2>
             <p>{details[4]}</p>
-            {tip && (
+            {method?.avoid?.length > 0 ? (
               <div className="iec-margin-note">
-                <strong>Key habit:</strong> {tip}
+                <strong>{studyUi.avoidHabits}</strong>
+                <ul className="is3-avoid-list">
+                  {method.avoid.map((line) => (
+                    <li key={line}>{line}</li>
+                  ))}
+                </ul>
               </div>
+            ) : (
+              tip && (
+                <div className="iec-margin-note">
+                  <strong>Key habit:</strong> {tip}
+                </div>
+              )
             )}
           </section>
         ),
@@ -243,7 +308,7 @@ export function RefSkillAboutView({ skill, track }) {
           <section className="iec-card iec-card-handoff">
             <h2>Ready for {meta.unit} 1?</h2>
             <p>
-              Start with {meta.unit} 1 ({meta.parts[0]?.[0]}) to walk through a real worked example before trying timed practice sets.
+              Start with {meta.unit} 1 ({meta.parts[0]?.[0]}) to walk through step-by-step Band 9 models before trying timed practice sets.
             </p>
             <div className="iec-handoff-actions">
               <a className="iec-btn-primary" href={firstPartHref}>
@@ -258,7 +323,7 @@ export function RefSkillAboutView({ skill, track }) {
         ),
       },
     ]
-  }, [assessmentHeading, details, meta, practiceHubLabel, skill, tip, track])
+  }, [assessmentHeading, details, meta, method, practiceHubLabel, skill, studyUi, tip, track])
 
   if (!meta || !details) return null
 

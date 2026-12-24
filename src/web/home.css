@@ -72,6 +72,59 @@
   gap: clamp(16px, 2.7vh, 27px);
 }
 .ah-home .path-heading h1 { overflow-wrap: anywhere; }
+.ah-home-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+.ah-notes-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border: 1px solid var(--path-hairline);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 630;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: var(--path-shadow);
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+.ah-notes-btn svg {
+  color: var(--ui-icon-muted, var(--muted));
+  flex: none;
+  transition: color 0.16s ease;
+}
+.ah-notes-btn:hover {
+  border-color: color-mix(in srgb, var(--brand) 45%, var(--path-hairline));
+  color: var(--path-link, var(--brand));
+}
+.ah-notes-btn:hover svg {
+  color: var(--path-link, var(--brand));
+}
+.ah-notes-btn:focus-visible {
+  outline: 2.5px solid var(--brand);
+  outline-offset: 2px;
+}
+.ah-notes-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--surface-strong);
+  color: var(--path-link, var(--brand));
+  font-size: 12px;
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+}
 .ah-dashboard { display: grid; align-items: stretch; gap: clamp(13px, 2.5cqi, 24px); }
 .ah-memory-band { width: 100%; min-width: 0; }
 .ah-memory-band .mfc-card { border-radius: var(--path-radius); box-shadow: var(--path-shadow); }

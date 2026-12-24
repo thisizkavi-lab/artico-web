@@ -737,17 +737,6 @@ export function RefListeningView({ part, practice = false, track = 'academic' })
           )}
         </aside>
       </div>
-
-      {!practice && ACOUSTIC_DECODING_TIPS[part] && (
-        <aside className="iec-study-callout" aria-label={ACOUSTIC_DECODING_TIPS[part].title}>
-          <h3>{ACOUSTIC_DECODING_TIPS[part].title}</h3>
-          <ul>
-            {ACOUSTIC_DECODING_TIPS[part].points.map((pt) => (
-              <li key={pt}>{pt}</li>
-            ))}
-          </ul>
-        </aside>
-      )}
     </section>
   )
 }

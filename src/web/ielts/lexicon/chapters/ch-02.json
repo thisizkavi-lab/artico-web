@@ -1,0 +1,997 @@
+{
+  "id": "02",
+  "domainId": "01",
+  "track": "shared",
+  "title": "Numbers, Dates, Units & Rates",
+  "subtitle": "-teen vs -ty contrasts, spoken fractions, unit rates, deadlines, and British clock times.",
+  "cards": [
+    {
+      "id": "teen-vs-ty",
+      "number": 1,
+      "patternTag": "-teen vs -ty",
+      "termA": {
+        "text": "thirteen",
+        "pos": "number",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "thirty",
+        "pos": "number",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "AU",
+        "line": "The registration fee for the weekend seminar is thirty pounds.",
+        "question": "What is the correct price of the registration fee?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "£30",
+            "isCorrect": true,
+            "feedback": "The speaker used the short, unstressed ending 'thirty' with no final nasal sound."
+          },
+          {
+            "id": "opt-b",
+            "label": "£13",
+            "isCorrect": false,
+            "feedback": "Thirteen would have a distinct final nasal /n/ sound and primary stress on the second syllable."
+          }
+        ]
+      },
+      "explain": "Distinguishing -teen and -ty endings is a classic IELTS listening challenge. Listen for the strong final /n/ and late stress in -teen, compared to the short, vowel-ending unstressed syllable in -ty.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The price is "
+            },
+            {
+              "text": "thirteen",
+              "tone": "a",
+              "arrow": "13 (stressed -teen)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " pounds, not thirty."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We have exactly "
+            },
+            {
+              "text": "thirty",
+              "tone": "b",
+              "arrow": "30 (unstressed -ty)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " spots left on the tour."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Stress and Ending Contrasts",
+        "headers": [
+          "Number Pair",
+          "Teen Ending (Long / Stress)",
+          "Ty Ending (Short / Unstressed)"
+        ],
+        "rows": [
+          {
+            "word": "13 vs 30",
+            "senseA": "thir-TEEN (strong /n/ sound)",
+            "senseB": "THIR-ty (short /i/ or /ee/)"
+          },
+          {
+            "word": "14 vs 40",
+            "senseA": "four-TEEN (strong /n/ sound)",
+            "senseB": "FOR-ty (short /i/ or /ee/)"
+          },
+          {
+            "word": "15 vs 50",
+            "senseA": "fif-TEEN (strong /n/ sound)",
+            "senseB": "FIF-ty (short /i/ or /ee/)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always listen for the final "
+          },
+          {
+            "text": "nasal /n/ sound",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to identify teen numbers, and look for "
+          },
+          {
+            "text": "context clues",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " like typical group sizes or realistic prices."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Could you confirm if the group size is "
+            },
+            {
+              "text": "thirty",
+              "tone": "b"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, it is "
+            },
+            {
+              "text": "thirteen",
+              "tone": "a"
+            },
+            {
+              "text": ", so we only need one small minibus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quarter-vs-three-quarters",
+      "number": 2,
+      "patternTag": "Fractions & decimals",
+      "termA": {
+        "text": "a quarter",
+        "pos": "fraction",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "three quarters",
+        "pos": "fraction",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "According to the chart, three quarters of the local residents preferred the new library location.",
+        "question": "What proportion of residents preferred the new library?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "75%",
+            "isCorrect": true,
+            "feedback": "Three quarters is equivalent to 0.75 or 75%."
+          },
+          {
+            "id": "opt-b",
+            "label": "25%",
+            "isCorrect": false,
+            "feedback": "A quarter is equivalent to 0.25 or 25%."
+          }
+        ]
+      },
+      "explain": "Fractions are frequently spoken aloud in IELTS Academic Task 1 and Listening Section 4. You must instantly map spoken fractions like 'a quarter' or 'three quarters' to their decimal or percentage equivalents.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Only "
+            },
+            {
+              "text": "a quarter",
+              "tone": "a",
+              "arrow": "0.25 or 25%",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of the budget was spent."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Nearly "
+            },
+            {
+              "text": "three quarters",
+              "tone": "b",
+              "arrow": "0.75 or 75%",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of the class passed."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Spoken Fractions to Decimals",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "a quarter",
+            "value": 25,
+            "display": "0.25",
+            "tone": "a",
+            "note": "one fourth"
+          },
+          {
+            "label": "half",
+            "value": 50,
+            "display": "0.50",
+            "tone": "a",
+            "note": "one second"
+          },
+          {
+            "label": "three quarters",
+            "value": 75,
+            "display": "0.75",
+            "tone": "b",
+            "note": "three fourths"
+          }
+        ],
+        "takeaway": "Listen for 'quarter' as 0.25 and 'three quarters' as 0.75 in listening charts."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be ready to convert "
+          },
+          {
+            "text": "fractions to percentages",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "decimals",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when writing down data summaries."
+          }
+        ]
+      }
+    },
+    {
+      "id": "per-person-vs-total-fee",
+      "number": 3,
+      "patternTag": "Unit basis",
+      "termA": {
+        "text": "per person",
+        "pos": "phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "total fee",
+        "pos": "n phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The entry ticket is fifteen dollars per person, but there is a total fee of forty dollars for families.",
+        "question": "If a family of four enters, what is the most economical rate they pay?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "The forty-dollar total fee",
+            "isCorrect": true,
+            "feedback": "The total fee of $40 is cheaper than paying $15 per person for four people ($60)."
+          },
+          {
+            "id": "opt-b",
+            "label": "The fifteen-dollar rate",
+            "isCorrect": false,
+            "feedback": "Paying $15 per person would result in a higher total of $60."
+          }
+        ]
+      },
+      "explain": "IELTS Listening Section 1 often tests unit rates versus flat totals. You must distinguish between individual charges (per person, per night) and all-inclusive session totals.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It costs £10 "
+            },
+            {
+              "text": "per person",
+              "tone": "a",
+              "arrow": "each",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", making the total fee £40."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "total fee",
+              "tone": "b",
+              "arrow": "all-inclusive cost",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " includes all equipment hire."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "per person",
+            "sub": "individual rate",
+            "tone": "a",
+            "marker": "$15 each",
+            "splitPct": 20,
+            "okSide": "left",
+            "okLabel": "single",
+            "blockedLabel": "group"
+          },
+          {
+            "label": "total fee",
+            "sub": "all-inclusive cost",
+            "tone": "b",
+            "marker": "$120 total",
+            "splitPct": 80,
+            "okSide": "right",
+            "okLabel": "full",
+            "blockedLabel": "single"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look out for words like "
+          },
+          {
+            "text": "each, individual, or per head",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " versus "
+          },
+          {
+            "text": "flat rate, total, or package",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Is the entry price fifteen pounds "
+            },
+            {
+              "text": "per person",
+              "tone": "a"
+            },
+            {
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "No, that is the "
+            },
+            {
+              "text": "total fee",
+              "tone": "b"
+            },
+            {
+              "text": " for the entire group of four."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-friday-vs-until-friday",
+      "number": 4,
+      "patternTag": "Cutoff vs duration",
+      "termA": {
+        "text": "by Friday",
+        "pos": "prep phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "until Friday",
+        "pos": "prep phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "The exhibition will run until Friday, but all feedback forms must be submitted by Thursday morning.",
+        "question": "When is the latest you can submit a feedback form?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Thursday morning",
+            "isCorrect": true,
+            "feedback": "The speaker explicitly states forms must be submitted 'by Thursday morning'."
+          },
+          {
+            "id": "opt-b",
+            "label": "Friday",
+            "isCorrect": false,
+            "feedback": "Friday is when the exhibition ends, not the form deadline."
+          }
+        ]
+      },
+      "explain": "'By' indicates a deadline (on or before a specific time), whereas 'until' indicates a continuous duration up to that point. Confusing these leads to incorrect dates in booking forms.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please submit it "
+            },
+            {
+              "text": "by Friday",
+              "tone": "a",
+              "arrow": "latest deadline",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The course runs "
+            },
+            {
+              "text": "until Friday",
+              "tone": "b",
+              "arrow": "up to Friday",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "by Friday",
+            "sub": "latest deadline",
+            "tone": "a",
+            "marker": "Friday 5pm",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "on or before",
+            "blockedLabel": "too late"
+          },
+          {
+            "label": "until Friday",
+            "sub": "continuous duration",
+            "tone": "b",
+            "marker": "Friday 5pm",
+            "splitPct": 75,
+            "okSide": "left",
+            "okLabel": "ongoing up to",
+            "blockedLabel": "stops after"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "by",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for single actions with a limit, and "
+          },
+          {
+            "text": "until",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for continuous states."
+          }
+        ]
+      }
+    },
+    {
+      "id": "half-past-vs-quarter-to",
+      "number": 5,
+      "patternTag": "Spoken clock times",
+      "termA": {
+        "text": "half past",
+        "pos": "time",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "quarter to",
+        "pos": "time",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "The lecture is scheduled for quarter to six, so please don't be late.",
+        "question": "What time does the lecture start?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "5:45",
+            "isCorrect": true,
+            "feedback": "Quarter to six means 15 minutes before six, which is 5:45."
+          },
+          {
+            "id": "opt-b",
+            "label": "6:15",
+            "isCorrect": false,
+            "feedback": "Quarter past six would be 6:15."
+          }
+        ]
+      },
+      "explain": "British and Australian speakers frequently use traditional clock terms. 'Half past' means 30 minutes past, 'quarter to' means 15 minutes before, and 'quarter past' means 15 minutes after.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We will meet at "
+            },
+            {
+              "text": "half past",
+              "tone": "a",
+              "arrow": "5:30",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " five."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The class starts at "
+            },
+            {
+              "text": "quarter to",
+              "tone": "b",
+              "arrow": "4:45",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " five."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "quarter past five",
+            "sub": "5:15",
+            "tone": "a"
+          },
+          {
+            "label": "half past five",
+            "sub": "5:30",
+            "tone": "mid"
+          },
+          {
+            "label": "quarter to six",
+            "sub": "5:45",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Convert spoken times like "
+          },
+          {
+            "text": "quarter to",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to digital formats quickly to avoid writing down the wrong hour."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "Does the train leave at "
+            },
+            {
+              "text": "quarter to",
+              "tone": "b"
+            },
+            {
+              "text": " six?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Actually, it leaves at "
+            },
+            {
+              "text": "half past",
+              "tone": "a"
+            },
+            {
+              "text": " five, so we must arrive early."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a listening transcript",
+    "from": "IELTS Part 1 · Weekend Field Trip Booking Call",
+    "date": "Part 1 · 1 min",
+    "subject": "Group Booking Details",
+    "paragraphs": [
+      [
+        {
+          "text": "Hello, I am calling to book the field trip for our biology club. We need to reserve the lodge for a "
+        },
+        {
+          "text": "fortnight",
+          "entryId": "e1"
+        },
+        {
+          "text": " starting next month. The rate is eighty pounds "
+        },
+        {
+          "text": "per",
+          "entryId": "e2"
+        },
+        {
+          "text": " night, "
+        },
+        {
+          "text": "inclusive",
+          "entryId": "e3"
+        },
+        {
+          "text": " of all meals and equipment hire."
+        }
+      ],
+      [
+        {
+          "text": "We have "
+        },
+        {
+          "text": "thirty",
+          "entryId": "e4"
+        },
+        {
+          "text": " students attending, which is "
+        },
+        {
+          "text": "three quarters",
+          "entryId": "e5"
+        },
+        {
+          "text": " of our total membership. The lodge manager mentioned they can accommodate "
+        },
+        {
+          "text": "approximately",
+          "entryId": "e6"
+        },
+        {
+          "text": " forty guests, so we will have plenty of space."
+        }
+      ],
+      [
+        {
+          "text": "The deposit must be paid soon. It comes to four hundred pounds "
+        },
+        {
+          "text": "in total",
+          "entryId": "e7"
+        },
+        {
+          "text": ". I will transfer the funds directly to your account today."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "fortnight",
+        "pos": "time noun",
+        "meaning": "a period of two weeks (fourteen days)",
+        "commonUse": "Common in British, Australian, and New Zealand English for scheduling.",
+        "watchFor": "Do not confuse with 'fourteen months' or 'forty nights'.",
+        "spokenText": "We will be staying at the research station for a fortnight."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "per",
+        "pos": "rate marker",
+        "meaning": "for each stated unit",
+        "commonUse": "Used to express unit rates like cost per person or speed per hour.",
+        "watchFor": "Distinguish between individual rates and flat group rates.",
+        "spokenText": "The entry fee is ten dollars per student."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "inclusive",
+        "pos": "range marker",
+        "meaning": "including the limits or all mentioned items",
+        "commonUse": "Used for dates (Monday to Friday inclusive) or pricing (all-inclusive).",
+        "watchFor": "Check if endpoints or extra fees are covered in the stated price.",
+        "spokenText": "The price is inclusive of all taxes and service charges."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "thirty",
+        "pos": "number",
+        "meaning": "the number 30",
+        "commonUse": "Used in counts, prices, and ages.",
+        "watchFor": "Listen for the short, unstressed ending to avoid confusing it with thirteen.",
+        "spokenText": "There are thirty seats available on the bus."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "three quarters",
+        "pos": "fraction",
+        "meaning": "three of four equal portions (75% or 0.75)",
+        "commonUse": "Used to describe proportions in academic charts and data reports.",
+        "watchFor": "Do not write 'three point four' or '3/4' if the instructions specify words.",
+        "spokenText": "Three quarters of the participants completed the survey."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "approximately",
+        "pos": "approximation",
+        "meaning": "close to, but not completely accurate or exact",
+        "commonUse": "Used to qualify numbers, dates, or measurements.",
+        "watchFor": "An approximate number should not be recorded as a guaranteed exact figure.",
+        "spokenText": "The lecture will last approximately forty-five minutes."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "in total",
+        "pos": "quantity cue",
+        "meaning": "the combined or whole amount",
+        "commonUse": "Used to sum up individual costs or counts.",
+        "watchFor": "Make sure you write the final sum rather than an individual item price.",
+        "spokenText": "The bill came to fifty pounds in total."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The lecture starts at ",
+        "options": [
+          "quarter to",
+          "quarter past"
+        ],
+        "correct": "quarter to",
+        "after": " eight, meaning 7:45.",
+        "why": "Quarter to eight means 15 minutes before eight, which is 7:45."
+      },
+      {
+        "id": "s2",
+        "before": "We need to submit our lab reports ",
+        "options": [
+          "by",
+          "until"
+        ],
+        "correct": "by",
+        "after": " Friday afternoon.",
+        "why": "By indicates a deadline, whereas until indicates continuous duration."
+      },
+      {
+        "id": "s3",
+        "before": "The ticket costs fifteen pounds ",
+        "options": [
+          "per",
+          "total"
+        ],
+        "correct": "per",
+        "after": " person, so three tickets cost forty-five pounds.",
+        "why": "Per indicates an individual rate that multiplies with the number of people."
+      },
+      {
+        "id": "s4",
+        "before": "The survey showed that ",
+        "options": [
+          "three quarters",
+          "a quarter"
+        ],
+        "correct": "three quarters",
+        "after": " of the participants, or 75%, preferred online learning.",
+        "why": "Three quarters is equivalent to 75%, while a quarter is 25%."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "How much is the deposit?",
+        "options": [
+          "£80",
+          "£30"
+        ],
+        "correct": "£30",
+        "transcript": [
+          {
+            "text": "The total fee is eighty pounds, but the deposit is only "
+          },
+          {
+            "text": "thirty",
+            "tone": "a"
+          },
+          {
+            "text": " pounds."
+          }
+        ],
+        "why": "The speaker contrasts the total fee of eighty pounds with the thirty-pound deposit."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "AU",
+        "question": "When must the application be completed?",
+        "options": [
+          "Thursday",
+          "Friday"
+        ],
+        "correct": "Thursday",
+        "transcript": [
+          {
+            "text": "You can work on it until Friday, but it must be submitted "
+          },
+          {
+            "text": "by Thursday",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The deadline is Thursday, even though the portal remains open until Friday."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The train departs at ",
+      "options": [
+        "half past five",
+        "quarter to five"
+      ],
+      "correct": "half past five",
+      "promptAfter": ", which is 5:30.",
+      "contrastNote": "Half past five means 5:30, whereas quarter to five means 4:45."
+    }
+  },
+  "recap": [
+    {
+      "lead": "thirteen vs thirty",
+      "summary": "Listen for the strong final nasal /n/ and late stress in -teen, and the short, unstressed ending in -ty."
+    },
+    {
+      "lead": "a quarter vs three quarters",
+      "summary": "Instantly map spoken fractions to their decimal (0.25 vs 0.75) or percentage (25% vs 75%) equivalents."
+    },
+    {
+      "lead": "per person vs total fee",
+      "summary": "Distinguish between individual unit rates and flat, all-inclusive group prices."
+    },
+    {
+      "lead": "by Friday vs until Friday",
+      "summary": "Use 'by' for a specific deadline and 'until' for an ongoing duration up to a point."
+    },
+    {
+      "lead": "half past vs quarter to",
+      "summary": "Master traditional British clock terms to correctly identify digital times like 5:30 and 5:45."
+    }
+  ]
+}

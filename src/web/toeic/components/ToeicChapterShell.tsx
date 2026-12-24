@@ -139,8 +139,9 @@ export function ToeicChapterShell({
   if (activeModule) {
     const isAbout = activeModule.part === 0
     const displayTitle = isAbout
-      ? ja ? activeModule.title.ja : activeModule.title.en
-      : `${ja ? activeModule.partTag.ja : activeModule.partTag.en} · ${ja ? activeModule.title.ja : activeModule.title.en}`
+      ? activeModule.title.en
+      : `${activeModule.partTag.en} · ${activeModule.title.en}`
+    const jaSupportTitle = ja ? activeModule.title.ja : null
     const isStudy = isAbout || activeMode === 'study'
 
     return (
@@ -149,11 +150,12 @@ export function ToeicChapterShell({
           <a
             href={toeicHash(section)}
             className="tcc-back-btn"
-            aria-label={ja ? `${sectionMeta.jaTitle}に戻る` : `Back to ${sectionMeta.title}`}
+            aria-label={`Back to ${sectionMeta.title}`}
             onClick={() => audio.stop()}
+            lang="en"
           >
             <ToeicIcon name="chevron-left" />
-            <span>{ja ? sectionMeta.jaTitle : sectionMeta.title}</span>
+            <span>{sectionMeta.title}</span>
           </a>
 
           {!isAbout && (
@@ -165,16 +167,18 @@ export function ToeicChapterShell({
               <a
                 href={toeicHash(section, { mode: 'study', part: activeModule.part })}
                 aria-current={activeMode === 'study' ? 'page' : undefined}
+                lang="en"
               >
                 <ToeicIcon name="book-open" />
-                <span>{ja ? '学習' : 'Study'}</span>
+                <span>Study</span>
               </a>
               <a
                 href={toeicHash(section, { mode: 'practice', part: activeModule.part })}
                 aria-current={activeMode === 'practice' ? 'page' : undefined}
+                lang="en"
               >
                 <ToeicIcon name="headphones" />
-                <span>{ja ? '実践' : 'Practice'}</span>
+                <span>Practice</span>
               </a>
             </nav>
           )}
@@ -184,18 +188,22 @@ export function ToeicChapterShell({
               <button
                 type="button"
                 className="tcc-focus-btn"
-                aria-label={ja ? '集中モードを開く' : 'Open focus mode'}
+                aria-label="Open focus mode"
                 onClick={() => setFocusOpen(true)}
-                title={ja ? '集中モードを開く' : 'Open focus mode'}
+                title="Open focus mode"
+                lang="en"
               >
                 <ToeicFocusIcon />
-                <span>{ja ? '集中' : 'Focus'}</span>
+                <span>Focus</span>
               </button>
             )}
           </div>
         </div>
 
-        <h1 className="tcc-part-heading">{displayTitle}</h1>
+        <div className="tcc-part-heading-wrap">
+          <h1 className="tcc-part-heading" lang="en">{displayTitle}</h1>
+          {jaSupportTitle && <span className="tc-support-sub" lang="ja">{jaSupportTitle}</span>}
+        </div>
 
         {isStudy ? (
           <div className="tcc-scroll-stack">
@@ -222,7 +230,8 @@ export function ToeicChapterShell({
               {partPracticeSets.map((task, idx) => {
                 const record = practiceHistory[task.id]
                 const done = Boolean(record && (record.attempts ?? 0) > 0)
-                const topic = cleanSetTopic(ja && task.jaTitle ? task.jaTitle : task.title)
+                const topicEn = cleanSetTopic(task.title)
+                const topicJa = ja && task.jaTitle ? cleanSetTopic(task.jaTitle) : null
                 const qCount = typeof task.itemCount === 'number' && task.itemCount > 0 ? task.itemCount : null
                 return (
                   <li key={task.id}>
@@ -231,17 +240,20 @@ export function ToeicChapterShell({
                       className={`tcc-set-card${done ? ' is-done' : ''}`}
                     >
                       <div className="tcc-test-card-top">
-                        <span className="tcc-set-pill">{ja ? `セット ${idx + 1}` : `Set ${idx + 1}`}</span>
+                        <span className="tcc-set-pill" lang="en">Set {idx + 1}</span>
                         <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
                       </div>
-                      <strong>{topic}</strong>
+                      <strong lang="en">{topicEn}</strong>
+                      {topicJa && topicJa !== topicEn && (
+                        <span className="tc-support-sub" lang="ja">{topicJa}</span>
+                      )}
                       <div className="tcc-set-card-foot">
                         {done && record && record.total ? (
                           <span className="tcc-set-score">
                             {record.bestCorrect ?? 0}/{record.total}
                           </span>
                         ) : qCount ? (
-                          <span className="tcc-set-meta">{ja ? `${qCount}問` : `${qCount} questions`}</span>
+                          <span className="tcc-set-meta" lang="en">{qCount} questions</span>
                         ) : null}
                       </div>
                     </a>
@@ -317,7 +329,10 @@ export function ToeicChapterShell({
   return (
     <div className={`tc-index-page tcc-section-home is-${section}`}>
       <div className={`tc-skill-header tcc-clean-header is-${section}`}>
-        <h1>{ja ? sectionMeta.jaTitle : sectionMeta.title}</h1>
+        <div>
+          <h1 lang="en">{sectionMeta.title}</h1>
+          {ja && <span className="tc-support-sub" lang="ja">{sectionMeta.jaTitle}</span>}
+        </div>
         <img
           src={section === 'listening' ? REF_ART_SVG.skillListening : REF_ART_SVG.skillReading}
           alt=""
@@ -331,13 +346,16 @@ export function ToeicChapterShell({
         <span className="tcc-about-chip" aria-hidden="true">
           <AboutSectionEmblem section={section} />
         </span>
-        <strong>{ja ? aboutModule.title.ja : aboutModule.title.en}</strong>
+        <div className="tc-bilingual-copy">
+          <strong lang="en">{aboutModule.title.en}</strong>
+          {ja && <span className="tc-support-sub" lang="ja">{aboutModule.title.ja}</span>}
+        </div>
         <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
       </a>
 
       <ul
         className={`tcc-part-grid is-${section === 'listening' ? 'four' : 'three'}`}
-        aria-label={ja ? 'パート一覧' : 'Parts'}
+        aria-label="Parts"
       >
         {partModules.map((mod) => {
           const done = progress.done.includes(mod.id)
@@ -350,15 +368,16 @@ export function ToeicChapterShell({
                 <div className="tcc-part-plate">
                   <ToeicPartArtwork part={mod.part} />
                   {done && (
-                    <span className="tcc-plate-done" aria-label={ja ? '完了' : 'Completed'}>
+                    <span className="tcc-plate-done" aria-label="Completed">
                       <ToeicIcon name="check" />
                     </span>
                   )}
                 </div>
                 <div className="tcc-part-foot">
                   <div className="tcc-part-labels">
-                    <span className="tcc-part-tag">{ja ? mod.partTag.ja : mod.partTag.en}</span>
-                    <strong className="tcc-part-name">{ja ? mod.title.ja : mod.title.en}</strong>
+                    <span className="tcc-part-tag" lang="en">{mod.partTag.en}</span>
+                    <strong className="tcc-part-name" lang="en">{mod.title.en}</strong>
+                    {ja && <span className="tc-part-support" lang="ja">{mod.title.ja}</span>}
                   </div>
                   <ToeicIcon name="arrow-right" className="tcc-card-arrow" />
                 </div>
@@ -368,12 +387,13 @@ export function ToeicChapterShell({
         })}
       </ul>
 
-      <nav className="tcc-entrance-foot" aria-label={ja ? 'セクション模試' : 'Full practice tests'}>
+      <nav className="tcc-entrance-foot" aria-label="Full practice tests">
         <a
           className="tcc-inline-link"
           href={toeicHash('mocks', { form: section === 'listening' ? 'mock-form-01-listening' : 'mock-form-01-reading' })}
+          lang="en"
         >
-          <span>{ja ? `${sectionMeta.jaTitle}本番模試 (100問)` : `Full ${sectionMeta.title.toLowerCase()} test`}</span>
+          <span>Full {sectionMeta.title.toLowerCase()} test</span>
           <ToeicIcon name="arrow-right" />
         </a>
       </nav>

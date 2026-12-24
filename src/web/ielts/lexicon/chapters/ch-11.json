@@ -1,0 +1,1042 @@
+{
+  "id": "11",
+  "domainId": "03",
+  "track": "academic",
+  "title": "Maps, Plans & Process Stages",
+  "subtitle": "Redevelopment verbs, interior vs exterior borders, and sequential vs parallel process steps.",
+  "cards": [
+    {
+      "id": "replace-vs-convert-into",
+      "number": 1,
+      "patternTag": "Map redevelopment",
+      "termA": {
+        "text": "replace",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "convert into",
+        "pos": "v phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The local council decided to completely demolish the old school building and construct a modern sports complex on the exact same site.",
+        "question": "Which verb phrase best describes this redevelopment?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "replace the school with a sports complex",
+            "isCorrect": true,
+            "feedback": "Since the original building is demolished and a new one is built in its place, 'replace' is the correct term."
+          },
+          {
+            "id": "opt-b",
+            "label": "convert the school into a sports complex",
+            "isCorrect": false,
+            "feedback": "We use 'convert into' when the original building's structure is kept but repurposed."
+          }
+        ]
+      },
+      "explain": "Use 'replace' when an existing structure is completely demolished to make way for a new one. Use 'convert into' when the physical structure remains but its internal function or layout is changed.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The disused warehouses were "
+            },
+            {
+              "text": "replaced",
+              "tone": "a",
+              "arrow": "demolished and substituted",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " with a row of modern terraced houses."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The 19th-century factory was "
+            },
+            {
+              "text": "converted into",
+              "tone": "b",
+              "arrow": "repurposed internally",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " luxury loft apartments."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Demolish warehouse",
+            "sub": "Structure gone",
+            "tone": "a"
+          },
+          {
+            "label": "2. Build apartments",
+            "sub": "Replace path",
+            "tone": "a"
+          },
+          {
+            "label": "3. Retain warehouse shell",
+            "sub": "Structure kept",
+            "tone": "b"
+          },
+          {
+            "label": "4. Redesign interior",
+            "sub": "Convert path",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Writing Task 1, look closely at whether the footprint of the building changes. Complete demolition requires "
+          },
+          {
+            "text": "replace",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", whereas structural preservation requires "
+          },
+          {
+            "text": "convert into",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Should I write that they "
+            },
+            {
+              "text": "converted",
+              "tone": "b"
+            },
+            {
+              "text": " the old dockyard into a shopping centre?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, the map shows the dockyard was completely cleared away first, so they actually "
+            },
+            {
+              "text": "replaced",
+              "tone": "a"
+            },
+            {
+              "text": " it with a shopping centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-the-north-of-vs-in-the-north-of",
+      "number": 2,
+      "patternTag": "Outside vs inside",
+      "termA": {
+        "text": "to the north of",
+        "pos": "prep phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "in the north of",
+        "pos": "prep phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "AU",
+        "line": "The map shows a new car park constructed entirely outside the northern boundary wall of the university campus.",
+        "question": "How should you describe the location of this new car park?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It was built to the north of the campus.",
+            "isCorrect": true,
+            "feedback": "Correct. 'To the north of' indicates the car park is outside the campus boundaries."
+          },
+          {
+            "id": "opt-b",
+            "label": "It was built in the north of the campus.",
+            "isCorrect": false,
+            "feedback": "Incorrect. 'In the north of' would mean the car park is inside the northern section of the campus."
+          }
+        ]
+      },
+      "explain": "'To the north of' places an object completely outside the boundary of another area. 'In the north of' places the object inside the northernmost section of that same area.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "A new residential estate was constructed "
+            },
+            {
+              "text": "to the north of",
+              "tone": "a",
+              "arrow": "outside the town boundary",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the town."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A new medical clinic was built "
+            },
+            {
+              "text": "in the north of",
+              "tone": "b",
+              "arrow": "inside the northern sector",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the town."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Spatial Boundaries",
+        "headers": [
+          "Phrase",
+          "Location Relative to Boundary",
+          "Example Map Feature"
+        ],
+        "rows": [
+          {
+            "word": "to the north of",
+            "senseA": "Entirely outside the boundary",
+            "senseB": "A new car park built outside the city wall"
+          },
+          {
+            "word": "in the north of",
+            "senseA": "Inside the northern section",
+            "senseB": "A new playground built inside the park's northern zone"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Using the wrong preposition can completely distort a map description. Always check if the new feature is "
+          },
+          {
+            "text": "outside",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (to the north of) or "
+          },
+          {
+            "text": "inside",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (in the north of) the main boundary."
+          }
+        ]
+      },
+      "notice": {
+        "title": "EXAM TIP: COMPASS DIRECTIONS",
+        "parts": [
+          {
+            "text": "When writing about map changes, avoid vague terms like 'above' or 'at the top of'. Instead, use precise compass terms such as "
+          },
+          {
+            "text": "to the north of",
+            "tone": "a"
+          },
+          {
+            "text": " for external features, and "
+          },
+          {
+            "text": "in the north of",
+            "tone": "b"
+          },
+          {
+            "text": " for internal features."
+          }
+        ]
+      }
+    },
+    {
+      "id": "adjacent-to-vs-surrounded-by",
+      "number": 3,
+      "patternTag": "Border precision",
+      "termA": {
+        "text": "adjacent to",
+        "pos": "adj phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "surrounded by",
+        "pos": "v phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The map shows a school with a small pond bordering its eastern side, while the other three sides are bordered by roads and houses.",
+        "question": "Which description is geographically accurate?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "The school is adjacent to the pond.",
+            "isCorrect": true,
+            "feedback": "Correct. 'Adjacent to' means next to or sharing a border on one side."
+          },
+          {
+            "id": "opt-b",
+            "label": "The school is surrounded by the pond.",
+            "isCorrect": false,
+            "feedback": "Incorrect. 'Surrounded by' means enclosed on all sides, which is not the case here."
+          }
+        ]
+      },
+      "explain": "Use 'adjacent to' when two features are next to each other or share a common border. Use 'surrounded by' only when a feature is completely enclosed on all sides by another element.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The new car park is located "
+            },
+            {
+              "text": "adjacent to",
+              "tone": "a",
+              "arrow": "next to / bordering",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the main terminal building."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The small island is completely "
+            },
+            {
+              "text": "surrounded by",
+              "tone": "b",
+              "arrow": "enclosed on all sides",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " water."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Analyzing Map Borders",
+        "rows": [
+          {
+            "source": "The lake borders the school on its eastern and southern sides.",
+            "claim": "The school is surrounded by the lake.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "The school is only adjacent to the lake on two sides, not enclosed on all sides."
+          },
+          {
+            "source": "A circular ring of trees was planted around the entire perimeter of the playground.",
+            "claim": "The playground is surrounded by trees.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "The trees enclose the playground completely on all sides."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful not to exaggerate spatial relationships. If a building is next to a forest, it is "
+          },
+          {
+            "text": "adjacent to",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " it, not "
+          },
+          {
+            "text": "surrounded by",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " it."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Can I say the residential area is "
+            },
+            {
+              "text": "surrounded by",
+              "tone": "b"
+            },
+            {
+              "text": " trees?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Only if the trees are on all sides. Looking at the map, they are only on the east, so it is just "
+            },
+            {
+              "text": "adjacent to",
+              "tone": "a"
+            },
+            {
+              "text": " the woods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaporate-vs-condense",
+      "number": 4,
+      "patternTag": "Process cycles",
+      "termA": {
+        "text": "evaporate",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "condense",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "In the water purification process, the liquid is first heated to turn it into steam, which is then cooled down in a separate chamber to turn it back into pure liquid water.",
+        "question": "What are the correct terms for these two stages?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "evaporate then condense",
+            "isCorrect": true,
+            "feedback": "Correct. Heating liquid to gas is evaporating; cooling gas to liquid is condensing."
+          },
+          {
+            "id": "opt-b",
+            "label": "condense then evaporate",
+            "isCorrect": false,
+            "feedback": "Incorrect. Condensing is the cooling phase, and evaporating is the heating phase."
+          }
+        ]
+      },
+      "explain": "'Evaporate' refers to the physical process where a liquid turns into a gas or vapour, usually through heating. 'Condense' refers to the opposite process, where a gas cools down and turns back into a liquid.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The mixture is heated, causing the water to "
+            },
+            {
+              "text": "evaporate",
+              "tone": "a",
+              "arrow": "liquid turns to vapour",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " and leave the solid salt behind."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "As the hot steam cools in the pipe, it begins to "
+            },
+            {
+              "text": "condense",
+              "tone": "b",
+              "arrow": "vapour turns to liquid",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " back into pure water."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Apply heat to liquid",
+            "sub": "Temperature rises",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Liquid turns to gas",
+            "sub": "Evaporate",
+            "tone": "a"
+          },
+          {
+            "label": "3. Cool the gas",
+            "sub": "Temperature drops",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Gas turns to liquid",
+            "sub": "Condense",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In natural or industrial process diagrams, look for temperature changes. Heating leads to "
+          },
+          {
+            "text": "evaporation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", while cooling leads to "
+          },
+          {
+            "text": "condensation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "title": "PROCESS DIAGRAM VOCABULARY",
+        "parts": [
+          {
+            "text": "When describing the water cycle or distillation, make sure to use active verbs. Water does not just disappear; it "
+          },
+          {
+            "text": "evaporates",
+            "tone": "a"
+          },
+          {
+            "text": " into the atmosphere, where it will eventually "
+          },
+          {
+            "text": "condense",
+            "tone": "b"
+          },
+          {
+            "text": " to form clouds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "subsequently-vs-simultaneously",
+      "number": 5,
+      "patternTag": "Step timing",
+      "termA": {
+        "text": "subsequently",
+        "pos": "adv",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "simultaneously",
+        "pos": "adv",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "AU",
+        "line": "In the recycling plant, the glass bottles are sorted by colour. At the exact same time, the plastic containers are sorted on a parallel conveyor belt.",
+        "question": "Which adverb correctly describes how these two sorting tasks occur?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "simultaneously",
+            "isCorrect": true,
+            "feedback": "Correct. 'Simultaneously' means happening at the exact same time."
+          },
+          {
+            "id": "opt-b",
+            "label": "subsequently",
+            "isCorrect": false,
+            "feedback": "Incorrect. 'Subsequently' means happening afterward, in sequence."
+          }
+        ]
+      },
+      "explain": "Use 'subsequently' to describe an action that happens after a previous event in a sequence. Use 'simultaneously' to describe two or more actions happening at the exact same time.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The metal is melted and "
+            },
+            {
+              "text": "subsequently",
+              "tone": "a",
+              "arrow": "afterward / next",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " poured into moulds to cool."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "The liquid is heated while "
+            },
+            {
+              "text": "simultaneously",
+              "tone": "b",
+              "arrow": "at the same time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " being stirred by a mechanical arm."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "subsequently",
+            "sub": "Happens after the previous step",
+            "tone": "a",
+            "marker": "Step 2",
+            "splitPct": 60,
+            "okSide": "right",
+            "okLabel": "Next stage",
+            "blockedLabel": "Same time"
+          },
+          {
+            "label": "simultaneously",
+            "sub": "Happens at the exact same time",
+            "tone": "b",
+            "marker": "Step 1b",
+            "splitPct": 0,
+            "okSide": "left",
+            "okLabel": "Parallel",
+            "blockedLabel": "Sequential"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "To score highly in coherence and cohesion, vary your transition words. Use "
+          },
+          {
+            "text": "subsequently",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for sequential stages, and "
+          },
+          {
+            "text": "simultaneously",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for parallel steps."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Does the crushing of the glass happen "
+            },
+            {
+              "text": "subsequently",
+              "tone": "a"
+            },
+            {
+              "text": " to the washing stage?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, they must be washed first, and "
+            },
+            {
+              "text": "subsequently",
+              "tone": "a"
+            },
+            {
+              "text": " crushed. They are not done "
+            },
+            {
+              "text": "simultaneously",
+              "tone": "b"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In a Task 1 report",
+    "from": "IELTS Academic Task 1 · Harbour Redevelopment & Glass Recycling Summary",
+    "date": "Part 1 · 20 mins",
+    "subject": "Sample Report Excerpts",
+    "paragraphs": [
+      [
+        {
+          "text": "The map illustrates how the old industrial harbour was redeveloped. The disused docklands were cleared to "
+        },
+        {
+          "text": "make way for",
+          "entryId": "e1"
+        },
+        {
+          "text": " a modern marina. A new residential block was "
+        },
+        {
+          "text": "constructed",
+          "entryId": "e2"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "to the north of",
+          "entryId": "e3"
+        },
+        {
+          "text": " the main canal, while the old customs house was "
+        },
+        {
+          "text": "converted into",
+          "entryId": "e4"
+        },
+        {
+          "text": " a maritime museum."
+        }
+      ],
+      [
+        {
+          "text": "In the recycling process, glass bottles are first "
+        },
+        {
+          "text": "sorted",
+          "entryId": "e5"
+        },
+        {
+          "text": " by colour. "
+        },
+        {
+          "text": "Subsequently",
+          "entryId": "e6"
+        },
+        {
+          "text": ", they "
+        },
+        {
+          "text": "pass through",
+          "entryId": "e7"
+        },
+        {
+          "text": " a crushing machine to be broken into cullet. This material is then heated in a furnace until it melts, allowing it to be reshaped into new jars."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "make way for",
+        "pos": "v phrase",
+        "meaning": "be removed to permit another thing to be built or placed",
+        "commonUse": "The old houses were demolished to make way for a new highway.",
+        "watchFor": "Ensure the old item is the one being removed, and the new item follows the phrase.",
+        "spokenText": "The old warehouse was demolished to make way for a new car park."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "construct",
+        "pos": "v",
+        "meaning": "build or erect something physical",
+        "commonUse": "A new bridge was constructed across the river.",
+        "watchFor": "Do not confuse the verb construct with the noun construction.",
+        "spokenText": "They plan to construct a new medical centre near the school."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "to the north of",
+        "pos": "prep phrase",
+        "meaning": "positioned northward relative to and outside of another feature",
+        "commonUse": "The car park was built to the north of the main building.",
+        "watchFor": "Do not confuse with 'in the north of', which means inside the northern section.",
+        "spokenText": "The new park is located to the north of the city centre."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "convert into",
+        "pos": "v phrase",
+        "meaning": "change the function or form of an existing structure into another",
+        "commonUse": "The old factory was converted into luxury apartments.",
+        "watchFor": "Use 'convert into', not 'converted as' or 'converted to be'.",
+        "spokenText": "The council decided to convert the old library into a community hub."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "sort",
+        "pos": "v",
+        "meaning": "organise items into groups based on shared characteristics",
+        "commonUse": "The waste materials are sorted into plastic, paper, and glass.",
+        "watchFor": "Sorting is categorising, not cleaning or washing.",
+        "spokenText": "The machines automatically sort the bottles by colour."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "subsequently",
+        "pos": "adv",
+        "meaning": "happening after an earlier event in a sequence",
+        "commonUse": "The raw materials are washed and subsequently dried.",
+        "watchFor": "Marks chronological order, not a cause-and-effect relationship.",
+        "spokenText": "The mixture is heated and subsequently cooled to form a solid."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "pass through",
+        "pos": "v phrase",
+        "meaning": "move through a device, stage, or physical space",
+        "commonUse": "The liquid must pass through a fine filter to remove impurities.",
+        "watchFor": "Distinguish from 'pass into', which means entering and staying in a container.",
+        "spokenText": "The waste water passes through several filtration stages."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The old warehouse was ",
+        "options": [
+          "replaced",
+          "converted into"
+        ],
+        "correct": "replaced",
+        "after": " a modern apartment building, which required demolishing the entire original structure.",
+        "why": "Since the original structure was completely demolished, 'replaced' is the correct verb."
+      },
+      {
+        "id": "s2",
+        "before": "The map shows a new car park built ",
+        "options": [
+          "to the north of",
+          "in the north of"
+        ],
+        "correct": "to the north of",
+        "after": " the city, completely outside the municipal boundary line.",
+        "why": "'To the north of' indicates a location entirely outside the boundary."
+      },
+      {
+        "id": "s3",
+        "before": "Because the school is bordered by the river on only one side, it is ",
+        "options": [
+          "adjacent to",
+          "surrounded by"
+        ],
+        "correct": "adjacent to",
+        "after": " the water.",
+        "why": "'Adjacent to' is correct because the school is only next to the water, not enclosed on all sides."
+      },
+      {
+        "id": "s4",
+        "before": "During the purification stage, the water is heated to ",
+        "options": [
+          "evaporate",
+          "condense"
+        ],
+        "correct": "evaporate",
+        "after": " into steam, leaving impurities behind.",
+        "why": "Heating liquid to turn it into steam is the process of evaporation."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What will happen to the old railway station structure?",
+        "options": [
+          "It will be demolished and replaced.",
+          "It will be preserved and repurposed."
+        ],
+        "correct": "It will be preserved and repurposed.",
+        "transcript": [
+          {
+            "text": "In the proposed plan, the old railway station will be "
+          },
+          {
+            "text": "converted into",
+            "tone": "a"
+          },
+          {
+            "text": " a community centre."
+          }
+        ],
+        "why": "'Convert into' implies keeping the existing structure and changing its function."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "Do the sorting and transferring happen at the same time?",
+        "options": [
+          "Yes, they occur simultaneously.",
+          "No, one happens after the other."
+        ],
+        "correct": "No, one happens after the other.",
+        "transcript": [
+          {
+            "text": "After the raw materials are sorted, they are "
+          },
+          {
+            "text": "subsequently",
+            "tone": "a"
+          },
+          {
+            "text": " transferred to the melting chamber."
+          }
+        ],
+        "why": "'Subsequently' indicates a sequential order, meaning one event happens after the other."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The town planners decided to ",
+      "options": [
+        "replace",
+        "convert into"
+      ],
+      "correct": "replace",
+      "promptAfter": " the old factory with a public park, meaning the factory will be completely torn down.",
+      "contrastNote": "Use 'replace' when the old structure is completely removed to make room for something new; use 'convert into' when the original structure is kept but its function changes."
+    }
+  },
+  "recap": [
+    {
+      "lead": "replace vs convert into",
+      "summary": "Replace means to demolish and build something new; convert into means to keep the structure but change its use."
+    },
+    {
+      "lead": "to the north of vs in the north of",
+      "summary": "To the north of means outside the boundary; in the north of means inside the northern section of the boundary."
+    },
+    {
+      "lead": "adjacent to vs surrounded by",
+      "summary": "Adjacent to means next to or bordering; surrounded by means completely enclosed on all sides."
+    },
+    {
+      "lead": "evaporate vs condense",
+      "summary": "Evaporate is liquid turning to gas via heating; condense is gas turning to liquid via cooling."
+    },
+    {
+      "lead": "subsequently vs simultaneously",
+      "summary": "Subsequently means happening next in sequence; simultaneously means happening at the exact same time."
+    }
+  ]
+}

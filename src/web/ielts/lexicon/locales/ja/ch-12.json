@@ -1,0 +1,356 @@
+{
+  "cards": [
+    {
+      "id": "salutation-alignment",
+      "patternTag": "書き出しと結びの言葉",
+      "question": "どの書き出し（敬辞）と結びの言葉の組み合わせを使用すべきですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Dear Sir or Madam / Yours faithfully",
+          "feedback": "受取人の名前がわからない場合は、'Dear Sir or Madam'で書き出し、'Yours faithfully'で結びます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "Dear Ms Sato / Yours sincerely",
+          "feedback": "名前が提供されている、または判明している場合にのみ、具体的な名前と'Yours sincerely'を使用します。"
+        }
+      ],
+      "explain": "フォーマルなIELTSジェネラル・トレーニングのレターでは、受取人が不明な場合は'Dear Sir or Madam'と'Yours faithfully'が必要です。受取人の名前がわかっている場合は、敬称と苗字に加えて'Yours sincerely'を使用する必要があります。",
+      "heroGlosses": [
+        "マネージャーの名前が書かれていなかったため、私はDear Sir or Madamで書き始め、Yours faithfullyで締めくくりました。",
+        "私は手紙の宛先をDear Ms Satoとし、Yours sincerelyで結びました。"
+      ],
+      "heroArrows": [
+        [
+          "受取人が不明な場合"
+        ],
+        [
+          "受取人の名前がわかっている場合"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "書き出しと結びの言葉の整合性",
+        "headers": [
+          "受取人の状態",
+          "書き出し（敬辞）",
+          "結びの言葉"
+        ],
+        "rows": [
+          {
+            "senseA": "Dear Sir or Madam",
+            "senseB": "Yours faithfully"
+          },
+          {
+            "senseA": "Dear Ms Sato / Mr Smith",
+            "senseB": "Yours sincerely"
+          },
+          {
+            "senseA": "Dear Ken",
+            "senseB": "Best wishes / Warm regards"
+          }
+        ]
+      },
+      "note": "常に書き出しの敬辞と正しい結びの言葉を一致させてください。受取人が不明な場合はYours faithfullyを、名前がわかっている場合はYours sincerelyを使用します。",
+      "dialogueGlosses": [],
+      "noticeGloss": "地方自治体宛ての手紙を書いてください。担当者の名前がわからない場合は、Dear Sir or Madamで始めてください。"
+    },
+    {
+      "id": "polite-firmness",
+      "patternTag": "礼儀正しい毅然とした態度",
+      "question": "毅然としつつも、礼儀正しくフォーマルなトーンを維持している表現はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "I would appreciate it if you could resolve this today.",
+          "feedback": "これは毅然としており、フォーマルかつ礼儀正しいため、適切なレジスター（言葉遣い）として高いスコアにつながります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "I demand that you resolve this today.",
+          "feedback": "これは攻撃的で無礼に聞こえるため、トーンの評価でスコアが下がる可能性があります。"
+        }
+      ],
+      "explain": "フォーマルな苦情の手紙では、礼儀正しく毅然とした態度が求められます。'I would appreciate'のような表現は、敵対的に聞こえることなく緊急性を伝えることができますが、'I demand'は求められる礼儀正しいトーンに反します。",
+      "heroGlosses": [
+        "この件につきまして、迅速にご対応いただけますと幸いです。",
+        "対立的な印象を与えすぎるため、I demand a refund（返金を要求する）と書くのは避けてください。"
+      ],
+      "heroArrows": [
+        [
+          "礼儀正しい依頼"
+        ],
+        [
+          "攻撃的なトーン"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "礼儀正しい毅然とした態度 vs 要求",
+        "headers": [
+          "トーン",
+          "表現例",
+          "IELTSへの影響"
+        ],
+        "rows": [
+          {
+            "senseA": "I would appreciate it if you could...",
+            "senseB": "タスク達成度とトーンで高得点"
+          },
+          {
+            "senseA": "I demand that you immediately...",
+            "senseB": "不適切なレジスターによりスコア低下"
+          }
+        ]
+      },
+      "note": "無礼な要求に頼ることなく威厳を保つために、仮定法を用いた依頼表現を使用しましょう。",
+      "dialogueGlosses": [
+        "敷金の返還を求めるには、どのように書けばよいですか？",
+        "'I demand'（要求する）ではなく、'I would appreciate the return of my deposit'（返還していただけますと幸いです）と書きましょう。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "complaint-resolution",
+      "patternTag": "苦情の解決",
+      "question": "物理的な問題そのものを修正・解決することを表す動詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "rectify",
+          "feedback": "rectifyは、不具合や誤りを修正または解決することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "compensate",
+          "feedback": "compensateは、損失や不便に対して補償（支払いなど）をすることを意味します。"
+        }
+      ],
+      "explain": "'rectify'は不具合や誤りを修正または解決することを意味します。'compensate'は、損失や不便を補うために金銭的またはその他の補償を提供することを意味します。",
+      "heroGlosses": [
+        "配管の不具合を解決するために、直ちに対策を講じます。",
+        "航空会社は手荷物の遅延に対して私たちに補償することに同意しました。"
+      ],
+      "heroArrows": [
+        [
+          "不具合を修正する"
+        ],
+        [
+          "損失に対して支払う"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 不具合の報告",
+            "sub": "大家や管理人に通知する"
+          },
+          {
+            "label": "2. 是正（rectify）",
+            "sub": "欠陥を修理または修正する"
+          },
+          {
+            "label": "3. 補償（compensate）",
+            "sub": "発生した追加の損失に対して支払う"
+          }
+        ]
+      },
+      "note": "物理的または事務的な修正を求める場合はrectifyを、金銭的な払い戻しを求める場合はcompensateを使用してください。",
+      "dialogueGlosses": [
+        "大家さんは天井の水漏れを直して（rectify）くれますか？",
+        "はい、そして台無しになったカーペットについても補償（compensate）しなければなりません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "problem-nouns",
+      "patternTag": "問題を指す名詞",
+      "question": "列車の運行スケジュールのシステム的な乱れを最もよく表す名詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "disruption",
+          "feedback": "disruptionは、サービスやスケジュールのシステム的な中断や混乱を指します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "inconvenience",
+          "feedback": "inconvenienceは、個人に生じる個人的な迷惑や不便を指します。"
+        }
+      ],
+      "explain": "サービス、スケジュール、システムなどへのシステム的な中断には'disruption'を使用します。個人に生じる迷惑、トラブル、または余計な手間には'inconvenience'を使用します。",
+      "heroGlosses": [
+        "この遅延によりご不便（inconvenience）をおかけしましたことをお詫び申し上げます。",
+        "嵐により、地域の鉄道網に深刻な混乱（disruption）が生じました。"
+      ],
+      "heroArrows": [
+        [
+          "個人的な迷惑"
+        ],
+        [
+          "システム的な崩壊・混乱"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "問題を指す名詞の対比",
+        "headers": [
+          "名詞",
+          "焦点",
+          "代表的な文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "個人的なトラブルや迷惑",
+            "senseB": "顧客への謝罪"
+          },
+          {
+            "senseA": "システムやスケジュールの崩壊・混乱",
+            "senseB": "列車の遅延、停電"
+          }
+        ]
+      },
+      "note": "顧客が感じる個人的な不便（inconvenience）と、サービスに影響を与えるシステム的な混乱（disruption）を区別しましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "ノーザン線の現在の運行乱れ（disruption）によりご不便（inconvenience）をおかけすることをお詫び申し上げます。"
+    },
+    {
+      "id": "register-alignment",
+      "patternTag": "レジスター（言葉遣い）の整合性",
+      "question": "非常にフォーマルな依頼に最も適している表現はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "at your earliest convenience",
+          "feedback": "これは、行動を促すための標準的で礼儀正しいフォーマルな表現です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "as soon as possible",
+          "feedback": "これは、ビジネス文書においては要求が強すぎるように聞こえたり、カジュアルすぎたりする場合があります。"
+        }
+      ],
+      "explain": "'At your earliest convenience'（ご都合のつき次第お早めに）は、行動を促すための標準的で礼儀正しいフォーマルな表現です。'As soon as possible'（できるだけ早く、またはASAP）は、ビジネス文書においては要求が強すぎるように聞こえたり、カジュアルすぎたりする場合があります。",
+      "heroGlosses": [
+        "署名済みの契約書をご都合のつき次第お早めにご返送ください。",
+        "引っ越しを手伝ってもらえるかどうか、できるだけ早く教えてください。"
+      ],
+      "heroArrows": [
+        [
+          "礼儀正しいフォーマルな依頼"
+        ],
+        [
+          "カジュアル / 緊急"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "レジスターの整合性",
+        "headers": [
+          "表現",
+          "レジスター",
+          "最適な使用場面"
+        ],
+        "rows": [
+          {
+            "senseA": "非常にフォーマル",
+            "senseB": "役所、大家、大学宛ての手紙"
+          },
+          {
+            "senseA": "中立 / 緊急",
+            "senseB": "セミフォーマルな手紙、または友人への個人的な手紙"
+          }
+        ]
+      },
+      "note": "依頼の緊急度をレジスターに合わせてください。フォーマルな手紙にはat your earliest convenienceを使用し、個人向けやカジュアルな手紙にはas soon as possibleを残しておきましょう。",
+      "dialogueGlosses": [
+        "できるだけ早く（ASAP）返信を求めるべきですか？",
+        "いいえ、フォーマルさを保つために'at your earliest convenience'と書きましょう。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "ジェネラル・トレーニング（GT）のレターにて",
+    "subject": "賃貸アパートの暖房の不具合",
+    "paragraphGlosses": [
+      "Dear Sir or Madam, 私のアパートの暖房設備について苦情を申し上げたく、お手紙を差し上げております。",
+      "月曜日にシステムが故障し、深刻な支障（disruption）が生じ、居間を暖めることができなくなりました。",
+      "ご都合のつき次第お早めに、この不具合を解決（rectify）していただけますと幸いです。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "受取人の名前がわからない場合に使用されるフォーマルな挨拶",
+        "watchFor": "手紙の最後には、必ず'Yours faithfully'を組み合わせてください。"
+      },
+      "e2": {
+        "meaning": "何かに対する不満やいら立ちを表現すること",
+        "watchFor": "'complain for'や'make a complain'と言わないように注意してください。"
+      },
+      "e3": {
+        "meaning": "物事が計画または組織されている方法",
+        "watchFor": "動詞の'arrange'と混同しないようにしてください。"
+      },
+      "e4": {
+        "meaning": "物事の通常の流れや活動が中断されること",
+        "watchFor": "'disruption of'や'disruption for'ではなく、'disruption to'を使用してください。"
+      },
+      "e5": {
+        "meaning": "何かを行う能力、手段、または機会が欠けていること",
+        "watchFor": "常に後ろに動詞の原形を続けてください（例：'unable to attend'）。"
+      },
+      "e6": {
+        "meaning": "〜していただけるとありがたい",
+        "watchFor": "多くの場合、後ろに'it if you could'または直接名詞が続きます。"
+      },
+      "e7": {
+        "meaning": "問題や誤りを修正、解決、または是正すること",
+        "watchFor": "'rectify a chair'（椅子を直す）のような単純な物の物理的な修理には使用しないでください。状況、誤り、またはシステムに対して使用します。"
+      },
+      "e8": {
+        "meaning": "相手にとって都合がよく、適した時期になり次第すぐに",
+        "watchFor": "友人へのカジュアルな手紙では使用しないでください。代わりに'as soon as you can'を使用します。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Dear Sir or Madam'で始まる手紙は、必ず'Yours faithfully'で結ばなければなりません。",
+      "動詞'complain'と一緒に使用する正しい前置詞は'about'です。",
+      "'Rectify'は物理的な不具合を修正または修理することを意味するのに対し、'compensate'は損失に対して支払うことを意味します。",
+      "より緊急性が高くカジュアルな'as soon as possible'よりも、フォーマルな表現として'at your earliest convenience'が好まれます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話し手は何を求めていますか？",
+        "options": [
+          "システムの物理的な修理",
+          "トラブルに対する金銭的な補償"
+        ],
+        "transcriptGloss": "本日、ボイラーの問題を解決（rectify）するために誰かを派遣していただけますと幸いです。",
+        "why": "話し手は金銭的な補償ではなく、修理を依頼するために'rectify the problem'という表現を使用しています。"
+      },
+      {
+        "id": "l2",
+        "question": "話し手はなぜ手紙を書いている（または連絡している）のですか？",
+        "options": [
+          "個人的な不便を報告するため",
+          "システム的なサービスの混乱を報告するため"
+        ],
+        "transcriptGloss": "現在行われている水道工事により、街区全体の供給に大きな混乱（disruption）が生じています。",
+        "why": "話し手は街区全体に影響を与える「供給の混乱（disruption to the supply）」を強調しており、これはシステム的な問題です。"
+      }
+    ],
+    "confusableNote": "軽微な個人的トラブルには'inconvenience'を、システム的または広範囲にわたる中断には'disruption'を使用してください。"
+  },
+  "recap": [
+    "受取人が不明な場合はYours faithfullyを使用し、名前がわかっている場合はYours sincerelyを使用します。",
+    "仮定法を用いた礼儀正しい依頼表現は、攻撃的な要求とは異なり、毅然とした高得点につながるフォーマルなトーンを維持します。",
+    "Rectifyは不具合を修正または修理することを意味し、compensateは損失やトラブルに対して支払うことを意味します。",
+    "Inconvenienceは個人的なトラブルを指し、disruptionはシステム的なサービスの崩壊や混乱を指します。",
+    "At your earliest convenienceは標準的なフォーマルな結びの依頼表現であり、as soon as possibleはカジュアルな表現です。"
+  ]
+}

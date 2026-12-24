@@ -2711,6 +2711,82 @@
   margin: 0;
 }
 
+/* --- IELTS / TOEIC Exam Focus Toggle inside Essential Grammar Hub --- */
+.gm-map-find {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.gm-focus-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--gm-rule);
+  background: var(--gm-sheet);
+  color: var(--gm-muted);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 660;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.gm-focus-switch:hover {
+  color: var(--gm-copy);
+  border-color: color-mix(in srgb, var(--gm-accent) 34%, var(--gm-rule));
+}
+
+.gm-focus-switch.is-active {
+  background: var(--gm-soft);
+  border-color: color-mix(in srgb, var(--gm-accent) 46%, var(--gm-rule));
+  color: var(--gm-accent);
+}
+
+.gm-focus-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gm-muted) 42%, transparent);
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.gm-focus-switch.is-active .gm-focus-dot {
+  background: var(--gm-accent);
+  transform: scale(1.1);
+}
+
+.gm-focus-groups {
+  display: grid;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.gm-empty-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gm-focus-kicker-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: var(--gm-soft);
+  color: var(--gm-accent);
+  border: 1px solid color-mix(in srgb, var(--gm-accent) 26%, transparent);
+}
+
 /* --- Print-Ready A4 Worksheet --- */
 @media print {
   .aw-sidebar,

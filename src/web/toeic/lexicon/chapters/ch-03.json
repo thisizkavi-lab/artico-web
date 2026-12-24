@@ -1,0 +1,964 @@
+{
+  "id": "03",
+  "domainId": "01",
+  "title": "Signs, Access & Photo States",
+  "subtitle": "Part 1 actions and spatial states alongside workplace signs and access notices.",
+  "cards": [
+    {
+      "id": "stacked-spread",
+      "number": 1,
+      "patternTag": "Spatial state",
+      "termA": {
+        "text": "be stacked",
+        "pos": "v phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "be spread out",
+        "pos": "v phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "Look at the documents on the conference table.",
+        "question": "Which statement fits the photograph?",
+        "showRightHalfVisual": true,
+        "choices": [
+          {
+            "id": "stacked",
+            "label": "The documents are stacked in a pile.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Stacked means piled vertically. On the right, they are spread out flat."
+          },
+          {
+            "id": "spread",
+            "label": "The documents are spread out across the table.",
+            "isCorrect": true,
+            "feedback": "Correct. Spread out describes items distributed flat across a surface with space between them."
+          }
+        ]
+      },
+      "explain": "Use be stacked when items are piled directly on top of one another. Use be spread out when items are distributed flat across an area.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The shipping boxes are "
+            },
+            {
+              "text": "stacked",
+              "tone": "a",
+              "arrow": "piled on top",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "vertically",
+              "tone": "a",
+              "arrow": "one above another",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " on the wooden pallet."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Blueprints are "
+            },
+            {
+              "text": "spread out",
+              "tone": "b",
+              "arrow": "laid flat over area",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " across the workbench for the team to review."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/stacked-spread.jpg",
+        "alt": "Shipping boxes stacked vertically on a pallet versus spread out flat across a table",
+        "labelA": "stacked (vertical pile)",
+        "labelB": "spread out (across surface)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1, look for the direction of arrangement. "
+          },
+          {
+            "text": "Vertical layers",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " indicate stacked or piled, while a "
+          },
+          {
+            "text": "flat distribution",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " indicates spread out."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Should I "
+            },
+            {
+              "text": "stack",
+              "tone": "a"
+            },
+            {
+              "text": " these folders on the shelf?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, please leave them "
+            },
+            {
+              "text": "spread out",
+              "tone": "b"
+            },
+            {
+              "text": " so we can compare the figures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lean-stand",
+      "number": 2,
+      "patternTag": "Body position",
+      "termA": {
+        "text": "lean against",
+        "pos": "v phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "stand beside",
+        "pos": "v phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "Look at the technician near the railing.",
+        "question": "Which statement fits the photograph?",
+        "showRightHalfVisual": true,
+        "choices": [
+          {
+            "id": "lean",
+            "label": "The technician is leaning against the railing.",
+            "isCorrect": false,
+            "feedback": "Incorrect. Leaning against requires physical contact. On the right, he is standing upright without touching it."
+          },
+          {
+            "id": "stand",
+            "label": "The technician is standing beside the railing.",
+            "isCorrect": true,
+            "feedback": "Correct. Standing beside means positioned upright next to the object without necessarily resting weight on it."
+          }
+        ]
+      },
+      "explain": "Use lean against when a person or object rests its weight directly on a vertical surface. Use stand beside when standing upright next to something.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "A metal ladder is "
+            },
+            {
+              "text": "leaning against",
+              "tone": "a",
+              "arrow": "resting weight on",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the brick wall of the warehouse."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The safety inspector is "
+            },
+            {
+              "text": "standing beside",
+              "tone": "b",
+              "arrow": "upright next to",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the conveyor belt to monitor operations."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "diptych",
+        "src": "/assets/toeic-lexicon/lean-stand.jpg",
+        "alt": "Worker leaning against a railing versus standing upright beside it",
+        "labelA": "leaning against (touching)",
+        "labelB": "standing beside (upright)"
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "To choose "
+          },
+          {
+            "text": "leaning against",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", there must be clear physical contact where weight is supported. "
+          },
+          {
+            "text": "Standing beside",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " simply denotes proximity."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Safety Committee",
+        "subject": "Warehouse Walkway Rules",
+        "parts": [
+          {
+            "text": "Do not "
+          },
+          {
+            "text": "lean against",
+            "tone": "a"
+          },
+          {
+            "text": " the temporary safety barriers. Always "
+          },
+          {
+            "text": "stand beside",
+            "tone": "b"
+          },
+          {
+            "text": " the designated yellow lines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "reach-for-into",
+      "number": 3,
+      "patternTag": "Action depth",
+      "termA": {
+        "text": "reach for",
+        "pos": "v phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "reach into",
+        "pos": "v phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "CA",
+        "line": "The clerk is reaching into the filing cabinet.",
+        "question": "Is the clerk's hand inside the cabinet?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it is inside",
+            "isCorrect": true,
+            "feedback": "Correct. Reaching into means the hand is extending inside an opening or container."
+          },
+          {
+            "id": "no",
+            "label": "No, just pointing at it",
+            "isCorrect": false,
+            "feedback": "Incorrect. Reaching into requires the hand to enter the interior space of the container."
+          }
+        ]
+      },
+      "explain": "Use reach for when extending an arm toward an external object. Use reach into when the hand actually enters an opening or container.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The office assistant is "
+            },
+            {
+              "text": "reaching for",
+              "tone": "a",
+              "arrow": "extending arm toward",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " a binder on the top shelf."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A mechanic is "
+            },
+            {
+              "text": "reaching into",
+              "tone": "b",
+              "arrow": "hand inside container",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the toolbox to grab a wrench."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Point at",
+            "sub": "Direct finger toward",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Reach for",
+            "sub": "Extend arm toward",
+            "tone": "a"
+          },
+          {
+            "label": "3. Reach into",
+            "sub": "Hand inside opening",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look closely at the hand. If it is "
+          },
+          {
+            "text": "inside a drawer, bag, or box",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", choose reach into. If it is "
+          },
+          {
+            "text": "approaching an object",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " in the open, choose reach for."
+          }
+        ]
+      }
+    },
+    {
+      "id": "seated-take-seat",
+      "number": 4,
+      "patternTag": "State vs Action",
+      "termA": {
+        "text": "be seated",
+        "pos": "v phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "take a seat",
+        "pos": "v phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "Please take a seat while we wait for the director.",
+        "question": "Is this an instruction to sit down?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, sit down now",
+            "isCorrect": true,
+            "feedback": "Correct. Take a seat is an active instruction or action of sitting down."
+          },
+          {
+            "id": "no",
+            "label": "No, carry the chair away",
+            "isCorrect": false,
+            "feedback": "Incorrect. Take a seat means to sit down, not to physically remove a chair."
+          }
+        ]
+      },
+      "explain": "Be seated describes the completed state of sitting. Take a seat describes the transition or action of sitting down.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "All conference participants are "
+            },
+            {
+              "text": "seated",
+              "tone": "a",
+              "arrow": "already sitting down",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " around the main table."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "take a seat",
+              "tone": "b",
+              "arrow": "sit down now",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " in the reception area and fill out this form."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Sitting states in workplace contexts",
+        "headers": [
+          "Phrase",
+          "Grammar Type",
+          "TOEIC Photo Meaning"
+        ],
+        "rows": [
+          {
+            "word": "be seated",
+            "senseA": "passive state",
+            "senseB": "already sitting in a chair"
+          },
+          {
+            "word": "take a seat",
+            "senseA": "active instruction",
+            "senseB": "the action of sitting down"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Part 1 photos, if people are "
+          },
+          {
+            "text": "already sitting",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", they are seated. If they are "
+          },
+          {
+            "text": "in the middle of lowering themselves",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " into a chair, they are taking a seat."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Are the board members "
+            },
+            {
+              "text": "seated",
+              "tone": "a"
+            },
+            {
+              "text": " yet?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Yes, they just "
+            },
+            {
+              "text": "took a seat",
+              "tone": "b"
+            },
+            {
+              "text": " at the table."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face-senses",
+      "number": 5,
+      "patternTag": "Orientation",
+      "termA": {
+        "text": "face",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "face each other",
+        "pos": "v phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The two computer monitors face the window.",
+        "question": "Are the monitors looking at each other?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they point toward the window",
+            "isCorrect": true,
+            "feedback": "Correct. Face means oriented toward a direction, not necessarily toward each other."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are opposite each other",
+            "isCorrect": false,
+            "feedback": "Incorrect. Face each other requires mutual opposite orientation."
+          }
+        ]
+      },
+      "explain": "Face means to be oriented toward a specific object or direction. Face each other means two entities are oriented directly toward one another.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The office desks "
+            },
+            {
+              "text": "face",
+              "tone": "a",
+              "arrow": "oriented toward",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the glass partition overlooking the courtyard."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The two negotiators "
+            },
+            {
+              "text": "face each other",
+              "tone": "b",
+              "arrow": "oriented toward one another",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " across the conference table."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Orientation terms in Part 1",
+        "headers": [
+          "Orientation",
+          "Description",
+          "TOEIC Trap"
+        ],
+        "rows": [
+          {
+            "word": "face the wall",
+            "senseA": "oriented toward the wall",
+            "senseB": "does not mean facing a person"
+          },
+          {
+            "word": "face each other",
+            "senseA": "two people looking at one another",
+            "senseB": "wrong if they sit side-by-side"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with "
+          },
+          {
+            "text": "face each other",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". If two people are sitting side-by-side looking at a screen, they "
+          },
+          {
+            "text": "face the screen",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", not each other."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Facilities Management",
+    "date": "October 14",
+    "subject": "Maintenance Notice: East Wing Access",
+    "paragraphs": [
+      [
+        {
+          "text": "Please be advised that the main passenger elevator is "
+        },
+        {
+          "text": "out of service",
+          "entryId": "outOfService"
+        },
+        {
+          "text": " today because technicians need to "
+        },
+        {
+          "text": "inspect",
+          "entryId": "inspect"
+        },
+        {
+          "text": " the electrical wiring. During this time, the entire shaft area is "
+        },
+        {
+          "text": "under maintenance",
+          "entryId": "underMaintenance"
+        },
+        {
+          "text": ", and entry is restricted to "
+        },
+        {
+          "text": "authorized personnel only",
+          "entryId": "authorizedPersonnelOnly"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "The courtyard is "
+        },
+        {
+          "text": "enclosed",
+          "entryId": "beEnclosed"
+        },
+        {
+          "text": " by a security fence while contractors "
+        },
+        {
+          "text": "install",
+          "entryId": "install"
+        },
+        {
+          "text": " new lighting. Consequently, that path is "
+        },
+        {
+          "text": "temporarily unavailable",
+          "entryId": "temporarilyUnavailable"
+        },
+        {
+          "text": ", so please use the "
+        },
+        {
+          "text": "designated area",
+          "entryId": "designatedArea"
+        },
+        {
+          "text": " instead."
+        }
+      ]
+    ],
+    "entries": {
+      "outOfService": {
+        "id": "outOfService",
+        "term": "out of service",
+        "pos": "phrase",
+        "meaning": "temporarily not operating",
+        "commonUse": "elevator is out of service",
+        "watchFor": "Temporary closure or repair, not permanently removed.",
+        "spokenText": "The main passenger elevator is out of service today."
+      },
+      "inspect": {
+        "id": "inspect",
+        "term": "inspect",
+        "pos": "v",
+        "meaning": "examine carefully",
+        "commonUse": "inspecting equipment",
+        "watchFor": "Do not assume the worker is repairing unless visible.",
+        "spokenText": "Technicians need to inspect the electrical wiring."
+      },
+      "underMaintenance": {
+        "id": "underMaintenance",
+        "term": "under maintenance",
+        "pos": "phrase",
+        "meaning": "currently undergoing work",
+        "commonUse": "the system is under maintenance",
+        "watchFor": "Do not assume it can be used during maintenance.",
+        "spokenText": "The entire shaft area is under maintenance."
+      },
+      "authorizedPersonnelOnly": {
+        "id": "authorizedPersonnelOnly",
+        "term": "authorized personnel only",
+        "pos": "phrase",
+        "meaning": "entry limited to people with permission",
+        "commonUse": "restricted-area sign",
+        "watchFor": "Employment alone does not establish authorization.",
+        "spokenText": "Entry is restricted to authorized personnel only."
+      },
+      "beEnclosed": {
+        "id": "beEnclosed",
+        "term": "be enclosed",
+        "pos": "v phrase",
+        "meaning": "be surrounded or contained by a boundary",
+        "commonUse": "the area is enclosed by a fence",
+        "watchFor": "In correspondence, enclosed can mean included with a letter.",
+        "spokenText": "The courtyard is enclosed by a security fence."
+      },
+      "install": {
+        "id": "install",
+        "term": "install",
+        "pos": "v",
+        "meaning": "put equipment into a usable position",
+        "commonUse": "install new software / fixtures",
+        "watchFor": "Inspecting an already installed light is different.",
+        "spokenText": "Contractors will install new lighting."
+      },
+      "temporarilyUnavailable": {
+        "id": "temporarilyUnavailable",
+        "term": "temporarily unavailable",
+        "pos": "phrase",
+        "meaning": "not obtainable or usable at present",
+        "commonUse": "service is temporarily unavailable",
+        "watchFor": "Not discontinued permanently.",
+        "spokenText": "That path is temporarily unavailable."
+      },
+      "designatedArea": {
+        "id": "designatedArea",
+        "term": "designated area",
+        "pos": "n phrase",
+        "meaning": "space specifically assigned to a purpose",
+        "commonUse": "park in the designated area",
+        "watchFor": "Not any empty space.",
+        "spokenText": "Please use the designated area instead."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The shipping boxes are ",
+        "options": [
+          "stacked",
+          "spread out"
+        ],
+        "correct": "stacked",
+        "after": " in a neat vertical column.",
+        "why": "A vertical column indicates they are piled on top of each other, which means stacked."
+      },
+      {
+        "id": "sl-2",
+        "before": "The worker is ",
+        "options": [
+          "leaning against",
+          "standing beside"
+        ],
+        "correct": "leaning against",
+        "after": " the wall, resting his back against the bricks.",
+        "why": "Resting his back against the bricks indicates physical contact and weight support, which is leaning against."
+      },
+      {
+        "id": "sl-3",
+        "before": "She is ",
+        "options": [
+          "reaching for",
+          "reaching into"
+        ],
+        "correct": "reaching into",
+        "after": " her purse to find her keys, with her hand completely inside.",
+        "why": "Because her hand is completely inside the purse, reaching into is the correct spatial action."
+      },
+      {
+        "id": "sl-4",
+        "before": "The two desks ",
+        "options": [
+          "face",
+          "face each other"
+        ],
+        "correct": "face each other",
+        "after": " so the employees can look directly at one another while working.",
+        "why": "Looking directly at one another indicates mutual opposite orientation, which is face each other."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "Can staff use the elevator right now?",
+        "options": [
+          "No, it is temporarily closed.",
+          "Yes, it is working normally."
+        ],
+        "correct": "No, it is temporarily closed.",
+        "transcript": [
+          {
+            "text": "The main elevator is "
+          },
+          {
+            "text": "out of service",
+            "tone": "a"
+          },
+          {
+            "text": " for the afternoon."
+          }
+        ],
+        "why": "Out of service means temporarily not operating, so staff cannot use it."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What should the visitor do?",
+        "options": [
+          "Sit down and wait.",
+          "Move a chair to another room."
+        ],
+        "correct": "Sit down and wait.",
+        "transcript": [
+          {
+            "text": "Please "
+          },
+          {
+            "text": "take a seat",
+            "tone": "b"
+          },
+          {
+            "text": " in the waiting room."
+          }
+        ],
+        "why": "Take a seat is an instruction to sit down, not to physically move furniture."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The safety officer will ",
+      "options": [
+        "inspect",
+        "expect"
+      ],
+      "correct": "inspect",
+      "promptAfter": " the fire extinguishers tomorrow morning.",
+      "contrastNote": "You saw inspect (examine carefully) in the notice. Expect means to anticipate or look forward to something."
+    }
+  },
+  "recap": [
+    {
+      "lead": "be stacked vs be spread out",
+      "summary": "Stacked indicates vertical layers; spread out indicates flat distribution over an area."
+    },
+    {
+      "lead": "lean against vs stand beside",
+      "summary": "Leaning against requires physical contact and weight support; standing beside is just proximity."
+    },
+    {
+      "lead": "reach for vs reach into",
+      "summary": "Reaching for extends toward an external object; reaching into places the hand inside a container."
+    },
+    {
+      "lead": "be seated vs take a seat",
+      "summary": "Be seated is the completed state of sitting; take a seat is the active transition of sitting down."
+    },
+    {
+      "lead": "face vs face each other",
+      "summary": "Face means oriented toward a direction; face each other requires mutual opposite orientation."
+    }
+  ]
+}

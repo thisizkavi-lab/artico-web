@@ -1,0 +1,1020 @@
+{
+  "id": "16",
+  "domainId": "04",
+  "title": "Events, Public Notices & Clinics",
+  "subtitle": "Conference passes, admission rules, public notices, and appointments.",
+  "cards": [
+    {
+      "id": "exhibition-exhibitor",
+      "number": 1,
+      "patternTag": "Role comparison",
+      "termA": {
+        "text": "exhibition",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "exhibitor",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The exhibition opens to the public at 10 a.m.",
+        "question": "Can a general visitor enter the hall at 9:30 a.m.?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, public entry is at 10 a.m.",
+            "isCorrect": true,
+            "feedback": "Correct. The exhibition itself opens at 10 a.m. Only exhibitors setting up booths can enter earlier."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, doors open early",
+            "isCorrect": false,
+            "feedback": "Incorrect. General public access starts at 10 a.m. Exhibitors have early access for setup."
+          }
+        ]
+      },
+      "explain": "An exhibition is the overall public display event. An exhibitor is a company or person renting a booth to display products.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The art "
+            },
+            {
+              "text": "exhibition",
+              "tone": "a",
+              "arrow": "overall public event",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " will run for three weeks."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Each "
+            },
+            {
+              "text": "exhibitor",
+              "tone": "b",
+              "arrow": "booth operator",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " must set up their stall "
+            },
+            {
+              "text": "before 9 a.m.",
+              "tone": "b",
+              "arrow": "early setup time",
+              "align": "left",
+              "pos": "top"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Exhibition Roles and Access Times",
+        "headers": [
+          "Role / Event",
+          "Access Time",
+          "Primary Purpose"
+        ],
+        "rows": [
+          {
+            "word": "Exhibitor",
+            "senseA": "From 8:00 a.m.",
+            "senseB": "Setting up booths and displays"
+          },
+          {
+            "word": "Exhibition",
+            "senseA": "From 10:00 a.m.",
+            "senseB": "Public viewing and browsing"
+          },
+          {
+            "word": "Organizer",
+            "senseA": "All hours",
+            "senseB": "Managing venue and logistics"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On TOEIC, pay close attention to "
+          },
+          {
+            "text": "who is allowed",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " in early. Exhibitors get early access to prepare their "
+          },
+          {
+            "text": "booths",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", while general attendees must wait."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Are you attending the trade "
+            },
+            {
+              "text": "exhibition",
+              "tone": "a"
+            },
+            {
+              "text": " as a visitor?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "No, our firm is an "
+            },
+            {
+              "text": "exhibitor",
+              "tone": "b"
+            },
+            {
+              "text": " this year, so we have a booth in Hall B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "admission-registration",
+      "number": 2,
+      "patternTag": "Action vs fee",
+      "termA": {
+        "text": "admission fee",
+        "pos": "n phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "registration",
+        "pos": "n",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "CA",
+        "line": "Registration is required online before you pay the admission fee at the door.",
+        "question": "Does signing up online complete your entry payment?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, payment is separate",
+            "isCorrect": true,
+            "feedback": "Correct. Registration is the act of signing up; the admission fee is the actual payment required to enter."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, registration covers it",
+            "isCorrect": false,
+            "feedback": "Incorrect. Registration only collects your details; you must still pay the admission fee."
+          }
+        ]
+      },
+      "explain": "Registration is the process of signing up or enrolling. The admission fee is the monetary charge to enter the venue.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Please complete your "
+            },
+            {
+              "text": "registration",
+              "tone": "b",
+              "arrow": "sign-up process",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " online."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "admission fee",
+              "tone": "a",
+              "arrow": "entry price",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is waived for all "
+            },
+            {
+              "text": "ticket holders",
+              "tone": "a",
+              "arrow": "pre-paid guests",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Registration",
+            "sub": "Submit online form",
+            "tone": "b"
+          },
+          {
+            "label": "2. Confirmation",
+            "sub": "Receive email code",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Admission Fee",
+            "sub": "Pay entry price",
+            "tone": "a"
+          },
+          {
+            "label": "4. Venue Entry",
+            "sub": "Collect name badge",
+            "tone": "mid"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch out for "
+          },
+          {
+            "text": "free admission",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " offers. Even if admission is free, "
+          },
+          {
+            "text": "advance registration",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " might still be mandatory to secure a spot."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Event Coordinator · Tech Summit",
+        "subject": "Entry Requirements",
+        "parts": [
+          {
+            "text": "While "
+          },
+          {
+            "text": "registration",
+            "tone": "b"
+          },
+          {
+            "text": " must be completed online, the "
+          },
+          {
+            "text": "admission fee",
+            "tone": "a"
+          },
+          {
+            "text": " will be collected at the main desk."
+          }
+        ]
+      }
+    },
+    {
+      "id": "postmark-deadline",
+      "number": 3,
+      "patternTag": "Limit & time",
+      "termA": {
+        "text": "postmarked by",
+        "pos": "phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "registration deadline",
+        "pos": "n phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "US",
+        "line": "Applications must be postmarked by October 10.",
+        "question": "Does the application have to arrive at the office by October 10?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, it just needs to be mailed by then",
+            "isCorrect": true,
+            "feedback": "Spot on. Postmarked by means the postal service stamps it on or before that date. It can arrive later."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, it must be on the desk",
+            "isCorrect": false,
+            "feedback": "Incorrect. Postmarked refers to the date stamped by the post office when mailed, not the arrival date."
+          }
+        ]
+      },
+      "explain": "Postmarked by means the mail must be processed by the post office by that date. A registration deadline is the final cutoff for receipt.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Your form must be "
+            },
+            {
+              "text": "postmarked by",
+              "tone": "a",
+              "arrow": "stamped by postal service",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the cutoff date."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The final "
+            },
+            {
+              "text": "registration deadline",
+              "tone": "b",
+              "arrow": "absolute cutoff time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is next Friday."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Postmarked by Oct 10",
+            "sub": "Mailed and stamped by post office",
+            "tone": "a",
+            "marker": "Oct 10",
+            "splitPct": 50,
+            "okSide": "left",
+            "okLabel": "Valid",
+            "blockedLabel": "Invalid"
+          },
+          {
+            "label": "Registration Deadline",
+            "sub": "Must arrive at office",
+            "tone": "b",
+            "marker": "Oct 15",
+            "splitPct": 75,
+            "okSide": "left",
+            "okLabel": "Accepted",
+            "blockedLabel": "Closed"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If a notice says "
+          },
+          {
+            "text": "postmarked by",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", the physical arrival date does not disqualify you, as long as the "
+          },
+          {
+            "text": "postal service",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " stamped it in time."
+          }
+        ]
+      }
+    },
+    {
+      "id": "keynote-moderator",
+      "number": 4,
+      "patternTag": "Role contrast",
+      "termA": {
+        "text": "keynote address",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "moderator",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "The moderator will introduce the guest speaker for the keynote address.",
+        "question": "Will the moderator deliver the main speech?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, they only facilitate",
+            "isCorrect": true,
+            "feedback": "Correct. The moderator guides the session and introduces speakers, while the guest speaker delivers the keynote address."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they give the talk",
+            "isCorrect": false,
+            "feedback": "Incorrect. The moderator facilitates the event; they do not deliver the primary keynote address."
+          }
+        ]
+      },
+      "explain": "The keynote address is the principal opening speech of an event. A moderator is the person who facilitates discussions or introduces speakers.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Dr. Vance delivered the "
+            },
+            {
+              "text": "keynote address",
+              "tone": "a",
+              "arrow": "main opening speech",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " on green energy."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "moderator",
+              "tone": "b",
+              "arrow": "discussion facilitator",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " kept the panel discussion on schedule."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Conference Roles & Formats",
+        "headers": [
+          "Session Type",
+          "Lead Role",
+          "Main Function"
+        ],
+        "rows": [
+          {
+            "word": "Keynote Address",
+            "senseA": "Presenter / Speaker",
+            "senseB": "Delivers the central opening speech"
+          },
+          {
+            "word": "Panel Discussion",
+            "senseA": "Moderator",
+            "senseB": "Guides conversation among experts"
+          },
+          {
+            "word": "Workshop",
+            "senseA": "Instructor",
+            "senseB": "Leads interactive training tasks"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse the "
+          },
+          {
+            "text": "moderator",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " with the main presenter. The moderator's job is to manage time, ask questions, and introduce the "
+          },
+          {
+            "text": "speaker",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Who is giving the "
+            },
+            {
+              "text": "keynote address",
+              "tone": "a"
+            },
+            {
+              "text": " at the convention?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The CEO will speak, and our PR director will act as the "
+            },
+            {
+              "text": "moderator",
+              "tone": "b"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interval-intermission",
+      "number": 5,
+      "patternTag": "Two workplace senses",
+      "termA": {
+        "text": "interval",
+        "pos": "n",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "intermission",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "US",
+        "line": "Drinks will be served in the lobby during the intermission.",
+        "question": "When can guests get drinks?",
+        "choices": [
+          {
+            "id": "break",
+            "label": "During the performance break",
+            "isCorrect": true,
+            "feedback": "Correct. Intermission is the scheduled break between the parts of a play, concert, or musical."
+          },
+          {
+            "id": "after",
+            "label": "Only after the show ends",
+            "isCorrect": false,
+            "feedback": "Incorrect. Intermission is a temporary break in the middle of the show, not the end."
+          }
+        ]
+      },
+      "explain": "An intermission is a short break between parts of a theatrical performance. An interval can mean a break in a show, but also refers to measured periods of time between events.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Buses depart at "
+            },
+            {
+              "text": "regular intervals",
+              "tone": "a",
+              "arrow": "measured periods of time",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of fifteen minutes."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "During the "
+            },
+            {
+              "text": "intermission",
+              "tone": "b",
+              "arrow": "theater performance break",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", audience members can buy programs."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Theater Performance",
+            "sub": "Intermission break in the middle",
+            "tone": "b",
+            "marker": "Intermission",
+            "splitPct": 50,
+            "okSide": "right",
+            "okLabel": "Act 2",
+            "blockedLabel": "Act 1"
+          },
+          {
+            "label": "Shuttle Bus Service",
+            "sub": "Departures at fixed intervals",
+            "tone": "a",
+            "marker": "15 min",
+            "splitPct": 30,
+            "okSide": "right",
+            "okLabel": "Next Bus",
+            "blockedLabel": "Departed"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "While both words can mean a break, "
+          },
+          {
+            "text": "intermission",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is specifically used for performances, plays, and concerts. Use "
+          },
+          {
+            "text": "interval",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for spacing in time or distance."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Events Committee · Municipal Office",
+    "date": "October 12",
+    "subject": "Annual Community Convention Guidelines",
+    "paragraphs": [
+      [
+        {
+          "text": "We are pleased to announce that the annual "
+        },
+        {
+          "text": "convention",
+          "entryId": "convention"
+        },
+        {
+          "text": " will take place at the city "
+        },
+        {
+          "text": "auditorium",
+          "entryId": "auditorium"
+        },
+        {
+          "text": " on November 5. To ensure a smooth flow, all "
+        },
+        {
+          "text": "attendees",
+          "entryId": "attendees"
+        },
+        {
+          "text": " must present their "
+        },
+        {
+          "text": "visitor's pass",
+          "entryId": "visitorsPass"
+        },
+        {
+          "text": " at the entrance."
+        }
+      ],
+      [
+        {
+          "text": "Please note that "
+        },
+        {
+          "text": "advance registration",
+          "entryId": "advanceRegistration"
+        },
+        {
+          "text": " is required to attend the afternoon "
+        },
+        {
+          "text": "seminar",
+          "entryId": "seminar"
+        },
+        {
+          "text": ". Space is limited, so we encourage you to complete the "
+        },
+        {
+          "text": "submission form",
+          "entryId": "submissionForm"
+        },
+        {
+          "text": " early. Remember to keep your personal "
+        },
+        {
+          "text": "valuables",
+          "entryId": "valuables"
+        },
+        {
+          "text": " with you at all times during the event."
+        }
+      ]
+    ],
+    "entries": {
+      "convention": {
+        "id": "convention",
+        "term": "convention",
+        "pos": "n",
+        "meaning": "large organized gathering, often members of industry/group",
+        "commonUse": "annual convention",
+        "watchFor": "Convention can also mean a shared custom; location indicates event sense.",
+        "spokenText": "The annual convention will take place at the city auditorium."
+      },
+      "auditorium": {
+        "id": "auditorium",
+        "term": "auditorium",
+        "pos": "n",
+        "meaning": "large room/hall intended for audiences",
+        "commonUse": "meet in auditorium",
+        "watchFor": "Auditorium is not the same as a speaker's private office.",
+        "spokenText": "The convention will be held in the main auditorium."
+      },
+      "attendees": {
+        "id": "attendees",
+        "term": "attendee",
+        "pos": "n",
+        "meaning": "individual who attends an event",
+        "commonUse": "registered attendees",
+        "watchFor": "Attendee does not mean staff, organizer, or presenter.",
+        "spokenText": "All attendees must present their pass at the entrance."
+      },
+      "visitorsPass": {
+        "id": "visitorsPass",
+        "term": "visitor's pass",
+        "pos": "n phrase",
+        "meaning": "temporary authorization for visitor access",
+        "commonUse": "obtain a visitor's pass",
+        "watchFor": "A visitor's pass may not authorize access to restricted rooms.",
+        "spokenText": "Please present your visitor's pass at the entrance."
+      },
+      "advanceRegistration": {
+        "id": "advanceRegistration",
+        "term": "advance registration",
+        "pos": "n phrase",
+        "meaning": "registering before start date",
+        "commonUse": "advance registration is required",
+        "watchFor": "Required means mandatory; registration on arrival will not be accepted.",
+        "spokenText": "Advance registration is required to attend the afternoon seminar."
+      },
+      "seminar": {
+        "id": "seminar",
+        "term": "seminar",
+        "pos": "n",
+        "meaning": "organized instructional or discussion event",
+        "commonUse": "attend a seminar",
+        "watchFor": "A seminar is not synonymous with a trade exhibition.",
+        "spokenText": "Space is limited for the afternoon seminar."
+      },
+      "submissionForm": {
+        "id": "submissionForm",
+        "term": "submission form",
+        "pos": "n phrase",
+        "meaning": "form used for providing required information",
+        "commonUse": "complete submission form",
+        "watchFor": "Form completion may not replace actual material requirements.",
+        "spokenText": "Please complete the submission form early."
+      },
+      "valuables": {
+        "id": "valuables",
+        "term": "valuables",
+        "pos": "plural n",
+        "meaning": "belongings of high monetary or personal value",
+        "commonUse": "keep valuables with you",
+        "watchFor": "Belongings can be left only under stated rules; valuables are an exception.",
+        "spokenText": "Remember to keep your personal valuables with you."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The trade ",
+        "options": [
+          "exhibition",
+          "exhibitor"
+        ],
+        "correct": "exhibition",
+        "after": " features over fifty companies displaying new software.",
+        "why": "The sentence refers to the overall event, so exhibition is correct."
+      },
+      {
+        "id": "sl-2",
+        "before": "To secure your seat, please complete your ",
+        "options": [
+          "registration",
+          "admission fee"
+        ],
+        "correct": "registration",
+        "after": " using our online portal.",
+        "why": "Completing a process refers to registration, not the fee itself."
+      },
+      {
+        "id": "sl-3",
+        "before": "All mail-in entries must be ",
+        "options": [
+          "postmarked by",
+          "registration deadline"
+        ],
+        "correct": "postmarked by",
+        "after": " November 1 to be eligible for the drawing.",
+        "why": "Postmarked by is the correct phrase used for mail-in dates."
+      },
+      {
+        "id": "sl-4",
+        "before": "The ",
+        "options": [
+          "moderator",
+          "keynote address"
+        ],
+        "correct": "moderator",
+        "after": " will facilitate the question-and-answer session after the presentations.",
+        "why": "A person who facilitates a session is a moderator."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is required of the exhibitors?",
+        "options": [
+          "They must set up their booths before the public arrives.",
+          "They must buy tickets at the main box office."
+        ],
+        "correct": "They must set up their booths before the public arrives.",
+        "transcript": [
+          {
+            "text": "All "
+          },
+          {
+            "text": "exhibitors",
+            "tone": "a"
+          },
+          {
+            "text": " are requested to complete their booth setup before the doors open to the public."
+          }
+        ],
+        "why": "Exhibitors are the booth operators who set up early, not general public ticket buyers."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "When will the break occur?",
+        "options": [
+          "Between the two acts of the play.",
+          "After the final curtain call."
+        ],
+        "correct": "Between the two acts of the play.",
+        "transcript": [
+          {
+            "text": "Refreshments will be available in the gallery during the "
+          },
+          {
+            "text": "intermission",
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "Intermission refers to the scheduled break in the middle of a performance."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The board members agreed that the proposed policy was highly ",
+      "options": [
+        "effective",
+        "affective"
+      ],
+      "correct": "effective",
+      "promptAfter": " at reducing workplace conflicts.",
+      "contrastNote": "Effective (with an 'e') means successful in producing a desired result. Affective (with an 'a') relates to moods, feelings, and attitudes."
+    }
+  },
+  "recap": [
+    {
+      "lead": "exhibition vs exhibitor",
+      "summary": "An exhibition is the public event; an exhibitor is the business displaying products at a booth."
+    },
+    {
+      "lead": "admission fee vs registration",
+      "summary": "Registration is the act of signing up; the admission fee is the cost to enter."
+    },
+    {
+      "lead": "postmarked by vs registration deadline",
+      "summary": "Postmarked by refers to the date stamped on mail; registration deadline is the final cutoff for receipt."
+    },
+    {
+      "lead": "keynote address vs moderator",
+      "summary": "The keynote address is the main speech; the moderator is the person who guides the discussion."
+    },
+    {
+      "lead": "interval vs intermission",
+      "summary": "Intermission is a break in a performance; interval refers to measured periods of time or general gaps."
+    }
+  ]
+}

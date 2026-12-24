@@ -1,0 +1,336 @@
+{
+  "cards": [
+    {
+      "id": "percentage-points-vs-percent",
+      "patternTag": "绝对值与相对值",
+      "question": "哪个术语准确地描述了这10%的绝对差距？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "上升了10个百分点",
+          "feedback": "正确。这衡量了两个百分比之间的绝对差值。"
+        },
+        {
+          "id": "opt-b",
+          "label": "上升了10%",
+          "feedback": "错误。在20%的基数上上升10%仅等于22%。"
+        }
+      ],
+      "explain": "使用 percentage points（百分点）来表示两个百分比之间的绝对差值。使用 percent（百分比）来表示基于初始值的相对变化。",
+      "heroGlosses": [
+        "市场份额增长了十个百分点，从20%上升到30%。",
+        "这一转变代表比原始基数增长了百分之五十。"
+      ],
+      "heroArrows": [
+        [
+          "绝对差值"
+        ],
+        [
+          "相对增长"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "市场份额变化 (2020至2025)",
+        "takeaway": "从20%到30%的变化是增加了10个百分点，但相对增长了50%。",
+        "bars": [
+          {
+            "note": "基数"
+          },
+          {
+            "note": "+10个百分点 / +50%相对增长"
+          }
+        ]
+      },
+      "note": "在写作第一部分（Task 1）中，务必区分绝对百分点差距与相对百分比变化，以避免事实性错误。",
+      "dialogueGlosses": [
+        "当利率从4%升至6%时，我应该写利率增长了2%吗？",
+        "不，这实际上是增长了两个百分点，也就是50%的相对增长。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "account-for-vs-consist-of",
+      "patternTag": "整体与部分的方向",
+      "question": "哪个动词正确对应了从部分（可再生能源）到整体（40%）的方向？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "account for",
+          "feedback": "正确。部分（可再生能源）占整体的一部分。"
+        },
+        {
+          "id": "opt-b",
+          "label": "consist of",
+          "feedback": "错误。整体由部分组成，而不是部分由整体组成。"
+        }
+      ],
+      "explain": "部分占整体的特定份额（account for）。相反，整体由其组成部分构成（consist of）。",
+      "heroGlosses": [
+        "风能和太阳能占了能源结构近一半的比例。",
+        "整个能源结构由化石燃料和可再生能源组成。"
+      ],
+      "heroArrows": [
+        [
+          "占一定份额"
+        ],
+        [
+          "由……组成"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "整体与部分动词的方向",
+        "headers": [
+          "动词",
+          "主语 (左)",
+          "宾语 (右)"
+        ],
+        "rows": [
+          {
+            "senseA": "部分 / 份额",
+            "senseB": "整体 / 总计"
+          },
+          {
+            "senseA": "整体 / 总计",
+            "senseB": "部分 / 组成成分"
+          }
+        ]
+      },
+      "note": "请记住，部分占一定份额（account for），而整体由部分组成（consist of）。",
+      "dialogueGlosses": [
+        "我可以写学生群体占三个主要人口统计组吗？",
+        "不行，学生群体是由这些组组成的（consist of），而这些组占了总体的比例（account for）。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "threefold-vs-by-a-third",
+      "patternTag": "倍数与分数",
+      "question": "哪个术语准确地描述了这一特定增长？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "threefold",
+          "feedback": "正确。从30跃升到90是三倍增长（乘以3）。"
+        },
+        {
+          "id": "opt-b",
+          "label": "by a third",
+          "feedback": "错误。增长三分之一只会让3000万增加到4000万。"
+        }
+      ],
+      "explain": "像 -fold 这样的后缀表示乘数（threefold = 三倍/乘以三）。而像 'by a third' 这样的分数短语意味着增加原始值的三分之一（约33.3%）。",
+      "heroGlosses": [
+        "十年间，农产品出口增长了三倍。",
+        "供应中断后，小麦价格上涨了三分之一。"
+      ],
+      "heroArrows": [
+        [
+          "乘以 3"
+        ],
+        [
+          "增长了 33.3%"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "倍数与分数的对比",
+        "takeaway": "Threefold（三倍）将数值扩大到300%，而 by a third（三分之一）则是在基数上精确增加33.3%。",
+        "bars": [
+          {
+            "note": "起点"
+          },
+          {
+            "note": "乘以 3"
+          },
+          {
+            "note": "增加 33.3%"
+          }
+        ]
+      },
+      "note": "请注意，-fold 倍数词是乘以总量，而分数增长则是增加原始值的一部分。",
+      "dialogueGlosses": [
+        "生产率比原始水平增长了三倍。",
+        "这意味着它变成了原来的三倍，而增长三分之一仅仅是增加了33%。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "fewer-vs-less",
+      "patternTag": "可数与不可数",
+      "question": "哪个词正确修饰了 'private vehicles'（可数复数）？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "fewer",
+          "feedback": "正确。'Vehicles' 是可数复数名词，因此必须使用 'fewer'。"
+        },
+        {
+          "id": "opt-b",
+          "label": "less",
+          "feedback": "错误。'Less' 仅用于不可数名词，如 'traffic' 或 'congestion'。"
+        }
+      ],
+      "explain": "对于可以单独计数的事物（复数名词），使用 'fewer'。对于无法单独计数的连续物质、时间或金钱，使用 'less'。",
+      "heroGlosses": [
+        "降低限速后，该市记录的事故减少了。",
+        "工业部门本季度消耗的电量减少了。"
+      ],
+      "heroArrows": [
+        [
+          "可数复数"
+        ],
+        [
+          "不可数物质"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "可数与不可数限定词",
+        "headers": [
+          "限定词",
+          "名词类型",
+          "示例"
+        ],
+        "rows": [
+          {
+            "senseA": "复数可数",
+            "senseB": "更少的通勤者，更少的汽车"
+          },
+          {
+            "senseA": "不可数 / 物质",
+            "senseB": "更少的交通流量，更少的能源"
+          }
+        ]
+      },
+      "note": "务必将 fewer 与复数名词搭配，将 less 与不可数名词搭配，以保持语法准确性。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "just-under-vs-just-over",
+      "patternTag": "网格线取整",
+      "question": "在学术报告中你应该如何书写，以保持诚实且准确的估算？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "just under 40%",
+          "feedback": "正确。39.2%非常接近40%，但略低于它。"
+        },
+        {
+          "id": "opt-b",
+          "label": "just over 40%",
+          "feedback": "错误。39.2%低于40%，因此使用 'just over' 在事实层面上是错误的。"
+        }
+      ],
+      "explain": "对于略低于主要网格线的值，使用 'just under'（例如，针对40%的网格线，数值为38%到39%）。对于略高于网格线的值，使用 'just over'（例如41%到42%）。",
+      "heroGlosses": [
+        "该公司获得了略低于百分之四十的市场份额。",
+        "该项目花费了略多于五百万英镑。"
+      ],
+      "heroArrows": [
+        [
+          "略低于"
+        ],
+        [
+          "略高于"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "38%至39%范围",
+            "okLabel": "诚实的估算",
+            "blockedLabel": "高估"
+          },
+          {
+            "sub": "41%至42%范围",
+            "okLabel": "诚实的估算",
+            "blockedLabel": "低估"
+          }
+        ]
+      },
+      "note": "使用 just under 和 just over 来描述网格线附近的数值，而无需猜测精确的小数点。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在写作第一部分报告中",
+    "subject": "家庭太阳能与热泵的普及率",
+    "paragraphGlosses": [
+      "2020年，郊区绿色技术的普及呈现出明显的趋势。安装太阳能电池板的家庭比例略低于百分之四十，而热泵的安装率则明显较低。事实上，热泵确实仅占家庭供暖系统的一小部分。",
+      "到2025年，太阳能电池板的普及率增长到百分之四十五，上升了五个百分点。相比之下，热泵安装率经历了小幅增长，达到百分之十二。尽管有所增长，热泵仍然落后于太阳能电池板，使用热泵的家庭比例不足百分之十五。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "整体中的比例或份额，以百分比表示",
+        "watchFor": "不要在没有前置数字的情况下使用 'percent'；应使用 'percentage' 作为名词。"
+      },
+      "e2": {
+        "meaning": "略低于特定的数量或比例",
+        "watchFor": "仅在数值非常接近时使用（例如，针对40%使用38%或39%）。"
+      },
+      "e3": {
+        "meaning": "构成或组成一个整体",
+        "watchFor": "Constitute 是 make up 的正式同义词；部分构成（constitute）整体。"
+      },
+      "e4": {
+        "meaning": "两个百分比之间的算术差值",
+        "watchFor": "不要混淆 percentage points（绝对差值）与 percent（相对变化）。"
+      },
+      "e5": {
+        "meaning": "数值或数量上小幅到中幅的上升",
+        "watchFor": "不要用于剧烈或微不足道的变化；它暗示着温和且明显的上升。"
+      },
+      "e6": {
+        "meaning": "未能跟上其他事物的步伐；处于较低水平",
+        "watchFor": "确保该对比有显示出明显差距的数据支持。"
+      },
+      "e7": {
+        "meaning": "较少数量的可数项目",
+        "watchFor": "不要与不可数名词连用；应使用 less than。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "从10%到15%的变化是5个百分点的绝对增长，而不是5%的相对增长。",
+      "部分（学生）占整体（人口）的特定份额。",
+      "从10跃升到30是三倍的乘数增长，而增长三分之一只会达到1330万。",
+      "'Delays' 是可数复数名词，需要使用 'fewer' 而不是 'less'。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言者关于预算变化说了什么？",
+        "options": [
+          "预算增长了50%",
+          "预算增加了5个百分点"
+        ],
+        "transcriptGloss": "研发拨款占总支出的比例从10%上升到15%，这是百分之五十的相对增长。",
+        "why": "从10%增加到15%是基于原始10%基数的50%相对增长。"
+      },
+      {
+        "id": "l2",
+        "question": "哪项陈述符合发言者对团队的描述？",
+        "options": [
+          "该团队占五位专家",
+          "该团队由五位专家组成"
+        ],
+        "transcriptGloss": "我们的研发部门由五位负责管理所有数据分析的高级专家组成。",
+        "why": "整体（部门）由其组成部分（专家）构成。"
+      }
+    ],
+    "confusableNote": "将 'number of' 与可数名词（如 'vehicles'）连用，将 'amount of' 与不可数名词（如 'traffic'）连用。"
+  },
+  "recap": [
+    "使用 percentage points 表示百分比之间的绝对差值，使用 percent 表示相对变化。",
+    "部分占总体的特定份额（account for），而总体由其组成部分构成（consist of）。",
+    "Threefold 将基数乘以三，而 by a third 则增加约33.3%。",
+    "Fewer 修饰可数复数名词，而 less 修饰不可数物质名词。",
+    "在图表上，使用这些短语对主要网格线附近的数值进行诚实且准确的估算。"
+  ]
+}

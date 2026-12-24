@@ -1,0 +1,352 @@
+{
+  "cards": [
+    {
+      "id": "conversely-vs-nevertheless",
+      "patternTag": "対比と譲歩",
+      "question": "直接的に反対の状況を導入するのに適した副詞はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "conversely",
+          "feedback": "Converselyは、直前に述べられた状況とは直接的に反対の状況を導入します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "nevertheless",
+          "feedback": "Neverthelessは譲歩を表し、「この障害にもかかわらず、主な主張は依然として正しい」という意味で使われます。"
+        }
+      ],
+      "explain": "Converselyは状況の完全な反転や反対の視点を示します。Neverthelessは、ある点を認めつつも、それに関わらず主要な主張が真実であることを主張します。",
+      "heroGlosses": [
+        "北部地域は深刻な干ばつに見舞われました。逆に（conversely）、南部は前例のない洪水に苦しみました。",
+        "資金は極めて限られていました。それにもかかわらず（nevertheless）、研究者たちは予定通りに研究を完了しました。"
+      ],
+      "heroArrows": [
+        [
+          "反対のやり方で"
+        ],
+        [
+          "この事実にもかかわらず"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "対比と譲歩の接続語",
+        "headers": [
+          "接続語",
+          "文法機能",
+          "論理的関係"
+        ],
+        "rows": [
+          {
+            "senseA": "副詞（文接続詞）",
+            "senseB": "直接的に反対の状況を導入する"
+          },
+          {
+            "senseA": "副詞（文接続詞）",
+            "senseB": "ある点を認めつつ、主要な事実を主張する"
+          }
+        ]
+      },
+      "note": "2つの反対の傾向を比較する場合はconverselyを使い、障害に屈しない姿勢を示す場合はneverthelessを使用してください。",
+      "dialogueGlosses": [
+        "データによると、都市部の学校は予算が増加しました。逆に（conversely）、農村部の学校は予算が削減されました。",
+        "それは事実ですが、彼らはそれにもかかわらず（nevertheless）、試験の全体的な合格率を向上させることができました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "provided-that-vs-unless",
+      "patternTag": "条件",
+      "question": "助成金が取り消される原因となる、否定的な例外を導入する接続詞はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "unless",
+          "feedback": "Unlessは「〜でなければ」を意味し、計画を無効にする唯一の条件を導入します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "provided that",
+          "feedback": "Provided thatは「〜という条件で」を意味するため、これを選ぶと助成金を受け取れないことが条件になってしまいます。"
+        }
+      ],
+      "explain": "Provided thatは、ある結果が生じるために必要な肯定的な条件を設定します。Unlessは否定的な例外、つまり満たされた場合に結果を妨げる条件を導入します。",
+      "heroGlosses": [
+        "入門コースを修了しているという条件で（provided that）、上級セミナーに参加することができます。",
+        "追加の公的資金を確保できなければ（unless）、プロジェクトは失敗するでしょう。"
+      ],
+      "heroArrows": [
+        [
+          "〜という条件で"
+        ],
+        [
+          "〜でなければ"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "肯定的な条件",
+            "okLabel": "承認",
+            "blockedLabel": "却下"
+          },
+          {
+            "sub": "否定的な例外",
+            "okLabel": "承認",
+            "blockedLabel": "中止"
+          }
+        ]
+      },
+      "note": "タスク2では、必要な政策の概要を説明する際にprovided thatを使い、潜在的な失敗を警告する際にunlessを使用してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "学生は、学部長から事前に書面による免除を受けていない限り（unless）、フルタイムの学習量を維持しているという条件で（provided that）、地域助成金を受け取る資格があります。"
+    },
+    {
+      "id": "pose-a-threat-vs-raise-a-concern",
+      "patternTag": "エッセイのコロケーション",
+      "question": "能動的で物理的な危険に対して、最も自然な動詞と名詞のコロケーションはどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "pose a threat",
+          "feedback": "Pose a threatは、物理的または構造的な危険をもたらすことを表す標準的な学術的コロケーションです。"
+        },
+        {
+          "id": "opt-b",
+          "label": "raise a concern",
+          "feedback": "人間は懸念を提起します（raise concerns）が、無生物の危険要因は脅威をもたらします（pose threats）。"
+        }
+      ],
+      "explain": "Hazards, trends, or actionsは、何かに脅威（pose a threat）やリスクをもたらします。People, reports, or findingsは、問題について懸念（raise a concern）や疑問を提起します。",
+      "heroGlosses": [
+        "規制されていない産業排出物は、地域の生物多様性に脅威をもたらします（pose a threat）。",
+        "学生数の急激な減少は、大学管理者の間で確かに懸念を提起しました（raise a concern）。"
+      ],
+      "heroArrows": [
+        [
+          "危険をもたらす"
+        ],
+        [
+          "懸念を引き起こす"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "自然な学術的コロケーション",
+        "headers": [
+          "動詞",
+          "自然な名詞コロケーション",
+          "不自然な組み合わせを避ける"
+        ],
+        "rows": [
+          {
+            "senseA": "a threat（脅威）, a risk（リスク）, a challenge（課題）",
+            "senseB": "pose + 悪いこと"
+          },
+          {
+            "senseA": "a concern（懸念）, a question（疑問）, an objection（異議）",
+            "senseB": "raise + 問題"
+          },
+          {
+            "senseA": "funding（資金）, resources（資源）, budget（予算）",
+            "senseB": "give money（お金を与える）"
+          },
+          {
+            "senseA": "a gap（格差）, a divide（分断）, a difference（違い）",
+            "senseB": "close a space（空間を閉じる）"
+          }
+        ]
+      },
+      "note": "pose a threatやraise a concernのような正確な動詞と名詞のペアを使用することで、語彙力（Lexical Resource）のスコアを向上させることができます。",
+      "dialogueGlosses": [
+        "自動化された製造業の台頭は、地域の雇用に脅威をもたらしますか（pose a threat）？",
+        "確かに懸念は提起されます（raise a concern）が、多くの経済学者はそれが新しい技術的な役割も生み出すと考えています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "this-trend-vs-this",
+      "patternTag": "明確な指示対象",
+      "question": "曖昧さを避け、最も明確な結束性を提供する選択肢はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "This trend",
+          "feedback": "「this」を「trend」のような要約名詞と組み合わせることで、指示対象が明確かつ正確になります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "This",
+          "feedback": "「this」単独での使用は、読者が「これ」が何を指しているのかを推測しなければならないため、文法的に曖昧になる可能性があります。"
+        }
+      ],
+      "explain": "「this」を単独で代名詞として使用すると、指示対象の曖昧さが生じがちです。「this」を要約名詞（例: this trend, this policy, this approach）と組み合わせることで、先行詞が明確になり、一貫性と結束性（Coherence and Cohesion）の評価が高まります。",
+      "heroGlosses": [
+        "教職に就く卒業生が減少しています。この傾向（This trend）は、深刻な学校の人員不足を招く可能性があります。",
+        "議会はビニール袋を禁止しました。この政策（This policy）により、地域の埋め立てゴミが即座に削減されました。"
+      ],
+      "heroArrows": [
+        [
+          "明確な要約名詞"
+        ],
+        [
+          "明確な要約名詞"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "結束性と指示対象の質",
+        "rows": [
+          {
+            "why": "「this」は何を指しているのでしょうか？増税、タイミング、それとも税率でしょうか？"
+          },
+          {
+            "why": "「policy」を加えることで、先行詞が即座に明確になります。"
+          }
+        ]
+      },
+      "note": "結束性でバンド7以上を獲得するには、曖昧な「this」の使用を「this trend」や同様の要約名詞に置き換えてください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "受験者は指示対象の弱さで減点されることがよくあります。段落の最後を「This leads to problems.」のような曖昧な文で終わらせることは避けてください。代わりに「This trend leads to financial instability」と書くことで、より高い一貫性（Coherence）のスコアを確保できます。"
+    },
+    {
+      "id": "result-in-vs-stem-from",
+      "patternTag": "因果関係の方向",
+      "question": "緑地が健康増進の原因であることを正しく示すフレーズはどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "result in",
+          "feedback": "Result inは「〜を引き起こす」を意味します（原因 result in 結果）。"
+        },
+        {
+          "id": "opt-b",
+          "label": "stem from",
+          "feedback": "Stem fromは「〜に起因する」を意味するため（結果 stem from 原因）、ここでは論理的な方向が逆になってしまいます。"
+        }
+      ],
+      "explain": "Result inは原因から結果へと進みます。Stem fromは結果から原因へと遡ります。これらの動詞を逆にすると、論理的な議論が完全にひっくり返ってしまいます。",
+      "heroGlosses": [
+        "不十分に計画されたインフラは、慢性的な交通渋滞を引き起こす（result in）可能性があります。",
+        "多くの健康問題は、座りがちなライフスタイルに起因（stem from）しています。"
+      ],
+      "heroArrows": [
+        [
+          "原因（〜につながる）"
+        ],
+        [
+          "結果（〜に起因する）"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 原因",
+            "sub": "例: 豪雨"
+          },
+          {
+            "label": "2. results in",
+            "sub": "直接〜につながる"
+          },
+          {
+            "label": "3. 結果",
+            "sub": "例: 局所的な洪水"
+          },
+          {
+            "label": "4. stems from",
+            "sub": "方向を逆にする"
+          }
+        ]
+      },
+      "note": "因果関係の方向が正しいか確認してください。「A results in B」はAが原因であることを意味し、「B stems from A」もAが原因であることを意味します。",
+      "dialogueGlosses": [
+        "大気質の悪化は、入院率の上昇を引き起こしますか（result in）？",
+        "はい、およびそれらの呼吸器系の問題は、多くの場合、近くの重工業の排出物に起因（stem from）しています。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "タスク2の段落にて",
+    "subject": "リモートワークと地方都市の経済",
+    "paragraphGlosses": [
+      "現在、多くの政府が農村地域の活性化のためにリモートワークを推奨しています。分散化が都市経済を弱体化させると主張する批評家もいる一方で（while）、地方都市は新しい住民の流入から恩恵を受けている（benefit from）と指摘する人々もいます。このアプローチ（This approach）は、地元企業を活性化させるだけでなく、長い通勤時間に耐える必要がなくなった従業員の労働条件（working conditions）をも改善します。",
+      "他方で（On the other hand）、この移行を支えるためには農村部のインフラをアップグレードする必要があります。都市部では高速インターネットが広く普及していますが（although）、多くの遠隔地では依然として信頼性の高い接続が不足しています。地方自治体がデジタルアクセスの問題に対処しなければ（address an issue）、都市部の交通渋滞（traffic congestion）の緩和による環境上のメリットは、地方の非効率性によって相殺されてしまうでしょう。"
+    ],
+    "entries": {
+      "while": {
+        "meaning": "対比または同時進行の節を導入します",
+        "watchFor": "「while」は「同時に」という意味も持つため、対比が明確であることを確認してください。"
+      },
+      "benefit-from": {
+        "meaning": "何かから利益や恩恵を受け取ります",
+        "watchFor": "他動詞としての「benefit」（例: 「This policy benefits the community」）と混同しないようにしてください。"
+      },
+      "this-approach": {
+        "meaning": "直前に述べられた方法や戦略を指します",
+        "watchFor": "具体的な方法が前の文で明確に定義されていることを確認してください。"
+      },
+      "working-conditions": {
+        "meaning": "仕事の環境や状況を指します",
+        "watchFor": "職場の一般的な状態を指す場合は、常に複数形になります。"
+      },
+      "on-the-other-hand": {
+        "meaning": "対比される点や視点を導入します",
+        "watchFor": "議論の最初の側面を提示する前に使用しないでください。"
+      },
+      "although": {
+        "meaning": "譲歩または対比の節を導入します",
+        "watchFor": "同じ節をつなぐために、同じ文の中で「although」と「but」を併用することは避けてください。"
+      },
+      "address-an-issue": {
+        "meaning": "特定の問題に対処または対応します",
+        "watchFor": "問題に対処する（addressing an issue）とは、それに向けて一歩を踏み出すことを意味し、必ずしも完全に解決することを意味するわけではありません。"
+      },
+      "traffic-congestion": {
+        "meaning": "道路上での車両の移動速度の低下や停滞を指します",
+        "watchFor": "不可算名詞であるため、「traffic congestions」と言わないように注意してください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Neverthelessが正しいのは、多額の投資にもかかわらず苦戦したという譲歩を示しているためです。",
+      "Provided thatは、承認が行われるために必要な肯定的な条件を導入します。",
+      "Result inは、政策から好ましい効果への因果関係の方向を正しく示しています。",
+      "This decisionは、指示対象の曖昧さを避けるために要約名詞を使用しており、これはIELTSのライティングで好まれます。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "資金調達とプロジェクトの成功にはどのような関係がありますか？",
+        "options": [
+          "追加の資金を受け取ったため、プロジェクトは成功しました。",
+          "追加の資金を受け取れなかったにもかかわらず、プロジェクトは成功しました。"
+        ],
+        "transcriptGloss": "私たちは追加の資源を要求しましたが、それにもかかわらず（nevertheless）、当初の予算内で予定通りにプロジェクトを完了することができました。",
+        "why": "Neverthelessは、追加の資源を得られなかったにもかかわらずプロジェクトを完了したことを示しています。"
+      },
+      {
+        "id": "l2",
+        "question": "どのような条件で校外学習は中止になりますか？",
+        "options": [
+          "金曜日に大雨が降った場合。",
+          "承諾書が提出されない場合。"
+        ],
+        "transcriptGloss": "保護者が水曜日までに署名済みの承諾書を提出し忘れない限り（unless）、校外学習は予定通り実施されます。",
+        "why": "Unlessは、旅行を中止にする否定的な例外（承諾書の未提出）を導入します。"
+      }
+    ],
+    "confusableNote": "人間や出来事は懸念を提起します（raise concerns）が、物理的な危険要因や直接的な危険は脅威をもたらします（pose threats）。"
+  },
+  "recap": [
+    "Converselyは直接的に反対の状況を導入します。Neverthelessは、ある点を認めつつも、障害に関わらず主要な事実を主張します。",
+    "Provided thatは結果に対する肯定的な条件を設定します。Unlessはそれを無効にする否定的な例外を導入します。",
+    "危険要因は対象に脅威をもたらします（pose a threat）。個人や調査結果は問題について懸念を提起します（raise a concern）。",
+    "「this」を要約名詞（this trend, this policy）と組み合わせることで、曖昧さが排除され、一貫性と結束性（Coherence and Cohesion）のスコアが向上します。",
+    "Result inは原因から結果へと進みます。Stem fromは結果から原因へと遡ります。"
+  ]
+}

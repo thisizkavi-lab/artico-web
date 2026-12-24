@@ -1,0 +1,1025 @@
+{
+  "id": "20",
+  "domainId": "05",
+  "track": "shared",
+  "title": "Repair, Paraphrase & Spoken Stress",
+  "subtitle": "Recovering smoothly when a word slips, explaining around gaps, and noun vs verb stress.",
+  "cards": [
+    {
+      "id": "smooth-repair",
+      "number": 1,
+      "patternTag": "Smooth repair",
+      "termA": {
+        "text": "what I mean is",
+        "pos": "phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "freezing up",
+        "pos": "trap",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The project was a failure... what I mean is, it did not meet its initial targets.",
+        "question": "Why does the speaker use 'what I mean is' here?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "To repair a slip and clarify their point smoothly",
+            "isCorrect": true,
+            "feedback": "It allows the speaker to correct themselves without losing fluency."
+          },
+          {
+            "id": "opt-b",
+            "label": "To signal they have forgotten the topic entirely",
+            "isCorrect": false,
+            "feedback": "The speaker is clarifying their point, not giving up on the topic."
+          }
+        ]
+      },
+      "explain": "Instead of freezing up when you make a slip, use 'what I mean is' or 'more precisely' to rephrase your idea and maintain your spoken flow.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The project was a failure... "
+            },
+            {
+              "text": "what I mean is",
+              "tone": "a",
+              "arrow": "clarifying",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", it did not meet its initial targets."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "He decided to "
+            },
+            {
+              "text": "freeze up",
+              "tone": "b",
+              "arrow": "stop speaking",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " when he forgot the exact word."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Pause",
+            "sub": "Stop briefly",
+            "tone": "a"
+          },
+          {
+            "label": "2. Repair",
+            "sub": "Use 'what I mean is'",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Rephrase",
+            "sub": "Explain clearly",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Using "
+          },
+          {
+            "text": "what I mean is",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " helps you avoid "
+          },
+          {
+            "text": "freezing up",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " during the speaking test."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Do you think people should rely more on public transport?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, or "
+            },
+            {
+              "text": "what I mean is",
+              "tone": "a"
+            },
+            {
+              "text": ", it is the most sustainable option we have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paraphrasing-gaps",
+      "number": 2,
+      "patternTag": "Paraphrasing gaps",
+      "termA": {
+        "text": "a kind of",
+        "pos": "phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "giving up",
+        "pos": "trap",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "I forgot the word for 'anemometer', so I explained it as a kind of wind-measuring tool.",
+        "question": "How does describing the forgotten word affect the candidate's score?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It demonstrates high-level paraphrasing skills",
+            "isCorrect": true,
+            "feedback": "Explaining around a gap shows strong lexical resource and keeps the flow going."
+          },
+          {
+            "id": "opt-b",
+            "label": "It lowers the score because the exact word was missed",
+            "isCorrect": false,
+            "feedback": "IELTS descriptors reward effective paraphrasing even if specific words are missed."
+          }
+        ]
+      },
+      "explain": "When you cannot recall a specific noun, use 'a kind of' or 'it's used for' to describe it. This keeps your fluency high and avoids giving up.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "It's "
+            },
+            {
+              "text": "a kind of",
+              "tone": "a",
+              "arrow": "approximate category",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " device that measures wind speed."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Instead of "
+            },
+            {
+              "text": "giving up",
+              "tone": "b",
+              "arrow": "stopping completely",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", she described the object's purpose."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Paraphrase vs Giving Up",
+        "rows": [
+          {
+            "source": "It's a kind of reservoir for heat.",
+            "claim": "Candidate loses marks for missing 'thermal battery'.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "Paraphrasing unknown terms smoothly maintains fluency and demonstrates resourcefulness."
+          },
+          {
+            "source": "I don't know the word. Next question.",
+            "claim": "Candidate shows strong vocabulary limits.",
+            "verdict": "TRAP",
+            "tone": "b",
+            "why": "Giving up entirely halts the flow and lowers both lexical and fluency scores."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Using "
+          },
+          {
+            "text": "a kind of",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " prevents you from "
+          },
+          {
+            "text": "giving up",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when facing vocabulary gaps."
+          }
+        ]
+      },
+      "notice": {
+        "title": "Examiner Feedback Report",
+        "via": "IELTS Speaking Assessment Guidelines",
+        "parts": [
+          {
+            "text": "When a candidate forgets a specific term like 'anemometer', saying "
+          },
+          {
+            "text": "a kind of wind-measuring tool",
+            "tone": "a"
+          },
+          {
+            "text": " preserves fluency and secures a high Lexical Resource score."
+          }
+        ]
+      }
+    },
+    {
+      "id": "polite-clarification",
+      "number": 3,
+      "patternTag": "Polite clarification",
+      "termA": {
+        "text": "Could you rephrase that?",
+        "pos": "phrase",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "What?",
+        "pos": "trap",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "Could you rephrase that, please? I want to make sure I address the core issue.",
+        "question": "Why is 'Could you rephrase that?' preferred over 'What?' in Part 3?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "It maintains a formal register and shows polite communication skills",
+            "isCorrect": true,
+            "feedback": "It is polite and formal, which fits the professional register of the test."
+          },
+          {
+            "id": "opt-b",
+            "label": "It is shorter and easier for the examiner to understand",
+            "isCorrect": false,
+            "feedback": "It is actually longer, but its polite register is what makes it appropriate."
+          }
+        ]
+      },
+      "explain": "In Part 3, questions can be highly abstract. Asking the examiner to rephrase politely is perfectly acceptable, whereas saying 'What?' is too informal.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I'm sorry, "
+            },
+            {
+              "text": "Could you rephrase that?",
+              "tone": "a",
+              "arrow": "polite request",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " I want to make sure I understand."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Saying "
+            },
+            {
+              "text": "What?",
+              "tone": "b",
+              "arrow": "too abrupt",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " sounds too informal for this exam."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Clarification Register Comparison",
+        "headers": [
+          "Expression",
+          "Register",
+          "Impact on Score"
+        ],
+        "rows": [
+          {
+            "word": "Could you rephrase that?",
+            "senseA": "Polite / Formal",
+            "senseB": "Maintains professional tone, shows comprehension strategy"
+          },
+          {
+            "word": "What? / Eh?",
+            "senseA": "Informal / Abrupt",
+            "senseB": "Disrupts formal register, may sound dismissive"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Prefer "
+          },
+          {
+            "text": "Could you rephrase that?",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " over abrupt options like "
+          },
+          {
+            "text": "What?",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to keep your register formal."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "How do you perceive the ramifications of urbanization on local ecosystems?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Could you rephrase that?",
+              "tone": "a"
+            },
+            {
+              "text": " I want to ensure I answer accurately."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noun-verb-stress",
+      "number": 4,
+      "patternTag": "Noun vs verb stress",
+      "termA": {
+        "text": "REcord (n)",
+        "pos": "stress pair",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "reCORD (v)",
+        "pos": "stress pair",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "We need to keep a REcord of the data, and then we will reCORD the changes.",
+        "question": "Which word has stress on the first syllable?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "The noun 'REcord'",
+            "isCorrect": true,
+            "feedback": "Most two-syllable nouns in English place the stress on the first syllable."
+          },
+          {
+            "id": "opt-b",
+            "label": "The verb 'reCORD'",
+            "isCorrect": false,
+            "feedback": "Most two-syllable verbs place the stress on the second syllable."
+          }
+        ]
+      },
+      "explain": "Many English words shift stress depending on their grammatical function. Nouns are usually stressed on the first syllable, while verbs are stressed on the second.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "We need to keep a "
+            },
+            {
+              "text": "REcord",
+              "tone": "a",
+              "arrow": "noun (first syllable)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " of the data."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must "
+            },
+            {
+              "text": "reCORD",
+              "tone": "b",
+              "arrow": "verb (second syllable)",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the data."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Noun vs Verb Stress Shifts",
+        "headers": [
+          "Word Base",
+          "Noun Stress (First)",
+          "Verb Stress (Second)"
+        ],
+        "rows": [
+          {
+            "word": "record",
+            "senseA": "REcord (e.g., keep a REcord)",
+            "senseB": "reCORD (e.g., to reCORD data)"
+          },
+          {
+            "word": "present",
+            "senseA": "PREsent (e.g., give a PREsent)",
+            "senseB": "preSENT (e.g., to preSENT findings)"
+          },
+          {
+            "word": "increase",
+            "senseA": "INcrease (e.g., a huge INcrease)",
+            "senseB": "inCREASE (e.g., to inCREASE output)"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Mastering the contrast between "
+          },
+          {
+            "text": "REcord (n)",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "reCORD (v)",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " improves your pronunciation score."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "How do scientists track global temperature changes?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "They keep a detailed "
+            },
+            {
+              "text": "REcord",
+              "tone": "a"
+            },
+            {
+              "text": ", and they "
+            },
+            {
+              "text": "reCORD",
+              "tone": "b"
+            },
+            {
+              "text": " changes every hour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repair-vs-emphasis",
+      "number": 5,
+      "patternTag": "Repair vs emphasis",
+      "termA": {
+        "text": "actually",
+        "pos": "adv",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "in fact",
+        "pos": "phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "CA",
+        "line": "I thought it was in 2010, but actually it was 2012.",
+        "question": "What is the function of 'actually' in this sentence?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "To gently correct a factual slip",
+            "isCorrect": true,
+            "feedback": "Actually is perfect for correcting a minor error or misconception."
+          },
+          {
+            "id": "opt-b",
+            "label": "To emphasize that the date was very important",
+            "isCorrect": false,
+            "feedback": "In fact would be used to add emphasis, whereas actually is used for correction."
+          }
+        ]
+      },
+      "explain": "Use 'actually' to gently correct a slip or misconception. Use 'in fact' to add stronger, confirming detail that builds on your previous point.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "I thought it was easy, but "
+            },
+            {
+              "text": "actually",
+              "tone": "a",
+              "arrow": "gentle correction",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " it was quite challenging."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The test was hard; "
+            },
+            {
+              "text": "in fact",
+              "tone": "b",
+              "arrow": "stronger detail",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", it was the hardest I've taken."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Actually vs In Fact",
+        "rows": [
+          {
+            "source": "I thought it was in 2010, but actually it was 2012.",
+            "claim": "Actually is used to introduce a correction.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "Actually signals a gentle correction of a previous statement or assumption."
+          },
+          {
+            "source": "The project succeeded; in fact, it doubled its targets.",
+            "claim": "In fact is used to correct a minor slip.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "In fact reinforces and expands the previous point rather than correcting an error."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "actually",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for correcting slips, and "
+          },
+          {
+            "text": "in fact",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for adding stronger details."
+          }
+        ]
+      },
+      "notice": {
+        "title": "Speaking Tip",
+        "via": "IELTS Speaking Band Descriptors",
+        "parts": [
+          {
+            "text": "Do not use 'actually' and 'in fact' interchangeably. Use "
+          },
+          {
+            "text": "actually",
+            "tone": "a"
+          },
+          {
+            "text": " when you need to repair a factual slip, and "
+          },
+          {
+            "text": "in fact",
+            "tone": "b"
+          },
+          {
+            "text": " when you want to build on a point with stronger evidence."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a Speaking Part 3 turn",
+    "from": "IELTS Speaking Part 3 · Energy Infrastructure",
+    "date": "Part 3 · 2 min",
+    "subject": "Grid Battery Storage",
+    "paragraphs": [
+      [
+        {
+          "text": "Well, grid battery storage is crucial for renewable energy. If you look at wind power, it is highly variable. To put it simply, we need a system to store excess power. "
+        },
+        {
+          "text": "it's a kind of ...",
+          "entryId": "e1"
+        },
+        {
+          "text": " massive backup system that holds electricity until demand peaks. "
+        },
+        {
+          "text": "more precisely",
+          "entryId": "e2"
+        },
+        {
+          "text": ", it stabilizes the entire municipal grid during sudden drops in generation."
+        }
+      ],
+      [
+        {
+          "text": "However, building these facilities requires sound investment. I once read some expert "
+        },
+        {
+          "text": "advice",
+          "entryId": "e3"
+        },
+        {
+          "text": " on this. The "
+        },
+        {
+          "text": "economic",
+          "entryId": "e4"
+        },
+        {
+          "text": " benefits are clear, though the initial capital cost is high. If we fail to invest, we might live... "
+        },
+        {
+          "text": "sorry, I meant ...",
+          "entryId": "e5"
+        },
+        {
+          "text": " we might leave our cities vulnerable to blackouts."
+        }
+      ],
+      [
+        {
+          "text": "When we look at the actual machinery, there is a component... "
+        },
+        {
+          "text": "I can't think of the exact word",
+          "entryId": "e6"
+        },
+        {
+          "text": ", but "
+        },
+        {
+          "text": "it's used for ...",
+          "entryId": "e8"
+        },
+        {
+          "text": " converting direct current to alternating current. "
+        },
+        {
+          "text": "what I mean is",
+          "entryId": "e7"
+        },
+        {
+          "text": " an inverter. Without it, the stored energy is useless for home appliances."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "it's a kind of ...",
+        "pos": "frame",
+        "meaning": "defines approximate category when exact word unavailable",
+        "commonUse": "Used to describe a concept or object by placing it in a broader, familiar category.",
+        "watchFor": "Category should be accurate; don't stall searching for obscure term.",
+        "spokenText": "It's a kind of giant battery that stores power for the whole city."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "more precisely",
+        "pos": "discourse marker",
+        "meaning": "narrows general expression to exact meaning",
+        "commonUse": "Used to refine a previous statement with more specific details or data.",
+        "watchFor": "Use when correction improves location/meaning; not performative sophistication.",
+        "spokenText": "The temperature rose, more precisely, by 2.5 degrees Celsius."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "advice",
+        "pos": "noun",
+        "meaning": "recommendation",
+        "commonUse": "An uncountable noun referring to guidance or recommendations offered.",
+        "watchFor": "Advice ends unvoiced /s/, advise voiced /z/; advice uncountable, not 'an advice'.",
+        "spokenText": "I followed my tutor's advice and practiced paraphrasing daily."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "economic",
+        "pos": "adjective",
+        "meaning": "related to economy",
+        "commonUse": "Describes matters relating to trade, industry, or the overall economy.",
+        "watchFor": "Economic describes economy; economical means not wasteful; not interchangeable.",
+        "spokenText": "The country is facing severe economic challenges due to inflation."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "sorry, I meant ...",
+        "pos": "repair frame",
+        "meaning": "directly corrects something just said",
+        "commonUse": "Used to immediately replace an incorrect word or slip of the tongue.",
+        "watchFor": "Correct key factual error once; apology not mandatory or repeated.",
+        "spokenText": "We arrived on Tuesday, sorry, I meant Wednesday."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "I can't think of the exact word",
+        "pos": "phrase",
+        "meaning": "acknowledge temporary lexical retrieval difficulty and continue",
+        "commonUse": "Signals to the examiner that you know the concept but are temporarily missing the specific vocabulary.",
+        "watchFor": "Continue promptly with meaning; do not expect examiner to supply vocabulary.",
+        "spokenText": "I can't think of the exact word, but it's the tool used to measure wind speed."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "what I mean is",
+        "pos": "frame",
+        "meaning": "explains intended idea in another way",
+        "commonUse": "Introduces a clarification or simplified explanation of a complex point.",
+        "watchFor": "Explain idea clearly, not repeat exact phrase with no clarification.",
+        "spokenText": "The policy is regressive; what I mean is it hurts low-income families more."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "it's used for ...",
+        "pos": "frame",
+        "meaning": "describes item via purpose",
+        "commonUse": "Used to explain the function of an object when you cannot recall its name.",
+        "watchFor": "Used for + noun/-ing describes purpose; it is used to + verb also gives purpose, unlike I used to + base verb (past habit).",
+        "spokenText": "It's used for filtering out impurities from drinking water."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "If you want to improve your speaking, you should listen to your tutor's ",
+        "options": [
+          "advice",
+          "advise"
+        ],
+        "correct": "advice",
+        "after": " and practice regularly.",
+        "why": "Advice is the uncountable noun, whereas advise is the verb."
+      },
+      {
+        "id": "s2",
+        "before": "The government decided to implement several ",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "correct": "economic",
+        "after": " reforms to curb inflation.",
+        "why": "Economic relates to the economy, while economical means cost-saving or thrifty."
+      },
+      {
+        "id": "s3",
+        "before": "I need to ",
+        "options": [
+          "practice",
+          "practise"
+        ],
+        "correct": "practise",
+        "after": " my pronunciation before the exam.",
+        "why": "In UK English, practise is the verb and practice is the noun."
+      },
+      {
+        "id": "s4",
+        "before": "We must ",
+        "options": [
+          "REcord",
+          "reCORD"
+        ],
+        "correct": "reCORD",
+        "after": " the exact temperature variations every hour.",
+        "why": "The verb reCORD is stressed on the second syllable, unlike the noun REcord."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "IE",
+        "question": "What is the candidate doing when they say 'what I mean is'?",
+        "options": [
+          "Correcting a slip smoothly",
+          "Admitting they do not know the topic"
+        ],
+        "correct": "Correcting a slip smoothly",
+        "transcript": [
+          {
+            "text": "The rate of adoption was slow, or "
+          },
+          {
+            "text": "what I mean is",
+            "tone": "a"
+          },
+          {
+            "text": ", it took longer than expected to gain traction."
+          }
+        ],
+        "why": "The phrase 'what I mean is' allows the speaker to rephrase and clarify without pausing awkwardly."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "Which syllable is stressed in the noun 'present'?",
+        "options": [
+          "The first syllable",
+          "The second syllable"
+        ],
+        "correct": "The first syllable",
+        "transcript": [
+          {
+            "text": "The examiner gave me a "
+          },
+          {
+            "text": "PREsent",
+            "tone": "b"
+          },
+          {
+            "text": " of a book after the interview."
+          }
+        ],
+        "why": "Nouns like 'present' have stress on the first syllable, whereas verbs are stressed on the second."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The historical museum contains many ",
+      "options": [
+        "historical",
+        "historic"
+      ],
+      "correct": "historical",
+      "promptAfter": " documents from the nineteenth century.",
+      "contrastNote": "Historical means relating to history, while historic means having great importance in history."
+    }
+  },
+  "recap": [
+    {
+      "lead": "what I mean is vs freezing up",
+      "summary": "Use repair phrases to correct slips smoothly instead of stopping completely."
+    },
+    {
+      "lead": "a kind of vs giving up",
+      "summary": "Paraphrase around vocabulary gaps to maintain your Lexical Resource score."
+    },
+    {
+      "lead": "Could you rephrase that? vs What?",
+      "summary": "Ask for clarification politely to maintain a formal register in Part 3."
+    },
+    {
+      "lead": "REcord vs reCORD",
+      "summary": "Remember that stress shifts to the first syllable for nouns and the second for verbs."
+    },
+    {
+      "lead": "actually vs in fact",
+      "summary": "Use actually to correct a slip, and in fact to reinforce a point with stronger details."
+    }
+  ]
+}

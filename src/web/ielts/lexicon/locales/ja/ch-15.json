@@ -1,0 +1,346 @@
+{
+  "cards": [
+    {
+      "id": "economic-vs-economical",
+      "patternTag": "対の形容詞",
+      "question": "国家の成長施策を説明するのに、どちらの形容詞が適切でしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "economic",
+          "feedback": "Economicは国家の経済、貿易、金融に関連する言葉です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "economical",
+          "feedback": "Economicalは、お金や資源を節約することを意味するため、ここでは意味が狭すぎます。"
+        }
+      ],
+      "explain": "Economicは国やシステムの経済または金融に関連します。Economicalは無駄を省くこと、お金を節約すること、または資源を慎重に使うことを意味します。",
+      "heroGlosses": [
+        "その国の経済成長は減速しています。",
+        "小型のハイブリッド車は、街中での走行においてより経済的（低燃費）です。"
+      ],
+      "heroArrows": [
+        [
+          "金融に関連する"
+        ],
+        [
+          "お金や燃料を節約する"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Economic と Economical の違い",
+        "headers": [
+          "用語",
+          "主な焦点",
+          "例文の文脈"
+        ],
+        "rows": [
+          {
+            "senseA": "国家の金融、貿易、産業",
+            "senseB": "経済政策、経済指標"
+          },
+          {
+            "senseA": "お金、燃料、時間の節約",
+            "senseB": "経済的な車、節約レシピ"
+          }
+        ]
+      },
+      "note": "マクロ金融にはeconomicを使い、予算に優しい選択にはeconomicalを使います。",
+      "dialogueGlosses": [
+        "これらの環境規制がもたらす経済的影響を評価しなければなりません。",
+        "同感ですが、それを実施するための経済的な（費用のかからない）方法も見つける必要があります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "effective-vs-efficient",
+      "patternTag": "目標達成 vs 無駄の削減",
+      "question": "パネルが無駄を最小限に抑える能力を表すのはどちらの言葉でしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "efficient",
+          "feedback": "Efficientは、時間、エネルギー、またはお金の無駄を最小限に抑えて生産的に働くことを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "effective",
+          "feedback": "Effectiveは望ましい結果を達成することを意味しますが、無駄の削減には焦点を当てていません。"
+        }
+      ],
+      "explain": "Effectiveは意図した結果を達成すること（効果があること）を意味します。Efficientは、時間、労力、または資源の無駄を最小限に抑えてタスクを実行することを意味します。",
+      "heroGlosses": [
+        "その新しい薬は痛みを軽減するのに非常に効果的です。",
+        "機械をアップグレードした後、その工場はより効率的になりました。"
+      ],
+      "heroArrows": [
+        [
+          "治療効果をもたらす"
+        ],
+        [
+          "無駄とコストの削減"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "目標達成 vs 資源の最適化",
+        "rows": [
+          {
+            "why": "病気を治療できたためeffective（効果的）でしたが、極端なコストがかかったため非常にinefficient（非効率的）でした。"
+          },
+          {
+            "why": "燃料効率は良い（fuel-efficient）ですが、トラックを動かすという本来の目的を達成できないためineffective（効果がない）です。"
+          }
+        ]
+      },
+      "note": "Effectiveなプロセスは仕事をやり遂げるものであり、Efficientなプロセスは資源を無駄にせずにそれを行うものです。",
+      "dialogueGlosses": [],
+      "noticeGloss": "お知らせ: 気候変動目標を達成するためには、エネルギー効率（energy-efficient）も高く、効果的な（effective）二酸化炭素回収システムを導入する必要があります。"
+    },
+    {
+      "id": "affect-vs-effect",
+      "patternTag": "品詞の異なるペア",
+      "question": "動詞として空欄に入る正しい言葉はどちらでしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "affect",
+          "feedback": "Affectは、影響を与える、または変化をもたらすことを意味する動詞です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "effect",
+          "feedback": "Effectは通常、変化の結果を意味する名詞です。"
+        }
+      ],
+      "explain": "Affectはほぼ常に、影響を与える、または変化をもたらすことを意味する動詞です。Effectはほぼ常に、行動の結果や影響を意味する名詞です。",
+      "heroGlosses": [
+        "世界的な気温の上昇は作物の収量に影響を与えます。",
+        "温室効果が地球を温暖化させています。"
+      ],
+      "heroArrows": [
+        [
+          "動詞: 影響を与える"
+        ],
+        [
+          "名詞: 結果"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Affect と Effect の使い方",
+        "headers": [
+          "単語",
+          "品詞",
+          "代表的な機能"
+        ],
+        "rows": [
+          {
+            "senseA": "動詞",
+            "senseB": "影響を与える: 「騒音が私の集中力に影響する（affects）。」"
+          },
+          {
+            "senseA": "名詞",
+            "senseB": "結果: 「騒音は私に悪い影響（effect）を及ぼした。」"
+          }
+        ]
+      },
+      "note": "覚えておきましょう: Affectは行動（Action - 動詞）、Effectは最終結果（End result - 名詞）です。",
+      "dialogueGlosses": [
+        "新しい税法は私たちの研究資金に影響を与える（affect）と思いますか？",
+        "はい、直接的な影響（effect）として、来年は10パーセントの予算削減になるでしょう。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "comprise-vs-constitute",
+      "patternTag": "全体 vs 部分",
+      "question": "部分が全体を構成していることを正しく示す動詞はどちらでしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "constitute",
+          "feedback": "Constituteは、部分が全体を構成することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "comprise",
+          "feedback": "Compriseは、全体が部分から構成されていることを意味します（例: 学部は10の学科から構成されている [the faculty comprises ten departments]）。"
+        }
+      ],
+      "explain": "全体が部分を構成要素として含みます（能動態のcompriseの後に 'of' を使ってはいけません [comprise the parts]）。部分が全体を構成します（parts constitute the whole）。あるいは、全体は部分から構成されます（is composed of parts）。",
+      "heroGlosses": [
+        "そのコレクションは、200点以上の希少な写本で構成されています。",
+        "これら12の章が教科書全体を構成しています。"
+      ],
+      "heroArrows": [
+        [
+          "全体が部分で構成される"
+        ],
+        [
+          "部分が全体を構成する"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "構成の方向性",
+        "headers": [
+          "主語",
+          "動詞",
+          "目的語"
+        ],
+        "rows": [
+          {
+            "senseA": "comprises",
+            "senseB": "部分（'of' は不要）"
+          },
+          {
+            "senseA": "constitute",
+            "senseB": "全体"
+          },
+          {
+            "senseA": "is composed of",
+            "senseB": "部分"
+          }
+        ]
+      },
+      "note": "フォーマルな執筆では 'comprised of' と言うのを避け、代わりに comprises または is composed of を使用してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "報告書抜粋: 研究チームは6人の主任研究員で構成されており（comprises）、彼らの共同研究の成果が私たちの提案の基礎を構成しています（constitute）。"
+    },
+    {
+      "id": "prospective-vs-perspective",
+      "patternTag": "見た目の似たペア",
+      "question": "将来、学生になる可能性のある人々を説明するのに、どちらの言葉が適切でしょうか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "prospective",
+          "feedback": "Prospectiveは、将来的に可能性がある、または期待されることを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "perspective",
+          "feedback": "Perspectiveは、視点や見方を意味する名詞です。"
+        }
+      ],
+      "explain": "Prospectiveは、将来何かになることや、何かが起こることが期待される人や物を表す形容詞です。Perspectiveは、視点や考え方を意味する名詞です。",
+      "heroGlosses": [
+        "大学は入学希望者（将来の学生）向けにオープンキャンパスを開催しました。",
+        "旅行は、人生に対するより広い視野を身につけるのに役立ちます。"
+      ],
+      "heroArrows": [
+        [
+          "将来の可能性"
+        ],
+        [
+          "視点・見方"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Prospective と Perspective の違い",
+        "headers": [
+          "単語",
+          "品詞",
+          "中心的な意味"
+        ],
+        "rows": [
+          {
+            "senseA": "形容詞",
+            "senseB": "将来の可能性、未来、または期待される"
+          },
+          {
+            "senseA": "名詞",
+            "senseB": "視点、見方、または角度"
+          }
+        ]
+      },
+      "note": "形容詞の prospective（将来の）と名詞の perspective（視点）を混同しないようにしてください。",
+      "dialogueGlosses": [
+        "購入見込み客（prospective buyers）からフィードバックを集める必要があります。",
+        "そうすれば、彼らが実際にどのような機能を求めているのかについて、貴重な視点（perspective）が得られるでしょう。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "学術的な批評において",
+    "subject": "家庭用ヒートポンプへの補助金制度に対する批評",
+    "paragraphGlosses": [
+      "家庭用ヒートポンプに補助金を支給するという政府の最近の取り組みは、住宅からの炭素排出に対する持続可能な解決策として位置づけられています。しかし、独立した研究によると、機器の初期費用が低所得世帯にとって依然として大きな障壁となっていることが示唆されています。",
+      "この政策は都市部には大きな影響を与えましたが、農村部のコミュニティには届いていません。その結果、想定よりも少ない人数しかこの技術を導入しておらず、制度全体の実現可能性に疑問が投げかけられています。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "許容できない枯渇や害を伴わずに継続できること",
+        "watchFor": "環境的な意味合いは文脈に依存します。permanent（恒久的な）の同義語として使用することは避けてください。"
+      },
+      "e2": {
+        "meaning": "課題に対処する方法",
+        "watchFor": "「solution of」ではなく「solution to」を使用してください。"
+      },
+      "e3": {
+        "meaning": "体系的な調査",
+        "watchFor": "一般的に不可算名詞です。「a research」ではなく、「a study」または「studies」を使用してください。"
+      },
+      "e4": {
+        "meaning": "目的に必要な道具や装置",
+        "watchFor": "不可算名詞です。「equipments」とは決して言わず、「pieces of equipment」を使用してください。"
+      },
+      "e5": {
+        "meaning": "量や影響が、大きいまたは重要なこと",
+        "watchFor": "必ずしも統計的に有意であることを意味するわけではありません。固定された数値の基準はありません。"
+      },
+      "e6": {
+        "meaning": "何かに対する影響",
+        "watchFor": "「impact to X」は避けてください。動詞として「impact something」とすることも可能です。"
+      },
+      "e7": {
+        "meaning": "より少ない人々の数",
+        "watchFor": "peopleのような可算名詞には「fewer」を使い、不可算名詞には「less」を使用してください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Economicは国家の経済に関連し、一方economicalはお金を節約することを意味します。",
+      "Effectiveは望ましい結果（エネルギーの生成）を達成することを意味し、一方efficientは無駄を最小限に抑えることに焦点を当てています。",
+      "Affectは影響を与えることを意味する動詞であり、一方effectは名詞です。",
+      "全体（委員会）が部分（研究者たち）で構成されます（comprises）。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "エンジンの燃料節約能力を説明するために、どちらの用語が使われていますか？",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "transcriptGloss": "新しいハイブリッドエンジンは、走らせるのに本当にそんなに経済的（economical）なのでしょうか？",
+        "why": "話し手は燃料とお金の節約について尋ねているため、「economical」が必要です。"
+      },
+      {
+        "id": "l2",
+        "question": "話し手は、私たちが何を得る必要があると言っていますか？",
+        "options": [
+          "prospective",
+          "perspective"
+        ],
+        "transcriptGloss": "私たちは世界貿易について、より広い視野（perspective）を持つ必要があります。",
+        "why": "話し手は視点（見方）について言及しているため、「perspective」になります。"
+      }
+    ],
+    "confusableNote": "Prospectiveは将来の可能性や未来を意味し、一方perspectiveは視点（見方）を意味します。"
+  },
+  "recap": [
+    "Economicは金融システムに関連し、economicalはお金や資源を節約することを意味します。",
+    "Effectiveは目標を達成することを意味し、efficientは最小限の無駄でそれを達成することを意味します。",
+    "Affectは動詞（影響を与える）、effectは名詞（結果）です。",
+    "全体が部分で構成され（comprises）、部分が全体を構成します（constitute）。",
+    "Prospectiveは将来の可能性や未来を意味し、perspectiveは視点（見方）を意味します。"
+  ]
+}

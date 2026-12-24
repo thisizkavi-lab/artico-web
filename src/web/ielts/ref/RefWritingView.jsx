@@ -621,7 +621,6 @@ export function RefWritingView({ part, practice = false, track = 'academic' }) {
         </div>
       )}
       <WritingStudyView key={`${kind}-${isGt}`} kind={kind} lesson={WRITING_LESSONS[kind]} />
-      {part === 1 && !isGt && <Task1ArchetypeStrip />}
     </>
   )
 }

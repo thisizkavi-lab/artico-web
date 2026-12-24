@@ -1,0 +1,360 @@
+{
+  "cards": [
+    {
+      "id": "oh-zero-vs-double-triple",
+      "patternTag": "Code dictation",
+      "question": "正确的参考编号是什么？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "7704",
+          "feedback": "Double seven 表示 77，oh 表示 0，因此结果是 7704。"
+        },
+        {
+          "id": "opt-b",
+          "label": "2704",
+          "feedback": "Double 表示数字重复，而不是乘以 2 或被 2 替换。"
+        }
+      ],
+      "explain": "口语代码中常用 'oh' 表示数字 0，用 'double' 或 'triple' 表示电话号码、邮编或身份证件号中的重复数字。",
+      "heroGlosses": [
+        "代码是 double five oh eight (5508)。",
+        "我的参考号是 triple zero nine (0009)。"
+      ],
+      "heroArrows": [
+        [
+          "550"
+        ],
+        [
+          "000"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "口语数字读法惯例",
+        "headers": [
+          "口语形式",
+          "含义",
+          "示例代码"
+        ],
+        "rows": [
+          {
+            "senseA": "电话号码、邮编或身份证件号中的数字 0",
+            "senseB": "07704 读作 0-7-7-0-4"
+          },
+          {
+            "senseA": "重复的字符或数字",
+            "senseB": "double seven 读作 7-7"
+          }
+        ]
+      },
+      "note": "仔细听，oh 代表零，double 代表重复的数字。",
+      "dialogueGlosses": [
+        "请问能确认一下您的邮编吗？",
+        "是 double B nine, oh eight Z (BB9 08Z)。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "live-vs-leave",
+      "patternTag": "Vowel contrast",
+      "question": "句子中说的是哪个单词？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "live",
+          "feedback": "短元音 /ɪ/ 表示动词 live。"
+        },
+        {
+          "id": "opt-b",
+          "label": "leave",
+          "feedback": "Leave 含有长元音 /iː/，这里听不到这个音。"
+        }
+      ],
+      "explain": "短元音 /ɪ/ 与长元音 /iː/ 的对比可能会在填空题中导致拼写错误，如果你混淆了诸如 live/leave、ship/sheep 或 sheet/seat 等词对。",
+      "heroGlosses": [
+        "许多学生在第一学年住在 (live) 校园里。",
+        "请把您的钥匙留在 (leave) 前台。"
+      ],
+      "heroArrows": [
+        [
+          "居住于此"
+        ],
+        [
+          "离开并留下"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "长短元音词对",
+        "headers": [
+          "短元音 /ɪ/",
+          "长元音 /iː/",
+          "雅思上下文"
+        ],
+        "rows": [
+          {
+            "senseA": "live /lɪv/ (居住)",
+            "senseB": "leave /liːv/ (离开)"
+          },
+          {
+            "senseA": "ship /ʃɪp/ (船只)",
+            "senseB": "sheep /ʃiːp/ (动物)"
+          },
+          {
+            "senseA": "sheet /ʃɪt/ (纸张/床单)",
+            "senseB": "seat /siːt/ (椅子)"
+          }
+        ]
+      },
+      "note": "区分像 live 这样的短元音和像 leave 这样的长元音，以避免拼写错误。",
+      "dialogueGlosses": [],
+      "noticeGloss": "学生必须在中午前离开 (leave) 房间。住在 (live) B栋的学生可以多留一天。"
+    },
+    {
+      "id": "fare-vs-fair",
+      "patternTag": "Homophone trap",
+      "question": "在这种语境下，哪种拼写是正确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "fare",
+          "feedback": "Fare 指的是乘坐公共交通工具的票价。"
+        },
+        {
+          "id": "opt-b",
+          "label": "fair",
+          "feedback": "Fair 指的是展览会、狂欢节或公平。"
+        }
+      ],
+      "explain": "相同的发音必须通过语法功能和上下文来区分，例如 bus fare (公交车票价) 与 careers fair (招聘会)。",
+      "heroGlosses": [
+        "公交车票价 (fare) 已涨到三英镑。",
+        "我们下个月将组织一场招聘会 (fair)。"
+      ],
+      "heroArrows": [
+        [
+          "票价"
+        ],
+        [
+          "展览会"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "常见同音词",
+        "headers": [
+          "发音",
+          "拼写 A",
+          "拼写 B"
+        ],
+        "rows": [
+          {
+            "senseA": "fare (交通费用)",
+            "senseB": "fair (公平的 / 展览会)"
+          },
+          {
+            "senseA": "allowed (被允许的)",
+            "senseB": "aloud (大声地)"
+          },
+          {
+            "senseA": "stationary (静止的)",
+            "senseB": "stationery (文具)"
+          }
+        ]
+      },
+      "note": "上下文决定了是写表示交通费用的 fare，还是表示活动的 fair。",
+      "dialogueGlosses": [
+        "当地手工艺品博览会 (fair) 是免费入场的吗？",
+        "是的，但去那里的火车票价 (fare) 相当贵。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "principal-vs-principle",
+      "patternTag": "Academic homophone",
+      "question": "在这种语境下，哪种拼写是正确的？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "principal",
+          "feedback": "Principal 作为形容词，意思是主要的或首要的。"
+        },
+        {
+          "id": "opt-b",
+          "label": "principle",
+          "feedback": "Principle 是一个名词，意思是基本规则或定律。"
+        }
+      ],
+      "explain": "学术语境中经常出现 'principal' (主要的，或校长) 和 'principle' (基本规则或定律)。",
+      "heroGlosses": [
+        "该研究的主要 (principal) 原因是测试该理论。",
+        "该实验基于能量守恒定律 (principle) 运行。"
+      ],
+      "heroArrows": [
+        [
+          "主要原因"
+        ],
+        [
+          "基本定律"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "学术同音词",
+        "headers": [
+          "发音",
+          "拼写 A (具体/主要)",
+          "拼写 B (抽象规则)"
+        ],
+        "rows": [
+          {
+            "senseA": "principal (主要的 / 校长)",
+            "senseB": "principle (核心规则 / 信念)"
+          },
+          {
+            "senseA": "site (地点) / sight (视力)",
+            "senseB": "cite (引用文献)"
+          },
+          {
+            "senseA": "course (课程)",
+            "senseB": "coarse (粗糙的质地)"
+          }
+        ]
+      },
+      "note": "用 principal 表示主要的事物或人，用 principle 表示基本规则。",
+      "dialogueGlosses": [],
+      "noticeGloss": "首席 (principal) 研究员坚持要求每个人都理解实验室安全的基本原则 (principles)。"
+    },
+    {
+      "id": "can-vs-cant",
+      "patternTag": "Polarity & stress",
+      "question": "没有身份证件可以注册吗？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "不可以，这是不被允许的。",
+          "feedback": "说话者使用了重读的 'can't'，表示否定限制。"
+        },
+        {
+          "id": "opt-b",
+          "label": "可以，这是被允许的。",
+          "feedback": "说话者说的是 'can't'，而不是弱读的 'can'。"
+        }
+      ],
+      "explain": "在快速的母语口语中，'can' 通常不重读 (/kən/)，而 'can't' 会重读且可能会失去末尾的 /t/ 音，从而使意思完全相反。",
+      "heroGlosses": [
+        "你可以 (can) 在线提交表格。",
+        "很抱歉，没有身份证件你无法 (can't) 注册。"
+      ],
+      "heroArrows": [
+        [
+          "非重读 /kən/"
+        ],
+        [
+          "重读 /kɑːnt/"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "听力原文证据",
+        "rows": [
+          {
+            "why": "弱读的 'can' 表示在付费的情况下是可以获得许可的。"
+          },
+          {
+            "why": "重读的 'can't' 明确禁止使用计算器。"
+          }
+        ]
+      },
+      "note": "在快速口语中，重读的 can't 和非重读的 can 听起来可能非常相似。",
+      "dialogueGlosses": [
+        "我们可以在晚上 8 点后使用图书馆的电脑吗？",
+        "不行，服务台关闭后你就无法 (can't) 使用了。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在听力录音文本中",
+    "subject": "社区课程注册",
+    "paragraphGlosses": [
+      "工作人员：欢迎来到社区中心。我来登记一下您报陶艺课的信息。请问您的姓氏 (surname) 是什么？\n来电者：是 Vance。我的名字 (given name) 是 Sarah，中间名首字母 (middle initial) 是 J。",
+      "工作人员：谢谢。您的邮编是？\n来电者：是 CB2 double 4 DH。",
+      "工作人员：收到了。我还需要您的电子邮件地址。\n来电者：是 sarah.vance at netlink dot com。",
+      "工作人员：太好了。至于上课，您需要自备用于绘制设计图的文具 (stationery)，以及一张 (sheet) 塑料薄膜来覆盖您的工作区域。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "姓氏",
+        "watchFor": "不要混淆姓氏 (surname) 和名字 (given name) 栏。"
+      },
+      "e2": {
+        "meaning": "赋予个人的名字",
+        "watchFor": "填空栏的顺序不一定与说话者先说出名字的顺序一致。"
+      },
+      "e3": {
+        "meaning": "名字的首字母",
+        "watchFor": "单个字母本身就可能是要求的答案，而不是完整名字。"
+      },
+      "e4": {
+        "meaning": "地区或投递的邮政标识符",
+        "watchFor": "按照听到的内容写下准确的字母和数字组合。"
+      },
+      "e5": {
+        "meaning": "电子邮件地址中的 @",
+        "watchFor": "地址中的 'at' 与时间表中的 'at 5 p.m.' 不同。"
+      },
+      "e6": {
+        "meaning": "在电子邮件或网址中读出的句点",
+        "watchFor": "口语中读出的 dot 要写成标点符号 (.)，而不是单词 dot。"
+      },
+      "e7": {
+        "meaning": "静止不动对比书写用品",
+        "watchFor": "两者的发音相同；请利用上下文来确定拼写。"
+      },
+      "e8": {
+        "meaning": "纸张/床单对比椅子",
+        "watchFor": "/ʃ/ 与 /s/ 的发音区分了不同的物体；避免过度依赖元音。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Fare 指的是交通费用，而 fair 指的是展览会或狂欢节。",
+      "Sheet 指的是一张纸，而 seat 指的是椅子。",
+      "Principal 指的是校长或主要人物，而 principle 指的是规则。",
+      "Stationery 与 'e' 结合指的是文具；stationary 与 'a' 结合意思是静止不动的。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "说话者的邮编是什么？",
+        "options": [
+          "M60 2AA",
+          "M60 2A"
+        ],
+        "transcriptGloss": "邮编是 M sixty, double A。",
+        "why": "说话者说的是 'double A'，意思是两个字母 A。"
+      },
+      {
+        "id": "l2",
+        "question": "学生被允许在周末使用实验室吗？",
+        "options": [
+          "是的，可以。",
+          "不，不可以。"
+        ],
+        "transcriptGloss": "恐怕你们周六不能 (can't) 使用实验室。",
+        "why": "重读的 'can't' 表示否定限制。"
+      }
+    ],
+    "confusableNote": "Principle 是基本规则或定律，而 principal 是校长或要点。"
+  },
+  "recap": [
+    "口语代码中用 'oh' 表示 0，用 'double' 或 'triple' 表示重复的字符。",
+    "在填空题中，短元音 /ɪ/ 和长元音 /iː/ 用于区分像 live 和 leave 这样的动词。",
+    "像 fare 和 fair 这样的同音词读音相同，但拼写和上下文语境不同。",
+    "Principal 指的是主要项目或校长，而 principle 指的是核心规则。",
+    "弱读非重读的 'can' 和强读重读的 'can't' 会彻底改变听力答案的肯定与否定属性。"
+  ]
+}

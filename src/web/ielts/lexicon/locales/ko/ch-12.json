@@ -1,0 +1,356 @@
+{
+  "cards": [
+    {
+      "id": "salutation-alignment",
+      "patternTag": "Openings & sign-offs",
+      "question": "어떤 호칭(인사말)과 맺음말 조합을 사용해야 할까요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "Dear Sir or Madam / Yours faithfully",
+          "feedback": "수신인의 이름을 모를 때는 'Dear Sir or Madam'으로 시작하고 'Yours faithfully'로 마무리합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "Dear Ms Sato / Yours sincerely",
+          "feedback": "이름이 제공되었거나 알고 있는 경우에만 구체적인 이름과 'Yours sincerely'를 사용합니다."
+        }
+      ],
+      "explain": "공식적인 IELTS General Training 편지에서 수신인을 모를 때는 'Dear Sir or Madam'과 'Yours faithfully'가 필요합니다. 수신인의 이름을 아는 경우에는 호칭, 성과 함께 'Yours sincerely'를 사용해야 합니다.",
+      "heroGlosses": [
+        "매니저의 이름을 몰랐기 때문에 'Dear Sir or Madam'으로 시작하고 'Yours faithfully'로 끝맺었습니다.",
+        "수신인을 'Dear Ms Sato'로 지정하고 'Yours sincerely'로 서명하여 편지를 마쳤습니다."
+      ],
+      "heroArrows": [
+        [
+          "수신인을 모르는 경우"
+        ],
+        [
+          "수신인의 이름을 아는 경우"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "호칭과 맺음말의 일치",
+        "headers": [
+          "수신인 상태",
+          "호칭 (인사말)",
+          "맺음말"
+        ],
+        "rows": [
+          {
+            "senseA": "Dear Sir or Madam",
+            "senseB": "Yours faithfully"
+          },
+          {
+            "senseA": "Dear Ms Sato / Mr Smith",
+            "senseB": "Yours sincerely"
+          },
+          {
+            "senseA": "Dear Ken",
+            "senseB": "Best wishes / Warm regards"
+          }
+        ]
+      },
+      "note": "항상 시작 호칭과 올바른 맺음말을 일치시키세요. 수신인을 모를 때는 'Yours faithfully'를, 수신인의 이름을 알 때는 'Yours sincerely'를 사용합니다.",
+      "dialogueGlosses": [],
+      "noticeGloss": "지역 의회에 편지를 작성하세요. 담당자의 이름을 모른다면 'Dear Sir or Madam'으로 시작하세요."
+    },
+    {
+      "id": "polite-firmness",
+      "patternTag": "Polite firmness",
+      "question": "단호하면서도 정중하고 공식적인 어조를 유지하는 표현은 어느 것일까요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "I would appreciate it if you could resolve this today.",
+          "feedback": "이 표현은 단호하고 공식적이며 정중하여, 적절한 격식(register) 부문에서 더 높은 점수를 받습니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "I demand that you resolve this today.",
+          "feedback": "이 표현은 지나치게 공격적이고 무례하게 들려 어조(tone) 부문에서 점수가 깎일 수 있습니다."
+        }
+      ],
+      "explain": "공식적인 불만 제기 편지에는 정중하면서도 단호한 태도가 필요합니다. 'I would appreciate'와 같은 표현은 적대적으로 들리지 않으면서도 시급함을 나타내는 반면, 'I demand'는 요구되는 정중한 어조에 어긋납니다.",
+      "heroGlosses": [
+        "이 문제에 대해 신속히 관심을 가져주시면 감사하겠습니다.",
+        "너무 대립적인 느낌을 주는 'I demand a refund'와 같은 표현은 피하세요."
+      ],
+      "heroArrows": [
+        [
+          "정중한 요청"
+        ],
+        [
+          "공격적인 어조"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "정중한 단호함 대 무리한 요구",
+        "headers": [
+          "어조",
+          "예시 표현",
+          "IELTS 점수 영향"
+        ],
+        "rows": [
+          {
+            "senseA": "I would appreciate it if you could...",
+            "senseB": "작업 수행(Task Achievement) 및 어조(Tone)에서 높은 점수 획득"
+          },
+          {
+            "senseA": "I demand that you immediately...",
+            "senseB": "부적절한 격식으로 인해 점수 하락"
+          }
+        ]
+      },
+      "note": "무례한 요구 대신 조건부 요청을 사용하여 정중하면서도 확실하게 의사를 전달하세요.",
+      "dialogueGlosses": [
+        "보증금을 돌려달라고 어떻게 요청해야 할까요?",
+        "'I demand' 대신 'I would appreciate the return of my deposit'라고 작성하세요."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "complaint-resolution",
+      "patternTag": "Complaint resolution",
+      "question": "물리적인 문제 자체를 해결하는 것을 묘사하는 동사는 무엇일까요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "rectify",
+          "feedback": "'rectify'는 결함이나 오류를 바로잡거나 해결하는 것을 의미합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "compensate",
+          "feedback": "'compensate'는 손실이나 불편에 대해 보상하는 것을 의미합니다."
+        }
+      ],
+      "explain": "'rectify'는 결함이나 오류를 바로잡거나 해결하는 것을 의미합니다. 'compensate'는 손실이나 불편을 보상하기 위해 재정적 또는 기타 보상을 제공하는 것을 의미합니다.",
+      "heroGlosses": [
+        "배관 결함을 해결하기 위해 즉각적인 조치를 취하겠습니다.",
+        "항공사는 수하물 지연에 대해 우리에게 보상해 주기로 합의했습니다."
+      ],
+      "heroArrows": [
+        [
+          "결함 해결"
+        ],
+        [
+          "손실 보상"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 결함 신고",
+            "sub": "집주인/매니저에게 알림"
+          },
+          {
+            "label": "2. 문제 해결 (Rectify)",
+            "sub": "결함 수리 또는 시정"
+          },
+          {
+            "label": "3. 보상 (Compensate)",
+            "sub": "발생한 추가 손실에 대해 보상"
+          }
+        ]
+      },
+      "note": "물리적이거나 행정적인 해결을 요청할 때는 'rectify'를 사용하고, 재정적 보상을 요청할 때는 'compensate'를 사용하세요.",
+      "dialogueGlosses": [
+        "집주인이 천장 누수를 해결해 줄까요?",
+        "네, 그리고 망가진 카펫에 대해서도 우리에게 보상해야 합니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "problem-nouns",
+      "patternTag": "Problem nouns",
+      "question": "열차 시간표의 구조적인 마비를 가장 잘 묘사하는 명사는 무엇일까요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "disruption",
+          "feedback": "'disruption'은 서비스나 일정의 구조적인 중단을 가리킵니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "inconvenience",
+          "feedback": "'inconvenience'는 개인에게 발생한 불편이나 성가심을 가리킵니다."
+        }
+      ],
+      "explain": "서비스, 일정 또는 시스템의 구조적인 중단에는 'disruption'을 사용하세요. 개인에게 유발된 성가심, 불편 또는 추가적인 노력에는 'inconvenience'를 사용하세요.",
+      "heroGlosses": [
+        "이번 지연으로 인해 겪으셨을 불편에 대해 사과드립니다.",
+        "폭풍으로 인해 지역 철도망이 심각하게 마비되었습니다."
+      ],
+      "heroArrows": [
+        [
+          "개인적인 불편"
+        ],
+        [
+          "구조적인 마비"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "문제 관련 명사 비교",
+        "headers": [
+          "명사",
+          "초점",
+          "일반적인 맥락"
+        ],
+        "rows": [
+          {
+            "senseA": "개인적인 불편 또는 성가심",
+            "senseB": "고객에게 사과할 때"
+          },
+          {
+            "senseA": "구조적 또는 일정상의 마비",
+            "senseB": "열차 지연, 정전"
+          }
+        ]
+      },
+      "note": "고객이 느끼는 개인적인 불편('inconvenience')과 서비스에 영향을 미치는 구조적인 마비('disruption')를 구분하여 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "현재 노스랜드 노선(northern line)의 운행 중단으로 인해 불편을 끼쳐 드려 죄송합니다."
+    },
+    {
+      "id": "register-alignment",
+      "patternTag": "Register alignment",
+      "question": "매우 공식적인 요청에 더 적절한 표현은 무엇일까요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "at your earliest convenience",
+          "feedback": "이것은 조치를 요청하는 표준적이고 정중하며 공식적인 표현입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "as soon as possible",
+          "feedback": "이 표현은 비즈니스 서한에서 지나치게 요구하는 조이거나 격식이 없게 들릴 수 있습니다."
+        }
+      ],
+      "explain": "'At your earliest convenience'는 조치를 요청하는 표준적이고 정중하며 공식적인 표현입니다. 'As soon as possible'(또는 ASAP)은 비즈니스 서한에서 지나치게 강요하는 느낌을 주거나 격식이 없게 들릴 수 있습니다.",
+      "heroGlosses": [
+        "편하신 가장 빠른 시간에 서명된 계약서를 보내주시기 바랍니다.",
+        "가능한 한 빨리 이사를 도와줄 수 있는지 알려줘."
+      ],
+      "heroArrows": [
+        [
+          "정중하고 공식적인 요청"
+        ],
+        [
+          "격식 없는 / 긴급한 요청"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "격식 일치",
+        "headers": [
+          "표현",
+          "격식 수준",
+          "가장 적절한 사용처"
+        ],
+        "rows": [
+          {
+            "senseA": "매우 공식적",
+            "senseB": "공무원, 집주인 또는 대학에 보내는 편지"
+          },
+          {
+            "senseA": "중립적 / 긴급함",
+            "senseB": "준공식 편지 또는 친구에게 쓰는 개인적인 편지"
+          }
+        ]
+      },
+      "note": "요청의 시급성을 격식에 맞추세요. 공식 편지에는 'at your earliest convenience'를 사용하고, 개인적이거나 격식 없는 편지에는 'as soon as possible'을 사용하세요.",
+      "dialogueGlosses": [
+        "답장을 ASAP(가능한 한 빨리) 달라고 요청해야 할까요?",
+        "아니요, 격식을 유지하려면 'at your earliest convenience'라고 작성하세요."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "GT 편지에서",
+    "subject": "임대 아파트의 난방 결함",
+    "paragraphGlosses": [
+      "Dear Sir or Madam, 제 아파트의 난방 시설에 대해 불만을 제기하고자 편지를 씁니다.",
+      "월요일에 시스템이 고장 나 심각한 불편을 겪고 있으며 거실을 난방할 수 없는 상태입니다.",
+      "편하신 가장 빠른 시간에 이 결함을 해결해 주시면 감사하겠습니다."
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "수신인의 이름을 모를 때 사용하는 공식적인 인사말",
+        "watchFor": "편지 끝에 항상 'Yours faithfully'와 함께 짝을 지어 사용하세요."
+      },
+      "e2": {
+        "meaning": "어떤 일에 대해 불만이나 불쾌감을 표현하는 것",
+        "watchFor": "'complain for'나 'make a complain'이라고 말하지 않도록 주의하세요."
+      },
+      "e3": {
+        "meaning": "일이 계획되거나 조직되는 방식 (시설/배치)",
+        "watchFor": "동사 'arrange'와 혼동하지 마세요."
+      },
+      "e4": {
+        "meaning": "어떤 일의 정상적인 흐름이나 활동이 중단되는 것",
+        "watchFor": "'disruption of'나 'disruption for'가 아닌 'disruption to'를 사용하세요."
+      },
+      "e5": {
+        "meaning": "무언가를 할 수 있는 능력, 수단 또는 기회가 부족한 상태",
+        "watchFor": "항상 뒤에 동사원형이 와야 합니다 (예: 'unable to attend')."
+      },
+      "e6": {
+        "meaning": "~해 주시면 감사하겠습니다",
+        "watchFor": "흔히 뒤에 'it if you could' 또는 직접 목적어 명사가 옵니다."
+      },
+      "e7": {
+        "meaning": "문제나 실수를 바로잡거나 해결하는 것",
+        "watchFor": "'rectify a chair'와 같이 단순한 물건의 물리적 수리에는 사용하지 마세요. 상황, 오류 또는 시스템에 사용합니다."
+      },
+      "e8": {
+        "meaning": "상대방이 가장 편하고 적절한 때에",
+        "watchFor": "친구에게 쓰는 격식 없는 편지에는 사용하지 마세요. 대신 'as soon as you can'을 사용하세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "'Dear Sir or Madam'으로 시작하는 편지는 반드시 'Yours faithfully'로 끝맺어야 합니다.",
+      "동사 'complain'과 함께 사용하는 올바른 전치사는 'about'입니다.",
+      "'Rectify'는 물리적인 결함을 바로잡거나 수리하는 것을 의미하는 반면, 'compensate'는 손실에 대해 보상하는 것을 의미합니다.",
+      "'At your earliest convenience'는 더 긴급하고 격식 없는 'as soon as possible'보다 선호되는 공식적인 표현입니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "화자가 요청하고 있는 것은 무엇일까요?",
+        "options": [
+          "시스템의 물리적 수리",
+          "불편에 대한 재정적 보상"
+        ],
+        "transcriptGloss": "오늘 보일러 문제를 해결(rectify)할 사람을 보내주시면 감사하겠습니다.",
+        "why": "화자는 재정적 보상이 아닌 수리를 요청하기 위해 'rectify the problem'이라는 표현을 사용하고 있습니다."
+      },
+      {
+        "id": "l2",
+        "question": "화자가 편지를 쓰는 이유는 무엇일까요?",
+        "options": [
+          "개인적인 불편을 신고하기 위해",
+          "구조적인 서비스 마비를 신고하기 위해"
+        ],
+        "transcriptGloss": "진행 중인 수도 공사로 인해 단지 전체의 공급에 심각한 차질(disruption)이 발생했습니다.",
+        "why": "화자는 단지 전체에 영향을 미치는 'disruption to the supply'를 강조하고 있으며, 이는 구조적인 문제입니다."
+      }
+    ],
+    "confusableNote": "사소하고 개인적인 불편에는 'inconvenience'를 사용하고, 구조적이거나 광범위한 중단에는 'disruption'을 사용하세요."
+  },
+  "recap": [
+    "수신인을 모를 때는 'Yours faithfully'를 사용하고, 수신인의 이름을 알 때는 'Yours sincerely'를 사용합니다.",
+    "정중한 조건부 요청은 공격적인 요구와 달리 단호하면서도 높은 점수를 받을 수 있는 공식적인 어조를 유지해 줍니다.",
+    "'Rectify'는 결함을 바로잡거나 수리하는 것을 의미하며, 'compensate'는 손실이나 문제에 대해 보상하는 것을 의미합니다.",
+    "'Inconvenience'는 개인적인 불편을 가리키며, 'disruption'은 구조적인 서비스 마비를 가리킵니다.",
+    "'At your earliest convenience'는 표준적이고 공식적인 마무리 요청 표현이며, 'as soon as possible'은 격식 없는 표현입니다."
+  ]
+}

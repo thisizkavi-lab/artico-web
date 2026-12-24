@@ -1,0 +1,1023 @@
+{
+  "id": "08",
+  "domainId": "02",
+  "title": "Meetings, Memos & Office Action",
+  "subtitle": "Agendas vs minutes, circulating documents, and high-frequency operational verbs.",
+  "cards": [
+    {
+      "id": "agenda-minutes",
+      "number": 1,
+      "patternTag": "Meeting timeline",
+      "termA": {
+        "text": "agenda",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "minutes",
+        "pos": "n pl",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The secretary circulated the minutes of yesterday's board meeting.",
+        "question": "Does this document show what was already discussed?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it is a past record",
+            "isCorrect": true,
+            "feedback": "Correct. Minutes are the official written record of what happened during a meeting."
+          },
+          {
+            "id": "no",
+            "label": "No, it is a future plan",
+            "isCorrect": false,
+            "feedback": "Incorrect. An agenda lists future topics to discuss; minutes record past discussions."
+          }
+        ]
+      },
+      "explain": "An agenda is a list of planned topics prepared before a meeting. Minutes are the official written record of what actually occurred, written during or after the meeting.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Please review the "
+            },
+            {
+              "text": "agenda",
+              "tone": "a",
+              "arrow": "planned topics",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " before our afternoon session begins."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The secretary will "
+            },
+            {
+              "text": "take the minutes",
+              "tone": "b",
+              "arrow": "record past decisions",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " during the client meeting."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "Before: Agenda",
+            "sub": "Planned topics & schedule",
+            "tone": "a",
+            "marker": "Start",
+            "splitPct": 30,
+            "okSide": "left",
+            "okLabel": "Plan",
+            "blockedLabel": "Not yet met"
+          },
+          {
+            "label": "After: Minutes",
+            "sub": "Official record of decisions",
+            "tone": "b",
+            "marker": "End",
+            "splitPct": 70,
+            "okSide": "right",
+            "okLabel": "Record",
+            "blockedLabel": "In progress"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "On the TOEIC, if a document is sent "
+          },
+          {
+            "text": "before the meeting",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to help people prepare, it is an agenda. If sent "
+          },
+          {
+            "text": "afterwards",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to summarize decisions, it is the minutes."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Did you receive the "
+            },
+            {
+              "text": "agenda",
+              "tone": "a"
+            },
+            {
+              "text": " for tomorrow's budget discussion?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Yes, and I will make sure to take detailed "
+            },
+            {
+              "text": "minutes",
+              "tone": "b"
+            },
+            {
+              "text": " once we start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enclosed-attached",
+      "number": 2,
+      "patternTag": "Document format",
+      "termA": {
+        "text": "enclosed",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "attached",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "US",
+        "line": "Please find the signed contract enclosed with this letter.",
+        "question": "Is this contract a physical document inside an envelope?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it is physical mail",
+            "isCorrect": true,
+            "feedback": "Correct. Enclosed refers to physical items placed inside a paper envelope or package."
+          },
+          {
+            "id": "no",
+            "label": "No, it is a digital email file",
+            "isCorrect": false,
+            "feedback": "Incorrect. Digital files are attached to emails, while physical papers are enclosed in letters."
+          }
+        ]
+      },
+      "explain": "Use enclosed for physical documents placed inside a paper letter or package. Use attached for digital files sent along with an email.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "enclosed",
+              "tone": "a",
+              "arrow": "physical paper inside",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " brochure lists all our regional office locations."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "I have "
+            },
+            {
+              "text": "attached",
+              "tone": "b",
+              "arrow": "digital file",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the revised "
+            },
+            {
+              "text": "draft",
+              "tone": "b",
+              "arrow": "provisional version",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " to this email."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Document Delivery Formats",
+        "headers": [
+          "Term",
+          "Medium",
+          "Typical Context"
+        ],
+        "rows": [
+          {
+            "word": "enclosed",
+            "senseA": "Physical paper",
+            "senseB": "Inside a mailed envelope"
+          },
+          {
+            "word": "attached",
+            "senseA": "Digital file",
+            "senseB": "Linked to an email message"
+          },
+          {
+            "word": "circulated",
+            "senseA": "Either format",
+            "senseB": "Distributed to a whole group"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Look at the communication channel. If the text mentions "
+          },
+          {
+            "text": "postage, envelopes, or mail",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", choose enclosed. If it mentions "
+          },
+          {
+            "text": "clicking, downloading, or emails",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", choose attached."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Administration Office",
+        "subject": "Distribution of New Policy Guidelines",
+        "parts": [
+          {
+            "text": "For those receiving physical mail, the "
+          },
+          {
+            "text": "enclosed",
+            "tone": "a"
+          },
+          {
+            "text": " form must be signed. Digital recipients can use the "
+          },
+          {
+            "text": "attached",
+            "tone": "b"
+          },
+          {
+            "text": " PDF link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "notify-remind",
+      "number": 3,
+      "patternTag": "Action purpose",
+      "termA": {
+        "text": "notify",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "remind",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "We must notify the staff about the new parking policy immediately.",
+        "question": "Does this statement imply the staff already knew about the policy?",
+        "choices": [
+          {
+            "id": "no",
+            "label": "No, this is new information",
+            "isCorrect": true,
+            "feedback": "Spot on. Notify means to formally give new information. Remind is used to make someone remember something they already know."
+          },
+          {
+            "id": "yes",
+            "label": "Yes, they are being prompted again",
+            "isCorrect": false,
+            "feedback": "Careful. To prompt again is to remind. To notify is to announce or inform of something new."
+          }
+        ]
+      },
+      "explain": "Notify means to formally inform someone of new information or a decision. Remind means to prompt someone to remember an existing task, deadline, or fact.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Please "
+            },
+            {
+              "text": "notify",
+              "tone": "a",
+              "arrow": "inform of new decision",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the conference host of any dietary requirements."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "This email is to "
+            },
+            {
+              "text": "remind",
+              "tone": "b",
+              "arrow": "prompt existing duty",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " you to submit your weekly report."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Announce",
+            "sub": "Make plan public",
+            "tone": "a"
+          },
+          {
+            "label": "2. Notify",
+            "sub": "Send official new notice",
+            "tone": "a"
+          },
+          {
+            "label": "3. Remind",
+            "sub": "Prompt before deadline",
+            "tone": "b"
+          },
+          {
+            "label": "4. Follow up",
+            "sub": "Check status after",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "If the recipient is hearing the news for the "
+          },
+          {
+            "text": "first time",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": ", use notify or inform. If they are being prompted about a "
+          },
+          {
+            "text": "pre-existing obligation",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ", use remind."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proposal-resolution",
+      "number": 4,
+      "patternTag": "Decision status",
+      "termA": {
+        "text": "proposal",
+        "pos": "n",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "resolution",
+        "pos": "n",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "CA",
+        "line": "The board adopted a resolution to increase the marketing budget.",
+        "question": "Has the budget increase been officially decided?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, it is a formal decision",
+            "isCorrect": true,
+            "feedback": "Correct. A resolution is a formal decision or solution that has been voted on and adopted."
+          },
+          {
+            "id": "no",
+            "label": "No, it is just a suggestion",
+            "isCorrect": false,
+            "feedback": "Incorrect. A proposal is a suggestion or plan put forward for consideration, but a resolution is the final adopted decision."
+          }
+        ]
+      },
+      "explain": "A proposal is an idea or plan submitted for consideration. A resolution is a formal decision or solution officially adopted by a vote or committee.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We submitted a "
+            },
+            {
+              "text": "proposal",
+              "tone": "a",
+              "arrow": "suggested plan",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to organize the annual seminar."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The committee passed a "
+            },
+            {
+              "text": "resolution",
+              "tone": "b",
+              "arrow": "voted decision",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to approve the merger."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Draft",
+            "sub": "Write initial ideas",
+            "tone": "a"
+          },
+          {
+            "label": "2. Proposal",
+            "sub": "Submit for review",
+            "tone": "a"
+          },
+          {
+            "label": "3. Vote",
+            "sub": "Express formal choice",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Resolution",
+            "sub": "Adopt final decision",
+            "tone": "b"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "A "
+          },
+          {
+            "text": "proposal",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is what you review, discuss, or revise. A "
+          },
+          {
+            "text": "resolution",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the final outcome that is adopted or passed."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c4-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Did they accept our "
+            },
+            {
+              "text": "proposal",
+              "tone": "a"
+            },
+            {
+              "text": " for office renovations?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c4-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Yes, the board passed a formal "
+            },
+            {
+              "text": "resolution",
+              "tone": "b"
+            },
+            {
+              "text": " to fund it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discuss-discussabout",
+      "number": 5,
+      "patternTag": "Grammar trap",
+      "termA": {
+        "text": "discuss",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "have a discussion",
+        "pos": "v phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "We need to discuss the upcoming conference call schedule.",
+        "question": "Is the grammar in this sentence correct?",
+        "choices": [
+          {
+            "id": "yes",
+            "label": "Yes, discuss takes a direct object",
+            "isCorrect": true,
+            "feedback": "Correct! You discuss something directly. Adding 'about' after discuss is a common error tested on the TOEIC."
+          },
+          {
+            "id": "no",
+            "label": "No, it needs the word 'about'",
+            "isCorrect": false,
+            "feedback": "Careful. You 'discuss a topic' directly. If you want to use 'about', you must say 'have a discussion about'."
+          }
+        ]
+      },
+      "explain": "Discuss is a transitive verb and must be followed directly by its object (no preposition). Discussion is a noun and is followed by the preposition about.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Let us "
+            },
+            {
+              "text": "discuss",
+              "tone": "a",
+              "arrow": "no preposition after",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the "
+            },
+            {
+              "text": "proposal",
+              "tone": "a",
+              "arrow": "direct object",
+              "align": "left",
+              "pos": "top"
+            },
+            {
+              "text": " during the break."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "We had a "
+            },
+            {
+              "text": "discussion about",
+              "tone": "b",
+              "arrow": "noun + preposition",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the new guidelines."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Discuss vs. Discussion Grammar",
+        "headers": [
+          "Structure",
+          "Example",
+          "TOEIC Status"
+        ],
+        "rows": [
+          {
+            "word": "discuss + [object]",
+            "senseA": "discuss the agenda",
+            "senseB": "Correct"
+          },
+          {
+            "word": "discuss + about",
+            "senseA": "discuss about the agenda",
+            "senseB": "Incorrect (Grammar Trap)"
+          },
+          {
+            "word": "discussion + about",
+            "senseA": "have a discussion about the agenda",
+            "senseB": "Correct"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Watch out for error-identification or fill-in-the-blank questions. Never choose "
+          },
+          {
+            "text": "discuss about",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": ". It is always "
+          },
+          {
+            "text": "discuss [something]",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "from": "Office of the Chairperson · Executive Committee",
+    "date": "October 14",
+    "subject": "Preparations for the Upcoming Board Meeting",
+    "paragraphs": [
+      [
+        {
+          "text": "Please note that the committee will hold a "
+        },
+        {
+          "text": "client meeting",
+          "entryId": "clientMeeting"
+        },
+        {
+          "text": " on Thursday morning. The "
+        },
+        {
+          "text": "agenda",
+          "entryId": "agenda"
+        },
+        {
+          "text": " has been finalized, and we will "
+        },
+        {
+          "text": "discuss",
+          "entryId": "discuss"
+        },
+        {
+          "text": " the proposed budget changes immediately after the opening "
+        },
+        {
+          "text": "session",
+          "entryId": "session"
+        },
+        {
+          "text": "."
+        }
+      ],
+      [
+        {
+          "text": "All participants are requested to wear their "
+        },
+        {
+          "text": "name tag",
+          "entryId": "nameTag"
+        },
+        {
+          "text": " for security purposes. If you have any questions, please "
+        },
+        {
+          "text": "submit a question",
+          "entryId": "submitAQuestion"
+        },
+        {
+          "text": " to the "
+        },
+        {
+          "text": "facilitator",
+          "entryId": "facilitator"
+        },
+        {
+          "text": " in advance. We look forward to your active participation and hope to reach a clear "
+        },
+        {
+          "text": "resolution",
+          "entryId": "resolution"
+        },
+        {
+          "text": " on the pending issues."
+        }
+      ]
+    ],
+    "entries": {
+      "clientMeeting": {
+        "id": "clientMeeting",
+        "term": "client meeting",
+        "pos": "n phrase",
+        "meaning": "meeting with a customer or service user",
+        "commonUse": "attend a client meeting",
+        "watchFor": "Does not guarantee a sale or signed agreement.",
+        "spokenText": "The client meeting is scheduled for Thursday morning."
+      },
+      "agenda": {
+        "id": "agenda",
+        "term": "agenda",
+        "pos": "n",
+        "meaning": "list of matters to discuss",
+        "commonUse": "meeting agenda",
+        "watchFor": "Lists planned topics, whereas minutes record what occurred.",
+        "spokenText": "The agenda has been finalized and distributed."
+      },
+      "discuss": {
+        "id": "discuss",
+        "term": "discuss",
+        "pos": "v",
+        "meaning": "talk about something in detail",
+        "commonUse": "discuss a proposal",
+        "watchFor": "Do not use 'about' directly after the verb discuss.",
+        "spokenText": "We will discuss the proposed budget changes."
+      },
+      "session": {
+        "id": "session",
+        "term": "session",
+        "pos": "n",
+        "meaning": "period of organized activity",
+        "commonUse": "morning session",
+        "watchFor": "A single session is not necessarily the entire event.",
+        "spokenText": "The opening session will begin at nine o'clock."
+      },
+      "nameTag": {
+        "id": "nameTag",
+        "term": "name tag",
+        "pos": "n phrase",
+        "meaning": "label identifying a participant",
+        "commonUse": "wear a name tag",
+        "watchFor": "Identifies the wearer but does not automatically grant security clearance.",
+        "spokenText": "Please wear your name tag throughout the conference."
+      },
+      "submitAQuestion": {
+        "id": "submitAQuestion",
+        "term": "submit a question",
+        "pos": "v phrase",
+        "meaning": "send a question for consideration",
+        "commonUse": "submit a question in advance",
+        "watchFor": "Submitting a question does not guarantee it will be answered.",
+        "spokenText": "You can submit a question to the panel in advance."
+      },
+      "facilitator": {
+        "id": "facilitator",
+        "term": "facilitator",
+        "pos": "n",
+        "meaning": "person guiding a group activity",
+        "commonUse": "workshop facilitator",
+        "watchFor": "Guides the discussion but may not be the final decision maker.",
+        "spokenText": "The facilitator will collect all inquiries before the break."
+      },
+      "resolution": {
+        "id": "resolution",
+        "term": "resolution",
+        "pos": "n",
+        "meaning": "formal decision, or solution to a problem",
+        "commonUse": "adopt a resolution",
+        "watchFor": "Can mean a formal vote outcome or a general solution; context selects.",
+        "spokenText": "We hope to reach a clear resolution on the pending issues."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "sl-1",
+        "before": "The administrative assistant distributed the ",
+        "options": [
+          "agenda",
+          "minutes"
+        ],
+        "correct": "minutes",
+        "after": " of last Tuesday's meeting so everyone could review what was decided.",
+        "why": "Since it is a record of a past meeting ('last Tuesday'), 'minutes' is correct."
+      },
+      {
+        "id": "sl-2",
+        "before": "Please find the ",
+        "options": [
+          "enclosed",
+          "attached"
+        ],
+        "correct": "attached",
+        "after": " spreadsheet containing the budget projections in this email.",
+        "why": "The context mentions 'in this email', so the digital term 'attached' is required."
+      },
+      {
+        "id": "sl-3",
+        "before": "The HR department sent an email to ",
+        "options": [
+          "notify",
+          "remind"
+        ],
+        "correct": "remind",
+        "after": " employees of the upcoming timesheet deadline, which occurs every Friday.",
+        "why": "Since the deadline is a recurring, pre-existing obligation, 'remind' is the correct choice."
+      },
+      {
+        "id": "sl-4",
+        "before": "The board of directors will ",
+        "options": [
+          "discuss",
+          "discuss about"
+        ],
+        "correct": "discuss",
+        "after": " the new marketing strategy during the afternoon session.",
+        "why": "The verb 'discuss' takes a direct object without the preposition 'about'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the speaker currently distributing?",
+        "options": [
+          "A record of what was decided in the previous meeting.",
+          "A list of topics to be discussed in the upcoming meeting."
+        ],
+        "correct": "A record of what was decided in the previous meeting.",
+        "transcript": [
+          {
+            "text": "I have just circulated the "
+          },
+          {
+            "text": "minutes",
+            "tone": "a"
+          },
+          {
+            "text": " from our session yesterday afternoon."
+          }
+        ],
+        "why": "The speaker mentions 'minutes' from 'yesterday', which represents a past record."
+      },
+      {
+        "id": "lt-2",
+        "audioId": "ws-listen-2",
+        "accent": "CA",
+        "question": "What is the status of the renovation plan?",
+        "options": [
+          "It is a suggested plan currently being reviewed.",
+          "It is an officially approved decision."
+        ],
+        "correct": "It is an officially approved decision.",
+        "transcript": [
+          {
+            "text": "The committee has officially passed a "
+          },
+          {
+            "text": "resolution",
+            "tone": "b"
+          },
+          {
+            "text": " regarding the office renovation plan."
+          }
+        ],
+        "why": "A 'resolution' that has been 'passed' indicates an official, finalized decision rather than a mere proposal."
+      }
+    ],
+    "confusableCheck": {
+      "id": "conf-1",
+      "promptBefore": "The workshop ",
+      "options": [
+        "facilitator",
+        "facility"
+      ],
+      "correct": "facilitator",
+      "promptAfter": " guided the team through the brainstorming session.",
+      "contrastNote": "You saw facilitator (a person who guides a discussion) in the scene. Facility refers to a building, service, or physical equipment."
+    }
+  },
+  "recap": [
+    {
+      "lead": "agenda vs minutes",
+      "summary": "An agenda is a plan sent before a meeting; minutes are the official record of decisions sent after."
+    },
+    {
+      "lead": "enclosed vs attached",
+      "summary": "Use enclosed for physical items inside paper mail; use attached for digital files in emails."
+    },
+    {
+      "lead": "notify vs remind",
+      "summary": "Notify introduces brand-new information; remind prompts someone about an existing duty."
+    },
+    {
+      "lead": "proposal vs resolution",
+      "summary": "A proposal is a suggested plan; a resolution is a formal decision adopted by vote."
+    },
+    {
+      "lead": "discuss grammar",
+      "summary": "Never say 'discuss about'. Use 'discuss [something]' directly, or 'have a discussion about'."
+    }
+  ]
+}

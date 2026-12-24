@@ -1,0 +1,352 @@
+{
+  "cards": [
+    {
+      "id": "conversely-vs-nevertheless",
+      "patternTag": "Contrast vs concession",
+      "question": "이 정반대의 상황을 올바르게 도입하는 부사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "conversely",
+          "feedback": "Conversely는 방금 언급된 상황과 정반대되는 상황을 도입합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "nevertheless",
+          "feedback": "Nevertheless는 양보를 나타낼 때 사용되며, '이러한 장애물에도 불구하고 주된 주장은 여전히 사실이다'라는 의미입니다."
+        }
+      ],
+      "explain": "Conversely는 상황의 완전한 반전이나 반대 관점을 나타냅니다. Nevertheless는 한 발 물러서서 양보하면서도, 그럼에도 불구하고 주된 진술이 여전히 사실임을 주장합니다.",
+      "heroGlosses": [
+        "북부 지역은 극심한 가뭄을 겪었습니다: 반대로(conversely), 남부는 전례 없는 홍수로 고통받았습니다.",
+        "자금이 극도로 제한적이었습니다: 그럼에도 불구하고(nevertheless), 연구원들은 제시간에 연구를 완료했습니다."
+      ],
+      "heroArrows": [
+        [
+          "반대 방식으로"
+        ],
+        [
+          "이러한 사실에도 불구하고"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "대조 vs 양보 연결어",
+        "headers": [
+          "연결어",
+          "문법적 기능",
+          "논리적 관계"
+        ],
+        "rows": [
+          {
+            "senseA": "부사 (문장 연결어)",
+            "senseB": "정반대의 상황을 도입함"
+          },
+          {
+            "senseA": "부사 (문장 연결어)",
+            "senseB": "양보를 나타내면서도 주된 사실을 주장함"
+          }
+        ]
+      },
+      "note": "두 가지 반대되는 추세를 비교할 때는 conversely를 사용하고, 장애물에 굴하지 않는 모습을 보여줄 때는 nevertheless를 사용하세요.",
+      "dialogueGlosses": [
+        "데이터에 따르면 도시 학교들은 재정 지원이 늘어났습니다: 반대로(conversely), 농어촌 학교들은 예산이 삭감되었습니다.",
+        "맞는 말씀입니다만, 그럼에도 불구하고(nevertheless) 그들은 전반적인 시험 합격률을 높여 나갔습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "provided-that-vs-unless",
+      "patternTag": "Conditions",
+      "question": "보조금을 취소시킬 수 있는 부정적인 예외 상황을 도입하는 접속사는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "unless",
+          "feedback": "Unless는 '만약 ~이 아니라면'이라는 뜻으로, 계획을 무효화하는 단 하나의 조건을 도입합니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "provided that",
+          "feedback": "Provided that은 '~라는 조건으로'라는 뜻으로, 이 문맥에 쓰이면 보조금을 받지 못해야 한다는 의미가 되어 버립니다."
+        }
+      ],
+      "explain": "Provided that은 어떤 결과가 일어나기 위해 필요한 긍정적인 조건을 설정합니다. Unless는 부정적인 예외, 즉 충족될 경우 결과를 막는 조건을 도입합니다.",
+      "heroGlosses": [
+        "입문 과정을 완료한다는 조건 하에(provided that) 심화 세미나에 참여하실 수 있습니다.",
+        "추가적인 공공 자금을 확보하지 못한다면(unless) 프로젝트는 실패할 것입니다."
+      ],
+      "heroArrows": [
+        [
+          "~라는 조건 하에"
+        ],
+        [
+          "~하는 경우를 제외하고"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "긍정적 조건",
+            "okLabel": "승인됨",
+            "blockedLabel": "거부됨"
+          },
+          {
+            "sub": "부정적 예외",
+            "okLabel": "승인됨",
+            "blockedLabel": "취소됨"
+          }
+        ]
+      },
+      "note": "Task 2에서는 필요한 정책을 설명할 때 provided that을 사용하고, 잠재적인 실패를 경고할 때 unless를 사용하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "학생들은 학장으로부터 사전에 서면 면제를 받지 않은 한(unless), 전일제 학업 부담을 유지한다는 조건 하에(provided that) 지역 보조금을 받을 자격이 주어집니다."
+    },
+    {
+      "id": "pose-a-threat-vs-raise-a-concern",
+      "patternTag": "Essay collocations",
+      "question": "실제적이고 물리적인 위험에 가장 자연스럽게 쓰이는 동사-명사 연어는 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "pose a threat",
+          "feedback": "Pose a threat은 물리적이거나 구조적인 위험을 나타내는 표준 학술적 연어입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "raise a concern",
+          "feedback": "사람들은 우려를 제기하지만(raise concerns), 무생물인 위험 요소는 위협을 가합니다(pose threats)."
+        }
+      ],
+      "explain": "위험 요소, 추세, 행동 등은 무언가에 위협(pose a threat)이나 위험을 가합니다. 반면 사람, 보고서, 연구 결과 등은 문제에 대해 우려(raise a concern)나 의문을 제기합니다.",
+      "heroGlosses": [
+        "규제되지 않은 산업 배출물은 지역 생물 다양성에 위협을 가합니다(pose a threat).",
+        "학생 등록률의 급격한 감소는 대학 행정가들 사이에서 우려를 자아냈습니다(raise a concern)."
+      ],
+      "heroArrows": [
+        [
+          "위험을 제시하다"
+        ],
+        [
+          "걱정을 불러일으키다"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "자연스러운 학술적 연어",
+        "headers": [
+          "동사",
+          "자연스러운 명사 연어",
+          "피해야 할 어색한 조합"
+        ],
+        "rows": [
+          {
+            "senseA": "a threat, a risk, a challenge (위협, 위험, 도전)",
+            "senseB": "pose a bad thing (어색한 표현)"
+          },
+          {
+            "senseA": "a concern, a question, an objection (우려, 질문, 이의)",
+            "senseB": "raise a problem (어색한 표현)"
+          },
+          {
+            "senseA": "funding, resources, budget (자금, 자원, 예산)",
+            "senseB": "give money (어색한 표현)"
+          },
+          {
+            "senseA": "a gap, a divide, a difference (격차, 장벽, 차이)",
+            "senseB": "close a space (어색한 표현)"
+          }
+        ]
+      },
+      "note": "pose a threat이나 raise a concern과 같이 정확한 동사-명사 쌍을 사용하면 어휘 다양성(Lexical Resource) 점수를 높일 수 있습니다.",
+      "dialogueGlosses": [
+        "자동화 제조업의 부상이 지역 고용에 위협을 가할까요(pose a threat)?",
+        "우려를 자아내기는(raise a concern) 하지만, 많은 경제학자들은 이것이 새로운 기술적 일자리도 창출할 것이라고 믿고 있습니다."
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "this-trend-vs-this",
+      "patternTag": "Clear referencing",
+      "question": "어떤 옵션이 가장 명확한 결합성을 제공하고 모호성을 피하나요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "This trend",
+          "feedback": "'this'를 'trend'와 같은 요약 명사와 결합하면 지칭하는 대상이 명확하고 정확해집니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "This",
+          "feedback": "'this'만 단독으로 사용하면 독자가 'this'가 무엇을 가리키는지 추측해야 하므로 문법적으로 모호해질 수 있습니다."
+        }
+      ],
+      "explain": "'this'를 대명사로 단독 사용하면 지칭 대상의 모호성이 자주 발생합니다. 'this'를 요약 명사(예: this trend, this policy, this approach)와 결합하면 선행사가 명확해져 일관성 및 결합성(Coherence and Cohesion) 점수가 향상됩니다.",
+      "heroGlosses": [
+        "교직에 들어서는 졸업생이 줄어들고 있습니다. 이러한 추세(This trend)는 심각한 학교 인력 부족을 초래할 수 있습니다.",
+        "의회는 비닐봉지 사용을 금지했습니다. 이 정책(This policy)은 지역 매립지 폐기물을 즉각적으로 줄였습니다."
+      ],
+      "heroArrows": [
+        [
+          "명확한 요약 명사"
+        ],
+        [
+          "명확한 요약 명사"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "결합성 및 지칭 품질",
+        "rows": [
+          {
+            "why": "'this'가 가리키는 것은 무엇인가요? 세금 인상인가요, 시기인가요, 아니면 세율인가요?"
+          },
+          {
+            "why": "'policy'를 추가하면 선행사가 즉시 명확해집니다."
+          }
+        ]
+      },
+      "note": "결합성(Cohesion)에서 7점 이상의 점수를 받으려면 모호한 'this'를 'this trend'나 이와 유사한 요약 명사로 대체하세요.",
+      "dialogueGlosses": [],
+      "noticeGloss": "수험생들은 종종 취약한 지칭 표현 때문에 감점을 당합니다. 단락을 'This leads to problems.'와 같은 모호한 문장으로 끝내지 마세요. 대신 'This trend leads to financial instability'와 같이 작성하여 더 높은 일관성(Coherence) 점수를 확보하세요."
+    },
+    {
+      "id": "result-in-vs-stem-from",
+      "patternTag": "Causal direction",
+      "question": "녹지 공간이 건강 증진의 원인임을 올바르게 보여주는 구절은 무엇인가요?",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "result in",
+          "feedback": "Result in은 '~를 초래하다(원인 result in 결과)'라는 뜻입니다."
+        },
+        {
+          "id": "opt-b",
+          "label": "stem from",
+          "feedback": "Stem from은 '~에서 기인하다(결과 stem from 원인)'라는 뜻으로, 여기서는 논리적 방향이 반대가 됩니다."
+        }
+      ],
+      "explain": "Result in은 원인에서 결과로 나아갑니다. Stem from은 결과에서 원인으로 거슬러 올라갑니다. 이 동사들을 반대로 사용하면 논리적 주장이 완전히 뒤바뀌게 됩니다.",
+      "heroGlosses": [
+        "부실하게 계획된 인프라는 만성적인 교통 체증을 초래할(result in) 수 있습니다.",
+        "많은 건강 문제는 주로 앉아서 생활하는 습관에서 기인합니다(stem from)."
+      ],
+      "heroArrows": [
+        [
+          "원인 (~로 이어짐)"
+        ],
+        [
+          "결과 (~에서 비롯됨)"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 원인",
+            "sub": "예: 폭우"
+          },
+          {
+            "label": "2. results in",
+            "sub": "직접적으로 ~로 이어짐"
+          },
+          {
+            "label": "3. 결과",
+            "sub": "예: 국지적 홍수"
+          },
+          {
+            "label": "4. stems from",
+            "sub": "방향을 반대로 바꿈"
+          }
+        ]
+      },
+      "note": "인과관계의 방향이 올바른지 확인하세요. 'A results in B'는 A가 원인임을 의미하고, 'B stems from A' 역시 A가 원인임을 의미합니다.",
+      "dialogueGlosses": [
+        "대기 질 악화가 병원 입원율 증가를 초래하나요(result in)?",
+        "네, 그리고 그러한 호흡기 문제는 대개 인근의 심각한 산업 배출물에서 기인합니다(stem from)."
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Task 2 단락 예시",
+    "subject": "원격 근무 및 지역 마을 경제",
+    "paragraphGlosses": [
+      "많은 정부가 농어촌 지역을 활성화하기 위해 원격 근무를 장려하고 있습니다. 일부 비판론자들은 분권화가 도시 경제를 약화시킨다고 주장하지만(while), 다른 이들은 지역 마을이 새로운 주민의 유입으로 혜택을 본다(benefit from)고 지적합니다. 이러한 접근 방식(This approach)은 지역 비즈니스를 활성화할 뿐만 아니라, 더 이상 긴 통근 시간을 견디지 않아도 되는 직원들의 근무 환경(working conditions)을 개선합니다.",
+      "반면에(On the other hand), 이러한 변화를 지원하기 위해 농어촌 인프라가 개선되어야 합니다. 도시에서는 초고속 인터넷을 널리 사용할 수 있지만(although), 많은 외딴 지역은 여전히 안정적인 연결이 부족합니다. 지방 의회가 디지털 접근성 문제를 해결하지 않는다면(unless, address an issue), 도시 교통 체증(traffic congestion) 감소로 인한 환경적 이점은 지역적 비효율성으로 인해 상쇄될 것입니다."
+    ],
+    "entries": {
+      "while": {
+        "meaning": "대조되거나 동시에 일어나는 절을 도입함",
+        "watchFor": "'while'은 '동시에'라는 의미도 가질 수 있으므로 대조가 명확한지 확인하세요."
+      },
+      "benefit-from": {
+        "meaning": "무언가로부터 이점이나 이익을 얻음",
+        "watchFor": "타동사 'benefit'(예: 'This policy benefits the community')과 혼동하지 마세요."
+      },
+      "this-approach": {
+        "meaning": "이전에 언급된 방법이나 전략을 가리킴",
+        "watchFor": "앞 문장에서 구체적인 방법이 명확하게 정의되었는지 확인하세요."
+      },
+      "working-conditions": {
+        "meaning": "직무의 환경 및 상황",
+        "watchFor": "직장의 전반적인 상태를 가리킬 때는 항상 복수형으로 사용하세요."
+      },
+      "on-the-other-hand": {
+        "meaning": "대조적인 관점이나 논점을 도입함",
+        "watchFor": "논쟁의 첫 번째 측면을 먼저 제시하지 않은 상태에서는 사용하지 마세요."
+      },
+      "although": {
+        "meaning": "양보나 대조의 절을 도입함",
+        "watchFor": "동일한 절을 연결할 때 한 문장 안에서 'although'와 'but'을 동시에 사용하지 마세요."
+      },
+      "address-an-issue": {
+        "meaning": "특정 문제를 다루거나 대응함",
+        "watchFor": "문제를 다룬다는 것(addressing)은 해결을 위한 조치를 취한다는 의미이며, 반드시 완전히 해결하는 것을 의미하지는 않습니다."
+      },
+      "traffic-congestion": {
+        "meaning": "도로에서 차량 이동이 느려지거나 막히는 현상",
+        "watchFor": "셀 수 없는 명사이므로 'traffic congestions'라고 쓰지 않도록 주의하세요."
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "Nevertheless가 정답인 이유는 양보를 나타내기 때문입니다. 즉, 막대한 투자에도 불구하고 어려움을 겪었음을 보여줍니다.",
+      "Provided that은 승인이 이루어지기 위해 필요한 긍정적인 조건을 도입합니다.",
+      "Result in은 정책에서 긍정적인 효과로 이어지는 인과관계의 방향을 올바르게 나타냅니다.",
+      "This decision은 지칭의 모호성을 피하기 위해 요약 명사를 사용한 것으로, IELTS 쓰기 시험에서 선호되는 방식입니다."
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "자금 지원과 프로젝트 성공 사이의 관계는 무엇인가요?",
+        "options": [
+          "추가 자금을 지원받았기 때문에 프로젝트가 성공했습니다.",
+          "추가 자금을 지원받지 못했음에도 불구하고 프로젝트가 성공했습니다."
+        ],
+        "transcriptGloss": "우리는 추가 자원을 요청했습니다만, 그럼에도 불구하고(nevertheless) 원래 예산으로 제시간에 프로젝트를 완료해 냈습니다.",
+        "why": "Nevertheless는 추가 자원을 받지 못했음에도 불구하고 프로젝트를 완료했음을 나타냅니다."
+      },
+      {
+        "id": "l2",
+        "question": "어떤 조건에서 현장 학습이 취소되나요?",
+        "options": [
+          "금요일에 비가 많이 오는 경우.",
+          "참가 동의서가 제출되지 않는 경우."
+        ],
+        "transcriptGloss": "학부모님들이 수요일까지 서명된 참가 동의서를 제출하지 않는 경우(unless)를 제외하고는, 현장 학습이 계획대로 진행될 것입니다.",
+        "why": "Unless는 현장 학습을 취소시킬 수 있는 부정적인 예외 상황(동의서 미제출)을 도입합니다."
+      }
+    ],
+    "confusableNote": "사람과 사건은 우려를 제기하는(raise concerns) 반면, 물리적 위험이나 직접적인 위험 요소는 위협을 가합니다(pose threats)."
+  },
+  "recap": [
+    "Conversely는 정반대의 상황을 도입하며, nevertheless는 장애물에도 불구하고 한 발 물러서서 양보하면서도 주된 사실을 주장합니다.",
+    "Provided that은 결과에 대한 긍정적인 조건을 설정하며, unless는 결과를 무효화하는 부정적인 예외를 도입합니다.",
+    "위험 요소는 대상에 위협을 가하며(pose a threat), 개인이나 연구 결과는 문제에 대해 우려를 제기합니다(raise a concern).",
+    "'this'를 요약 명사(this trend, this policy)와 결합하면 모호성이 제거되고 결합성(Cohesion) 점수가 향상됩니다.",
+    "Result in은 원인에서 결과로 나아가며, stem from은 결과에서 원인으로 거슬러 올라갑니다."
+  ]
+}

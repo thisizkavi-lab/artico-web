@@ -1,0 +1,1005 @@
+{
+  "id": "15",
+  "domainId": "04",
+  "track": "shared",
+  "title": "Confusable Meanings & Word Families",
+  "subtitle": "High-penalty look-alikes and near-synonyms where one wrong word changes the claim.",
+  "cards": [
+    {
+      "id": "economic-vs-economical",
+      "number": 1,
+      "patternTag": "Twin adjectives",
+      "termA": {
+        "text": "economic",
+        "pos": "adj",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "economical",
+        "pos": "adj",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "The government is introducing new measures to stimulate domestic growth.",
+        "question": "Which adjective correctly describes these national growth measures?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "economic",
+            "isCorrect": true,
+            "feedback": "Economic relates to the national economy, trade, and finance."
+          },
+          {
+            "id": "opt-b",
+            "label": "economical",
+            "isCorrect": false,
+            "feedback": "Economical means saving money or resources, which is too narrow here."
+          }
+        ]
+      },
+      "explain": "Economic relates to the economy or finance of a country or system. Economical means avoiding waste, saving money, or using resources carefully.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The country's "
+            },
+            {
+              "text": "economic",
+              "tone": "a",
+              "arrow": "relating to finance",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " growth has slowed down."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "A small hybrid car is more "
+            },
+            {
+              "text": "economical",
+              "tone": "b",
+              "arrow": "saving money and fuel",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to run in the city."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Economic vs Economical",
+        "headers": [
+          "Term",
+          "Primary Focus",
+          "Example Context"
+        ],
+        "rows": [
+          {
+            "word": "economic",
+            "senseA": "National finance, trade, and industry",
+            "senseB": "Economic policy, economic indicators"
+          },
+          {
+            "word": "economical",
+            "senseA": "Saving money, fuel, or time",
+            "senseB": "Economical cars, economical recipes"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "economic",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " for macro-finance and "
+          },
+          {
+            "text": "economical",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " for budget-friendly choices."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "We must assess the "
+            },
+            {
+              "text": "economic",
+              "tone": "a"
+            },
+            {
+              "text": " impact of these environmental regulations."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Agreed, but we also need to find an "
+            },
+            {
+              "text": "economical",
+              "tone": "b"
+            },
+            {
+              "text": " way to implement them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effective-vs-efficient",
+      "number": 2,
+      "patternTag": "Goal vs waste",
+      "termA": {
+        "text": "effective",
+        "pos": "adj",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "efficient",
+        "pos": "adj",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "AU",
+        "line": "The new solar panels convert sunlight with minimal energy waste.",
+        "question": "Which word describes the panels' ability to minimize waste?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "efficient",
+            "isCorrect": true,
+            "feedback": "Efficient means working productively with minimum waste of time, energy, or money."
+          },
+          {
+            "id": "opt-b",
+            "label": "effective",
+            "isCorrect": false,
+            "feedback": "Effective means achieving the desired result, but does not focus on waste."
+          }
+        ]
+      },
+      "explain": "Effective means achieving the intended outcome (it works). Efficient means performing a task with minimum waste of time, effort, or resources.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The new medicine is highly "
+            },
+            {
+              "text": "effective",
+              "tone": "a",
+              "arrow": "produces the cure",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " at reducing pain."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The factory became more "
+            },
+            {
+              "text": "efficient",
+              "tone": "b",
+              "arrow": "less waste and cost",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " after upgrading its machinery."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Goal Achievement vs Resource Optimization",
+        "rows": [
+          {
+            "source": "The treatment cured the disease but cost one million dollars per patient.",
+            "claim": "The treatment was efficient.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "It was effective because it cured the disease, but highly inefficient due to the extreme cost."
+          },
+          {
+            "source": "The engine uses very little fuel but fails to move the heavy truck.",
+            "claim": "The engine is effective.",
+            "verdict": "FALSE",
+            "tone": "a",
+            "why": "It is fuel-efficient but ineffective because it does not achieve the primary goal of moving the truck."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "An "
+          },
+          {
+            "text": "effective",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " process gets the job done, while an "
+          },
+          {
+            "text": "efficient",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " process does it without wasting resources."
+          }
+        ]
+      },
+      "notice": {
+        "parts": [
+          {
+            "text": "Notice: To meet our climate targets, we must deploy "
+          },
+          {
+            "text": "effective",
+            "tone": "a"
+          },
+          {
+            "text": " carbon capture systems that are also energy-efficient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "affect-vs-effect",
+      "number": 3,
+      "patternTag": "POS twin",
+      "termA": {
+        "text": "affect",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "effect",
+        "pos": "n",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The rise in sea levels will directly coastal communities.",
+        "question": "Which word correctly fills the blank as a verb?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "affect",
+            "isCorrect": true,
+            "feedback": "Affect is the verb meaning to influence or cause a change."
+          },
+          {
+            "id": "opt-b",
+            "label": "effect",
+            "isCorrect": false,
+            "feedback": "Effect is typically a noun meaning the result of a change."
+          }
+        ]
+      },
+      "explain": "Affect is almost always a verb meaning to influence or produce a change. Effect is almost always a noun meaning the result or consequence of an action.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Rising global temperatures "
+            },
+            {
+              "text": "affect",
+              "tone": "a",
+              "arrow": "verb: to influence",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " crop yields."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "The greenhouse "
+            },
+            {
+              "text": "effect",
+              "tone": "b",
+              "arrow": "noun: the result",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is warming the planet."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Affect vs Effect Usage",
+        "headers": [
+          "Word",
+          "Part of Speech",
+          "Typical Function"
+        ],
+        "rows": [
+          {
+            "word": "affect",
+            "senseA": "Verb",
+            "senseB": "To influence: 'The noise affects my concentration.'"
+          },
+          {
+            "word": "effect",
+            "senseA": "Noun",
+            "senseB": "The result: 'The noise had a bad effect on me.'"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember: "
+          },
+          {
+            "text": "Affect",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is the Action (verb); "
+          },
+          {
+            "text": "Effect",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " is the End result (noun)."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Do you think the new tax laws will "
+            },
+            {
+              "text": "affect",
+              "tone": "a"
+            },
+            {
+              "text": " our research funding?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Yes, the direct "
+            },
+            {
+              "text": "effect",
+              "tone": "b"
+            },
+            {
+              "text": " will be a ten percent budget cut next year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comprise-vs-constitute",
+      "number": 4,
+      "patternTag": "Whole vs parts",
+      "termA": {
+        "text": "comprise",
+        "pos": "v",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "constitute",
+        "pos": "v",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "UK",
+        "line": "Ten distinct departments the university's science faculty.",
+        "question": "Which verb correctly shows that the parts make up the whole?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "constitute",
+            "isCorrect": true,
+            "feedback": "Constitute means the parts make up the whole."
+          },
+          {
+            "id": "opt-b",
+            "label": "comprise",
+            "isCorrect": false,
+            "feedback": "Comprise means the whole is made up of the parts (e.g., the faculty comprises ten departments)."
+          }
+        ]
+      },
+      "explain": "The whole comprises the parts (do not use 'of' after comprise in active voice). The parts constitute the whole. Alternatively, the whole is composed of parts.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The collection "
+            },
+            {
+              "text": "comprises",
+              "tone": "a",
+              "arrow": "whole comprises parts",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " over two hundred rare manuscripts."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "These twelve chapters "
+            },
+            {
+              "text": "constitute",
+              "tone": "b",
+              "arrow": "parts constitute whole",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the entire textbook."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Direction of Composition",
+        "headers": [
+          "Subject",
+          "Verb",
+          "Object"
+        ],
+        "rows": [
+          {
+            "word": "The Whole",
+            "senseA": "comprises",
+            "senseB": "the parts (no 'of')"
+          },
+          {
+            "word": "The Parts",
+            "senseA": "constitute",
+            "senseB": "the whole"
+          },
+          {
+            "word": "The Whole",
+            "senseA": "is composed of",
+            "senseB": "the parts"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Avoid saying 'comprised of' in formal writing; instead, use "
+          },
+          {
+            "text": "comprises",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "is composed of",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "parts": [
+          {
+            "text": "Report Extract: The research team comprises six senior scientists, whose collective findings constitute the basis of our proposal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "prospective-vs-perspective",
+      "number": 5,
+      "patternTag": "Look-alike twins",
+      "termA": {
+        "text": "prospective",
+        "pos": "adj",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "perspective",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The admissions office sent brochures to students before the semester started.",
+        "question": "Which word describes these potential future students?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "prospective",
+            "isCorrect": true,
+            "feedback": "Prospective means potential or expected in the future."
+          },
+          {
+            "id": "opt-b",
+            "label": "perspective",
+            "isCorrect": false,
+            "feedback": "Perspective is a noun meaning a point of view."
+          }
+        ]
+      },
+      "explain": "Prospective is an adjective describing someone or something expected to happen or become something in the future. Perspective is a noun meaning a point of view or mental outlook.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The university hosted an open day for "
+            },
+            {
+              "text": "prospective",
+              "tone": "a",
+              "arrow": "potential future",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " students."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Travel helps people gain a broader "
+            },
+            {
+              "text": "perspective",
+              "tone": "b",
+              "arrow": "point of view",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " on life."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Prospective vs Perspective",
+        "headers": [
+          "Word",
+          "Part of Speech",
+          "Core Meaning"
+        ],
+        "rows": [
+          {
+            "word": "prospective",
+            "senseA": "Adjective",
+            "senseB": "Potential, future, or expected"
+          },
+          {
+            "word": "perspective",
+            "senseA": "Noun",
+            "senseB": "Point of view, outlook, or angle"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse the adjective "
+          },
+          {
+            "text": "prospective",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " (future) with the noun "
+          },
+          {
+            "text": "perspective",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " (viewpoint)."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "We need to gather feedback from "
+            },
+            {
+              "text": "prospective",
+              "tone": "a"
+            },
+            {
+              "text": " buyers."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "That will give us a valuable "
+            },
+            {
+              "text": "perspective",
+              "tone": "b"
+            },
+            {
+              "text": " on what features they actually want."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an academic critique",
+    "from": "IELTS Academic Writing Task 2 · Sample Essay",
+    "date": "Task 2 · 40 min",
+    "subject": "Critique of Subsidised Domestic Heat Pumps",
+    "paragraphs": [
+      [
+        {
+          "text": "The government's recent initiative to subsidise domestic heat pumps is framed as a "
+        },
+        {
+          "text": "sustainable",
+          "entryId": "e1"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "solution to",
+          "entryId": "e2"
+        },
+        {
+          "text": " residential carbon emissions. However, independent "
+        },
+        {
+          "text": "research",
+          "entryId": "e3"
+        },
+        {
+          "text": " suggests that the initial cost of the "
+        },
+        {
+          "text": "equipment",
+          "entryId": "e4"
+        },
+        {
+          "text": " remains a major barrier for low-income households."
+        }
+      ],
+      [
+        {
+          "text": "While the policy has had a "
+        },
+        {
+          "text": "substantial",
+          "entryId": "e5"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "impact on",
+          "entryId": "e6"
+        },
+        {
+          "text": " urban areas, it has failed to reach rural communities. Consequently, "
+        },
+        {
+          "text": "fewer people",
+          "entryId": "e7"
+        },
+        {
+          "text": " than expected have adopted the technology, raising questions about the overall viability of the scheme."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "sustainable",
+        "pos": "adj",
+        "meaning": "able to continue without unacceptable depletion or harm",
+        "commonUse": "sustainable development, sustainable energy",
+        "watchFor": "Environmental meaning is context-dependent; avoid using as a synonym for permanent.",
+        "spokenText": "We must find sustainable ways to power our cities."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "solution to",
+        "pos": "n phrase",
+        "meaning": "way to deal with an issue",
+        "commonUse": "solution to the problem, solution to the crisis",
+        "watchFor": "Use 'solution to', not 'solution of'.",
+        "spokenText": "There is no simple solution to global poverty."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "research",
+        "pos": "n",
+        "meaning": "systematic inquiry",
+        "commonUse": "conduct research, scientific research",
+        "watchFor": "Generally uncountable noun: use 'a study' or 'studies', not 'a research'.",
+        "spokenText": "Further research is needed to confirm these findings."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "equipment",
+        "pos": "n",
+        "meaning": "tools or devices needed for a purpose",
+        "commonUse": "laboratory equipment, safety equipment",
+        "watchFor": "Uncountable: use 'pieces of equipment', never 'equipments'.",
+        "spokenText": "The laboratory was filled with state-of-the-art equipment."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "substantial",
+        "pos": "adj",
+        "meaning": "large or important in amount or effect",
+        "commonUse": "substantial increase, substantial evidence",
+        "watchFor": "Not necessarily statistically significant; no fixed numerical threshold.",
+        "spokenText": "The company made a substantial profit last year."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "impact on",
+        "pos": "n phrase",
+        "meaning": "effect on something",
+        "commonUse": "have an impact on, negative impact on",
+        "watchFor": "Avoid 'impact to X'; 'impact something' is also valid as a verb.",
+        "spokenText": "The new policy had a major impact on local businesses."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "fewer people",
+        "pos": "quant phr",
+        "meaning": "smaller count of people",
+        "commonUse": "fewer people attended, fewer people smoke",
+        "watchFor": "Use 'fewer' for countable nouns like people, and 'less' for uncountable nouns.",
+        "spokenText": "Fewer people are choosing to buy physical newspapers today."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The country is facing severe ",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "correct": "economic",
+        "after": " challenges due to inflation.",
+        "why": "Economic relates to the national economy, whereas economical means saving money."
+      },
+      {
+        "id": "s2",
+        "before": "Installing solar panels is an ",
+        "options": [
+          "effective",
+          "efficient"
+        ],
+        "correct": "effective",
+        "after": " way to generate clean energy, but we must ensure the process is also cost-effective.",
+        "why": "Effective means achieving the desired result (generating energy), while efficient focuses on minimizing waste."
+      },
+      {
+        "id": "s3",
+        "before": "The new policy will ",
+        "options": [
+          "affect",
+          "effect"
+        ],
+        "correct": "affect",
+        "after": " how local councils allocate funding.",
+        "why": "Affect is the verb meaning to influence, whereas effect is the noun."
+      },
+      {
+        "id": "s4",
+        "before": "The committee ",
+        "options": [
+          "comprises",
+          "constitutes"
+        ],
+        "correct": "comprises",
+        "after": " eight senior academic researchers.",
+        "why": "The whole (the committee) comprises the parts (the researchers)."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "CA",
+        "question": "Which term is used to describe the engine's fuel-saving capability?",
+        "options": [
+          "economic",
+          "economical"
+        ],
+        "correct": "economical",
+        "transcript": [
+          {
+            "text": "Is the new hybrid engine really that "
+          },
+          {
+            "text": "economical",
+            "tone": "a"
+          },
+          {
+            "text": " to run?"
+          }
+        ],
+        "why": "The speaker is asking about saving fuel and money, which requires 'economical'."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What does the speaker say we need to gain?",
+        "options": [
+          "prospective",
+          "perspective"
+        ],
+        "correct": "perspective",
+        "transcript": [
+          {
+            "text": "We need to gain a broader "
+          },
+          {
+            "text": "perspective",
+            "tone": "a"
+          },
+          {
+            "text": " on global trade."
+          }
+        ],
+        "why": "The speaker is referring to a point of view, which is 'perspective'."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The ",
+      "options": [
+        "prospective",
+        "perspective"
+      ],
+      "correct": "prospective",
+      "promptAfter": " students were invited to tour the campus.",
+      "contrastNote": "Prospective means potential or future, whereas perspective means a point of view."
+    }
+  },
+  "recap": [
+    {
+      "lead": "economic vs economical",
+      "summary": "Economic relates to the financial system; economical means saving money or resources."
+    },
+    {
+      "lead": "effective vs efficient",
+      "summary": "Effective means achieving the goal; efficient means doing so with minimal waste."
+    },
+    {
+      "lead": "affect vs effect",
+      "summary": "Affect is the verb (to influence); effect is the noun (the result)."
+    },
+    {
+      "lead": "comprise vs constitute",
+      "summary": "The whole comprises the parts; the parts constitute the whole."
+    },
+    {
+      "lead": "prospective vs perspective",
+      "summary": "Prospective means potential or future; perspective means a point of view."
+    }
+  ]
+}

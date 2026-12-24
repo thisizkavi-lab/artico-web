@@ -16,6 +16,7 @@ export interface GrammarCourseState {
   slashPicks: Record<string, string>
   transformInputs: Record<string, string>
   ownDrafts: Record<string, string>
+  examFocus: 'ielts' | 'toeic' | null
 }
 
 export function emptyGrammarState(): GrammarCourseState {
@@ -24,6 +25,7 @@ export function emptyGrammarState(): GrammarCourseState {
     slashPicks: {},
     transformInputs: {},
     ownDrafts: {},
+    examFocus: null,
   }
 }
 
@@ -57,6 +59,7 @@ export function sanitizeGrammarState(raw: unknown): GrammarCourseState {
   base.slashPicks = copyMap(obj.slashPicks, 80)
   base.transformInputs = copyMap(obj.transformInputs, 160)
   base.ownDrafts = copyMap(obj.ownDrafts, 400)
+  base.examFocus = obj.examFocus === 'ielts' || obj.examFocus === 'toeic' ? obj.examFocus : null
   return base
 }
 

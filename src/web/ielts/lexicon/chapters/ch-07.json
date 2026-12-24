@@ -1,0 +1,1046 @@
+{
+  "id": "07",
+  "domainId": "02",
+  "track": "academic",
+  "title": "Argument, Stance & Relations",
+  "subtitle": "Reporting verbs, degrees of disagreement, citations vs endorsement, and net balance.",
+  "cards": [
+    {
+      "id": "maintain-vs-concede",
+      "number": 1,
+      "patternTag": "Attribution verbs",
+      "termA": {
+        "text": "maintain",
+        "pos": "v",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "concede",
+        "pos": "v",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "US",
+        "line": "Although the researchers maintain that their primary methodology is flawless, they eventually concede that a larger sample size would have improved the reliability of the study.",
+        "question": "Which verb indicates that the researchers are reluctantly admitting a limitation?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "concede",
+            "isCorrect": true,
+            "feedback": "To concede is to yield or admit a point, often reluctantly, in the face of evidence."
+          },
+          {
+            "id": "opt-b",
+            "label": "maintain",
+            "isCorrect": false,
+            "feedback": "To maintain is to assert or defend a position firmly, not to admit a weakness."
+          }
+        ]
+      },
+      "explain": "To maintain is to assert a position firmly despite opposition, while to concede is to reluctantly admit that a counterargument or opposing fact is valid.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The authors "
+            },
+            {
+              "text": "maintain",
+              "tone": "a",
+              "arrow": "assert firmly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " their original hypothesis despite the new findings."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "They had to "
+            },
+            {
+              "text": "concede",
+              "tone": "b",
+              "arrow": "admit reluctantly",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " that the initial data contained minor errors."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Attribution Verbs in Academic Writing",
+        "headers": [
+          "Verb",
+          "Stance",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "maintain",
+            "senseA": "Defend a claim firmly",
+            "senseB": "The authors maintain that the data is accurate despite criticism."
+          },
+          {
+            "word": "concede",
+            "senseA": "Reluctantly admit a point",
+            "senseB": "They concede that the sample size was smaller than ideal."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Reading, look for "
+          },
+          {
+            "text": "maintain",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to identify a writer's core thesis, and "
+          },
+          {
+            "text": "concede",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to locate acknowledged limitations."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Do the authors still "
+            },
+            {
+              "text": "maintain",
+              "tone": "a"
+            },
+            {
+              "text": " that the initial cost is negligible?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "NZ",
+          "parts": [
+            {
+              "text": "Yes, but they eventually "
+            },
+            {
+              "text": "concede",
+              "tone": "b"
+            },
+            {
+              "text": " that maintenance fees will rise over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refute-vs-question",
+      "number": 2,
+      "patternTag": "Disagreement scale",
+      "termA": {
+        "text": "refute",
+        "pos": "v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "question",
+        "pos": "v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "While many environmentalists question the safety of the new waste facility, local authorities have failed to refute the claims with concrete scientific proof.",
+        "question": "What is the difference between how environmentalists and authorities treat the safety claims?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Environmentalists doubt safety, while authorities fail to prove those doubts false.",
+            "isCorrect": true,
+            "feedback": "To question is to express doubt, whereas to refute requires proving a claim false with evidence."
+          },
+          {
+            "id": "opt-b",
+            "label": "Environmentalists have disproven the safety, while authorities merely doubt it.",
+            "isCorrect": false,
+            "feedback": "Environmentalists only question (doubt) the safety; they have not refuted it themselves."
+          }
+        ]
+      },
+      "explain": "To question is to express doubt or request clarification, whereas to refute is to prove a claim completely false using decisive evidence.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The scientists managed to "
+            },
+            {
+              "text": "refute",
+              "tone": "a",
+              "arrow": "prove false",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the old theory with new laboratory evidence."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "Many researchers "
+            },
+            {
+              "text": "question",
+              "tone": "b",
+              "arrow": "express doubt",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the validity of the self-reported survey results."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Question",
+            "sub": "Express doubt about validity",
+            "tone": "mid"
+          },
+          {
+            "label": "2. Challenge",
+            "sub": "Actively dispute with arguments",
+            "tone": "mid"
+          },
+          {
+            "label": "3. Refute",
+            "sub": "Prove false with decisive evidence",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful in True, False, Not Given questions: "
+          },
+          {
+            "text": "questioning",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " a theory is not the same as "
+          },
+          {
+            "text": "refuting",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " it."
+          }
+        ]
+      },
+      "notice": {
+        "from": "IELTS Reading Section 3",
+        "subject": "Review of Urban Planning Models",
+        "parts": [
+          {
+            "text": "While early critics merely "
+          },
+          {
+            "text": "question",
+            "tone": "b"
+          },
+          {
+            "text": " the feasibility of the project, recent empirical data has managed to "
+          },
+          {
+            "text": "refute",
+            "tone": "a"
+          },
+          {
+            "text": " the entire premise."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cite-vs-endorse",
+      "number": 3,
+      "patternTag": "Reporting vs agreeing",
+      "termA": {
+        "text": "cite",
+        "pos": "v",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "endorse",
+        "pos": "v",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "UK",
+        "line": "The author decided to cite the 2012 study on economic growth, but she did not endorse its controversial conclusions.",
+        "question": "Did the author agree with the conclusions of the 2012 study?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "No, she only referenced the study.",
+            "isCorrect": true,
+            "feedback": "Citing a study simply attributes the work; endorsing it would mean she supports its conclusions."
+          },
+          {
+            "id": "opt-b",
+            "label": "Yes, she fully supported the findings.",
+            "isCorrect": false,
+            "feedback": "She explicitly did not endorse the conclusions, meaning she did not support them."
+          }
+        ]
+      },
+      "explain": "Citing a source simply attributes a statement to them, whereas endorsing a source means the writer agrees with and supports that statement.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "Academic writers often "
+            },
+            {
+              "text": "cite",
+              "tone": "a",
+              "arrow": "refer to / attribute",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " multiple sources to show the history of a debate."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The committee does not "
+            },
+            {
+              "text": "endorse",
+              "tone": "b",
+              "arrow": "agree with / support",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the recommendations made in the preliminary report."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Citation vs Endorsement in Literature Reviews",
+        "rows": [
+          {
+            "source": "Smith (2020) claims that temperature rises are linear.",
+            "claim": "The author agrees with Smith's linear model.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "Citing Smith only attributes the claim; it does not mean the author endorses it."
+          },
+          {
+            "source": "We endorse Smith's (2020) robust linear framework.",
+            "claim": "The author supports Smith's linear model.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "The word endorse explicitly signals agreement and support."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not assume an IELTS author agrees with a theory just because they "
+          },
+          {
+            "text": "cite",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " it. Look for explicit words of "
+          },
+          {
+            "text": "endorsement",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Does the author "
+            },
+            {
+              "text": "endorse",
+              "tone": "b"
+            },
+            {
+              "text": " the 2018 study on solar efficiency?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, they merely "
+            },
+            {
+              "text": "cite",
+              "tone": "a"
+            },
+            {
+              "text": " it as an example of early methodology without agreeing with its findings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whereas-vs-thereby",
+      "number": 4,
+      "patternTag": "Logical links",
+      "termA": {
+        "text": "whereas",
+        "pos": "conj",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "thereby",
+        "pos": "adv",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "AU",
+        "line": "The university modernized its enrollment portal, thereby reducing registration times, whereas the old system required manual processing.",
+        "question": "Which word introduces the direct contrast between the old and new systems?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "whereas",
+            "isCorrect": true,
+            "feedback": "Whereas is a conjunction used to contrast two different facts or situations."
+          },
+          {
+            "id": "opt-b",
+            "label": "thereby",
+            "isCorrect": false,
+            "feedback": "Thereby is an adverb indicating the result or means of an action, not a contrast."
+          }
+        ]
+      },
+      "explain": "Whereas introduces a direct contrast between two subjects, while thereby introduces a logical consequence or mechanism resulting from an action.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Online courses offer flexibility, "
+            },
+            {
+              "text": "whereas",
+              "tone": "a",
+              "arrow": "introduces contrast",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " traditional lectures require physical attendance."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The firm streamlined its supply chain, "
+            },
+            {
+              "text": "thereby",
+              "tone": "b",
+              "arrow": "by that means / resulting in",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " cutting operational costs by fifteen percent."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Contrast vs Consequence Connectives",
+        "headers": [
+          "Connective",
+          "Function",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "whereas",
+            "senseA": "Introduces a direct contrast",
+            "senseB": "Group A improved, whereas Group B showed no change."
+          },
+          {
+            "word": "thereby",
+            "senseA": "Introduces a logical result",
+            "senseB": "They reduced prices, thereby attracting more customers."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "whereas",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " to structure high-scoring contrast sentences in Writing Task 2, and "
+          },
+          {
+            "text": "thereby",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to explain cause-and-effect mechanisms."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Academic Writing Task 2",
+        "subject": "Automation in Agriculture",
+        "parts": [
+          {
+            "text": "The automated system monitors soil moisture continuously, "
+          },
+          {
+            "text": "thereby",
+            "tone": "b"
+          },
+          {
+            "text": " reducing water waste, "
+          },
+          {
+            "text": "whereas",
+            "tone": "a"
+          },
+          {
+            "text": " traditional methods rely on manual scheduling."
+          }
+        ]
+      }
+    },
+    {
+      "id": "outweigh-vs-offset",
+      "number": 5,
+      "patternTag": "Balance of effects",
+      "termA": {
+        "text": "outweigh",
+        "pos": "v",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "offset",
+        "pos": "v",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The long-term economic benefits of the green initiative will easily outweigh the initial setup costs, which are partially offset by government subsidies.",
+        "question": "What is the relationship between the benefits, the setup costs, and the subsidies?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Benefits are greater than costs; subsidies partially balance the costs.",
+            "isCorrect": true,
+            "feedback": "Outweigh means to be greater or more significant, while offset means to balance or compensate for something."
+          },
+          {
+            "id": "opt-b",
+            "label": "Benefits balance the costs; subsidies are greater than the costs.",
+            "isCorrect": false,
+            "feedback": "Outweigh indicates that one side is larger, not equal or balanced."
+          }
+        ]
+      },
+      "explain": "To offset is to balance or neutralize a negative effect with an equal positive force, whereas to outweigh means one side is greater in significance or weight than the other.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The advantages of the new policy far "
+            },
+            {
+              "text": "outweigh",
+              "tone": "a",
+              "arrow": "exceed in value",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the temporary drawbacks."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Increased revenue from exports helped to "
+            },
+            {
+              "text": "offset",
+              "tone": "b",
+              "arrow": "balance / compensate for",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " the domestic losses."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Evaluating Net Balance",
+        "rows": [
+          {
+            "source": "The high setup costs are offset by annual energy savings.",
+            "claim": "The setup costs are completely eliminated.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "Offsetting means balancing or compensating for costs, not eliminating them."
+          },
+          {
+            "source": "The long-term benefits far outweigh the initial setup costs.",
+            "claim": "The benefits are greater than the costs overall.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "Outweighing means one side is superior or more significant in the final balance."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS Writing Task 2 'Do the advantages outweigh the disadvantages?' essays, make sure you clearly state which side "
+          },
+          {
+            "text": "outweighs",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " the other, rather than just saying they "
+          },
+          {
+            "text": "offset",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " each other."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "Do the environmental benefits of the dam "
+            },
+            {
+              "text": "offset",
+              "tone": "b"
+            },
+            {
+              "text": " the construction costs?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "They do, and in fact, the long-term energy savings completely "
+            },
+            {
+              "text": "outweigh",
+              "tone": "a"
+            },
+            {
+              "text": " the initial ecological disruption."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an academic commentary",
+    "from": "IELTS Academic Reading - Passage 3",
+    "date": "Section 3 - 2 min read",
+    "subject": "Autonomous Freight Corridors",
+    "paragraphs": [
+      [
+        {
+          "text": "Proponents of autonomous freight corridors "
+        },
+        {
+          "text": "argue",
+          "entryId": "e1"
+        },
+        {
+          "text": " that dedicated lanes will revolutionize logistics. They "
+        },
+        {
+          "text": "maintain",
+          "entryId": "e2"
+        },
+        {
+          "text": " that automated trucks reduce human error, though critics "
+        },
+        {
+          "text": "contend",
+          "entryId": "e3"
+        },
+        {
+          "text": " that the initial infrastructure costs are prohibitive. While planners "
+        },
+        {
+          "text": "propose",
+          "entryId": "e4"
+        },
+        {
+          "text": " a phased rollout, skeptics continue to "
+        },
+        {
+          "text": "challenge",
+          "entryId": "e5"
+        },
+        {
+          "text": " the safety of driverless systems on public highways."
+        }
+      ],
+      [
+        {
+          "text": "To address these concerns, researchers "
+        },
+        {
+          "text": "acknowledge",
+          "entryId": "e6"
+        },
+        {
+          "text": " that mixed-traffic environments present risks, yet they "
+        },
+        {
+          "text": "advocate",
+          "entryId": "e7"
+        },
+        {
+          "text": " for isolated corridors to bypass this issue. Although some logistics firms object to the high transition fees, the central "
+        },
+        {
+          "text": "rationale",
+          "entryId": "e8"
+        },
+        {
+          "text": " remains strong: the long-term fuel savings are expected to offset the setup costs."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "argue",
+        "pos": "v",
+        "meaning": "present a position with reasons",
+        "commonUse": "Used to introduce a researcher's main thesis or claim.",
+        "watchFor": "In academic writing, 'argue' does not imply an angry dispute, but a reasoned academic stance.",
+        "spokenText": "The authors argue that global trade patterns are shifting rapidly."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "maintain",
+        "pos": "v",
+        "meaning": "continue to assert a view firmly",
+        "commonUse": "Used when a writer defends a position despite counterarguments.",
+        "watchFor": "Do not confuse with 'maintain' meaning to keep machinery in good working order.",
+        "spokenText": "Despite the criticism, they maintain that their calculations are correct."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "contend",
+        "pos": "v",
+        "meaning": "assert a position, often amid disagreement",
+        "commonUse": "Used to present one side of an ongoing academic debate.",
+        "watchFor": "To 'contend with' means to deal with a difficulty, which is a different sense.",
+        "spokenText": "Some scholars contend that the rise of technology has decreased attention spans."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "propose",
+        "pos": "v",
+        "meaning": "suggest a plan, explanation, or idea",
+        "commonUse": "Used when introducing a new theory or potential solution.",
+        "watchFor": "A proposal is a suggestion, not a finalized or implemented policy.",
+        "spokenText": "The urban planners propose building a new light rail system."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "challenge",
+        "pos": "v",
+        "meaning": "question or oppose an idea",
+        "commonUse": "Used to show disagreement with a conventional theory.",
+        "watchFor": "Challenging a claim does not mean it has been successfully disproven yet.",
+        "spokenText": "New archaeological discoveries challenge the traditional timeline of the region."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "acknowledge",
+        "pos": "v",
+        "meaning": "recognize or accept the existence or validity of something",
+        "commonUse": "Used when a writer admits a limitation or a valid counterpoint.",
+        "watchFor": "Acknowledging a point does not mean the writer agrees with the overall opposing conclusion.",
+        "spokenText": "We must acknowledge that the study had a very limited sample size."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "advocate",
+        "pos": "v",
+        "meaning": "recommend actively; support a policy or action",
+        "commonUse": "Used when a writer or group promotes a specific course of action.",
+        "watchFor": "Advocating a policy is different from actually implementing it.",
+        "spokenText": "Many economists advocate for lower interest rates to stimulate growth."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "rationale",
+        "pos": "n",
+        "meaning": "the reasoning behind a decision or proposal",
+        "commonUse": "Used to explain the logical basis for a project or theory.",
+        "watchFor": "A rationale is the reason for an action, not the outcome of the action.",
+        "spokenText": "The rationale for the new tax policy was to reduce wealth inequality."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The researcher tried to ",
+        "options": [
+          "refute",
+          "question"
+        ],
+        "correct": "refute",
+        "after": " the theory by presenting contradictory laboratory results that proved it false.",
+        "why": "Refute is correct because the researcher is proving the theory false with evidence, not just doubting it."
+      },
+      {
+        "id": "s2",
+        "before": "The report does not ",
+        "options": [
+          "endorse",
+          "cite"
+        ],
+        "correct": "endorse",
+        "after": " the policy; it merely mentions it in the bibliography as an example of failed legislation.",
+        "why": "Endorse means to support or agree with, which is contrasted here with merely mentioning it."
+      },
+      {
+        "id": "s3",
+        "before": "The factory upgraded its machinery, ",
+        "options": [
+          "thereby",
+          "whereas"
+        ],
+        "correct": "thereby",
+        "after": " increasing production speed by twenty percent.",
+        "why": "Thereby is used to show the logical result or consequence of upgrading the machinery."
+      },
+      {
+        "id": "s4",
+        "before": "The company had to ",
+        "options": [
+          "concede",
+          "maintain"
+        ],
+        "correct": "concede",
+        "after": " that their initial projections were overly optimistic after the sales drop.",
+        "why": "Concede is correct because they are reluctantly admitting a negative truth."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What is the speaker's stance on the early survey findings?",
+        "options": [
+          "They are definitely false.",
+          "They are doubtful but not yet disproven."
+        ],
+        "correct": "They are doubtful but not yet disproven.",
+        "transcript": [
+          {
+            "text": "We can certainly "
+          },
+          {
+            "text": "question",
+            "tone": "a"
+          },
+          {
+            "text": " the reliability of these early surveys, but we cannot "
+          },
+          {
+            "text": "refute",
+            "tone": "a"
+          },
+          {
+            "text": " the findings until more rigorous trials are conducted."
+          }
+        ],
+        "why": "The speaker distinguishes between questioning (doubting) and refuting (proving false)."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "US",
+        "question": "What is the relationship between the carbon reductions and the setbacks?",
+        "options": [
+          "The setbacks are more significant.",
+          "The carbon reductions are far more significant."
+        ],
+        "correct": "The carbon reductions are far more significant.",
+        "transcript": [
+          {
+            "text": "While there is some localized disruption during building, the long-term carbon reductions far "
+          },
+          {
+            "text": "outweigh",
+            "tone": "a"
+          },
+          {
+            "text": " these temporary setbacks."
+          }
+        ],
+        "why": "Outweigh indicates that the benefits (carbon reductions) are greater and more important than the setbacks."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The author decided to ",
+      "options": [
+        "cite",
+        "endorse"
+      ],
+      "correct": "cite",
+      "promptAfter": " the controversial study to show the history of the debate, without actually supporting its flawed methodology.",
+      "contrastNote": "Citing a study simply references it, whereas endorsing it means you agree with its conclusions."
+    }
+  },
+  "recap": [
+    {
+      "lead": "maintain vs concede",
+      "summary": "Maintain asserts a claim firmly, while concede reluctantly admits a counterpoint is valid."
+    },
+    {
+      "lead": "refute vs question",
+      "summary": "Questioning expresses doubt, whereas refuting proves a claim false with evidence."
+    },
+    {
+      "lead": "cite vs endorse",
+      "summary": "Citing attributes a source, whereas endorsing expresses agreement and support."
+    },
+    {
+      "lead": "whereas vs thereby",
+      "summary": "Whereas contrasts two subjects, while thereby introduces a logical consequence."
+    },
+    {
+      "lead": "outweigh vs offset",
+      "summary": "Offsetting balances or compensates for a cost, while outweighing means one side is greater overall."
+    }
+  ]
+}

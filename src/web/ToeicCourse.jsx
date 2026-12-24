@@ -94,6 +94,13 @@ function LockedNotice({ language, onBackHref }) {
 function ToeicHome({ language }) {
   const { activeLanguage } = useLanguage()
   const ja = language === 'ja'
+  const showSupport = activeLanguage !== 'en'
+  const foundationSupport = {
+    ja: { g: '文法', v: '語彙' },
+    ne: { g: 'व्याकरण', v: 'शब्दभण्डार' },
+    zh: { g: '语法', v: '词汇' },
+    ko: { g: '문법', v: '어휘' },
+  }[activeLanguage] || null
 
   return (
     <div className="tc-home-hub">
@@ -104,14 +111,18 @@ function ToeicHome({ language }) {
 
       <a className="tc-hub-card tc-hub-row" href={toeicHash('overview')}>
         <ToeicIcon name="compass" className="tc-hub-icon" />
-        <strong>{ja ? 'TOEIC のすべて' : 'Everything about TOEIC'}</strong>
+        <div className="tc-bilingual-copy">
+          <strong lang="en">Everything about TOEIC</strong>
+          {ja && <span className="tc-support-sub" lang="ja">TOEIC のすべて</span>}
+        </div>
         <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
       </a>
 
       <div className="tc-skill-grid">
         <a className="tc-hub-card tc-skill-tile is-listening" href={toeicHash('listening')}>
           <div>
-            <h2>{ja ? 'リスニング' : 'Listening'}</h2>
+            <h2 lang="en">Listening</h2>
+            {ja && <span className="tc-tile-support" lang="ja">リスニング</span>}
             <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
           </div>
           <img alt="" src={REF_ART_SVG.skillListening} />
@@ -119,7 +130,8 @@ function ToeicHome({ language }) {
 
         <a className="tc-hub-card tc-skill-tile is-reading" href={toeicHash('reading')}>
           <div>
-            <h2>{ja ? 'リーディング' : 'Reading'}</h2>
+            <h2 lang="en">Reading</h2>
+            {ja && <span className="tc-tile-support" lang="ja">リーディング</span>}
             <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
           </div>
           <img alt="" src={REF_ART_SVG.skillReading} />
@@ -128,41 +140,33 @@ function ToeicHome({ language }) {
 
       <a className="tc-hub-card tc-hub-row" href={toeicHash('mocks')}>
         <ToeicIcon name="clipboard-check" className="tc-hub-icon" />
-        <strong>{ja ? '模擬試験' : 'Mock tests'}</strong>
-        <span>{ja ? 'レベル診断・ガイド付き・本番模試' : 'Level check, guided & full tests'}</span>
+        <div className="tc-bilingual-copy">
+          <strong lang="en">Mock tests</strong>
+          {ja && <span className="tc-support-sub" lang="ja">模擬試験</span>}
+        </div>
+        <span lang="en">Level check, guided &amp; full tests</span>
         <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
       </a>
 
-      {(() => {
-        const foundationCopy = {
-          en: { aria: 'Grammar and vocabulary foundations', gTitle: 'Grammar', gSub: 'Essential + TOEIC', vTitle: 'Vocabulary', vSub: 'Core + Business' },
-          ja: { aria: '文法と語彙', gTitle: '文法', gSub: '基礎文法 + TOEIC文法', vTitle: '語彙', vSub: '基本語彙 + ビジネス語彙' },
-          ne: { aria: 'व्याकरण र शब्दभण्डार', gTitle: 'व्याकरण', gSub: 'आधारभूत + TOEIC', vTitle: 'शब्दभण्डार', vSub: 'मूल + व्यावसायिक' },
-          zh: { aria: '语法与词汇基础', gTitle: '语法', gSub: '核心语法 + TOEIC语法', vTitle: '词汇', vSub: '核心词汇 + 商务词汇' },
-          ko: { aria: '문법과 어휘 기초', gTitle: '문법', gSub: '핵심 문법 + TOEIC 문법', vTitle: '어휘', vSub: '기초 어휘 + 비즈니스 어휘' },
-        }[activeLanguage] || { aria: 'Grammar and vocabulary foundations', gTitle: 'Grammar', gSub: 'Essential + TOEIC', vTitle: 'Vocabulary', vSub: 'Core + Business' }
-        return (
-          <div className="tc-foundation-grid" aria-label={foundationCopy.aria}>
-            <a className="tc-hub-card tc-hub-row tc-foundation-card" href="#/grammar?from=toeic">
-              <ToeicIcon name="notebook" className="tc-hub-icon" />
-              <div className="tc-foundation-copy">
-                <strong>{foundationCopy.gTitle}</strong>
-                <span>{foundationCopy.gSub}</span>
-              </div>
-              <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
-            </a>
-
-            <a className="tc-hub-card tc-hub-row tc-foundation-card" href="#/lesson/146/study?from=toeic">
-              <ToeicIcon name="book-open" className="tc-hub-icon" />
-              <div className="tc-foundation-copy">
-                <strong>{foundationCopy.vTitle}</strong>
-                <span>{foundationCopy.vSub}</span>
-              </div>
-              <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
-            </a>
+      <div className="tc-foundation-grid" aria-label="Grammar and vocabulary foundations">
+        <a className="tc-hub-card tc-hub-row tc-foundation-card" href="#/grammar?from=toeic">
+          <ToeicIcon name="notebook" className="tc-hub-icon" />
+          <div className="tc-foundation-copy">
+            <strong lang="en">Grammar</strong>
+            <span>{showSupport && foundationSupport ? `${foundationSupport.g} · Essential Grammar · TOEIC focus` : 'Essential Grammar · TOEIC focus'}</span>
           </div>
-        )
-      })()}
+          <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
+        </a>
+
+        <a className="tc-hub-card tc-hub-row tc-foundation-card" href="#/lesson/146/study?from=toeic">
+          <ToeicIcon name="book-open" className="tc-hub-icon" />
+          <div className="tc-foundation-copy">
+            <strong lang="en">Vocabulary</strong>
+            <span>{showSupport && foundationSupport ? `${foundationSupport.v} · Core + Business` : 'Core + Business'}</span>
+          </div>
+          <ToeicIcon name="arrow-right" className="tc-hub-arrow" />
+        </a>
+      </div>
     </div>
   )
 }
@@ -401,9 +405,9 @@ function MocksHubView({
   const liveMocks = catalog.filter((launcher) => !isDraftMock(launcher.id))
   const diagnosticLauncher = liveMocks.find((l) => l.mode === 'diagnostic') || null
 
-  // Group full & section mock launchers into clean ordered exams: Test 1, Test 2, Test 3
+  // Group full & section mock launchers into clean ordered exams: Test 1 through Test 5
   const examGroups = useMemo(() => {
-    const order = ['mock-form-01', 'mock-form-02', 'mock-form-03']
+    const order = ['mock-form-01', 'mock-form-02', 'mock-form-03', 'mock-form-04', 'mock-form-05']
     const byParent = new Map()
     for (const item of liveMocks) {
       if (item.mode === 'diagnostic') continue
@@ -425,12 +429,13 @@ function MocksHubView({
       return {
         ...grp,
         num,
-        badge: ja ? `模試 ${num}` : `Test ${num}`,
-        title: ja ? `本番模試 ${num}` : `Mock Test ${num}`,
+        badge: `Test ${num}`,
+        title: `Mock Test ${num}`,
+        jaTitle: `本番模試 ${num}`,
         latestAttempt: attempts[0] || null,
       }
     })
-  }, [liveMocks, state.mockAttempts, ja])
+  }, [liveMocks, state.mockAttempts])
 
   const diagDone = Boolean(state.diagnostic?.completedAt)
 
@@ -438,15 +443,21 @@ function MocksHubView({
     <section className="tc-index-page tcc-mocks-page" aria-label="TOEIC Mock Tests">
       <div className="split tcc-mocks-head">
         <div>
-          <h1 className="tc-mocks-h1">{ja ? '模擬試験' : 'Mock tests'}</h1>
-          <p className="tc-mocks-sub">
-            {ja
-              ? '実力チェックから本番形式のフル模試まで、目的に合わせて選べます。'
-              : 'Start with a quick level check, try a guided walkthrough, or sit a full timed exam.'}
+          <h1 className="tc-mocks-h1" lang="en">
+            Mock tests
+            {ja && <span className="tc-support-inline" lang="ja">模擬試験</span>}
+          </h1>
+          <p className="tc-mocks-sub" lang="en">
+            Start with a quick level check, try a guided walkthrough, or sit a full timed exam.
           </p>
+          {ja && (
+            <p className="tc-support-sub" lang="ja">
+              実力チェックから本番形式のフル模試まで、目的に合わせて選べます。
+            </p>
+          )}
         </div>
-        <a href={toeicHash('home', { task: 'review' })} className="bare">
-          <span>{ja ? `間違いノート (${dueCount})` : `Review (${dueCount})`}</span>
+        <a href={toeicHash('home', { task: 'review' })} className="bare" lang="en">
+          <span>Review ({dueCount})</span>
           <ToeicIcon name="chevron-right" />
         </a>
       </div>
@@ -455,8 +466,9 @@ function MocksHubView({
         <a
           href={toeicHash('mocks', { form: state.activeMock.launcherId || state.activeMock.formId })}
           className="tc-resume-pill"
+          lang="en"
         >
-          <span>{ja ? '途中の模試を再開する' : 'Resume current test'}</span>
+          <span>Resume current test</span>
           <ToeicIcon name="arrow-right" />
         </a>
       )}
@@ -465,24 +477,26 @@ function MocksHubView({
         {diagnosticLauncher && (
           <article className="tcc-mock-feature-card is-highlight">
             <div className="tcc-mock-feature-top">
-              <span className="tcc-test-badge">
-                {ja ? '30問 · 約20分' : '30 questions · ~20 min'}
-              </span>
+              <span className="tcc-test-badge" lang="en">30 questions · ~20 min</span>
               {diagDone && (
-                <span className="tcc-mock-done-pill">
-                  {ja ? '完了' : 'Completed'}
-                </span>
+                <span className="tcc-mock-done-pill" lang="en">Completed</span>
               )}
             </div>
-            <h2>{ja ? '30問レベル診断' : 'Quick Level Check'}</h2>
-            <p>
-              {ja
-                ? '全7パートから30問を体験し、現在の目安スコアと優先すべき弱点パートを約20分で確認します。'
-                : 'Sample all 7 parts in about 20 minutes to find your weak areas and starting score.'}
+            <h2 lang="en">
+              Quick Level Check
+              {ja && <span className="tc-support-inline" lang="ja">30問レベル診断</span>}
+            </h2>
+            <p lang="en">
+              Sample all 7 parts in about 20 minutes to find your weak areas and starting score.
             </p>
+            {ja && (
+              <p className="tc-support-sub" lang="ja">
+                全7パートから30問を体験し、現在の目安スコアと弱点パートを約20分で確認します。
+              </p>
+            )}
             <div className="tcc-handoff-actions">
-              <a href={toeicHash('mocks', { form: diagnosticLauncher.id })} className="action">
-                <span>{ja ? 'レベル診断を始める' : 'Start level check'}</span>
+              <a href={toeicHash('mocks', { form: diagnosticLauncher.id })} className="action" lang="en">
+                <span>Start level check</span>
                 <ToeicIcon name="arrow-right" />
               </a>
             </div>
@@ -491,19 +505,23 @@ function MocksHubView({
 
         <article className="tcc-mock-feature-card">
           <div className="tcc-mock-feature-top">
-            <span className="tcc-test-badge is-quiet">
-              {ja ? '自分のペース' : 'Self-paced'}
-            </span>
+            <span className="tcc-test-badge is-quiet" lang="en">Self-paced</span>
           </div>
-          <h2>{ja ? 'ガイド付き模試' : 'Guided Test'}</h2>
-          <p>
-            {ja
-              ? '全7パートを音声の一時停止・聞き直し、ヒントと根拠解説付きでじっくり体験します。'
-              : 'Walk through all 7 parts with replayable audio, coaching hints, and annotated evidence.'}
+          <h2 lang="en">
+            Guided Test
+            {ja && <span className="tc-support-inline" lang="ja">ガイド付き模試</span>}
+          </h2>
+          <p lang="en">
+            Walk through all 7 parts with replayable audio, coaching hints, and annotated evidence.
           </p>
+          {ja && (
+            <p className="tc-support-sub" lang="ja">
+              全7パートを音声の聞き直し、ヒントと根拠解説付きでじっくり体験します。
+            </p>
+          )}
           <div className="tcc-handoff-actions">
-            <a href={toeicHash('mocks', { form: 'guided-walkthrough' })} className="tcc-mock-secondary-btn">
-              <span>{ja ? 'ガイド付き模試を始める' : 'Start guided test'}</span>
+            <a href={toeicHash('mocks', { form: 'guided-walkthrough' })} className="tcc-mock-secondary-btn" lang="en">
+              <span>Start guided test</span>
               <ToeicIcon name="arrow-right" />
             </a>
           </div>
@@ -511,51 +529,47 @@ function MocksHubView({
       </div>
 
       <div className="tcc-section-bar">
-        <h2>{ja ? '本番形式の模擬試験' : 'Full mock tests'}</h2>
-        <span>
-          {ja
-            ? `全${examGroups.length}回 · 各200問 (約2時間)`
-            : `${examGroups.length} separate exams · 200 questions each`}
-        </span>
+        <h2 lang="en">
+          Full mock tests
+          {ja && <span className="tc-support-inline" lang="ja">本番形式の模擬試験</span>}
+        </h2>
+        <span lang="en">{examGroups.length} separate exams · 200 questions each</span>
       </div>
 
-      <ol className="tcc-mock-exam-list" aria-label={ja ? '本番形式の模擬試験一覧' : 'Full mock tests'}>
+      <ol className="tcc-mock-exam-list" aria-label="Full mock tests">
         {examGroups.map((exam) => (
           <li key={exam.parentFormId} className="tcc-mock-exam-card">
             <div className="tcc-mock-exam-info">
               <div className="tcc-mock-exam-title-row">
-                <span className="tcc-test-badge">{exam.badge}</span>
-                <h3>{exam.title}</h3>
+                <span className="tcc-test-badge" lang="en">{exam.badge}</span>
+                <h3 lang="en">{exam.title}</h3>
+                {ja && <span className="tc-support-inline" lang="ja">{exam.jaTitle}</span>}
                 {exam.latestAttempt && (
-                  <span className="tcc-mock-done-pill">
-                    {ja ? '受験済み' : 'Taken'}
-                  </span>
+                  <span className="tcc-mock-done-pill" lang="en">Taken</span>
                 )}
               </div>
-              <p className="tcc-mock-exam-meta">
-                {ja
-                  ? '全7パート · 200問 (L約45分 + R75分) · セクション単体でも受験可能'
-                  : 'Parts 1 to 7 · 200 questions (~45m Listening + 75m Reading)'}
+              <p className="tcc-mock-exam-meta" lang="en">
+                Parts 1 to 7 · 200 questions (~45m Listening + 75m Reading)
               </p>
             </div>
 
             <div className="tcc-mock-exam-actions">
               {exam.full && (
-                <a href={toeicHash('mocks', { form: exam.full.id })} className="tcc-mock-pill-primary">
-                  <span>{ja ? 'フル受験 (200問)' : 'Full test'}</span>
+                <a href={toeicHash('mocks', { form: exam.full.id })} className="tcc-mock-pill-primary" lang="en">
+                  <span>Full test</span>
                   <ToeicIcon name="arrow-right" />
                 </a>
               )}
               {exam.listening && (
-                <a href={toeicHash('mocks', { form: exam.listening.id })} className="tcc-mock-pill-sub">
-                  <span>{ja ? 'リスニングのみ' : 'Listening'}</span>
-                  <small>{ja ? '約45分' : '~45m'}</small>
+                <a href={toeicHash('mocks', { form: exam.listening.id })} className="tcc-mock-pill-sub" lang="en">
+                  <span>Listening</span>
+                  <small>~45m</small>
                 </a>
               )}
               {exam.reading && (
-                <a href={toeicHash('mocks', { form: exam.reading.id })} className="tcc-mock-pill-sub">
-                  <span>{ja ? 'リーディングのみ' : 'Reading'}</span>
-                  <small>{ja ? '75分' : '75m'}</small>
+                <a href={toeicHash('mocks', { form: exam.reading.id })} className="tcc-mock-pill-sub" lang="en">
+                  <span>Reading</span>
+                  <small>75m</small>
                 </a>
               )}
             </div>

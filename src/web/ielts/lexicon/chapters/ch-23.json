@@ -1,0 +1,1065 @@
+{
+  "id": "23",
+  "domainId": "06",
+  "track": "shared",
+  "title": "Cities, Population & Society",
+  "subtitle": "Urban growth, ageing populations, core infrastructure vs amenities, housing, and tourism.",
+  "cards": [
+    {
+      "id": "urbanisation-vs-sprawl",
+      "number": 1,
+      "patternTag": "City growth",
+      "termA": {
+        "text": "urbanisation",
+        "pos": "n",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "suburban sprawl",
+        "pos": "n phrase",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "UK",
+        "line": "While the inner city benefits from dense development, the surrounding valleys suffer from low-density, car-dependent housing estates.",
+        "question": "Which term best describes this low-density, car-dependent expansion?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Suburban sprawl",
+            "isCorrect": true,
+            "feedback": "Suburban sprawl refers specifically to the outward, low-density spread of a city."
+          },
+          {
+            "id": "opt-b",
+            "label": "Urbanisation",
+            "isCorrect": false,
+            "feedback": "Urbanisation is the general process of populations shifting from rural to urban areas."
+          }
+        ]
+      },
+      "explain": "Urbanisation concentrates populations into dense city centres, whereas suburban sprawl spreads them outward into low-density, car-dependent residential areas.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Rapid "
+            },
+            {
+              "text": "urbanisation",
+              "tone": "a",
+              "arrow": "city growth",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " has concentrated over eighty percent of the population into major metropolitan hubs."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Unchecked "
+            },
+            {
+              "text": "suburban sprawl",
+              "tone": "b",
+              "arrow": "car-dependent expansion",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " has forced residents into long, daily car commutes from the outer fringes."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Urban Growth Typologies",
+        "headers": [
+          "Metric",
+          "Urbanisation",
+          "Suburban Sprawl"
+        ],
+        "rows": [
+          {
+            "word": "Density",
+            "senseA": "High density, vertical growth",
+            "senseB": "Low density, horizontal spread"
+          },
+          {
+            "word": "Transport",
+            "senseA": "Public transit, walking",
+            "senseB": "Car-dependent, highway reliance"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In IELTS writing, contrast the efficiency of "
+          },
+          {
+            "text": "urbanisation",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " with the environmental costs of "
+          },
+          {
+            "text": "suburban sprawl",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The rapid pace of "
+            },
+            {
+              "text": "urbanisation",
+              "tone": "a"
+            },
+            {
+              "text": " is drawing thousands to our city centre every single month."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "True, but it is also triggering massive "
+            },
+            {
+              "text": "suburban sprawl",
+              "tone": "b"
+            },
+            {
+              "text": ", forcing people into long car commutes from the outer edges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ageing-population-vs-birth-rate",
+      "number": 2,
+      "patternTag": "Demographics",
+      "termA": {
+        "text": "ageing population",
+        "pos": "n phrase",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "birth rate",
+        "pos": "n phrase",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "The country's median age has risen to 44 as families choose to have fewer children.",
+        "question": "What is the primary driver of this rising median age mentioned here?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "A falling birth rate",
+            "isCorrect": true,
+            "feedback": "Fewer children being born directly lowers the proportion of young people, driving up the median age."
+          },
+          {
+            "id": "opt-b",
+            "label": "An increase in net migration",
+            "isCorrect": false,
+            "feedback": "Migration usually brings in working-age individuals, which would lower the median age."
+          }
+        ]
+      },
+      "explain": "An ageing population occurs when longer life expectancies combine with a falling birth rate, reducing the proportion of working-age citizens.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The nation is adapting to an "
+            },
+            {
+              "text": "ageing population",
+              "tone": "a",
+              "arrow": "rising median age",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by expanding healthcare services and raising the retirement age."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "A declining "
+            },
+            {
+              "text": "birth rate",
+              "tone": "b",
+              "arrow": "fewer babies born",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " has led to the closure of several primary schools in rural districts."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Demographic Shift (2010 vs 2030)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "2010 Birth Rate",
+            "value": 14,
+            "display": "1.4%",
+            "tone": "b",
+            "note": "per 1000 people"
+          },
+          {
+            "label": "2030 Birth Rate (Proj)",
+            "value": 11,
+            "display": "1.1%",
+            "tone": "b",
+            "note": "declining trend"
+          },
+          {
+            "label": "2010 Over-65 Share",
+            "value": 16,
+            "display": "16%",
+            "tone": "a",
+            "note": "ageing baseline"
+          },
+          {
+            "label": "2030 Over-65 Share (Proj)",
+            "value": 24,
+            "display": "24%",
+            "tone": "a",
+            "note": "significant increase"
+          }
+        ],
+        "takeaway": "A declining birth rate directly accelerates the growth of an ageing population."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "When discussing demographics, link the "
+          },
+          {
+            "text": "birth rate",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " directly to the dependency ratio of an "
+          },
+          {
+            "text": "ageing population",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Department of Work and Pensions",
+        "subject": "Demographic Shift Projections",
+        "parts": [
+          {
+            "text": "With a declining "
+          },
+          {
+            "text": "birth rate",
+            "tone": "b"
+          },
+          {
+            "text": " and longer life expectancies, the nation faces an "
+          },
+          {
+            "text": "ageing population",
+            "tone": "a"
+          },
+          {
+            "text": ", which will strain the dependency ratio by 2040."
+          }
+        ]
+      }
+    },
+    {
+      "id": "infrastructure-vs-amenities",
+      "number": 3,
+      "patternTag": "City systems",
+      "termA": {
+        "text": "infrastructure",
+        "pos": "n",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "amenities",
+        "pos": "n pl",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "NZ",
+        "line": "The new development has excellent roads and power grids, but lacks basic public parks, cafes, and community centres.",
+        "question": "What is missing from the development according to this description?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Amenities",
+            "isCorrect": true,
+            "feedback": "Parks, cafes, and community centres are quality-of-life spaces, classified as amenities."
+          },
+          {
+            "id": "opt-b",
+            "label": "Infrastructure",
+            "isCorrect": false,
+            "feedback": "The roads and power grids (infrastructure) are already described as excellent."
+          }
+        ]
+      },
+      "explain": "Infrastructure represents the essential physical backbone of a city (roads, water, power), while amenities are the services and spaces that enhance daily quality of life (parks, libraries, pools).",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Heavy investment in transport "
+            },
+            {
+              "text": "infrastructure",
+              "tone": "a",
+              "arrow": "roads and power",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " is required before the new housing estate can open."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The suburb offers excellent "
+            },
+            {
+              "text": "amenities",
+              "tone": "b",
+              "arrow": "parks and libraries",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", including public parks, a modern library, and local sports facilities."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Urban System Classification",
+        "headers": [
+          "Category",
+          "Primary Purpose",
+          "Examples"
+        ],
+        "rows": [
+          {
+            "word": "Infrastructure",
+            "senseA": "Essential physical backbone",
+            "senseB": "Sewage, power grids, railways"
+          },
+          {
+            "word": "Amenities",
+            "senseA": "Quality of life and leisure",
+            "senseB": "Public parks, libraries, sports fields"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Do not confuse these: "
+          },
+          {
+            "text": "infrastructure",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " is functional and structural, whereas "
+          },
+          {
+            "text": "amenities",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " make a neighbourhood desirable to live in."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The council spent millions upgrading the water treatment plant and rail lines."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "That is essential "
+            },
+            {
+              "text": "infrastructure",
+              "tone": "a"
+            },
+            {
+              "text": ", but residents are still asking for local "
+            },
+            {
+              "text": "amenities",
+              "tone": "b"
+            },
+            {
+              "text": " like parks and libraries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "affordable-housing-vs-cost-of-living",
+      "number": 4,
+      "patternTag": "Urban policy",
+      "termA": {
+        "text": "affordable housing",
+        "pos": "n phrase",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "cost of living",
+        "pos": "n phrase",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "Many young professionals are leaving London because rent consumes over half their income, alongside rising grocery and energy bills.",
+        "question": "Which term describes the broader financial pressure including groceries, energy, and transport?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Cost of living",
+            "isCorrect": true,
+            "feedback": "The cost of living encompasses all everyday expenses, including food, utilities, and transport."
+          },
+          {
+            "id": "opt-b",
+            "label": "Affordable housing",
+            "isCorrect": false,
+            "feedback": "Affordable housing refers specifically to reasonably priced residential properties."
+          }
+        ]
+      },
+      "explain": "Affordable housing is a specific policy target concerning housing costs relative to income, whereas the cost of living covers all basic daily expenses.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The city council is subsidising "
+            },
+            {
+              "text": "affordable housing",
+              "tone": "a",
+              "arrow": "reasonably priced homes",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " to prevent key workers from being priced out of the area."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "A soaring "
+            },
+            {
+              "text": "cost of living",
+              "tone": "b",
+              "arrow": "everyday expenses",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " has forced many households to cut back on non-essential spending."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "Urban Living Costs Analysis",
+        "rows": [
+          {
+            "source": "Rents in the capital have risen by 40%, far outpacing average wages.",
+            "claim": "The city lacks sufficient affordable housing.",
+            "verdict": "TRUE",
+            "tone": "a",
+            "why": "The gap between rent and wages indicates a lack of reasonably priced homes."
+          },
+          {
+            "source": "Higher utility bills and food prices are squeezing household budgets.",
+            "claim": "This refers specifically to housing policy.",
+            "verdict": "FALSE",
+            "tone": "b",
+            "why": "These everyday expenses represent the broader cost of living, not just housing."
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "affordable housing",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " when discussing urban planning solutions, and "
+          },
+          {
+            "text": "cost of living",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " when describing macroeconomic pressures on families."
+          }
+        ]
+      },
+      "notice": {
+        "from": "Metropolitan Housing Authority",
+        "subject": "Key Worker Rent Subsidies",
+        "parts": [
+          {
+            "text": "To offset the soaring "
+          },
+          {
+            "text": "cost of living",
+            "tone": "b"
+          },
+          {
+            "text": ", the council is expanding its "
+          },
+          {
+            "text": "affordable housing",
+            "tone": "a"
+          },
+          {
+            "text": " scheme to ensure nurses and teachers can live near their workplaces."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sustainable-tourism-vs-overtourism",
+      "number": 5,
+      "patternTag": "Tourism pressure",
+      "termA": {
+        "text": "sustainable tourism",
+        "pos": "n phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "overtourism",
+        "pos": "n",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The historic district has been overwhelmed by crowds, leading to local displacement and closed shops.",
+        "question": "What phenomenon is described by this overwhelming influx?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "Overtourism",
+            "isCorrect": true,
+            "feedback": "Overtourism occurs when too many visitors overwhelm a destination, damaging local life."
+          },
+          {
+            "id": "opt-b",
+            "label": "Sustainable tourism",
+            "isCorrect": false,
+            "feedback": "Sustainable tourism is the goal of managing visitors to protect the local environment and community."
+          }
+        ]
+      },
+      "explain": "Overtourism represents the negative impact of excessive visitor numbers, whereas sustainable tourism is the practice of managing tourism to preserve local culture and ecosystems.",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The island promotes "
+            },
+            {
+              "text": "sustainable tourism",
+              "tone": "a",
+              "arrow": "balanced visitor growth",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " by capping daily visitor numbers and banning plastic waste."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "Popular European cities are suffering from "
+            },
+            {
+              "text": "overtourism",
+              "tone": "b",
+              "arrow": "damaging visitor pressure",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", which drives up local rents and crowds out residents."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. Unregulated Growth",
+            "sub": "Rapid rise in visitor numbers",
+            "tone": "b"
+          },
+          {
+            "label": "2. Overtourism",
+            "sub": "Local infrastructure is overwhelmed",
+            "tone": "b"
+          },
+          {
+            "label": "3. Policy Intervention",
+            "sub": "Caps and entry fees introduced",
+            "tone": "mid"
+          },
+          {
+            "label": "4. Sustainable Tourism",
+            "sub": "Balanced visitor-to-resident ratio",
+            "tone": "a"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Present "
+          },
+          {
+            "text": "sustainable tourism",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " as the policy solution to the modern crisis of "
+          },
+          {
+            "text": "overtourism",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " in IELTS essays."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c5-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Venice is introducing a daily entry fee to combat the sheer volume of day-trippers."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c5-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Yes, they are trying to transition from destructive "
+            },
+            {
+              "text": "overtourism",
+              "tone": "b"
+            },
+            {
+              "text": " to a model of "
+            },
+            {
+              "text": "sustainable tourism",
+              "tone": "a"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scene": {
+    "label": "In an urban brief",
+    "from": "IELTS Part 3 · Urban Planning Brief",
+    "date": "Part 3 · 2 min read",
+    "subject": "Urban Planning Brief on Mid-Sized Rail Towns",
+    "paragraphs": [
+      [
+        {
+          "text": "The latest regional planning brief highlights a shift in local "
+        },
+        {
+          "text": "demographics",
+          "entryId": "e1"
+        },
+        {
+          "text": ". As young professionals move to metropolitan hubs, mid-sized rail towns are experiencing rapid "
+        },
+        {
+          "text": "population ageing",
+          "entryId": "e2"
+        },
+        {
+          "text": ". This trend is compounded by a declining "
+        },
+        {
+          "text": "birth rate",
+          "entryId": "e3"
+        },
+        {
+          "text": ", which leaves local schools under-enrolled while senior services face unprecedented demand."
+        }
+      ],
+      [
+        {
+          "text": "To counteract this, "
+        },
+        {
+          "text": "public policy",
+          "entryId": "e4"
+        },
+        {
+          "text": " must focus on increasing "
+        },
+        {
+          "text": "population density",
+          "entryId": "e5"
+        },
+        {
+          "text": " near transit hubs. Encouraging inward "
+        },
+        {
+          "text": "migration",
+          "entryId": "e6"
+        },
+        {
+          "text": " from surrounding rural districts can revitalise these town centres. However, planners must ensure that new developments promote "
+        },
+        {
+          "text": "social cohesion",
+          "entryId": "e7"
+        },
+        {
+          "text": " rather than creating isolated enclaves."
+        }
+      ],
+      [
+        {
+          "text": "Finally, improving physical "
+        },
+        {
+          "text": "accessibility",
+          "entryId": "e8"
+        },
+        {
+          "text": " across the transport network is vital. Ensuring that older residents can easily navigate train stations and public squares will keep them active participants in community life."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "demographics",
+        "pos": "n",
+        "meaning": "statistical characteristics of a population",
+        "commonUse": "The demographics of the suburb have shifted toward younger families.",
+        "watchFor": "It is not just the total population count, but the specific breakdown of age, income, and background.",
+        "spokenText": "The demographics of the area show a high concentration of retirees."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "population ageing",
+        "pos": "n",
+        "meaning": "increase in the proportion or average age of older people in a population",
+        "commonUse": "Population ageing presents significant challenges for national healthcare budgets.",
+        "watchFor": "Do not confuse this with simple population growth; the total population could actually be shrinking.",
+        "spokenText": "Many developed nations are currently managing the effects of population ageing."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "birth rate",
+        "pos": "n",
+        "meaning": "number of births relative to the population over a specified period",
+        "commonUse": "The national birth rate has fallen below the replacement level.",
+        "watchFor": "Fertility rate measures births per woman, whereas birth rate is calculated per thousand people.",
+        "spokenText": "A falling birth rate can lead to a smaller future workforce."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "public policy",
+        "pos": "n",
+        "meaning": "decisions and courses of action adopted by governmental authorities",
+        "commonUse": "Effective public policy is needed to address the housing shortage.",
+        "watchFor": "It refers to the overall strategy and implementation, not just a single piece of legislation.",
+        "spokenText": "The council's public policy on transport prioritises cycling lanes."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "population density",
+        "pos": "n",
+        "meaning": "number of people living per unit of area",
+        "commonUse": "High population density in cities allows for more efficient public transit.",
+        "watchFor": "Do not confuse density with total population; a small town can have high density in its core.",
+        "spokenText": "The inner suburbs have a much higher population density than the outer ring."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "migration",
+        "pos": "n",
+        "meaning": "movement of people to live elsewhere temporarily or permanently",
+        "commonUse": "Seasonal migration of workers is common in agricultural regions.",
+        "watchFor": "Migration can be internal (within a country) or international.",
+        "spokenText": "The city's growth is largely driven by inward migration from rural areas."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "social cohesion",
+        "pos": "n",
+        "meaning": "the degree of trust, solidarity, and connectedness within a society",
+        "commonUse": "Community events are essential for fostering social cohesion in diverse neighbourhoods.",
+        "watchFor": "It does not mean everyone holds identical opinions, but rather that they cooperate peacefully.",
+        "spokenText": "High levels of inequality can undermine social cohesion."
+      },
+      "e8": {
+        "id": "e8",
+        "term": "accessibility",
+        "pos": "n",
+        "meaning": "the extent to which environments, services, or information can be used by people with varying needs",
+        "commonUse": "The upgrade improved wheelchair accessibility at the train station.",
+        "watchFor": "It applies to digital information and communication, not just physical ramps and lifts.",
+        "spokenText": "We need to improve the accessibility of our public library services."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "Due to rapid ",
+        "options": [
+          "urbanisation",
+          "suburban sprawl"
+        ],
+        "correct": "urbanisation",
+        "after": ", the city's core population doubled in less than a decade.",
+        "why": "Urbanisation refers to the concentration of people into the city core, whereas sprawl refers to outward expansion."
+      },
+      {
+        "id": "s2",
+        "before": "The council built new parks and libraries, which are essential ",
+        "options": [
+          "infrastructure",
+          "amenities"
+        ],
+        "correct": "amenities",
+        "after": " for the local community.",
+        "why": "Parks and libraries are quality-of-life spaces (amenities), not core physical utilities like roads or pipes (infrastructure)."
+      },
+      {
+        "id": "s3",
+        "before": "To address the lack of ",
+        "options": [
+          "affordable housing",
+          "cost of living"
+        ],
+        "correct": "affordable housing",
+        "after": ", the government built three new subsidised apartment complexes.",
+        "why": "Subsidised apartment complexes directly address affordable housing, which is a specific policy target."
+      },
+      {
+        "id": "s4",
+        "before": "Unchecked visitor numbers led to severe ",
+        "options": [
+          "overtourism",
+          "sustainable tourism"
+        ],
+        "correct": "overtourism",
+        "after": " in the historic old town.",
+        "why": "Severe negative impacts from excessive visitors are described as overtourism."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "AU",
+        "question": "What is the main concern of the speaker regarding the new estate?",
+        "options": [
+          "The lack of basic infrastructure",
+          "The absence of community amenities"
+        ],
+        "correct": "The absence of community amenities",
+        "transcript": [
+          {
+            "text": "The roads and water pipes are all in place, but there is literally nowhere to go. We need "
+          },
+          {
+            "text": "amenities",
+            "tone": "a"
+          },
+          {
+            "text": " like a local park or a community centre."
+          }
+        ],
+        "why": "The speaker confirms infrastructure (roads, water) is ready but laments the lack of community spaces (amenities)."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "UK",
+        "question": "What trend is the local council currently preparing for?",
+        "options": [
+          "An increase in the birth rate",
+          "An ageing population"
+        ],
+        "correct": "An ageing population",
+        "transcript": [
+          {
+            "text": "With the median age of our residents climbing every year, we must adapt our services to support an "
+          },
+          {
+            "text": "ageing population",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "The speaker mentions a rising median age, which directly indicates an ageing population."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The government's new ",
+      "options": [
+        "public policy",
+        "social welfare"
+      ],
+      "correct": "public policy",
+      "promptAfter": " outlines a long-term strategy for carbon reduction across all major cities.",
+      "contrastNote": "Public policy refers to the overall course of action or decisions by authorities, whereas social welfare specifically targets the wellbeing and support systems of individuals."
+    }
+  },
+  "recap": [
+    {
+      "lead": "urbanisation vs suburban sprawl",
+      "summary": "Urbanisation concentrates populations in dense city centres, while suburban sprawl spreads them into low-density, car-dependent outskirts."
+    },
+    {
+      "lead": "ageing population vs birth rate",
+      "summary": "An ageing population features a rising median age, driven primarily by a declining birth rate and longer life expectancies."
+    },
+    {
+      "lead": "infrastructure vs amenities",
+      "summary": "Infrastructure is the essential physical backbone of a city, whereas amenities are the services that improve daily quality of life."
+    },
+    {
+      "lead": "affordable housing vs cost of living",
+      "summary": "Affordable housing targets reasonably priced residential properties, while the cost of living covers overall daily expenses."
+    },
+    {
+      "lead": "sustainable tourism vs overtourism",
+      "summary": "Sustainable tourism manages visitor impact responsibly, whereas overtourism occurs when excessive crowds overwhelm local resources."
+    }
+  ]
+}

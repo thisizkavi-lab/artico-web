@@ -1,0 +1,341 @@
+{
+  "cards": [
+    {
+      "id": "every-now-and-then-vs-hardly-ever",
+      "patternTag": "Natural frequency",
+      "question": "如果你现在一年只玩一两次，哪个短语最合适？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "hardly ever",
+          "feedback": "Hardly ever 意为几乎从不，非常适合一年仅一两次的频率。"
+        },
+        {
+          "id": "opt-b",
+          "label": "every now and then",
+          "feedback": "Every now and then 意为偶尔，表示的频率比几乎从不略高。"
+        }
+      ],
+      "explain": "使用自然的频率短语，而不是重复使用 'sometimes' 或 'rarely'，能瞬间提升你的口语第一部分（Speaking Part 1）分数。",
+      "heroGlosses": [
+        "我仍然偶尔回老家看望父母。",
+        "老实说，我几乎不再看电视直播了。"
+      ],
+      "heroArrows": [
+        [
+          "偶尔"
+        ],
+        [
+          "几乎从不"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "偶尔",
+            "okLabel": "偶尔的",
+            "blockedLabel": "频繁的"
+          },
+          {
+            "sub": "极少",
+            "okLabel": "罕见地",
+            "blockedLabel": "有时"
+          }
+        ]
+      },
+      "note": "避免重复使用 'sometimes'。用 every now and then 表达积极的偶尔习惯，用 hardly ever 表达几乎为零的频率。",
+      "dialogueGlosses": [
+        "你经常去电影院吗？",
+        "不，现在几乎不去了，不过我偶尔也会在家里看流媒体电影。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "commute-vs-work-remotely",
+      "patternTag": "Work & study chunks",
+      "question": "哪个术语描述的是去办公室的实际通勤路程？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "commute",
+          "feedback": "Commute 特指往返于家和工作地点之间的路程。"
+        },
+        {
+          "id": "opt-b",
+          "label": "work remotely",
+          "feedback": "Working remotely 意为远程办公，而不是指路程本身。"
+        }
+      ],
+      "explain": "Commuting 涉及前往工作场所的实际路程，而 working remotely 则意味着在家或主办公室以外的其他地点工作。",
+      "heroGlosses": [
+        "我每天乘火车通勤大约需要45分钟。",
+        "我更喜欢远程办公，因为这能帮我省下几个小时的通勤时间。"
+      ],
+      "heroArrows": [
+        [
+          "通勤上班"
+        ],
+        [
+          "在家工作"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "工作地点与方式",
+        "headers": [
+          "术语",
+          "主要语境",
+          "核心好处"
+        ],
+        "rows": [
+          {
+            "senseA": "每天前往实体办公室",
+            "senseB": "工作与生活的结构化分离"
+          },
+          {
+            "senseA": "在家或咖啡馆工作",
+            "senseB": "节省数小时的通勤时间和成本"
+          }
+        ]
+      },
+      "note": "用 commute 讨论交通和通勤时间，用 work remotely 讨论弹性工作安排。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "lively-vs-hectic",
+      "patternTag": "Atmosphere nuance",
+      "question": "哪个形容词描述了这种愉快、充满活力的氛围？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "lively",
+          "feedback": "Lively 描述的是一种充满活力、生机勃勃且令人愉快的氛围。"
+        },
+        {
+          "id": "opt-b",
+          "label": "hectic",
+          "feedback": "Hectic 暗示一种混乱、匆忙且压力重重的氛围。"
+        }
+      ],
+      "explain": "Lively 带有活力和兴奋的积极内涵，而 hectic 则暗示压力大、混乱或过度忙碌的情况。",
+      "heroGlosses": [
+        "周末，当地的咖啡馆氛围非常活跃。",
+        "我的早晨通常非常忙乱，因为我要帮孩子们准备上学。"
+      ],
+      "heroArrows": [
+        [
+          "充满活力且有趣的"
+        ],
+        [
+          "匆忙且混乱的"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "氛围细微差别",
+        "headers": [
+          "形容词",
+          "情感基调",
+          "典型场景"
+        ],
+        "rows": [
+          {
+            "senseA": "积极、充满活力、生机勃勃",
+            "senseB": "熙熙攘攘的周末集市或咖啡馆"
+          },
+          {
+            "senseA": "消极、混乱、匆忙",
+            "senseB": "高峰期拥挤的火车站"
+          }
+        ]
+      },
+      "note": "将你最喜欢的本地去处描述为 lively 以表达热情，但在谈论压力重重的日常事务时使用 hectic。",
+      "dialogueGlosses": [
+        "你觉得住在市中心怎么样？",
+        "这里餐馆林立，非常热闹，不过高峰期的交通可能会让这里显得有些忙乱。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "get-into-vs-stick-with",
+      "patternTag": "Hobby lifecycle",
+      "question": "哪个短语动词表示长期坚持某项活动？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "stick with",
+          "feedback": "Stick with 意为坚持或继续某项习惯或活动。"
+        },
+        {
+          "id": "opt-b",
+          "label": "get into",
+          "feedback": "Get into 意为开始对某事产生兴趣。"
+        }
+      ],
+      "explain": "Get into 描述的是培养兴趣的初始阶段，而 stick with 描述的是长期保持该习惯的自律。",
+      "heroGlosses": [
+        "在封锁期间，我开始对摄影产生了兴趣。",
+        "忙碌的时候，很难坚持锻炼习惯。"
+      ],
+      "heroArrows": [
+        [
+          "对...产生兴趣"
+        ],
+        [
+          "继续做"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 开始从事",
+            "sub": "开始一项新爱好"
+          },
+          {
+            "label": "2. 产生兴趣",
+            "sub": "培养浓厚的兴趣"
+          },
+          {
+            "label": "3. 坚持下去",
+            "sub": "长期保持该习惯"
+          },
+          {
+            "label": "4. 逐渐淡忘",
+            "sub": "逐渐失去兴趣"
+          }
+        ]
+      },
+      "note": "用 get into 表达新兴趣的萌芽，用 stick with 表达对日常习惯的坚守。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "not-as-often-as-id-like-vs-never",
+      "patternTag": "Honest Part 1 nuance",
+      "question": "哪个回答听起来更自然，并且能让你展开回答？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "因为学业原因，不像我想的那样经常去。",
+          "feedback": "这是一种自然、口语化的方式来展开你的回答，并展示复杂的语法结构。"
+        },
+        {
+          "id": "opt-b",
+          "label": "不，从不。",
+          "feedback": "这太简短、太生硬了，会限制你的词汇量和流利度得分。"
+        }
+      ],
+      "explain": "使用像 'not as often as I'd like' 这样的限定词，而不是生硬地回答 'never' 或 'no'，能保持你的表达流畅，并展示高级语法结构。",
+      "heroGlosses": [
+        "我会去当地的美术馆，虽然不像我想的那样经常去。",
+        "我从不省去早餐，因为这是一天中最重要的一餐。"
+      ],
+      "heroArrows": [
+        [
+          "少于期望的频率"
+        ],
+        [
+          "绝对在任何时候都不"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "雅思口语第一部分策略",
+        "rows": [
+          {
+            "why": "简单的否定回答无法展示复杂的结构或自然的流利度。"
+          },
+          {
+            "why": "展示了地道的语言掌控力，并为进一步解释留出了空间。"
+          }
+        ]
+      },
+      "note": "避免生硬的否定回答。使用 not as often as I'd like 听起来比简单的 never 更礼貌、更自然、更流利。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "在口语第一部分轮流发言中",
+    "subject": "工作日日常与社区环境",
+    "paragraphGlosses": [
+      "在典型的工作日，我尽量坚持规律的作息以保持生活井井有条。我已经养成了早起的习惯，以便在上班前抽时间跑个步。",
+      "我居住的社区氛围非常活跃，有许多熙熙攘攘的咖啡馆。我大部分时间都在那里学习，不过在需要绝对安静的时候，我偶尔也更喜欢在家工作。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "周一至周五的普通一天",
+        "watchFor": "不要与 'weekend'（周末）的日常混淆。"
+      },
+      "e2": {
+        "meaning": "继续遵循已建立的习惯",
+        "watchFor": "使用介词 'to'，而不是 'with' 或 'on'。"
+      },
+      "e3": {
+        "meaning": "培养定期做某事的习惯",
+        "watchFor": "确保在动名词前使用 'of' 而不是 'to'。"
+      },
+      "e4": {
+        "meaning": "为某项活动或某人留出时间",
+        "watchFor": "当后面接名词时，避免说 'make time to'。"
+      },
+      "e5": {
+        "meaning": "某个地方充满活力、积极且令人愉悦的氛围",
+        "watchFor": "Lively 是形容词，不是副词。"
+      },
+      "e6": {
+        "meaning": "充满人流、活动和生机",
+        "watchFor": "发音时 't' 不发音（读作 buss-ling）。"
+      },
+      "e7": {
+        "meaning": "在大多数情况下；通常",
+        "watchFor": "不要说 'most of times'。"
+      },
+      "e8": {
+        "meaning": "偶尔；有时",
+        "watchFor": "不要省略 'from' 这个词。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "有空就去的积极语境暗示这是一种偶尔的习惯，而不是几乎从不。",
+      "避开交通拥堵是在家工作的好处，而不是去办公室通勤的好处。",
+      "压力和混乱与 hectic（忙乱的）氛围相关，而不是 lively（活跃的）氛围。",
+      "Get into 指的是培养和开始一项常规习惯的初始阶段。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "发言者去当地剧院的频率如何？",
+        "options": [
+          "像他们想去的那样频繁。",
+          "比他们期望的频率要低。"
+        ],
+        "transcriptGloss": "我喜欢当地的剧院，但因为门票挺贵的，我不能像我想的那样经常去。",
+        "why": "短语 'not as often as I'd like' 意味着发言者希望自己能更频繁地去。"
+      },
+      {
+        "id": "l2",
+        "question": "发言者在忙碌的一天后如何放松？",
+        "options": [
+          "他们立即开始做自己的爱好。",
+          "他们花时间逐渐放松和歇息。"
+        ],
+        "transcriptGloss": "在办公室忙了一整天后，在做其他事情之前，我需要一些时间来放松（wind down）。",
+        "why": "“Wind down” 意为在工作或紧张一段时间后逐渐放松。"
+      }
+    ],
+    "confusableNote": "Tend to 描述的是一般的习惯或倾向，而 'be used to' 后面需要接动词的 -ing 形式（例如 'am used to reading'），表示习惯于某事。"
+  },
+  "recap": [
+    "用 'every now and then' 表达积极的偶尔习惯，用 'hardly ever' 表达几乎为零的频率。",
+    "Commute 指前往工作场所的实际路程，而 working remotely 意味着在家或其他地点工作。",
+    "Lively 描述积极、充满活力的氛围，而 hectic 描述压力重重、混乱的氛围。",
+    "Get into 描述开始一项新兴趣，而 stick with 描述长期坚持它。",
+    "使用 'not as often as I'd like' 自然地展开否定回答，而不是使用生硬的 'never'。"
+  ]
+}

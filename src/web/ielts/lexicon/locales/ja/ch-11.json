@@ -1,0 +1,342 @@
+{
+  "cards": [
+    {
+      "id": "replace-vs-convert-into",
+      "patternTag": "地図の再開発",
+      "question": "この再開発を最も適切に説明している動詞句はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "学校をスポーツ施設に建て替える（replace the school with a sports complex）",
+          "feedback": "元の建物が取り壊され、その場所に新しい建物が建てられるため、'replace' が正しい表現です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "学校をスポーツ施設に改築する（convert the school into a sports complex）",
+          "feedback": "元の建物の構造は維持したまま、用途を変更する場合は 'convert into' を使用します。"
+        }
+      ],
+      "explain": "既存の構造物が完全に解体され、新しいもののために場所を空ける場合は 'replace' を使用します。物理的な構造は残したまま、内部の機能やレイアウトを変更する場合は 'convert into' を使用します。",
+      "heroGlosses": [
+        "使われなくなった倉庫が取り壊され、近代的なテラスハウスが立ち並ぶ住宅地に建て替えられました（replaced with）。",
+        "19世紀の工場が、高級ロフトアパートに改築されました（converted into）。"
+      ],
+      "heroArrows": [
+        [
+          "解体されて置き換えられた"
+        ],
+        [
+          "内部の用途が変更された"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 倉庫の解体",
+            "sub": "構造物の消失"
+          },
+          {
+            "label": "2. アパートの建設",
+            "sub": "建て替え（Replace）のルート"
+          },
+          {
+            "label": "3. 倉庫の外殻を維持",
+            "sub": "構造物の維持"
+          },
+          {
+            "label": "4. 内装の再設計",
+            "sub": "改築（Convert）のルート"
+          }
+        ]
+      },
+      "note": "IELTS Writing Task 1では、建物の占有面積（フットプリント）が変化するかどうかを注意深く確認してください。完全に解体される場合は 'replace' が必要ですが、構造が保存される場合は 'convert into' が必要になります。",
+      "dialogueGlosses": [
+        "古い造船所をショッピングセンターに改築した（converted... into）と書いてもいいですか？",
+        "いいえ、地図を見ると造船所は最初に完全に撤去されているので、実際にはショッピングセンターに建て替えられた（replaced... with）ことになります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "to-the-north-of-vs-in-the-north-of",
+      "patternTag": "外側 vs 内側",
+      "question": "この新しい駐車場の位置をどのように説明すべきですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "キャンパスの北側に建設された（It was built to the north of the campus.）",
+          "feedback": "正解です。'To the north of' は、駐車場がキャンパスの境界線の外側にあることを示します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "キャンパスの北部の中に建設された（It was built in the north of the campus.）",
+          "feedback": "不正解です。'In the north of' は、駐車場がキャンパスの敷地内にある北側の区域に建てられたことを意味してしまいます。"
+        }
+      ],
+      "explain": "'To the north of' は、あるエリアの境界線の完全に外側に物体を配置します。'In the north of' は、その同じエリアの最も北側の区域の内部に物体を配置します。",
+      "heroGlosses": [
+        "町の北側の（外の）場所に、新しい住宅地が建設されました（to the north of）。",
+        "町の北部（の中）に、新しい診療所が建設されました（in the north of）。"
+      ],
+      "heroArrows": [
+        [
+          "町の境界線の外側"
+        ],
+        [
+          "北側の区域の内側"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "空間の境界線",
+        "headers": [
+          "表現",
+          "境界線に対する位置関係",
+          "地図上の特徴の例"
+        ],
+        "rows": [
+          {
+            "senseA": "境界線の完全に外側",
+            "senseB": "城壁の外側に建設された新しい駐車場"
+          },
+          {
+            "senseA": "北側の区域の内側",
+            "senseB": "公園の北側のエリア内に建設された新しい遊び場"
+          }
+        ]
+      },
+      "note": "前置詞を間違えると、地図の説明が完全に歪んで伝わってしまいます。新しい要素が主要な境界線の外側（to the north of）にあるのか、それとも内側（in the north of）にあるのかを必ず確認してください。",
+      "dialogueGlosses": [],
+      "noticeGloss": "地図の変化について書く際は、'above'（〜の上）や 'at the top of'（〜の最上部）のような曖昧な表現は避けてください。代わりに、外側の要素には 'to the north of'、内側の要素には 'in the north of' のような正確な方位を示す表現を使用してください。"
+    },
+    {
+      "id": "adjacent-to-vs-surrounded-by",
+      "patternTag": "境界の正確さ",
+      "question": "地理的に正確な説明はどちらですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "学校は池に隣接しています（The school is adjacent to the pond.）。",
+          "feedback": "正解です。'Adjacent to' は、隣にあること、または一辺で境界線を共有していることを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "学校は池に囲まれています（The school is surrounded by the pond.）。",
+          "feedback": "不正解です。'Surrounded by' は四方を完全に囲まれていることを意味しますが、ここではそうではありません。"
+        }
+      ],
+      "explain": "2つの要素が隣り合っているか、共通の境界線を共有している場合は 'adjacent to' を使用します。ある要素が別の要素によって四方を完全に囲まれている場合にのみ 'surrounded by' を使用します。",
+      "heroGlosses": [
+        "新しい駐車場は、メインのターミナルビルに隣接して（adjacent to）位置しています。",
+        "その小さな島は、完全に水に囲まれています（surrounded by）。"
+      ],
+      "heroArrows": [
+        [
+          "隣接している / 境界を接している"
+        ],
+        [
+          "四方を囲まれている"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "地図の境界線の分析",
+        "rows": [
+          {
+            "why": "学校は2つの側面でのみ湖に隣接しており、四方を囲まれているわけではありません。"
+          },
+          {
+            "why": "木々が遊び場の四方を完全に囲んでいます。"
+          }
+        ]
+      },
+      "note": "空間的な関係を誇張しないように注意してください。建物が森の隣にある場合、それは隣接している（adjacent to）のであり、囲まれている（surrounded by）わけではありません。",
+      "dialogueGlosses": [
+        "住宅地が木々に囲まれている（surrounded by）と言ってもいいですか？",
+        "木々が四方にある場合に限ります。地図を見ると、東側にしかないので、森に隣接している（adjacent to）だけになります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "evaporate-vs-condense",
+      "patternTag": "プロセスの循環",
+      "question": "これら2つの段階を表す正しい用語はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "蒸発した後に凝縮する（evaporate then condense）",
+          "feedback": "正解です。液体を加熱して気体にすることは蒸発（evaporating）であり、気体を冷却して液体にすることは凝縮（condensing）です。"
+        },
+        {
+          "id": "opt-b",
+          "label": "凝縮した後に蒸発する（condense then evaporate）",
+          "feedback": "不正解です。凝縮は冷却の段階であり、蒸発は加熱の段階です。"
+        }
+      ],
+      "explain": "'Evaporate' は、通常は加熱によって液体が気体や蒸気に変化する物理的なプロセスを指します。'Condense' はその逆のプロセスで、気体が冷却されて液体に戻ることを指します。",
+      "heroGlosses": [
+        "混合物が加熱されることで水分が蒸発し（evaporate）、固体の塩が後に残ります。",
+        "温かい蒸気がパイプの中で冷やされると、凝縮して（condense）純水に戻り始めます。"
+      ],
+      "heroArrows": [
+        [
+          "液体が蒸気に変わる"
+        ],
+        [
+          "蒸気が液体に変わる"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 液体に熱を加える",
+            "sub": "温度の上昇"
+          },
+          {
+            "label": "2. 液体が気体に変わる",
+            "sub": "蒸発（Evaporate）"
+          },
+          {
+            "label": "3. 気体を冷却する",
+            "sub": "温度の低下"
+          },
+          {
+            "label": "4. 気体が液体に変わる",
+            "sub": "凝縮（Condense）"
+          }
+        ]
+      },
+      "note": "自然界や産業プロセスの図では、温度変化に注目してください。加熱は蒸発（evaporation）につながり、冷却は凝縮（condensation）につながります。",
+      "dialogueGlosses": [],
+      "noticeGloss": "水循環や蒸留について説明する際は、能動態の動詞を使用するようにしてください。水は単に消えるのではなく、大気中に蒸発（evaporates）し、最終的にそこで凝縮（condense）して雲を形成します。"
+    },
+    {
+      "id": "subsequently-vs-simultaneously",
+      "patternTag": "段階のタイミング",
+      "question": "これら2つの仕分け作業がどのように行われるかを正しく説明している副詞はどれですか？",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "同時に（simultaneously）",
+          "feedback": "正解です。'Simultaneously' は、まったく同じタイミングで発生することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "その後に（subsequently）",
+          "feedback": "不正解です。'Subsequently' は、順序としてその後に発生することを意味します。"
+        }
+      ],
+      "explain": "一連の順序の中で、前の出来事の後に発生する動作を説明するには 'subsequently' を使用します。2つ以上の動作がまったく同時に発生していることを説明するには 'simultaneously' を使用します。",
+      "heroGlosses": [
+        "金属は溶かされ、その後に（subsequently）型に流し込まれて冷却されます。",
+        "液体は加熱されると同時に（simultaneously）、機械のアームによって攪拌されます。"
+      ],
+      "heroArrows": [
+        [
+          "その後 / 次に"
+        ],
+        [
+          "同時に"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "前の段階の後に発生する",
+            "okLabel": "次の段階",
+            "blockedLabel": "同時"
+          },
+          {
+            "sub": "まったく同時に発生する",
+            "okLabel": "並行",
+            "blockedLabel": "連続的"
+          }
+        ]
+      },
+      "note": "一貫性とまとまり（Coherence and Cohesion）で高得点を獲得するために、つなぎ言葉に変化を持たせましょう。連続する段階には 'subsequently' を使い、並行する段階には 'simultaneously' を使用します。",
+      "dialogueGlosses": [
+        "ガラスの粉砕は、洗浄段階の後に（subsequently）行われますか？",
+        "はい、最初に洗浄し、その後に粉砕する必要があります。これらは同時には行われません。"
+      ],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Task 1のレポートにおいて",
+    "subject": "レポートの抜粋サンプル",
+    "paragraphGlosses": [
+      "地図は、古い工業港がどのように再開発されたかを示しています。使われなくなったドック跡地は、近代的なマリーナを建設するために更地にされました。主要な運河の北側に新しい住宅街が建設される一方で、古い税関は海事博物館に改築されました。",
+      "リサイクルのプロセスにおいて、ガラス瓶はまず色ごとに仕分けされます。その後に粉砕機を通され、カレット（細かく砕かれたガラス）に砕かれます。この原料はその後、溶けるまで炉で加熱され、新しい瓶へと成形されます。"
+    ],
+    "entries": {
+      "e1": {
+        "meaning": "別のものを建設または配置できるようにするために撤去される",
+        "watchFor": "古い項目が撤去される側であり、新しい項目がこのフレーズの後に続いていることを確認してください。"
+      },
+      "e2": {
+        "meaning": "物理的な何かを建設または建立する",
+        "watchFor": "動詞の 'construct' と名詞の 'construction' を混同しないようにしてください。"
+      },
+      "e3": {
+        "meaning": "別の要素に対して北側に位置し、かつその外側にある",
+        "watchFor": "北側の区域の内部を意味する 'in the north of' と混同しないようにしてください。"
+      },
+      "e4": {
+        "meaning": "既存の構造物の機能や形態を別のものに変更する",
+        "watchFor": "'convert into' を使用してください。'converted as' や 'converted to be' は使用しないでください。"
+      },
+      "e5": {
+        "meaning": "共通の特徴に基づいて項目をグループに整理する",
+        "watchFor": "仕分け（sorting）とは分類することであり、洗浄や水洗いすることではありません。"
+      },
+      "e6": {
+        "meaning": "一連の順序の中で、前の出来事の後に発生する",
+        "watchFor": "因果関係ではなく、時系列の順序を示すものです。"
+      },
+      "e7": {
+        "meaning": "装置、段階、または物理的な空間を通過する",
+        "watchFor": "容器に入って留まることを意味する 'pass into' と区別してください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "元の構造物が完全に解体されたため、'replaced' が正しい動詞です。",
+      "'To the north of' は、境界線の完全に外側にある位置を示します。",
+      "学校は水辺の隣にあるだけで、四方を囲まれているわけではないため、'adjacent to' が正解です。",
+      "液体を加熱して蒸気に変えるのは、蒸発（evaporation）のプロセスです。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "古い鉄道駅の構造物はどうなりますか？",
+        "options": [
+          "解体されて建て替えられます。",
+          "保存されて用途が変更されます。"
+        ],
+        "transcriptGloss": "提案されている計画では、古い鉄道駅はコミュニティセンターに改築（converted into）される予定です。",
+        "why": "'Convert into' は、既存の構造を維持したまま、その機能を変更することを意味します。"
+      },
+      {
+        "id": "l2",
+        "question": "仕分けと移動は同時に行われますか？",
+        "options": [
+          "はい、同時に行われます。",
+          "いいえ、一方がもう一方の後に行われます。"
+        ],
+        "transcriptGloss": "原材料が仕分けされた後、それらはその後に（subsequently）溶解室へと移動されます。",
+        "why": "'Subsequently' は連続する順序を示し、一方の出来事がもう一方の後に発生することを意味します。"
+      }
+    ],
+    "confusableNote": "古い構造物が完全に撤去され、新しいもののためのスペースが作られる場合は 'replace' を使用します。元の構造物は維持されるものの、その機能が変更される場合は 'convert into' を使用します。"
+  },
+  "recap": [
+    "Replaceは解体して新しいものを建てることを意味し、convert intoは構造を維持したまま用途を変更することを意味します。",
+    "To the north ofは境界線の外側を意味し、in the north ofは境界線の北側の区域の内側を意味します。",
+    "Adjacent toは隣接している、または境界を接していることを意味し、surrounded byは四方を完全に囲まれていることを意味します。",
+    "Evaporateは加熱によって液体が気体に変わることであり、condenseは冷却によって気体が液体に変わることです。",
+    "Subsequentlyは順序として次に発生することを意味し、simultaneouslyはまったく同時に発生することを意味します。"
+  ]
+}

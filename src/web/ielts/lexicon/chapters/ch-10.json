@@ -1,0 +1,993 @@
+{
+  "id": "10",
+  "domainId": "03",
+  "track": "academic",
+  "title": "Shares, Proportions & Exact Units",
+  "subtitle": "Percentage points vs relative change, whole-part verbs, multipliers, and honest rounding.",
+  "cards": [
+    {
+      "id": "percentage-points-vs-percent",
+      "number": 1,
+      "patternTag": "Absolute vs relative",
+      "termA": {
+        "text": "percentage points",
+        "pos": "n phrase",
+        "audioId": "c1-w1"
+      },
+      "termB": {
+        "text": "percent",
+        "pos": "n",
+        "audioId": "c1-w2"
+      },
+      "decision": {
+        "audioId": "c1-prompt",
+        "accent": "AU",
+        "line": "The proportion of households using solar power rose from 20% to 30%, representing a...",
+        "question": "Which term accurately describes this specific 10% absolute gap?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "rise of 10 percentage points",
+            "isCorrect": true,
+            "feedback": "Correct. This measures the absolute difference between the two percentages."
+          },
+          {
+            "id": "opt-b",
+            "label": "rise of 10 percent",
+            "isCorrect": false,
+            "feedback": "Incorrect. A 10 percent rise on a 20% baseline would only equal 22%."
+          }
+        ]
+      },
+      "explain": "Use percentage points to express the absolute subtraction between two percentages. Use percent for relative changes based on the starting value.",
+      "heroes": [
+        {
+          "audioId": "c1-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The market share grew by "
+            },
+            {
+              "text": "ten percentage points",
+              "tone": "a",
+              "arrow": "absolute difference",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": ", moving from 20% to 30%."
+            }
+          ]
+        },
+        {
+          "audioId": "c1-h2",
+          "accent": "US",
+          "parts": [
+            {
+              "text": "This shift represents a "
+            },
+            {
+              "text": "fifty percent",
+              "tone": "b",
+              "arrow": "relative growth",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " increase from the original baseline."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Market Share Shift (2020 to 2025)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "2020",
+            "value": 20,
+            "display": "20%",
+            "tone": "a",
+            "note": "baseline"
+          },
+          {
+            "label": "2025",
+            "value": 30,
+            "display": "30%",
+            "tone": "b",
+            "note": "+10 pts / +50% rel"
+          }
+        ],
+        "takeaway": "A shift from 20% to 30% is a 10 percentage point increase, but a 50% relative rise."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "In Task 1, always distinguish "
+          },
+          {
+            "text": "absolute percentage point gaps",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " from "
+          },
+          {
+            "text": "relative percent changes",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to avoid factual errors."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c1-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Should I write that interest rates increased by "
+            },
+            {
+              "text": "two percent",
+              "tone": "b"
+            },
+            {
+              "text": " when they went from 4% to 6%?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c1-d2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "No, that is actually a "
+            },
+            {
+              "text": "two percentage point",
+              "tone": "a"
+            },
+            {
+              "text": " increase, which is a 50% relative rise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-for-vs-consist-of",
+      "number": 2,
+      "patternTag": "Whole-part direction",
+      "termA": {
+        "text": "account for",
+        "pos": "phrasal v",
+        "audioId": "c2-w1"
+      },
+      "termB": {
+        "text": "consist of",
+        "pos": "phrasal v",
+        "audioId": "c2-w2"
+      },
+      "decision": {
+        "audioId": "c2-prompt",
+        "accent": "UK",
+        "line": "Renewable energy sources ________ approximately 40% of the national grid's total output.",
+        "question": "Which verb correctly matches the direction from parts (renewables) to the whole (40%)?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "account for",
+            "isCorrect": true,
+            "feedback": "Correct. The parts (renewables) account for a portion of the whole."
+          },
+          {
+            "id": "opt-b",
+            "label": "consist of",
+            "isCorrect": false,
+            "feedback": "Incorrect. The whole consists of parts, not the other way around."
+          }
+        ]
+      },
+      "explain": "Parts account for a share of the total. Conversely, the total consists of its component parts.",
+      "heroes": [
+        {
+          "audioId": "c2-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Wind and solar power "
+            },
+            {
+              "text": "account for",
+              "tone": "a",
+              "arrow": "make up a share",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " nearly half of the energy mix."
+            }
+          ]
+        },
+        {
+          "audioId": "c2-h2",
+          "accent": "IE",
+          "parts": [
+            {
+              "text": "The entire energy mix "
+            },
+            {
+              "text": "consists of",
+              "tone": "b",
+              "arrow": "is composed of",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " fossil fuels and renewables."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Direction of Whole-Part Verbs",
+        "headers": [
+          "Verb",
+          "Subject (Left)",
+          "Object (Right)"
+        ],
+        "rows": [
+          {
+            "word": "account for",
+            "senseA": "The parts / shares",
+            "senseB": "The whole / total"
+          },
+          {
+            "word": "consist of",
+            "senseA": "The whole / total",
+            "senseB": "The parts / ingredients"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Remember that "
+          },
+          {
+            "text": "parts account for",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " a share, while the "
+          },
+          {
+            "text": "whole consists of",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " parts."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c2-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Can I say that the student body "
+            },
+            {
+              "text": "accounts for",
+              "tone": "a"
+            },
+            {
+              "text": " three main demographic groups?"
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c2-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "No, the student body "
+            },
+            {
+              "text": "consists of",
+              "tone": "b"
+            },
+            {
+              "text": " those groups, while those groups account for the total."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "threefold-vs-by-a-third",
+      "number": 3,
+      "patternTag": "Multipliers vs fractions",
+      "termA": {
+        "text": "threefold",
+        "pos": "adv / adj",
+        "audioId": "c3-w1"
+      },
+      "termB": {
+        "text": "by a third",
+        "pos": "prep phrase",
+        "audioId": "c3-w2"
+      },
+      "decision": {
+        "audioId": "c3-prompt",
+        "accent": "AU",
+        "line": "The budget for infrastructure expanded from 30 million to 90 million, growing...",
+        "question": "Which term accurately describes this specific growth?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "threefold",
+            "isCorrect": true,
+            "feedback": "Correct. A jump from 30 to 90 is a threefold increase (multiplied by 3)."
+          },
+          {
+            "id": "opt-b",
+            "label": "by a third",
+            "isCorrect": false,
+            "feedback": "Incorrect. Growing by a third would only bring 30 million to 40 million."
+          }
+        ]
+      },
+      "explain": "A suffix like -fold indicates multiplication (threefold = times three). A fractional phrase like 'by a third' means adding 1/3 (approx. 33.3%) of the original value.",
+      "heroes": [
+        {
+          "audioId": "c3-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "Agricultural exports increased "
+            },
+            {
+              "text": "threefold",
+              "tone": "a",
+              "arrow": "multiplied by 3",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " over the decade."
+            }
+          ]
+        },
+        {
+          "audioId": "c3-h2",
+          "accent": "CA",
+          "parts": [
+            {
+              "text": "The price of wheat rose "
+            },
+            {
+              "text": "by a third",
+              "tone": "b",
+              "arrow": "increased by 33.3%",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " after the supply disruption."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "Comparing Multipliers and Fractions",
+        "unit": "units",
+        "bars": [
+          {
+            "label": "Baseline",
+            "value": 30,
+            "display": "30",
+            "tone": "a",
+            "note": "start"
+          },
+          {
+            "label": "Threefold",
+            "value": 90,
+            "display": "90",
+            "tone": "a",
+            "note": "multiplied by 3"
+          },
+          {
+            "label": "By a third",
+            "value": 40,
+            "display": "40",
+            "tone": "b",
+            "note": "added 33.3%"
+          }
+        ],
+        "takeaway": "Threefold scales the value to 300%, whereas by a third adds exactly 33.3% to the baseline."
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Be careful with "
+          },
+          {
+            "text": "-fold multipliers",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " which multiply the total, compared to "
+          },
+          {
+            "text": "fractional increases",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " which add a portion of the original."
+          }
+        ]
+      },
+      "dialogue": [
+        {
+          "speaker": "A",
+          "audioId": "c3-d1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The production rate grew "
+            },
+            {
+              "text": "threefold",
+              "tone": "a"
+            },
+            {
+              "text": " from its original level."
+            }
+          ]
+        },
+        {
+          "speaker": "B",
+          "audioId": "c3-d2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "That means it tripled, whereas growing "
+            },
+            {
+              "text": "by a third",
+              "tone": "b"
+            },
+            {
+              "text": " would only be a 33% increase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fewer-vs-less",
+      "number": 4,
+      "patternTag": "Countable vs mass",
+      "termA": {
+        "text": "fewer",
+        "pos": "det",
+        "audioId": "c4-w1"
+      },
+      "termB": {
+        "text": "less",
+        "pos": "det",
+        "audioId": "c4-w2"
+      },
+      "decision": {
+        "audioId": "c4-prompt",
+        "accent": "US",
+        "line": "The new urban transit system resulted in ________ private vehicles on the road.",
+        "question": "Which word correctly modifies 'private vehicles' (countable plural)?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "fewer",
+            "isCorrect": true,
+            "feedback": "Correct. 'Vehicles' is a countable plural noun, so 'fewer' must be used."
+          },
+          {
+            "id": "opt-b",
+            "label": "less",
+            "isCorrect": false,
+            "feedback": "Incorrect. 'Less' is reserved for uncountable nouns like 'traffic' or 'congestion'."
+          }
+        ]
+      },
+      "explain": "Use 'fewer' for items you can count individually (plural nouns). Use 'less' for continuous mass quantities, time, or money that cannot be counted individually.",
+      "heroes": [
+        {
+          "audioId": "c4-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The city recorded "
+            },
+            {
+              "text": "fewer",
+              "tone": "a",
+              "arrow": "countable plural",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " accidents after lowering the speed limit."
+            }
+          ]
+        },
+        {
+          "audioId": "c4-h2",
+          "accent": "AU",
+          "parts": [
+            {
+              "text": "The industrial sector consumed "
+            },
+            {
+              "text": "less",
+              "tone": "b",
+              "arrow": "uncountable mass",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " electricity this quarter."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "Countable vs Uncountable Quantifiers",
+        "headers": [
+          "Quantifier",
+          "Noun Type",
+          "Example"
+        ],
+        "rows": [
+          {
+            "word": "fewer",
+            "senseA": "Plural Countable",
+            "senseB": "fewer commuters, fewer cars"
+          },
+          {
+            "word": "less",
+            "senseA": "Uncountable / Mass",
+            "senseB": "less traffic, less energy"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Always pair "
+          },
+          {
+            "text": "fewer with plural nouns",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "less with uncountable nouns",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to maintain grammatical accuracy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "just-under-vs-just-over",
+      "number": 5,
+      "patternTag": "Gridline rounding",
+      "termA": {
+        "text": "just under",
+        "pos": "prep phrase",
+        "audioId": "c5-w1"
+      },
+      "termB": {
+        "text": "just over",
+        "pos": "prep phrase",
+        "audioId": "c5-w2"
+      },
+      "decision": {
+        "audioId": "c5-prompt",
+        "accent": "UK",
+        "line": "The chart shows that the proportion of recycled waste reached exactly 39.2%.",
+        "question": "How should you write this in your academic report to maintain honest approximation?",
+        "choices": [
+          {
+            "id": "opt-a",
+            "label": "just under 40%",
+            "isCorrect": true,
+            "feedback": "Correct. 39.2% is extremely close to 40% but slightly below it."
+          },
+          {
+            "id": "opt-b",
+            "label": "just over 40%",
+            "isCorrect": false,
+            "feedback": "Incorrect. 39.2% is below 40%, so 'just over' would be factually incorrect."
+          }
+        ]
+      },
+      "explain": "Use 'just under' for values slightly below a major gridline (e.g., 38-39% for a 40% line). Use 'just over' for values slightly above (e.g., 41-42%).",
+      "heroes": [
+        {
+          "audioId": "c5-h1",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The company secured "
+            },
+            {
+              "text": "just under",
+              "tone": "a",
+              "arrow": "slightly below",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " forty percent of the market share."
+            }
+          ]
+        },
+        {
+          "audioId": "c5-h2",
+          "accent": "UK",
+          "parts": [
+            {
+              "text": "The project cost "
+            },
+            {
+              "text": "just over",
+              "tone": "b",
+              "arrow": "slightly above",
+              "align": "right",
+              "pos": "bottom"
+            },
+            {
+              "text": " five million pounds."
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "label": "just under 40%",
+            "sub": "38% to 39% range",
+            "tone": "a",
+            "marker": "39%",
+            "splitPct": 39,
+            "okSide": "left",
+            "okLabel": "honest approximation",
+            "blockedLabel": "overestimate"
+          },
+          {
+            "label": "just over 40%",
+            "sub": "41% to 42% range",
+            "tone": "b",
+            "marker": "41%",
+            "splitPct": 41,
+            "okSide": "right",
+            "okLabel": "honest approximation",
+            "blockedLabel": "underestimate"
+          }
+        ]
+      },
+      "note": {
+        "parts": [
+          {
+            "text": "Use "
+          },
+          {
+            "text": "just under",
+            "underline": true,
+            "tone": "a"
+          },
+          {
+            "text": " and "
+          },
+          {
+            "text": "just over",
+            "underline": true,
+            "tone": "b"
+          },
+          {
+            "text": " to describe values near gridlines without guessing exact decimals."
+          }
+        ]
+      }
+    }
+  ],
+  "scene": {
+    "label": "In a Task 1 report",
+    "from": "IELTS Academic Task 1 · Green Energy Report",
+    "date": "Task 1 · 150 words",
+    "subject": "Household Solar & Heat Pump Adoption",
+    "paragraphs": [
+      [
+        {
+          "text": "In 2020, the adoption of green technologies in suburban areas showed distinct trends. The "
+        },
+        {
+          "text": "percentage",
+          "entryId": "e1"
+        },
+        {
+          "text": " of households with solar panels stood at "
+        },
+        {
+          "text": "just under",
+          "entryId": "e2"
+        },
+        {
+          "text": " forty percent, whereas heat pump installations were significantly lower. Indeed, heat pumps did "
+        },
+        {
+          "text": "constitute",
+          "entryId": "e3"
+        },
+        {
+          "text": " only a minor share of home heating systems."
+        }
+      ],
+      [
+        {
+          "text": "By 2025, solar panel adoption grew to forty-five percent, representing a rise of five "
+        },
+        {
+          "text": "percentage points",
+          "entryId": "e4"
+        },
+        {
+          "text": ". In contrast, heat pump installations experienced "
+        },
+        {
+          "text": "a modest increase",
+          "entryId": "e5"
+        },
+        {
+          "text": " to twelve percent. Despite this growth, heat pumps continue to "
+        },
+        {
+          "text": "lag behind",
+          "entryId": "e6"
+        },
+        {
+          "text": " solar panels, with "
+        },
+        {
+          "text": "fewer than",
+          "entryId": "e7"
+        },
+        {
+          "text": " fifteen percent of homes utilizing them."
+        }
+      ]
+    ],
+    "entries": {
+      "e1": {
+        "id": "e1",
+        "term": "percentage",
+        "pos": "n",
+        "meaning": "a proportion or share of a whole, expressed per hundred",
+        "commonUse": "The percentage of female graduates rose steadily.",
+        "watchFor": "Do not use 'percent' without a preceding number; use 'percentage' as the noun.",
+        "spokenText": "The percentage of households adopting solar power has doubled."
+      },
+      "e2": {
+        "id": "e2",
+        "term": "just under",
+        "pos": "prep phrase",
+        "meaning": "slightly less than a specific amount or proportion",
+        "commonUse": "Just under forty percent of participants agreed.",
+        "watchFor": "Use only when the figure is extremely close (e.g., 38% or 39% for 40%).",
+        "spokenText": "We recorded just under eighty percent satisfaction this quarter."
+      },
+      "e3": {
+        "id": "e3",
+        "term": "constitute",
+        "pos": "v",
+        "meaning": "to make up or form a whole",
+        "commonUse": "Fossil fuels constitute the majority of energy production.",
+        "watchFor": "Constitute is a formal synonym for make up; the parts constitute the whole.",
+        "spokenText": "These three sectors constitute the bulk of national GDP."
+      },
+      "e4": {
+        "id": "e4",
+        "term": "percentage point",
+        "pos": "n",
+        "meaning": "the arithmetic difference between two percentages",
+        "commonUse": "The unemployment rate fell by one percentage point.",
+        "watchFor": "Do not confuse percentage points (absolute difference) with percent (relative change).",
+        "spokenText": "A rise from five percent to eight percent is a three percentage point increase."
+      },
+      "e5": {
+        "id": "e5",
+        "term": "a modest increase",
+        "pos": "n phrase",
+        "meaning": "a small to moderate rise in value or quantity",
+        "commonUse": "The company reported a modest increase in sales.",
+        "watchFor": "Do not use for dramatic or negligible shifts; it implies a gentle, noticeable rise.",
+        "spokenText": "There was a modest increase in library visitors last month."
+      },
+      "e6": {
+        "id": "e6",
+        "term": "lag behind",
+        "pos": "v phrase",
+        "meaning": "to fail to keep pace with others; to be at a lower level",
+        "commonUse": "Rural schools lag behind urban ones in digital access.",
+        "watchFor": "Ensure the comparison is supported by data showing a clear gap.",
+        "spokenText": "Our European branches still lag behind our domestic offices."
+      },
+      "e7": {
+        "id": "e7",
+        "term": "fewer than",
+        "pos": "quant phr",
+        "meaning": "a smaller number of countable items",
+        "commonUse": "Fewer than ten students failed the exam.",
+        "watchFor": "Do not use with uncountable nouns; use less than instead.",
+        "spokenText": "Fewer than twenty people attended the evening lecture."
+      }
+    }
+  },
+  "worksheet": {
+    "slashTraps": [
+      {
+        "id": "s1",
+        "before": "The tax rate rose from 10% to 15%, representing an increase of five ",
+        "options": [
+          "percentage points",
+          "percent"
+        ],
+        "correct": "percentage points",
+        "after": " over the fiscal year.",
+        "why": "A change from 10% to 15% is a 5 percentage point absolute increase, not a 5 percent relative increase."
+      },
+      {
+        "id": "s2",
+        "before": "International students ",
+        "options": [
+          "account for",
+          "consist of"
+        ],
+        "correct": "account for",
+        "after": " approximately 30% of the university population.",
+        "why": "The parts (students) account for a share of the whole (the population)."
+      },
+      {
+        "id": "s3",
+        "before": "The company's valuation expanded ",
+        "options": [
+          "threefold",
+          "by a third"
+        ],
+        "correct": "threefold",
+        "after": ", jumping from 10 million to 30 million dollars.",
+        "why": "A jump from 10 to 30 is a threefold multiplication, whereas growing by a third would only reach 13.3 million."
+      },
+      {
+        "id": "s4",
+        "before": "The revised layout resulted in ",
+        "options": [
+          "fewer",
+          "less"
+        ],
+        "correct": "fewer",
+        "after": " delays during peak hours.",
+        "why": "'Delays' is a countable plural noun, requiring 'fewer' rather than 'less'."
+      }
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "audioId": "ws-listen-1",
+        "accent": "UK",
+        "question": "What did the speaker say about the budget change?",
+        "options": [
+          "The budget grew by 50%",
+          "The budget increased by 5 percentage points"
+        ],
+        "correct": "The budget grew by 50%",
+        "transcript": [
+          {
+            "text": "The allocation for research rose from 10% to 15% of total spending, which is a "
+          },
+          {
+            "text": "fifty percent relative increase",
+            "tone": "a"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "why": "An increase from 10% to 15% is a 50% relative increase on the original 10% baseline."
+      },
+      {
+        "id": "l2",
+        "audioId": "ws-listen-2",
+        "accent": "AU",
+        "question": "Which statement matches the speaker's description of the team?",
+        "options": [
+          "The team accounts for five specialists",
+          "The team consists of five specialists"
+        ],
+        "correct": "The team consists of five specialists",
+        "transcript": [
+          {
+            "text": "Our research department "
+          },
+          {
+            "text": "consists of",
+            "tone": "b"
+          },
+          {
+            "text": " five senior specialists who manage all data analysis."
+          }
+        ],
+        "why": "The whole (the department) consists of its component parts (the specialists)."
+      }
+    ],
+    "confusableCheck": {
+      "id": "c1",
+      "promptBefore": "The chart displays the ",
+      "options": [
+        "number of",
+        "amount of"
+      ],
+      "correct": "number of",
+      "promptAfter": " vehicles using the toll bridge daily.",
+      "contrastNote": "Use 'number of' with countable nouns like 'vehicles', and 'amount of' with uncountable nouns like 'traffic'."
+    }
+  },
+  "recap": [
+    {
+      "lead": "percentage points vs percent",
+      "summary": "Use percentage points for absolute differences between percentages, and percent for relative changes."
+    },
+    {
+      "lead": "account for vs consist of",
+      "summary": "Parts account for a share of the total, while the total consists of its components."
+    },
+    {
+      "lead": "threefold vs by a third",
+      "summary": "Threefold multiplies the baseline by three, whereas by a third adds approximately 33.3%."
+    },
+    {
+      "lead": "fewer vs less",
+      "summary": "Fewer modifies countable plural nouns, while less modifies uncountable mass nouns."
+    },
+    {
+      "lead": "just under vs just over",
+      "summary": "Use these phrases for honest rounding near major gridlines on charts."
+    }
+  ]
+}

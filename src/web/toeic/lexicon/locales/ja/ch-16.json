@@ -1,0 +1,353 @@
+{
+  "cards": [
+    {
+      "id": "exhibition-exhibitor",
+      "patternTag": "役割の比較",
+      "question": "一般の来場者は午前9時30分に会場に入ることができますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、一般入場は午前10時からです。",
+          "feedback": "正解です。展示会自体は午前10時に開場します。ブースの設営を行う出展者（exhibitor）のみ、それより早い時間に入場できます。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、開場時間が早まります。",
+          "feedback": "不正解です。一般来場者の入場は午前10時に始まります。出展者は準備のために早期入場が認められています。"
+        }
+      ],
+      "explain": "exhibition は一般公開されるイベント全体（展示会）を指します。exhibitor は製品を展示するためにブースを出展する企業や個人（出展者）を指します。",
+      "heroGlosses": [
+        "美術展（exhibition）は3週間にわたって開催されます。",
+        "各出展者（exhibitor）は、午前9時より前にブースを設営しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "イベント全体"
+        ],
+        [
+          "ブース運営者",
+          "早期設営時間"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "展示会における役割と入場時間",
+        "headers": [
+          "役割・イベント",
+          "入場時間",
+          "主な目的"
+        ],
+        "rows": [
+          {
+            "senseA": "午前8:00から",
+            "senseB": "ブースや展示の設営"
+          },
+          {
+            "senseA": "午前10:00から",
+            "senseB": "一般観覧および閲覧"
+          },
+          {
+            "senseA": "終日",
+            "senseB": "会場管理およびロジスティクス"
+          }
+        ]
+      },
+      "note": "TOEICでは、「誰が早く入場できるか」に注意しましょう。出展者（exhibitor）はブース準備のために早期入場できますが、一般来場者は開場まで待つ必要があります。",
+      "dialogueGlosses": [
+        "来場者として合同展示会（exhibition）に参加されるのですか？",
+        "いいえ、弊社は今年は出展者（exhibitor）ですので、ホールBにブースを構えています。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "admission-registration",
+      "patternTag": "行為と費用の違い",
+      "question": "オンラインで登録を済ませれば、入場料の支払いは完了しますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、支払いは別になります",
+          "feedback": "正解です。registration は申し込む「行為（登録）」であり、admission fee は入場に必要な実際の「支払い（入場料）」を指します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、登録に入場料が含まれています",
+          "feedback": "不正解です。登録（registration）は詳細情報を登録するだけであり、別途入場料（admission fee）を支払う必要があります。"
+        }
+      ],
+      "explain": "registration は申し込む、または登録するプロセス（登録）のことです。admission fee は会場に入るための金銭的な料金（入場料）を指します。",
+      "heroGlosses": [
+        "オンラインで登録（registration）を完了させてください。",
+        "すべてのチケット所有者は入場料（admission fee）が免除されます。"
+      ],
+      "heroArrows": [
+        [
+          "登録手続き"
+        ],
+        [
+          "入場料金",
+          "事前支払済ゲスト"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 登録 (Registration)",
+            "sub": "オンラインフォーム送信"
+          },
+          {
+            "label": "2. 確認",
+            "sub": "メールでコードを受信"
+          },
+          {
+            "label": "3. 入場料 (Admission Fee)",
+            "sub": "入場料金の支払い"
+          },
+          {
+            "label": "4. 会場入場",
+            "sub": "名札の受け取り"
+          }
+        ]
+      },
+      "note": "「入場無料（free admission）」の案内には注意しましょう。入場料が無料であっても、席を確保するために「事前登録（advance registration）」が必須となっている場合があります。",
+      "dialogueGlosses": [],
+      "noticeGloss": "登録（registration）はオンラインで完了させる必要がありますが、入場料（admission fee）は総合受付にてお支払いいただきます。"
+    },
+    {
+      "id": "postmark-deadline",
+      "patternTag": "期限と時間",
+      "question": "申請書は10月10日までに事務局に届かなければなりませんか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、その日までに発送されていれば大丈夫です",
+          "feedback": "その通りです。postmarked by（消印有効）は、郵便局がその日またはそれ以前の日付の消印を押すことを意味します。到着はそれ以降でも構いません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、事務局のデスクに届いている必要があります",
+          "feedback": "不正解です。postmarked（消印）は、郵送時に郵便局によって押される日付のことであり、到着日を指すものではありません。"
+        }
+      ],
+      "explain": "postmarked by は、その日付までに郵便局で処理されなければならないことを意味します。registration deadline は、書類が届く最終的な締め切り（登録期限）を指します。",
+      "heroGlosses": [
+        "申請書は締切日までの消印有効（postmarked by）です。",
+        "最終的な登録期限（registration deadline）は来週の金曜日です。"
+      ],
+      "heroArrows": [
+        [
+          "郵便局の消印"
+        ],
+        [
+          "絶対的な締切時刻"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "郵便局による発送・消印",
+            "okLabel": "有効",
+            "blockedLabel": "無効"
+          },
+          {
+            "sub": "事務局への必着",
+            "okLabel": "受理",
+            "blockedLabel": "終了"
+          }
+        ]
+      },
+      "note": "案内文に postmarked by と書かれている場合、郵便局が期限内に消印を押してさえいれば、物理的な到着日が遅れても失格にはなりません。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "keynote-moderator",
+      "patternTag": "役割の対比",
+      "question": "司会進行者が基調講演を行うのですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、彼らは進行を務めるだけです",
+          "feedback": "正解です。司会進行者（moderator）はセッションを進行し、スピーカーを紹介します。基調講演（keynote address）を行うのはゲストスピーカーです。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、彼らが講演を行います",
+          "feedback": "不正解です。司会進行者（moderator）はイベントの進行役であり、主要な基調講演（keynote address）を行うわけではありません。"
+        }
+      ],
+      "explain": "keynote address は、イベントの最初に行われる最も重要なスピーチ（基調講演）です。moderator は、ディスカッションを進行したり、スピーカーを紹介したりする人（司会進行者・モデレーター）です。",
+      "heroGlosses": [
+        "ヴァンス博士はクリーンエネルギーに関する基調講演（keynote address）を行いました。",
+        "司会進行者（moderator）はパネルディスカッションを予定通りに進行させました。"
+      ],
+      "heroArrows": [
+        [
+          "主要な開幕スピーチ"
+        ],
+        [
+          "議論の進行役"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "会議の役割とフォーマット",
+        "headers": [
+          "セッション形式",
+          "主な役割",
+          "主な機能"
+        ],
+        "rows": [
+          {
+            "senseA": "発表者・スピーカー",
+            "senseB": "中心となる開幕スピーチを行う"
+          },
+          {
+            "senseA": "司会進行者 (Moderator)",
+            "senseB": "専門家同士の対話をガイドする"
+          },
+          {
+            "senseA": "講師",
+            "senseB": "体験型のトレーニング課題を指導する"
+          }
+        ]
+      },
+      "note": "司会進行者（moderator）とメインの発表者を混同しないようにしましょう。司会進行者の仕事は、時間を管理し、質問を投げかけ、スピーカーを紹介することです。",
+      "dialogueGlosses": [
+        "大会で基調講演（keynote address）を行うのは誰ですか？",
+        "CEOがスピーチを行い、当社の広報部長が司会進行者（moderator）を務めます。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "interval-intermission",
+      "patternTag": "2つの場面での意味",
+      "question": "来場者はいつ飲み物を手に入れることができますか？",
+      "choices": [
+        {
+          "id": "break",
+          "label": "公演の休憩時間中",
+          "feedback": "正解です。intermission は、演劇、コンサート、ミュージカルなどの幕間に設けられる予定された休憩時間のことです。"
+        },
+        {
+          "id": "after",
+          "label": "公演が終了した後にのみ",
+          "feedback": "不正解です。intermission は公演の途中にある一時的な休憩時間であり、終演後のことではありません。"
+        }
+      ],
+      "explain": "intermission は、演劇などの公演の合間にある短い休憩時間（幕間）を指します。interval も公演の休憩時間を意味することがありますが、出来事と出来事の間の一定の間隔（時間的・空間的な間隔）を指すこともあります。",
+      "heroGlosses": [
+        "バスは15分の等間隔（intervals）で運行しています。",
+        "休憩時間（intermission）の間、観客はパンフレットを購入できます。"
+      ],
+      "heroArrows": [
+        [
+          "一定の時間間隔"
+        ],
+        [
+          "演劇の休憩時間"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "中盤の休憩時間 (Intermission)",
+            "okLabel": "第2幕",
+            "blockedLabel": "第1幕"
+          },
+          {
+            "sub": "一定の間隔 (Intervals) での出発",
+            "okLabel": "次のバス",
+            "blockedLabel": "出発済"
+          }
+        ]
+      },
+      "note": "どちらの単語も「休憩・間隔」を意味しますが、intermission は特に演劇、芝居、コンサートなどの公演に対して使われます。時間や距離の「間隔」を表す場合は interval を使用します。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "年次コミュニティ大会のご案内",
+    "paragraphGlosses": [
+      "11月5日に市民会館（auditorium）にて、年次大会（convention）を開催する運びとなりました。スムーズな進行のため、参加者（attendees）の皆様は入り口で来場者証（visitor's pass）をご提示ください。",
+      "午後のセミナー（seminar）に参加するには、事前登録（advance registration）が必要となりますのでご注意ください。席数に限りがございますので、お早めに提出用紙（submission form）をご記入いただくことをお勧めいたします。また、イベント期間中は貴重品（valuables）を常に手元から離さないようお願いいたします。"
+    ],
+    "entries": {
+      "convention": {
+        "meaning": "業界や団体のメンバーによる大規模な公式集会（大会・総会）",
+        "watchFor": "convention には「慣習」という意味もありますが、場所が示されている場合は「大会」の意味になります。"
+      },
+      "auditorium": {
+        "meaning": "観客を収容するための広い部屋やホール（講堂・会館）",
+        "watchFor": "auditorium は、発表者の個人オフィスとは異なります。"
+      },
+      "attendees": {
+        "meaning": "イベントに参加する個人（参加者）",
+        "watchFor": "attendee は、スタッフ、主催者、発表者を指すものではありません。"
+      },
+      "visitorsPass": {
+        "meaning": "訪問者の立ち入りを一時的に許可する証書（来場者証）",
+        "watchFor": "来場者証があっても、立ち入り制限区域へのアクセスは許可されない場合があります。"
+      },
+      "advanceRegistration": {
+        "meaning": "開始日より前に登録すること（事前登録）",
+        "watchFor": "「必須」とある場合、当日の登録は受け付けられません。"
+      },
+      "seminar": {
+        "meaning": "特定のテーマについて指導や討論を行う集まり（セミナー）",
+        "watchFor": "seminar は、製品展示を行う展示会（trade exhibition）と同義ではありません。"
+      },
+      "submissionForm": {
+        "meaning": "必要な情報を提供するために使用する用紙（提出用紙）",
+        "watchFor": "用紙の記入を完了しても、実際の提出物などの要件が免除されるわけではありません。"
+      },
+      "valuables": {
+        "meaning": "金銭的または個人的に価値の高い所有物（貴重品）",
+        "watchFor": "手荷物は規定のルールに従って預けることができますが、貴重品は例外（自己管理）となるのが一般的です。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "文脈はイベント全体を指しているため、exhibition が正解です。",
+      "手続きを完了させる行為を指しているため、料金ではなく registration が正解です。",
+      "郵送の締切日に使われる表現として、postmarked by が正解です。",
+      "セッションの進行役を務める人物は、moderator です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "出展者には何が求められていますか？",
+        "options": [
+          "一般の来場者が到着する前に、ブースの設営を完了させること。",
+          "中央の発券窓口でチケットを購入すること。"
+        ],
+        "transcriptGloss": "すべての出展者（exhibitors）は、一般開場前にブースの設営を完了するようお願いいたします。",
+        "why": "exhibitors はブースを運営する人たちであり、早期に設営を行う必要があります。一般のチケット購入者とは異なります。"
+      },
+      {
+        "id": "lt-2",
+        "question": "休憩はいつありますか？",
+        "options": [
+          "劇の第1幕と第2幕の間。",
+          "最終カーテンコールの後。"
+        ],
+        "transcriptGloss": "休憩時間（intermission）の間、ギャラリーにて軽食をご用意しております。",
+        "why": "intermission は、公演の途中に予定されている休憩時間を指します。"
+      }
+    ],
+    "confusableNote": "Effective（頭文字が e）は「望ましい結果を生み出す（効果的な）」という意味です。Affective（頭文字が a）は「気分、感情、態度に関する（感情的な）」という意味です。"
+  },
+  "recap": [
+    "exhibition は一般公開されるイベント全体を指し、exhibitor はブースで製品を展示する事業者を指します。",
+    "registration は登録する行為を指し、admission fee は入場するための費用を指します。",
+    "postmarked by は郵便物に押される消印の日付を指し、registration deadline は最終的な受付の締め切りを指します。",
+    "keynote address は主要なスピーチを指し、moderator はディスカッションを進行する人を指します。",
+    "intermission は公演の休憩時間を指し、interval は一定の時間間隔や一般的な隙間を指します。"
+  ]
+}

@@ -105,9 +105,87 @@ const NEW_MOCK_CATALOG: readonly MockCatalogItem[] = [
     summary: '100 unseen Form 03 Reading items in 75 minutes across 30 Part 5, 16 Part 6, and 54 Part 7 (10 single, 2 double, 3 triple).',
     jaSummary: 'Form 03 のリーディング100問を75分制限で受験します（シングル10・ダブル2・トリプル3）。',
   },
+  {
+    id: 'mock-form-04',
+    formId: 'mock-form-04',
+    parentFormId: 'mock-form-04',
+    mode: 'full',
+    tier: 'new',
+    badge: 'Unseen Form 04 · 200 Qs',
+    jaBadge: '未見 Form 04 · 200問',
+    title: 'Full-Length 200-Question Mock Exam (Form 04)',
+    jaTitle: '200問フル模擬試験 (Form 04 · 未見新版)',
+    summary: 'Third unseen 200-question paper with Artico documentary Part 1 photos, narrated Part 3 & 4 questions, and calibrated ~45m L + 75m R timing.',
+    jaSummary: '実写Part 1写真・設問読み上げ付きリスニング（約45分）＋75分リーディングの第3未見200問模試。',
+  },
+  {
+    id: 'mock-form-04-listening',
+    formId: 'mock-form-04',
+    parentFormId: 'mock-form-04',
+    mode: 'listening',
+    tier: 'new',
+    badge: 'Form 04 · 100 Qs L',
+    jaBadge: 'Form 04 · リスニング100問',
+    title: 'Listening Section Mock (Form 04 · Parts 1-4)',
+    jaTitle: 'リスニングセクション模試 (Form 04 · 100問)',
+    summary: '100 unseen Form 04 Listening items with narrated questions, 4 accents, 3-speaker sets, and graphics. Marks Form 04 as exposed.',
+    jaSummary: 'Form 04 のリスニング100問のみを連続1回再生で受験します（受験後はForm 04が既出扱いになります）。',
+  },
+  {
+    id: 'mock-form-04-reading',
+    formId: 'mock-form-04',
+    parentFormId: 'mock-form-04',
+    mode: 'reading',
+    tier: 'new',
+    badge: 'Form 04 · 100 Qs R · 75m',
+    jaBadge: 'Form 04 · リーディング100問 · 75分',
+    title: 'Reading Section Mock (Form 04 · Parts 5-7)',
+    jaTitle: 'リーディングセクション模試 (Form 04 · 100問)',
+    summary: '100 unseen Form 04 Reading items in 75 minutes across 30 Part 5, 16 Part 6, and 54 Part 7 (10 single, 2 double, 3 triple).',
+    jaSummary: 'Form 04 のリーディング100問を75分制限で受験します（シングル10・ダブル2・トリプル3）。',
+  },
+  {
+    id: 'mock-form-05',
+    formId: 'mock-form-05',
+    parentFormId: 'mock-form-05',
+    mode: 'full',
+    tier: 'new',
+    badge: 'Unseen Form 05 · 200 Qs',
+    jaBadge: '未見 Form 05 · 200問',
+    title: 'Full-Length 200-Question Mock Exam (Form 05)',
+    jaTitle: '200問フル模擬試験 (Form 05 · 未見新版)',
+    summary: 'Fourth unseen 200-question paper with Artico documentary Part 1 photos, narrated Part 3 & 4 questions, and calibrated ~45m L + 75m R timing.',
+    jaSummary: '実写Part 1写真・設問読み上げ付きリスニング（約45分）＋75分リーディングの第4未見200問模試。',
+  },
+  {
+    id: 'mock-form-05-listening',
+    formId: 'mock-form-05',
+    parentFormId: 'mock-form-05',
+    mode: 'listening',
+    tier: 'new',
+    badge: 'Form 05 · 100 Qs L',
+    jaBadge: 'Form 05 · リスニング100問',
+    title: 'Listening Section Mock (Form 05 · Parts 1-4)',
+    jaTitle: 'リスニングセクション模試 (Form 05 · 100問)',
+    summary: '100 unseen Form 05 Listening items with narrated questions, 4 accents, 3-speaker sets, and graphics. Marks Form 05 as exposed.',
+    jaSummary: 'Form 05 のリスニング100問のみを連続1回再生で受験します（受験後はForm 05が既出扱いになります）。',
+  },
+  {
+    id: 'mock-form-05-reading',
+    formId: 'mock-form-05',
+    parentFormId: 'mock-form-05',
+    mode: 'reading',
+    tier: 'new',
+    badge: 'Form 05 · 100 Qs R · 75m',
+    jaBadge: 'Form 05 · リーディング100問 · 75分',
+    title: 'Reading Section Mock (Form 05 · Parts 5-7)',
+    jaTitle: 'リーディングセクション模試 (Form 05 · 100問)',
+    summary: '100 unseen Form 05 Reading items in 75 minutes across 30 Part 5, 16 Part 6, and 54 Part 7 (10 single, 2 double, 3 triple).',
+    jaSummary: 'Form 05 のリーディング100問を75分制限で受験します（シングル10・ダブル2・トリプル3）。',
+  },
 ]
 
-// All 62 Practice sets (Parts 1-7), Diagnostic 30, and Mock Forms 01-03 are active.
+// All 62 Practice sets (Parts 1-7), Diagnostic 30, and Mock Forms 01-05 are active.
 const PRACTICE_DRAFT_IDS = new Set<string>()
 const MOCK_DRAFT_IDS = new Set<string>()
 
@@ -208,6 +286,12 @@ export async function loadMockLauncherPayload(launcherId: string): Promise<MockL
     form = mod.FORM as unknown as ToeicMockForm
   } else if (catalogItem.formId === 'mock-form-03') {
     const mod = await import('./banks/mockForm03.ts')
+    form = mod.FORM as unknown as ToeicMockForm
+  } else if (catalogItem.formId === 'mock-form-04') {
+    const mod = await import('./banks/mockForm04.ts')
+    form = mod.FORM as unknown as ToeicMockForm
+  } else if (catalogItem.formId === 'mock-form-05') {
+    const mod = await import('./banks/mockForm05.ts')
     form = mod.FORM as unknown as ToeicMockForm
   }
 

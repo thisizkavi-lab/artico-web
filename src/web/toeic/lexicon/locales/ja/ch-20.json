@@ -1,0 +1,347 @@
+{
+  "cards": [
+    {
+      "id": "milestone-completion",
+      "patternTag": "Project progress",
+      "question": "プロジェクト全体が完了したということですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、あくまでチェックポイントに過ぎません",
+          "feedback": "正解です。マイルストーン（milestone）は重要なチェックポイントや段階のことであり、プロジェクト全体の最終完了（completion）ではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、すべての作業が完全に終わりました",
+          "feedback": "注意しましょう。マイルストーンに到達したことは、特定のフェーズを完了したことを意味しますが、最終完了までにはまだ他のフェーズが残っています。"
+        }
+      ],
+      "explain": "milestone はプロジェクトのタイムラインにおける「重要なチェックポイント・段階」を表す際に使用します。completion はすべての作業の「最終的な完了」を表します。",
+      "heroGlosses": [
+        "このマイルストーンに到達したことで、ソフトウェアプロジェクトは予定通りに進んでいます。",
+        "契約では、10月までにすべての成果物を完全に完了することが求められています。"
+      ],
+      "heroArrows": [
+        [
+          "重要な節目",
+          "予定通り進行"
+        ],
+        [
+          "作業の最終完了"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "フェーズ 1",
+            "sub": "初期セットアップ"
+          },
+          {
+            "label": "マイルストーン A",
+            "sub": "節目に到達"
+          },
+          {
+            "label": "フェーズ 2",
+            "sub": "システムテスト"
+          },
+          {
+            "label": "完了 (Completion)",
+            "sub": "最終納品"
+          }
+        ]
+      },
+      "note": "TOEICでは、プロジェクトが最終完了（completion）するまでに数ヶ月ある状態でも、いくつかのマイルストーン（milestone）に到達することがよくあります。",
+      "dialogueGlosses": [
+        "プロジェクトリーダーはデータベース移行の完了を確認しましたか？",
+        "まだですが、今朝、テストのマイルストーンに到達しました。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "findings-recommendation",
+      "patternTag": "Report analysis",
+      "question": "これらの推奨事項（recommendations）は、強制的な変更ですか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、提案された行動プランです",
+          "feedback": "その通りです。推奨事項（recommendation）は提案された選択肢やアドバイスであり、決定事項や強制的な行動ではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、最終決定された事項です",
+          "feedback": "注意しましょう。推奨事項（recommendation）はあくまで提案された行動に過ぎず、実施するには取締役会などの決議が必要です。"
+        }
+      ],
+      "explain": "findings は調査やアンケートで発見された「事実、データ、結果」を指します。recommendation はそれらの調査結果（findings）に基づいて提案される「推奨される行動」です。",
+      "heroGlosses": [
+        "調査結果（findings）によると、購読者の回答率が低いことが示されています。",
+        "主な推奨事項（recommendation）は、アンケート用紙を簡素化することです。"
+      ],
+      "heroArrows": [
+        [
+          "発見された事実"
+        ],
+        [
+          "提案された行動",
+          "書面の質問票"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "調査報告書の構成",
+        "headers": [
+          "セクション",
+          "コンテンツの種類",
+          "TOEICでの着眼点"
+        ],
+        "rows": [
+          {
+            "senseA": "生の数値データ",
+            "senseB": "客観的な測定値"
+          },
+          {
+            "senseA": "発見された事実と傾向",
+            "senseB": "分析された調査結果"
+          },
+          {
+            "senseA": "提案される次のステップ",
+            "senseB": "経営陣へのアドバイス"
+          }
+        ]
+      },
+      "note": "findings（現在判明している事実）と recommendations（将来行うべきこと）を混同しないようにしましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": "予備調査の結果（findings）に基づき、モバイル端末のインターフェースをアップグレードする推奨事項（recommendation）を策定しました。"
+    },
+    {
+      "id": "hardware-device",
+      "patternTag": "IT assets",
+      "question": "話し手は「hardware」を個別のアイテムとして数えることができますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、hardwareは不可算名詞です",
+          "feedback": "正解です。hardware は物理的な部品や機器を総称する不可算名詞です。「a hardware」や「hardwares」と言うことはできません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、3つのhardwaresを注文できます",
+          "feedback": "不正解です。個々の物理的な機器を数える場合は、device、machine、component などの可算名詞を使用します。"
+        }
+      ],
+      "explain": "hardware はコンピュータの物理的な構成部品全般を指し、不可算名詞です。device はタブレットやスマートフォンなど、数えられる特定の「機器・装置」を指します。",
+      "heroGlosses": [
+        "来期、ハードウェア（hardware）のアップグレードに予算を割り当てる必要があります。",
+        "各従業員には、リモートワーク用にモバイル機器（device）が支給されます。"
+      ],
+      "heroArrows": [
+        [
+          "不可算の物理資産"
+        ],
+        [
+          "可算のツール・端末"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "インフラ全般（不可算）",
+            "okLabel": "ケーブル類",
+            "blockedLabel": "ドライブ類"
+          },
+          {
+            "sub": "個々の端末（可算）",
+            "okLabel": "タブレット",
+            "blockedLabel": "スマホ"
+          }
+        ]
+      },
+      "note": "文法の罠に注意しましょう。hardware は単数扱いになり「a」はつきませんが、device は完全に数えられる名詞です（例: three devices）。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "implement-feasible",
+      "patternTag": "System rollout",
+      "question": "このスケジュールはすでに実行に移されていますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、実行可能であるという段階です",
+          "feedback": "正解です。feasible は達成可能で実用的であることを意味しますが、計画がすでに実行（implement）されたことを意味するわけではありません。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、すでに実行されています",
+          "feedback": "注意しましょう。feasible は「実行できる」という意味です。実際にそれを実行に移すことは implement と言います。"
+        }
+      ],
+      "explain": "implement は計画、システム、ソフトウェアなどを「実行する、導入する」という動詞です。feasible は計画などが「実行可能である、実用的である」という形容詞です。",
+      "heroGlosses": [
+        "来週の月曜日に新しいセキュリティポリシーを導入（implement）します。",
+        "計画が実行可能（feasible）かどうかを確認するために、試験プログラムが必要です。"
+      ],
+      "heroArrows": [
+        [
+          "実行に移す"
+        ],
+        [
+          "実現可能・実用的"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. 提案",
+            "sub": "初期アイデア"
+          },
+          {
+            "label": "2. 実現可能？",
+            "sub": "実用的か？"
+          },
+          {
+            "label": "3. 試行",
+            "sub": "小規模なテスト"
+          },
+          {
+            "label": "4. 導入・実行",
+            "sub": "本格展開"
+          }
+        ]
+      },
+      "note": "経営陣が計画を実行（implement）するために予算を割り当てる前に、その計画が実行可能（feasible）であると判断される必要があります。",
+      "dialogueGlosses": [
+        "金曜日までにソフトウェアのアップデートをリリースすることは可能（feasible）ですか？",
+        "いいえ、データベースの依存関係を解決するまでは、導入（implement）できません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "fluctuate-trend",
+      "patternTag": "Data analysis",
+      "question": "トラフィックは着実に増加していますか？",
+      "choices": [
+        {
+          "id": "no",
+          "label": "いいえ、上下に変動しています",
+          "feedback": "正解です。fluctuate は、一方向へ着実に進むのではなく、不規則に上下に変動することを意味します。"
+        },
+        {
+          "id": "yes",
+          "label": "はい、着実な上昇を示しています",
+          "feedback": "不正解です。着実な上昇は明確な上昇傾向（trend）です。変動（fluctuation）は不規則な上下の動きを指します。"
+        }
+      ],
+      "explain": "fluctuate は、数値などが絶えず不規則に「上下に変動する」ことを意味します。trend は、時間の経過に伴う明確で持続的な変化の「傾向・トレンド」を指します。",
+      "heroGlosses": [
+        "購読率は、季節ごとのプロモーションによって変動（fluctuate）します。",
+        "データは、モバイル機器の利用における上昇傾向（trend）を示しています。"
+      ],
+      "heroArrows": [
+        [
+          "上下に変動する"
+        ],
+        [
+          "持続的な方向性"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "不規則な上下の動き",
+            "okLabel": "上昇",
+            "blockedLabel": "下落"
+          },
+          {
+            "sub": "持続的な長期の方向性",
+            "okLabel": "成長",
+            "blockedLabel": "安定"
+          }
+        ]
+      },
+      "note": "TOEICでは、短期的な変動（fluctuation）があっても、長期的な上昇または下降の傾向（trend）が必ずしも損なわれるわけではありません。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "subject": "システムアップグレードと試験プログラムフェーズ",
+    "paragraphGlosses": [
+      "新しいデータ処理ソフトウェアの導入は予定通り（on schedule）進んでおりますのでお知らせいたします。なお、旧プラットフォームは11月1日をもって廃止（discontinued）となります。スムーズな移行を実現するため、来週から一部の部署を対象に試験（pilot）プログラムを開始いたします。",
+      "参加者の皆様は、システムのパフォーマンス（performance）分析に役立てるため、簡単なアンケート（questionnaire）にご記入ください。ソフトウェアの停止やライセンスエラーが発生した場合は、内線402にボイスメール（voicemail）を残してください。このスケジュールは控えとして保管（for your records）してください。"
+    ],
+    "entries": {
+      "onSchedule": {
+        "meaning": "予定されたタイミング通りに進んでいること",
+        "watchFor": "現在予定通り（on schedule）であっても、将来のすべてのマイルストーンが完了しているとは限りません。"
+      },
+      "discontinued": {
+        "meaning": "製品の製造やサービスの提供を中止すること",
+        "watchFor": "廃止された（discontinued）サービスであっても、制限付きの閲覧専用アクセスが残っている場合があります。"
+      },
+      "pilot": {
+        "meaning": "本格的な導入の前にテストを行うための、小規模な予備試験",
+        "watchFor": "試験（pilot）プログラムはあくまでテストであり、最終的な本格導入ではありません。"
+      },
+      "questionnaire": {
+        "meaning": "情報収集のために作成された書面の質問票",
+        "watchFor": "questionnaire は用紙そのものを指し、分析されたデータそのものではありません。"
+      },
+      "performance": {
+        "meaning": "人、システム、またはビジネスがどれだけうまく機能しているか",
+        "watchFor": "performance には「演劇の公演」という意味もあります。文脈を確認しましょう。"
+      },
+      "voicemail": {
+        "meaning": "応答のない電話から録音された音声メッセージ",
+        "watchFor": "voicemail は音声録音であり、メールやテキストメッセージではありません。"
+      },
+      "forYourRecords": {
+        "meaning": "自分用のコピーや証明として保管すること",
+        "watchFor": "このフレーズがある場合、署名や返信を送る必要はありません。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "フェーズ3がまだ控えているため、プロジェクトは最終完了（completion）ではなく、マイルストーン（milestone）に到達した段階です。",
+      "ここには動詞が必要です。implement は「実行する」という意味ですが、feasible は形容詞です。",
+      "遅延を経験しているユーザーの割合は、発見された事実（finding）であり、提案された行動（recommendation）ではありません。",
+      "上下に絶えず変化することは変動（fluctuation）を指し、月全体の方向性（trend）とは対照的です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "lt-1",
+        "question": "プロジェクトの状況はどうですか？",
+        "options": [
+          "予定通りに進んでいます。",
+          "完全に完了しました。"
+        ],
+        "transcriptGloss": "プロジェクトリーダーは、導入が予定通り（on schedule）に進んでいることを確認しました。",
+        "why": "on schedule は「予定通りに進んでいる」という意味であり、プロジェクト全体が完了したという意味ではありません。"
+      },
+      {
+        "id": "lt-2",
+        "question": "話し手は何について説明していますか？",
+        "options": [
+          "物理的な機器。",
+          "一般的なソフトウェアライセンス。"
+        ],
+        "transcriptGloss": "支給されたモバイル機器（device）をITデスクに返却してください。",
+        "why": "device は物理的な機器を指し、ソフトウェアやライセンスとは異なります。"
+      }
+    ],
+    "confusableNote": "お知らせの中に questionnaire（質問票）という単語がありました。concessionaire は、売店などを運営する「特許権所有者、販売代理店」を意味します。"
+  },
+  "recap": [
+    "milestone は途中のチェックポイントであり、completion は最終的なゴールラインです。",
+    "findings は発見された事実やデータであり、recommendations は提案された行動です。",
+    "hardware は数えられない一般的な機器であり、device は数えられる個々の端末です。",
+    "implement は導入・実行するという動作であり、feasible は実行可能であることを表します。",
+    "fluctuate は不規則に上下に変動することであり、trend は持続的な長期の方向性です。"
+  ]
+}

@@ -77,6 +77,8 @@ const MemoryFocusReview = lazy(() =>
   import('./planner/MemoryFocusReview').then((m) => ({ default: m.MemoryFocusReview }))
 )
 const FloatingClock = lazy(() => import('./floating-clock/FloatingClock'))
+const FloatingNotes = lazy(() => import('./notes/FloatingNotes'))
+const MyNotesPage = lazy(() => import('./notes/MyNotesPage'))
 const EnglishTestsDirectory = lazy(() => import('./EnglishTestsDirectory'))
 const LegalPage = lazy(() => import('./LegalPage'))
 const GrammarCourse = lazy(() => import('./grammar/GrammarCourse'))
@@ -571,6 +573,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       practice: 'Practice',
       progress: 'Your progress',
       saved: 'Saved phrases',
+      notes: ({ en: 'My Notes', ja: 'マイノート', ko: '내 노트', ne: 'मेरा नोटहरू', zh: '我的笔记' }[activeLanguage] ?? 'My Notes'),
     }[route.page]
     const chapterTitle = route.page === 'lesson' ? socialChapterTitle(route.id, activeLanguage) : null
     const foundationTitle = foundation && (language === 'ja' ? foundation.ja : t(foundation.en))
@@ -591,7 +594,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
     }
   }
   const guide = route.page === 'foundation' && ['orientation', 'how-it-works'].includes(route.id)
-  const activeNav = guide || ['home', 'connect', 'guide', 'progress', 'self-assessment', 'saved'].includes(route.page)
+  const activeNav = guide || ['home', 'connect', 'guide', 'progress', 'self-assessment', 'saved', 'notes'].includes(route.page)
     ? 'home'
     : ['account', 'privacy', 'terms'].includes(route.page) ? 'account' : 'courses'
   // The phone tab owns settings at narrow widths. Close an open desktop
@@ -679,6 +682,8 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   else if (route.page === 'self-assessment') screen = <SelfAssessment learning={learning} update={update} />
   else if (route.page === 'saved')
     screen = <Saved learning={learning} save={save} notify={notify} />
+  else if (route.page === 'notes')
+    screen = <MyNotesPage />
   else if (route.page === 'foundation')
     screen = <Foundation key={route.path} route={route} learning={learning} update={update} />
   else if (route.page === 'lesson') {
@@ -942,6 +947,19 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           <FloatingClock />
         </Suspense>
       )}
+      <Suspense fallback={null}>
+        <FloatingNotes
+          currentPath={'#' + route.path}
+          currentLabel={breadcrumbItems(route, {
+            language,
+            activeLanguage,
+            t,
+            stageTitle: getLearningStage(route.path)?.title,
+            foundationTitle,
+          }).slice(-2).map((item) => item.label).join(' · ')}
+          isOnNotesPage={route.page === 'notes'}
+        />
+      </Suspense>
       {modal && (
         <ProfileDialog preferences={preferences} storageAvailable={storageAvailable} orientationAnswers={orientationAnswers}
           onClose={() => setModal(false)} />

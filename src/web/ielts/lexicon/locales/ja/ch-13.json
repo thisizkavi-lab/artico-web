@@ -1,0 +1,326 @@
+{
+  "cards": [
+    {
+      "id": "to-some-extent-vs-entirely",
+      "patternTag": "Thesis hedging",
+      "question": "複雑な社会問題について議論する250語のエッセイでは、どの表現を使う方が安全でしょうか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "to some extent",
+          "feedback": "同意の程度を限定することで、自分の中で矛盾を起こさずに複数の側面を探求することができます。"
+        },
+        {
+          "id": "opt-b",
+          "label": "entirely",
+          "feedback": "完全に同意すると主張することは、短いエッセイの中で論理的に擁護することが極めて困難です。"
+        }
+      ],
+      "explain": "議論のトーンを控えめに調整することで、250語では擁護しきれない極端な主張をきれいに避けることができます。",
+      "heroGlosses": [
+        "砂糖入り飲料への課税という提案には、「to some extent」賛成します。",
+        "テクノロジーが教室の教師を「entirely」置き換えることができると主張するのは非現実的です。"
+      ],
+      "heroArrows": [
+        [
+          "部分的に"
+        ],
+        [
+          "完全に"
+        ]
+      ],
+      "visual": {
+        "kind": "timeline",
+        "rows": [
+          {
+            "sub": "同意を限定する",
+            "okLabel": "擁護可能",
+            "blockedLabel": "絶対的"
+          },
+          {
+            "sub": "絶対的な主張",
+            "okLabel": "めったに真実ではない",
+            "blockedLabel": "非現実的"
+          }
+        ]
+      },
+      "note": "論文の主張を擁護可能なものにするために to some extent を使い、entirely はまれな絶対的条件のために取っておきましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    },
+    {
+      "id": "mitigate-vs-eliminate",
+      "patternTag": "Policy realism",
+      "question": "事故の重大性と頻度を軽減するという現実的な目標を表すのに、最も適した動詞はどれでしょうか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mitigate",
+          "feedback": "mitigate は何かをより深刻でない状態にすることを意味し、現実的な政策目標となります。"
+        },
+        {
+          "id": "opt-b",
+          "label": "eliminate",
+          "feedback": "eliminate は完全に取り除くことを意味し、交通リスクにおいては通常不可能です。"
+        }
+      ],
+      "explain": "政策は、複雑な問題を完全になくす（eliminate）というよりは、害を減らす（mitigate）のが一般的です。",
+      "heroGlosses": [
+        "新しい制限速度は、歩行者への危険を mitigate するように設計されています。",
+        "どのような単一の政策であっても、現代の都市から貧困を eliminate することはできません。"
+      ],
+      "heroArrows": [
+        [
+          "影響を軽減する"
+        ],
+        [
+          "完全に取り除く"
+        ]
+      ],
+      "visual": {
+        "kind": "pipeline",
+        "steps": [
+          {
+            "label": "1. リスクの特定",
+            "sub": "核心的な問題を評価する"
+          },
+          {
+            "label": "2. 被害の軽減",
+            "sub": "影響の深刻さを和らげる"
+          },
+          {
+            "label": "3. 原因の排除",
+            "sub": "実践ではめったに可能ではない"
+          }
+        ]
+      },
+      "note": "ネガティブな結果を mitigate する政策を提案しましょう。完全になくすと主張するのは世間知らずに聞こえてしまいます。",
+      "dialogueGlosses": [
+        "政府はゴミを eliminate するためにプラスチック包装を禁止すべきでしょうか。",
+        "全面的な禁止は現実的ではありませんが、高額な税金を課すことで環境への悪影響を mitigate できるかもしれません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "exacerbate-vs-alleviate",
+      "patternTag": "Opposite effects",
+      "question": "問題を悪化させるという意図せぬ結果を表す動詞はどれでしょうか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "exacerbate",
+          "feedback": "exacerbate は、既存の問題や悪い状況をさらに悪化させることを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "alleviate",
+          "feedback": "alleviate は問題をより深刻でない状態にすることを意味し、悪化させることとは正反対です。"
+        }
+      ],
+      "explain": "既存の問題を悪化させる（exacerbate）ことと、プレッシャーを和らげる（alleviate）ことの違いです。",
+      "heroGlosses": [
+        "公共交通機関の予算削減は、交通渋滞を exacerbate するだけです。",
+        "バス運賃の補助金は、家庭の生活費を alleviate するのに役立つでしょう。"
+      ],
+      "heroArrows": [
+        [
+          "悪化させる"
+        ],
+        [
+          "負担を和らげる"
+        ]
+      ],
+      "visual": {
+        "kind": "chart",
+        "caption": "住宅の手頃さに及ぼす補助金の影響",
+        "takeaway": "野放図な補助金は価格の高騰を exacerbate する可能性がありますが、対象をしぼった救済措置はそれを alleviate するように働きます。",
+        "bars": [
+          {
+            "note": "インフレを悪化させる"
+          },
+          {
+            "note": "負担を和らげる"
+          }
+        ]
+      },
+      "note": "不適切な政策が危機を exacerbate する可能性がある一方、適切な政策はそれを alleviate するという対比を示しましょう。",
+      "dialogueGlosses": [
+        "道路をさらに増やせば、都市の交通渋滞を alleviate できるでしょうか。",
+        "実際には、運転する人を増やすことになり、かえって問題を exacerbate することがよくあります。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "incentivise-vs-mandate",
+      "patternTag": "Policy levers",
+      "question": "太陽光発電を法律で義務化することを表す用語はどれでしょうか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "mandate",
+          "feedback": "mandate とは、公式な法律や規制を通じて何かを義務化することを意味します。"
+        },
+        {
+          "id": "opt-b",
+          "label": "incentivise",
+          "feedback": "incentivise とは、法律ではなく報酬を通じて行動を促すことを意味します。"
+        }
+      ],
+      "explain": "報酬や補助金を通じて行動を促す（incentivise）ことと、法律で義務づける（mandate）ことの違いです。",
+      "heroGlosses": [
+        "州政府は税額控除を通じて、グリーンエネルギーの使用を incentivise すべきです。",
+        "自主的な遵守を期待するのではなく、法によって炭素の上限を mandate しなければなりません。"
+      ],
+      "heroArrows": [
+        [
+          "報酬で促す"
+        ],
+        [
+          "義務化する"
+        ]
+      ],
+      "visual": {
+        "kind": "table",
+        "caption": "グリーンエネルギーに対する政策アプローチ",
+        "headers": [
+          "アプローチ",
+          "インセンティブ（アメ）",
+          "義務化（ムチ）"
+        ],
+        "rows": [
+          {
+            "senseA": "電気自動車に対する税額控除",
+            "senseB": "2035年までのガソリン車の禁止"
+          },
+          {
+            "senseA": "高い自主的導入率",
+            "senseB": "潜在的な政治的抵抗"
+          }
+        ]
+      },
+      "note": "政府はポジティブな選択を incentivise することもできれば、厳格な法的枠組みを通じて遵守を mandate することもできます。",
+      "dialogueGlosses": [
+        "すべての新築住宅への太陽光パネルの設置を mandate すべきでしょうか。",
+        "まずは税額控除で住宅所有者を incentivise する方がより効果的かもしれません。"
+      ],
+      "noticeGloss": null
+    },
+    {
+      "id": "viable-vs-ideal",
+      "patternTag": "Pragmatic evaluation",
+      "question": "無料の自動車という提案をどのように表現しますか。",
+      "choices": [
+        {
+          "id": "opt-a",
+          "label": "It is an ideal but unviable solution.",
+          "feedback": "理論上は完璧（ideal）ですが、予算の限界から実用的または実行可能（viable）ではありません。"
+        },
+        {
+          "id": "opt-b",
+          "label": "It is a viable but unideal solution.",
+          "feedback": "都市にその余裕がない場合、その解決策は実行可能ではありません。"
+        }
+      ],
+      "explain": "現実的な制約のもとで実用的かつ実行可能である（viable）ことと、理論上だけで完璧である（ideal）ことの違いです。",
+      "heroGlosses": [
+        "バスの路線を改善することは、地下鉄を建設するよりも非常に viable な代替案です。",
+        "ideal な世界では、誰もが公共交通機関を無料で利用できるはずです。"
+      ],
+      "heroArrows": [
+        [
+          "現実的で実行可能"
+        ],
+        [
+          "理論上は完璧"
+        ]
+      ],
+      "visual": {
+        "kind": "evidence",
+        "caption": "都市型農業の実現可能性",
+        "rows": [
+          {
+            "why": "完璧な天候と無限のスペースを前提としています。"
+          },
+          {
+            "why": "既存の予算とスペースの制限内で機能します。"
+          }
+        ]
+      },
+      "note": "現実世界の制約のもとで何が viable であるかと、理論上だけで単に ideal であるものを区別しましょう。",
+      "dialogueGlosses": [],
+      "noticeGloss": null
+    }
+  ],
+  "scene": {
+    "label": "Task 2の段落内において",
+    "subject": "混雑課金制度と公共交通機関",
+    "paragraphGlosses": [
+      "私見では、大都市圏において混雑課金制度を導入することは非常に効果的です。通勤者の一部からは経済的な不利益に対する不満の声も上がりますが、長期的な環境面のメリットが、こうした初期のコストを上回ります。交通渋滞の緩和は、大気質の改善や公衆衛生の向上につながる可能性が高いといえます。",
+      "したがって、自治体は公共交通機関ネットワークへの投資を最優先すべきです。こうした政策は、通勤者の習慣に永続的な変化をもたらすことができます。この戦略は問題をある程度しか解決しないかもしれませんが、持続可能な都市計画に向けた極めて重要なステップであり続けます。"
+    ],
+    "entries": {
+      "e2": {
+        "meaning": "好ましくない状況や条件",
+        "watchFor": "damage（損害）と混同しないでください。disadvantageは不利益であり、物理的な害ではありません。"
+      },
+      "e3": {
+        "meaning": "〜より大きい、または重要である",
+        "watchFor": "この動詞を使用する際は、2つのものを明確に比較していることを確認してください。"
+      },
+      "e4": {
+        "meaning": "起こりそうな、または期待される",
+        "watchFor": "将来の出来事を絶対的な事実として断定することは避け、'likely to'を使って表現を和らげてください。"
+      },
+      "e6": {
+        "meaning": "他のことよりも重要視して扱う",
+        "watchFor": "他の懸念事項を完全に無視するという意味ではありません。"
+      },
+      "e7": {
+        "meaning": "物事を引き起こす",
+        "watchFor": "意図的な政策目標や大きな変化について議論する際に使用します。"
+      },
+      "e8": {
+        "meaning": "部分的に、限定的な範囲で",
+        "watchFor": "完全な成功や絶対的な失敗を説明するために使用しないでください。"
+      }
+    }
+  },
+  "worksheet": {
+    "slashWhys": [
+      "単語の 'completely' は完全な除去を示しており、'mitigate' よりも 'eliminate' に合致します。",
+      "'Exacerbate' は問題を悪化させるという意味であり、さらに多くの交通を引き寄せるという文脈に適合します。",
+      "'legal requirement' は強制的なルールを暗示しており、これが 'mandate' の定義です。",
+      "対比されているのは、完璧な理論上のシナリオ（ideal）と、現実的な現実（viable）の間です。"
+    ],
+    "listenTraps": [
+      {
+        "id": "l1",
+        "question": "話者は、税金が何を達成すると信じていますか？",
+        "options": [
+          "汚染の完全な除去",
+          "汚染の影響の軽減"
+        ],
+        "transcriptGloss": "問題の完全な解消はなさそうですが、確実に被害を軽減することはできるでしょう。",
+        "why": "話者は、税金が問題を完全に除去する（eliminate）のではなく、軽減する（mitigate）と明言しています。"
+      },
+      {
+        "id": "l2",
+        "question": "ソーラーパネルの導入義務化に対する話者の見解はどのようなものですか？",
+        "options": [
+          "一般からの反発を引き起こすかもしれない",
+          "最も人気のある選択肢である"
+        ],
+        "transcriptGloss": "太陽光の導入を奨励すれば、人々は自発的にそれを選ぶでしょうが、義務化すれば反発に直面するかもしれません。",
+        "why": "話者は、太陽光の導入を義務付けることが一般からの反発につながる可能性があると警告しています。"
+      }
+    ],
+    "confusableNote": "留保事項がある場合に同意の程度を限定するには 'to some extent' を使用し、一方 'entirely' は疑いの余地を残しません。"
+  },
+  "recap": [
+    "自身の立場を限定し、絶対的な主張を避けて論旨を防御可能にするために 'to some extent' を使用しましょう。",
+    "複雑な問題を完全に解決（eliminate）すると主張するのではなく、害を軽減（mitigate）する政策を提案しましょう。",
+    "介入が状況を悪化させる（exacerbate）のか、それとも圧力を和らげる（alleviate）のかを評価しましょう。",
+    "自発的な行動の促進（incentivise）と、法律による遵守の義務化（mandate）を区別しましょう。",
+    "完璧ではあるが非現実的な目標（ideal）と、実用的で実行可能な解決策（viable）を対比させましょう。"
+  ]
+}

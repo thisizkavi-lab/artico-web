@@ -1,4 +1,4 @@
-// Part 6 Spoken Formulas (Lessons 37-44): Numbers, Leadership & Hiring
+// Part 6 Spoken Formulas (Lessons 37-44): Numbers, Feedback & Leading People
 import type { SpokenFormula } from '../types'
 
 export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
@@ -15,7 +15,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'five percentage points.', stress: true },
       ],
       slots: [
-        { id: 'metric', label: 'KPI', options: ['Trial conversion', 'On-time delivery', 'Renewal rate'] },
+        { id: 'metric', label: 'metric', options: ['Trial signups', 'On-time delivery', 'Customer renewals'] },
         { id: 'move', label: 'from -> to', options: ['10% to 15%', '82% to 87%', '70% to 75%'] },
       ],
       mouthCue: 'Slow slightly on the numbers / crisp emphasis on "per-CEN-tage points".',
@@ -23,16 +23,17 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b37-f2',
       cueId: 'b37-f2',
-      situation: 'Name the denominator and baseline so nobody misreads a chart',
+      situation: 'Name the group counted and comparison period so nobody misreads a chart',
       segments: [
         { kind: 'fixed', text: 'That\'s measured across ' },
         { kind: 'slot', slotId: 'base' },
-        { kind: 'fixed', text: ', compared with ' },
+        { kind: 'fixed', text: ', ' },
+        { kind: 'fixed', text: 'compared with ', stress: true },
         { kind: 'slot', slotId: 'comp' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'base', label: 'denominator', options: ['all active enterprise accounts', 'shipped APAC units', 'completed onboarding cohorts'] },
+        { id: 'base', label: 'group counted', options: ['all active business accounts', 'online retail orders', 'new trial signups'] },
         { id: 'comp', label: 'baseline', options: ['the same quarter last year', 'our Q1 plan', 'last month\'s average'] },
       ],
       mouthCue: 'Clean breath pause before "compared with".',
@@ -42,44 +43,45 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b38-f1',
       cueId: 'b38-f1',
-      situation: 'Explain why revenue rose while profit dipped (separating one-off vs. recurring)',
+      situation: 'Explain why sales rose while profit margin dipped (one-off vs. recurring)',
       segments: [
-        { kind: 'fixed', text: 'Revenue grew ' },
+        { kind: 'fixed', text: 'Sales grew ' },
         { kind: 'slot', slotId: 'rev' },
-        { kind: 'fixed', text: ', while operating margin dipped due to ' },
+        { kind: 'fixed', text: ', while profit margin dipped due to ' },
         { kind: 'fixed', text: 'a one-off ', stress: true },
         { kind: 'slot', slotId: 'cost' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'rev', label: 'growth', options: ['18%', '12% year-over-year', 'by $1.4M'] },
-        { id: 'cost', label: 'one-off driver', options: ['air-freight surge', 'factory retooling cost', 'legal settlement'] },
+        { id: 'rev', label: 'growth', options: ['18%', '12% year over year', 'by $240,000'] },
+        { id: 'cost', label: 'one-off cost', options: ['launch discount push', 'rush printing cost', 'annual event spend'] },
       ],
-      mouthCue: 'Pause before "while" / stress ONE-off so leadership hears it is non-recurring.',
+      mouthCue: 'Pause before "while" / stress ONE-off so Finance hears it will not repeat.',
     },
     {
       id: 'b38-f2',
       cueId: 'b38-f2',
-      situation: 'Give an honest forecast range with clear assumptions',
+      situation: 'Give an honest next-quarter forecast range with clear assumptions',
       segments: [
         { kind: 'fixed', text: 'We\'re forecasting ' },
         { kind: 'slot', slotId: 'range' },
-        { kind: 'fixed', text: ', assuming ' },
+        { kind: 'fixed', text: ', ' },
+        { kind: 'fixed', text: 'assuming ', stress: true },
         { kind: 'slot', slotId: 'assump' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'range', label: 'range', options: ['$2.1M to $2.4M', '8% to 10% growth', 'break-even by Q4'] },
-        { id: 'assump', label: 'key assumption', options: ['freight rates normalize in July', 'renewals hold above 90%', 'two enterprise deals close on time'] },
+        { id: 'range', label: 'range', options: ['$460,000 to $510,000', '6% to 8% growth', 'a 42% to 44% profit margin'] },
+        { id: 'assump', label: 'key assumption', options: ['vendor turnaround stays normal', 'renewals hold above 90%', 'two major accounts close on time'] },
       ],
-      mouthCue: 'Steady executive tone / pause gently before "assuming".',
+      mouthCue: 'Steady, realistic tone / pause gently before "assuming".',
     },
   ],
   '39': [
     {
       id: 'b39-f1',
       cueId: 'b39-f1',
-      situation: 'Delegate with real ownership and clear decision boundaries',
+      situation: 'Delegate with clear ownership and exact decision boundaries',
       segments: [
         { kind: 'fixed', text: 'You ' },
         { kind: 'fixed', text: 'own ', stress: true },
@@ -87,18 +89,18 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '. You can approve ' },
         { kind: 'slot', slotId: 'right' },
         { kind: 'fixed', text: '; loop me in only if ' },
-        { kind: 'fixed', text: 'it exceeds that.', stress: true },
+        { kind: 'fixed', text: 'it goes above that.', stress: true },
       ],
       slots: [
-        { id: 'scope', label: 'owned area', options: ['Singapore distributor onboarding', 'the Q3 event budget', 'vendor QA follow-ups'] },
-        { id: 'right', label: 'decision right', options: ['changes under $2,000', 'schedule shifts up to three days', 'standard discount tiers'] },
+        { id: 'scope', label: 'owned project', options: ['the Midwest partner rollout', 'the Q3 event budget', 'vendor follow-ups'] },
+        { id: 'right', label: 'authority limit', options: ['costs under $2,000', 'schedule shifts up to three days', 'standard customer credits'] },
       ],
       mouthCue: 'Trusting, clear tone on "You OWN..." / calm clarity on the boundary.',
     },
     {
       id: 'b39-f2',
       cueId: 'b39-f2',
-      situation: 'Confirm shared understanding after handing off a task (without micromanaging)',
+      situation: 'Confirm a shared picture after delegating without micromanaging',
       segments: [
         { kind: 'fixed', text: 'How are you thinking of ' },
         { kind: 'fixed', text: 'tackling the first week? ', stress: true },
@@ -107,7 +109,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'when', label: 'checkpoint', options: ['Thursday afternoon', 'after the kickoff call', 'next Tuesday'] },
+        { id: 'when', label: 'checkpoint', options: ['Friday afternoon', 'after the kickoff call', 'next Tuesday'] },
       ],
       mouthCue: 'Warm coaching curiosity / open pitch on "first week?".',
     },
@@ -116,7 +118,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b40-f1',
       cueId: 'b40-f1',
-      situation: 'Ask an open coaching question in a 1:1 instead of jumping straight to advice',
+      situation: 'Ask an open coaching question in a 1:1 before jumping in with advice',
       segments: [
         { kind: 'fixed', text: 'What\'s ' },
         { kind: 'fixed', text: 'slowing you down ', stress: true },
@@ -125,14 +127,14 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: ', and what options have you weighed?' },
       ],
       slots: [
-        { id: 'work', label: 'project', options: ['the regional rollout', 'the client handoff', 'cross-team reviews'] },
+        { id: 'work', label: 'project', options: ['the client rollout', 'the team handoff', 'quarterly reviews'] },
       ],
       mouthCue: 'Unrushed, attentive pace / wait patiently after asking.',
     },
     {
       id: 'b40-f2',
       cueId: 'b40-f2',
-      situation: 'Support growth milestones honestly without making an accidental promotion promise',
+      situation: 'Talk honestly about growth steps without promising an unapproved promotion',
       segments: [
         { kind: 'fixed', text: 'Leading ' },
         { kind: 'slot', slotId: 'stretch' },
@@ -141,7 +143,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'in Q4.' },
       ],
       slots: [
-        { id: 'stretch', label: 'growth milestone', options: ['two client QBRs', 'the APAC migration', 'onboarding our next hire'] },
+        { id: 'stretch', label: 'growth step', options: ['two client kickoffs', 'the Dallas partner launch', 'onboarding our next teammate'] },
       ],
       mouthCue: 'Encouraging yet clear / stress "re-VIEW READ-i-ness".',
     },
@@ -150,25 +152,25 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b41-f1',
       cueId: 'b41-f1',
-      situation: 'Give direct, fair SBI feedback (Situation -> Behavior -> Impact)',
+      situation: 'Give clear, constructive feedback using Moment -> Action -> Impact',
       segments: [
         { kind: 'fixed', text: 'In ' },
         { kind: 'slot', slotId: 'sit' },
         { kind: 'fixed', text: ', when ' },
         { kind: 'slot', slotId: 'beh' },
         { kind: 'fixed', text: ', the impact was ' },
-        { kind: 'fixed', text: 'the client lost confidence in timing.', stress: true },
+        { kind: 'fixed', text: 'the team couldn\'t prepare in time.', stress: true },
       ],
       slots: [
-        { id: 'sit', label: 'situation', options: ['yesterday\'s client review', 'Tuesday\'s release sync', 'the Q2 budget call'] },
-        { id: 'beh', label: 'observable behavior', options: ['the delay came up in the last minute', 'we skipped the risk slide', 'changes went out without a heads-up'] },
+        { id: 'sit', label: 'moment', options: ['yesterday\'s client review', 'Tuesday\'s launch sync', 'last week\'s account rollout'] },
+        { id: 'beh', label: 'specific action', options: ['the delay came up at the last minute', 'the risk slide was skipped', 'date changes went out without a heads-up'] },
       ],
-      mouthCue: 'Calm, respectful voice / describe facts, never attack personality.',
+      mouthCue: 'Calm, respectful voice / name facts clearly, never label personality.',
     },
     {
       id: 'b41-f2',
       cueId: 'b41-f2',
-      situation: 'Lock one clear habit change after giving constructive feedback',
+      situation: 'Agree on one concrete next habit after constructive feedback',
       segments: [
         { kind: 'fixed', text: 'Next time, could you ' },
         { kind: 'slot', slotId: 'habit' },
@@ -176,7 +178,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'adjust early?', stress: true },
       ],
       slots: [
-        { id: 'habit', label: 'new habit', options: ['flag risks in the first five minutes', 'send the draft 24 hours ahead', 'align with Ops before the client call'] },
+        { id: 'habit', label: 'new habit', options: ['flag timeline risks 48 hours ahead', 'send the draft one day early', 'loop support in before the client call'] },
       ],
       mouthCue: 'Forward-looking and supportive / warm lift on "ad-JUST EAR-ly?".',
     },
@@ -185,7 +187,7 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b42-f1',
       cueId: 'b42-f1',
-      situation: 'Stay composed under vague criticism and ask for one concrete example',
+      situation: 'Stay calm under blunt criticism and ask for one concrete example',
       segments: [
         { kind: 'fixed', text: 'I want to fix that. Could you share ' },
         { kind: 'fixed', text: 'one specific example ', stress: true },
@@ -194,23 +196,23 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: ' so I focus on the right thing?' },
       ],
       slots: [
-        { id: 'area', label: 'area', options: ['last week\'s handoff', 'the Q2 deck', 'recent client calls'] },
+        { id: 'area', label: 'area', options: ['last week\'s customer follow-ups', 'the Q2 summary deck', 'recent client calls'] },
       ],
-      mouthCue: 'Zero defensiveness / steady, curious tone on "ONE spe-CIF-ic ex-AM-ple".',
+      mouthCue: 'Zero defensiveness / steady, curious tone on "ONE spuh-SIF-ic ex-AM-ple".',
     },
     {
       id: 'b42-f2',
       cueId: 'b42-f2',
-      situation: 'Correct a factual misunderstanding calmly while still owning your next step',
+      situation: 'Clarify a wrong fact calmly while still owning your next step',
       segments: [
         { kind: 'fixed', text: 'One quick fact check: ' },
         { kind: 'slot', slotId: 'fact' },
         { kind: 'fixed', text: '. Still, I should have ' },
         { kind: 'fixed', text: 'flagged it sooner, ', stress: true },
-        { kind: 'fixed', text: 'so I\'ll do that going forward.' },
+        { kind: 'fixed', text: 'so I\'ll check that daily going forward.' },
       ],
       slots: [
-        { id: 'fact', label: 'missing fact', options: ['the tablet bug blocked the sync for two hours', 'Finance held the form until Tuesday', 'the file went out Monday morning'] },
+        { id: 'fact', label: 'verified fact', options: ['the shared inbox held reassigned drafts', 'Finance queued the form until Tuesday', 'my reply went out Monday morning'] },
       ],
       mouthCue: 'Balanced and mature / calm ownership on "FLAGGED it SOON-er".',
     },
@@ -219,60 +221,61 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b43-f1',
       cueId: 'b43-f1',
-      situation: 'Probe past polished "we delivered" claims when interviewing as a hiring manager',
+      situation: 'Check individual contribution past "we" answers when interviewing a candidate',
       segments: [
         { kind: 'fixed', text: 'Tell me about a time ' },
         { kind: 'slot', slotId: 'sit' },
         { kind: 'fixed', text: '. What did ' },
         { kind: 'fixed', text: 'you personally ', stress: true },
-        { kind: 'fixed', text: 'decide?' },
+        { kind: 'fixed', text: 'own?' },
       ],
       slots: [
-        { id: 'sit', label: 'workplace challenge', options: ['a key supplier slipped late', 'two teams disagreed on priorities', 'a launch missed its target'] },
+        { id: 'sit', label: 'workplace challenge', options: ['a key vendor missed a delivery', 'two teams disagreed on priorities', 'an order rollout slipped late'] },
       ],
-      mouthCue: 'Friendly curiosity / clear, gentle emphasis on "YOU PER-son-ally".',
+      mouthCue: 'Friendly curiosity / gentle, clear stress on "YOU PER-son-ally".',
     },
     {
       id: 'b43-f2',
       cueId: 'b43-f2',
-      situation: 'Give objective, evidence-based input in a hiring debrief',
+      situation: 'Share fair, example-based notes in a hiring debrief',
       segments: [
-        { kind: 'fixed', text: 'On the scorecard, they showed ' },
+        { kind: 'fixed', text: 'In the interview, they showed ' },
         { kind: 'slot', slotId: 'str' },
-        { kind: 'fixed', text: ', and less depth on ' },
+        { kind: 'fixed', text: ', and ' },
+        { kind: 'fixed', text: 'less depth on ', stress: true },
         { kind: 'slot', slotId: 'gap' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'str', label: 'observed strength', options: ['strong crisis triage', 'clear stakeholder writing', 'hands-on SQL depth'] },
-        { id: 'gap', label: 'observed gap', options: ['budget ownership', 'cross-border vendors', 'managing senior pushback'] },
+        { id: 'str', label: 'observed strength', options: ['strong vendor follow-through', 'clear customer writing', 'calm deadline triage'] },
+        { id: 'gap', label: 'observed gap', options: ['budget tracking', 'managing upset clients', 'leading cross-team meetings'] },
       ],
-      mouthCue: 'Neutral, rubric-anchored delivery / pause cleanly before "and less depth".',
+      mouthCue: 'Neutral, fair delivery / pause cleanly before "and less depth".',
     },
   ],
   '44': [
     {
       id: 'b44-f1',
       cueId: 'b44-f1',
-      situation: 'Announce a team change honestly: confirmed facts, unchanged parts, and open items',
+      situation: 'Share a team structure update calmly: confirmed facts and what stays unchanged',
       segments: [
         { kind: 'fixed', text: 'Starting ' },
         { kind: 'slot', slotId: 'date' },
         { kind: 'fixed', text: ', ' },
         { kind: 'slot', slotId: 'change' },
         { kind: 'fixed', text: '. Your day-to-day ' },
-        { kind: 'fixed', text: 'projects stay the same.', stress: true },
+        { kind: 'fixed', text: 'accounts stay the same.', stress: true },
       ],
       slots: [
-        { id: 'date', label: 'effective date', options: ['May 1st', 'next quarter', 'June 2nd'] },
-        { id: 'change', label: 'confirmed change', options: ['APAC Ops reports into Elena', 'Support and Onboarding merge', 'Tokyo and Singapore share one lead'] },
+        { id: 'date', label: 'start date', options: ['July 1', 'next quarter', 'June 2'] },
+        { id: 'change', label: 'confirmed change', options: ['Support and Onboarding report to Hannah', 'Sales Ops moves under Alex', 'both regional teams share one lead'] },
       ],
-      mouthCue: 'Calm, steady pace / clear reassurance on "projects STAY the SAME".',
+      mouthCue: 'Calm, steady pace / clear reassurance on "accounts STAY the SAME".',
     },
     {
       id: 'b44-f2',
       cueId: 'b44-f2',
-      situation: 'Mediate friction between two teammates neutrally and lock a shared rule',
+      situation: 'Bridge friction between two teams neutrally and agree on one clear rule',
       segments: [
         { kind: 'fixed', text: 'Both teams want ' },
         { kind: 'slot', slotId: 'shared' },
@@ -282,8 +285,8 @@ export const PART_06_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'shared', label: 'shared goal', options: ['faster customer delivery', 'clean Friday releases', 'fewer billing errors'] },
-        { id: 'rule', label: 'agreed rule', options: ['no date goes to clients without Ops sign-off', 'specs lock 48 hours before build', 'every escalation names one owner'] },
+        { id: 'shared', label: 'shared goal', options: ['faster customer delivery', 'smooth Monday launches', 'fewer billing mistakes'] },
+        { id: 'rule', label: 'agreed rule', options: ['no launch date goes to clients without Ops sign-off', 'order specs lock 48 hours ahead', 'every urgent ticket names one owner'] },
       ],
       mouthCue: 'Even-handed, calm voice / pause before stating the agreed rule.',
     },

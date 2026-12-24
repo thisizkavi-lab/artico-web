@@ -116,11 +116,27 @@ test('Business English v2 renders ALL 44 spoken-first lessons with reusable form
       if (phrase.cueId) assert.ok(allAudioCues.has(phrase.cueId), `Lesson ${meta.id} phrase cue ${phrase.cueId}`)
     }
 
+    // Verify uniform General American accent tags across every spoken participant and turn
+    const d = lesson.workspaceDemo
+    for (const p of d.participants || []) {
+      assert.equal(p.accent, 'US', `Lesson ${meta.id} participant ${p.name} must use uniform US accent`)
+    }
+    for (const turn of [...(d.turns || []), ...(d.strongTurns || []), ...(d.weakTurns || [])]) {
+      assert.equal(turn.accent, 'US', `Lesson ${meta.id} turn ${turn.id} must use uniform US accent`)
+    }
+
     const studyHtml = renderToStaticMarkup(createElement(BusinessCourse, { route: parseRoute(`#/application/business/${meta.id}/study`) }))
     const pracHtml = renderToStaticMarkup(createElement(BusinessCourse, { route: parseRoute(`#/application/business/${meta.id}/practice`) }))
 
     assert.ok(!studyHtml.includes('Full visual lesson queued'), `Lesson ${meta.id} must NOT show an intermediate queued screen`)
     assert.ok(!studyHtml.includes('>Slack<'), `Lesson ${meta.id} must NOT brand chat chrome as Slack`)
+    assert.ok(!studyHtml.includes('Kestrel'), `Lesson ${meta.id} must use Northline, not Kestrel`)
+    if (meta.id === '01') {
+      assert.ok(studyHtml.includes('bz-intro-strip'), 'Lesson 01 renders brief Northline intro strip')
+      assert.ok(studyHtml.includes('Northline'), 'Lesson 01 introduces Northline')
+    } else {
+      assert.ok(!studyHtml.includes('bz-intro-strip'), `Lesson ${meta.id} must NOT repeat the Lesson 01 intro strip`)
+    }
     assert.ok(studyHtml.includes('bz-arrow-svg'), `Lesson ${meta.id} curved micro-arrows`)
     assert.ok(studyHtml.includes(BUSINESS_UI.ja.patternsTitle), `Lesson ${meta.id} reusable spoken formulas`)
     assert.ok(studyHtml.includes('bz-slot-pill'), `Lesson ${meta.id} interactive formula slots`)
@@ -135,6 +151,28 @@ test('Business English v2 renders ALL 44 spoken-first lessons with reusable form
     assert.ok(studyHtml.includes('bz-app-frame'), `Lesson ${meta.id} conversation or workspace frame`)
     assert.ok(pracHtml.includes(BUSINESS_UI.ja.choosePatternsTitle), `Lesson ${meta.id} Select & Speak studio`)
     assert.ok(pracHtml.includes(BUSINESS_UI.ja.markComplete), `Lesson ${meta.id} practice completion`)
+  }
+
+  // Zero niche freight/Wall-Street/MBA buzzword regressions across curriculum, parts, formulas, and hubData
+  const bannedRe = /\b(Kestrel|Incoterms|Bill of Lading|EBITDA|Minto|SCQA|BATNA|Workslop)\b/
+  for (const rel of [
+    'src/web/business/curriculum.ts',
+    'src/web/business/hubData.ts',
+    'src/web/business/parts/part01.ts',
+    'src/web/business/parts/part02.ts',
+    'src/web/business/parts/part03.ts',
+    'src/web/business/parts/part04.ts',
+    'src/web/business/parts/part05.ts',
+    'src/web/business/parts/part06.ts',
+    'src/web/business/formulas/part01.ts',
+    'src/web/business/formulas/part02.ts',
+    'src/web/business/formulas/part03.ts',
+    'src/web/business/formulas/part04.ts',
+    'src/web/business/formulas/part05.ts',
+    'src/web/business/formulas/part06.ts',
+  ]) {
+    const src = fs.readFileSync(path.resolve(rel), 'utf8')
+    assert.ok(!bannedRe.test(src), `Niche/banned term found in ${rel}: ${src.match(bannedRe)?.[0]}`)
   }
 
   assert.ok(spokenLessons >= 35, `Expected >= 35 spoken lessons (80%), got ${spokenLessons}`)

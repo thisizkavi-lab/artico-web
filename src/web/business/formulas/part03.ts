@@ -1,4 +1,4 @@
-// Part 3 Spoken Formulas (Lessons 15-21): Corporate Subtext & Global Teams
+// Part 3 Spoken Formulas (Lessons 15-21): Reading Subtext, Diplomacy & Tone
 import type { SpokenFormula } from '../types'
 
 export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
@@ -6,7 +6,7 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b15-f1',
       cueId: 'b15-f1',
-      situation: 'Check the real decision when someone uses polite corporate softening',
+      situation: 'Check the real decision when someone uses polite workplace softening',
       segments: [
         { kind: 'fixed', text: 'Just to ' },
         { kind: 'fixed', text: 'check my read: ', stress: true },
@@ -15,9 +15,9 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: ' for now?' },
       ],
       slots: [
-        { id: 'action', label: 'implied decision', options: ['holding the redesign until Q4', 'pausing the new hire', 'dropping the extra tier'] },
+        { id: 'action', label: 'implied decision', options: ['holding the rewards page until Q4', 'pausing the new add-on', 'cutting the extra tier'] },
       ],
-      mouthCue: 'Calm, neutral pitch / pause right after "check my READ:".',
+      mouthCue: 'Calm, neutral pitch / short pause right after "check my READ:".',
     },
     {
       id: 'b15-f2',
@@ -25,7 +25,7 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
       situation: 'Pin down a real date when someone says "let\'s circle back later"',
       segments: [
         { kind: 'fixed', text: 'When you say ' },
-        { kind: 'fixed', text: 'revisit later, ', stress: true },
+        { kind: 'fixed', text: 'circle back later, ', stress: true },
         { kind: 'fixed', text: 'should we put a check-in on ' },
         { kind: 'slot', slotId: 'date' },
         { kind: 'fixed', text: ', or close it out?' },
@@ -40,50 +40,50 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b16-f1',
       cueId: 'b16-f1',
-      situation: 'Point critique at the document or plan rather than the person',
+      situation: 'Point pushback at the work item rather than the person',
       segments: [
         { kind: 'fixed', text: 'The current ' },
         { kind: 'slot', slotId: 'artifact' },
-        { kind: 'fixed', text: ' leaves ' },
+        { kind: 'fixed', text: ' has ' },
         { kind: 'fixed', text: 'one gap ', stress: true },
         { kind: 'fixed', text: 'on ' },
         { kind: 'slot', slotId: 'issue' },
-        { kind: 'fixed', text: ' we should close first.' },
+        { kind: 'fixed', text: ' we should clear up first.' },
       ],
       slots: [
-        { id: 'artifact', label: 'work item', options: ['draft', 'rollout plan', 'pricing sheet'] },
-        { id: 'issue', label: 'specific gap', options: ['compliance', 'weekend coverage', 'data privacy'] },
+        { id: 'artifact', label: 'work item', options: ['client deck', 'rollout plan', 'pricing sheet'] },
+        { id: 'issue', label: 'specific gap', options: ['refund timing', 'weekend coverage', 'billing terms'] },
       ],
-      mouthCue: 'Keep "The current draft" calm and neutral / stress ONE gap.',
+      mouthCue: 'Keep "The current client deck" calm and neutral / stress ONE gap.',
     },
     {
       id: 'b16-f2',
       cueId: 'b16-f2',
-      situation: 'Drop all softeners immediately when safety, legal, or hard gates are at risk',
+      situation: 'Drop softeners right away when sign-off, pricing, or legal rules are at risk',
       segments: [
         { kind: 'fixed', text: 'Please ' },
-        { kind: 'fixed', text: 'pause: ', stress: true },
+        { kind: 'fixed', text: 'hold off: ', stress: true },
         { kind: 'slot', slotId: 'gate' },
         { kind: 'fixed', text: ' has ' },
-        { kind: 'fixed', text: 'not passed yet, ', stress: true },
-        { kind: 'fixed', text: 'so we cannot ship.' },
+        { kind: 'fixed', text: 'not signed off yet, ', stress: true },
+        { kind: 'fixed', text: 'so we can\'t send this out.' },
       ],
       slots: [
-        { id: 'gate', label: 'required gate', options: ['the thermal test', 'security review', 'legal sign-off'] },
+        { id: 'gate', label: 'approver', options: ['Finance', 'Legal', 'our director'] },
       ],
-      mouthCue: 'Firm, clear pause after "PAUSE:" / clean downward tone on "NOT passed yet".',
+      mouthCue: 'Firm, clear beat after "HOLD off:" / steady downward tone on "NOT signed off yet".',
     },
   ],
   '17': [
     {
       id: 'b17-f1',
       cueId: 'b17-f1',
-      situation: 'Say a clear "no" respectfully without sounding harsh or vague',
+      situation: 'Say a clear "no" warmly without sounding harsh or vague',
       segments: [
         { kind: 'fixed', text: 'We ' },
         { kind: 'fixed', text: 'can\'t hit ', stress: true },
         { kind: 'slot', slotId: 'old' },
-        { kind: 'fixed', text: ' safely. The ' },
+        { kind: 'fixed', text: ' cleanly. The ' },
         { kind: 'fixed', text: 'earliest realistic date ', stress: true },
         { kind: 'fixed', text: 'is ' },
         { kind: 'slot', slotId: 'next' },
@@ -91,32 +91,32 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
       ],
       slots: [
         { id: 'old', label: 'requested date', options: ['Friday', 'May 1st', 'next Tuesday'] },
-        { id: 'next', label: 'realistic date', options: ['Wednesday the 14th', 'next Thursday', 'June 3rd'] },
+        { id: 'next', label: 'realistic date', options: ['Tuesday at noon', 'next Thursday', 'May 14th'] },
       ],
-      mouthCue: 'Do not soften "can\'t hit" into "might be difficult" / offer the real date warmly.',
+      mouthCue: 'Do not soften "can\'t hit" into "might be tough" / offer the real date warmly.',
     },
     {
       id: 'b17-f2',
       cueId: 'b17-f2',
-      situation: 'Check unspoken hesitation when a high-context teammate says "that may be tricky"',
+      situation: 'Check unspoken hesitation when a coworker says "that might be tight"',
       segments: [
         { kind: 'fixed', text: 'When you say ' },
         { kind: 'fixed', text: 'it\'s tight, ', stress: true },
         { kind: 'fixed', text: 'is ' },
         { kind: 'slot', slotId: 'date' },
-        { kind: 'fixed', text: ' still doable, or should we move it?' },
+        { kind: 'fixed', text: ' still doable, or should we push it out?' },
       ],
       slots: [
         { id: 'date', label: 'deadline', options: ['Friday', 'next week', 'the end of the month'] },
       ],
-      mouthCue: 'Warm, collaborative tone so it feels completely safe to say "we should move it".',
+      mouthCue: 'Warm, helpful tone so it feels completely safe to say "let\'s push it out".',
     },
   ],
   '18': [
     {
       id: 'b18-f1',
       cueId: 'b18-f1',
-      situation: 'Defuse tension cleanly instead of saying "Per my last email"',
+      situation: 'Defuse tension calmly instead of writing "Per my last email"',
       segments: [
         { kind: 'fixed', text: 'Sharing ' },
         { kind: 'slot', slotId: 'item' },
@@ -125,9 +125,9 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'Let me know if anything looks off.' },
       ],
       slots: [
-        { id: 'item', label: 'file or fact', options: ['Tuesday\'s quote', 'the signed PO', 'the Q2 sheet'] },
+        { id: 'item', label: 'file or fact', options: ['Tuesday\'s quote', 'the signed agreement', 'the Q2 customer sheet'] },
       ],
-      mouthCue: 'Keep the voice completely cool and factual / zero edge on "again here".',
+      mouthCue: 'Keep your voice completely cool and factual / zero edge on "again here".',
     },
     {
       id: 'b18-f2',
@@ -136,21 +136,21 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
       segments: [
         { kind: 'fixed', text: 'Got ' },
         { kind: 'fixed', text: 'five minutes ', stress: true },
-        { kind: 'fixed', text: 'to sync live? Tone gets lost fast over ' },
+        { kind: 'fixed', text: 'to touch base live? Tone gets lost fast over ' },
         { kind: 'slot', slotId: 'channel' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'channel', label: 'channel', options: ['email', 'chat', 'comments'] },
+        { id: 'channel', label: 'channel', options: ['email', 'team chat', 'doc comments'] },
       ],
-      mouthCue: 'Friendly, relaxed cadence / link "Got five" -> "Gaht-faiv".',
+      mouthCue: 'Friendly, relaxed rhythm / link "Got five" smoothly into "touch base live?".',
     },
   ],
   '19': [
     {
       id: 'b19-f1',
       cueId: 'b19-f1',
-      situation: 'Push back upward on workload by handing the priority choice to your manager',
+      situation: 'Turn an overloaded manager ask into a clear priority choice',
       segments: [
         { kind: 'fixed', text: 'I can finish ' },
         { kind: 'slot', slotId: 'a' },
@@ -161,36 +161,36 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'Which takes priority?' },
       ],
       slots: [
-        { id: 'a', label: 'task A', options: ['the board deck', 'the security patch', 'the pricing audit'] },
-        { id: 'b', label: 'task B', options: ['the client migration', 'the Q3 forecast', 'the vendor review'] },
+        { id: 'a', label: 'task A', options: ['the client deck', 'the B2C release', 'the pricing review'] },
+        { id: 'b', label: 'task B', options: ['the Q3 forecast', 'the onboarding guide', 'the vendor review'] },
       ],
       mouthCue: 'Calm, matter-of-fact beat on "NOT both" / open question on "WHICH takes pri-OR-i-ty?".',
     },
     {
       id: 'b19-f2',
       cueId: 'b19-f2',
-      situation: 'Make the schedule tradeoff crystal clear right away',
+      situation: 'Name the schedule tradeoff clearly right away',
       segments: [
-        { kind: 'fixed', text: 'If ' },
+        { kind: 'fixed', text: 'If I take on ' },
         { kind: 'slot', slotId: 'urgent' },
-        { kind: 'fixed', text: ' comes first, ' },
+        { kind: 'fixed', text: ' first, ' },
         { kind: 'slot', slotId: 'other' },
         { kind: 'fixed', text: ' moves to ' },
         { kind: 'fixed', text: 'Tuesday. ', stress: true },
         { kind: 'fixed', text: 'Does that work?' },
       ],
       slots: [
-        { id: 'urgent', label: 'new urgent ask', options: ['the board deck', 'this client fix', 'the budget review'] },
-        { id: 'other', label: 'shifted task', options: ['the rollout plan', 'the supplier brief', 'onboarding prep'] },
+        { id: 'urgent', label: 'new urgent ask', options: ['the client deck', 'this billing fix', 'the budget review'] },
+        { id: 'other', label: 'shifted task', options: ['the B2C rollout', 'the help-center update', 'onboarding prep'] },
       ],
-      mouthCue: 'Steady neutral pitch / never sound apologetic for having finite hours.',
+      mouthCue: 'Steady neutral pitch / never sound guilty for having finite hours.',
     },
   ],
   '20': [
     {
       id: 'b20-f1',
       cueId: 'b20-f1',
-      situation: 'Translate dense corporate lingo into one clean plain-English action',
+      situation: 'Turn fast office lingo into one clean plain-English action',
       segments: [
         { kind: 'fixed', text: 'Just to keep it ' },
         { kind: 'fixed', text: 'concrete: ', stress: true },
@@ -199,60 +199,64 @@ export const PART_03_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: ' first, right?' },
       ],
       slots: [
-        { id: 'focus', label: 'concrete priority', options: ['the top three accounts', 'cutting onboarding time', 'the Osaka warehouse'] },
+        { id: 'focus', label: 'concrete priority', options: ['our top three client accounts', 'cutting signup time', 'weekend customer support'] },
       ],
-      mouthCue: 'Pause lightly after "con-CRETE:" / keep the phrase crisp and simple.',
+      mouthCue: 'Light pause after "con-CRETE:" / keep the phrase crisp and easy to follow.',
     },
     {
       id: 'b20-f2',
       cueId: 'b20-f2',
-      situation: 'Flag a firm meeting exit cleanly before the hour runs out',
+      situation: 'Flag a firm meeting cutoff cleanly before time runs out',
       segments: [
         { kind: 'fixed', text: 'Quick heads-up: I have a ' },
         { kind: 'fixed', text: 'hard stop ', stress: true },
         { kind: 'fixed', text: 'at ' },
         { kind: 'slot', slotId: 'time' },
-        { kind: 'fixed', text: ', so let\'s lock next steps in the last five minutes.' },
+        { kind: 'fixed', text: ', so let\'s wrap up next steps five minutes early.' },
       ],
       slots: [
         { id: 'time', label: 'cutoff time', options: ['three', 'the half hour', 'noon'] },
       ],
-      mouthCue: 'Stress HARD stop / smooth, unhurried pace through "last five minutes".',
+      mouthCue: 'Stress HARD stop / smooth, unhurried pace through "wrap up next steps".',
     },
   ],
   '21': [
     {
       id: 'b21-f1',
       cueId: 'b21-f1',
-      situation: 'Verify a regional phrase ("table it", "not bad", "kindly revert") without guessing',
+      situation: 'Give a warm, casual peer update without sounding blunt or stiff',
       segments: [
-        { kind: 'fixed', text: 'Just checking: by ' },
-        { kind: 'slot', slotId: 'phrase' },
-        { kind: 'fixed', text: ', do you mean ' },
-        { kind: 'fixed', text: 'discuss it now ', stress: true },
-        { kind: 'fixed', text: 'or ' },
-        { kind: 'fixed', text: 'hold it for later?', stress: true },
+        { kind: 'fixed', text: 'Hey ' },
+        { kind: 'slot', slotId: 'name' },
+        { kind: 'fixed', text: ', ' },
+        { kind: 'fixed', text: 'quick heads-up: ', stress: true },
+        { kind: 'slot', slotId: 'update' },
+        { kind: 'fixed', text: '. Mind adjusting on your end?' },
       ],
       slots: [
-        { id: 'phrase', label: 'ambiguous phrase', options: ['"table the proposal"', '"park this for now"', '"revisit the brief"'] },
+        { id: 'name', label: 'teammate', options: ['Hannah', 'Alex', 'Daniel'] },
+        { id: 'update', label: 'schedule shift', options: ['the launch moved to Thursday', 'our review shifted to 3 p.m.', 'the client deck is ready for comments'] },
       ],
-      mouthCue: 'Clear pitch contrast between "dis-CUSS it now" (up) and "HOLD it for la-ter" (down).',
+      mouthCue: 'Warm, relaxed cadence / light lift on "Mind adjusting on your end?".',
     },
     {
       id: 'b21-f2',
       cueId: 'b21-f2',
-      situation: 'Confirm whether UK understatement ("not bad" / "quite good") means approval',
+      situation: 'Give a calm, polite client update without stiff textbook over-apologizing',
       segments: [
-        { kind: 'fixed', text: 'Glad it looks solid. Are we ' },
-        { kind: 'fixed', text: 'good to proceed ', stress: true },
-        { kind: 'fixed', text: 'with ' },
+        { kind: 'fixed', text: 'Thanks for your ' },
+        { kind: 'fixed', text: 'patience. ', stress: true },
+        { kind: 'fixed', text: 'We\'re shifting ' },
         { kind: 'slot', slotId: 'item' },
-        { kind: 'fixed', text: ', or would you like any changes?' },
+        { kind: 'fixed', text: ' to ' },
+        { kind: 'slot', slotId: 'day' },
+        { kind: 'fixed', text: ', and I\'ll follow up the afternoon before.' },
       ],
       slots: [
-        { id: 'item', label: 'next step', options: ['sending the quote', 'the final layout', 'booking the venue'] },
+        { id: 'item', label: 'deliverable', options: ['your account rollout', 'the onboarding call', 'the updated proposal'] },
+        { id: 'day', label: 'new timing', options: ['Thursday morning', 'Monday at 10 a.m.', 'next Tuesday'] },
       ],
-      mouthCue: 'Warm, relaxed cadence / link "good to" -> "good-ta".',
+      mouthCue: 'Steady, reassuring tone / clean drop on "PA-tience." before the new date.',
     },
   ],
 }

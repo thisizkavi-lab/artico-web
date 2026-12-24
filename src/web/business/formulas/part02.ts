@@ -1,4 +1,4 @@
-// Part 2 Spoken Formulas (Lessons 08-14): Meetings & Spoken Agility
+// Part 2 Spoken Formulas (Lessons 08-14): Meetings & Speaking Up
 import type { SpokenFormula } from '../types'
 
 export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
@@ -17,14 +17,14 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
       ],
       slots: [
         { id: 'time', label: 'duration', options: ['call', '25 minutes', 'half hour'] },
-        { id: 'goal', label: 'decision', options: ['which site runs the pilot', 'whether to ship Friday or Monday', 'which vendor gets Q3'] },
+        { id: 'goal', label: 'decision', options: ['which date we launch Q3', 'whether to ship Monday or Thursday', 'which vendor gets the contract'] },
       ],
       mouthCue: 'Pause lightly after the time / land clearly on "de-CIDE".',
     },
     {
       id: 'b08-f2',
       cueId: 'b08-f2',
-      situation: 'Steer a drifting meeting gently even when you are not the chair',
+      situation: 'Steer a drifting meeting gently even when you are not running the call',
       segments: [
         { kind: 'fixed', text: 'Quick time check: what\'s the ' },
         { kind: 'fixed', text: 'one call ', stress: true },
@@ -42,7 +42,7 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b09-f1',
       cueId: 'b09-f1',
-      situation: 'Jump cleanly into a fast-moving discussion without sounding rude',
+      situation: 'Jump cleanly into a fast-moving group call without sounding rude',
       segments: [
         { kind: 'fixed', text: 'Can I ' },
         { kind: 'fixed', text: 'jump in ', stress: true },
@@ -51,7 +51,7 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '?' },
       ],
       slots: [
-        { id: 'topic', label: 'topic', options: ['staffing', 'budget timing', 'customer impact'] },
+        { id: 'topic', label: 'topic', options: ['support staffing', 'launch timing', 'customer impact'] },
       ],
       mouthCue: 'Link "Can I" -> "Ke-nai" / keep it crisp and upbeat so people pause for you.',
     },
@@ -69,8 +69,8 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'name', label: 'colleague', options: ['Priya', 'Claire', 'Kenji'] },
-        { id: 'topic', label: 'your note', options: ['the timeline', 'shipping costs', 'QA coverage'] },
+        { id: 'name', label: 'colleague', options: ['Hannah', 'Maya', 'Daniel'] },
+        { id: 'topic', label: 'your note', options: ['the timeline', 'billing impact', 'support coverage'] },
       ],
       mouthCue: 'Warm drop on "go ahead first" / hold your spot gently with "then I\'ll add".',
     },
@@ -79,45 +79,45 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
     {
       id: 'b10-f1',
       cueId: 'b10-f1',
-      situation: 'Recover cleanly when audio drops or someone speaks too fast',
+      situation: 'Recover calmly when audio drops or someone speaks too fast',
       segments: [
         { kind: 'fixed', text: 'You ' },
         { kind: 'fixed', text: 'broke up ', stress: true },
         { kind: 'fixed', text: 'right after ' },
         { kind: 'slot', slotId: 'anchor' },
-        { kind: 'fixed', text: '. Could you repeat the ' },
-        { kind: 'fixed', text: 'last part?', stress: true },
+        { kind: 'fixed', text: '. Could you repeat that ' },
+        { kind: 'fixed', text: 'a bit slower?', stress: true },
       ],
       slots: [
-        { id: 'anchor', label: 'last clear word', options: ['the Q3 number', 'the Singapore site', 'your point on pricing'] },
+        { id: 'anchor', label: 'last clear word', options: ['the Q3 budget number', 'the Thursday cutoff', 'your point on billing'] },
       ],
-      mouthCue: 'Zero apology spiral / link "broke up" -> "bro-kup" cleanly.',
+      mouthCue: 'Zero apology spiral / link "broke up" -> "bro-kup" cleanly and stay calm.',
     },
     {
       id: 'b10-f2',
       cueId: 'b10-f2',
-      situation: 'Clarify an unfamiliar acronym or idiom aloud without embarrassment',
+      situation: 'Clarify an unfamiliar acronym or office term without embarrassment',
       segments: [
-        { kind: 'fixed', text: 'Just so we mean the ' },
-        { kind: 'fixed', text: 'same thing: ', stress: true },
+        { kind: 'fixed', text: 'Just to ' },
+        { kind: 'fixed', text: 'clear this up: ', stress: true },
         { kind: 'fixed', text: 'when you say ' },
         { kind: 'slot', slotId: 'term' },
-        { kind: 'fixed', text: ', are we talking about ' },
+        { kind: 'fixed', text: ', do you mean ' },
         { kind: 'slot', slotId: 'guess' },
         { kind: 'fixed', text: '?' },
       ],
       slots: [
-        { id: 'term', label: 'acronym or term', options: ['"phase one"', '"net margin"', '"rollout ready"'] },
-        { id: 'guess', label: 'your check', options: ['internal testing only', 'after freight costs', 'live for customers'] },
+        { id: 'term', label: 'acronym or term', options: ['"POC"', '"ready to go"', '"EOB"'] },
+        { id: 'guess', label: 'your check', options: ['point of contact or pilot test', 'internal review or live for customers', '5 p.m. Eastern or Pacific'] },
       ],
-      mouthCue: 'Matter-of-fact confidence / pause cleanly after "same thing:".',
+      mouthCue: 'Matter-of-fact confidence / pause cleanly after "clear this up:".',
     },
   ],
   '11': [
     {
       id: 'b11-f1',
       cueId: 'b11-f1',
-      situation: 'Play back the decision before ending a call to test real alignment',
+      situation: 'Play back the action item before ending a call to test real alignment',
       segments: [
         { kind: 'fixed', text: 'So just to ' },
         { kind: 'fixed', text: 'lock this in: ', stress: true },
@@ -127,8 +127,8 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: ', right?' },
       ],
       slots: [
-        { id: 'owner', label: 'owner', options: ['Kenji', 'Ops', 'our team'] },
-        { id: 'action', label: 'decision', options: ['sending the pilot quote Thursday', 'running staging checks only', 'confirming the vendor slot'] },
+        { id: 'owner', label: 'owner', options: ['Hannah', 'Daniel', 'our team'] },
+        { id: 'action', label: 'decision', options: ['updating the customer FAQ by Tuesday', 'running internal review only', 'sending the client recap today'] },
       ],
       mouthCue: 'Link "lock this in" -> "lock-thi-sin" / clear upward check on "right?".',
     },
@@ -141,23 +141,23 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'aligned on ', stress: true },
         { kind: 'slot', slotId: 'decided' },
         { kind: 'fixed', text: '; the only ' },
-        { kind: 'fixed', text: 'open question ', stress: true },
+        { kind: 'fixed', text: 'open item ', stress: true },
         { kind: 'fixed', text: 'is ' },
         { kind: 'slot', slotId: 'open' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'decided', label: 'decided item', options: ['the June scope', 'using Carrier B', 'the pricing tier'] },
-        { id: 'open', label: 'still open', options: ['when Marketing announces it', 'who signs the PO', 'weekend support staffing'] },
+        { id: 'decided', label: 'decided item', options: ['the July launch scope', 'the new pricing sheet', 'the onboarding checklist'] },
+        { id: 'open', label: 'still open', options: ['when Marketing announces it', 'Finance sign-off on the discount', 'weekend support coverage'] },
       ],
-      mouthCue: 'Two clean halves: a-LIGNED on... / O-pen QUES-tion is...',
+      mouthCue: 'Two clean halves: a-LIGNED on... / O-pen I-tem is...',
     },
   ],
   '12': [
     {
       id: 'b12-f1',
       cueId: 'b12-f1',
-      situation: 'Disagree respectfully by backing the goal while flagging a real risk',
+      situation: 'Disagree calmly by backing the goal while flagging a real risk',
       segments: [
         { kind: 'fixed', text: 'I want to hit ' },
         { kind: 'slot', slotId: 'goal' },
@@ -167,15 +167,15 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'goal', label: 'shared goal', options: ['the Friday date', 'lower freight cost', 'the Q3 launch'] },
-        { id: 'risk', label: 'concrete risk', options: ['skipping thermal QA', 'having no backup carrier', 'overloading support'] },
+        { id: 'goal', label: 'shared goal', options: ['the holiday target', 'lower vendor costs', 'the Q3 launch date'] },
+        { id: 'risk', label: 'concrete risk', options: ['overloading customer support', 'skipping final review', 'having no backup vendor'] },
       ],
       mouthCue: 'Warm agreement on sentence one / calm, steady pitch on "My con-CERN is...".',
     },
     {
       id: 'b12-f2',
       cueId: 'b12-f2',
-      situation: 'Offer a practical alternative right after raising an objection',
+      situation: 'Offer a practical alternative right after pushing back',
       segments: [
         { kind: 'fixed', text: 'Instead of ' },
         { kind: 'slot', slotId: 'risky' },
@@ -186,8 +186,8 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '?' },
       ],
       slots: [
-        { id: 'risky', label: 'current plan', options: ['shipping all 100 untested', 'moving both launches together', 'switching to one carrier'] },
-        { id: 'alt', label: 'safer option', options: ['ship half fully tested first', 'stagger them by a week', 'run an 80/20 split'] },
+        { id: 'risky', label: 'current plan', options: ['running both launches together', 'skipping the checkout test', 'using only one vendor'] },
+        { id: 'alt', label: 'safer option', options: ['stagger them by a week', 'launch to 20% of customers first', 'run an 80/20 vendor split'] },
       ],
       mouthCue: 'Keep the voice constructive and open on "could we SPLIT it".',
     },
@@ -205,14 +205,14 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'fallback?', stress: true },
       ],
       slots: [
-        { id: 'stress', label: 'stress test', options: ['volume doubles in peak week', 'customs holds the shipment two days', 'the main vendor slips'] },
+        { id: 'stress', label: 'stress test', options: ['holiday volume doubles', 'a key vendor slips by three days', 'signups spike on launch day'] },
       ],
       mouthCue: 'Curious tone on "What HAP-pens if..." / pause before "Do we have a FALL-back?".',
     },
     {
       id: 'b13-f2',
       cueId: 'b13-f2',
-      situation: 'Invite a quiet remote colleague into a loud meeting room',
+      situation: 'Invite a quiet remote colleague into a loud conference room',
       segments: [
         { kind: 'fixed', text: 'Before we ' },
         { kind: 'fixed', text: 'decide, ', stress: true },
@@ -222,7 +222,7 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'from your side?' },
       ],
       slots: [
-        { id: 'person', label: 'remote colleague', options: ['Omar', 'the Bengaluru team', 'Aiko'] },
+        { id: 'person', label: 'remote colleague', options: ['Hannah', 'Daniel', 'our remote team'] },
       ],
       mouthCue: 'Slow slightly on the person\'s name and leave a real 3-second pause after asking.',
     },
@@ -242,8 +242,8 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'status', label: 'status', options: ['the pilot cut alerts by 38%', 'Q2 onboarding is ahead of plan', 'factory yield hit 97%'] },
-        { id: 'ask', label: 'ask', options: ['clearing two more hubs', 'approving the $4k tool', 'locking the July date'] },
+        { id: 'status', label: 'status', options: ['the pilot cut support tickets by 25%', 'Q3 onboarding is ahead of plan', 'B2C signups rose 18%'] },
+        { id: 'ask', label: 'ask', options: ['rolling out to all online orders', 'approving the $4k design budget', 'locking the July launch date'] },
       ],
       mouthCue: 'Crisp pause after "Short version:" / steady emphasis on "ONE de-CI-sion".',
     },
@@ -255,16 +255,16 @@ export const PART_02_FORMULAS: Record<string, SpokenFormula[]> = {
         { kind: 'fixed', text: 'I don\'t have the exact ' },
         { kind: 'slot', slotId: 'metric' },
         { kind: 'fixed', text: ' in front of me. I\'ll ' },
-        { kind: 'fixed', text: 'verify and send it ', stress: true },
+        { kind: 'fixed', text: 'verify and get back to you ', stress: true },
         { kind: 'fixed', text: 'by ' },
         { kind: 'slot', slotId: 'time' },
         { kind: 'fixed', text: '.' },
       ],
       slots: [
-        { id: 'metric', label: 'detail', options: ['warranty breakdown', 'Q1 churn split', 'per-unit freight cost'] },
-        { id: 'time', label: 'when', options: ['3 p.m. today', 'tomorrow morning', 'the end of the day'] },
+        { id: 'metric', label: 'detail', options: ['vendor fee breakdown', 'Q1 refund split', 'monthly ad spend'] },
+        { id: 'time', label: 'when', options: ['3 p.m. today', 'tomorrow morning', 'end of day'] },
       ],
-      mouthCue: 'Zero nervous rambling / calm steady cadence on "I\'ll VER-i-fy and send it".',
+      mouthCue: 'Zero nervous rambling / calm steady cadence on "I\'ll VER-i-fy and get back to you".',
     },
   ],
 }

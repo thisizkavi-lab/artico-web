@@ -66,7 +66,7 @@ function copyTree(srcDir, destDir, filterFn = () => true) {
 }
 
 // Root static files
-for (const rootFile of ['favicon.svg', 'landing-hero-background.svg', 'privacy.html', 'terms.html']) {
+for (const rootFile of ['favicon.svg', 'landing-hero-background.svg', 'other-half-guide.html', 'privacy.html', 'terms.html']) {
   const src = path.join(PUBLIC_DIR, rootFile)
   if (fs.existsSync(src)) copyFile(src, path.join(DIST_DIR, rootFile))
 }
@@ -181,6 +181,7 @@ console.log('[build-vercel] 3/3 Running security leak & bundle assertions…')
 
 const MUST_EXIST = [
   'index.html',
+  'other-half-guide.html',
   'social-fluency/manifest.json',
   'social-fluency/lessons/lesson-1.json',
   'audio/artico-course/v1/index/lesson-001.json',

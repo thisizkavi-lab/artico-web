@@ -22,7 +22,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 1 Form Completion (10 Qs)',
     accentLabel: 'British Administrator (UK-F) & Australian Caller (AU-F)',
     minutes: 8,
-    audio: 'audio/ielts/v2/lp-p1-1.m4a',
+    audio: 'audio/ielts/v2/lp-p1-1.mp3',
     context: 'You will hear a woman telephoning a residential pottery studio in Gloucestershire to book a weekend wheel-throwing course.',
     instruction: 'Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.',
     objectives: [
@@ -381,7 +381,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 1 Table & Note Completion (10 Qs)',
     accentLabel: 'British Ticket Agent (UK-M) & Irish Traveller (IE-F)',
     minutes: 8,
-    audio: 'audio/ielts/v2/lp-p1-2.m4a',
+    audio: 'audio/ielts/v2/lp-p1-2.mp3',
     context: 'You will hear a passenger speaking to a ferry desk agent about comparing island ferry passes and completing her booking.',
     instruction: 'Complete the pass comparison table (Q1-Q6) and booking notes (Q7-Q10). Write ONE WORD AND/OR A NUMBER for each answer.',
     objectives: [
@@ -701,7 +701,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 2 Map Labelling + Single MCQ (10 Qs)',
     accentLabel: 'British Heritage Guide (UK-M2)',
     minutes: 9,
-    audio: 'audio/ielts/v2/lp-p2-1.m4a',
+    audio: 'audio/ielts/v2/lp-p2-1.mp3',
     context: 'You will hear a site guide welcoming visitors to Rivermead Heritage Mill and explaining the layout of the grounds and visitor policies.',
     instruction: 'Label the site map below (Q1-Q6) by choosing the correct letter A-H. Then answer the Multiple Choice questions (Q7-Q10).',
     objectives: [
@@ -1052,7 +1052,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 2 Multi-Select, Single MCQ & Matching (10 Qs)',
     accentLabel: 'Australian Volunteer Coordinator (AU-F)',
     minutes: 9,
-    audio: 'audio/ielts/v2/lp-p2-2.m4a',
+    audio: 'audio/ielts/v2/lp-p2-2.mp3',
     context: 'You will hear a coastal reserve coordinator briefing new weekend conservation volunteers on supplied gear, cliff safety rules, project updates, and site work stations.',
     instruction: 'Answer Q1-Q2 by choosing TWO letters (A-E), Q3-Q5 by choosing A, B, or C, and Q6-Q10 by matching each reserve zone to the correct activity or status (A-G).',
     objectives: [
@@ -1442,7 +1442,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 3 Attitude MCQ + Matching Decisions (10 Qs)',
     accentLabel: 'British Student (UK-M), American Student (US-F) & British Tutor (UK-F2)',
     minutes: 10,
-    audio: 'audio/ielts/v2/lp-p3-1.m4a',
+    audio: 'audio/ielts/v2/lp-p3-1.mp3',
     context: 'You will hear two civil-architecture students, Declan and Benita, discussing their laminated timber footbridge case study with their tutor, Dr Ruth Atkinson.',
     instruction: 'Choose the correct letter A, B, or C for Q1-Q5. Then match each report section (Q6-Q10) to the final revision decision agreed by the group (A-E).',
     objectives: [
@@ -1842,7 +1842,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 3 Multi-Select, Single MCQ & Flow-Chart (10 Qs)',
     accentLabel: 'Indian Student (IN-M) & British Student (UK-F)',
     minutes: 10,
-    audio: 'audio/ielts/v2/lp-p3-2.m4a',
+    audio: 'audio/ielts/v2/lp-p3-2.mp3',
     context: 'You will hear two psychology students, Vikram and Tamsin, redesigning an experiment on night-shift hospital nurses and post-shift sleep quality.',
     instruction: 'Choose TWO letters (A-E) for Q1-Q2, choose A, B, or C for Q3-Q5, and complete the 5-stage experimental flow chart (Q6-Q10) using ONE WORD ONLY for each gap.',
     objectives: [
@@ -2231,7 +2231,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 4 Continuous Lecture: Note Completion (10 Qs)',
     accentLabel: 'British University Lecturer (UK-M)',
     minutes: 10,
-    audio: 'audio/ielts/v2/lp-p4-1.m4a',
+    audio: 'audio/ielts/v2/lp-p4-1.mp3',
     context: 'You will hear an uninterrupted university history-of-technology lecture on European ice-houses and the nineteenth-century natural ice trade.',
     instruction: 'Complete the lecture notes below. Write ONE WORD ONLY for each answer. Remember: Part 4 has NO mid-part pause, so preview all 10 gaps before pressing Play.',
     objectives: [
@@ -2526,7 +2526,7 @@ export const LISTENING_PRACTICE_TASKS = [
     formatLabel: 'Part 4 Continuous Lecture: Summary & Sentence Completion (10 Qs)',
     accentLabel: 'North American Marine Ecologist (US-M)',
     minutes: 10,
-    audio: 'audio/ielts/v2/lp-p4-2.m4a',
+    audio: 'audio/ielts/v2/lp-p4-2.mp3',
     context: 'You will hear an uninterrupted marine ecology lecture explaining how underwater soundscape recordings track the health and restoration of temperate kelp forests.',
     instruction: 'Complete the summary and sentence notes below. Write ONE WORD ONLY for each answer. Preview all 10 sentences before starting the uninterrupted recording.',
     objectives: [

@@ -41,7 +41,7 @@ export const SIM_04_SHARED = {
         context: 'Telephone call to a local bicycle workshop to schedule a touring bike repair and service',
         accentNote: 'British workshop coordinator & American cyclist · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the cycle workshop repair booking form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim04-p1.m4a',
+        audio: 'audio/ielts/sim25/sim04-p1.mp3',
         transcript: [
           {
             id: 's04-p1-t1',
@@ -274,7 +274,7 @@ export const SIM_04_SHARED = {
         context: 'Pre-departure orientation by the volunteer operations manager at a restored Victorian railway station',
         accentNote: 'Irish operations manager · Single-play exam lock',
         instructions: 'Questions 11-14: Choose the correct letter, A, B, or C. Questions 15-16: Choose TWO letters, A-E, for each question. Questions 17-20: Match each railway attraction to the correct feature, A-F.',
-        audio: 'audio/ielts/sim25/sim04-p2.m4a',
+        audio: 'audio/ielts/sim25/sim04-p2.mp3',
         transcript: [
           {
             id: 's04-p2-t1',
@@ -521,7 +521,7 @@ export const SIM_04_SHARED = {
         context: 'Mechanical engineering tutorial between two final-year students and their supervisor evaluating solar kiln prototypes',
         accentNote: 'Three academic speakers (Indian, Australian, British) · Single-play exam lock',
         instructions: 'Questions 21-25: Choose the correct letter, A, B, or C. Questions 26-30: Match each prototype trial with its test outcome, A-G.',
-        audio: 'audio/ielts/sim25/sim04-p3.m4a',
+        audio: 'audio/ielts/sim25/sim04-p3.mp3',
         transcript: [
           {
             id: 's04-p3-t1',
@@ -775,7 +775,7 @@ export const SIM_04_SHARED = {
         context: 'University marine biology lecture covering vent discovery, chemosynthetic ecosystems, specialised fauna, and seabed conservation',
         accentNote: 'British marine biology lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim04-p4.m4a',
+        audio: 'audio/ielts/sim25/sim04-p4.mp3',
         transcript: [
           {
             id: 's04-p4-t1',
@@ -988,7 +988,7 @@ export const SIM_04_SHARED = {
     part1: {
       topic: 'Morning routines',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim04-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim04-sp1.mp3',
       questions: [
         'What is the first thing you usually do after waking up on a typical weekday?',
         'Has your morning routine changed much compared with when you were younger?',
@@ -1001,7 +1001,7 @@ export const SIM_04_SHARED = {
       topic: 'Describe a practical skill you learned from an older person.',
       prompt: 'Describe a practical skill you learned from an older person.',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim04-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim04-sp2.mp3',
       bullets: [
         'What the skill is and how it is used in daily life',
         'Who taught you this skill and how you know this person',
@@ -1013,7 +1013,7 @@ export const SIM_04_SHARED = {
     part3: {
       topic: 'Intergenerational learning and passing on skills',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim04-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim04-sp3.mp3',
       questions: [
         'Why do many younger people today turn to online tutorials rather than asking older relatives for practical advice?',
         'What kinds of skills or judgement are much easier to learn through face-to-face mentoring than from a screen?',

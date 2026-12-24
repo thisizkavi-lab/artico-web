@@ -40,7 +40,7 @@ export const SIM_10_SHARED = {
         context: 'Telephone enquiry about booking a self-catering coastal cottage for a summer family week',
         accentNote: 'British letting agent & Irish caller · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the booking notes below. Write ONE WORD AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim10-p1.m4a',
+        audio: 'audio/ielts/sim25/sim10-p1.mp3',
         transcript: [
           {
             id: 's10-p1-t1',
@@ -279,7 +279,7 @@ export const SIM_10_SHARED = {
         context: 'Lead park ranger briefing weekend conservation volunteers on logistics, trail hazards, and five crew assignments',
         accentNote: 'British park ranger · Single-play exam lock',
         instructions: 'Questions 11-15: Choose the correct letter, A, B, or C. Questions 16-20: Match each volunteer crew to its assigned weekend task.',
-        audio: 'audio/ielts/sim25/sim10-p2.m4a',
+        audio: 'audio/ielts/sim25/sim10-p2.mp3',
         transcript: [
           {
             id: 's10-p2-t1',
@@ -511,7 +511,7 @@ export const SIM_10_SHARED = {
         context: 'Two agricultural science students discussing field sampling choices, anomalies, and five trial plot results',
         accentNote: 'Australian & British students · Single-play exam lock',
         instructions: 'Questions 21-25: Answer the multiple-choice and multi-select questions. Questions 26-30: Match each experimental plot to its 12-month result.',
-        audio: 'audio/ielts/sim25/sim10-p3.m4a',
+        audio: 'audio/ielts/sim25/sim10-p3.mp3',
         transcript: [
           {
             id: 's10-p3-t1',
@@ -759,7 +759,7 @@ export const SIM_10_SHARED = {
         context: 'History of mathematics lecture tracing zero from ancient placeholder marks to Indian arithmetic, Islamic scholarship, and European commerce',
         accentNote: 'British academic lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim10-p4.m4a',
+        audio: 'audio/ielts/sim25/sim10-p4.mp3',
         transcript: [
           {
             id: 's10-p4-t1',
@@ -975,7 +975,7 @@ export const SIM_10_SHARED = {
     part1: {
       topic: 'Daily travel and commuting',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim10-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim10-sp1.mp3',
       questions: [
         'How do you usually travel to work or study on a typical weekday?',
         'Has your daily commute changed much over the past few years?',
@@ -987,7 +987,7 @@ export const SIM_10_SHARED = {
     part2: {
       topic: 'A quiet place to concentrate',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim10-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim10-sp2.mp3',
       prompt: 'Describe a quiet place where you go to concentrate or think.',
       bullets: [
         'where this place is located',
@@ -1000,7 +1000,7 @@ export const SIM_10_SHARED = {
     part3: {
       topic: 'Noise, solitude, and concentration in modern cities',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim10-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim10-sp3.mp3',
       questions: [
         'Why do you think many people find it difficult to concentrate in busy urban environments today?',
         'Should city governments invest more in quiet public spaces such as reading rooms and car-free courtyards, or are commercial venues enough?',

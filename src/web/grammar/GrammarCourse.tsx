@@ -3,7 +3,8 @@
 // (heroes, more examples, and two-speaker dialogues with normal / 0.8x slow speed).
 // Zero visible "Level 1..4" labels; internal progression stays strictly under the hood.
 
-import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import React, { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+const IeltsGrammarApp = lazy(() => import('../ielts/grammar/IeltsGrammarApp'))
 import { useLanguage } from '../Language'
 import {
   getGrammarChapterMeta,
@@ -1121,6 +1122,16 @@ function GrammarHub({
 
   // Exam-specific Grammar track view (?from=ielts|toeic&tab=exam)
   if (isExamOrigin && tab === 'exam' && examRoadmap) {
+    if (from === 'ielts') {
+      return (
+        <Suspense fallback={<div className="gm-hub-map" aria-busy="true" />}>
+          <IeltsGrammarApp
+            backHref={grammarHref(undefined, undefined, from)}
+            essentialHref={grammarHref(undefined, undefined, from, 'essential')}
+          />
+        </Suspense>
+      )
+    }
     return (
       <div className="gm-hub-map">
         <a className="gm-origin-back" href={grammarHref(undefined, undefined, from)}>

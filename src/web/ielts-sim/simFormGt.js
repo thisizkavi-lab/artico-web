@@ -59,7 +59,7 @@ export const SIM_FORM_GT = {
         partNumber: 1,
         title: 'Part 1 · Greenfields Community Allotments',
         context: 'Everyday telephone enquiry about reserving a half-size vegetable plot (British & Australian voices)',
-        audio: 'audio/ielts/sim/sim2-p1.m4a',
+        audio: 'audio/ielts/sim/sim2-p1.mp3',
         transcript: [
           {
             id: 's2-p1-a',
@@ -232,7 +232,7 @@ export const SIM_FORM_GT = {
         partNumber: 2,
         title: 'Part 2 · Elmwood City Night Market Volunteer Briefing',
         context: 'Single-speaker civic orientation covering procedures and five volunteer zones (American voice)',
-        audio: 'audio/ielts/sim/sim2-p2.m4a',
+        audio: 'audio/ielts/sim/sim2-p2.mp3',
         transcript: [
           {
             id: 's2-p2-a',
@@ -405,7 +405,7 @@ export const SIM_FORM_GT = {
         partNumber: 3,
         title: 'Part 3 · Hospital Nurse Hybrid Onboarding Review',
         context: 'Three-speaker workplace research tutorial evaluating five training modules (British, Australian & American voices)',
-        audio: 'audio/ielts/sim/sim2-p3.m4a',
+        audio: 'audio/ielts/sim/sim2-p3.mp3',
         transcript: [
           {
             id: 's2-p3-a',
@@ -578,7 +578,7 @@ export const SIM_FORM_GT = {
         partNumber: 4,
         title: 'Part 4 · Evolution of Suspension Bridge Cables',
         context: 'Continuous civil engineering lecture on bridge cables, corrosion control, and aerodynamics (Australian voice)',
-        audio: 'audio/ielts/sim/sim2-p4.m4a',
+        audio: 'audio/ielts/sim/sim2-p4.mp3',
         transcript: [
           {
             id: 's2-p4-a',

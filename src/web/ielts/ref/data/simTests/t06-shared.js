@@ -41,7 +41,7 @@ export const SIM_06_SHARED = {
         accentNote: 'British coordinator & Irish caller - Single-play exam lock',
         instructions:
           'Questions 1-10: Complete the enrolment notes below. Write ONE WORD AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim06-p1.m4a',
+        audio: 'audio/ielts/sim25/sim06-p1.mp3',
         transcript: [
           {
             id: 's06-p1-t1',
@@ -281,7 +281,7 @@ export const SIM_06_SHARED = {
         accentNote: 'British operations manager - Single-play exam lock',
         instructions:
           'Questions 11-15: Choose the correct letter, A, B or C. Questions 16-20: Match each pier and route with its primary service.',
-        audio: 'audio/ielts/sim25/sim06-p2.m4a',
+        audio: 'audio/ielts/sim25/sim06-p2.mp3',
         transcript: [
           {
             id: 's06-p2-t1',
@@ -508,7 +508,7 @@ export const SIM_06_SHARED = {
         accentNote: 'Three academic speakers (Indian, British, American) - Single-play exam lock',
         instructions:
           'Questions 21-24: Choose the correct letter, A, B or C. Question 25: Choose TWO letters, A-E. Questions 26-30: Match each monitoring site to its key finding.',
-        audio: 'audio/ielts/sim25/sim06-p3.m4a',
+        audio: 'audio/ielts/sim25/sim06-p3.mp3',
         transcript: [
           {
             id: 's06-p3-t1',
@@ -757,7 +757,7 @@ export const SIM_06_SHARED = {
         context: 'Archaeology lecture tracing early glass chemistry, furnace specialisation, and maritime commerce',
         accentNote: 'British archaeology lecturer - Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim06-p4.m4a',
+        audio: 'audio/ielts/sim25/sim06-p4.mp3',
         transcript: [
           {
             id: 's06-p4-t1',
@@ -973,7 +973,7 @@ export const SIM_06_SHARED = {
     part1: {
       topic: 'Music and listening habits',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim06-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim06-sp1.mp3',
       questions: [
         'What kinds of music do you listen to most often during a typical week?',
         'Do you prefer listening to music on headphones or through speakers at home?',
@@ -986,7 +986,7 @@ export const SIM_06_SHARED = {
       topic: 'A live performance or concert',
       prompt: 'Describe a live performance or concert you attended or watched.',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim06-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim06-sp2.mp3',
       bullets: [
         'What kind of performance it was and where it took place',
         'Who was performing and why you decided to watch it',
@@ -998,7 +998,7 @@ export const SIM_06_SHARED = {
     part3: {
       topic: 'Live culture and performance in the digital era',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim06-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim06-sp3.mp3',
       questions: [
         'Why do people still pay high prices to attend live concerts when studio recordings and livestreams are instantly available?',
         'How have streaming platforms and short-video apps changed the way emerging musicians build an audience?',

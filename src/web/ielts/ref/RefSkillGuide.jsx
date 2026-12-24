@@ -5,6 +5,8 @@
  * Switches, and Continue Footer for Artico IELTS.
  */
 import React, { useMemo, useState } from 'react'
+import { useLanguage } from '../../Language'
+import { IELTS_UI, normalizeIeltsLang } from '../i18n/ui'
 import { REF_ART_SVG } from './refArtSvg.js'
 import {
   getOrientationKey,
@@ -46,13 +48,15 @@ const ABOUT_TIPS = {
 }
 
 export function RefTrackSwitch({ isGt, onChange }) {
+  const { activeLanguage } = useLanguage()
+  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
   return (
     <div className="track switch" role="group" aria-label="IELTS test type">
-      {['Academic', 'General Training'].map((label, idx) => {
+      {[ui.academic, ui.generalTraining].map((label, idx) => {
         const active = isGt === Boolean(idx)
         return (
           <button
-            key={label}
+            key={idx}
             type="button"
             aria-pressed={active}
             onClick={() => onChange(Boolean(idx))}
@@ -66,6 +70,8 @@ export function RefTrackSwitch({ isGt, onChange }) {
 }
 
 export function RefModeSwitch({ skill, practice, part, track, studyIntro = false }) {
+  const { activeLanguage } = useLanguage()
+  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
   return (
     <nav
       className="switch modes"
@@ -84,7 +90,7 @@ export function RefModeSwitch({ skill, practice, part, track, studyIntro = false
         return (
           <a key={mode} href={href} aria-current={current ? 'page' : undefined}>
             <IconComp size={17} />
-            {isStudy ? 'Study' : 'Practice'}
+            {isStudy ? ui.study : ui.practice}
           </a>
         )
       })}
@@ -94,10 +100,13 @@ export function RefModeSwitch({ skill, practice, part, track, studyIntro = false
 
 export function RefSkillEntrance({ skill, practice, track }) {
   const isGt = track === 'gt'
+  const { activeLanguage } = useLanguage()
+  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
   const meta = getSkillMeta(skill, isGt)
   if (!meta) return null
 
   const { name, unit, parts, imageKey } = meta
+  const localizedName = ui.skills[skill] || name
   const countClass = parts.length >= 4 ? 'is-four' : parts.length === 3 ? 'is-three' : 'is-two'
   const tones =
     skill === 'writing' && isGt
@@ -106,13 +115,13 @@ export function RefSkillEntrance({ skill, practice, track }) {
 
   const practiceHubLabel =
     skill === 'listening' || skill === 'reading'
-      ? 'Practice by question type'
-      : 'All practice exercises'
+      ? ui.practiceByType
+      : ui.allPracticeExercises
 
   return (
     <div className={`iec-section-home ${countClass}`}>
       <div className="iec-clean-header">
-        <h1>{name}</h1>
+        <h1>{localizedName}</h1>
         <img src={REF_ART_SVG[imageKey]} alt="" />
       </div>
 
@@ -124,7 +133,7 @@ export function RefSkillEntrance({ skill, practice, track }) {
           <span className="iec-about-chip" aria-hidden="true">
             <AboutIeltsEmblem skill={skill} />
           </span>
-          <strong>About {name}</strong>
+          <strong>{ui.aboutSkill(localizedName)}</strong>
           <IconArrowRight size={18} className="iec-card-arrow" />
         </a>
       )}
@@ -160,7 +169,7 @@ export function RefSkillEntrance({ skill, practice, track }) {
       {!practice && (
         <nav className="lesson-foot skill-practice-foot iec-entrance-links" aria-label="Practice exercises">
           <a className="text-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })}>
-            Full {name.toLowerCase()} tests
+            {ui.fullSkillTests(localizedName)}
             <IconArrowRight size={17} />
           </a>
           <a className="text-link" href={refSkillHref(skill, 'practice', { track })}>

@@ -4,6 +4,8 @@
  * interactive band score calculator, and centered Focus Mode.
  */
 import React, { useMemo, useState } from 'react'
+import { useLanguage } from '../../Language'
+import { IELTS_UI, normalizeIeltsLang } from '../i18n/ui'
 import { REF_ART_SVG } from './refArtSvg.js'
 import { REF_OVERVIEW_TOPICS } from './data/refGuideData.js'
 import { refHomeHref, refOverviewHref, refSkillHref } from './refRoutes.js'
@@ -35,6 +37,22 @@ const TEST_DAY_STEPS = [
   [IconIdCard, 'Check in', 'Bring the same valid identity document you used to book the test. Staff will check it and show you where to leave your belongings.'],
   [IconFileText, 'Sit the three written sections', 'Plan for Listening, Reading and Writing in one sitting, with no scheduled breaks between them.'],
   [IconMessageCircle, 'Meet the examiner', "You'll begin with familiar topics, speak on your own for up to two minutes, then take part in a discussion."],
+]
+
+const CD_VS_PAPER = [
+  ['Listening check time', '2 minutes on screen at the end of Part 4 (no transfer needed)', '10 minutes to copy answers onto a paper sheet'],
+  ['Reading layout', 'Split-screen: passage on the left, questions on the right, inline highlight and notes', 'Booklet flipping with pencil underlines'],
+  ['Writing tools', 'Live word counter, copy/paste, and clean editing (spellcheck off)', 'Handwritten count and manual erasing'],
+  ['Results & OSR', 'Typically 1 to 5 days; One Skill Retake eligible on computer tests', 'Typically 13 days; paper tests vary by centre'],
+]
+
+const RAW_TO_BAND_CLIFF = [
+  ['Band 8.5', '37-38 / 40', '37-38 / 40', '39 / 40'],
+  ['Band 8.0', '35-36 / 40', '35-36 / 40', '37-38 / 40'],
+  ['Band 7.5', '32-34 / 40', '33-34 / 40', '36 / 40'],
+  ['Band 7.0', '30-31 / 40', '30-32 / 40', '34-35 / 40'],
+  ['Band 6.5', '26-29 / 40', '27-29 / 40', '32-33 / 40'],
+  ['Band 6.0', '23-25 / 40', '23-26 / 40', '30-31 / 40'],
 ]
 
 function BandCalculatorCard() {
@@ -135,8 +153,11 @@ function OverviewHandoffCard({ index, track, onCloseFocus }) {
 
 export function RefOverviewView({ chapter = 1, track, onChangeTrack }) {
   const isGt = track === 'gt'
+  const { activeLanguage } = useLanguage()
+  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
   const index = Math.max(0, Math.min(REF_OVERVIEW_TOPICS.length - 1, chapter - 1))
   const [focusOpen, setFocusOpen] = useState(false)
+  const localizedHeading = ui.overviewTopics[index] || REF_OVERVIEW_TOPICS[index]
 
   const cards = useMemo(() => {
     const close = () => setFocusOpen(false)
@@ -303,6 +324,40 @@ export function RefOverviewView({ chapter = 1, track, onChangeTrack }) {
           ),
         },
         {
+          id: 'ov-day-cd-vs-paper',
+          content: (
+            <section className="iec-card">
+              <h2>Computer-delivered vs. Paper-based IELTS</h2>
+              <p>
+                Both formats use the exact same questions, timing, and marking criteria, but the computer screen changes how you manage Listening checks, Reading scans, and Writing edits.
+              </p>
+              <div className="iec-inset-panel" style={{ overflowX: 'auto' }}>
+                <table className="iec-compact-table">
+                  <thead>
+                    <tr>
+                      <th>Detail</th>
+                      <th>Computer (CD-IELTS)</th>
+                      <th>Paper</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {CD_VS_PAPER.map(([label, cd, paper]) => (
+                      <tr key={label}>
+                        <td><strong>{label}</strong></td>
+                        <td>{cd}</td>
+                        <td>{paper}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div className="iec-margin-note">
+                <strong>One Skill Retake (OSR):</strong> On computer-delivered IELTS in most countries, you can retake one individual skill within 60 days instead of resitting the full test. Always check whether your target university or visa authority accepts OSR before booking.
+              </div>
+            </section>
+          ),
+        },
+        {
           id: 'ov-day-next',
           content: <OverviewHandoffCard index={index} track={track} onCloseFocus={focusOpen ? close : undefined} />,
         },
@@ -324,6 +379,42 @@ export function RefOverviewView({ chapter = 1, track, onChangeTrack }) {
             </p>
             <div className="iec-margin-note">
               <strong>Check sub-scores:</strong> Many universities require a minimum band in each individual skill as well as an overall score.
+            </div>
+          </section>
+        ),
+      },
+      {
+        id: 'ov-bands-cliff',
+        content: (
+          <section className="iec-card">
+            <h2>Raw marks to Band scores (Academic vs. General Training)</h2>
+            <p>
+              Because General Training Reading texts use everyday workplace language, you need more correct answers out of 40 to reach the same Band as Academic Reading.
+            </p>
+            <div className="iec-inset-panel" style={{ overflowX: 'auto' }}>
+              <table className="iec-compact-table">
+                <thead>
+                  <tr>
+                    <th>Band</th>
+                    <th>Listening</th>
+                    <th>Academic Reading</th>
+                    <th>GT Reading</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {RAW_TO_BAND_CLIFF.map(([band, l, ac, gt]) => (
+                    <tr key={band}>
+                      <td><strong>{band}</strong></td>
+                      <td>{l}</td>
+                      <td>{ac}</td>
+                      <td>{gt}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="iec-margin-note">
+              <strong>Watch the GT cliff:</strong> 30 out of 40 earns Band 7.0 in Academic Reading, but only Band 6.0 in General Training Reading. Exact thresholds shift by +/-1 mark across equated papers.
             </div>
           </section>
         ),
@@ -352,12 +443,12 @@ export function RefOverviewView({ chapter = 1, track, onChangeTrack }) {
             onClick={() => setFocusOpen(true)}
           >
             <IeltsFocusIcon />
-            <span>Focus</span>
+            <span>{ui.focus}</span>
           </button>
         </div>
       </div>
 
-      <h1 className="iec-part-heading">{REF_OVERVIEW_TOPICS[index]}</h1>
+      <h1 className="iec-part-heading">{localizedHeading}</h1>
 
       <div className="iec-scroll-stack">
         {cards.map((card) => (
@@ -367,7 +458,7 @@ export function RefOverviewView({ chapter = 1, track, onChangeTrack }) {
 
       {focusOpen && (
         <IeltsFocusTheater
-          title={REF_OVERVIEW_TOPICS[index]}
+          title={localizedHeading}
           slides={cards}
           onClose={() => setFocusOpen(false)}
         />

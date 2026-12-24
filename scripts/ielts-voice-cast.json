@@ -1,0 +1,29 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "sttModel": "gemini-3.5-flash-lite",
+  "sampleRate": 24000,
+  "bitrate": "48k",
+  "targetLufs": -16.0,
+  "defaultStyle": "clear, natural, authentic spoken English delivery, steady IELTS exam pacing around 155 words per minute, dry studio recording, verbatim reading with zero filler words",
+  "examinerStyle": "warm, poised official IELTS speaking examiner, crisp natural diction, steady conversational pacing, dry studio recording, verbatim reading with zero filler words",
+  "lectureStyle": "clear, engaging university lecturer presenting to students, natural stress on key terms and transitions, steady exam pacing, dry studio recording, verbatim reading with zero filler words",
+  "candidateStyle": "natural, fluent Band 8 IELTS candidate speaking expressively with authentic rhythm and slight natural thought-group pauses, dry studio recording, verbatim reading with zero filler words",
+  "voices": {
+    "EXAMINER": { "id": "en-gb-csagent-7", "accent": "UK", "gender": "F", "role": "Official British IELTS Examiner (ear-verified)" },
+    "UK-F": { "id": "en-gb-csagent-7", "accent": "UK", "gender": "F", "role": "British Female 1 (ear-verified)" },
+    "UK-F2": { "id": "en-gb-tutor-13", "accent": "UK", "gender": "F", "role": "British Female 2 (ear-verified)" },
+    "UK-M": { "id": "en-gb-assistant-10", "accent": "UK", "gender": "M", "role": "British Male 1 (ear-verified)" },
+    "UK-M2": { "id": "en-gb-advisor-8", "accent": "UK", "gender": "M", "role": "British Male 2 (ear-verified)" },
+    "AU-F": { "id": "en-au-concierge-6", "accent": "AU", "gender": "F", "role": "Australian Female 1 (ear-verified)" },
+    "AU-F2": { "id": "en-au-tutor-4", "accent": "AU", "gender": "F", "role": "Australian Female 2 (ear-verified)" },
+    "AU-M": { "id": "en-au-advisor-3", "accent": "AU", "gender": "M", "role": "Australian Male 1 (ear-verified)" },
+    "CA-F": { "id": "en-ca-assistant-6", "accent": "CA", "gender": "F", "role": "Canadian Female 1 (ear-verified)" },
+    "CA-M": { "id": "en-ca-concierge-2", "accent": "CA", "gender": "M", "role": "Canadian Male 1 (ear-verified)" },
+    "US-F": { "id": "en-us-assistant-1", "accent": "US", "gender": "F", "role": "US Female 1 (ear-verified)" },
+    "US-M": { "id": "en-us-tutor-3", "accent": "US", "gender": "M", "role": "US Male 1 (ear-verified)" },
+    "IE-F": { "id": "en-ie-concierge-1", "accent": "IE", "gender": "F", "role": "Irish Female 1 (ear-verified)" },
+    "IE-M": { "id": "en-ie-assistant-2", "accent": "IE", "gender": "M", "role": "Irish Male 1 (ear-verified)" },
+    "NZ-M": { "id": "en-nz-assistant-1", "accent": "NZ", "gender": "M", "role": "New Zealand Male 1 (ear-verified)" },
+    "IN-M": { "id": "en-in-assistant-10", "accent": "IN", "gender": "M", "role": "Indian Male 1 (ear-verified)" }
+  }
+}

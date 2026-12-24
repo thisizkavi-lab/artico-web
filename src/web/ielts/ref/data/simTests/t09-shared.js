@@ -35,7 +35,7 @@ export const SIM_09_SHARED = {
         context: 'Telephone call from a parent arranging a school-term string instrument rental from a specialist music shop',
         accentNote: 'British music shop assistant & Australian parent · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the instrument hire form below. Write ONE WORD AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim09-p1.m4a',
+        audio: 'audio/ielts/sim25/sim09-p1.mp3',
         transcript: [
           {
             id: 's09-p1-t1',
@@ -268,7 +268,7 @@ export const SIM_09_SHARED = {
         context: 'Head curator welcoming weekend visitors with arboretum history, seasonal updates, and a guided tour of the grounds map',
         accentNote: 'British botanical curator · Single-play exam lock',
         instructions: 'Questions 11-14: Choose the correct letter, A, B, or C. Questions 15-20: Label the map below by choosing the correct letter, A-G.',
-        audio: 'audio/ielts/sim25/sim09-p2.m4a',
+        audio: 'audio/ielts/sim25/sim09-p2.mp3',
         visual: {
           kind: 'listening-map',
           title: 'Westwood Arboretum Grounds Map',
@@ -519,7 +519,7 @@ export const SIM_09_SHARED = {
         context: 'Two wildlife biology master\'s students evaluating a pilot field trial of microphone-equipped drones over woodland valleys',
         accentNote: 'British & Indian postgraduate students · Single-play exam lock',
         instructions: 'Questions 21-25: Choose the correct letter, A, B, or C. Questions 26-30: Match each stage of the field trial to the operational issue encountered.',
-        audio: 'audio/ielts/sim25/sim09-p3.m4a',
+        audio: 'audio/ielts/sim25/sim09-p3.mp3',
         transcript: [
           {
             id: 's09-p3-t1',
@@ -757,7 +757,7 @@ export const SIM_09_SHARED = {
         context: 'History of technology lecture comparing early East Asian ceramic and bronze movable type with fifteenth-century European metal presses',
         accentNote: 'British history professor · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim09-p4.m4a',
+        audio: 'audio/ielts/sim25/sim09-p4.mp3',
         transcript: [
           {
             id: 's09-p4-t1',
@@ -973,7 +973,7 @@ export const SIM_09_SHARED = {
     part1: {
       topic: 'Cooking at home',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim09-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim09-sp1.mp3',
       questions: [
         'How often do you cook meals at home during a typical week?',
         'Who taught you how to make the very first dish you learned to cook?',
@@ -993,12 +993,12 @@ export const SIM_09_SHARED = {
       ],
       followUp: 'Would you like to learn more traditional recipes from older members of your family?',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim09-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim09-sp2.mp3',
     },
     part3: {
       topic: 'Food heritage and modern diets',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim09-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim09-sp3.mp3',
       questions: [
         'Why are many slow-cooked traditional dishes prepared less often in busy city households today?',
         'How have global supermarkets and meal delivery apps changed young people\'s connection to local food traditions?',

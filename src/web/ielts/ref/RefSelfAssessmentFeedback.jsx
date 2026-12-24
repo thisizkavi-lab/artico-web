@@ -34,6 +34,13 @@ const WRITING_DESCRIPTORS = {
     ['06', ['Addresses the task, though an overview or position may be slightly unclear or unevenly supported.', 'Relevant details are present, but some figures, comparisons, or conclusions may be repetitive or imprecise.']],
     ['05', ['Addresses the task only partially; overview or clear position may be missing or inconsistent.', 'Tends to list details mechanically rather than grouping trends or developing clear arguments.']],
   ],
+  taskGtLetter: [
+    ['09', ['Fully addresses the purpose of the letter and develops all three bullet points naturally and evenly.', 'Tone and register (formal, semi-formal, or informal) fit the recipient effortlessly from opening to sign-off.']],
+    ['08', ['Covers the purpose clearly and extends all three bullet points with specific, realistic details.', 'Maintains appropriate tone throughout with accurate salutation and closing conventions.']],
+    ['07', ['States the purpose clearly and covers all three bullet points, though one detail could be developed further.', 'Tone is generally appropriate with only rare minor shifts in formality.']],
+    ['06', ['Presents a purpose, yet tone fluctuates (e.g. contractions in a formal letter or mismatched sign-off).', 'Covers all three bullets unevenly or leaves part of a multi-part bullet underdeveloped.']],
+    ['05', ['Purpose is unclear or one of the three bullet points is missing or barely mentioned.', 'Register does not match the recipient, and openings or closings feel abrupt or misplaced.']],
+  ],
   coherence: [
     ['09', ['Paragraphing and sequencing feel completely effortless and natural to follow.', 'Cohesive devices attract no attention and never feel mechanical or overused.']],
     ['08', ['Sequences information and ideas logically with clear paragraph progression.', 'Manages cohesion and referencing smoothly across paragraphs.']],
@@ -105,36 +112,54 @@ const BAND_PAIRS = [
   { id: '8-9', label: '8/9', lower: 8, upper: 9 },
 ]
 
-function buildWritingBenchmarks(task, taskIdx) {
+function buildWritingBenchmarks(task, taskIdx, isGt = false) {
   const isT1 = taskIdx === 0
+  const isGtLetter = isT1 && (isGt || /letter/i.test(task?.category || '') || Boolean(task?.salutation))
   const hasRealModel = Boolean(task?.excerpt && task.excerpt.trim().length > 60)
   const highModel = hasRealModel
     ? task.excerpt.trim()
-    : isT1
-      ? 'The chart compares commuter choices in Brookfield between 2000 and 2020. Overall, car usage declined steadily over the twenty-year period, whereas train travel rose sharply and overtook driving by 2016.\n\nIn 2000, cars accounted for 60% of journeys, triple the 20% share travelling by rail. Between 2000 and 2012, driving fell steadily to 40%, while train usage doubled to match it at 40%.\n\nFrom 2012 onwards, the two trends diverged decisively. Rail commuting continued climbing to reach 55% in 2020, whereas car travel dropped to just over a quarter of all trips at 26%.'
-      : 'An increasing number of municipalities are converting central streets into pedestrian-only zones. Although restricting private vehicles can inconvenience outer-suburb commuters and delivery drivers, I believe the long-term gains for public health and urban vibrancy clearly outweigh these drawbacks.\n\nThe primary concern raised by critics is reduced accessibility. Older residents and small logistics firms often rely on door-to-door driving, and without reliable alternative transit, banning cars can temporarily dampen weekday footfall for edge-of-centre shops.\n\nNevertheless, evidence from pedestrianised districts shows substantial lasting advantages. Removing traffic cuts local particulate pollution and street noise almost immediately, creating safer streets where families linger longer and local cafes thrive. When cities pair car-free cores with frequent rail or bus connections, overall commercial activity typically rises rather than falls.\n\nIn conclusion, while car restrictions require careful transit planning to avoid disadvantaging less mobile citizens, their environmental and social benefits decisively outweigh the initial adjustment costs.'
+    : isGtLetter
+      ? 'Dear Sir or Madam,\n\nI am writing regarding the evening workshop I attended at your community centre last month, and to share one practical suggestion for future groups.\n\nI enrolled in the six-week Digital Photography Basics course on Tuesday evenings. The hands-on lighting drills and instructor feedback on framing were immediately useful, and I now shoot manually with far more confidence.\n\nOne improvement that would help future participants is providing a brief printed summary of camera settings before each session. Several beginners spent the first twenty minutes copying menu steps rather than practising.\n\nThank you for running such a welcoming programme.\n\nYours faithfully,\nAlex Patel'
+      : isT1
+        ? 'The chart compares commuter choices in Brookfield between 2000 and 2020. Overall, car usage declined steadily over the twenty-year period, whereas train travel rose sharply and overtook driving by 2016.\n\nIn 2000, cars accounted for 60% of journeys, triple the 20% share travelling by rail. Between 2000 and 2012, driving fell steadily to 40%, while train usage doubled to match it at 40%.\n\nFrom 2012 onwards, the two trends diverged decisively. Rail commuting continued climbing to reach 55% in 2020, whereas car travel dropped to just over a quarter of all trips at 26%.'
+        : 'An increasing number of municipalities are converting central streets into pedestrian-only zones. Although restricting private vehicles can inconvenience outer-suburb commuters and delivery drivers, I believe the long-term gains for public health and urban vibrancy clearly outweigh these drawbacks.\n\nThe primary concern raised by critics is reduced accessibility. Older residents and small logistics firms often rely on door-to-door driving, and without reliable alternative transit, banning cars can temporarily dampen weekday footfall for edge-of-centre shops.\n\nNevertheless, evidence from pedestrianised districts shows substantial lasting advantages. Removing traffic cuts local particulate pollution and street noise almost immediately, creating safer streets where families linger longer and local cafes thrive. When cities pair car-free cores with frequent rail or bus connections, overall commercial activity typically rises rather than falls.\n\nIn conclusion, while car restrictions require careful transit planning to avoid disadvantaging less mobile citizens, their environmental and social benefits decisively outweigh the initial adjustment costs.'
 
-  const midModel = isT1
-    ? 'The visual shows the main figures across the given categories and time periods. Overall, some numbers increased while other categories went down over the period.\n\nAt the beginning of the period, the largest group was much higher than the smallest group. Later, the figures changed steadily and the gap between the top and bottom categories became smaller.\n\nBy the end of the period, the second category reached its highest point while the first category dropped to its lowest figure.'
-    : 'Nowadays many people have different views about this issue. There are both positive effects and negative effects, so it is important to look at both sides before deciding.\n\nOn the one hand, this change can create real challenges for some groups of people, especially when daily routines or costs are affected. Without good support, it may feel inconvenient at first.\n\nOn the other hand, there are clear long-term benefits for society and everyday life. When planned carefully, the improvements help more people than they disadvantage.\n\nIn conclusion, although there are some drawbacks to consider, I believe the overall advantages are stronger than the disadvantages.'
+  const pitfallText = task?.band6Pitfall?.excerpt?.trim() || ''
+  const midModel = pitfallText
+    ? pitfallText
+    : isGtLetter
+      ? 'Dear Sir,\n\nI am writing to tell you about my recent experience. I took a course last month and it was good. The teacher was very nice and I learned many useful things.\n\nHowever, I think you should make the classes better next time because sometimes things were a bit confusing for new people. Don\'t forget to send notes next time.\n\nYours sincerely,\nAlex'
+      : isT1
+        ? 'The visual shows the main figures across the given categories and time periods. Overall, some numbers increased while other categories went down over the period.\n\nAt the beginning of the period, the largest group was much higher than the smallest group. Later, the figures changed steadily and the gap between the top and bottom categories became smaller.\n\nBy the end of the period, the second category reached its highest point while the first category dropped to its lowest figure.'
+        : 'Nowadays many people have different views about this issue. There are both positive effects and negative effects, so it is important to look at both sides before deciding.\n\nOn the one hand, this change can create real challenges for some groups of people, especially when daily routines or costs are affected. Without good support, it may feel inconvenient at first.\n\nOn the other hand, there are clear long-term benefits for society and everyday life. When planned carefully, the improvements help more people than they disadvantage.\n\nIn conclusion, although there are some drawbacks to consider, I believe the overall advantages are stronger than the disadvantages.'
 
   const notesByCriterion = {
     task: {
-      5: isT1
-        ? 'Reports numbers mechanically one by one without grouping key shifts or stating an unmistakable overall trend.'
-        : 'Mentions both sides briefly, yet ideas stay general without a clearly weighed thesis or developed conclusion.',
-      6: isT1
-        ? 'Includes a brief overview and mostly accurate data, but describes points sequentially instead of grouping contrasts.'
-        : 'States a clear opinion and relevant reasons, though supporting examples remain broad rather than fully developed.',
-      7: isT1
-        ? 'Provides a clear overview and logical data grouping; sharpening proportional comparisons lifts it toward Band 8.'
-        : 'Develops both sides logically with a steady position; deepening one counter-argument raises task coverage further.',
-      8: isT1
-        ? 'Opens with an unmistakable overview without raw figures, then groups the sharpest contrasts with selective data.'
-        : 'Establishes a clear thesis early, addresses the counter-argument directly, and backs every claim with concrete reasoning.',
-      9: isT1
-        ? 'Effortlessly synthesizes the complete data story: concise overview, selective high-value comparisons, zero mechanical listing.'
-        : 'Fully developed, nuanced response where every paragraph builds logically toward a decisive conclusion.',
+      5: isGtLetter
+        ? 'Purpose is vague, at least one bullet point is barely addressed, and tone clashes with the recipient.'
+        : isT1
+          ? 'Reports numbers mechanically one by one without grouping key shifts or stating an unmistakable overall trend.'
+          : 'Mentions both sides briefly, yet ideas stay general without a clearly weighed thesis or developed conclusion.',
+      6: isGtLetter
+        ? (task?.band6Pitfall?.whyBand6 || 'Covers the main topic, yet mixes formal and casual phrasing or leaves one prompt bullet underdeveloped.')
+        : isT1
+          ? (task?.band6Pitfall?.whyBand6 || 'Includes a brief overview and mostly accurate data, but describes points sequentially instead of grouping contrasts.')
+          : (task?.band6Pitfall?.whyBand6 || 'States a clear opinion and relevant reasons, though supporting examples remain broad rather than fully developed.'),
+      7: isGtLetter
+        ? 'States purpose cleanly and addresses all three bullets with mostly steady tone; adding concrete specifics lifts it to Band 8.'
+        : isT1
+          ? 'Provides a clear overview and logical data grouping; sharpening proportional comparisons lifts it toward Band 8.'
+          : 'Develops both sides logically with a steady position; deepening one counter-argument raises task coverage further.',
+      8: isGtLetter
+        ? 'Opens with an unmistakable purpose, develops all three bullets with realistic specifics, and holds natural register through the exact sign-off.'
+        : isT1
+          ? 'Opens with an unmistakable overview without raw figures, then groups the sharpest contrasts with selective data.'
+          : 'Establishes a clear thesis early, addresses the counter-argument directly, and backs every claim with concrete reasoning.',
+      9: isGtLetter
+        ? 'Reads like a genuinely written letter: exact register, natural phrasing, zero forced templates, and every bullet fully resolved.'
+        : isT1
+          ? 'Effortlessly synthesizes the complete data story: concise overview, selective high-value comparisons, zero mechanical listing.'
+          : 'Fully developed, nuanced response where every paragraph builds logically toward a decisive conclusion.',
     },
     coherence: {
       5: 'Relies on repetitive sentence starters and basic linkers ("Also", "On the one hand") across loosely connected points.',
@@ -159,7 +184,16 @@ function buildWritingBenchmarks(task, taskIdx) {
     },
   }
 
-  return { highModel, midModel, hasRealModel, notesByCriterion }
+  return {
+    highModel,
+    midModel,
+    hasRealModel,
+    isGtLetter,
+    pitfallLabel: task?.band6Pitfall?.label || '',
+    pitfallWhy: task?.band6Pitfall?.whyBand6 || '',
+    band8Paragraphs: Array.isArray(task?.band8Paragraphs) && task.band8Paragraphs.length ? task.band8Paragraphs : null,
+    notesByCriterion,
+  }
 }
 
 const SPEAKING_BENCHMARKS = {
@@ -253,7 +287,7 @@ const LINKERS = [
   'while', 'despite', 'in addition', 'as a result',
 ]
 
-function analyzeDraft(text, minWords) {
+function analyzeDraft(text, minWords, { isT1 = false, isGtLetter = false, category = '' } = {}) {
   const clean = String(text || '').trim()
   const words = clean ? clean.split(/\s+/) : []
   const wordCount = words.length
@@ -278,6 +312,44 @@ function analyzeDraft(text, minWords) {
   const lower = clean.toLowerCase()
   const linkersFound = LINKERS.filter((l) => lower.includes(l))
 
+  const alerts = []
+  if (clean && wordCount >= 20) {
+    if (isGtLetter) {
+      const hasDearSir = /dear\s+sir(\s+or\s+madam|\s*\/\s*madam)?/i.test(clean)
+      const hasNamedDear = /dear\s+(mr|mrs|ms|dr|professor)\.?\s+[a-z]+/i.test(clean)
+      const hasFaithfully = /yours\s+faithfully/i.test(clean)
+      const hasSincerely = /yours\s+sincerely/i.test(clean)
+      const hasContractions = /\b(don't|can't|won't|didn't|isn't|aren't|i'm|i've|we're|it's|that's)\b/i.test(clean)
+      if (hasDearSir && hasSincerely) {
+        alerts.push('Convention mismatch: "Dear Sir or Madam," pairs with "Yours faithfully," (not "Yours sincerely,").')
+      }
+      if (hasNamedDear && hasFaithfully) {
+        alerts.push('Convention mismatch: A named recipient ("Dear Mr/Ms...") pairs with "Yours sincerely," (not "Yours faithfully,").')
+      }
+      if (/^formal/i.test(category) && hasContractions) {
+        alerts.push('Register alert: Contractions detected in a formal letter. Write full forms (do not, I am, cannot) to hold formal tone.')
+      }
+      if (!/dear\s+/i.test(clean)) {
+        alerts.push('Missing salutation: Start your GT letter with an appropriate greeting (e.g. "Dear Sir or Madam," or "Dear Ms...,").')
+      }
+    } else if (isT1) {
+      if (!/\b(overall|in general|in summary|broadly|taken together|at a glance)\b/i.test(lower)) {
+        alerts.push('Overview check: No clear overview signal ("Overall, ...") detected. Without a clear overview, Task Achievement caps at Band 5.')
+      }
+      if (/\b(probably because|maybe because|must be due to|likely because people)\b/i.test(lower)) {
+        alerts.push('Speculation warning: Academic Task 1 scores only observed data. Avoid inventing external causes not shown in the visual.')
+      }
+    } else {
+      if (paragraphs < 3) {
+        alerts.push('Paragraphing check: Aim for 4 clear paragraphs (Introduction, Body 1, Body 2, Conclusion) to protect Coherence & Cohesion.')
+      }
+      const mechanical = ['firstly', 'secondly', 'lastly', 'nowadays', 'in a nutshell'].filter((m) => lower.includes(m))
+      if (mechanical.length >= 2) {
+        alerts.push(`Mechanical linkers (${mechanical.join(', ')}): Vary transitions using referencing ("This shift...", "Such policies...") for Band 7+.`)
+      }
+    }
+  }
+
   return {
     wordCount,
     meetsMin: wordCount >= minWords,
@@ -286,6 +358,7 @@ function analyzeDraft(text, minWords) {
     avgSent,
     repeated,
     linkersFound,
+    alerts,
   }
 }
 
@@ -345,8 +418,16 @@ export function CdiWritingFeedback({
   const task = tasks[safeIdx] || {}
   const draft = drafts[safeIdx] || ''
   const minWords = task.minWords || (safeIdx === 0 ? 150 : 250)
-  const stats = useMemo(() => analyzeDraft(draft, minWords), [draft, minWords])
-  const benchmarks = useMemo(() => buildWritingBenchmarks(task, safeIdx), [task, safeIdx])
+  const benchmarks = useMemo(() => buildWritingBenchmarks(task, safeIdx, isGt), [task, safeIdx, isGt])
+  const stats = useMemo(
+    () =>
+      analyzeDraft(draft, minWords, {
+        isT1: safeIdx === 0,
+        isGtLetter: benchmarks.isGtLetter,
+        category: task.category || '',
+      }),
+    [draft, minWords, safeIdx, benchmarks.isGtLetter, task.category]
+  )
   const pair = BAND_PAIRS.find((p) => p.id === bandPairId) || BAND_PAIRS[2]
 
   const taskRatings = selfRatings[safeIdx] || {}
@@ -403,7 +484,7 @@ export function CdiWritingFeedback({
           )}
           {task.refChart === 'report' && (
             <div className="cdi-fb-visual-wrap">
-              <RefLineChart variant="practice" />
+              <RefLineChart practice step={0} />
             </div>
           )}
           {task.visual && (
@@ -433,6 +514,16 @@ export function CdiWritingFeedback({
               {stats.linkersFound.length} cohesion signal{stats.linkersFound.length === 1 ? '' : 's'}
             </span>
           </div>
+
+          {stats.alerts.length > 0 && (
+            <div className="cdi-diag-alerts">
+              {stats.alerts.map((msg) => (
+                <p key={msg} className="cdi-diag-note is-alert">
+                  <strong>Diagnostic check:</strong> {msg}
+                </p>
+              ))}
+            </div>
+          )}
 
           {stats.repeated.length > 0 && (
             <p className="cdi-diag-note">
@@ -506,7 +597,10 @@ export function CdiWritingFeedback({
           </p>
 
           <div className="cdi-band-grid">
-            {(WRITING_DESCRIPTORS[descCriterion] || []).map(([numStr, bullets]) => {
+            {((descCriterion === 'task' && benchmarks.isGtLetter
+              ? WRITING_DESCRIPTORS.taskGtLetter
+              : WRITING_DESCRIPTORS[descCriterion]) || []
+            ).map(([numStr, bullets]) => {
               const num = Number(numStr)
               const active = taskRatings[descCriterion] === num
               return (
@@ -587,6 +681,9 @@ export function CdiWritingFeedback({
               <div key={row.band} className="cdi-example-row">
                 <div className="cdi-example-note">
                   <strong>{row.label}</strong>
+                  {row.band <= 6 && benchmarks.pitfallLabel && (
+                    <p style={{ margin: '6px 0 4px', fontWeight: 640 }}>{benchmarks.pitfallLabel}</p>
+                  )}
                   {row.extraBand && (
                     <p style={{ marginBottom: 8 }}>
                       <strong>Band {row.extraBand}:</strong> {benchmarks.notesByCriterion[exCriterion]?.[row.extraBand]}
@@ -598,9 +695,20 @@ export function CdiWritingFeedback({
                   </p>
                 </div>
                 <div className="cdi-example-essay">
-                  {row.text.split(/\n\n+/).map((para, pIdx) => (
-                    <p key={pIdx}>{para}</p>
-                  ))}
+                  {row.band >= 7 && benchmarks.band8Paragraphs ? (
+                    benchmarks.band8Paragraphs.map((para, pIdx) => (
+                      <div key={pIdx} className="cdi-annotated-para">
+                        <p>{para.text}</p>
+                        {para.examinerNote && (
+                          <span className="cdi-examiner-margin-note">
+                            <strong>{para.label}:</strong> {para.examinerNote}
+                          </span>
+                        )}
+                      </div>
+                    ))
+                  ) : (
+                    row.text.split(/\n\n+/).map((para, pIdx) => <p key={pIdx}>{para}</p>)
+                  )}
                   <span className="cdi-example-wc">{countWords(row.text)} words</span>
                 </div>
               </div>
@@ -637,6 +745,11 @@ export function CdiSpeakingFeedback({
   promptTexts = [],
   cueHeading = '',
   modelText = '',
+  modelAudioUrl = null,
+  questionDetails = null,
+  band6Contrast = null,
+  prepNotesExample = null,
+  roundingOffModels = null,
   onRetry,
   backHref,
   backLabel = 'Back',
@@ -712,18 +825,30 @@ export function CdiSpeakingFeedback({
 
           {visibleTurns.length > 0 ? (
             <div className="cdi-rec-list">
-              {visibleTurns.map((t, idx) => (
-                <div key={`${t.turn}-${idx}`} className="cdi-rec-row">
-                  <div className="cdi-rec-prompt">
-                    <span className="cdi-q-badge">{idx + 1}</span>
-                    <span>{t.prompt || promptTexts[t.turn] || `Part ${t.part} response`}</span>
+              {visibleTurns.map((t, idx) => {
+                const durSec = typeof t.durationSec === 'number' ? t.durationSec : null
+                const shortPart2 = t.part === 2 && durSec !== null && durSec < 60
+                return (
+                  <div key={`${t.turn}-${idx}`} className="cdi-rec-row">
+                    <div className="cdi-rec-prompt">
+                      <span className="cdi-q-badge">{idx + 1}</span>
+                      <span>
+                        {t.prompt || promptTexts[t.turn] || `Part ${t.part} response`}
+                        {durSec !== null && (
+                          <span className={`cdi-diag-pill${shortPart2 ? ' is-warn' : ''}`} style={{ marginLeft: 8 }}>
+                            {Math.floor(durSec / 60)}:{String(durSec % 60).padStart(2, '0')}
+                            {shortPart2 ? ' (aim for 1:30-2:00)' : ''}
+                          </span>
+                        )}
+                      </span>
+                    </div>
+                    <div className="cdi-rec-player">
+                      <IconVolume2 size={15} />
+                      <audio controls src={t.url} />
+                    </div>
                   </div>
-                  <div className="cdi-rec-player">
-                    <IconVolume2 size={15} />
-                    <audio controls src={t.url} />
-                  </div>
-                </div>
-              ))}
+                )
+              })}
             </div>
           ) : (
             <p className="cdi-muted-text" style={{ margin: 0 }}>
@@ -817,10 +942,71 @@ export function CdiSpeakingFeedback({
             </span>
           </div>
 
-          <div className="cdi-speak-model-box">
-            <span className="cdi-section-label">Model response · Band {activeBench.band}</span>
-            <p>{modelBandKey === 'upper' && modelText ? modelText : activeBench.sample}</p>
-          </div>
+          {modelAudioUrl && (
+            <div className="cdi-rec-player" style={{ marginBottom: 14 }}>
+              <IconVolume2 size={15} />
+              <span style={{ fontSize: 13.5, fontWeight: 640 }}>Band 8 Spoken Model:</span>
+              <audio controls src={modelAudioUrl} />
+            </div>
+          )}
+
+          {Array.isArray(questionDetails) && questionDetails.length > 0 && partList.length === 1 ? (
+            <div className="cdi-speak-q-models">
+              {questionDetails.map((item, idx) => (
+                <div key={item.id || idx} className="cdi-speak-model-box">
+                  <span className="cdi-section-label">Question {idx + 1}</span>
+                  <p style={{ fontWeight: 680, marginBottom: 8 }}>{item.prompt}</p>
+                  {modelBandKey === 'lower' && item.band6Pitfall ? (
+                    <p>{item.band6Pitfall}</p>
+                  ) : (
+                    <>
+                      <p>{item.band8Model}</p>
+                      {item.examinerNote && (
+                        <span className="cdi-examiner-margin-note">
+                          <strong>Examiner note:</strong> {item.examinerNote}
+                        </span>
+                      )}
+                    </>
+                  )}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="cdi-speak-model-box">
+              <span className="cdi-section-label">Model response · Band {activeBench.band}</span>
+              <p>
+                {modelBandKey === 'lower' && band6Contrast
+                  ? band6Contrast
+                  : modelBandKey === 'upper' && modelText
+                    ? modelText
+                    : activeBench.sample}
+              </p>
+              {modelBandKey === 'upper' && Array.isArray(prepNotesExample) && prepNotesExample.length > 0 && (
+                <div style={{ marginTop: 12 }}>
+                  <span className="cdi-section-label">1-minute planning keywords</span>
+                  <ul className="cdi-fb-bullet-list">
+                    {prepNotesExample.map((line) => (
+                      <li key={line}>{line}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {modelBandKey === 'upper' && Array.isArray(roundingOffModels) && roundingOffModels.length > 0 && (
+                <div style={{ marginTop: 12 }}>
+                  <span className="cdi-section-label">Rounding-off follow-up questions</span>
+                  {roundingOffModels.map((rm) => (
+                    <div key={rm.question} className="cdi-annotated-para" style={{ marginTop: 8 }}>
+                      <p style={{ fontWeight: 640, marginBottom: 2 }}>{rm.question}</p>
+                      <p>{rm.band8Reply}</p>
+                      {rm.examinerNote && (
+                        <span className="cdi-examiner-margin-note">{rm.examinerNote}</span>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
 
           <div className="cdi-speak-notes-grid">
             {activeBench.notes.map(([criterion, explanation]) => (

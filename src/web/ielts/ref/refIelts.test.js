@@ -171,7 +171,7 @@ test('unified categorized Practice & Simulated Mock banks expose all sets cleanl
       }
     }
     const mocks = getUnifiedMockTests(isGt)
-    assert.equal(mocks.length, 25, `${isGt ? 'GT' : 'AC'} should expose 25 complete simulated tests`)
+    assert.equal(mocks.length, 10, `${isGt ? 'GT' : 'AC'} should expose 10 flagship simulated tests`)
     for (const m of mocks.slice(0, 3)) {
       assert.equal(m.listeningPapers.length, 4)
       assert.equal(m.readingPapers.length, 3)
@@ -180,15 +180,36 @@ test('unified categorized Practice & Simulated Mock banks expose all sets cleanl
   assert.ok(getUnifiedWritingSets(1, false).length >= 10)
   assert.ok(getUnifiedWritingSets(1, true).length >= 7)
   assert.ok(getUnifiedWritingSets(2, false).length >= 11)
-  assert.ok(getUnifiedSpeakingSets(1).length >= 7)
-  assert.ok(getUnifiedSpeakingSets(2).length >= 9)
-  assert.ok(getUnifiedSpeakingSets(3).length >= 7)
+  const sp1 = getUnifiedSpeakingSets(1)
+  const sp2 = getUnifiedSpeakingSets(2)
+  const sp3 = getUnifiedSpeakingSets(3)
+  assert.ok(sp1.length >= 7)
+  assert.ok(sp2.length >= 9)
+  assert.ok(sp3.length >= 7)
+  // Verify Bug #8 fix: all Part 1 & Part 3 speaking practice questions and Part 2 cue card topics are hydrated
+  const p1PracticeCount = sp1.slice(1).reduce((acc, s) => acc + (s.questions?.length || 0), 0)
+  const p3PracticeCount = sp3.slice(1).reduce((acc, s) => acc + (s.questions?.length || 0), 0)
+  assert.equal(p1PracticeCount, 48, 'Part 1 practice bank should expose all 48 questions')
+  assert.equal(p3PracticeCount, 36, 'Part 3 practice bank should expose all 36 questions')
+  for (const s of sp2.slice(1)) {
+    assert.ok(s.prompt && s.prompt.startsWith('Describe '), `Part 2 ${s.id} should preserve cueCard.topic`)
+    assert.ok(Array.isArray(s.roundingOff) && s.roundingOff.length >= 2, `Part 2 ${s.id} should preserve roundingOff array`)
+  }
+  // Verify Bug #4/#11 fix: optionBank is hydrated for headings, featureBank, wordBank, endingsBank
+  const acReadingAll = [1, 2, 3].flatMap((p) => getUnifiedReadingSets(p, false))
+  const ac4 = acReadingAll.find((s) => s.id === 'rp-ac-4')
+  assert.ok(ac4.groups.some((g) => g.optionBankKind === 'wordbank' && g.optionBank.length === 9))
+  const ac3 = acReadingAll.find((s) => s.id === 'rp-ac-3')
+  assert.ok(ac3.groups.some((g) => g.optionBankKind === 'headings' && g.optionBank.length === 8))
+  assert.ok(ac3.groups.some((g) => g.optionBankKind === 'matching-features' && g.optionBank.length === 4))
+  const ac5 = acReadingAll.find((s) => s.id === 'rp-ac-5')
+  assert.ok(ac5.groups.some((g) => g.optionBankKind === 'sentence-endings' && g.optionBank.length === 7))
 })
 
-test('all 25 Academic and 25 General Training simulated tests resolve lazily with 40L/40R/2W/3S and valid grading', async () => {
+test('all 10 Academic and 10 General Training flagship simulated tests resolve with 40L/40R/2W/3S and valid grading', async () => {
   for (const isGt of [false, true]) {
     const catalog = getUnifiedMockTests(isGt)
-    assert.equal(catalog.length, 25)
+    assert.equal(catalog.length, 10)
     for (const entry of catalog.slice(3)) {
       const resolved = await resolveUnifiedMockTest(entry.id, isGt)
       assert.equal(resolved.number, entry.number)
@@ -198,6 +219,9 @@ test('all 25 Academic and 25 General Training simulated tests resolve lazily wit
       assert.ok(resolved.speakingData?.part1?.questions?.length >= 4, `${entry.id} speaking p1`)
       assert.ok(resolved.speakingData?.part2?.bullets?.length >= 4, `${entry.id} speaking p2`)
       assert.ok(resolved.speakingData?.part3?.questions?.length >= 4, `${entry.id} speaking p3`)
+      assert.ok(resolved.speakingData?.audioTracks?.part1?.src, `${entry.id} speaking p1 audio track`)
+      assert.ok(resolved.speakingData?.audioTracks?.part2?.src, `${entry.id} speaking p2 audio track`)
+      assert.ok(resolved.speakingData?.audioTracks?.part3?.src, `${entry.id} speaking p3 audio track`)
 
       const lItems = resolved.listeningPapers.flatMap((p) => p.items)
       const rItems = resolved.readingPapers.flatMap((p) => p.items)
@@ -293,6 +317,7 @@ test('part Study bookmarks open the real example without leaving the page', asyn
   assert.match(readingHub, /By question type/)
   assert.match(readingHub, /Diagram labelling/)
   assert.match(readingHub, /Summary completion/)
+  assert.doesNotMatch(readingHub, /Content next/, 'All 12 Academic Reading formats must have playable sets')
 })
 
 test('all REF_PART_INTROS inline annotations match verbatim in order and audio ranges stay in bounds', () => {

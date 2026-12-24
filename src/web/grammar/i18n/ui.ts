@@ -155,7 +155,7 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
       ielts: {
         title: 'IELTS Grammar',
         subtitle: 'Focused exam grammar built on top of Essential Grammar for Band 7+ Writing and Speaking.',
-        tileMeta: 'Band 7+ patterns · Coming soon',
+        tileMeta: '8 Band 7+ chapters · 32 drills',
         items: [
           { code: '01', title: 'Task 1 trends and comparisons', detail: 'rose sharply vs. a sharp rise, while / whereas, passive process steps' },
           { code: '02', title: 'Complex clauses and concession', detail: 'although / despite, relative clauses, participle reductions for Task 2' },
@@ -245,7 +245,7 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
       ielts: {
         title: 'IELTS 文法',
         subtitle: '基礎英文法を土台に、IELTS Writing・SpeakingでBand 7+を狙う実践文法。',
-        tileMeta: 'Band 7+ 表現 · 準備中',
+        tileMeta: 'Band 7+ 全8章 · 32問ドリル',
         items: [
           { code: '01', title: 'Task 1 の変化と比較の表し方', detail: 'rose sharply と a sharp rise、while / whereas、プロセスの受動態' },
           { code: '02', title: '複文と譲歩の自然な組み立て', detail: 'although / despite、関係詞、Task 2 で効く分詞構文' },
@@ -335,7 +335,7 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
       ielts: {
         title: 'IELTS व्याकरण',
         subtitle: 'आधारभूत व्याकरणमाथि आधारित, IELTS Band 7+ लेखाइ र बोलाइका लागि विशेष व्याकरण।',
-        tileMeta: 'Band 7+ ढाँचा · छिट्टै आउँदैछ',
+        tileMeta: 'Band 7+ ८ अध्याय · ३२ अभ्यास',
         items: [
           { code: '01', title: 'Task 1 तुलना र परिवर्तनका ढाँचा', detail: 'rose sharply vs. a sharp rise, while / whereas, passive process steps' },
           { code: '02', title: 'जटिल वाक्य र सन्तुलित तर्क', detail: 'although / despite, relative clauses, Task 2 participle reductions' },
@@ -425,7 +425,7 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
       ielts: {
         title: 'IELTS 语法',
         subtitle: '在核心英语语法基础上，专为雅思写作与口语 7 分以上打造的精准语法。',
-        tileMeta: '7分+高频句型 · 即将上线',
+        tileMeta: '7分+ 全8章 · 32道实战题',
         items: [
           { code: '01', title: '小作文趋势与对比表达', detail: 'rose sharply 与 a sharp rise、while / whereas、流程图被动语态' },
           { code: '02', title: '复合从句与让步结构', detail: 'although / despite、定语从句、大作文分词简化结构' },
@@ -515,7 +515,7 @@ export const GRAMMAR_UI: Record<GrammarLang, GrammarUiCopy> = {
       ielts: {
         title: 'IELTS 문법',
         subtitle: '핵심 영문법을 바탕으로 IELTS 라이팅과 스피킹 Band 7+를 위한 실전 문법을 정리해요.',
-        tileMeta: 'Band 7+ 패턴 · 준비 중',
+        tileMeta: 'Band 7+ 8개 챕터 · 32개 드릴',
         items: [
           { code: '01', title: 'Task 1 추세와 비교 표현', detail: 'rose sharply vs. a sharp rise, while / whereas, 공정 수동태' },
           { code: '02', title: '복합절과 양보 구문', detail: 'although / despite, 관계절, Task 2 분사 구문 축약' },

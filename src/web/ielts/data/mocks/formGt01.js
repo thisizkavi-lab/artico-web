@@ -56,7 +56,7 @@ export const FORM_GT_01 = {
         context: 'Everyday telephone enquiry about reserving a half-size vegetable plot',
         accentNote: 'British & Australian voices · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the allotment reservation notes below. Obey the exact word and number limit shown for each blank.',
-        audio: 'audio/ielts/sim/sim2-p1.m4a',
+        audio: 'audio/ielts/sim/sim2-p1.mp3',
         transcript: [
           {
             id: 's2-p1-a',
@@ -239,7 +239,7 @@ export const FORM_GT_01 = {
         context: 'Single-speaker civic orientation covering procedures and five volunteer zones',
         accentNote: 'American coordinator · Single-play exam lock',
         instructions: 'Questions 11-15: Choose the correct letter, A, B, or C. Questions 16-20: Match each volunteer zone to its main duty.',
-        audio: 'audio/ielts/sim/sim2-p2.m4a',
+        audio: 'audio/ielts/sim/sim2-p2.mp3',
         transcript: [
           {
             id: 's2-p2-a',
@@ -427,7 +427,7 @@ export const FORM_GT_01 = {
         context: 'Three-speaker workplace research tutorial evaluating five nursing training modules',
         accentNote: 'British, Australian & American speakers · Single-play exam lock',
         instructions: 'Questions 21-25: Choose the correct letter, A, B, or C. Questions 26-30: Match each onboarding module to its recommended change.',
-        audio: 'audio/ielts/sim/sim2-p3.m4a',
+        audio: 'audio/ielts/sim/sim2-p3.mp3',
         transcript: [
           {
             id: 's2-p3-a',
@@ -615,7 +615,7 @@ export const FORM_GT_01 = {
         context: 'Continuous civil engineering lecture on bridge cables, corrosion control, and aerodynamics',
         accentNote: 'Australian lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim/sim2-p4.m4a',
+        audio: 'audio/ielts/sim/sim2-p4.mp3',
         transcript: [
           {
             id: 's2-p4-a',
@@ -1495,7 +1495,7 @@ In conclusion, while formal attire still serves a clear purpose in specific clie
     part1: {
       topic: 'Daily work, community spaces & weekends',
       voiceKey: 'UK-F2',
-      audio: 'audio/ielts/v2/sim-gt01-sp1.m4a',
+      audio: 'audio/ielts/v2/sim-gt01-sp1.mp3',
       questions: [
         'Do you currently work or study, and what does a typical weekday morning look like for you?',
         'Are there any public spaces in your neighbourhood, such as libraries or community centres, that people use often?',
@@ -1506,7 +1506,7 @@ In conclusion, while formal attire still serves a clear purpose in specific clie
     part2: {
       topic: 'Describe a practical project or task you completed together with another person.',
       voiceKey: 'UK-F2',
-      audio: 'audio/ielts/v2/sim-gt01-sp2.m4a',
+      audio: 'audio/ielts/v2/sim-gt01-sp2.mp3',
       bullets: [
         'What the project or task was and why you needed to do it',
         'Who you worked with and how you divided the responsibilities',
@@ -1517,7 +1517,7 @@ In conclusion, while formal attire still serves a clear purpose in specific clie
     part3: {
       topic: 'Teamwork, workplace culture & practical skills in society',
       voiceKey: 'UK-F2',
-      audio: 'audio/ielts/v2/sim-gt01-sp3.m4a',
+      audio: 'audio/ielts/v2/sim-gt01-sp3.mp3',
       questions: [
         'Why do some people prefer working independently on practical tasks even when a team could finish faster?',
         'How have everyday workplace expectations, such as dress codes and flexible hours, changed compared with your parents\' generation?',

@@ -28,6 +28,41 @@ import {
   IconX,
 } from './RefIcons.jsx'
 
+const ACOUSTIC_DECODING_TIPS = {
+  1: {
+    title: 'Part 1 Acoustic Decoding: Names, Numbers & Self-Corrections',
+    points: [
+      'Expect double letters ("double T") and zero spoken as "oh" in British/Australian postcodes and phone numbers.',
+      'Never stop listening after the first figure or day: pivot cues ("Wait, sorry...", "Actually, we moved that to...") replace the initial distractor.',
+      'Check singular vs. plural -s by reading the grammar word right before the blank ("a" vs. bare noun).',
+    ],
+  },
+  2: {
+    title: 'Part 2 Acoustic Decoding: Anchors, Compass & Old Locations',
+    points: [
+      'Lock onto the entrance or starting anchor before the audio starts, then trace left/right/opposite/adjacent as the speaker walks.',
+      'Watch past-tense traps ("used to be the cafe, which is now...") that describe where a building was before redevelopment.',
+      'In British/Australian non-rhotic accents, trailing /r/ softens ("far" sounds like "fah", "park" like "pahk") unless linked to a following vowel.',
+    ],
+  },
+  3: {
+    title: 'Part 3 Acoustic Decoding: Polite Veto & Consensus',
+    points: [
+      'In student-tutor discussions, an early idea is frequently tested and rejected ("That sounds appealing, though...", "True, except...").',
+      'Track who holds authority: a tutor gently steering students away from a proposal almost always overrides the student\'s first draft.',
+      'Listen for synonym swaps between audio and options ("too costly" -> "budget limit"; "contrast between two sites" -> "their differences").',
+    ],
+  },
+  4: {
+    title: 'Part 4 Acoustic Decoding: Continuous Lecture Signposts',
+    points: [
+      'Part 4 has zero mid-part pause. Read all 10 notes during the opening 30 seconds and circle structural headings ("Early history", "Maintenance").',
+      'Lecturers switch from bullet to bullet with explicit signposts ("Turning now to...", "A second difficulty arises...", "Finally...").',
+      'Predict the exact word class (noun, adjective, number) needed in each gap before the lecturer reaches that section.',
+    ],
+  },
+}
+
 function AnnotatedText({ text, marks }) {
   if (!marks) return text
   const list = Array.isArray(marks[0]) ? marks : [marks]
@@ -702,6 +737,17 @@ export function RefListeningView({ part, practice = false, track = 'academic' })
           )}
         </aside>
       </div>
+
+      {!practice && ACOUSTIC_DECODING_TIPS[part] && (
+        <aside className="iec-study-callout" aria-label={ACOUSTIC_DECODING_TIPS[part].title}>
+          <h3>{ACOUSTIC_DECODING_TIPS[part].title}</h3>
+          <ul>
+            {ACOUSTIC_DECODING_TIPS[part].points.map((pt) => (
+              <li key={pt}>{pt}</li>
+            ))}
+          </ul>
+        </aside>
+      )}
     </section>
   )
 }

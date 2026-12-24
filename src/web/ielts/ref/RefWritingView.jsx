@@ -190,6 +190,95 @@ const CHART_COMPONENTS = {
   comparison: RefBarChart,
 }
 
+const TASK1_VISUAL_ARCHETYPES = [
+  {
+    id: 'line',
+    label: 'Line Graph',
+    overview: 'Lead with overall direction, crossover points, and largest vs. smallest gap across the time span (no raw figures in the overview).',
+    tense: 'Past simple for completed years; future projection verbs ("is projected to") if dates extend ahead.',
+    pitfall: 'Listing every data point chronologically year by year instead of grouping rising vs. falling lines.',
+  },
+  {
+    id: 'bar',
+    label: 'Bar Chart',
+    overview: 'Distinguish dynamic (two+ years: trends & reversals) from static (one year: top vs. bottom categories and widest gaps).',
+    tense: 'Present simple for timeless static snapshots; past simple when survey years are named.',
+    pitfall: 'Using change verbs ("increased", "grew") on a single-year static bar chart.',
+  },
+  {
+    id: 'pie',
+    label: 'Pie Chart',
+    overview: 'Name the dominant slice(s) and the biggest share gain or loss between the two charts.',
+    tense: 'Proportion verbs ("accounted for", "made up", "represented") + fractions ("just over a third").',
+    pitfall: 'Repeating "%" in every clause instead of combining shares and proportions.',
+  },
+  {
+    id: 'table',
+    label: 'Data Table',
+    overview: 'Group rows/columns by extremes (highest, lowest, outliers) rather than reciting every cell.',
+    tense: 'Comparatives and superlatives ("more than double", "the lowest figure across all five cities").',
+    pitfall: 'Copying every cell mechanically until you run out of time before Task 2.',
+  },
+  {
+    id: 'process',
+    label: 'Process Diagram',
+    overview: 'State total stages, starting raw material, final output, and whether the process is linear or cyclical.',
+    tense: 'Present simple passive ("are crushed", "is heated", "is then filtered") with clean sequencers.',
+    pitfall: 'Skipping an intermediate stage or writing in active personal commands ("First, you wash...").',
+  },
+  {
+    id: 'map',
+    label: 'Before / After Map',
+    overview: 'Summarise the main transformation (e.g. industrial -> residential/leisure) and what stayed unchanged.',
+    tense: 'Past simple / present perfect passive ("was demolished", "has been replaced by") + compass bearings.',
+    pitfall: 'Describing the two maps separately without explicitly stating what replaced what.',
+  },
+  {
+    id: 'mixed',
+    label: 'Mixed Visuals',
+    overview: 'Write one unified two-sentence overview connecting the headline trend of Visual 1 with Visual 2.',
+    tense: 'Match each visual\'s time frame; dedicate Body 1 cleanly to Visual 1 and Body 2 to Visual 2.',
+    pitfall: 'Writing an overview that covers only the first chart and ignores the second visual.',
+  },
+]
+
+function Task1ArchetypeStrip() {
+  const [picked, setPicked] = useState('line')
+  const cur = TASK1_VISUAL_ARCHETYPES.find((a) => a.id === picked) || TASK1_VISUAL_ARCHETYPES[0]
+  return (
+    <aside className="iec-study-callout" aria-label="All 7 Academic Task 1 visual archetypes">
+      <h3>All 7 Academic Task 1 visual types</h3>
+      <div className="iec-archetype-pills" role="tablist" aria-label="Choose visual archetype">
+        {TASK1_VISUAL_ARCHETYPES.map((a) => (
+          <button
+            key={a.id}
+            type="button"
+            role="tab"
+            aria-selected={picked === a.id}
+            onClick={() => setPicked(a.id)}
+          >
+            {a.label}
+          </button>
+        ))}
+      </div>
+      <dl className="iec-archetype-dl">
+        <div>
+          <dt>Overview formula</dt>
+          <dd>{cur.overview}</dd>
+        </div>
+        <div>
+          <dt>Grammar &amp; tense</dt>
+          <dd>{cur.tense}</dd>
+        </div>
+        <div>
+          <dt>Band 6 pitfall to avoid</dt>
+          <dd>{cur.pitfall}</dd>
+        </div>
+      </dl>
+    </aside>
+  )
+}
+
 function WritingStudyView({ kind, lesson }) {
   const sampleRef = useRef(null)
   const [step, setStep] = useState(0)
@@ -532,6 +621,7 @@ export function RefWritingView({ part, practice = false, track = 'academic' }) {
         </div>
       )}
       <WritingStudyView key={`${kind}-${isGt}`} kind={kind} lesson={WRITING_LESSONS[kind]} />
+      {part === 1 && !isGt && <Task1ArchetypeStrip />}
     </>
   )
 }

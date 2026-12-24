@@ -103,7 +103,7 @@ test('IELTS v2 official 2026 scoring, conversion tables, criteria rounding, and 
   assert.equal(isQuestionCorrect({ kind: 'gap', maxWords: 1, answer: 'Whitfield' }, 'Mr Whitfield'), false)
 
   // BASE_URL-safe audio URL resolver never starts with bare /audio when mounted under subpath
-  assert.ok(resolveIeltsAudioUrl('audio/ielts/v2/lp-p1-1.m4a').endsWith('audio/ielts/v2/lp-p1-1.m4a'))
+  assert.ok(resolveIeltsAudioUrl('audio/ielts/v2/lp-p1-1.mp3').endsWith('audio/ielts/v2/lp-p1-1.mp3'))
 })
 
 test('IELTS v2 storage persists track, plan, completed lessons, practice, guided, and mock attempts across reloads', () => {

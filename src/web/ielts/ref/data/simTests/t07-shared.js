@@ -31,7 +31,7 @@ export const SIM_07_SHARED = {
         accentNote: 'British dental receptionist & American caller - Single-play exam lock',
         instructions:
           'Questions 1-10: Complete the patient registration form below. Write ONE WORD AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim07-p1.m4a',
+        audio: 'audio/ielts/sim25/sim07-p1.mp3',
         transcript: [
           {
             id: 's07-p1-t1',
@@ -271,7 +271,7 @@ export const SIM_07_SHARED = {
         accentNote: 'Australian gallery host - Single-play exam lock',
         instructions:
           'Questions 11-14: Choose the correct letter, A, B or C. Questions 15-20: Label the floorplan below by choosing the correct letter, A-G.',
-        audio: 'audio/ielts/sim25/sim07-p2.m4a',
+        audio: 'audio/ielts/sim25/sim07-p2.mp3',
         visual: {
           kind: 'listening-map',
           title: 'Maritime Museum Ground Floor',
@@ -560,7 +560,7 @@ export const SIM_07_SHARED = {
         accentNote: 'Irish & British students - Single-play exam lock',
         instructions:
           'Questions 21-25: Choose the correct letter, A, B or C. Questions 26-30: Match each sampling step to the protocol decision agreed by the students.',
-        audio: 'audio/ielts/sim25/sim07-p3.m4a',
+        audio: 'audio/ielts/sim25/sim07-p3.mp3',
         transcript: [
           {
             id: 's07-p3-t1',
@@ -804,7 +804,7 @@ export const SIM_07_SHARED = {
         context: 'Glaciology lecture explaining how deep polar ice preserves prehistoric atmospheres and climate cycles',
         accentNote: 'British glaciology lecturer - Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim07-p4.m4a',
+        audio: 'audio/ielts/sim25/sim07-p4.mp3',
         transcript: [
           {
             id: 's07-p4-t1',
@@ -1020,7 +1020,7 @@ export const SIM_07_SHARED = {
     part1: {
       topic: 'Weather and seasons',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim07-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim07-sp1.mp3',
       questions: [
         'What is the weather usually like in your hometown during this time of year?',
         'Which season of the year do you enjoy the most, and why?',
@@ -1033,7 +1033,7 @@ export const SIM_07_SHARED = {
       topic: 'A journey delayed by unexpected weather',
       prompt: 'Describe a journey that was delayed or changed by unexpected weather.',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim07-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim07-sp2.mp3',
       bullets: [
         'Where you were travelling to and how you were making the journey',
         'What unexpected weather occurred along the way',
@@ -1045,7 +1045,7 @@ export const SIM_07_SHARED = {
     part3: {
       topic: 'Transport resilience and climate adaptation',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim07-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim07-sp3.mp3',
       questions: [
         'Why do rail networks and airports often struggle to keep running during sudden heatwaves or heavy storms?',
         'Should governments spend more on upgrading existing transport infrastructure for extreme weather or on emergency response after disruptions?',

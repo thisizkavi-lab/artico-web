@@ -45,7 +45,7 @@ export const SIM_08_SHARED = {
         context: 'Telephone call from a dog owner booking an August stay at a countryside boarding kennel',
         accentNote: 'British kennel receptionist & American caller · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the kennel booking form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim08-p1.m4a',
+        audio: 'audio/ielts/sim25/sim08-p1.mp3',
         transcript: [
           {
             id: 's08-p1-t1',
@@ -278,7 +278,7 @@ export const SIM_08_SHARED = {
         context: 'Festival coordinator briefing volunteers and early visitors on logistics, photography rules, and five programme venues',
         accentNote: 'Irish festival coordinator · Single-play exam lock',
         instructions: 'Questions 11-15: Choose the correct letter, A, B, or C. Questions 16-20: Match each festival venue to the feature or highlight taking place there.',
-        audio: 'audio/ielts/sim25/sim08-p2.m4a',
+        audio: 'audio/ielts/sim25/sim08-p2.mp3',
         transcript: [
           {
             id: 's08-p2-t1',
@@ -504,7 +504,7 @@ export const SIM_08_SHARED = {
         context: 'Chemistry undergraduates reviewing pilot extraction trials and five recycling methods with their laboratory supervisor',
         accentNote: 'Three British academic speakers · Single-play exam lock',
         instructions: 'Questions 21-24: Choose the correct letter, A, B, or C. Question 25: Choose TWO letters, A-E. Questions 26-30: Match each recycling method to Dr Grant\'s verdict.',
-        audio: 'audio/ielts/sim25/sim08-p3.m4a',
+        audio: 'audio/ielts/sim25/sim08-p3.mp3',
         transcript: [
           {
             id: 's08-p3-t1',
@@ -752,7 +752,7 @@ export const SIM_08_SHARED = {
         context: 'Ecology lecture exploring monarch butterfly navigation, overwintering biology, host plants, and conservation monitoring',
         accentNote: 'American ecology professor · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim08-p4.m4a',
+        audio: 'audio/ielts/sim25/sim08-p4.mp3',
         transcript: [
           {
             id: 's08-p4-t1',
@@ -968,7 +968,7 @@ export const SIM_08_SHARED = {
     part1: {
       topic: 'Reading habits',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim08-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim08-sp1.mp3',
       questions: [
         'Do you prefer reading printed books, or do you mostly read on a screen?',
         'What kinds of books or stories did you enjoy reading when you were a child?',
@@ -988,12 +988,12 @@ export const SIM_08_SHARED = {
       ],
       followUp: 'Have you recommended this book or article to anyone else since reading it?',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim08-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim08-sp2.mp3',
     },
     part3: {
       topic: 'Reading culture and deep attention today',
       voiceKey: 'EXAMINER',
-      audio: 'audio/ielts/sim25/sim08-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim08-sp3.mp3',
       questions: [
         'Why do you think many adults find it harder today to read a long book without checking their phones?',
         'In what ways does reading long-form non-fiction develop different thinking skills from skimming short news summaries?',

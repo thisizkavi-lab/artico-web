@@ -33,42 +33,49 @@ import {
   IconPenLine,
 } from './RefIcons.jsx'
 
+function setTextSignature(s) {
+  const groupDirs = (s.groups || []).map((g) => `${g.kind || ''} ${g.direction || ''}`).join(' ')
+  const rawKinds = (s.allKinds || []).join(' ')
+  const itemKinds = (s.items || []).map((q) => q.kind || '').join(' ')
+  return `${s.category || ''} ${s.formats || ''} ${rawKinds} ${itemKinds} ${groupDirs}`
+}
+
 const LISTENING_Q_TYPES = [
   {
     id: 'note-form',
     label: 'Note & form completion',
     desc: 'Fill missing details, names, dates, and figures within strict word limits.',
-    match: (s) => /form|note/i.test(s.category || ''),
+    match: (s) => /\b(form|note|gap)\b/i.test(setTextSignature(s)),
   },
   {
     id: 'matching',
     label: 'Matching information to categories',
     desc: 'Match speakers, opinions, or features to a lettered list of options.',
-    match: (s) => /match/i.test(s.category || '') || /match/i.test(s.formats || ''),
+    match: (s) => /match/i.test(setTextSignature(s)),
   },
   {
     id: 'mcq',
     label: 'Multiple choice',
     desc: 'Single-choice and Choose TWO questions testing paraphrased detail and attitude.',
-    match: (s) => /multiple/i.test(s.category || ''),
+    match: (s) => /\b(multiple|mcq|multi)\b/i.test(setTextSignature(s)),
   },
   {
     id: 'table',
     label: 'Table completion',
     desc: 'Track row and column headers in sequence while filtering distractors.',
-    match: (s) => /table/i.test(s.category || ''),
+    match: (s) => /\btable\b/i.test(setTextSignature(s)),
   },
   {
     id: 'flowchart',
     label: 'Flow chart completion',
     desc: 'Follow stages of a procedure or study step by step as speakers describe it.',
-    match: (s) => /flow/i.test(s.category || '') || /flow/i.test(s.formats || ''),
+    match: (s) => /flow/i.test(setTextSignature(s)),
   },
   {
     id: 'map',
     label: 'Map & plan labelling',
     desc: 'Follow spoken spatial directions across clean architectural plans and maps.',
-    match: (s) => /map|plan|diagram/i.test(s.category || ''),
+    match: (s) => /\b(map|plan)\b/i.test(setTextSignature(s)),
   },
 ]
 
@@ -77,73 +84,73 @@ const READING_Q_TYPES = [
     id: 'tfng',
     label: 'True / False / Not Given',
     desc: 'Verify factual statements against the text without assuming unstated details.',
-    match: (s) => /true\s*\/\s*false/i.test(s.category || ''),
+    match: (s) => /true\s*\/\s*false|\btfng\b|identifying information/i.test(setTextSignature(s)),
   },
   {
     id: 'match-info',
     label: 'Matching information to paragraphs',
     desc: 'Locate which labelled paragraph or text contains a specific detail or example.',
-    match: (s) => /matching information/i.test(s.category || ''),
+    match: (s) => /matching information|matching-info/i.test(setTextSignature(s)),
   },
   {
     id: 'mcq',
     label: 'Multiple choice',
     desc: 'Distinguish precise main ideas and implications from close distractors.',
-    match: (s) => /multiple/i.test(s.category || ''),
+    match: (s) => /\b(multiple|mcq|multi)\b/i.test(setTextSignature(s)),
   },
   {
     id: 'note',
     label: 'Note completion',
     desc: 'Complete structured exam notes using exact words from the passage.',
-    match: (s) => /note|form/i.test(s.category || ''),
+    match: (s) => /\b(note|form|gap)\b/i.test(setTextSignature(s)),
   },
   {
     id: 'ynng',
     label: 'Yes / No / Not Given',
     desc: "Judge whether claims agree with the writer's views and attitudes.",
-    match: (s) => /yes\s*\/\s*no/i.test(s.category || ''),
+    match: (s) => /yes\s*\/\s*no|\bynng\b|writer's views/i.test(setTextSignature(s)),
   },
   {
     id: 'headings',
     label: 'Matching headings to paragraphs',
     desc: 'Match Roman numeral headings (i-viii) to the central idea of each paragraph.',
-    match: (s) => /heading/i.test(s.category || ''),
+    match: (s) => /heading/i.test(setTextSignature(s)),
   },
   {
     id: 'match-cat',
     label: 'Matching information to categories',
     desc: 'Link theories, findings, or attributes to specific researchers, dates, or groups.',
-    match: (s) => /feature|categor/i.test(s.category || ''),
+    match: (s) => /feature|matching-features|categor/i.test(setTextSignature(s)),
   },
   {
     id: 'summary',
     label: 'Summary completion',
     desc: 'Fill gaps in a condensed summary using passage words or a lettered word bank.',
-    match: (s) => /summary/i.test(s.category || ''),
+    match: (s) => /summary|wordbank/i.test(setTextSignature(s)),
   },
   {
     id: 'sentence',
     label: 'Sentence completion',
     desc: 'Complete unfinished statements grammatically with exact words from the text.',
-    match: (s) => /sentence completion/i.test(s.category || ''),
+    match: (s) => /sentence completion/i.test(setTextSignature(s)),
   },
   {
     id: 'short',
     label: 'Short answer',
     desc: 'Answer direct factual questions within a strict word or number limit.',
-    match: (s) => /short answer/i.test(s.category || ''),
+    match: (s) => /short.?answer|\bshort\b/i.test(setTextSignature(s)),
   },
   {
     id: 'diagram',
     label: 'Diagram labelling',
     desc: 'Match technical descriptions in the passage to labelled parts of a schematic.',
-    match: (s) => /diagram/i.test(s.category || ''),
+    match: (s) => /diagram/i.test(setTextSignature(s)),
   },
   {
     id: 'endings',
     label: 'Matching sentence endings',
     desc: 'Pair sentence stems with the only ending that stays true to the text.',
-    match: (s) => /ending/i.test(s.category || ''),
+    match: (s) => /ending|sentence-endings/i.test(setTextSignature(s)),
   },
 ]
 
@@ -333,6 +340,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
 
   const { name, unit, parts, imageKey } = meta
   const testMeta = SKILL_FULL_TEST_META[skill] || SKILL_FULL_TEST_META.listening
+  const fullTestCount = useMemo(() => getUnifiedMockTests(isGt).length, [isGt])
 
   return (
     <div className="index-page cdi-practice-hub">
@@ -354,7 +362,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
       <div className="cdi-hub-intro-row">
         <p className="cdi-hub-sub">
           {viewMode === 'tests'
-            ? `25 full computer-delivered ${name.toLowerCase()} tests (${testMeta.spec}). Pick any test in mock or training mode.`
+            ? `${fullTestCount} full computer-delivered ${name.toLowerCase()} tests (${testMeta.spec}). Pick any test in mock or training mode.`
             : skill === 'reading'
               ? 'Drill one question type at a time in the exact computer-delivered exam layout, or take a full Reading test.'
               : skill === 'listening'
@@ -389,7 +397,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
                 aria-selected={viewMode === 'tests'}
                 onClick={() => setViewMode('tests')}
               >
-                Full tests (25)
+                Full tests ({fullTestCount})
               </button>
             </>
           )}
@@ -417,7 +425,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
                 aria-selected={viewMode === 'tests'}
                 onClick={() => setViewMode('tests')}
               >
-                Full tests (25)
+                Full tests ({fullTestCount})
               </button>
             </>
           )}
@@ -437,7 +445,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
                 aria-selected={viewMode === 'tests'}
                 onClick={() => setViewMode('tests')}
               >
-                Full tests (25)
+                Full tests ({fullTestCount})
               </button>
             </>
           )}
@@ -457,7 +465,7 @@ export function RefPracticeHub({ skill, track, initialTab = null }) {
                 aria-selected={viewMode === 'tests'}
                 onClick={() => setViewMode('tests')}
               >
-                Full tests (25)
+                Full tests ({fullTestCount})
               </button>
             </>
           )}
@@ -599,6 +607,7 @@ export function RefPartPracticePicker({ skill, part, track, sets = [] }) {
   const partSummary = partEntry ? partEntry[1] : ''
   const showTypeLink = skill === 'listening' || skill === 'reading'
   const testMeta = SKILL_FULL_TEST_META[skill] || SKILL_FULL_TEST_META.listening
+  const fullTestCount = useMemo(() => getUnifiedMockTests(isGt).length, [isGt])
 
   return (
     <section className={`cdi-part-picker ${skill}`} aria-label={`${meta.unit} ${part} practice sets`}>
@@ -646,7 +655,7 @@ export function RefPartPracticePicker({ skill, part, track, sets = [] }) {
         <div className="iec-section-bar">
           <h2>Full {meta.name.toLowerCase()} tests</h2>
           <a className="iec-inline-link" href={refSkillHref(skill, 'practice', { tab: 'tests', track })}>
-            All 25 tests <IconArrowRight size={15} />
+            All {fullTestCount} tests <IconArrowRight size={15} />
           </a>
         </div>
         <p className="iec-section-sub">

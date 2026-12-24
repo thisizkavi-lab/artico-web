@@ -7,7 +7,8 @@ const VocabularyCountriesLesson = lazy(() => import('./VocabularyCountriesLesson
 const VocabularyNumbersLesson = lazy(() => import('./VocabularyNumbersLesson'))
 const VocabularyTopicLesson = lazy(() => import('./VocabularyTopicLesson'))
 const VocabularyPractice = lazy(() => import('./VocabularyPractice'))
-const ToeicLexiconPrototype = lazy(() => import('./toeic/lexicon/ToeicLexiconPrototype'))
+const ToeicLexiconApp = lazy(() => import('./toeic/lexicon/ToeicLexiconApp'))
+const IeltsLexiconApp = lazy(() => import('./ielts/lexicon/IeltsLexiconApp'))
 import Glyph from './Glyph'
 import VocabularyTopicStamp from './VocabularyTopicStamp'
 import { vocabularyTopicTitle } from './vocabularyTopicTitles'
@@ -238,7 +239,7 @@ function VocabularyIndex({ japanese, from, tab }) {
             <div className="vl-choice-copy">
               <h2>{origin.lexiconTab}</h2>
               <p className="vl-choice-meta">
-                {from === 'toeic' ? 'Decision cards · Prototype' : 'Academic packs · Coming soon'}
+                {from === 'toeic' ? '24 chapters · 2,132 entries' : '10 packs · 100 academic entries'}
               </p>
               <svg className="vl-choice-arrow" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7" />
@@ -256,7 +257,17 @@ function VocabularyIndex({ japanese, from, tab }) {
     if (from === 'toeic') {
       return (
         <Suspense fallback={<div className="aw-page vl-page" aria-busy="true" />}>
-          <ToeicLexiconPrototype backHref={vocabularyIndexHref(from)} />
+          <ToeicLexiconApp backHref={vocabularyIndexHref(from)} />
+        </Suspense>
+      )
+    }
+    if (from === 'ielts') {
+      return (
+        <Suspense fallback={<div className="aw-page vl-page" aria-busy="true" />}>
+          <IeltsLexiconApp
+            backHref={vocabularyIndexHref(from)}
+            coreHref={vocabularyIndexHref(from, 'core')}
+          />
         </Suspense>
       )
     }

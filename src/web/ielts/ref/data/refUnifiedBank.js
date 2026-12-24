@@ -99,38 +99,88 @@ function formatChoiceDisplay(q) {
   return q.options
 }
 
-function groupV2Questions(questions, transcriptOrPassage, isListening) {
+function normalizeBankEntries(rawBank) {
+  if (!Array.isArray(rawBank) || !rawBank.length) return null
+  return rawBank.map((item, idx) => {
+    if (typeof item === 'string') {
+      return { letter: String.fromCharCode(65 + idx), text: item }
+    }
+    return {
+      letter: String(item.letter || item.id || String.fromCharCode(65 + idx)),
+      text: String(item.text || item.word || item.label || ''),
+    }
+  })
+}
+
+function groupV2Questions(questions, transcriptOrPassage, isListening, sourceContainer = null) {
   const indexById = new Map()
   ;(transcriptOrPassage || []).forEach((item, idx) => {
     indexById.set(item.id, idx)
   })
 
+  const headingBank = normalizeBankEntries(sourceContainer?.headingBank)
+  const featureBank = normalizeBankEntries(sourceContainer?.featureBank)
+  const wordBank = normalizeBankEntries(sourceContainer?.wordBank)
+  const endingsBank = normalizeBankEntries(sourceContainer?.endingsBank)
+
   const groups = []
   let current = null
 
   for (const q of questions || []) {
-    const groupKind = q.kind === 'gap' || q.kind === 'table' || q.kind === 'short' ? 'completion' : q.kind
+    const groupKind =
+      q.kind === 'gap' || q.kind === 'table' || q.kind === 'short' || q.kind === 'diagram'
+        ? 'completion'
+        : q.kind
     const direction =
-      groupKind === 'completion'
-        ? 'Complete the notes below. Check the word limit shown for each answer.'
-        : q.kind === 'tfng'
-          ? 'Do the following statements agree with the information in the text? Choose Not Given if the information is missing.'
-          : q.kind === 'ynng'
-            ? "Do the following statements agree with the writer's views? Choose Not Given if the writer gives no opinion."
-            : q.kind === 'multi'
-              ? `Choose ${q.selectCount || 2} letters.`
-              : q.kind === 'headings'
-                ? 'Choose the correct heading for each paragraph.'
-                : q.kind === 'matching' || q.kind === 'matching-info' || q.kind === 'matching-features' || q.kind === 'sentence-endings'
-                  ? 'Match each item with the correct option.'
-                  : q.kind === 'map'
-                    ? 'Label the map using the letters shown.'
-                    : q.kind === 'wordbank'
-                      ? 'Complete the summary using the list of words.'
-                      : 'Choose the correct answer.'
+      q.kind === 'diagram'
+        ? 'Label the diagram below. Check the word limit shown for each answer.'
+        : q.kind === 'table'
+          ? 'Complete the table below. Check the word limit shown for each answer.'
+          : q.kind === 'short'
+            ? 'Answer the questions below. Check the word limit shown for each answer.'
+            : groupKind === 'completion'
+              ? 'Complete the notes below. Check the word limit shown for each answer.'
+              : q.kind === 'tfng'
+                ? 'Do the following statements agree with the information in the text? Choose Not Given if the information is missing.'
+                : q.kind === 'ynng'
+                  ? "Do the following statements agree with the writer's views? Choose Not Given if the writer gives no opinion."
+                  : q.kind === 'multi'
+                    ? `Choose ${q.selectCount || 2} letters.`
+                    : q.kind === 'headings'
+                      ? 'Choose the correct heading for each paragraph from the list of headings below.'
+                      : q.kind === 'matching' || q.kind === 'matching-info' || q.kind === 'matching-features' || q.kind === 'sentence-endings'
+                        ? 'Match each item with the correct option.'
+                        : q.kind === 'map'
+                          ? 'Label the map using the letters shown.'
+                          : q.kind === 'wordbank'
+                            ? 'Complete the summary using the list of words below.'
+                            : q.kind === 'flowchart'
+                              ? 'Complete the flow chart below. Check the word limit shown for each answer.'
+                              : 'Choose the correct answer.'
 
     if (!current || current.groupKind !== groupKind || current.direction !== direction) {
       current = { kind: q.kind, groupKind, direction, questions: [] }
+      if (q.kind === 'headings') {
+        current.headings = true
+        if (headingBank) {
+          current.optionBank = headingBank
+          current.optionBankTitle = 'List of Headings'
+          current.optionBankKind = 'headings'
+        }
+      } else if (q.kind === 'matching-features' && featureBank) {
+        current.optionBank = featureBank
+        current.optionBankTitle = 'List of Options'
+        current.optionBankKind = 'matching-features'
+      } else if (q.kind === 'wordbank' && wordBank) {
+        current.optionBank = wordBank
+        current.optionBankTitle = 'Word Bank'
+        current.optionBankKind = 'wordbank'
+        current.wordBank = wordBank.map((w) => w.text)
+      } else if (q.kind === 'sentence-endings' && endingsBank) {
+        current.optionBank = endingsBank
+        current.optionBankTitle = 'List of Endings'
+        current.optionBankKind = 'sentence-endings'
+      }
       groups.push(current)
     }
 
@@ -144,7 +194,9 @@ function groupV2Questions(questions, transcriptOrPassage, isListening) {
 
     const basePrompt = String(q.prompt || '').replace(/_{4,}/g, '_____')
     const promptText =
-      groupKind === 'completion' && q.limitHint ? `${basePrompt} (${q.limitHint.toLowerCase()})` : basePrompt
+      (groupKind === 'completion' || q.kind === 'flowchart') && q.limitHint && !basePrompt.toUpperCase().includes(q.limitHint.toUpperCase())
+        ? `${basePrompt} (${q.limitHint.toLowerCase()})`
+        : basePrompt
     const key = normaliseKeyString(q)
     current.questions.push({
       n: q.num,
@@ -158,6 +210,12 @@ function groupV2Questions(questions, transcriptOrPassage, isListening) {
       proof,
       paragraphId: q.paragraph,
       reason: q.why || q.paraphraseBridge || '',
+      paraphraseBridge: q.paraphraseBridge || '',
+      trapType: q.trapType || '',
+      remedialUnit: q.remedialUnit || '',
+      distractorQuote: q.distractorQuote || '',
+      maxWords: q.maxWords || null,
+      limitHint: q.limitHint || '',
     })
   }
 
@@ -196,15 +254,17 @@ export function isUnifiedAnswerCorrect(q, value) {
 
 export function adaptV2ListeningTask(task, setIndex, partNumber) {
   const audioTrack = buildV2AudioTrack(task.audio, task.transcript, task.id)
-  const groups = groupV2Questions(task.questions, task.transcript, true)
+  const groups = groupV2Questions(task.questions, task.transcript, true, task)
   const items = groups.flatMap((g) => g.questions)
-  const kinds = [...new Set((task.questions || []).map((q) => KIND_LABELS[q.kind] || q.kind))]
+  const rawKinds = [...new Set((task.questions || []).map((q) => q.kind).filter(Boolean))]
+  const kinds = [...new Set(rawKinds.map((k) => KIND_LABELS[k] || k))]
   return {
     id: task.id,
     setNumber: setIndex,
     part: partNumber,
     category: kinds[0] || 'Listening',
     formats: kinds.join(' & '),
+    allKinds: rawKinds,
     title: task.title,
     start: items[0]?.n || 1,
     audio: audioTrack,
@@ -216,15 +276,17 @@ export function adaptV2ListeningTask(task, setIndex, partNumber) {
 
 export function adaptV2ReadingTask(task, setIndex, partNumber) {
   const paragraphs = (task.passage || []).map((p) => p.text)
-  const groups = groupV2Questions(task.questions, task.passage, false)
+  const groups = groupV2Questions(task.questions, task.passage, false, task)
   const items = groups.flatMap((g) => g.questions)
-  const kinds = [...new Set((task.questions || []).map((q) => KIND_LABELS[q.kind] || q.kind))]
+  const rawKinds = [...new Set((task.questions || []).map((q) => q.kind).filter(Boolean))]
+  const kinds = [...new Set(rawKinds.map((k) => KIND_LABELS[k] || k))]
   return {
     id: task.id,
     setNumber: setIndex,
     part: partNumber,
     category: kinds[0] || 'Reading',
     formats: kinds.join(' & '),
+    allKinds: rawKinds,
     title: task.title,
     start: items[0]?.n || 1,
     paragraphs,
@@ -321,6 +383,23 @@ function modelToText(band8Model) {
   return ''
 }
 
+function normalizeChecks(task, fallback) {
+  if (Array.isArray(task?.selfAudit) && task.selfAudit.length) {
+    return task.selfAudit.map((a) => (typeof a === 'string' ? a : `${a.criterion}: ${a.check}`))
+  }
+  if (Array.isArray(task?.selfChecks) && task.selfChecks.length) return task.selfChecks
+  return fallback
+}
+
+function modelParagraphs(band8Model) {
+  if (!band8Model || !Array.isArray(band8Model.paragraphs)) return null
+  return band8Model.paragraphs.map((p, idx) =>
+    typeof p === 'string'
+      ? { label: `Paragraph ${idx + 1}`, text: p, examinerNote: '' }
+      : { label: p.label || `Paragraph ${idx + 1}`, text: p.text || '', examinerNote: p.examinerNote || '' }
+  )
+}
+
 export function getUnifiedWritingSets(part, isGt = false) {
   const { BM } = REF_WRITING_DATA
   const list = []
@@ -370,8 +449,12 @@ export function getUnifiedWritingSets(part, isGt = false) {
         minWords: t.minWords || 150,
         minutes: t.minutes || 20,
         visual: t.visual,
-        checks: t.selfChecks || GENERIC_T1_CHECKS,
+        checks: normalizeChecks(t, GENERIC_T1_CHECKS),
+        planningChecklist: t.planningChecklist || null,
+        band6Pitfall: t.band6Pitfall || null,
+        band8Paragraphs: modelParagraphs(t.band8Model),
         excerpt: modelToText(t.band8Model),
+        remedialUnit: t.remedialUnit || null,
       })
     })
     return list
@@ -386,6 +469,9 @@ export function getUnifiedWritingSets(part, isGt = false) {
       tasks: BM.letter.tasks,
       minWords: 150,
       minutes: 20,
+      register: 'Formal (Unknown Recipient)',
+      salutation: 'Dear Sir or Madam,',
+      signOff: 'Yours faithfully,',
       checks: BM.letter.checks,
       excerpt: BM.letter.excerpt,
     })
@@ -398,8 +484,15 @@ export function getUnifiedWritingSets(part, isGt = false) {
         tasks: t.bullets || null,
         minWords: t.minWords || 150,
         minutes: t.minutes || 20,
-        checks: t.selfChecks || BM.letter.checks,
+        register: t.register || null,
+        salutation: t.salutation || null,
+        signOff: t.signOff || null,
+        checks: normalizeChecks(t, BM.letter.checks),
+        planningChecklist: t.planningChecklist || null,
+        band6Pitfall: t.band6Pitfall || null,
+        band8Paragraphs: modelParagraphs(t.band8Model),
         excerpt: modelToText(t.band8Model),
+        remedialUnit: t.remedialUnit || null,
       })
     })
     return list
@@ -424,8 +517,12 @@ export function getUnifiedWritingSets(part, isGt = false) {
       prompt: t.prompt,
       minWords: t.minWords || 250,
       minutes: t.minutes || 40,
-      checks: t.selfChecks || BM.essay.checks,
+      checks: normalizeChecks(t, BM.essay.checks),
+      planningChecklist: t.planningChecklist || null,
+      band6Pitfall: t.band6Pitfall || null,
+      band8Paragraphs: modelParagraphs(t.band8Model),
       excerpt: modelToText(t.band8Model),
+      remedialUnit: t.remedialUnit || null,
     })
   })
   return list
@@ -435,6 +532,26 @@ const SPEAKING_CATEGORIES = {
   1: ['Neighbourhood', 'Work & Study', 'Hometown', 'Weather & Outdoors', 'Food & Cooking', 'Transport', 'Learning'],
   2: ['Places', 'Skills', 'Public Places', 'Travel & Plans', 'Conversations', 'Local Business', 'Tools & Objects', 'Events', 'Routines'],
   3: ['Future of Learning', 'Lifelong Learning', 'Urban Design', 'Travel & Environment', 'Media & Debate', 'Local Commerce', 'Work & Leisure'],
+}
+
+function buildSpeakingExaminerTrack(audioPath, lineKeys, id, timingsMap = AUDIO_TIMINGS_V2) {
+  if (!audioPath) return null
+  const meta = timingsMap?.[audioPath] || AUDIO_TIMINGS_V2[audioPath]
+  const src = resolveIeltsAudioUrl(audioPath)
+  const duration = meta?.duration || Math.max(14, (lineKeys?.length || 1) * 7)
+  const lines = (lineKeys || []).map((key, idx) => {
+    const t = meta?.lines?.[key]
+    if (t) return { start: t.start, end: t.end }
+    const slice = duration / Math.max(1, lineKeys.length)
+    return { start: Number((idx * slice).toFixed(2)), end: Number(((idx + 0.92) * slice).toFixed(2)) }
+  })
+  return {
+    id: id || audioPath,
+    src,
+    duration,
+    lines,
+    peaks: syntheticPeaks(lines, duration, 120),
+  }
 }
 
 export function getUnifiedSpeakingSets(part) {
@@ -454,8 +571,10 @@ export function getUnifiedSpeakingSets(part) {
       prompt: refPrompt,
       bullets: part === 2 ? refInfo.practiceCue : null,
       questions: part !== 2 ? [refPrompt, refInfo.follow] : null,
+      questionDetails: null,
       review: refInfo.review,
       follow: refInfo.follow,
+      roundingOff: part === 2 && refInfo.follow ? [refInfo.follow] : null,
       audioId: refAudioId,
       audioTrack: refTrack,
       modelText: null,
@@ -463,48 +582,68 @@ export function getUnifiedSpeakingSets(part) {
   ]
 
   SPEAKING_PRACTICE_TASKS.filter((t) => t.part === part).forEach((task, idx) => {
+    const qList = Array.isArray(task.questions)
+      ? task.questions
+      : Array.isArray(task.turns)
+        ? task.turns.map((tr, i) => ({
+            id: tr.id || `${task.id}-q${i + 1}`,
+            prompt: tr.question || tr.prompt || '',
+            band6Pitfall: tr.band6Pitfall || '',
+            band8Model: tr.band8Model || '',
+            examinerNote: tr.examinerNote || '',
+          }))
+        : []
+
+    const lineKeys =
+      part === 2
+        ? ['p2-prompt']
+        : qList.map((q, i) => q.id || `${task.id}-q${i + 1}`)
     const exTrack = task.examinerAudio
-      ? {
-          id: `${task.id}-ex`,
-          src: resolveIeltsAudioUrl(task.examinerAudio),
-          duration: AUDIO_TIMINGS_V2[task.examinerAudio]?.duration || 22,
-          lines: [{ start: 0, end: AUDIO_TIMINGS_V2[task.examinerAudio]?.duration || 22 }],
-          peaks: syntheticPeaks(
-            [{ start: 0, end: AUDIO_TIMINGS_V2[task.examinerAudio]?.duration || 22 }],
-            AUDIO_TIMINGS_V2[task.examinerAudio]?.duration || 22,
-            120
-          ),
-        }
+      ? buildSpeakingExaminerTrack(task.examinerAudio, lineKeys, `${task.id}-ex`, AUDIO_TIMINGS_V2)
       : refTrack
+
+    const roundingOff = Array.isArray(task.cueCard?.roundingOff)
+      ? task.cueCard.roundingOff
+      : task.cueCard?.roundingOff
+        ? [task.cueCard.roundingOff]
+        : []
+
+    const cuePrompt = task.cueCard?.topic || task.cueCard?.prompt || task.title
 
     list.push({
       id: task.id,
       part,
       category: cats[idx + 1] || task.topic || `Set ${idx + 2}`,
       title: task.title,
+      accentLabel: task.accentLabel || '',
       tip:
         part === 2
           ? 'You have one minute to make notes. Then speak for one to two minutes.'
           : part === 1
             ? 'Answer naturally in 2 to 4 sentences with one concrete personal detail.'
             : 'Take a clear position, explain why, and consider a concrete example or limitation.',
-      prompt: part === 2 ? task.cueCard?.prompt || task.title : task.turns?.[0]?.question || task.title,
+      prompt: part === 2 ? cuePrompt : qList[0]?.prompt || task.title,
       bullets: part === 2 ? task.cueCard?.bullets || [] : null,
-      questions: part !== 2 ? (task.turns || []).map((tr) => tr.question) : null,
+      questions: part !== 2 ? qList.map((q) => q.prompt) : null,
+      questionDetails: part !== 2 ? qList : null,
+      prepNotesExample: task.cueCard?.prepNotesExample || task.prepNotesExample || null,
+      band6Contrast: task.cueCard?.band6Contrast || task.band6Contrast || null,
+      roundingOff,
+      roundingOffModels: task.cueCard?.roundingOffModels || null,
       review:
         part === 2
           ? 'Did you cover every bullet on the cue card and keep speaking smoothly past 1:30?'
           : 'Did you extend each answer with a concrete detail rather than a one-line reply?',
       follow:
         part === 2
-          ? task.cueCard?.roundingOff || refInfo.follow
-          : task.turns?.[task.turns.length - 1]?.question || refInfo.follow,
+          ? roundingOff[0] || refInfo.follow
+          : qList[qList.length - 1]?.prompt || refInfo.follow,
       audioId: task.examinerAudio ? null : refAudioId,
       audioTrack: exTrack,
       modelText:
         part === 2
           ? task.cueCard?.modelTranscript || null
-          : (task.turns || []).map((tr) => `${tr.question}\n${tr.band8Model || ''}`).join('\n\n'),
+          : qList.map((q) => `${q.prompt}\n${q.band8Model || ''}`).join('\n\n'),
       modelAudioUrl: task.modelAudio ? resolveIeltsAudioUrl(task.modelAudio) : null,
     })
   })
@@ -520,7 +659,7 @@ export function adaptSimFormToMockSpec(form, number, timingsMap = AUDIO_TIMINGS_
       `${form.id}-l-${pIdx + 1}`,
       timingsMap
     )
-    const groups = groupV2Questions(part.questions, part.transcript, true)
+    const groups = groupV2Questions(part.questions, part.transcript, true, part)
     const items = groups.flatMap((g) => g.questions)
     return {
       id: `${form.id}-l-${pIdx + 1}`,
@@ -534,7 +673,7 @@ export function adaptSimFormToMockSpec(form, number, timingsMap = AUDIO_TIMINGS_
   })
   const readingPapers = form.reading.passages.map((pass, pIdx) => {
     const paragraphs = (pass.paragraphs || []).map((p) => p.text)
-    const groups = groupV2Questions(pass.questions, pass.paragraphs, false)
+    const groups = groupV2Questions(pass.questions, pass.paragraphs, false, pass)
     const items = groups.flatMap((g) => g.questions)
     return {
       id: `${form.id}-r-${pIdx + 1}`,
@@ -546,6 +685,32 @@ export function adaptSimFormToMockSpec(form, number, timingsMap = AUDIO_TIMINGS_
       items,
     }
   })
+
+  const sp = form.speaking || null
+  const speakingAudioTracks = sp
+    ? {
+        part1: sp.part1?.audio
+          ? buildSpeakingExaminerTrack(
+              sp.part1.audio,
+              (sp.part1.questions || []).map((_, i) => `p1-${i}`),
+              `${form.id}-sp1`,
+              timingsMap
+            )
+          : null,
+        part2: sp.part2?.audio
+          ? buildSpeakingExaminerTrack(sp.part2.audio, ['p2-prompt'], `${form.id}-sp2`, timingsMap)
+          : null,
+        part3: sp.part3?.audio
+          ? buildSpeakingExaminerTrack(
+              sp.part3.audio,
+              (sp.part3.questions || []).map((_, i) => `p3-${i}`),
+              `${form.id}-sp3`,
+              timingsMap
+            )
+          : null,
+      }
+    : null
+
   return {
     id: form.id,
     number,
@@ -554,10 +719,11 @@ export function adaptSimFormToMockSpec(form, number, timingsMap = AUDIO_TIMINGS_
       form.subtitle || 'Complete unseen timed exam across Listening, Reading, Writing, and Speaking.',
     durationLabel: 'About 2 h 42 min',
     source: number <= 3 ? 'v2' : 'sim25',
+    reviewSeconds: form.listening?.reviewSeconds || 120,
     listeningPapers,
     readingPapers,
     writingTasks: form.writing.tasks,
-    speakingData: form.speaking,
+    speakingData: sp ? { ...sp, audioTracks: speakingAudioTracks } : null,
   }
 }
 

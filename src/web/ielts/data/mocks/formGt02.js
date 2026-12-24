@@ -50,7 +50,7 @@ export const FORM_GT_02 = {
         context: 'Telephone enquiry about signing up for an off-peak adult swim pass and lane coaching',
         accentNote: 'British receptionist & Irish caller · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the membership enquiry notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/v2/sim-gt02-p1.m4a',
+        audio: 'audio/ielts/v2/sim-gt02-p1.mp3',
         transcript: [
           {
             id: 'gt02-p1-t1',
@@ -283,7 +283,7 @@ export const FORM_GT_02 = {
         context: 'Event manager briefing for stallholders covering the fairground site map and weekend logistics',
         accentNote: 'British event manager · Single-play exam lock',
         instructions: 'Questions 11-15: Label the fairground map below by choosing the correct letter, A-G. Questions 16-20: Answer the multiple-choice and multi-select questions.',
-        audio: 'audio/ielts/v2/sim-gt02-p2.m4a',
+        audio: 'audio/ielts/v2/sim-gt02-p2.mp3',
         visual: {
           kind: 'listening-map',
           title: 'Alderwick Craft & Growers Fair Site Plan',
@@ -527,7 +527,7 @@ export const FORM_GT_02 = {
         context: 'Vocational assessor and two retail management apprentices reviewing morning-rush bottlenecks and shop upgrades',
         accentNote: 'American assessor, Indian & Australian apprentices · Single-play exam lock',
         instructions: 'Questions 21-25: Answer the multiple-choice and multi-select questions. Questions 26-30: Match each proposed shop change to the final decision.',
-        audio: 'audio/ielts/v2/sim-gt02-p3.m4a',
+        audio: 'audio/ielts/v2/sim-gt02-p3.mp3',
         transcript: [
           {
             id: 'gt02-p3-t1',
@@ -781,7 +781,7 @@ export const FORM_GT_02 = {
         context: 'Urban climatology lecture on city heat trapping, reflective roofs, and neighbourhood cooling strategies',
         accentNote: 'American lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/v2/sim-gt02-p4.m4a',
+        audio: 'audio/ielts/v2/sim-gt02-p4.mp3',
         transcript: [
           {
             id: 'gt02-p4-t1',
@@ -1659,7 +1659,7 @@ In conclusion, shrinking high streets weaken both social connection and local ci
     part1: {
       topic: 'Cooking, local markets & everyday meals',
       voiceKey: 'UK-M',
-      audio: 'audio/ielts/v2/sim-gt02-sp1.m4a',
+      audio: 'audio/ielts/v2/sim-gt02-sp1.mp3',
       questions: [
         'Do you enjoy cooking everyday meals at home, or do you prefer keeping preparation as quick as possible?',
         'Where do people in your neighbourhood usually buy fresh fruit, vegetables, or bread?',
@@ -1670,7 +1670,7 @@ In conclusion, shrinking high streets weaken both social connection and local ci
     part2: {
       topic: 'Describe a time when you helped a neighbour, colleague, or stranger solve a practical problem.',
       voiceKey: 'UK-M',
-      audio: 'audio/ielts/v2/sim-gt02-sp2.m4a',
+      audio: 'audio/ielts/v2/sim-gt02-sp2.mp3',
       bullets: [
         'Who the person was and what problem they were facing',
         'How you realised they needed help',
@@ -1681,7 +1681,7 @@ In conclusion, shrinking high streets weaken both social connection and local ci
     part3: {
       topic: 'Neighbourhood support, civic responsibility & modern busyness',
       voiceKey: 'UK-M',
-      audio: 'audio/ielts/v2/sim-gt02-sp3.m4a',
+      audio: 'audio/ielts/v2/sim-gt02-sp3.mp3',
       questions: [
         'Do you think people living in large apartment blocks help their neighbours less often than residents of smaller towns?',
         'Why are some adults reluctant to ask neighbours or acquaintances for practical favours even when they genuinely need assistance?',

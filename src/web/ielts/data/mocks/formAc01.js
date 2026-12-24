@@ -50,7 +50,7 @@ export const FORM_AC_01 = {
         context: 'Everyday transactional dialogue about a short-term bike-share pass and guided trail ride',
         accentNote: 'British & Australian speakers · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the registration notes below. Obey the exact word and number limit shown for each blank.',
-        audio: 'audio/ielts/sim/sim1-p1.m4a',
+        audio: 'audio/ielts/sim/sim1-p1.mp3',
         transcript: [
           {
             id: 's1-p1-a',
@@ -233,7 +233,7 @@ export const FORM_AC_01 = {
         context: 'Visitor orientation covering restoration updates, talks, gallery rules, and five atrium halls',
         accentNote: 'British museum guide · Single-play exam lock',
         instructions: 'Questions 11-15: Choose the correct letter, A, B, or C. Questions 16-20: Match each museum hall to its current feature.',
-        audio: 'audio/ielts/sim/sim1-p2.m4a',
+        audio: 'audio/ielts/sim/sim1-p2.mp3',
         transcript: [
           {
             id: 's1-p2-a',
@@ -421,7 +421,7 @@ export const FORM_AC_01 = {
         context: 'Undergraduate marine ecology tutorial evaluating planting methods, scope, and field equipment',
         accentNote: 'Three academic speakers · Single-play exam lock',
         instructions: 'Questions 21-25: Choose the correct letter, A, B, or C. Questions 26-30: Match each measurement job to the equipment item chosen.',
-        audio: 'audio/ielts/sim/sim1-p3.m4a',
+        audio: 'audio/ielts/sim/sim1-p3.mp3',
         transcript: [
           {
             id: 's1-p3-a',
@@ -609,7 +609,7 @@ export const FORM_AC_01 = {
         context: 'Continuous marine biology lecture on cold-light chemistry, ecological roles, and human uses',
         accentNote: 'Continuous academic lecture · No mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim/sim1-p4.m4a',
+        audio: 'audio/ielts/sim/sim1-p4.mp3',
         transcript: [
           {
             id: 's1-p4-a',
@@ -1536,7 +1536,7 @@ In summary, while selective applied grants remain valuable, public universities 
     part1: {
       topic: 'Libraries, reading habits & study environments',
       voiceKey: 'UK-F',
-      audio: 'audio/ielts/v2/sim-ac01-sp1.m4a',
+      audio: 'audio/ielts/v2/sim-ac01-sp1.mp3',
       questions: [
         'Do you visit public or university libraries often, or do you prefer studying somewhere else?',
         'What kinds of books or articles do you most enjoy reading in your free time?',
@@ -1547,7 +1547,7 @@ In summary, while selective applied grants remain valuable, public universities 
     part2: {
       topic: 'Describe a public building or architectural landmark that left a strong impression on you.',
       voiceKey: 'UK-F',
-      audio: 'audio/ielts/v2/sim-ac01-sp2.m4a',
+      audio: 'audio/ielts/v2/sim-ac01-sp2.mp3',
       bullets: [
         'Where the building is located and when you first visited it',
         'What its exterior design and interior atmosphere are like',
@@ -1558,7 +1558,7 @@ In summary, while selective applied grants remain valuable, public universities 
     part3: {
       topic: 'Historic preservation, urban architecture & public space',
       voiceKey: 'UK-F',
-      audio: 'audio/ielts/v2/sim-ac01-sp3.m4a',
+      audio: 'audio/ielts/v2/sim-ac01-sp3.mp3',
       questions: [
         'When land is scarce in growing cities, how should planners decide which historic buildings are worth preserving and which should be replaced?',
         'Do you think local governments should spend substantial public funds on ambitious architectural design for everyday civic buildings such as libraries and stations?',

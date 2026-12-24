@@ -1700,3 +1700,102 @@
   transition: none;
   animation: none;
 }
+
+
+/* Compact comparison tables inside Overview cards */
+.iec-compact-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.iec-compact-table th,
+.iec-compact-table td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line, rgba(15, 23, 42, 0.1));
+  vertical-align: top;
+}
+.iec-compact-table th {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.iec-compact-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+
+/* Clean editorial study callouts (Reading Negation Test, Listening Acoustic Decoding, Writing 7 Archetypes) */
+.iec-study-callout {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  border: 1px solid var(--line, rgba(15, 23, 42, 0.1));
+  background: var(--surface-2, #f8fafc);
+}
+.iec-study-callout h3 {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.iec-study-callout p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--muted);
+}
+.iec-study-callout ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14.5px;
+  line-height: 1.58;
+  color: var(--muted);
+}
+.iec-archetype-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+.iec-archetype-pills button {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line, rgba(15, 23, 42, 0.14));
+  background: var(--surface, #ffffff);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 640;
+  cursor: pointer;
+}
+.iec-archetype-pills button[aria-selected='true'] {
+  background: var(--accent, #285bc0);
+  border-color: var(--accent, #285bc0);
+  color: #ffffff;
+}
+.iec-archetype-dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px 18px;
+}
+.iec-archetype-dl dt {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent, #285bc0);
+  margin-bottom: 3px;
+}
+.iec-archetype-dl dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+}

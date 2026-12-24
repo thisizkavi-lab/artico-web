@@ -78,7 +78,7 @@ export const SPEAKING_LESSONS = [
       kind: 'speaking-model',
       title: 'Band 6.0 vs. Band 8.0 Live Comparison Across All Four Criteria',
       instruction: 'Play the audio to hear two candidates answer the exact same examiner prompt ("When you visit somewhere new, do you tend to take a lot of photographs, or do you prefer to leave your phone in your pocket?"), then compare the transcript differences below.',
-      audio: 'audio/ielts/v2/ss-s01-compare.m4a',
+      audio: 'audio/ielts/v2/ss-s01-compare.mp3',
       audioTitle: 'Band 6.0 vs. Band 8.0 Side-by-Side Audio Comparison',
       accentLabel: 'British examiner + Band 6.0 and Band 8.0 candidate models · ~1:15',
       prompt: 'When you visit somewhere new, do you tend to take a lot of photographs, or do you prefer to leave your phone in your pocket?',
@@ -179,7 +179,7 @@ export const SPEAKING_LESSONS = [
       kind: 'speaking-model',
       title: 'Part 1 Three-Sentence Clinic: Music, Instruments & Live Concerts',
       instruction: 'Play the audio to hear three Band 8.0 Part 1 turns on music and live venues, then compare the Band 6 dead-end / rambling traps against the crisp 3-sentence models (Direct Answer -> Concrete Reason/Detail -> Brief Contrast).',
-      audio: 'audio/ielts/v2/ss-s02-part1.m4a',
+      audio: 'audio/ielts/v2/ss-s02-part1.mp3',
       audioTitle: 'Part 1 Crisp 3-Sentence Models (Music & Live Venues)',
       accentLabel: 'Australian examiner + Band 8.0 candidate · 3 Part 1 turns · ~1:25',
       band6Sample:
@@ -368,7 +368,7 @@ export const SPEAKING_LESSONS = [
       kind: 'speaking-model',
       title: 'Full 1:47 Band 8.0 Part 2 Model Monologue + Rounding-Off Replies',
       instruction: 'Listen to the complete 267-word Band 8.0 monologue on a coastal maritime museum (paced naturally at ~150 wpm for 1 minute 47 seconds), followed by two crisp rounding-off replies.',
-      audio: 'audio/ielts/v2/ss-s04-part2-full.m4a',
+      audio: 'audio/ielts/v2/ss-s04-part2-full.mp3',
       audioTitle: 'Full 2-Minute Part 2 Band 8.0 Model + Rounding-Off Replies',
       accentLabel: 'Clear British/Irish Band 8.0 candidate + examiner · ~2:10',
       modelTranscript:
@@ -479,7 +479,7 @@ export const SPEAKING_LESSONS = [
       kind: 'speaking-reframe',
       title: 'Personal -> Societal Reframing Across All 6 Part 3 Functions',
       instruction: 'Play the audio to hear Band 8.0 Part 3 replies on museums and cultural heritage, then open each of the six analytical functions below to compare a Band 6 personal anecdote against a Band 8 societal reframing.',
-      audio: 'audio/ielts/v2/ss-s05-part3.m4a',
+      audio: 'audio/ielts/v2/ss-s05-part3.mp3',
       audioTitle: 'Part 3 Societal Analysis Models (Heritage & Public Culture)',
       accentLabel: 'Canadian examiner + Band 8.0 candidate · 3 spoken turns · ~2:15',
       reframes: [
@@ -615,7 +615,7 @@ export const SPEAKING_LESSONS = [
       kind: 'speaking-model',
       title: 'Thought-Group Slashes, Contrastive Stress & Live Paraphrase Drill',
       instruction: 'Play the audio to hear natural chunking slashes (/), contrastive stress words (CAPS), calm thinking frames, and live word-search paraphrase on everyday architecture and indoor environments.',
-      audio: 'audio/ielts/v2/ss-s06-prosody.m4a',
+      audio: 'audio/ielts/v2/ss-s06-prosody.mp3',
       audioTitle: 'Prosody, Chunking & Live Paraphrase Demonstration',
       accentLabel: 'Scottish/British voice coach + candidate drills · ~1:50',
       band6Sample:

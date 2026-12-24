@@ -385,6 +385,17 @@ export function RefReadingView({ part, practice = false, track = 'academic' }) {
           </div>
         </div>
       </div>
+
+      {!practice && (family === 'facts' || family === 'views') && (
+        <aside className="iec-study-callout" aria-label="Negation Test for False vs Not Given">
+          <h3>{family === 'facts' ? 'True / False / Not Given: The 3-Second Negation Test' : 'Yes / No / Not Given: Writer View vs. Cited Voices'}</h3>
+          <p>
+            {family === 'facts'
+              ? 'Mentally write the exact opposite of the statement. If the passage clearly proves that opposite, pick FALSE. If the passage proves neither the statement nor its opposite, pick NOT GIVEN. Watch extreme qualifiers (only, always, all) clashing with hedged passage wording (often, some, mostly).'
+              : 'YES / NO / NOT GIVEN tests only the author\'s own claims and attitudes, never a critic or researcher quoted in the passage. Check reporting verbs carefully: "critics argue" signals a cited view; "this seems unfair" signals the writer\'s stance.'}
+          </p>
+        </aside>
+      )}
     </section>
   )
 }

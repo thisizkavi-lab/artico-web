@@ -8,8 +8,13 @@
  * (i) feedback review with exact audio/passage cues.
  */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useLanguage } from '../../Language'
+import { IELTS_UI, normalizeIeltsLang } from '../i18n/ui'
+import { useIeltsReasonLocale } from '../i18n/localeLoader'
 import { getRefAudioTrack, REF_TRANSCRIPT_LINES } from './refAudioManifest.js'
 import { IeltsVisual } from '../ieltsVisuals.jsx'
+import { rawToBand, TRAP_CATALOG } from '../ieltsScoring.js'
+import { loadIeltsV2, makeId, saveIeltsV2 } from '../ieltsStorage.js'
 import { primaryRefAnswer } from './data/refPapersData.js'
 import {
   getUnifiedMockTests,
@@ -248,7 +253,16 @@ function CdiLauncher({
 /* ==========================================================================
    2. Listening Audio Controller (Mock Auto Single-Play vs Training Scrubber)
    ========================================================================== */
-function CdiListeningAudio({ audioKey, mode, volume, started, activeCue, onEnded }) {
+function CdiListeningAudio({
+  audioKey,
+  mode,
+  volume,
+  started,
+  activeCue,
+  seekRequest,
+  onTimeUpdate,
+  onEnded,
+}) {
   const track = useMemo(
     () => (typeof audioKey === 'string' ? getRefAudioTrack(audioKey) : audioKey || null),
     [audioKey]
@@ -274,7 +288,11 @@ function CdiListeningAudio({ audioKey, mode, volume, started, activeCue, onEnded
     setDuration(track.duration || 0)
     setPlaying(false)
 
-    const onTime = () => setPosition(el.currentTime || 0)
+    const onTime = () => {
+      const cur = el.currentTime || 0
+      setPosition(cur)
+      onTimeUpdate?.(cur)
+    }
     const onMeta = () => {
       if (el.duration > 0) setDuration(el.duration)
     }
@@ -307,6 +325,20 @@ function CdiListeningAudio({ audioKey, mode, volume, started, activeCue, onEnded
   }, [volume])
 
   useEffect(() => {
+    if (!seekRequest || !audioRef.current) return
+    const el = audioRef.current
+    const sec = Math.max(0, Number(seekRequest.sec) || 0)
+    el.currentTime = sec
+    setPosition(sec)
+    onTimeUpdate?.(sec)
+    if (seekRequest.play !== false) {
+      el.play()
+        .then(() => setPlaying(true))
+        .catch(() => setPlaying(false))
+    }
+  }, [seekRequest])
+
+  useEffect(() => {
     if (!activeCue || !audioRef.current || !track) return undefined
     const [from, to] = activeCue
     const lineStart = track.lines?.[from]?.start ?? 0
@@ -314,6 +346,7 @@ function CdiListeningAudio({ audioKey, mode, volume, started, activeCue, onEnded
     const el = audioRef.current
     el.currentTime = lineStart
     setPosition(lineStart)
+    onTimeUpdate?.(lineStart)
     el.play()
       .then(() => setPlaying(true))
       .catch(() => setPlaying(false))
@@ -398,34 +431,222 @@ function CdiListeningAudio({ audioKey, mode, volume, started, activeCue, onEnded
 /* ==========================================================================
    3. Authentic British Council Exam Paper Groups (Forms, Notes, Maps, Headings)
    ========================================================================== */
-function CdiFeedbackDrawer({ q, paper, skill, value, isRight, onPlayCue }) {
+function getPaperTranscriptEntries(paper) {
+  if (!paper) return []
+  if (typeof paper.audio === 'string') {
+    return (REF_TRANSCRIPT_LINES[paper.audio] || []).map(([speaker, text]) => ({ speaker, text }))
+  }
+  const script = paper.audio?.script || paper.script || []
+  return script.map((entry) =>
+    Array.isArray(entry)
+      ? { speaker: entry[0] || 'Speaker', text: entry[1] || '' }
+      : { speaker: entry?.speaker || 'Speaker', text: entry?.text || '' }
+  )
+}
+
+function getPaperTrackMeta(paper) {
+  if (!paper) return null
+  return typeof paper.audio === 'string' ? getRefAudioTrack(paper.audio) : paper.audio || null
+}
+
+function renderTranscriptLineAnnotated(text, lineQuestions) {
+  if (!text || !lineQuestions?.length) return text
+  const spans = []
+  for (const q of lineQuestions) {
+    if (q.distractorQuote && q.distractorQuote.length >= 2) {
+      const idx = text.toLowerCase().indexOf(q.distractorQuote.toLowerCase())
+      if (idx >= 0) {
+        spans.push({ start: idx, end: idx + q.distractorQuote.length, kind: 'distractor' })
+      }
+    }
+    const ans = primaryRefAnswer(q)
+    const cleanAns = String(ans || '').replace(/^[A-Z]\.\s*/, '').trim()
+    if (cleanAns.length >= 2 && cleanAns.length <= 60) {
+      const idx = text.toLowerCase().indexOf(cleanAns.toLowerCase())
+      if (idx >= 0) {
+        const overlap = spans.some((s) => idx < s.end && idx + cleanAns.length > s.start)
+        if (!overlap) spans.push({ start: idx, end: idx + cleanAns.length, kind: 'answer' })
+      }
+    }
+  }
+  if (!spans.length) return text
+  spans.sort((a, b) => a.start - b.start)
+  const out = []
+  let cursor = 0
+  for (const sp of spans) {
+    if (sp.start < cursor) continue
+    if (sp.start > cursor) out.push(text.slice(cursor, sp.start))
+    out.push(
+      <mark
+        key={`${sp.start}-${sp.kind}`}
+        className={sp.kind === 'distractor' ? 'cdi-tx-distractor' : 'cdi-tx-answer'}
+      >
+        {text.slice(sp.start, sp.end)}
+      </mark>
+    )
+    cursor = sp.end
+  }
+  if (cursor < text.length) out.push(text.slice(cursor))
+  return <>{out}</>
+}
+
+function CdiListeningTranscriptPane({
+  paper,
+  values,
+  audioTime,
+  focusLineIdx,
+  onSeekLine,
+  onOpenQuestion,
+}) {
+  const entries = useMemo(() => getPaperTranscriptEntries(paper), [paper])
+  const track = useMemo(() => getPaperTrackMeta(paper), [paper])
+  const paneRef = useRef(null)
+
+  const lineQuestionsMap = useMemo(() => {
+    const map = new Map()
+    for (const q of paper?.items || []) {
+      const [from, to] = proofRange(q)
+      for (let i = from; i <= to; i += 1) {
+        const list = map.get(i) || []
+        list.push(q)
+        map.set(i, list)
+      }
+    }
+    return map
+  }, [paper])
+
+  const activeLineIdx = useMemo(() => {
+    const lines = track?.lines || []
+    if (!lines.length || audioTime <= 0) return -1
+    return lines.findIndex((l) => audioTime >= l.start - 0.05 && audioTime <= l.end + 0.15)
+  }, [track, audioTime])
+
+  useEffect(() => {
+    if (focusLineIdx == null || focusLineIdx < 0) return
+    const el = paneRef.current?.querySelector(`[data-tx-line="${focusLineIdx}"]`)
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }, [focusLineIdx])
+
+  if (!entries.length) {
+    return (
+      <div className="cdi-tx-empty">
+        <p>Transcript not attached for this recording yet.</p>
+      </div>
+    )
+  }
+
+  return (
+    <div className="cdi-tx-pane" ref={paneRef} aria-label="Audio-synced transcript forensics">
+      <div className="cdi-tx-head">
+        <div>
+          <h3>Transcript Forensics</h3>
+          <p>Tap any line to play from that point. Green marks the answer; rose marks spoken distractors.</p>
+        </div>
+      </div>
+      <ol className="cdi-tx-list">
+        {entries.map((entry, idx) => {
+          const lineMeta = track?.lines?.[idx]
+          const qsOnLine = lineQuestionsMap.get(idx) || []
+          const isPlayingLine = activeLineIdx === idx
+          const isFocusedLine = focusLineIdx === idx
+          return (
+            <li
+              key={idx}
+              data-tx-line={idx}
+              className={`cdi-tx-row${isPlayingLine ? ' is-playing' : ''}${isFocusedLine ? ' is-focused' : ''}${qsOnLine.length ? ' has-cue' : ''}`}
+            >
+              <button
+                type="button"
+                className="cdi-tx-line-btn"
+                onClick={() => onSeekLine(idx, lineMeta?.start ?? 0)}
+              >
+                <span className="cdi-tx-meta">
+                  <strong>{entry.speaker}</strong>
+                  {lineMeta && <time>{formatRefTime(lineMeta.start)}</time>}
+                </span>
+                <span className="cdi-tx-text">
+                  {renderTranscriptLineAnnotated(entry.text, qsOnLine)}
+                </span>
+              </button>
+              {qsOnLine.length > 0 && (
+                <div className="cdi-tx-q-pills">
+                  {qsOnLine.map((q) => {
+                    const right = isUnifiedAnswerCorrect(q, values[q.n])
+                    return (
+                      <button
+                        key={q.n}
+                        type="button"
+                        className={`cdi-tx-q-pill ${right ? 'is-right' : 'is-wrong'}`}
+                        onClick={() => onOpenQuestion?.(q.n)}
+                      >
+                        Q{q.n} · {primaryRefAnswer(q)}
+                      </button>
+                    )
+                  })}
+                </div>
+              )}
+            </li>
+          )
+        })}
+      </ol>
+    </div>
+  )
+}
+
+function CdiFeedbackDrawer({ q, paper, skill, value, isRight, onPlayCue, ui, reasonLocale }) {
   const canonical = primaryRefAnswer(q)
+  const trapMeta = q.trapType ? TRAP_CATALOG[q.trapType] : null
+  const wordCountEntered = String(value || '').trim() ? String(value || '').trim().split(/\s+/).length : 0
+  const exceededLimit = !isRight && q.maxWords && wordCountEntered > q.maxWords
+  const lookupKey = `${skill}:${paper?.title || ''}:${q.n}`
+  const displayReason = reasonLocale?.reasons?.[lookupKey] || q.reason
+  const displayBridge = reasonLocale?.bridges?.[lookupKey] || q.paraphraseBridge
+
   const cueQuote = useMemo(() => {
     if (skill === 'reading') return q.proof || ''
     if (skill === 'listening') {
-      const lines =
-        typeof paper.audio === 'string'
-          ? REF_TRANSCRIPT_LINES[paper.audio] || []
-          : Array.isArray(paper.script)
-            ? paper.script
-            : []
+      const entries = getPaperTranscriptEntries(paper)
       const [from, to] = proofRange(q)
-      return lines
+      return entries
         .slice(from, to + 1)
-        .map((item) => (Array.isArray(item) ? item[1] : item?.text || ''))
+        .map((item) => item.text)
         .filter(Boolean)
         .join(' ')
     }
     return ''
-  }, [paper.audio, paper.script, q, skill])
+  }, [paper, q, skill])
 
   return (
     <div className="cdi-fb-box">
-      <div>
-        Correct answer: <strong>{canonical}</strong>
-        {value && !isRight && <span style={{ color: 'var(--cdi-bad)' }}> (You wrote: {value})</span>}
+      <div className="cdi-fb-top-row">
+        <div>
+          {ui?.correctAnswer || 'Correct answer:'} <strong>{canonical}</strong>
+          {value && !isRight && <span style={{ color: 'var(--cdi-bad)' }}> (You wrote: {value})</span>}
+        </div>
+        {trapMeta && (
+          <span className="cdi-trap-tag" title={trapMeta.summary}>
+            {trapMeta.label}
+          </span>
+        )}
       </div>
-      {q.reason && <p style={{ margin: '5px 0 0', color: 'var(--cdi-muted)' }}>{q.reason}</p>}
+      {exceededLimit && (
+        <p className="cdi-fb-bridge is-limit">
+          <strong>Word limit exceeded:</strong> You wrote {wordCountEntered} words, but this item allows at most {q.maxWords}.
+        </p>
+      )}
+      {displayBridge && (
+        <p className="cdi-fb-bridge">
+          <strong>{ui?.paraphraseBridge || 'Paraphrase bridge:'}</strong> {displayBridge}
+        </p>
+      )}
+      {q.distractorQuote && (
+        <p className="cdi-fb-bridge is-distractor">
+          <strong>{ui?.trapDistractor || 'Trap / distractor:'}</strong> “{q.distractorQuote}”
+        </p>
+      )}
+      {displayReason && displayReason !== displayBridge && (
+        <p style={{ margin: '5px 0 0', color: 'var(--cdi-muted)' }}>{displayReason}</p>
+      )}
       {cueQuote && <blockquote className="cdi-fb-quote">“{cueQuote}”</blockquote>}
       {skill === 'listening' && onPlayCue && (
         <div style={{ marginTop: 8 }}>
@@ -437,7 +658,7 @@ function CdiFeedbackDrawer({ q, paper, skill, value, isRight, onPlayCue }) {
               onPlayCue(proofRange(q))
             }}
           >
-            <IconVolume2 size={13} /> Play exact audio cue
+            <IconVolume2 size={13} /> {ui?.playAndLocate || 'Play & locate in transcript'}
           </button>
         </div>
       )}
@@ -667,6 +888,8 @@ function CdiExamPaperGroups({
   openFeedbackMap = {},
   onToggleFeedback,
   onPlayCue,
+  ui = null,
+  reasonLocale = null,
 }) {
   const groups = paper.groups || [{ direction: '', questions: paper.items || [] }]
 
@@ -707,11 +930,37 @@ function CdiExamPaperGroups({
     )
   }
 
+  const mapGroup = groups.find((g) => g.kind === 'map' || g.map)
+  const mapQs = mapGroup?.questions || []
+  const activeVisualMapQ =
+    mapQs.length > 0
+      ? mapQs.some((q) => q.n === focusQ)
+        ? focusQ
+        : mapQs[0].n
+      : null
+
   return (
     <div className="cdi-exam-groups">
       {paper.visual && (
         <div style={{ marginBottom: 4 }}>
-          <IeltsVisual visual={paper.visual} />
+          <IeltsVisual
+            visual={paper.visual}
+            activeQ={paper.visual.kind === 'listening-map' ? activeVisualMapQ : null}
+            selectedLetter={
+              paper.visual.kind === 'listening-map' && activeVisualMapQ
+                ? values[activeVisualMapQ] || ''
+                : ''
+            }
+            disabled={review}
+            onSelectSpot={
+              paper.visual.kind === 'listening-map' && activeVisualMapQ
+                ? (letter) => {
+                    onFocusQ(activeVisualMapQ)
+                    onChange(activeVisualMapQ, letter)
+                  }
+                : null
+            }
+          />
         </div>
       )}
 
@@ -740,10 +989,32 @@ function CdiExamPaperGroups({
               <h4 className="cdi-sheet-title">{paper.title}</h4>
             )}
 
-            {/* Optional Word Bank Box for Summary / Matching Features */}
-            {Array.isArray(group.wordBank) && group.wordBank.length > 0 && (
+            {/* Unified Option Bank Box (Word Bank, List of Headings, Features, Sentence Endings) */}
+            {Array.isArray(group.optionBank) && group.optionBank.length > 0 ? (
+              <div className="cdi-headings-box" aria-label={group.optionBankTitle || 'Options'}>
+                <h4>{group.optionBankTitle || 'Options'}</h4>
+                {group.optionBankKind === 'wordbank' ? (
+                  <div className="cdi-wordbank-grid">
+                    {group.optionBank.map((entry) => (
+                      <span key={entry.letter}>
+                        <b>{entry.letter}</b> {entry.text}
+                      </span>
+                    ))}
+                  </div>
+                ) : (
+                  <ul>
+                    {group.optionBank.map((entry) => (
+                      <li key={entry.letter}>
+                        <b>{entry.letter}</b>
+                        <span>{entry.text}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ) : Array.isArray(group.wordBank) && group.wordBank.length > 0 ? (
               <div className="cdi-headings-box" aria-label="Word bank">
-                <h4>Options</h4>
+                <h4>Word Bank</h4>
                 <div className="cdi-wordbank-grid">
                   {group.wordBank.map((word, wIdx) => (
                     <span key={word}>
@@ -752,22 +1023,19 @@ function CdiExamPaperGroups({
                   ))}
                 </div>
               </div>
-            )}
-
-            {/* Official Roman Numeral List of Headings box (Reading Matching Headings) */}
-            {group.headings && qs[0]?.options && (
+            ) : group.headings && qs[0]?.options ? (
               <div className="cdi-headings-box" aria-label="List of Headings">
                 <h4>List of Headings</h4>
                 <ul>
                   {qs[0].options.map((heading, hIdx) => (
                     <li key={heading}>
                       <b>{ROMAN[hIdx] || hIdx + 1}</b>
-                      <span>{heading}</span>
+                      <span>{heading.replace(/^[ivx]+[.)]\s+/i, '')}</span>
                     </li>
                   ))}
                 </ul>
               </div>
-            )}
+            ) : null}
 
             {/* Interactive Map Labelling (Linton Gardens) */}
             {group.map && (
@@ -822,6 +1090,8 @@ function CdiExamPaperGroups({
                             value={val}
                             isRight={isRight}
                             onPlayCue={onPlayCue}
+                            ui={ui}
+                            reasonLocale={reasonLocale}
                           />
                         )}
                       </div>
@@ -874,6 +1144,8 @@ function CdiExamPaperGroups({
                         value={val}
                         isRight={isUnifiedAnswerCorrect(q, val)}
                         onPlayCue={onPlayCue}
+                        ui={ui}
+                        reasonLocale={reasonLocale}
                       />
                     )
                   })}
@@ -976,11 +1248,22 @@ function CdiExamPaperGroups({
                 {qs.map((q) => {
                   const val = values[q.n] || ''
                   const isRight = review ? isUnifiedAnswerCorrect(q, val) : false
+                  const optionBankLookup = Array.isArray(group.optionBank)
+                    ? new Map(group.optionBank.map((entry) => [entry.letter.toLowerCase(), entry]))
+                    : null
+                  const formatOptionText = (opt, idx) => {
+                    const bankHit = optionBankLookup?.get(String(opt).trim().toLowerCase())
+                    if (bankHit && bankHit.text) return `${bankHit.letter} · ${bankHit.text}`
+                    if (group.headings && !/^[ivx]+[.)]\s/i.test(opt) && !/^[ivx]+$/i.test(opt)) {
+                      return `${ROMAN[idx] || idx + 1} · ${opt}`
+                    }
+                    return opt
+                  }
                   const inlineRadios =
                     !group.map &&
                     q.options &&
                     q.options.length <= 4 &&
-                    q.options.every((opt) => opt.length <= 12)
+                    q.options.every((opt, idx) => formatOptionText(opt, idx).length <= 12)
 
                   return (
                     <div
@@ -1064,10 +1347,7 @@ function CdiExamPaperGroups({
                             <option value="">Select answer for Question {q.n}...</option>
                             {q.options.map((opt, idx) => (
                               <option key={opt} value={opt}>
-                                {group.headings || (q.options.length > 5 && !/^[A-Z0-9ivx]+[.)]\s/i.test(opt))
-                                  ? `${ROMAN[idx] || idx + 1} · `
-                                  : ''}
-                                {opt}
+                                {formatOptionText(opt, idx)}
                               </option>
                             ))}
                           </select>
@@ -1077,7 +1357,7 @@ function CdiExamPaperGroups({
                             role="radiogroup"
                             aria-label={`Question ${q.n}`}
                           >
-                            {q.options.map((opt) => (
+                            {q.options.map((opt, idx) => (
                               <label key={opt} className={`cdi-radio-opt${val === opt ? ' is-selected' : ''}`}>
                                 <input
                                   type="radio"
@@ -1087,7 +1367,7 @@ function CdiExamPaperGroups({
                                   disabled={review}
                                   onChange={() => onChange(q.n, opt)}
                                 />
-                                <span>{opt}</span>
+                                <span>{formatOptionText(opt, idx)}</span>
                               </label>
                             ))}
                           </div>
@@ -1117,19 +1397,66 @@ function CdiExamPaperGroups({
 
 /* ==========================================================================
    4. Hero-Centered Speaking Flow (Briefing -> Mic Test -> 3D Examiner)
-   Supports full 3-part mock (Test 1 & Tests 2-25) AND single-part Practice.
+   Supports full 3-part mock (Tests 1-10) AND single-part Practice Sets
+   with authentic per-turn Examiner audio playback, Part 2 minimum gauge,
+   and recorded duration capture.
    ========================================================================== */
+function playSoftChime() {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext
+    if (!AudioCtx) return
+    const ctx = new AudioCtx()
+    const osc = ctx.createOscillator()
+    const gain = ctx.createGain()
+    osc.type = 'sine'
+    osc.frequency.setValueAtTime(660, ctx.currentTime)
+    gain.gain.setValueAtTime(0.08, ctx.currentTime)
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35)
+    osc.connect(gain)
+    gain.connect(ctx.destination)
+    osc.start()
+    osc.stop(ctx.currentTime + 0.36)
+    osc.onended = () => {
+      try { ctx.close() } catch { /* ignore */ }
+    }
+  } catch {
+    /* ignore audio context restriction */
+  }
+}
+
 function buildSpeakingTurns({ speakingData, practiceSet }) {
   if (practiceSet) {
     const p = practiceSet.part || 1
+    const track = practiceSet.audioTrack || null
     if (p === 2) {
       const list = [
-        { part: 2, prompt: practiceSet.prompt || practiceSet.title, isPrep: true, showCue: true, limit: 60 },
-        { part: 2, prompt: practiceSet.prompt || practiceSet.title, isPrep: false, showCue: true, limit: 120 },
+        {
+          part: 2,
+          prompt: practiceSet.prompt || practiceSet.title,
+          isPrep: true,
+          showCue: true,
+          limit: 60,
+          audioTrack: track,
+          lineIdx: 0,
+        },
+        {
+          part: 2,
+          prompt: practiceSet.prompt || practiceSet.title,
+          isPrep: false,
+          showCue: true,
+          limit: 120,
+          audioTrack: null,
+          lineIdx: null,
+        },
       ]
-      if (practiceSet.follow) {
-        list.push({ part: 2, prompt: practiceSet.follow, isPrep: false, showCue: false, limit: 30 })
-      }
+      const rounding = Array.isArray(practiceSet.roundingOff) && practiceSet.roundingOff.length
+        ? practiceSet.roundingOff
+        : practiceSet.follow
+          ? [practiceSet.follow]
+          : []
+      rounding.forEach((rq) => {
+        if (rq) list.push({ part: 2, prompt: rq, isPrep: false, showCue: false, limit: 30, audioTrack: null, lineIdx: null })
+      })
       return {
         turns: list,
         cueHeading: practiceSet.prompt || practiceSet.title,
@@ -1142,7 +1469,15 @@ function buildSpeakingTurns({ speakingData, practiceSet }) {
       ? practiceSet.questions
       : [practiceSet.prompt || practiceSet.title]
     return {
-      turns: qs.map((q) => ({ part: p, prompt: q, isPrep: false, showCue: false, limit: p === 3 ? 50 : 35 })),
+      turns: qs.map((q, idx) => ({
+        part: p,
+        prompt: q,
+        isPrep: false,
+        showCue: false,
+        limit: p === 3 ? 50 : 35,
+        audioTrack: track,
+        lineIdx: idx,
+      })),
       cueHeading: '',
       cueBullets: [],
       audioId: practiceSet.audioId || `q${p}`,
@@ -1152,13 +1487,61 @@ function buildSpeakingTurns({ speakingData, practiceSet }) {
 
   if (speakingData && (speakingData.part1 || speakingData.part2 || speakingData.part3)) {
     const turns = []
+    const tracks = speakingData.audioTracks || {}
     const p1Qs = speakingData.part1?.questions || []
-    p1Qs.forEach((q) => turns.push({ part: 1, prompt: q, isPrep: false, showCue: false, limit: 35 }))
-    const p2Prompt = speakingData.part2?.prompt || 'Describe a memorable experience.'
-    turns.push({ part: 2, prompt: p2Prompt, isPrep: true, showCue: true, limit: 60 })
-    turns.push({ part: 2, prompt: p2Prompt, isPrep: false, showCue: true, limit: 120 })
+    p1Qs.forEach((q, idx) =>
+      turns.push({
+        part: 1,
+        prompt: q,
+        isPrep: false,
+        showCue: false,
+        limit: 35,
+        audioTrack: tracks.part1 || null,
+        lineIdx: idx,
+      })
+    )
+    const p2Prompt = speakingData.part2?.prompt || speakingData.part2?.topic || 'Describe a memorable experience.'
+    turns.push({
+      part: 2,
+      prompt: p2Prompt,
+      isPrep: true,
+      showCue: true,
+      limit: 60,
+      audioTrack: tracks.part2 || null,
+      lineIdx: 0,
+    })
+    turns.push({
+      part: 2,
+      prompt: p2Prompt,
+      isPrep: false,
+      showCue: true,
+      limit: 120,
+      audioTrack: null,
+      lineIdx: null,
+    })
+    if (speakingData.part2?.followUp) {
+      turns.push({
+        part: 2,
+        prompt: speakingData.part2.followUp,
+        isPrep: false,
+        showCue: false,
+        limit: 30,
+        audioTrack: null,
+        lineIdx: null,
+      })
+    }
     const p3Qs = speakingData.part3?.questions || []
-    p3Qs.forEach((q) => turns.push({ part: 3, prompt: q, isPrep: false, showCue: false, limit: 50 }))
+    p3Qs.forEach((q, idx) =>
+      turns.push({
+        part: 3,
+        prompt: q,
+        isPrep: false,
+        showCue: false,
+        limit: 50,
+        audioTrack: tracks.part3 || null,
+        lineIdx: idx,
+      })
+    )
     return {
       turns,
       cueHeading: p2Prompt,
@@ -1177,6 +1560,8 @@ function buildSpeakingTurns({ speakingData, practiceSet }) {
       isPrep: idx === 9,
       showCue: idx === 9 || idx === 10,
       limit: budgets[idx] || 40,
+      audioTrack: null,
+      lineIdx: idx,
     })),
     cueHeading: 'Describe a place you visited that you would like to return to.',
     cueBullets: [
@@ -1214,10 +1599,17 @@ function CdiSpeakingFlow({
   const [micError, setMicError] = useState('')
   const [micLevel, setMicLevel] = useState(0)
   const [recordingTurn, setRecordingTurn] = useState(false)
+  const [recElapsed, setRecElapsed] = useState(0)
+  const [autoRecord, setAutoRecord] = useState(false)
+  const [extExaminerPlaying, setExtExaminerPlaying] = useState(false)
+  const [extExaminerPos, setExtExaminerPos] = useState(0)
   const [showPromptText, setShowPromptText] = useState(mode === 'training' || !plan.useRefInterview)
 
   const streamRef = useRef(null)
   const recRef = useRef(null)
+  const recStartRef = useRef(0)
+  const extAudioRef = useRef(null)
+  const extStopListenerRef = useRef(null)
   const analyserRef = useRef(null)
   const rafRef = useRef(0)
   const clip = useRefAudioClip(plan.audioId, true)
@@ -1230,6 +1622,77 @@ function CdiSpeakingFlow({
   const promptLine = activeTurn.prompt
   const cueHeading = plan.cueHeading
   const cueBullets = plan.cueBullets
+  const isExaminerSpeaking = clip.playing || extExaminerPlaying
+
+  const stopExtExaminer = useCallback(() => {
+    const el = extAudioRef.current
+    if (el) {
+      if (extStopListenerRef.current) {
+        el.removeEventListener('timeupdate', extStopListenerRef.current)
+        extStopListenerRef.current = null
+      }
+      el.pause()
+    }
+    setExtExaminerPlaying(false)
+  }, [])
+
+  const playActiveExaminerTurn = useCallback((turnObj, onDone) => {
+    stopExtExaminer()
+    clip.stop()
+    if (plan.useRefInterview) {
+      clip.segment(turnObj?.lineIdx ?? 0)
+      return
+    }
+    const track = turnObj?.audioTrack
+    if (track?.src && turnObj.lineIdx != null) {
+      const line = track.lines?.[turnObj.lineIdx]
+      const start = line?.start ?? 0
+      const end = line?.end ?? track.duration ?? 0
+      let el = extAudioRef.current
+      if (!el || el.dataset.trackSrc !== track.src) {
+        el = new Audio()
+        el.preload = 'auto'
+        el.src = track.src
+        el.dataset.trackSrc = track.src
+        extAudioRef.current = el
+      }
+      const finishPlay = () => {
+        if (extStopListenerRef.current) {
+          el.removeEventListener('timeupdate', extStopListenerRef.current)
+          extStopListenerRef.current = null
+        }
+        el.pause()
+        setExtExaminerPlaying(false)
+        onDone?.()
+      }
+      const onTime = () => {
+        setExtExaminerPos(el.currentTime || 0)
+        if (end > start && el.currentTime >= end + 0.12) {
+          finishPlay()
+        }
+      }
+      const begin = () => {
+        try { el.currentTime = start } catch { /* ignore */ }
+        setExtExaminerPos(start)
+        extStopListenerRef.current = onTime
+        el.addEventListener('timeupdate', onTime)
+        el.onended = finishPlay
+        el.play()
+          .then(() => setExtExaminerPlaying(true))
+          .catch(() => setExtExaminerPlaying(false))
+      }
+      if (el.readyState >= 1) {
+        begin()
+      } else {
+        el.addEventListener('loadedmetadata', begin, { once: true })
+        el.load()
+      }
+      return
+    }
+    if (turnObj?.lineIdx === 0 && practiceSet?.audioId) {
+      clip.segment(0)
+    }
+  }, [clip, plan.useRefInterview, practiceSet?.audioId, stopExtExaminer])
 
   const stopMeter = useCallback(() => {
     if (rafRef.current) {
@@ -1279,9 +1742,14 @@ function CdiSpeakingFlow({
   }, [stopMeter])
 
   useEffect(() => () => {
+    stopExtExaminer()
+    if (extAudioRef.current) {
+      extAudioRef.current.src = ''
+      extAudioRef.current = null
+    }
     cleanupMic()
     if (micTestUrl) URL.revokeObjectURL(micTestUrl)
-  }, [cleanupMic])
+  }, [cleanupMic, stopExtExaminer])
 
   const runMicTest = async () => {
     setMicError('')
@@ -1327,15 +1795,18 @@ function CdiSpeakingFlow({
       const turnSnapshot = turn
       const partSnapshot = partNum
       const promptSnapshot = promptLine
+      recStartRef.current = Date.now()
+      setRecElapsed(0)
       rec.ondataavailable = (ev) => {
         if (ev.data.size) chunks.push(ev.data)
       }
       rec.onstop = () => {
+        const durationSec = Math.max(1, Math.round((Date.now() - (recStartRef.current || Date.now())) / 1000))
         if (chunks.length) {
           const url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType }))
           setSavedTurns((prev) => [
             ...prev.filter((item) => item.turn !== turnSnapshot),
-            { turn: turnSnapshot, part: partSnapshot, prompt: promptSnapshot, url },
+            { turn: turnSnapshot, part: partSnapshot, prompt: promptSnapshot, url, durationSec },
           ])
         }
       }
@@ -1356,32 +1827,45 @@ function CdiSpeakingFlow({
   }, [stopMeter])
 
   useEffect(() => {
+    if (!recordingTurn) return undefined
+    const id = setInterval(() => {
+      setRecElapsed(Math.max(0, Math.floor((Date.now() - (recStartRef.current || Date.now())) / 1000)))
+    }, 300)
+    return () => clearInterval(id)
+  }, [recordingTurn])
+
+  useEffect(() => {
     if (phase !== 'live') return undefined
     if (turn >= totalTurns) {
+      stopExtExaminer()
       cleanupMic()
       onFinish()
       return undefined
     }
 
     stopTurnRecording()
-    if (plan.useRefInterview) {
-      clip.segment(turn)
-    } else if (turn === 0 && practiceSet?.audioId) {
-      clip.segment(0)
-    }
+    const currentTurnObj = plan.turns[turn]
+    playActiveExaminerTurn(currentTurnObj, () => {
+      if (autoRecord && micReady && !currentTurnObj?.isPrep) {
+        startTurnRecording()
+      }
+    })
     const limit = activeTurn.limit || 40
     setRemaining(limit)
 
     if (mode === 'training' && !isPrep) return undefined
 
-    const line = plan.useRefInterview ? clip.track?.lines?.[turn] : null
-    const extraAudio = isPrep && line ? line.end - line.start : 0
+    const line = plan.useRefInterview
+      ? clip.track?.lines?.[turn]
+      : currentTurnObj?.audioTrack?.lines?.[currentTurnObj.lineIdx ?? 0]
+    const extraAudio = isPrep && line ? Math.max(0, line.end - line.start) : 0
     const deadline = Date.now() + 1000 * (limit + extraAudio)
     const timer = setInterval(() => {
       const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000))
       setRemaining(Math.min(limit, left))
       if (!left) {
         clearInterval(timer)
+        if (isPrep) playSoftChime()
         stopTurnRecording()
         setTurn((t) => t + 1)
       }
@@ -1391,6 +1875,7 @@ function CdiSpeakingFlow({
 
   const advanceTurn = () => {
     stopTurnRecording()
+    stopExtExaminer()
     clip.stop()
     if (turn >= totalTurns - 1) {
       cleanupMic()
@@ -1510,36 +1995,68 @@ function CdiSpeakingFlow({
           <div className="cdi-speak-panel">
             <div className="cdi-speak-top-bar">
               <span className={`cdi-speak-status${recordingTurn ? ' is-rec' : isPrep ? ' is-prep' : ''}`}>
-                {clip.playing
+                {isExaminerSpeaking
                   ? `Examiner speaking · Part ${partNum}`
                   : isPrep
                     ? `Part 2 preparation · ${formatRefTime(remaining)}`
                     : recordingTurn
-                      ? `Recording your answer · ${formatRefTime(remaining)}`
+                      ? `Recording your answer · ${formatRefTime(recElapsed)}${mode === 'mock' ? ` / ${formatRefTime(activeTurn.limit || 40)}` : ''}`
                       : `Your turn · Part ${partNum} (Turn ${turn + 1}/${totalTurns})`}
               </span>
-              {mode === 'training' && (
-                <div style={{ display: 'flex', gap: 6 }}>
-                  <button type="button" className="cdi-btn is-sm" onClick={() => clip.segment(turn)}>
-                    <IconRotateCcw size={13} /> Replay
+              <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
+                {micReady && (
+                  <button
+                    type="button"
+                    className="cdi-btn is-sm"
+                    aria-pressed={autoRecord}
+                    onClick={() => setAutoRecord((v) => !v)}
+                  >
+                    Auto-record: {autoRecord ? 'On' : 'Off'}
                   </button>
-                  <button type="button" className="cdi-btn is-sm" onClick={() => setShowPromptText((v) => !v)}>
-                    {showPromptText ? 'Hide prompt' : 'Show prompt'}
-                  </button>
-                </div>
-              )}
+                )}
+                {mode === 'training' && (
+                  <>
+                    <button
+                      type="button"
+                      className="cdi-btn is-sm"
+                      onClick={() => playActiveExaminerTurn(activeTurn)}
+                    >
+                      <IconRotateCcw size={13} /> Replay
+                    </button>
+                    <button type="button" className="cdi-btn is-sm" onClick={() => setShowPromptText((v) => !v)}>
+                      {showPromptText ? 'Hide prompt' : 'Show prompt'}
+                    </button>
+                  </>
+                )}
+              </div>
             </div>
 
             <SpeakingStudio3D
               solo
               state={{
-                active: clip.playing ? 'examiner' : null,
+                active: isExaminerSpeaking ? 'examiner' : null,
                 phase: 'question',
                 part: partNum,
                 id: 'interview',
-                position: clip.position,
+                position: clip.playing ? clip.position : extExaminerPos,
               }}
             />
+
+            {partNum === 2 && !isPrep && recordingTurn && (
+              <div className="cdi-p2-gauge" role="status">
+                <div className="cdi-p2-gauge-track">
+                  <span style={{ width: `${Math.min(100, (recElapsed / 120) * 100)}%` }} />
+                  <i className="cdi-p2-min-mark" title="1-minute minimum" />
+                </div>
+                <small>
+                  {recElapsed < 60
+                    ? `Keep going: ${60 - recElapsed}s to 1-minute minimum (target 1:30-2:00)`
+                    : recElapsed < 90
+                      ? 'Past 1 minute! Aim for 1:30-2:00 for fuller fluency.'
+                      : 'Strong Part 2 pacing (1:30-2:00 sweet spot).'}
+                </small>
+              </div>
+            )}
 
             {(showPromptText || clip.problem) && promptLine && (
               <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, padding: '10px 14px', borderRadius: 10, background: 'var(--cdi-surface-2)', textAlign: 'center' }}>
@@ -1621,21 +2138,41 @@ function extractModelText(raw) {
   return ''
 }
 
+function extractModelParagraphs(raw) {
+  if (!raw || !Array.isArray(raw.paragraphs)) return null
+  return raw.paragraphs.map((p, idx) =>
+    typeof p === 'string'
+      ? { label: `Paragraph ${idx + 1}`, text: p, examinerNote: '' }
+      : { label: p.label || `Paragraph ${idx + 1}`, text: p.text || '', examinerNote: p.examinerNote || '' }
+  )
+}
+
 function normalizeWritingTasks(spec, isGt) {
   if (Array.isArray(spec?.writingTasks) && spec.writingTasks.length > 0) {
-    return spec.writingTasks.map((t, idx) => ({
-      id: t.id || `w-${idx + 1}`,
-      category: t.category || t.archetype || (idx === 0 ? (isGt ? 'Letter' : 'Visual Report') : 'Essay'),
-      title: t.title || `Writing Task ${idx + 1}`,
-      prompt: t.prompt || '',
-      minWords: t.minWords || (idx === 0 ? 150 : 250),
-      minutes: t.minutes || (idx === 0 ? 20 : 40),
-      refChart: t.refChart || null,
-      visual: t.visual || null,
-      tasks: t.tasks || t.bullets || null,
-      checks: t.checks || t.selfChecks || null,
-      excerpt: t.excerpt || extractModelText(t.band8Model || t.band8Reference),
-    }))
+    return spec.writingTasks.map((t, idx) => {
+      const checks = Array.isArray(t.selfAudit) && t.selfAudit.length
+        ? t.selfAudit.map((a) => (typeof a === 'string' ? a : `${a.criterion}: ${a.check}`))
+        : t.checks || t.selfChecks || null
+      return {
+        id: t.id || `w-${idx + 1}`,
+        category: t.category || t.archetype || (idx === 0 ? (isGt ? 'Letter' : 'Visual Report') : 'Essay'),
+        title: t.title || `Writing Task ${idx + 1}`,
+        prompt: t.prompt || '',
+        minWords: t.minWords || (idx === 0 ? 150 : 250),
+        minutes: t.minutes || (idx === 0 ? 20 : 40),
+        refChart: t.refChart || null,
+        visual: t.visual || null,
+        tasks: t.tasks || t.bullets || null,
+        register: t.register || null,
+        salutation: t.salutation || null,
+        signOff: t.signOff || null,
+        checks,
+        planningChecklist: t.planningChecklist || null,
+        band6Pitfall: t.band6Pitfall || null,
+        band8Paragraphs: t.band8Paragraphs || extractModelParagraphs(t.band8Model),
+        excerpt: t.excerpt || extractModelText(t.band8Model || t.band8Reference),
+      }
+    })
   }
   return [
     isGt
@@ -1696,6 +2233,9 @@ function CdiExamEngine({
   initialScope = 'full',
 }) {
   const isGt = track === 'gt'
+  const { activeLanguage } = useLanguage()
+  const ui = IELTS_UI[normalizeIeltsLang(activeLanguage)]
+  const reasonLocale = useIeltsReasonLocale(activeLanguage)
   const isPractice = Boolean(practiceConfig)
   const writingTasks = useMemo(
     () => (practiceConfig?.writingTasks ? practiceConfig.writingTasks : normalizeWritingTasks(testSpec, isGt)),
@@ -1735,18 +2275,40 @@ function CdiExamEngine({
   const [listeningFlags, setListeningFlags] = useState([])
   const [readingVals, setReadingVals] = useState({})
   const [readingFlags, setReadingFlags] = useState([])
-  const [drafts, setDrafts] = useState(() => writingTasks.map(() => ''))
+  const [drafts, setDrafts] = useState(() =>
+    writingTasks.map((t) => {
+      try {
+        return window.localStorage?.getItem(`artico.ielts.draft.${t.id}`) || ''
+      } catch {
+        return ''
+      }
+    })
+  )
   const [scratchpad, setScratchpad] = useState('')
   const [passageHighlights, setPassageHighlights] = useState({})
   const [attachedNotes, setAttachedNotes] = useState([])
   const [selPopup, setSelPopup] = useState(null)
+  const [inlineNoteMode, setInlineNoteMode] = useState(false)
+  const [inlineNoteText, setInlineNoteText] = useState('')
   const [speakingNotes, setSpeakingNotes] = useState('')
   const [speakingTurns, setSpeakingTurns] = useState([])
+  const [mobilePane, setMobilePane] = useState('left')
+
+  // Listening CD-IELTS Exam Pacing: read-ahead countdown + 2-minute final review window
+  const [readAheadSec, setReadAheadSec] = useState(0)
+  const [finalReviewSec, setFinalReviewSec] = useState(0)
 
   const [reviewSkill, setReviewSkill] = useState(isPractice ? practiceConfig.skill : 'listening')
   const [reviewPart, setReviewPart] = useState(0)
   const [openFeedbackMap, setOpenFeedbackMap] = useState({})
+  const [lastFocusFeedbackQ, setLastFocusFeedbackQ] = useState(null)
   const [reviewCue, setReviewCue] = useState(null)
+  const [reviewSeekReq, setReviewSeekReq] = useState(null)
+  const [reviewAudioTime, setReviewAudioTime] = useState(0)
+  const [reviewFocusLine, setReviewFocusLine] = useState(-1)
+  const [showTxSplit, setShowTxSplit] = useState(true)
+  const savedAttemptRef = useRef(false)
+  const readingReviewPaneRef = useRef(null)
 
   const defaultPracticeSec = practiceConfig?.minutes ? practiceConfig.minutes * 60 : 1200
   const [secondsLeft, setSecondsLeft] = useState(isPractice ? defaultPracticeSec : 1800)
@@ -1776,23 +2338,38 @@ function CdiExamEngine({
     setFocusQ(firstNum)
     setChartPopout(false)
     setSelPopup(null)
+    setInlineNoteMode(false)
+    setFinalReviewSec(0)
+    setReadAheadSec(!isPractice && skillName === 'listening' && nextMode === 'mock' ? 20 : 0)
     setListeningGateOpen(!isPractice && skillName === 'listening' && nextMode === 'mock')
   }, [defaultPracticeSec, isPractice, listeningPapers, readingPapers])
 
   const beginExam = (forcedMode) => {
     const nextMode = forcedMode || mode
+    savedAttemptRef.current = false
     setListeningVals({})
     setListeningFlags([])
     setReadingVals({})
     setReadingFlags([])
     setDrafts(writingTasks.map(() => ''))
+    try {
+      writingTasks.forEach((t) => window.localStorage?.removeItem(`artico.ielts.draft.${t.id}`))
+    } catch {
+      /* ignore storage errors */
+    }
     setScratchpad('')
     setPassageHighlights({})
     setAttachedNotes([])
     setSpeakingNotes('')
     setSpeakingTurns([])
     setOpenFeedbackMap({})
+    setLastFocusFeedbackQ(null)
     setReviewCue(null)
+    setReviewSeekReq(null)
+    setReviewAudioTime(0)
+    setReviewFocusLine(-1)
+    setFinalReviewSec(0)
+    setReadAheadSec(0)
     setSkillIdx(0)
     setStage('active')
     startSkill(activeSkills[0], nextMode)
@@ -1811,6 +2388,146 @@ function CdiExamEngine({
       setStage('review')
     }
   }, [activeSkills, mode, skillIdx, startSkill])
+
+  // Auto-save Writing drafts locally so browser refreshes never lose work
+  useEffect(() => {
+    if (stage !== 'active') return
+    try {
+      writingTasks.forEach((t, idx) => {
+        if (t?.id) {
+          const val = drafts[idx] || ''
+          if (val) window.localStorage?.setItem(`artico.ielts.draft.${t.id}`, val)
+          else window.localStorage?.removeItem(`artico.ielts.draft.${t.id}`)
+        }
+      })
+    } catch {
+      /* ignore blocked storage */
+    }
+  }, [drafts, stage, writingTasks])
+
+  // Authentic CD-IELTS Listening Pre-Part Read-Ahead Countdown
+  useEffect(() => {
+    if (stage !== 'active' || currentSkill !== 'listening' || listeningGateOpen || readAheadSec <= 0) {
+      return undefined
+    }
+    const id = setInterval(() => {
+      setReadAheadSec((prev) => (prev <= 1 ? 0 : prev - 1))
+    }, 1000)
+    return () => clearInterval(id)
+  }, [stage, currentSkill, listeningGateOpen, readAheadSec])
+
+  // Authentic CD-IELTS 2-Minute Final Listening Check Window after Part 4
+  useEffect(() => {
+    if (stage !== 'active' || currentSkill !== 'listening' || finalReviewSec <= 0) {
+      return undefined
+    }
+    const id = setInterval(() => {
+      setFinalReviewSec((prev) => {
+        if (prev <= 1) {
+          clearInterval(id)
+          moveToNextSkillOrReview()
+          return 0
+        }
+        return prev - 1
+      })
+    }, 1000)
+    return () => clearInterval(id)
+  }, [stage, currentSkill, finalReviewSec, moveToNextSkillOrReview])
+
+  // Persist completed Practice / Mock results into canonical ieltsStorage
+  useEffect(() => {
+    if (stage !== 'review' || savedAttemptRef.current) return
+    savedAttemptRef.current = true
+    try {
+      const lAll = listeningPapers.flatMap((p) => p.items || [])
+      const rAll = readingPapers.flatMap((p) => p.items || [])
+      const lCorrect = lAll.filter((q) => isUnifiedAnswerCorrect(q, listeningVals[q.n])).length
+      const rCorrect = rAll.filter((q) => isUnifiedAnswerCorrect(q, readingVals[q.n])).length
+      const lBand = lAll.length === 40 ? rawToBand(lCorrect, 'listening').band : null
+      const rBand = rAll.length === 40 ? rawToBand(rCorrect, isGt ? 'gt-reading' : 'academic-reading').band : null
+      const store = loadIeltsV2(window.localStorage)
+      const now = Date.now()
+      if (isPractice) {
+        const scoreSummary =
+          practiceConfig.skill === 'listening'
+            ? { correctCount: lCorrect, total: lAll.length, accuracyPct: lAll.length ? Math.round((lCorrect / lAll.length) * 100) : 0 }
+            : practiceConfig.skill === 'reading'
+              ? { correctCount: rCorrect, total: rAll.length, accuracyPct: rAll.length ? Math.round((rCorrect / rAll.length) * 100) : 0 }
+              : practiceConfig.skill === 'writing'
+                ? { wordCount: countWords(drafts[0] || '') }
+                : { recordedTurns: speakingTurns.length }
+        store.practiceAttempts = [
+          ...store.practiceAttempts.slice(-59),
+          {
+            id: makeId('prac'),
+            taskId: String(practiceConfig.title || practiceConfig.skill).slice(0, 80),
+            skill: practiceConfig.skill,
+            title: practiceConfig.title || SKILL_LABELS[practiceConfig.skill],
+            track: isGt ? 'gt' : 'academic',
+            timed: mode === 'mock',
+            status: 'completed',
+            startedAt: now,
+            completedAt: now,
+            durationSec: 0,
+            deadline: null,
+            pausedAt: null,
+            pausedTotal: 0,
+            answers: {},
+            flags: [],
+            highlights: [],
+            reflection: '',
+            scoreSummary,
+          },
+        ]
+      } else {
+        store.mockAttempts = [
+          ...store.mockAttempts.slice(-23),
+          {
+            id: makeId('mock'),
+            formId: testSpec?.id || 'sim-1',
+            formTitle: testSpec?.title || 'Simulated test · 1',
+            track: isGt ? 'gt' : 'academic',
+            sitting: scope,
+            status: 'completed',
+            stage: 'report',
+            startedAt: now,
+            completedAt: now,
+            stageDeadline: null,
+            listeningAnswers: {},
+            readingAnswers: {},
+            writingAnswers: {},
+            speakingNotes: {},
+            speakingAudit: {},
+            flags: [],
+            highlights: [],
+            listeningPlayedParts: [],
+            report: {
+              listeningRaw: lAll.length ? lCorrect : null,
+              listeningTotal: lAll.length,
+              listeningBand: lBand,
+              readingRaw: rAll.length ? rCorrect : null,
+              readingTotal: rAll.length,
+              readingBand: rBand,
+              writingWords: drafts.map(countWords),
+              speakingTurns: speakingTurns.length,
+            },
+          },
+        ]
+      }
+      saveIeltsV2(window.localStorage, store)
+    } catch {
+      /* ignore blocked storage */
+    }
+  }, [stage, isPractice, isGt, listeningPapers, readingPapers, listeningVals, readingVals, drafts, speakingTurns, mode, practiceConfig, scope, testSpec])
+
+  // Smoothly scroll left Reading passage pane to the newly focused proof highlight
+  useEffect(() => {
+    if (stage !== 'review' || reviewSkill !== 'reading' || !lastFocusFeedbackQ) return
+    requestAnimationFrame(() => {
+      const mark = readingReviewPaneRef.current?.querySelector('mark.cdi-proof-hl')
+      if (mark) mark.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    })
+  }, [stage, reviewSkill, reviewPart, lastFocusFeedbackQ])
 
   useEffect(() => {
     if (stage !== 'active' || mode !== 'mock' || currentSkill === 'speaking' || listeningGateOpen) {
@@ -1887,16 +2604,23 @@ function CdiExamEngine({
     setSelPopup(null)
   }
 
-  const addSelectionNote = (text) => {
+  const openInlineNoteInput = () => {
+    setInlineNoteText('')
+    setInlineNoteMode(true)
+  }
+
+  const commitInlineNote = (text) => {
     addPassageHighlight(text)
-    const userNote = window.prompt(`Add note for "${text.slice(0, 60)}":`, '')
-    if (userNote && userNote.trim()) {
+    if (inlineNoteText.trim()) {
       setAttachedNotes((prev) => [
-        { id: Date.now(), quote: text, note: userNote.trim() },
+        { id: Date.now(), quote: text, note: inlineNoteText.trim() },
         ...prev,
       ])
       setNotesOpen(true)
     }
+    setInlineNoteText('')
+    setInlineNoteMode(false)
+    setSelPopup(null)
   }
 
   const toggleFlag = (skill, qNum) => {
@@ -1955,6 +2679,25 @@ function CdiExamEngine({
     const rItemsAll = readingPapers.flatMap((p) => p.items || [])
     const lScore = lItemsAll.filter((q) => isUnifiedAnswerCorrect(q, listeningVals[q.n])).length
     const rScore = rItemsAll.filter((q) => isUnifiedAnswerCorrect(q, readingVals[q.n])).length
+    const lBandInfo = lItemsAll.length === 40 ? rawToBand(lScore, 'listening') : null
+    const rBandInfo = rItemsAll.length === 40 ? rawToBand(rScore, isGt ? 'gt-reading' : 'academic-reading') : null
+
+    // Aggregate top missed trap patterns across objective items
+    const missedTrapCounts = {}
+    const objectiveItems = [
+      ...lItemsAll.map((q) => ({ q, val: listeningVals[q.n] })),
+      ...rItemsAll.map((q) => ({ q, val: readingVals[q.n] })),
+    ]
+    for (const { q, val } of objectiveItems) {
+      if (q.trapType && !isUnifiedAnswerCorrect(q, val)) {
+        missedTrapCounts[q.trapType] = (missedTrapCounts[q.trapType] || 0) + 1
+      }
+    }
+    const topTraps = Object.entries(missedTrapCounts)
+      .map(([code, count]) => ({ code, count, meta: TRAP_CATALOG[code] }))
+      .filter((x) => x.meta)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 4)
 
     const revPapers =
       reviewSkill === 'listening'
@@ -1964,10 +2707,26 @@ function CdiExamEngine({
           : null
     const revPaper = revPapers?.[reviewPart]
     const revVals = reviewSkill === 'listening' ? listeningVals : readingVals
-    const activeFocusProof =
+    const activeFocusItem =
       reviewSkill === 'reading'
-        ? revPaper?.items?.find((it) => openFeedbackMap[it.n])?.proof || ''
-        : ''
+        ? revPaper?.items?.find((it) => it.n === lastFocusFeedbackQ && openFeedbackMap[it.n]) ||
+          revPaper?.items?.find((it) => openFeedbackMap[it.n])
+        : null
+    const activeFocusProof = activeFocusItem?.proof || ''
+
+    const handleToggleReviewDrawer = (num) => {
+      setOpenFeedbackMap((prev) => {
+        const willOpen = !prev[num]
+        if (willOpen) {
+          setLastFocusFeedbackQ(num)
+          if (reviewSkill === 'listening') {
+            const qObj = revPaper?.items?.find((it) => it.n === num)
+            if (qObj) setReviewFocusLine(proofRange(qObj)[0])
+          }
+        }
+        return { ...prev, [num]: willOpen }
+      })
+    }
 
     return (
       <div className="cdi-shell" data-contrast={contrast} data-size={textSize} style={{ padding: '12px 0 48px' }}>
@@ -1976,13 +2735,19 @@ function CdiExamEngine({
             <span className="cdi-badge-row">
               {sessionTitle} · {reviewSkill === 'writing' || reviewSkill === 'speaking' ? 'Self-Assessment Review' : 'In-Context Review'}
             </span>
-            <h1 style={{ margin: '4px 0 0', fontSize: 26 }}>Results &amp; Feedback</h1>
+            <h1 style={{ margin: '4px 0 0', fontSize: 26 }}>{ui.reviewTitle}</h1>
             <div className="cdi-score-pills">
               {activeSkills.includes('listening') && lItemsAll.length > 0 && (
-                <span className="cdi-score-pill">Listening {lScore} / {lItemsAll.length}</span>
+                <span className="cdi-score-pill">
+                  Listening {lScore} / {lItemsAll.length}
+                  {lBandInfo ? ` · Band ${lBandInfo.formatted}` : ''}
+                </span>
               )}
               {activeSkills.includes('reading') && rItemsAll.length > 0 && (
-                <span className="cdi-score-pill">Reading {rScore} / {rItemsAll.length}</span>
+                <span className="cdi-score-pill">
+                  Reading {rScore} / {rItemsAll.length}
+                  {rBandInfo ? ` · Band ${rBandInfo.formatted}` : ''}
+                </span>
               )}
               {activeSkills.includes('writing') && (
                 <span className="cdi-score-pill">
@@ -1995,6 +2760,16 @@ function CdiExamEngine({
                 <span className="cdi-score-pill">Speaking {speakingTurns.length} recorded turns</span>
               )}
             </div>
+            {topTraps.length > 0 && (
+              <div className="cdi-trap-summary" aria-label="Recurring mistake patterns">
+                <span className="cdi-trap-summary-label">{ui.patternsToWatch}</span>
+                {topTraps.map((t) => (
+                  <span key={t.code} className="cdi-trap-tag" title={t.meta.summary}>
+                    {t.meta.label} ({t.count})
+                  </span>
+                ))}
+              </div>
+            )}
           </div>
 
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
@@ -2018,7 +2793,7 @@ function CdiExamEngine({
           </div>
         </header>
 
-        <div style={{ maxWidth: 1080, margin: '0 auto' }}>
+        <div style={{ maxWidth: 1180, margin: '0 auto', padding: '0 16px' }}>
           {activeSkills.length > 1 && (
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 14 }}>
               {activeSkills.map((sk) => (
@@ -2030,6 +2805,8 @@ function CdiExamEngine({
                     setReviewSkill(sk)
                     setReviewPart(0)
                     setReviewCue(null)
+                    setReviewFocusLine(-1)
+                    setLastFocusFeedbackQ(null)
                   }}
                 >
                   {SKILL_LABELS[sk]}
@@ -2040,59 +2817,149 @@ function CdiExamEngine({
 
           {revPapers && revPaper && (
             <>
-              {revPapers.length > 1 && (
-                <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 16 }}>
-                  {revPapers.map((p, idx) => (
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 14 }}>
+                {revPapers.length > 1 ? (
+                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                    {revPapers.map((p, idx) => (
+                      <button
+                        key={p.id || p.title || idx}
+                        type="button"
+                        className="cdi-part-tab"
+                        aria-current={reviewPart === idx ? 'step' : undefined}
+                        onClick={() => {
+                          setReviewPart(idx)
+                          setReviewCue(null)
+                          setReviewFocusLine(-1)
+                          setLastFocusFeedbackQ(null)
+                        }}
+                      >
+                        <span>{reviewSkill === 'listening' ? `Part ${idx + 1}` : `${isGt ? 'Section' : 'Passage'} ${idx + 1}`}</span>
+                        <small>{p.title}</small>
+                      </button>
+                    ))}
+                  </div>
+                ) : <div />}
+
+                <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+                  {reviewSkill === 'listening' && (
                     <button
-                      key={p.id || p.title || idx}
                       type="button"
-                      className="cdi-part-tab"
-                      aria-current={reviewPart === idx ? 'step' : undefined}
-                      onClick={() => {
-                        setReviewPart(idx)
-                        setReviewCue(null)
-                      }}
+                      className={`cdi-btn is-sm${showTxSplit ? ' is-primary' : ''}`}
+                      onClick={() => setShowTxSplit((v) => !v)}
                     >
-                      <span>{reviewSkill === 'listening' ? `Part ${idx + 1}` : `${isGt ? 'Section' : 'Passage'} ${idx + 1}`}</span>
-                      <small>{p.title}</small>
+                      {showTxSplit ? ui.hideTranscript : ui.showTranscript}
                     </button>
-                  ))}
+                  )}
+                  <div className="cdi-mobile-pane-tabs" role="tablist" aria-label="Switch pane on small screens">
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected={mobilePane === 'left'}
+                      onClick={() => setMobilePane('left')}
+                    >
+                      {reviewSkill === 'listening' ? 'Transcript' : 'Passage'}
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected={mobilePane === 'right'}
+                      onClick={() => setMobilePane('right')}
+                    >
+                      Questions
+                    </button>
+                  </div>
                 </div>
-              )}
+              </div>
 
               {reviewSkill === 'listening' && (
-                <div className="cdi-single-scroll">
-                  <div className="cdi-paper-inner">
+                <div className="cdi-listening-review-wrap">
+                  <div style={{ marginBottom: 12 }}>
                     <CdiListeningAudio
                       audioKey={revPaper.audio}
                       mode="training"
                       volume={volume}
                       started
                       activeCue={reviewCue}
-                    />
-                    <CdiExamPaperGroups
-                      paper={revPaper}
-                      skill="listening"
-                      values={revVals}
-                      flags={[]}
-                      focusQ={0}
-                      onChange={() => {}}
-                      onToggleFlag={() => {}}
-                      onFocusQ={() => {}}
-                      review
-                      openFeedbackMap={openFeedbackMap}
-                      onToggleFeedback={(num) =>
-                        setOpenFeedbackMap((prev) => ({ ...prev, [num]: !prev[num] }))
-                      }
-                      onPlayCue={(range) => setReviewCue([...range, Date.now()])}
+                      seekRequest={reviewSeekReq}
+                      onTimeUpdate={setReviewAudioTime}
                     />
                   </div>
+                  {showTxSplit ? (
+                    <div className={`cdi-split is-mobile-${mobilePane}`} style={{ height: '72vh' }}>
+                      <div className="cdi-pane cdi-pane-left" style={{ width: '48%' }}>
+                        <CdiListeningTranscriptPane
+                          paper={revPaper}
+                          values={revVals}
+                          audioTime={reviewAudioTime}
+                          focusLineIdx={reviewFocusLine}
+                          onSeekLine={(idx, sec) => {
+                            setReviewFocusLine(idx)
+                            setReviewSeekReq({ sec, play: true, ts: Date.now() })
+                          }}
+                          onOpenQuestion={(qNum) => {
+                            setOpenFeedbackMap((prev) => ({ ...prev, [qNum]: true }))
+                            setLastFocusFeedbackQ(qNum)
+                            setMobilePane('right')
+                            requestAnimationFrame(() => {
+                              document.getElementById(`cdi-q-${qNum}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+                            })
+                          }}
+                        />
+                      </div>
+                      <div style={{ width: 14, flex: 'none' }} />
+                      <div className="cdi-pane cdi-pane-right" style={{ width: '52%' }}>
+                        <CdiExamPaperGroups
+                          paper={revPaper}
+                          skill="listening"
+                          values={revVals}
+                          flags={[]}
+                          focusQ={0}
+                          onChange={() => {}}
+                          onToggleFlag={() => {}}
+                          onFocusQ={() => {}}
+                          review
+                          openFeedbackMap={openFeedbackMap}
+                          onToggleFeedback={handleToggleReviewDrawer}
+                          ui={ui}
+                          reasonLocale={reasonLocale}
+                          onPlayCue={(range) => {
+                            setReviewFocusLine(range[0])
+                            setReviewCue([...range, Date.now()])
+                          }}
+                        />
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="cdi-single-scroll">
+                      <div className="cdi-paper-inner">
+                        <CdiExamPaperGroups
+                          paper={revPaper}
+                          skill="listening"
+                          values={revVals}
+                          flags={[]}
+                          focusQ={0}
+                          onChange={() => {}}
+                          onToggleFlag={() => {}}
+                          onFocusQ={() => {}}
+                          review
+                          openFeedbackMap={openFeedbackMap}
+                          onToggleFeedback={handleToggleReviewDrawer}
+                          ui={ui}
+                          reasonLocale={reasonLocale}
+                          onPlayCue={(range) => {
+                            setReviewFocusLine(range[0])
+                            setReviewCue([...range, Date.now()])
+                          }}
+                        />
+                      </div>
+                    </div>
+                  )}
                 </div>
               )}
 
               {reviewSkill === 'reading' && (
-                <div className="cdi-split" style={{ height: '74vh' }}>
-                  <div className="cdi-pane" style={{ width: '50%' }}>
+                <div className={`cdi-split is-mobile-${mobilePane}`} style={{ height: '74vh' }}>
+                  <div className="cdi-pane cdi-pane-left" ref={readingReviewPaneRef} style={{ width: '50%' }}>
                     <div className="cdi-passage-head">
                       <h2>{revPaper.title}</h2>
                     </div>
@@ -2106,7 +2973,7 @@ function CdiExamEngine({
                     </div>
                   </div>
                   <div style={{ width: 14, flex: 'none' }} />
-                  <div className="cdi-pane" style={{ width: '50%' }}>
+                  <div className="cdi-pane cdi-pane-right" style={{ width: '50%' }}>
                     <CdiExamPaperGroups
                       paper={revPaper}
                       skill="reading"
@@ -2118,9 +2985,9 @@ function CdiExamEngine({
                       onFocusQ={() => {}}
                       review
                       openFeedbackMap={openFeedbackMap}
-                      onToggleFeedback={(num) =>
-                        setOpenFeedbackMap((prev) => ({ ...prev, [num]: !prev[num] }))
-                      }
+                      onToggleFeedback={handleToggleReviewDrawer}
+                      ui={ui}
+                      reasonLocale={reasonLocale}
                     />
                   </div>
                 </div>
@@ -2141,8 +3008,18 @@ function CdiExamEngine({
               partList={speakingPracticeSet ? [speakingPracticeSet.part || 1] : [1, 2, 3]}
               savedTurns={speakingTurns}
               savedNotes={speakingNotes}
-              cueHeading={speakingPracticeSet?.prompt || speakingData?.part2?.prompt || 'Describe a place you visited that you would like to return to.'}
+              cueHeading={
+                speakingPracticeSet?.prompt ||
+                speakingData?.part2?.prompt ||
+                speakingData?.part2?.topic ||
+                'Describe a place you visited that you would like to return to.'
+              }
               modelText={speakingPracticeSet?.modelText || ''}
+              modelAudioUrl={speakingPracticeSet?.modelAudioUrl || null}
+              questionDetails={speakingPracticeSet?.questionDetails || null}
+              band6Contrast={speakingPracticeSet?.band6Contrast || null}
+              prepNotesExample={speakingPracticeSet?.prepNotesExample || null}
+              roundingOffModels={speakingPracticeSet?.roundingOffModels || null}
             />
           )}
         </div>
@@ -2332,14 +3209,41 @@ function CdiExamEngine({
         {currentSkill === 'listening' && activePaper && (
           <div className="cdi-single-scroll">
             <div className="cdi-paper-inner">
+              {finalReviewSec > 0 && (
+                <div className="cdi-pacing-banner is-review" role="status">
+                  <span>
+                    <strong>Final CD-IELTS check window:</strong> Review all 40 answers for spelling, plurals, and word limits ({formatRefTime(finalReviewSec)} remaining).
+                  </span>
+                  <button type="button" className="cdi-btn is-sm is-primary" onClick={() => setFinishOpen(true)}>
+                    Finish now
+                  </button>
+                </div>
+              )}
+              {readAheadSec > 0 && !listeningGateOpen && finalReviewSec === 0 && (
+                <div className="cdi-pacing-banner" role="status">
+                  <span>
+                    <strong>Read-ahead time ({readAheadSec}s):</strong> Scan Questions {firstQ} - {lastQ} and underline keywords before Part {partIdx + 1} begins.
+                    {partIdx === 3 ? ' Part 4 plays continuously with no mid-part break.' : ''}
+                  </span>
+                  <button type="button" className="cdi-btn is-sm" onClick={() => setReadAheadSec(0)}>
+                    Start audio now
+                  </button>
+                </div>
+              )}
               <CdiListeningAudio
                 audioKey={activePaper.audio}
                 mode={mode}
                 volume={volume}
-                started={!listeningGateOpen}
+                started={!listeningGateOpen && readAheadSec === 0 && finalReviewSec === 0}
                 onEnded={() => {
-                  if (mode === 'mock' && partIdx < papers.length - 1) {
-                    setPartIdx((p) => p + 1)
+                  if (mode === 'mock') {
+                    if (partIdx < papers.length - 1) {
+                      const nextPart = partIdx + 1
+                      setPartIdx(nextPart)
+                      setReadAheadSec(nextPart === 3 ? 30 : 20)
+                    } else if (!isPractice) {
+                      setFinalReviewSec(testSpec?.reviewSeconds || 120)
+                    }
                   }
                 }}
               />
@@ -2358,50 +3262,70 @@ function CdiExamEngine({
         )}
 
         {currentSkill === 'reading' && activePaper && (
-          <div className="cdi-split">
-            <div
-              className="cdi-pane"
-              style={{ width: `${splitPct}%` }}
-              onMouseUp={handlePassageMouseUp}
-            >
-              <div className="cdi-passage-head">
-                <h2>{activePaper.title}</h2>
-                <span className="cdi-hl-hint">
-                  <IconHighlighter size={13} style={{ verticalAlign: -2, marginRight: 4 }} />
-                  Select any text to highlight or add a note
-                </span>
-              </div>
-              <div className="cdi-passage-body">
-                {activePaper.paragraphs.map((para, pIdx) => (
-                  <p key={pIdx}>
-                    <b>{'ABCDEFGHIJ'[pIdx]}</b>
-                    {renderParagraphWithMarks(para, passageHighlights[partIdx], '')}
-                  </p>
-                ))}
-              </div>
+          <div className="cdi-reading-active-wrap">
+            <div className="cdi-mobile-pane-tabs is-active-bar" role="tablist" aria-label="Switch Reading pane">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={mobilePane === 'left'}
+                onClick={() => setMobilePane('left')}
+              >
+                Passage
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={mobilePane === 'right'}
+                onClick={() => setMobilePane('right')}
+              >
+                Questions ({firstQ}-{lastQ})
+              </button>
             </div>
+            <div className={`cdi-split is-mobile-${mobilePane}`}>
+              <div
+                className="cdi-pane cdi-pane-left"
+                style={{ width: `${splitPct}%` }}
+                onMouseUp={handlePassageMouseUp}
+              >
+                <div className="cdi-passage-head">
+                  <h2>{activePaper.title}</h2>
+                  <span className="cdi-hl-hint">
+                    <IconHighlighter size={13} style={{ verticalAlign: -2, marginRight: 4 }} />
+                    Select any text to highlight or add a note
+                  </span>
+                </div>
+                <div className="cdi-passage-body">
+                  {activePaper.paragraphs.map((para, pIdx) => (
+                    <p key={pIdx}>
+                      <b>{'ABCDEFGHIJ'[pIdx]}</b>
+                      {renderParagraphWithMarks(para, passageHighlights[partIdx], '')}
+                    </p>
+                  ))}
+                </div>
+              </div>
 
-            <div
-              className="cdi-resizer"
-              role="separator"
-              aria-orientation="vertical"
-              aria-label="Resize reading panes"
-              onPointerDown={() => {
-                draggingSplitRef.current = true
-              }}
-            />
-
-            <div className="cdi-pane" style={{ width: `${100 - splitPct}%` }}>
-              <CdiExamPaperGroups
-                paper={activePaper}
-                skill="reading"
-                values={readingVals}
-                flags={readingFlags}
-                focusQ={focusQ}
-                onChange={(n, val) => setAnswerVal('reading', n, val)}
-                onToggleFlag={(n) => toggleFlag('reading', n)}
-                onFocusQ={setFocusQ}
+              <div
+                className="cdi-resizer"
+                role="separator"
+                aria-orientation="vertical"
+                aria-label="Resize reading panes"
+                onPointerDown={() => {
+                  draggingSplitRef.current = true
+                }}
               />
+
+              <div className="cdi-pane cdi-pane-right" style={{ width: `${100 - splitPct}%` }}>
+                <CdiExamPaperGroups
+                  paper={activePaper}
+                  skill="reading"
+                  values={readingVals}
+                  flags={readingFlags}
+                  focusQ={focusQ}
+                  onChange={(n, val) => setAnswerVal('reading', n, val)}
+                  onToggleFlag={(n) => toggleFlag('reading', n)}
+                  onFocusQ={setFocusQ}
+                />
+              </div>
             </div>
           </div>
         )}
@@ -2567,18 +3491,48 @@ function CdiExamEngine({
         )}
       </div>
 
-      {/* Floating Selection Toolbar on Reading Passage */}
+      {/* Floating Selection Toolbar on Reading Passage (Inline Note Input, zero window.prompt) */}
       {selPopup && currentSkill === 'reading' && (
         <div className="cdi-sel-bar" style={{ left: selPopup.x, top: selPopup.y }}>
-          <button type="button" onClick={() => addPassageHighlight(selPopup.text)}>
-            Highlight
-          </button>
-          <button type="button" onClick={() => addSelectionNote(selPopup.text)}>
-            Add note
-          </button>
-          <button type="button" onClick={() => setSelPopup(null)}>
-            Dismiss
-          </button>
+          {inlineNoteMode ? (
+            <form
+              className="cdi-sel-note-form"
+              onSubmit={(e) => {
+                e.preventDefault()
+                commitInlineNote(selPopup.text)
+              }}
+            >
+              <input
+                type="text"
+                autoFocus
+                placeholder="Type passage note..."
+                value={inlineNoteText}
+                onChange={(e) => setInlineNoteText(e.target.value)}
+              />
+              <button type="submit">Save</button>
+              <button
+                type="button"
+                onClick={() => {
+                  setInlineNoteMode(false)
+                  setSelPopup(null)
+                }}
+              >
+                Cancel
+              </button>
+            </form>
+          ) : (
+            <>
+              <button type="button" onClick={() => addPassageHighlight(selPopup.text)}>
+                Highlight
+              </button>
+              <button type="button" onClick={openInlineNoteInput}>
+                Add note
+              </button>
+              <button type="button" onClick={() => setSelPopup(null)}>
+                Dismiss
+              </button>
+            </>
+          )}
         </div>
       )}
 

@@ -65,7 +65,7 @@ export const SIM_FORM_ACADEMIC = {
         partNumber: 1,
         title: 'Part 1 · Everyday Transactional Dialogue',
         context: 'Riverside Cycle Hub: visitor bike-share registration and guided trail booking',
-        audio: 'audio/ielts/sim/sim1-p1.m4a',
+        audio: 'audio/ielts/sim/sim1-p1.mp3',
         transcript: [
           {
             id: 's1-p1-a',
@@ -238,7 +238,7 @@ export const SIM_FORM_ACADEMIC = {
         partNumber: 2,
         title: 'Part 2 · Everyday Public Monologue',
         context: 'Westbridge Maritime Heritage Museum: visitor orientation and five atrium halls',
-        audio: 'audio/ielts/sim/sim1-p2.m4a',
+        audio: 'audio/ielts/sim/sim1-p2.mp3',
         transcript: [
           {
             id: 's1-p2-a',
@@ -411,7 +411,7 @@ export const SIM_FORM_ACADEMIC = {
         partNumber: 3,
         title: 'Part 3 · Academic Discussion',
         context: 'Undergraduate marine ecology tutorial: seagrass meadow restoration proposal',
-        audio: 'audio/ielts/sim/sim1-p3.m4a',
+        audio: 'audio/ielts/sim/sim1-p3.mp3',
         transcript: [
           {
             id: 's1-p3-a',
@@ -584,7 +584,7 @@ export const SIM_FORM_ACADEMIC = {
         partNumber: 4,
         title: 'Part 4 · Academic Lecture',
         context: 'Marine biology lecture: deep-sea bioluminescence, ecological roles, and human applications',
-        audio: 'audio/ielts/sim/sim1-p4.m4a',
+        audio: 'audio/ielts/sim/sim1-p4.mp3',
         transcript: [
           {
             id: 's1-p4-a',

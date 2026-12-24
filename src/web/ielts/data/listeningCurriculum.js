@@ -280,7 +280,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'Part 1 Lab: Community Bicycle Maintenance Registration',
       instruction: 'Play the recording once without opening the transcript. Complete all four form fields using ONE WORD AND/OR A NUMBER, then inspect the X-Ray tags.',
-      audio: 'audio/ielts/v2/ls-l02-part1.m4a',
+      audio: 'audio/ielts/v2/ls-l02-part1.mp3',
       accentLabel: 'British Receptionist (UK-F) & Irish Caller (IE-F)',
       transcript: [
         {
@@ -513,7 +513,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'Distractor X-Ray Lab: Ergonomics Workshop Rescheduling',
       instruction: 'Play the recording once. Every question contains a deliberate self-correction, time shift, or exclusion decoy. Wait for the confirmed detail before locking your entry.',
-      audio: 'audio/ielts/v2/ls-l03-distractors.m4a',
+      audio: 'audio/ielts/v2/ls-l03-distractors.mp3',
       accentLabel: 'British Coordinator (UK-M) & American Caller (US-F)',
       transcript: [
         {
@@ -794,7 +794,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-map',
       title: 'Part 2 Map Lab: Bramley Botanical Conservatory Grounds',
       instruction: 'Study the South Gate, compass rose, Ornamental Pond, Glasshouse, and Herb Terrace before pressing Play. Match each numbered facility (1-4) to the correct letter (A-F). Two letters are unused.',
-      audio: 'audio/ielts/v2/ls-l04-map.m4a',
+      audio: 'audio/ielts/v2/ls-l04-map.mp3',
       accentLabel: 'Australian Park Ranger (AU-F)',
       visual: {
         kind: 'listening-map',
@@ -1023,7 +1023,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'MCQ, Multi-Select & Matching Lab: Autumn Community Film Festival',
       instruction: 'Play the briefing once. Answer the Single MCQ, the Choose TWO multi-select item, and the two Matching items.',
-      audio: 'audio/ielts/v2/ls-l05-mcq-match.m4a',
+      audio: 'audio/ielts/v2/ls-l05-mcq-match.mp3',
       accentLabel: 'British Arts Director (UK-M2)',
       transcript: [
         {
@@ -1252,7 +1252,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'Part 3 Veto Lab: Coastal Erosion Dissertation Methodology',
       instruction: 'Play the tutorial discussion once. Track speaker attribution carefully and wait past polite vetoes to identify final agreed decisions.',
-      audio: 'audio/ielts/v2/ls-l06-part3-veto.m4a',
+      audio: 'audio/ielts/v2/ls-l06-part3-veto.mp3',
       accentLabel: 'British Students (UK-F2 & UK-M) with Indian Tutor (IN-M)',
       transcript: [
         {
@@ -1510,7 +1510,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'Part 4 Lecture Lab: Roman Hydraulic Concrete & Marine Piers',
       instruction: 'Play the uninterrupted mini-lecture once. Complete all five academic notes using ONE WORD ONLY for each gap.',
-      audio: 'audio/ielts/v2/ls-l07-part4-lecture.m4a',
+      audio: 'audio/ielts/v2/ls-l07-part4-lecture.mp3',
       accentLabel: 'North American Lecturer (US-M)',
       transcript: [
         {
@@ -1739,7 +1739,7 @@ export const LISTENING_LESSONS = [
       kind: 'listening-xray',
       title: 'Multi-Accent Agility Lab: International Field-Station Briefing',
       instruction: 'Play the four-speaker international briefing once. Complete one detail from each speaker (Australian, Irish, British, American) using ONE WORD AND/OR A NUMBER.',
-      audio: 'audio/ielts/v2/ls-l08-accents.m4a',
+      audio: 'audio/ielts/v2/ls-l08-accents.mp3',
       accentLabel: 'Four Voices: Australian (AU-F), Irish (IE-F), British (UK-M2), American (US-F)',
       transcript: [
         {

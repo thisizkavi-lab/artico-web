@@ -1,4 +1,5 @@
 // Complete Listening (4x10) and Reading (Academic 40 + General Training 40) practice & mock papers.
+// 100% of Test 1 items include concise decoded explanations, paraphrase bridges, and trap tags.
 export const REF_LISTENING_PAPERS = [
   {
     "title": "Photography classes",
@@ -19,7 +20,9 @@ export const REF_LISTENING_PAPERS = [
             "text": "Date of first class in May",
             "key": "14th|14|fourteenth|14th May|14 May|May 14|May 14th",
             "proof": 7,
-            "n": 2
+            "n": 2,
+            "reason": "The speaker states the first session is on the fourteenth of May; late June is when the six-week course finishes.",
+            "trapType": "l-time-shift"
           },
           {
             "text": "Total course fee in pounds",
@@ -32,7 +35,9 @@ export const REF_LISTENING_PAPERS = [
             "text": "Family name",
             "key": "Calder",
             "proof": 12,
-            "n": 4
+            "n": 4,
+            "reason": "Spell out each letter cleanly as dictated (C-A-L-D-E-R). Do not guess double letters or alternate endings.",
+            "trapType": "l-spelling-number"
           },
           {
             "text": "Person who first suggested the centre",
@@ -55,7 +60,10 @@ export const REF_LISTENING_PAPERS = [
               "8.15 pm",
               "9.00 pm"
             ],
-            "n": 6
+            "n": 6,
+            "reason": "6:30 pm is the start time and 9:00 pm is when the whole centre closes; the photography class itself ends at 8:15 pm.",
+            "trapType": "l-self-correction",
+            "distractorQuote": "centre closes at nine"
           },
           {
             "text": "Where will the class meet?",
@@ -66,7 +74,10 @@ export const REF_LISTENING_PAPERS = [
               "The studio",
               "The sports hall"
             ],
-            "n": 7
+            "n": 7,
+            "reason": "The house is the office and the sports hall is only a landmark; the classes take place in the studio between them.",
+            "trapType": "l-paraphrase-signpost",
+            "distractorQuote": "house and the sports hall"
           },
           {
             "text": "Where can Nina park her bicycle?",
@@ -77,7 +88,10 @@ export const REF_LISTENING_PAPERS = [
               "By the main gate",
               "By the kitchen"
             ],
-            "n": 8
+            "n": 8,
+            "reason": "Ask at reception only for directions; the actual covered bike parking is at the back beside the kitchen.",
+            "trapType": "l-paraphrase-signpost",
+            "distractorQuote": "ask at reception"
           },
           {
             "text": "What must Nina supply herself?",
@@ -88,7 +102,10 @@ export const REF_LISTENING_PAPERS = [
               "Spare batteries",
               "A memory card"
             ],
-            "n": 9
+            "n": 9,
+            "reason": "The centre lends tripods and provides spare batteries, so the only item Nina must bring herself is her own memory card.",
+            "trapType": "l-self-correction",
+            "distractorQuote": "spare batteries"
           },
           {
             "text": "How will Nina pay?",
@@ -99,7 +116,10 @@ export const REF_LISTENING_PAPERS = [
               "By phone",
               "Online"
             ],
-            "n": 10
+            "n": 10,
+            "reason": "They no longer take payments at reception; the email link takes her to a secure webpage to pay online.",
+            "trapType": "l-paraphrase-signpost",
+            "distractorQuote": "payments here"
           }
         ]
       }
@@ -207,7 +227,10 @@ export const REF_LISTENING_PAPERS = [
             "text": "The gardens were known for their _____ trees.",
             "key": "fruit",
             "proof": 2,
-            "n": 11
+            "n": 11,
+            "reason": "Listen for the historic estate fame (fruit trees), not the surviving apple trees mentioned afterward as an example.",
+            "trapType": "l-time-shift",
+            "distractorQuote": "old apple trees"
           },
           {
             "text": "The first public visitors came in _____.",
@@ -220,19 +243,27 @@ export const REF_LISTENING_PAPERS = [
             "text": "The bird is made from the _____ of a railway bridge.",
             "key": "metal",
             "proof": 5,
-            "n": 13
+            "n": 13,
+            "reason": "From a distance the sculpture looks like wood (distractor), but up close it is made entirely of metal.",
+            "trapType": "l-self-correction",
+            "distractorQuote": "think it's wood"
           },
           {
             "text": "The free talk today begins at _____ pm.",
             "key": "3|three|3.00|3:00|3pm|3 pm",
             "proof": 7,
-            "n": 14
+            "n": 14,
+            "reason": "Two o'clock is the usual schedule, overridden today by a school party; the talk starts at three.",
+            "trapType": "l-time-shift",
+            "distractorQuote": "usually at two"
           },
           {
             "text": "Ask permission before taking _____ of the artist.",
             "key": "photographs|photos",
             "proof": 8,
-            "n": 15
+            "n": 15,
+            "reason": "The resident sculptor welcomes questions, but visitors must ask permission before taking photographs of her.",
+            "trapType": "l-spelling-number"
           }
         ]
       },
@@ -248,7 +279,9 @@ export const REF_LISTENING_PAPERS = [
               "B",
               "C"
             ],
-            "n": 16
+            "n": 16,
+            "reason": "Turn left (west) at the fountain and pass the benches; building A is the first structure on your right.",
+            "trapType": "l-map-orientation"
           },
           {
             "text": "Exhibition",
@@ -259,7 +292,9 @@ export const REF_LISTENING_PAPERS = [
               "B",
               "C"
             ],
-            "n": 17
+            "n": 17,
+            "reason": "From the fountain, walk straight north toward the top of the map; building C faces you at the end of the path.",
+            "trapType": "l-map-orientation"
           },
           {
             "text": "Gift shop",
@@ -270,7 +305,9 @@ export const REF_LISTENING_PAPERS = [
               "B",
               "C"
             ],
-            "n": 18
+            "n": 18,
+            "reason": "From the fountain, walk east toward the lake past the cafe; building B sits between the cafe and the water.",
+            "trapType": "l-map-orientation"
           }
         ],
         "map": true
@@ -282,7 +319,9 @@ export const REF_LISTENING_PAPERS = [
             "text": "Which part of the café may picnic groups use in bad weather?",
             "key": "terrace",
             "proof": 14,
-            "n": 19
+            "n": 19,
+            "reason": "If it rains, picnic groups may shelter on the covered terrace of the cafe even with their own food.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "When must visitors return to the gate?",
@@ -394,7 +433,10 @@ export const REF_LISTENING_PAPERS = [
               "Reduce the number of parks",
               "Work for an extra month"
             ],
-            "n": 21
+            "n": 21,
+            "reason": "Shortening each visit is rejected because it misses daytime changes; both students agree to narrow six parks down to two.",
+            "trapType": "l-speaker-veto",
+            "distractorQuote": "shorten each visit"
           },
           {
             "text": "Why does the tutor like the two sites?",
@@ -405,7 +447,10 @@ export const REF_LISTENING_PAPERS = [
               "Their similar size",
               "Their differences"
             ],
-            "n": 22
+            "n": 22,
+            "reason": "Instead of wanting quieter spots, the tutor liked the contrast (differences) between the station park and the river park.",
+            "trapType": "l-paraphrase-signpost",
+            "paraphraseBridge": "Audio: \"contrast between those two\" <-> Option: \"Their differences\"."
           },
           {
             "text": "What must be the same in each park?",
@@ -416,7 +461,10 @@ export const REF_LISTENING_PAPERS = [
               "Distance from the path",
               "Number of visitors"
             ],
-            "n": 23
+            "n": 23,
+            "reason": "Equipment is borrowed free from the college; the fixed requirement is measuring at the exact same distance from the main path.",
+            "trapType": "l-paraphrase-signpost",
+            "distractorQuote": "not the cost"
           },
           {
             "text": "How will they identify individual sounds?",
@@ -430,7 +478,10 @@ export const REF_LISTENING_PAPERS = [
               "Photograph the sources",
               "Keep a written log"
             ],
-            "n": 24
+            "n": 24,
+            "reason": "Taking photos is vetoed because it cannot capture overhead aircraft; both settle on keeping a written log.",
+            "trapType": "l-speaker-veto",
+            "distractorQuote": "take photos every few minutes"
           },
           {
             "text": "What advantage do interviews have?",
@@ -441,7 +492,10 @@ export const REF_LISTENING_PAPERS = [
               "They uncover unexpected issues",
               "They are faster"
             ],
-            "n": 25
+            "n": 25,
+            "reason": "Interviews reveal points the students never thought to ask about in an online form (unexpected issues).",
+            "trapType": "l-paraphrase-signpost",
+            "paraphraseBridge": "Audio: \"things we'd never thought of asking\" <-> Option: \"uncover unexpected issues\"."
           }
         ]
       },
@@ -457,7 +511,9 @@ export const REF_LISTENING_PAPERS = [
               "Daniel",
               "Both"
             ],
-            "n": 26
+            "n": 26,
+            "reason": "Daniel volunteers directly: \"I can book the meters tomorrow when I'm in the department.\"",
+            "trapType": "l-speaker-veto"
           },
           {
             "text": "Contact the council",
@@ -468,7 +524,9 @@ export const REF_LISTENING_PAPERS = [
               "Daniel",
               "Both"
             ],
-            "n": 27
+            "n": 27,
+            "reason": "Priya says she already has a council contact and will email them for park permission.",
+            "trapType": "l-speaker-veto"
           },
           {
             "text": "Plan interview questions",
@@ -482,7 +540,10 @@ export const REF_LISTENING_PAPERS = [
               "Daniel",
               "Both"
             ],
-            "n": 28
+            "n": 28,
+            "reason": "Daniel asks Priya to write them alone, but Priya counter-proposes sitting down together after class (Both).",
+            "trapType": "l-speaker-veto",
+            "distractorQuote": "Would you mind writing them?"
           },
           {
             "text": "Enter readings",
@@ -493,7 +554,9 @@ export const REF_LISTENING_PAPERS = [
               "Daniel",
               "Both"
             ],
-            "n": 29
+            "n": 29,
+            "reason": "Daniel offers to enter the daily noise readings into a spreadsheet each evening.",
+            "trapType": "l-speaker-veto"
           },
           {
             "text": "Prepare maps",
@@ -504,7 +567,9 @@ export const REF_LISTENING_PAPERS = [
               "Daniel",
               "Both"
             ],
-            "n": 30
+            "n": 30,
+            "reason": "Priya takes over drawing the maps using software she still has from last year.",
+            "trapType": "l-speaker-veto"
           }
         ]
       }
@@ -643,61 +708,83 @@ export const REF_LISTENING_PAPERS = [
             "text": "Early clocks communicated using a _____.",
             "key": "bell",
             "proof": 3,
-            "n": 31
+            "n": 31,
+            "reason": "Many early town clocks had no visible face; residents told the time purely by the sound of a bell.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "Energy was supplied by falling _____.",
             "key": "weights",
             "proof": 5,
-            "n": 32
+            "n": 32,
+            "reason": "As heavy weights descended (\"falling\"), they supplied the mechanical energy driving the clock.",
+            "trapType": "l-paraphrase-signpost",
+            "paraphraseBridge": "Audio: \"As they descended\" <-> Question: \"falling ___\"."
           },
           {
             "text": "The single hand indicated the _____.",
             "key": "hour",
             "proof": 7,
-            "n": 33
+            "n": 33,
+            "reason": "Early clock faces carried a single hand showing only the hour, matching the exact singular noun needed.",
+            "trapType": "l-spelling-number"
           },
           {
             "text": "Towns needed a shared time after the growth of the _____.",
             "key": "railways",
             "proof": 8,
-            "n": 34
+            "n": 34,
+            "reason": "The expansion (\"growth\") of the railways in Britain forced towns to adopt a single shared time.",
+            "trapType": "l-paraphrase-signpost",
+            "paraphraseBridge": "Audio: \"expansion of the railways\" <-> Question: \"growth of the ___\"."
           },
           {
             "text": "Visibility depends on the _____ between hands and background.",
             "key": "contrast",
             "proof": 10,
-            "n": 35
+            "n": 35,
+            "reason": "The lecturer signposts visibility clearly: the key factor is the contrast between hands and background.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "Internal lighting required a face made of _____.",
             "key": "glass",
             "proof": 12,
-            "n": 36
+            "n": 36,
+            "reason": "To avoid outdoor glare, lamps were put inside towers behind faces built from sheets of glass.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "Seen from below, a circle may look like an _____.",
             "key": "oval",
             "proof": 13,
-            "n": 37
+            "n": 37,
+            "reason": "Notice the indefinite article \"an\" before the gap: viewed from street level, a circle looks like an oval.",
+            "trapType": "l-spelling-number"
           },
           {
             "text": "Internal metal components are vulnerable to _____.",
             "key": "moisture",
             "proof": 15,
-            "n": 38
+            "n": 38,
+            "reason": "The signpost \"Finally\" introduces maintenance; the main threat to internal metal components is moisture.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "Workshops can use digital _____ to reproduce parts.",
             "key": "models",
             "proof": 17,
-            "n": 39
+            "n": 39,
+            "reason": "Conservation teams scan parts into detailed digital models so workshops can machine exact copies.",
+            "trapType": "l-paraphrase-signpost"
           },
           {
             "text": "Old _____ explain past adjustments.",
             "key": "notebooks",
             "proof": 18,
-            "n": 40
+            "n": 40,
+            "reason": "Earlier repairers' notebooks record minor adjustments that modern teams could not otherwise explain.",
+            "trapType": "l-paraphrase-signpost"
           }
         ]
       }
@@ -794,7 +881,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 1
+            "n": 1,
+            "reason": "The statement claims the whole population vanished, but the passage states a narrow strip survived (direct contradiction = False).",
+            "trapType": "r-qualifier-scope"
           },
           {
             "text": "Eelgrass produces flowers.",
@@ -805,7 +894,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 2
+            "n": 2,
+            "reason": "The text explicitly calls eelgrass \"a flowering plant\", directly matching the statement.",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "The sandbank was repaired immediately after the storm.",
@@ -816,7 +907,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 3
+            "n": 3,
+            "reason": "The storm hit in 1962, yet engineers did not close the sandbank gap until 1995 (not immediately = False).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "The current helped seeds travel towards the former meadow.",
@@ -827,7 +920,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 4
+            "n": 4,
+            "reason": "The passage states the current carried seeds away from the old meadow, reversing \"towards\" (= False).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "Each experimental area had a comparison area of equal size.",
@@ -838,7 +933,10 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 5
+            "n": 5,
+            "reason": "Each seeded plot was paired with an adjacent unseeded comparison area of the same size (= True).",
+            "trapType": "r-false-vs-ng",
+            "paraphraseBridge": "Question: \"comparison area of equal size\" <-> Passage: \"adjacent area of the same size\"."
           },
           {
             "text": "Most of the divers were university students.",
@@ -861,43 +959,57 @@ export const REF_ACADEMIC_READING_PAPERS = [
             "text": "The seed bags were made of _____.",
             "key": "cotton",
             "proof": "made of cotton",
-            "n": 7
+            "n": 7,
+            "reason": "Copy the exact material noun from \"bags made of cotton\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Each bag was held down by a wooden _____.",
             "key": "peg",
             "proof": "short wooden peg",
-            "n": 8
+            "n": 8,
+            "reason": "\"Wooden\" already appears before the gap, so the exact missing noun is \"peg\" (from \"short wooden peg\").",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "A machine lined with _____ protected the seeds.",
             "key": "rubber",
             "proof": "rubber lining",
-            "n": 9
+            "n": 9,
+            "reason": "The passage describes a machine with a \"rubber lining\"; after \"lined with\", write only \"rubber\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "A group of _____ monitored the flowers.",
             "key": "kayakers",
             "proof": "Volunteer kayakers",
-            "n": 10
+            "n": 10,
+            "reason": "\"Volunteer kayakers\" monitored the flowering shoots; write the plural noun \"kayakers\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Photographs had to include a date and a _____.",
             "key": "location",
             "proof": "a date and a location",
-            "n": 11
+            "n": 11,
+            "reason": "Each submitted photograph had to record both a date and a \"location\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The team measures the density of _____ every September.",
             "key": "leaves",
             "proof": "density of leaves",
-            "n": 12
+            "n": 12,
+            "reason": "Every September the team surveys the \"density of leaves\" across the plots.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The biggest difference in water clarity occurred at the _____ locations.",
             "key": "shallowest",
             "proof": "greatest at the shallowest sites",
-            "n": 13
+            "n": 13,
+            "reason": "Improved water clarity was \"greatest at the shallowest sites\" (\"locations\" paraphrases \"sites\").",
+            "trapType": "r-wordbank-grammar"
           }
         ]
       }
@@ -1044,7 +1156,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 14
+            "n": 14,
+            "reason": "Paragraph A shows both commuters and leisure passengers shared the same need for a quiet space.",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph B",
@@ -1060,7 +1174,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 15
+            "n": 15,
+            "reason": "Paragraph B describes regular passengers starting their own unofficial sign before the rail company acted (an informal experiment).",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph C",
@@ -1076,7 +1192,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 16
+            "n": 16,
+            "reason": "Paragraph C highlights families with babies choosing the quiet coach, surprising planners (an unexpected group of users).",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph D",
@@ -1092,7 +1210,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 17
+            "n": 17,
+            "reason": "Paragraph D centres on conflicting views over whether train staff should police quiet rules (a disagreement about enforcement).",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph E",
@@ -1108,7 +1228,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 18
+            "n": 18,
+            "reason": "Paragraph E explains how physical tweaks (shelves and carpet shifts) nudged callers outside automatically (design that changes behaviour).",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph F",
@@ -1124,7 +1246,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 19
+            "n": 19,
+            "reason": "Paragraph F warns that falling complaints reflected a harder feedback form rather than quieter trains (a misleading measure of success).",
+            "trapType": "r-detail-vs-heading"
           },
           {
             "text": "Paragraph G",
@@ -1140,7 +1264,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "A problem shared by different travellers",
               "A more flexible solution"
             ],
-            "n": 20
+            "n": 20,
+            "reason": "Paragraph G introduces peak vs. off-peak carriage switches using door displays (a more flexible solution).",
+            "trapType": "r-detail-vs-heading"
           }
         ],
         "headings": true
@@ -1152,37 +1278,49 @@ export const REF_ACADEMIC_READING_PAPERS = [
             "text": "The original sign was placed on a _____.",
             "key": "table",
             "proof": "placed it on a table",
-            "n": 21
+            "n": 21,
+            "reason": "The passengers printed a handmade sign and \"placed it on a table\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The first official trial covered six _____.",
             "key": "services",
             "proof": "on six services",
-            "n": 22
+            "n": 22,
+            "reason": "The operator ran its initial official trial \"on six services\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The company decided against imposing _____.",
             "key": "fines",
             "proof": "proposal to impose fines",
-            "n": 23
+            "n": 23,
+            "reason": "Management rejected the proposal to impose \"fines\" on noisy passengers.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "A _____ near the exit helped people making calls.",
             "key": "shelf",
             "proof": "small shelf near the exit",
-            "n": 24
+            "n": 24,
+            "reason": "Adding a small \"shelf\" near the vestibule exit gave phone callers a natural spot to stand.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Online comments required a booking _____.",
             "key": "reference",
             "proof": "enter a booking reference",
-            "n": 25
+            "n": 25,
+            "reason": "A site redesign forced passengers to enter a booking \"reference\" before submitting comments.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Electronic _____ tell passengers which carriages are quiet.",
             "key": "displays",
             "proof": "Electronic displays above the doors",
-            "n": 26
+            "n": 26,
+            "reason": "Electronic \"displays\" above carriage doors signal when a coach is designated quiet.",
+            "trapType": "r-wordbank-grammar"
           }
         ]
       }
@@ -1364,7 +1502,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 27
+            "n": 27,
+            "reason": "The writer criticises judging buildings against opening drawings as merely \"our fondness for tidy endings\" (= No).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "The library architect deserves some credit for how the window was eventually used.",
@@ -1375,7 +1515,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 28
+            "n": 28,
+            "reason": "The writer rejects denying the architect credit (\"This seems unfair\"), agreeing she deserves partial credit (= Yes).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "More libraries should be built near ports.",
@@ -1398,7 +1540,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 30
+            "n": 30,
+            "reason": "Against the claim that bare empty space invites use, the writer explicitly states \"I would resist that conclusion\" (= No).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "Fixed features can make a building more adaptable.",
@@ -1409,7 +1553,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 31
+            "n": 31,
+            "reason": "The writer argues that solid \"fixed elements enabled the changing arrangements\" (= Yes).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "All publicly funded buildings should have the same maintenance budget.",
@@ -1432,7 +1578,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 33
+            "n": 33,
+            "reason": "The writer stresses basic access cannot wait for tweaks; it must work \"from the day it opens\" (= Yes).",
+            "trapType": "r-writer-vs-cited"
           }
         ]
       },
@@ -1448,7 +1596,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "Stand at the window",
               "Play on the sill"
             ],
-            "n": 34
+            "n": 34,
+            "reason": "The architect pictured \"children standing at the glass\", not sitting on cushions with parents.",
+            "trapType": "r-mcq-decoy"
           },
           {
             "text": "What changed at the market on Saturdays?",
@@ -1459,7 +1609,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "The location of the store",
               "The layout of the stalls"
             ],
-            "n": 35
+            "n": 35,
+            "reason": "On Saturdays traders shifted stalls into \"two broad avenues\", changing the physical layout.",
+            "trapType": "r-mcq-decoy"
           },
           {
             "text": "Why does the writer question the name “maintenance fund”?",
@@ -1470,7 +1622,9 @@ export const REF_ACADEMIC_READING_PAPERS = [
               "It overlooks the possibility of learning",
               "It would prevent repairs"
             ],
-            "n": 36
+            "n": 36,
+            "reason": "The writer dislikes \"maintenance\" because it implies merely restoring an old state rather than learning and adapting.",
+            "trapType": "r-mcq-decoy"
           }
         ]
       },
@@ -1481,25 +1635,33 @@ export const REF_ACADEMIC_READING_PAPERS = [
             "text": "What did some parents bring to the library?",
             "key": "cushions",
             "proof": "Some brought cushions",
-            "n": 37
+            "n": 37,
+            "reason": "Parents brought \"cushions\" to sit comfortably along the low window ledge.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "What was the square missing that would protect people from the sun?",
             "key": "shade",
             "proof": "there was no shade",
-            "n": 38
+            "n": 38,
+            "reason": "Visitors avoided the open plaza in warm weather because \"there was no shade\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Which nearby transport facility attracted weekday traders?",
             "key": "bus stop",
             "proof": "nearest the bus stop",
-            "n": 39
+            "n": 39,
+            "reason": "Weekday traders clustered on the side \"nearest the bus stop\" to catch commuters.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "How long after opening does the writer suggest visiting a building?",
             "key": "five years|5 years",
             "proof": "five years after the opening",
-            "n": 40
+            "n": 40,
+            "reason": "The writer recommends revisiting a building \"five years after the opening\" to judge real use.",
+            "trapType": "r-wordbank-grammar"
           }
         ]
       }
@@ -1673,7 +1835,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 1
+            "n": 1,
+            "reason": "Notice E lets visitors re-enter later the same day if they \"keep the receipt\" (proof of payment).",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Provides transport at no cost to certain passengers",
@@ -1686,7 +1850,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 2
+            "n": 2,
+            "reason": "Notice A offers a free shuttle bus when you \"Show your train ticket\" (free transport for rail passengers).",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Has equipment that helps people cross sand",
@@ -1699,7 +1865,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 3
+            "n": 3,
+            "reason": "Notice D lends beach \"chairs with wide wheels\" built specifically to roll over soft sand.",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Restricts access according to age",
@@ -1712,7 +1880,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 4
+            "n": 4,
+            "reason": "Notice B excludes \"Children under eight\" from the cliff-path tower climb (age restriction).",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Accepts visitors with their own lunch under certain conditions",
@@ -1725,7 +1895,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 5
+            "n": 5,
+            "reason": "Notice C welcomes visitors bringing \"their own food\" provided they use the designated picnic deck.",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Does not accept cash",
@@ -1738,7 +1910,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 6
+            "n": 6,
+            "reason": "Notice D accepts payment \"by card only\", meaning cash is not accepted.",
+            "trapType": "r-nonlinear-scan"
           },
           {
             "text": "Holds belongings for visitors",
@@ -1751,7 +1925,9 @@ export const REF_GT_READING_PAPERS = [
               "D",
               "E"
             ],
-            "n": 7
+            "n": 7,
+            "reason": "Notice E provides \"lockers near reception\" to store visitor bags safely.",
+            "trapType": "r-nonlinear-scan"
           }
         ]
       },
@@ -1767,7 +1943,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 8
+            "n": 8,
+            "reason": "The notice states departures leave from the \"eastern end\" of the pier, directly contradicting \"west end\" (= False).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "The trip takes about an hour and a half.",
@@ -1778,7 +1956,10 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 9
+            "n": 9,
+            "reason": "\"Approximately ninety minutes\" matches \"about an hour and a half\" (= True).",
+            "trapType": "r-false-vs-ng",
+            "paraphraseBridge": "Text: \"approximately ninety minutes\" <-> Statement: \"about an hour and a half\"."
           },
           {
             "text": "Passengers should bring their own life jackets.",
@@ -1789,7 +1970,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 10
+            "n": 10,
+            "reason": "\"We supply life jackets\" contradicts the claim that passengers must bring their own (= False).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "The guide has worked on the boat for five years.",
@@ -1812,7 +1995,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 12
+            "n": 12,
+            "reason": "Trips cancelled by the captain for weather qualify to \"receive a full refund\" (= True).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "There is a fee to give a ticket to a friend.",
@@ -1823,7 +2008,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 13
+            "n": 13,
+            "reason": "Transferring a booking to another name carries \"no charge for this service\" (= False).",
+            "trapType": "r-false-vs-ng"
           }
         ]
       }
@@ -2009,43 +2196,57 @@ export const REF_GT_READING_PAPERS = [
             "text": "New staff enter through the _____.",
             "key": "stage door",
             "proof": "stage door in Milton Street",
-            "n": 14
+            "n": 14,
+            "reason": "New hires enter via the \"stage door\" on Milton Street (two words verbatim).",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The temporary pass lasts _____.",
             "key": "one week|a week|1 week",
             "proof": "valid for one week",
-            "n": 15
+            "n": 15,
+            "reason": "The temporary pass is \"valid for one week\" while permanent photo ID is printed.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Report a missing badge to _____.",
             "key": "security",
             "proof": "contact security immediately",
-            "n": 16
+            "n": 16,
+            "reason": "If a pass goes missing, staff must \"contact security immediately\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The theatre provides a _____.",
             "key": "navy jacket|jacket",
             "proof": "navy jacket",
-            "n": 17
+            "n": 17,
+            "reason": "Front-of-house staff are issued a \"navy jacket\" by the theatre.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Collect locker keys from the _____.",
             "key": "duty manager",
             "proof": "from the duty manager",
-            "n": 18
+            "n": 18,
+            "reason": "Locker keys are signed out \"from the duty manager\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "The pre-show briefing is in the _____.",
             "key": "foyer",
             "proof": "in the foyer",
-            "n": 19
+            "n": 19,
+            "reason": "Pre-performance staff briefings gather \"in the foyer\" 45 minutes before curtain.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "There is a _____ at each entrance for people who cannot stand for long.",
             "key": "folding chair|chair",
             "proof": "A folding chair",
-            "n": 20
+            "n": 20,
+            "reason": "Each door station keeps a \"folding chair\" for staff who cannot stand continuously.",
+            "trapType": "r-wordbank-grammar"
           }
         ]
       },
@@ -2061,7 +2262,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 21
+            "n": 21,
+            "reason": "\"All new employees\" (not only full-time staff) must complete the safety workshop (= False).",
+            "trapType": "r-qualifier-scope"
           },
           {
             "text": "Time spent in compulsory training is paid.",
@@ -2072,7 +2275,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 22
+            "n": 22,
+            "reason": "The policy explicitly \"pays staff for attending compulsory training\" (= True).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "An external course may prepare staff for a future role.",
@@ -2083,7 +2288,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 23
+            "n": 23,
+            "reason": "External study grants cover either your current job or \"a role you hope to take on\" (= True).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "The panel consists of three supervisors.",
@@ -2106,7 +2313,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 25
+            "n": 25,
+            "reason": "Approved applicants \"pay the provider directly\" and reclaim the cost with an invoice (= True).",
+            "trapType": "r-false-vs-ng"
           },
           {
             "text": "Everyone must give a talk after an external course.",
@@ -2117,7 +2326,9 @@ export const REF_GT_READING_PAPERS = [
               "False",
               "Not Given"
             ],
-            "n": 26
+            "n": 26,
+            "reason": "Staff can EITHER write a short piece for the \"staff newsletter or give a ten-minute talk\" (not everyone must give a talk = False).",
+            "trapType": "r-qualifier-scope"
           }
         ]
       }
@@ -2260,7 +2471,9 @@ export const REF_GT_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 27
+            "n": 27,
+            "reason": "The writer criticises judging buildings against opening drawings as merely \"our fondness for tidy endings\" (= No).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "The library architect deserves some credit for how the window was eventually used.",
@@ -2271,7 +2484,9 @@ export const REF_GT_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 28
+            "n": 28,
+            "reason": "The writer rejects denying the architect credit (\"This seems unfair\"), agreeing she deserves partial credit (= Yes).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "More libraries should be built near ports.",
@@ -2294,7 +2509,9 @@ export const REF_GT_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 30
+            "n": 30,
+            "reason": "Against the claim that bare empty space invites use, the writer explicitly states \"I would resist that conclusion\" (= No).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "Fixed features can make a building more adaptable.",
@@ -2305,7 +2522,9 @@ export const REF_GT_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 31
+            "n": 31,
+            "reason": "The writer argues that solid \"fixed elements enabled the changing arrangements\" (= Yes).",
+            "trapType": "r-writer-vs-cited"
           },
           {
             "text": "All publicly funded buildings should have the same maintenance budget.",
@@ -2328,7 +2547,9 @@ export const REF_GT_READING_PAPERS = [
               "No",
               "Not Given"
             ],
-            "n": 33
+            "n": 33,
+            "reason": "The writer stresses basic access cannot wait for tweaks; it must work \"from the day it opens\" (= Yes).",
+            "trapType": "r-writer-vs-cited"
           }
         ]
       },
@@ -2344,7 +2565,9 @@ export const REF_GT_READING_PAPERS = [
               "Stand at the window",
               "Play on the sill"
             ],
-            "n": 34
+            "n": 34,
+            "reason": "The architect pictured \"children standing at the glass\", not sitting on cushions with parents.",
+            "trapType": "r-mcq-decoy"
           },
           {
             "text": "What changed at the market on Saturdays?",
@@ -2355,7 +2578,9 @@ export const REF_GT_READING_PAPERS = [
               "The location of the store",
               "The layout of the stalls"
             ],
-            "n": 35
+            "n": 35,
+            "reason": "On Saturdays traders shifted stalls into \"two broad avenues\", changing the physical layout.",
+            "trapType": "r-mcq-decoy"
           },
           {
             "text": "Why does the writer question the name “maintenance fund”?",
@@ -2366,7 +2591,9 @@ export const REF_GT_READING_PAPERS = [
               "It overlooks the possibility of learning",
               "It would prevent repairs"
             ],
-            "n": 36
+            "n": 36,
+            "reason": "The writer dislikes \"maintenance\" because it implies merely restoring an old state rather than learning and adapting.",
+            "trapType": "r-mcq-decoy"
           }
         ]
       },
@@ -2377,25 +2604,33 @@ export const REF_GT_READING_PAPERS = [
             "text": "What did some parents bring to the library?",
             "key": "cushions",
             "proof": "Some brought cushions",
-            "n": 37
+            "n": 37,
+            "reason": "Parents brought \"cushions\" to sit comfortably along the low window ledge.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "What was the square missing that would protect people from the sun?",
             "key": "shade",
             "proof": "there was no shade",
-            "n": 38
+            "n": 38,
+            "reason": "Visitors avoided the open plaza in warm weather because \"there was no shade\".",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "Which nearby transport facility attracted weekday traders?",
             "key": "bus stop",
             "proof": "nearest the bus stop",
-            "n": 39
+            "n": 39,
+            "reason": "Weekday traders clustered on the side \"nearest the bus stop\" to catch commuters.",
+            "trapType": "r-wordbank-grammar"
           },
           {
             "text": "How long after opening does the writer suggest visiting a building?",
             "key": "five years|5 years",
             "proof": "five years after the opening",
-            "n": 40
+            "n": 40,
+            "reason": "The writer recommends revisiting a building \"five years after the opening\" to judge real use.",
+            "trapType": "r-wordbank-grammar"
           }
         ]
       }
@@ -2540,6 +2775,10 @@ export const REF_GT_READING_PAPERS = [
     ]
   }
 ]
+
+for (const p of [...REF_LISTENING_PAPERS, ...REF_ACADEMIC_READING_PAPERS, ...REF_GT_READING_PAPERS]) {
+  p.items = p.groups.flatMap((g) => g.questions)
+}
 
 export function getRefPapers(skill, isGt = false) {
   if (skill === 'listening') return REF_LISTENING_PAPERS

@@ -32,7 +32,7 @@ export const SIM_05_SHARED = {
         context: 'Telephone call to a municipal allotment office to apply for a neighbourhood vegetable plot',
         accentNote: 'British council officer & Australian resident · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the allotment application form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/sim25/sim05-p1.m4a',
+        audio: 'audio/ielts/sim25/sim05-p1.mp3',
         transcript: [
           {
             id: 's05-p1-t1',
@@ -265,7 +265,7 @@ export const SIM_05_SHARED = {
         context: 'Park ranger talk covering weekday opening rules, sustainability policies, and key locations on the Riverside Eco-Park map',
         accentNote: 'British park ranger · Single-play exam lock',
         instructions: 'Questions 11-14: Choose the correct letter, A, B, or C. Questions 15-20: Label the map below by choosing the correct letter, A-G.',
-        audio: 'audio/ielts/sim25/sim05-p2.m4a',
+        audio: 'audio/ielts/sim25/sim05-p2.mp3',
         visual: {
           kind: 'listening-map',
           title: 'Riverside Eco-Park Site Map',
@@ -526,7 +526,7 @@ export const SIM_05_SHARED = {
         context: 'University textile studio supervision reviewing base fabrics, mordant errors, methodology, and five plant dye trials',
         accentNote: 'Three academic speakers (American, British, Indian) · Single-play exam lock',
         instructions: 'Questions 21-24: Choose the correct letter, A, B, or C. Question 25: Choose TWO letters, A-E. Questions 26-30: Match each natural dye source to the studio finding, A-G.',
-        audio: 'audio/ielts/sim25/sim05-p3.m4a',
+        audio: 'audio/ielts/sim25/sim05-p3.mp3',
         transcript: [
           {
             id: 's05-p3-t1',
@@ -784,7 +784,7 @@ export const SIM_05_SHARED = {
         context: 'History of technology lecture tracing how mechanical town clocks reshaped urban labour, navigation, railways, and civic identity',
         accentNote: 'American history lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/sim25/sim05-p4.m4a',
+        audio: 'audio/ielts/sim25/sim05-p4.mp3',
         transcript: [
           {
             id: 's05-p4-t1',
@@ -997,7 +997,7 @@ export const SIM_05_SHARED = {
     part1: {
       topic: 'Public parks',
       voiceKey: 'IE-F',
-      audio: 'audio/ielts/sim25/sim05-sp1.m4a',
+      audio: 'audio/ielts/sim25/sim05-sp1.mp3',
       questions: [
         'Are there many public parks or green spaces close to where you live?',
         'How often do you visit a park, and what do you usually enjoy doing there?',
@@ -1010,7 +1010,7 @@ export const SIM_05_SHARED = {
       topic: 'Describe a local market or street you enjoy visiting.',
       prompt: 'Describe a local market or street you enjoy visiting.',
       voiceKey: 'IE-F',
-      audio: 'audio/ielts/sim25/sim05-sp2.m4a',
+      audio: 'audio/ielts/sim25/sim05-sp2.mp3',
       bullets: [
         'Where this local market or street is located',
         'What kinds of stalls, shops, or sights can be found there',
@@ -1022,7 +1022,7 @@ export const SIM_05_SHARED = {
     part3: {
       topic: 'Urban commerce and public space',
       voiceKey: 'IE-F',
-      audio: 'audio/ielts/sim25/sim05-sp3.m4a',
+      audio: 'audio/ielts/sim25/sim05-sp3.mp3',
       questions: [
         'Why do traditional street markets stay popular even in cities full of large modern supermarkets?',
         'How does turning a busy shopping street into a pedestrian-only zone affect small local traders?',

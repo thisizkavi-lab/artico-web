@@ -22,7 +22,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Work, Study & Daily Concentration Habits',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-1-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-1-examiner.mp3',
     accentLabel: 'British examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and pause after each question to deliver a natural 20-to-25-second reply (Direct Answer -> Concrete Detail -> Brief Contrast). Finish the set to unlock Band 6 pitfalls and Band 8 models.',
@@ -94,7 +94,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Hometown, Neighbourhoods & Local Changes',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-2-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-2-examiner.mp3',
     accentLabel: 'Australian examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and answer each question aloud in 3 natural sentences. Pay special attention to tense shifts when moving from your hometown past to recent neighbourhood changes.',
@@ -166,7 +166,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Weather, Seasons & Outdoor Routines',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-3-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-3-examiner.mp3',
     accentLabel: 'Canadian examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and pause after each turn to answer aloud. Focus on vivid everyday weather collocations rather than repeating "hot", "cold", and "nice".',
@@ -238,7 +238,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Cooking, Weeknight Meals & Cafes',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-4-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-4-examiner.mp3',
     accentLabel: 'Irish examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and answer aloud in 3 crisp sentences per turn. Keep tone relaxed and natural, using concrete food and kitchen phrasing.',
@@ -310,7 +310,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Public Transport, Walking & Short Trips',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-5-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-5-examiner.mp3',
     accentLabel: 'New Zealand examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and answer each turn aloud in 3 natural sentences. Listen closely for tense triggers ("Did you...", "Have you...", "Do you prefer...").',
@@ -382,7 +382,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Reading, Podcasts & Learning New Skills',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p1-6-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p1-6-examiner.mp3',
     accentLabel: 'British examiner · 8 Part 1 turns',
     instructions:
       'Play the examiner audio and answer each turn aloud in 3 natural sentences. Aim for natural spoken precision rather than stiff academic wording.',
@@ -460,7 +460,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-1-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-1-model.mp3',
     accentLabel: 'British candidate model · ~1:50 spoken monologue',
     instructions:
       'Use the 60-second prep clock to jot 12 to 18 keyword triggers across Past Context, Core Story, Specific Detail, and Reflection. Record a full 1:45 to 2:00 monologue, answer the two rounding-off questions briefly, then unlock the full Band 8.0+ model.',
@@ -520,7 +520,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-2-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-2-model.mp3',
     accentLabel: 'Australian candidate model · ~1:50 spoken monologue',
     instructions:
       'Spend 60 seconds mapping Before -> Physical Changes -> One Vivid Evening Scene -> Community Impact. Aim to speak steadily for 1:45 to 2:00 before unlocking the Band 8 model.',
@@ -580,7 +580,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-3-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-3-model.mp3',
     accentLabel: 'Canadian candidate model · ~1:50 spoken monologue',
     instructions:
       'Plan your 60-second keyword grid around Original Plan -> Sudden Disruption -> Spontaneous Pivot -> Outcome & Takeaway. Speak for 1:45 to 2:00 before unlocking the model.',
@@ -640,7 +640,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-4-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-4-model.mp3',
     accentLabel: 'Irish candidate model · ~1:50 spoken monologue',
     instructions:
       'Map out Old Assumption -> Who & Setting -> Specific Counter-Evidence -> New Perspective in 60 seconds. Speak fluently for 1:45 to 2:00 before reviewing the Band 8 model.',
@@ -700,7 +700,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-5-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-5-model.mp3',
     accentLabel: 'Scottish/British candidate model · ~1:50 spoken monologue',
     instructions:
       'Use your 60 seconds to anchor Location & Atmosphere -> Owners & Stock -> One Memorable Visit -> Why You Keep Returning. Record a full 1:45 to 2:00 talk.',
@@ -760,7 +760,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-6-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-6-model.mp3',
     accentLabel: 'New Zealand candidate model · ~1:50 spoken monologue',
     instructions:
       'Avoid picking your smartphone unless you have an extraordinarily specific angle! Jot 14 keywords covering How You Got It -> Setup/Care -> Weekly Uses -> Why It Outlasts Alternatives.',
@@ -820,7 +820,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-7-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-7-model.mp3',
     accentLabel: 'American/International candidate model · ~1:50 spoken monologue',
     instructions:
       'Use 60 seconds to anchor Occasion & Setting -> Crowd Atmosphere & Sensory Cues -> Peak Visual Moment -> Why It Stayed With You. Record a full 1:45 to 2:00 talk.',
@@ -880,7 +880,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     durationLabel: '3-4 min (1m prep + 2m talk)',
     prepSeconds: 60,
     talkSeconds: 120,
-    modelAudio: 'audio/ielts/v2/sp-p2-8-model.m4a',
+    modelAudio: 'audio/ielts/v2/sp-p2-8-model.mp3',
     accentLabel: 'British candidate model · ~1:50 spoken monologue',
     instructions:
       'Use 60 seconds to map When It Started -> Step-by-Step Ritual -> Sensory Atmosphere -> Mental Effect. Record a full 1:45 to 2:00 monologue before checking the model.',
@@ -942,7 +942,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Skills, Apprenticeships & Lifelong Learning',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-1-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-1-examiner.mp3',
     accentLabel: 'British examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and pause after each probing question to deliver a 40-to-55-second societal response. Avoid personal anecdotes as your main answer; use hedged reasoning, clear mechanisms, and balanced counter-angles.',
@@ -1006,7 +1006,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Public Space, Urban Design & Community Trust',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-2-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-2-examiner.mp3',
     accentLabel: 'Australian examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and answer each societal prompt aloud for 40 to 55 seconds. Focus on urban planning mechanisms, civic trust, and balanced trade-offs.',
@@ -1070,7 +1070,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Tourism, Mobility & Environmental Trade-Offs',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-3-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-3-examiner.mp3',
     accentLabel: 'Canadian examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and respond aloud at a societal level (40-55s per turn). Aim for balanced hedging on climate, economic dependence, and mobility policy.',
@@ -1134,7 +1134,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Information, Media Literacy & Public Debate',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-4-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-4-examiner.mp3',
     accentLabel: 'Irish examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and deliver calm, balanced 40-to-55-second responses on journalism, attention economies, and public debate.',
@@ -1198,7 +1198,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Local Commerce, Global Chains & Consumer Habits',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-5-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-5-examiner.mp3',
     accentLabel: 'New Zealand examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and answer each analytical turn aloud for 40 to 55 seconds. Practise smooth concession clauses ("While large chains...", "Having said that...").',
@@ -1262,7 +1262,7 @@ export const SPEAKING_PRACTICE_TASKS = [
     title: 'Work-Life Boundaries, Leisure & Generational Shifts',
     minutes: 5,
     durationLabel: '4-5 min',
-    examinerAudio: 'audio/ielts/v2/sp-p3-6-examiner.m4a',
+    examinerAudio: 'audio/ielts/v2/sp-p3-6-examiner.mp3',
     accentLabel: 'British examiner · 6 analytical turns',
     instructions:
       'Play the examiner audio and answer each analytical turn aloud for 40 to 55 seconds. Keep claims balanced across sectors (office roles vs. shift and frontline work).',

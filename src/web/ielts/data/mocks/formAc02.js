@@ -42,7 +42,7 @@ export const FORM_AC_02 = {
         context: 'Telephone enquiry about booking a postgraduate studio apartment for an autumn visiting term',
         accentNote: 'British leasing officer & American postgraduate · Single-play exam lock',
         instructions: 'Questions 1-10: Complete the accommodation booking form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.',
-        audio: 'audio/ielts/v2/sim-ac02-p1.m4a',
+        audio: 'audio/ielts/v2/sim-ac02-p1.mp3',
         transcript: [
           {
             id: 'ac02-p1-t1',
@@ -275,7 +275,7 @@ export const FORM_AC_02 = {
         context: 'Park ranger orientation covering the reserve site map, seasonal wildlife rules, and visitor facilities',
         accentNote: 'Australian park ranger · Single-play exam lock',
         instructions: 'Questions 11-15: Label the map below by choosing the correct letter, A-G. Questions 16-20: Answer the multiple-choice and multi-select questions.',
-        audio: 'audio/ielts/v2/sim-ac02-p2.m4a',
+        audio: 'audio/ielts/v2/sim-ac02-p2.mp3',
         visual: {
           kind: 'listening-map',
           title: 'Kestrel Wetlands Reserve Site Map',
@@ -519,7 +519,7 @@ export const FORM_AC_02 = {
         context: 'Architecture studio tutorial reviewing sound-insulation pilot tests and five wall-panel prototypes',
         accentNote: 'Three academic speakers (Indian, British) · Single-play exam lock',
         instructions: 'Questions 21-25: Answer the multiple-choice and multi-select questions. Questions 26-30: Match each wall-panel prototype to its laboratory test outcome.',
-        audio: 'audio/ielts/v2/sim-ac02-p3.m4a',
+        audio: 'audio/ielts/v2/sim-ac02-p3.mp3',
         transcript: [
           {
             id: 'ac02-p3-t1',
@@ -773,7 +773,7 @@ export const FORM_AC_02 = {
         context: 'Environmental science lecture on coastal carbon burial, tidal threats, and managed marsh restoration',
         accentNote: 'British academic lecturer · Continuous play, no mid-part pause',
         instructions: 'Questions 31-40: Complete the lecture notes below. Write ONE WORD ONLY for each answer.',
-        audio: 'audio/ielts/v2/sim-ac02-p4.m4a',
+        audio: 'audio/ielts/v2/sim-ac02-p4.mp3',
         transcript: [
           {
             id: 'ac02-p4-t1',
@@ -1693,7 +1693,7 @@ In conclusion, intercity high-speed rail makes strong strategic sense along heav
     part1: {
       topic: 'Maps, navigation & getting around',
       voiceKey: 'AU-F',
-      audio: 'audio/ielts/v2/sim-ac02-sp1.m4a',
+      audio: 'audio/ielts/v2/sim-ac02-sp1.mp3',
       questions: [
         'Do you usually rely on digital maps on your phone when visiting an unfamiliar part of town?',
         'Are you generally good at remembering directions after walking a route once?',
@@ -1704,7 +1704,7 @@ In conclusion, intercity high-speed rail makes strong strategic sense along heav
     part2: {
       topic: 'Describe a practical skill you learned outside school or university that proved unexpectedly useful.',
       voiceKey: 'AU-F',
-      audio: 'audio/ielts/v2/sim-ac02-sp2.m4a',
+      audio: 'audio/ielts/v2/sim-ac02-sp2.mp3',
       bullets: [
         'What the skill was and how you first began learning it',
         'Whether anyone helped you or whether you taught yourself',
@@ -1715,7 +1715,7 @@ In conclusion, intercity high-speed rail makes strong strategic sense along heav
     part3: {
       topic: 'Informal learning, lifelong skills & career adaptation',
       voiceKey: 'AU-F',
-      audio: 'audio/ielts/v2/sim-ac02-sp3.m4a',
+      audio: 'audio/ielts/v2/sim-ac02-sp3.mp3',
       questions: [
         'Why do many adults find it easier to master a practical skill through personal projects than through formal classroom instruction?',
         'How has free online video instruction changed the traditional relationship between formal qualifications and workplace competence?',

@@ -24,7 +24,7 @@ export const GUIDED_TEST_SETS = [
       title: 'Redcliff Pottery Studio: Evening Pottery Course Enrolment',
       accentLabel: 'British & Australian voices',
       instructions: 'Write NO MORE THAN ONE WORD AND/OR A NUMBER for gap-fill questions, or select the single best option (A, B, or C). Pay close attention to self-corrections and pre-printed symbols.',
-      audio: 'audio/ielts/v2/guided-gt-ac-01-listening.m4a',
+      audio: 'audio/ielts/v2/guided-gt-ac-01-listening.mp3',
       visual: null,
       transcript: [
         {
@@ -359,7 +359,7 @@ By contrast, fossil-fuel boilers contracted sharply. Natural gas fell gradually 
     speaking: {
       title: 'Part 2 Cue & Part 3 Civic Funding Escalation',
       prompt: 'Part 2: Describe a public building or museum space that left a strong impression on you. Part 3 Follow-Up: Should national governments continue funding free entry to public museums when municipal budgets are under strain?',
-      modelAudio: 'audio/ielts/v2/guided-gt-ac-01-speaking.m4a',
+      modelAudio: 'audio/ielts/v2/guided-gt-ac-01-speaking.mp3',
       modelVoiceKey: 'UK-F',
       band6Text: `Well, the building I want to talk about is a history museum near the harbour in my city. It is an old brick warehouse and it looks very nice inside. I went there last summer with my cousin and we saw old ships and maps, which was really interesting and educational for me.
 
@@ -386,7 +386,7 @@ Turning to public funding, I think the strongest case is for keeping permanent c
       title: 'Urban Allotment Bat Survey: Fieldwork Design & Data Verification',
       accentLabel: 'British & Irish voices',
       instructions: 'Choose the correct option (A, B, or C) or complete each note using ONE WORD ONLY. Track who proposes an idea and who accepts or vetoes it before choosing your answer.',
-      audio: 'audio/ielts/v2/guided-gt-ac-02-listening.m4a',
+      audio: 'audio/ielts/v2/guided-gt-ac-02-listening.mp3',
       visual: null,
       transcript: [
         {
@@ -714,7 +714,7 @@ Overall, although governments must adapt housing supply and family support so th
     speaking: {
       title: 'Part 2 Cue & Part 3 Credentialing Analysis',
       prompt: 'Part 2: Describe a practical skill you learned outside school or university. Part 3 Follow-Up: Why do many employers still rely heavily on university degrees when practical skills can be learned independently?',
-      modelAudio: 'audio/ielts/v2/guided-gt-ac-02-speaking.m4a',
+      modelAudio: 'audio/ielts/v2/guided-gt-ac-02-speaking.mp3',
       modelVoiceKey: 'UK-M',
       band6Text: `A practical skill I learned outside school is repairing my own bicycle. Last year my bike chain broke near my house, and the local repair shop was very expensive. So I watched some videos online and bought a cheap toolkit. At first it was quite difficult and my hands got very dirty, but after two weekends I could fix flat tyres and adjust the brakes by myself.
 
@@ -741,7 +741,7 @@ As for why employers still lean so heavily on university degrees, I think it is 
       title: 'Harbourline Removals: Flat Move & Piano Transport Booking',
       accentLabel: 'British & North American voices',
       instructions: 'Write NO MORE THAN ONE WORD AND/OR A NUMBER for each gap, or select the single correct option (A, B, or C). Watch for schedule revisions, vehicle upgrades, and fee breakdowns.',
-      audio: 'audio/ielts/v2/guided-gt-gt-01-listening.m4a',
+      audio: 'audio/ielts/v2/guided-gt-gt-01-listening.mp3',
       visual: null,
       transcript: [
         {
@@ -1069,7 +1069,7 @@ Colin Weaver`,
     speaking: {
       title: 'Part 2 Cue & Part 3 Automation vs. Human Service',
       prompt: 'Part 2: Describe a time when you received noticeably good or poor customer service. Part 3 Follow-Up: Have automated chatbots improved customer service for ordinary consumers, or made resolving complaints harder?',
-      modelAudio: 'audio/ielts/v2/guided-gt-gt-01-speaking.m4a',
+      modelAudio: 'audio/ielts/v2/guided-gt-gt-01-speaking.mp3',
       modelVoiceKey: 'AU-F',
       band6Text: `I want to describe a time I got really good service at a train station last winter. My train was cancelled because of heavy snow and everyone was angry and waiting in a long line. When it was my turn, the woman at the counter was very kind. She quickly printed a new ticket on another route and gave me a voucher for hot coffee. I felt really relieved because I did not miss my family dinner.
 
@@ -1096,7 +1096,7 @@ Looking at automated chatbots more broadly, I think their impact splits sharply 
       title: 'Saltmarsh Creek Heritage Dockyard: Visitor Map & Daily Timetable',
       accentLabel: 'Irish English monologue',
       instructions: 'Look closely at the dockyard map, compass rose, and South Quay Gate entrance before pressing Play. Match each visitor facility (1-4) to the correct letter (A-F); two letters are unused. Then answer Questions 5-6 (A, B, or C).',
-      audio: 'audio/ielts/v2/guided-gt-gt-02-listening.m4a',
+      audio: 'audio/ielts/v2/guided-gt-gt-02-listening.mp3',
       visual: {
         kind: 'listening-map',
         title: 'Saltmarsh Creek Heritage Dockyard',
@@ -1428,7 +1428,7 @@ Trevor Finch`,
     speaking: {
       title: 'Part 2 Cue & Part 3 Rail vs. Short-Haul Aviation',
       prompt: 'Part 2: Describe a memorable long train, ferry, or bus journey you took. Part 3 Follow-Up: Why do many travellers still choose flying over long-distance rail even when direct train services exist?',
-      modelAudio: 'audio/ielts/v2/guided-gt-gt-02-speaking.m4a',
+      modelAudio: 'audio/ielts/v2/guided-gt-gt-02-speaking.mp3',
       modelVoiceKey: 'IE-F',
       band6Text: `A long journey I really enjoyed was taking a train along the coast in western Scotland two years ago. The train was very comfortable and the views from the window were amazing, with mountains and small villages everywhere. I sat with my friend, drank tea, and took lots of photos for five hours. It was much more relaxing than driving in traffic.
 

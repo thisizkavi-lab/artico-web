@@ -95,9 +95,10 @@ const DEFAULT_ACCOUNT = {
   accountBadge: null,
   isAdmin: false,
   isBeta: false,
+  openAccess: true,
   entitlements: [],
-  socialFluencyStatus: 'paid',
-  applicationStatus: 'beta',
+  socialFluencyStatus: 'free',
+  applicationStatus: 'free',
   canStudySocial: true,
   canStudyApplication: true,
   offer: { courseId: 'social-fluency', amountJpy: 11800, currency: 'jpy', taxBehavior: 'exclusive', checkoutEnabled: false, sandbox: true },
@@ -107,7 +108,7 @@ const DEFAULT_ACCOUNT = {
   openSignInModal: () => {},
   closeSignInModal: () => {},
   refresh: async () => {},
-  startTour: () => { window.location.hash = '#/foundation/orientation/study' },
+  startTour: () => { window.location.hash = '#/home' },
   signInWithGoogle: async () => {},
   signInWithEmail: async () => ({ ok: false }),
   signUpWithEmail: async () => ({ ok: false }),
@@ -174,16 +175,18 @@ export function getInitialAccountSnapshot() {
   const cached = !signinFlag && !checkoutFlag ? readBootCache() : null
   const data = cached || {
     user: null,
-    entitlements: [],
-    socialFluencyStatus: 'signed_out',
-    applicationStatus: 'signed_out',
+    openAccess: true,
+    entitlements: ['social-fluency', 'application'],
+    socialFluencyStatus: 'free',
+    applicationStatus: 'free',
     offer: DEFAULT_ACCOUNT.offer,
   }
 
   if (typeof document !== 'undefined') {
     const ents = Array.isArray(data.entitlements) ? data.entitlements : []
+    const openAccess = data.openAccess !== false
     document.documentElement.dataset.articoSocialAccess =
-      Boolean(data.user) && ents.includes('social-fluency') ? 'open' : 'locked'
+      openAccess || (Boolean(data.user) && ents.includes('social-fluency')) ? 'open' : 'locked'
   }
   selectLearner(data.user?.id || null, storage)
   reloadLearnerState()
@@ -297,7 +300,7 @@ function ConnectedAccountProvider({ initial, children }) {
 
   const startTour = useCallback(() => {
     setModal(null)
-    window.location.hash = '#/foundation/orientation/study'
+    window.location.hash = '#/home'
   }, [])
 
   const signInWithGoogle = useCallback(async (returnTo) => {
@@ -415,8 +418,9 @@ function ConnectedAccountProvider({ initial, children }) {
   const accountBadge = state.user?.badge || state.accountBadge || null
   const isAdmin = Boolean(state.user) && accountBadge === 'admin'
   const isBeta = Boolean(state.user) && accountBadge === 'beta'
-  const canStudySocial = Boolean(state.user) && (isAdmin || ents.includes('social-fluency'))
-  const canStudyApplication = Boolean(state.user) && (isAdmin || ents.includes('application'))
+  const openAccess = state.openAccess !== false
+  const canStudySocial = openAccess || (Boolean(state.user) && (isAdmin || ents.includes('social-fluency')))
+  const canStudyApplication = openAccess || (Boolean(state.user) && (isAdmin || ents.includes('application')))
 
   useEffect(() => {
     if (typeof document !== 'undefined') {
@@ -434,9 +438,10 @@ function ConnectedAccountProvider({ initial, children }) {
     accountBadge,
     isAdmin,
     isBeta,
+    openAccess,
     entitlements: ents,
-    socialFluencyStatus: state.socialFluencyStatus || 'signed_out',
-    applicationStatus: state.applicationStatus || 'signed_out',
+    socialFluencyStatus: state.socialFluencyStatus || (openAccess ? 'free' : 'signed_out'),
+    applicationStatus: state.applicationStatus || (openAccess ? 'free' : 'signed_out'),
     canStudySocial,
     canStudyApplication,
     offer: state.offer || DEFAULT_ACCOUNT.offer,

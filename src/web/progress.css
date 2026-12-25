@@ -22,6 +22,37 @@
 }
 .pl-header,.pl-actions,.pl-meta { justify-content: space-between; }
 .pl-header { margin-bottom: 25px; outline: 0; }
+.pl-guest-save {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  border-radius: var(--path-radius);
+  background: var(--surface);
+  border: 1px solid var(--path-hairline);
+}
+.pl-guest-save-copy {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.pl-guest-save-copy strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.pl-guest-save-copy p {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .pl-guest-save {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
 .pl-page :is(.pl-primary,.pl-secondary,.pl-link) {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   border-radius: 14px; padding: 11px 18px; font-size: 15px; line-height: 1.4; font-weight: 680;

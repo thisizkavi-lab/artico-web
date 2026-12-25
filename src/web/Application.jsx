@@ -334,22 +334,20 @@ export default function Application({ route, learning, update }) {
 
   if (isProtectedMode()) {
     const gate = getApplicationGate(route, outlines)
-    if (gate) {
+    if (gate && !canStudyApplication && !isAdmin) {
       if (accountLoading) {
         return <div className="aw-page" role="status">Loading…</div>
       }
-      if (!canStudyApplication && !isAdmin) {
-        return (
-          <CourseAccessGate
-            courseId="application"
-            eyebrow={`${gate.outline.title} · Application Layer`}
-            title={gate.lessonTitle || gate.outline.title}
-            returnTo={'#' + (route.path || '')}
-            outlineHref={gate.outlineHref}
-            freeHref={gate.freeHref}
-          />
-        )
-      }
+      return (
+        <CourseAccessGate
+          courseId="application"
+          eyebrow={`${gate.outline.title} · Application Layer`}
+          title={gate.lessonTitle || gate.outline.title}
+          returnTo={'#' + (route.path || '')}
+          outlineHref={gate.outlineHref}
+          freeHref={gate.freeHref}
+        />
+      )
     }
   }
 

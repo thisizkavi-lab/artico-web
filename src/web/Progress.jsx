@@ -1,5 +1,6 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { useState, useEffect, lazy, Suspense } from 'react'
 import { useLanguage } from './Language'
+import { useAccount } from './account/AccountContext'
 import Glyph from './Glyph'
 import { savedApplicationCourse } from './breadcrumbPaths'
 import { foundationSteps } from './content'
@@ -163,9 +164,39 @@ function HomeReview({learning, today, lang, t}) {
   </div>
 }
 
+const GUEST_PROGRESS_COPY = {
+  en: {
+    title: 'Sign in to save your progress',
+    body: 'All open courses are free to study right away. Sign in to save your progress and sync across devices.',
+    cta: 'Sign in',
+  },
+  ja: {
+    title: 'ログインして進捗を保存',
+    body: '公開中のコースはすべて無料で学べます。ログインすると学習記録を保存し、端末間で同期できます。',
+    cta: 'サインイン',
+  },
+  ne: {
+    title: 'प्रगति सुरक्षित गर्न साइन इन गर्नुहोस्',
+    body: 'खुला भएका सबै पाठ्यक्रम निःशुल्क सिक्न सकिन्छ। प्रगति सुरक्षित राख्न र सबै डिभाइसमा सिङ्क गर्न साइन इन गर्नुहोस्।',
+    cta: 'साइन इन',
+  },
+  zh: {
+    title: '登录以保存学习进度',
+    body: '所有已开放课程均可免费学习。登录后即可保存学习记录并跨设备同步。',
+    cta: '登录',
+  },
+  ko: {
+    title: '로그인하여 학습 진도 저장',
+    body: '공개된 모든 코스를 무료로 학습할 수 있어요. 로그인하면 진도를 저장하고 기기 간 동기화할 수 있습니다.',
+    cta: '로그인',
+  },
+}
+
 export default function Progress({learning,update,reviewDue}) {
   const {language,activeLanguage:lang,t} = useLanguage()
+  const { enabled: accountsEnabled, loading: accountLoading, user, openSignInModal } = useAccount()
   const w = words(lang)
+  const guestCopy = GUEST_PROGRESS_COPY[lang] ?? GUEST_PROGRESS_COPY.en
   const practice = useLearnerStore()
   const [today,setToday] = useState(dayKey)
   const [editing,setEditing] = useState(false)
@@ -204,6 +235,21 @@ export default function Progress({learning,update,reviewDue}) {
     top()
   }
   return <div className="pl-page" lang={lang}>
+    {accountsEnabled && !accountLoading && !user && !round && (
+      <section className="pl-guest-save" aria-label={guestCopy.title}>
+        <div className="pl-guest-save-copy">
+          <strong>{guestCopy.title}</strong>
+          <p>{guestCopy.body}</p>
+        </div>
+        <button
+          type="button"
+          className="pl-primary"
+          onClick={() => openSignInModal('#/progress', { showTour: false, initialIntent: 'signin' })}
+        >
+          {guestCopy.cta}
+        </button>
+      </section>
+    )}
     {round ? (
       round.ids?.length ? (
         <Suspense fallback={null}>

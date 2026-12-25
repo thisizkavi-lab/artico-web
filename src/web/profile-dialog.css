@@ -587,3 +587,9 @@
 }
 
 .ap-settings fieldset label:has(input:focus-visible) { outline: 3px solid var(--brand); outline-offset: 3px; }
+.ap-signin-hint {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}

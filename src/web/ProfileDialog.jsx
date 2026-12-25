@@ -40,6 +40,7 @@ const defaultSettings = { name: '', avatar: '', customPhoto: '', handle: '', lea
 const ACCOUNT_UI_COPY = {
   en: {
     signIn: 'Sign in',
+    signInToSave: 'Sign in to save your progress across devices.',
     signOut: 'Sign out',
     deleteAccount: 'Delete account',
     deleteTitle: 'Delete your account permanently?',
@@ -58,6 +59,7 @@ const ACCOUNT_UI_COPY = {
   },
   ja: {
     signIn: 'サインイン',
+    signInToSave: 'ログインすると進捗を端末間で保存できます。',
     signOut: 'ログアウト',
     deleteAccount: 'アカウントを削除',
     deleteTitle: 'アカウントを完全に削除しますか？',
@@ -76,6 +78,7 @@ const ACCOUNT_UI_COPY = {
   },
   ne: {
     signIn: 'साइन इन',
+    signInToSave: 'प्रगति सुरक्षित राख्न साइन इन गर्नुहोस्।',
     signOut: 'साइन आउट',
     deleteAccount: 'खाता मेटाउनुहोस्',
     deleteTitle: 'खाता स्थायी रूपमा मेटाउने?',
@@ -94,6 +97,7 @@ const ACCOUNT_UI_COPY = {
   },
   zh: {
     signIn: '登录',
+    signInToSave: '登录即可跨设备保存学习进度。',
     signOut: '退出登录',
     deleteAccount: '删除账号',
     deleteTitle: '确定要永久删除账号吗？',
@@ -112,6 +116,7 @@ const ACCOUNT_UI_COPY = {
   },
   ko: {
     signIn: '로그인',
+    signInToSave: '로그인하면 학습 진도를 기기 간에 저장할 수 있어요.',
     signOut: '로그아웃',
     deleteAccount: '계정 삭제',
     deleteTitle: '계정을 영구적으로 삭제할까요?',
@@ -595,17 +600,20 @@ function Profile({ preferences, orientationAnswers, onClose }) {
               )}
             </div>
           ) : (
-            <button
-              type="button"
-              className="ap-session-btn is-signin"
-              disabled={busy}
-              onClick={() => {
-                onClose?.()
-                openSignInModal(window.location.hash || '#/home', { showTour: false, initialIntent: 'signin' })
-              }}
-            >
-              {accountCopy.signIn}
-            </button>
+            <div className="ap-session-stack">
+              <p className="ap-signin-hint">{accountCopy.signInToSave}</p>
+              <button
+                type="button"
+                className="ap-session-btn is-signin"
+                disabled={busy}
+                onClick={() => {
+                  onClose?.()
+                  openSignInModal(window.location.hash || '#/home', { showTour: false, initialIntent: 'signin' })
+                }}
+              >
+                {accountCopy.signIn}
+              </button>
+            </div>
           )}
         </div>
       )}

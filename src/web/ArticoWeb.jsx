@@ -40,6 +40,14 @@ const GUIDE_TITLES = {
   ko: '비주얼 가이드',
   ne: 'दृश्य गाइड',
 }
+
+const SAVE_PROGRESS_SIGNIN_COPY = {
+  en: { full: 'Sign in to save progress', short: 'Sign in' },
+  ja: { full: 'ログインして進捗を保存', short: 'ログイン' },
+  ne: { full: 'प्रगति सुरक्षित गर्न साइन इन', short: 'साइन इन' },
+  zh: { full: '登录以保存进度', short: '登录' },
+  ko: { full: '로그인하여 진도 저장', short: '로그인' },
+}
 import { getLearningStage } from './pathway'
 import { isStaleAssetFailure, shouldRefreshStaleAssets } from './routeRecovery.js'
 import {
@@ -217,7 +225,7 @@ class LearningBoundary extends Component {
 export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   const { Home, Connect = webScreens?.Connect, Guide = webScreens?.Guide, Courses, Progress, SelfAssessment, PracticeLibrary, Saved } = screens
   const { t, language, activeLanguage } = useLanguage()
-  const { enabled: accountsEnabled, loading: accountLoading, user, isAdmin, canStudySocial, canStudyApplication, notice: accountNotice } = useAccount()
+  const { enabled: accountsEnabled, loading: accountLoading, user, isAdmin, canStudySocial, canStudyApplication, notice: accountNotice, openSignInModal } = useAccount()
   const mainRef = useRef(null)
   const directoryPositions = useRef({})
   const route = useRoute((outgoing) => {
@@ -638,7 +646,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
       onBrowseSocial={isArticoIOS ? warmSocialFluency : undefined} />
   else if (route.page === 'vocabulary') {
     const topicNum = route.topic ? Number(route.topic) : null
-    if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && accountLoading) {
+    if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && !canStudySocial && accountLoading) {
       screen = <div className="aw-page" role="status">{t('Loading the chapter…')}</div>
     } else if (accountsEnabled && topicNum && !isFreeVocabularyTopic(topicNum) && !canStudySocial) {
       const topicTitle = vocabularyTopicTitle(topicNum, activeLanguage) || `Vocabulary Topic ${route.topic}`
@@ -700,7 +708,7 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
   else if (route.page === 'foundation')
     screen = <Foundation key={route.path} route={route} learning={learning} update={update} />
   else if (route.page === 'lesson') {
-    if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && accountLoading) {
+    if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && !canStudySocial && accountLoading) {
       screen = <div className="aw-page" role="status">{t('Loading the chapter…')}</div>
     } else if (accountsEnabled && !isFreeSocialChapter(route.lessonNumber) && !canStudySocial) {
       const chapTitle = socialChapterTitle(route.lessonNumber, activeLanguage || language) || `Chapter ${route.id}`
@@ -897,6 +905,20 @@ export default function ArticoWeb({ screens = webScreens, prepareRoute }) {
           )}
           <Breadcrumbs route={route} language={language} activeLanguage={activeLanguage} t={t} stageTitle={getLearningStage(route.path)?.title} foundationTitle={foundationTitle} />
           <LanguageSelector />
+          {accountsEnabled && !accountLoading && !user && (
+            <button
+              type="button"
+              className="aw-signin-pill"
+              onClick={() => openSignInModal('#' + (route.path || '/home'), { showTour: false, initialIntent: 'signin' })}
+            >
+              <span className="aw-signin-pill-full">
+                {(SAVE_PROGRESS_SIGNIN_COPY[activeLanguage] ?? SAVE_PROGRESS_SIGNIN_COPY.en).full}
+              </span>
+              <span className="aw-signin-pill-short">
+                {(SAVE_PROGRESS_SIGNIN_COPY[activeLanguage] ?? SAVE_PROGRESS_SIGNIN_COPY.en).short}
+              </span>
+            </button>
+          )}
           {hasSidebar && route.page !== 'account' && <button type="button" className={
             'aw-icon-button aw-account-opener' +
             (hasTopPortrait ? ' has-portrait' : accountPortrait.initials ? ' ap-initials' : '')

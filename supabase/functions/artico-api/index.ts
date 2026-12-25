@@ -110,6 +110,10 @@ function isInternalAuthorized(req: Request, cfg: Record<string, string>): boolea
   return Boolean(cfg.ARTICO_INTERNAL_SECRET && hdr && timingSafeEqual(hdr, cfg.ARTICO_INTERNAL_SECRET));
 }
 
+function isOpenAccess(cfg: Record<string, string>): boolean {
+  return cfg.ARTICO_OPEN_ACCESS !== "0";
+}
+
 function isAdminAuthorized(req: Request, cfg: Record<string, string>): boolean {
   const hdr = req.headers.get("x-artico-admin-secret") || "";
   return Boolean(cfg.ARTICO_ADMIN_SECRET && hdr && timingSafeEqual(hdr, cfg.ARTICO_ADMIN_SECRET));
@@ -445,6 +449,7 @@ Deno.serve(async (req: Request) => {
     // 4. Current User + Entitlements (/me)
     if (method === "GET" && route === "/me") {
       const user = await requireUser(req);
+      const openAccess = isOpenAccess(cfg);
       let stripeReady = false;
       try {
         stripeReady = Boolean(resolveStripeKey(req, cfg));
@@ -456,15 +461,16 @@ Deno.serve(async (req: Request) => {
         amountJpy: Number(cfg.ARTICO_SOCIAL_FLUENCY_AMOUNT_JPY || "11800"),
         currency: "jpy",
         taxBehavior: "exclusive",
-        checkoutEnabled: stripeReady,
+        checkoutEnabled: openAccess ? false : stripeReady,
         sandbox: cfg.ARTICO_SANDBOX_ONLY !== "0",
       };
       if (!user) {
         return json(200, {
           user: null,
-          entitlements: [],
-          socialFluencyStatus: "signed_out",
-          applicationStatus: "signed_out",
+          openAccess,
+          entitlements: openAccess ? [SOCIAL_COURSE, APPLICATION_COURSE] : [],
+          socialFluencyStatus: openAccess ? "free" : "signed_out",
+          applicationStatus: openAccess ? "free" : "signed_out",
           offer,
         });
       }
@@ -486,10 +492,10 @@ Deno.serve(async (req: Request) => {
       const appEnt = ents.find((e) => e.course_id === APPLICATION_COURSE);
       const latestOrder = orderRes.data;
 
-      let socialFluencyStatus = "unpaid";
+      let socialFluencyStatus = openAccess ? "free" : "unpaid";
       if (sfEnt) {
         socialFluencyStatus = sfEnt.source === "stripe_purchase" ? "paid" : "beta";
-      } else if (latestOrder?.status === "checkout_open") {
+      } else if (!openAccess && latestOrder?.status === "checkout_open") {
         socialFluencyStatus = "unpaid";
       }
 
@@ -500,6 +506,9 @@ Deno.serve(async (req: Request) => {
         !isAdmin &&
         ents.some((e) => e.source === "beta_invite" || e.source === "beta_grant");
       const badge = isAdmin ? "admin" : isBeta ? "beta" : null;
+      const effectiveEntitlements = openAccess
+        ? Array.from(new Set([...ents.map((e) => e.course_id), SOCIAL_COURSE, APPLICATION_COURSE]))
+        : ents.map((e) => e.course_id);
 
       return json(200, {
         user: {
@@ -511,9 +520,10 @@ Deno.serve(async (req: Request) => {
           badge,
         },
         accountBadge: badge,
-        entitlements: ents.map((e) => e.course_id),
+        openAccess,
+        entitlements: effectiveEntitlements,
         socialFluencyStatus,
-        applicationStatus: appEnt ? "beta" : "locked",
+        applicationStatus: appEnt ? "beta" : (openAccess ? "free" : "locked"),
         offer,
       });
     }
@@ -958,17 +968,26 @@ Deno.serve(async (req: Request) => {
       return json(200, { returnTo: order?.return_to || "#/courses?social" });
     }
 
-    // 9. Server-Gated Paid Content & Media (100% Out of Public Files!)
+    // 9. Server-Hosted Course Content & Media (Open to all via BFF when ARTICO_OPEN_ACCESS !== '0')
     if (method === "GET" && route.startsWith("/content/")) {
-      const user = await requireUser(req);
-      if (!user) return json(401, { error: "sign_in_required" });
-      const ents = await getActiveEntitlements(user.id);
+      const openAccess = isOpenAccess(cfg);
+      let ents: Array<{ course_id: string; source: string; status: string }> = [];
+      if (openAccess) {
+        if (!isInternalAuthorized(req, cfg)) {
+          const user = await requireUser(req);
+          if (!user) return json(401, { error: "sign_in_required" });
+        }
+      } else {
+        const user = await requireUser(req);
+        if (!user) return json(401, { error: "sign_in_required" });
+        ents = await getActiveEntitlements(user.id);
+      }
 
       const sfLessonMatch = /^\/content\/sf\/lesson\/(\d{1,3})$/.exec(route);
       if (sfLessonMatch) {
         const num = Number(sfLessonMatch[1]);
         if (num < 2 || num > 145) return json(404, { error: "invalid_lesson" });
-        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        if (!openAccess && !hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
         const [lesson, nuanceRes] = await Promise.all([
           downloadPrivateJson<Record<string, unknown>>(`sf/lessons/lesson-${num}.json`),
           admin
@@ -1001,7 +1020,7 @@ Deno.serve(async (req: Request) => {
       const audioIdxMatch = /^\/content\/audio-index\/((?:lesson-\d{3}|vocab-\d{2}))$/.exec(route);
       if (audioIdxMatch) {
         const group = audioIdxMatch[1];
-        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        if (!openAccess && !hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
         const idx = await getAudioIndex(group);
         if (!idx) return json(404, { error: "index_not_found" });
         return json(200, idx);
@@ -1009,7 +1028,7 @@ Deno.serve(async (req: Request) => {
 
       const timingMatch = /^\/content\/ink-timing\/([a-zA-Z0-9_-]{2,64})$/.exec(route);
       if (timingMatch) {
-        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        if (!openAccess && !hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
         const now = Date.now();
         if (!inkTimingsCache || inkTimingsCache.until <= now) {
           const all = await downloadPrivateJson<Record<string, unknown>>("ink/timings.json");
@@ -1024,16 +1043,25 @@ Deno.serve(async (req: Request) => {
     }
 
     if (method === "GET" && route.startsWith("/media/")) {
-      const user = await requireUser(req);
-      if (!user) return json(401, { error: "sign_in_required" });
-      const ents = await getActiveEntitlements(user.id);
+      const openAccess = isOpenAccess(cfg);
+      let ents: Array<{ course_id: string; source: string; status: string }> = [];
+      if (openAccess) {
+        if (!isInternalAuthorized(req, cfg)) {
+          const user = await requireUser(req);
+          if (!user) return json(401, { error: "sign_in_required" });
+        }
+      } else {
+        const user = await requireUser(req);
+        if (!user) return json(401, { error: "sign_in_required" });
+        ents = await getActiveEntitlements(user.id);
+      }
 
       // One-shot packed scene bundle: fetches all turns of a conversation in a single
-      // entitlement-checked binary response ([u32be headerLen][UTF-8 JSON header][raw MP3 slices])
+      // binary response ([u32be headerLen][UTF-8 JSON header][raw MP3 slices])
       // so the Web Audio seamless scene player stitches turns with zero per-turn network hops.
       const sceneMatch = /^\/media\/scene\/(lesson-\d{3})\/(l\d+-conv-\d+)$/.exec(route);
       if (sceneMatch) {
-        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        if (!openAccess && !hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
         const [, group, sceneId] = sceneMatch;
         const [idx, offsets, packUrl] = await Promise.all([
           getAudioIndex(group),
@@ -1100,7 +1128,7 @@ Deno.serve(async (req: Request) => {
       // Byte-range stream for packed Social Fluency & Vocabulary MP3s
       const clipMatch = /^\/media\/clip\/((?:lesson-\d{3}|vocab-\d{2}))\/clips\/([a-f0-9]{2})\/([a-f0-9]{24}-[a-f0-9]{12}\.mp3)$/.exec(route);
       if (clipMatch) {
-        if (!hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
+        if (!openAccess && !hasCourseAccess(ents, SOCIAL_COURSE)) return json(403, { error: "course_locked", courseId: SOCIAL_COURSE });
         const [, group, sub, file] = clipMatch;
         const rel = `clips/${sub}/${file}`;
         const [offsets, packUrl] = await Promise.all([getPackOffsets(group), getPackSignedUrl(group)]);
@@ -1123,10 +1151,10 @@ Deno.serve(async (req: Request) => {
         });
       }
 
-      // Application Layer audio (strictly requires 'application' entitlement — NEVER unlocked by social-fluency!)
+      // Application Layer audio (open in free-access mode; gated by 'application' entitlement otherwise)
       const appMediaMatch = /^\/media\/app\/(audio\/(?:ielts|toeic)\/[a-zA-Z0-9._/-]+)$/.exec(route);
       if (appMediaMatch) {
-        if (!hasCourseAccess(ents, APPLICATION_COURSE)) {
+        if (!openAccess && !hasCourseAccess(ents, APPLICATION_COURSE)) {
           return json(403, { error: "course_locked", courseId: APPLICATION_COURSE });
         }
         const safePath = appMediaMatch[1];

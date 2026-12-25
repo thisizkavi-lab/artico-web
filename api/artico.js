@@ -490,11 +490,14 @@ async function handleRequest(request) {
       return new Response(null, { status: 303, headers })
     }
 
-    // 10. Server-Gated Paid Content & Media
+    // 10. Server-Hosted Course Content & Media (open to all while ARTICO_OPEN_ACCESS !== '0')
     if (method === 'GET' && (subpath.startsWith('/content/') || subpath.startsWith('/media/'))) {
-      if (!session?.access_token) return jsonResponse(401, { error: 'sign_in_required' }, cookieHeaders)
+      const openAccess = process.env.ARTICO_OPEN_ACCESS !== '0'
+      if (!openAccess && !session?.access_token) {
+        return jsonResponse(401, { error: 'sign_in_required' }, cookieHeaders)
+      }
       const upstream = await fetch(`${env.EDGE_BASE}${subpath}`, {
-        headers: buildEdgeHeaders(env, session.access_token),
+        headers: buildEdgeHeaders(env, session?.access_token || null),
         redirect: 'manual',
       })
       const sfLessonMatch = /^\/content\/sf\/lesson\/(\d{1,3})$/.exec(subpath)

@@ -20,6 +20,8 @@ import { InteractiveText, WordPopover } from './reading/InteractiveText'
 import ElementaryReader from './reading/ElementaryReader'
 import IntermediateReader from './reading/IntermediateReader'
 import AdvancedReader from './reading/AdvancedReader'
+import ReadingCourseShell from './reading/course/ReadingCourseShell'
+import { UNIT_BY_ID } from './reading/course/readingCourseData'
 
 export {
   ReadingHome,
@@ -31,7 +33,7 @@ export {
   WordPopover,
 }
 
-function useReadingStore() {
+function useLegacyReadingStore() {
   const [state, setState] = useState(loadReadingState)
   const ref = useRef(state)
 
@@ -56,80 +58,41 @@ function useReadingStore() {
   return { state, update }
 }
 
-function resolveStageFromRoute(route) {
-  if (route?.stage) return route.stage
-  const col = route?.collection
-  if (col === 'saved') return 'saved'
-  if (col === 'short' || col === 'stories') return 'elementary'
-  if (col === 'everyday' || col === 'media') return 'intermediate'
-  if (col === 'ideas' || col === 'literature') return 'advanced'
-  return 'home'
-}
-
 export default function ReadingCourse({ route }) {
   const { language } = useLanguage()
   const lang = language === 'ja' ? 'ja' : 'en'
-  const { state, update } = useReadingStore()
+  const { state, update } = useLegacyReadingStore()
 
-  const stage = resolveStageFromRoute(route)
+  // Preserve deep-linked legacy Reading items cleanly if visited directly
   const itemId = route?.text || null
+  const stage = route?.stage || null
+  const isNewCourseUnit = Boolean(itemId && UNIT_BY_ID[itemId])
 
-  const savePosition = (entry, page = 0, totalPages = 1) => {
-    update((prev) => ({
-      ...prev,
-      positions: {
-        ...prev.positions,
-        [entry.id]: { page, updatedAt: Date.now() },
-      },
-      last: {
-        stage: entry.stage,
-        id: entry.id,
-        title: entry.title,
-        page,
-        totalPages,
-      },
-    }))
-  }
+  if (itemId && !isNewCourseUnit) {
+    const savePosition = (entry, page = 0, totalPages = 1) => {
+      update((prev) => ({
+        ...prev,
+        positions: { ...prev.positions, [entry.id]: { page, updatedAt: Date.now() } },
+        last: { stage: entry.stage, id: entry.id, title: entry.title, page, totalPages },
+      }))
+    }
+    const markComplete = (id) => {
+      update((prev) => ({ ...prev, read: { ...prev.read, [id]: true }, done: { ...prev.done, [id]: true } }))
+    }
+    const toggleSaveWord = (normKey, payload) => {
+      update((prev) => {
+        const nextSaved = { ...prev.saved }
+        if (nextSaved[normKey]) delete nextSaved[normKey]
+        else nextSaved[normKey] = payload
+        return { ...prev, saved: nextSaved }
+      })
+    }
+    const updatePrefs = (patch) => {
+      update((prev) => ({ ...prev, prefs: { ...prev.prefs, ...patch } }))
+    }
 
-  const markComplete = (id) => {
-    update((prev) => ({
-      ...prev,
-      read: { ...prev.read, [id]: true },
-      done: { ...prev.done, [id]: true },
-    }))
-  }
-
-  const toggleSaveWord = (normKey, payload) => {
-    update((prev) => {
-      const nextSaved = { ...prev.saved }
-      if (nextSaved[normKey]) delete nextSaved[normKey]
-      else nextSaved[normKey] = payload
-      return { ...prev, saved: nextSaved }
-    })
-  }
-
-  const removeSavedWord = (normKey) => {
-    update((prev) => {
-      const nextSaved = { ...prev.saved }
-      delete nextSaved[normKey]
-      return { ...prev, saved: nextSaved }
-    })
-  }
-
-  const updatePrefs = (patch) => {
-    update((prev) => ({
-      ...prev,
-      prefs: { ...prev.prefs, ...patch },
-    }))
-  }
-
-  if (stage === 'saved') {
-    return <SavedWordsView lang={lang} store={state} onRemoveWord={removeSavedWord} />
-  }
-
-  if (stage === 'elementary') {
-    const story = itemId ? ELEMENTARY_STORY_BY_ID[itemId] : null
-    if (story) {
+    if (stage === 'elementary' && ELEMENTARY_STORY_BY_ID[itemId]) {
+      const story = ELEMENTARY_STORY_BY_ID[itemId]
       const idx = ELEMENTARY_STORIES.findIndex((s) => s.id === story.id)
       const nextStory = idx >= 0 && idx < ELEMENTARY_STORIES.length - 1 ? ELEMENTARY_STORIES[idx + 1] : null
       return (
@@ -145,12 +108,9 @@ export default function ReadingCourse({ route }) {
         />
       )
     }
-    return <ElementaryLibrary lang={lang} store={state} />
-  }
 
-  if (stage === 'intermediate') {
-    const item = itemId ? INTERMEDIATE_BY_ID[itemId] : null
-    if (item) {
+    if (stage === 'intermediate' && INTERMEDIATE_BY_ID[itemId]) {
+      const item = INTERMEDIATE_BY_ID[itemId]
       const idx = INTERMEDIATE_ITEMS.findIndex((i) => i.id === item.id)
       const nextItem = idx >= 0 && idx < INTERMEDIATE_ITEMS.length - 1 ? INTERMEDIATE_ITEMS[idx + 1] : null
       return (
@@ -166,12 +126,9 @@ export default function ReadingCourse({ route }) {
         />
       )
     }
-    return <IntermediateLibrary lang={lang} store={state} />
-  }
 
-  if (stage === 'advanced') {
-    const work = itemId ? ADVANCED_BY_ID[itemId] : null
-    if (work) {
+    if (stage === 'advanced' && ADVANCED_BY_ID[itemId]) {
+      const work = ADVANCED_BY_ID[itemId]
       const idx = ADVANCED_WORKS.findIndex((w) => w.id === work.id)
       const nextWork = idx >= 0 && idx < ADVANCED_WORKS.length - 1 ? ADVANCED_WORKS[idx + 1] : null
       return (
@@ -187,8 +144,7 @@ export default function ReadingCourse({ route }) {
         />
       )
     }
-    return <AdvancedLibrary lang={lang} store={state} />
   }
 
-  return <ReadingHome lang={lang} store={state} />
+  return <ReadingCourseShell route={route} />
 }

@@ -3266,7 +3266,8 @@ mark.ar-key-highlight:nth-of-type(even) {
 }
 
 .ar-spatial-pill.is-you.is-primary .ar-spatial-meaning {
-  color: rgba(255, 255, 255, 0.68);
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
 }
 
 .ar-spatial-pill.is-you.is-primary:hover,
@@ -3393,6 +3394,11 @@ mark.ar-key-highlight:nth-of-type(even) {
   font-size: 10.75px;
   font-weight: 300;
   line-height: 1.48;
+}
+
+.aw-app:is([data-support-lang="ja"], [data-support-lang="zh"], [data-support-lang="ko"], [data-support-lang="ne"]) .ar-spatial-pill.is-you.is-primary .ar-spatial-meaning {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
 }
 
 @media (width <= 600px) {

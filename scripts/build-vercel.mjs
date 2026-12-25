@@ -99,6 +99,7 @@ const ALLOWED_PUBLIC_DIRS = [
   'audio/ipa-words-ga',
   'audio/onboarding',
   'audio/orientation',
+  'audio/reading',
   'audio/segments',
   'audio/toeic',
   'audio/toeic-lexicon',

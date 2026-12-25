@@ -428,6 +428,10 @@
   color: var(--ui-copy);
 }
 .aw-app.is-english-pilot .sfv5-page :is(.ar-section-heading p,.pia-eyebrow,.prac-quiz-count,.prac-quiz-inspect-hint,.ar-spatial-meaning,.ar-spatial-context) { color: var(--ui-muted); }
+.aw-app.is-english-pilot .sfv5-page .ar-spatial-pill.is-you.is-primary .ar-spatial-meaning {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+}
 .aw-app.is-english-pilot .sfv5-page :is(.prac-search input,.prac-controls button,.prac-picker-card .prac-text-button) { color: var(--ui-link); }
 .aw-app.is-english-pilot .sfv5-page .prac-picker-card button.prac-clear-btn { color: var(--ui-link); }
 .aw-app.is-english-pilot .sfv5-page :is(.prac-quiz-option-row.is-correct,.prac-quiz-feedback.is-correct) {

@@ -21,7 +21,7 @@ export const emptyLearning = {
 }
 const SOCIAL_LESSON_ID = '(?:0?[1-9]|[1-9]\\d|1[0-3]\\d|14[0-5])'
 const validView = new RegExp(
-  `^(?:\\/lesson\\/${SOCIAL_LESSON_ID}\\/(?:study|practice|reader|words|phrases)(?:\\/(?:first|friend))?(?:\\?(?:phrase=phrase-(?:friend|coworker)|line=[a-zA-Z0-9_-]{1,80}))?|\\/other-half\\/learn\\/0[1-6](?:\\?step=(?:predict|transfer))?|\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?(?:\\?view=(?:unspoken|habits|worlds|opening|slang|adult|reference|ref-(?:0[1-9]|1[1-3])))?|\\/foundation\\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\\/(?:study|practice|chunks|whole))?|\\/application\\/storytelling\\/(?:0[1-9]|1\\d|2[0-8])\\/(?:study|practice)|\\/application\\/smalltalk\\/(?:0[1-9]|1[0-2])\\/(?:study|practice)|\\/application\\/reading\\/(?:(?:elementary|intermediate|advanced)(?:\\/[a-z0-9-]{1,70})?|saved|(?:home|short|stories|everyday|media|ideas|literature|saved)\\/(?:study|practice)(?:\\?text=[a-z0-9-]{1,70})?)|\\/application\\/ideas\\/(?:home|0[1-8])\\/(?:study|practice)(?:\\?task=0[1-8]-[a-z])?|\\/application\\/presentations\\/(?:0[1-9]|1\\d|20)\\/(?:study|practice)|\\/application\\/presentations\\/(?:blueprint|cases|guide|registry)|\\/application\\/academic(?:\\/lesson\\/(?:0[1-9]|[12]\\d|3[0-2])\\/(?:study|practice)|\\/(?:language|workshops|sources)(?:\\?[a-z0-9=&_-]{1,120})?)?|\\/application\\/writing(?:\\/(?:lab|workshops|portfolio)(?:\\?[a-zA-Z0-9=&_-]{1,140})?|\\/expression(?:\\/(?:0[1-9]|1[0-5])(?:\\/(?:study|practice))?)?|\\/creative(?:\\/(?:0[1-9]|1\\d|20)(?:\\/(?:study|practice))?)?)?|\\/application\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?)$`,
+  `^(?:\\/lesson\\/${SOCIAL_LESSON_ID}\\/(?:study|practice|reader|words|phrases)(?:\\/(?:first|friend))?(?:\\?(?:phrase=phrase-(?:friend|coworker)|line=[a-zA-Z0-9_-]{1,80}))?|\\/other-half\\/learn\\/0[1-6](?:\\?step=(?:predict|transfer))?|\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?(?:\\?view=(?:unspoken|habits|worlds|opening|slang|adult|reference|ref-(?:0[1-9]|1[1-3])))?|\\/foundation\\/(?:orientation|how-it-works|letters|hear|write|sounds|tongue-intro|lr)(?:\\/(?:study|practice|chunks|whole))?|\\/application\\/storytelling\\/(?:0[1-9]|1\\d|2[0-8])\\/(?:study|practice)|\\/application\\/smalltalk\\/(?:0[1-9]|1[0-2])\\/(?:study|practice)|\\/application\\/reading\\/(?:(?:elementary|intermediate|advanced)(?:\\/[a-z0-9-]{1,70})?|overview(?:\\/[1-5])?|checkpoint\\/[a-z0-9_-]{1,50}|saved|(?:home|short|stories|everyday|media|ideas|literature|saved)\\/(?:study|practice)(?:\\?text=[a-z0-9-]{1,70})?)|\\/application\\/ideas\\/(?:home|0[1-8])\\/(?:study|practice)(?:\\?task=0[1-8]-[a-z])?|\\/application\\/presentations\\/(?:0[1-9]|1\\d|20)\\/(?:study|practice)|\\/application\\/presentations\\/(?:blueprint|cases|guide|registry)|\\/application\\/academic(?:\\/lesson\\/(?:0[1-9]|[12]\\d|3[0-2])\\/(?:study|practice)|\\/(?:language|workshops|sources)(?:\\?[a-z0-9=&_-]{1,120})?)?|\\/application\\/writing(?:\\/(?:lab|workshops|portfolio)(?:\\?[a-zA-Z0-9=&_-]{1,140})?|\\/expression(?:\\/(?:0[1-9]|1[0-5])(?:\\/(?:study|practice))?)?|\\/creative(?:\\/(?:0[1-9]|1\\d|20)(?:\\/(?:study|practice))?)?)?|\\/application\\/other-half(?:\\/(?:(?:0[1-9]|1[0-3])(?:\\/(?:study|practice))?|introduction))?)$`,
 )
 const normalizeLrPath = (path) => typeof path === 'string' && path.startsWith('/foundation/lr/')
   ? (path.endsWith('/study') ? '/foundation/tongue-intro/study' : '/foundation/tongue-intro/practice') : path
@@ -246,6 +246,21 @@ export function parseRoute(hash) {
       }
     }
     if (id === 'reading') {
+      if (view === 'overview') {
+        if (segments.length > 4) return { path: '/application/reading/overview', page: 'application', id: 'reading', stage: 'overview' }
+        const ch = scene && /^[1-6]$/.test(scene) ? Number(scene) : null
+        const clean = `/application/reading/overview${ch ? `/${ch}` : ''}`
+        return { path: clean, page: 'application', id: 'reading', stage: 'overview', ...(ch ? { chapter: ch } : {}) }
+      }
+      if (view === 'library') {
+        return { path: '/application/reading/library', page: 'application', id: 'reading', stage: 'library' }
+      }
+      if (view === 'checkpoint') {
+        if (segments.length > 4) return { path: '/application/reading', page: 'application', id: 'reading' }
+        const cpId = scene && /^[a-z0-9_-]{1,50}$/.test(scene) ? scene : null
+        if (!cpId) return { path: '/application/reading', page: 'application', id: 'reading' }
+        return { path: `/application/reading/checkpoint/${cpId}`, page: 'application', id: 'reading', stage: 'checkpoint', checkpointId: cpId }
+      }
       if (/^(?:elementary|intermediate|advanced)$/.test(view ?? '')) {
         if (segments.length > 4) return { path: '/application/reading', page: 'application', id: 'reading' }
         const item = scene && /^[a-z0-9-]{1,70}$/.test(scene) ? scene : null

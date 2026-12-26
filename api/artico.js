@@ -12,6 +12,7 @@ import {
 import { buildProxyResponse } from './_lib/proxy.js'
 import { applyLessonNuanceOverlay } from './_lib/nuanceOverlay.js'
 import { INK_TIMING_FALLBACK } from './_lib/inkTimingFallback.js'
+import { createSignedMediaUrl, isCloudflareMediaPath } from './_lib/mediaSigner.js'
 import {
   DEFAULT_SUPPORT_LANGUAGE,
   detectGeoLanguage,
@@ -36,6 +37,8 @@ function getEnv() {
   const googleClientId = (process.env.GOOGLE_OAUTH_CLIENT_ID || '').trim()
   const googleClientSecret = (process.env.GOOGLE_OAUTH_CLIENT_SECRET || '').trim()
   const googleAllowedOrigins = (process.env.GOOGLE_OAUTH_ALLOWED_ORIGINS || '').trim()
+  const mediaBaseUrl = (process.env.ARTICO_MEDIA_BASE_URL || '').trim().replace(/\/$/, '')
+  const mediaSecret = (process.env.ARTICO_MEDIA_SECRET || '').trim()
   return {
     ARTICO_SUPABASE_URL: supabaseUrl,
     ARTICO_SUPABASE_PUBLISHABLE_KEY: publishableKey,
@@ -45,6 +48,8 @@ function getEnv() {
     GOOGLE_OAUTH_CLIENT_ID: googleClientId,
     GOOGLE_OAUTH_CLIENT_SECRET: googleClientSecret,
     GOOGLE_OAUTH_ALLOWED_ORIGINS: googleAllowedOrigins,
+    ARTICO_MEDIA_BASE_URL: mediaBaseUrl,
+    ARTICO_MEDIA_SECRET: mediaSecret,
     EDGE_BASE: `${supabaseUrl}/functions/v1/artico-api`,
   }
 }
@@ -130,6 +135,7 @@ async function handleRequest(request) {
       return jsonResponse(upstream.status, {
         ...data,
         bff: true,
+        mediaBackend: env.ARTICO_MEDIA_BASE_URL && env.ARTICO_MEDIA_SECRET ? 'cloudflare-r2' : 'supabase',
         googleDirectOAuth: canUseDirectGoogleOAuth(env, origin),
         googleDirectConfigured: Boolean(env.GOOGLE_OAUTH_CLIENT_ID && env.GOOGLE_OAUTH_CLIENT_SECRET),
       })
@@ -491,11 +497,39 @@ async function handleRequest(request) {
     }
 
     // 10. Server-Hosted Course Content & Media (open to all while ARTICO_OPEN_ACCESS !== '0')
-    if (method === 'GET' && (subpath.startsWith('/content/') || subpath.startsWith('/media/'))) {
+    if ((method === 'GET' || method === 'HEAD') && (subpath.startsWith('/content/') || subpath.startsWith('/media/'))) {
       const openAccess = process.env.ARTICO_OPEN_ACCESS !== '0'
       if (!openAccess && !session?.access_token) {
         return jsonResponse(401, { error: 'sign_in_required' }, cookieHeaders)
       }
+
+      if (env.ARTICO_MEDIA_BASE_URL && env.ARTICO_MEDIA_SECRET && isCloudflareMediaPath(subpath)) {
+        if (!openAccess) {
+          const meRes = await fetch(`${env.EDGE_BASE}/me`, {
+            headers: buildEdgeHeaders(env, session.access_token),
+          })
+          const meData = await meRes.json().catch(() => null)
+          const ents = Array.isArray(meData?.entitlements) ? meData.entitlements : []
+          if (!meRes.ok || !ents.includes('social-fluency')) {
+            return jsonResponse(403, { error: 'course_locked', courseId: 'social-fluency' }, cookieHeaders)
+          }
+        }
+
+        const signedUrl = createSignedMediaUrl({
+          baseUrl: env.ARTICO_MEDIA_BASE_URL,
+          secret: env.ARTICO_MEDIA_SECRET,
+          subpath,
+        })
+        if (signedUrl) {
+          const headers = new Headers(cookieHeaders)
+          headers.set('Location', signedUrl)
+          headers.set('Cache-Control', 'private, no-store')
+          headers.set('X-Content-Type-Options', 'nosniff')
+          headers.set('Referrer-Policy', 'no-referrer')
+          return new Response(null, { status: 302, headers })
+        }
+      }
+
       const upstream = await fetch(`${env.EDGE_BASE}${subpath}`, {
         headers: buildEdgeHeaders(env, session?.access_token || null),
         redirect: 'manual',
@@ -523,6 +557,10 @@ async function handleRequest(request) {
 }
 
 export async function GET(request) {
+  return handleRequest(request)
+}
+
+export async function HEAD(request) {
   return handleRequest(request)
 }
 
